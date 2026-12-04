@@ -1,24 +1,32 @@
 # Configuração da campanha
 
-**Estado inicial.** Rascunho com identidade gerada na entrada operacional. O manifesto e os registros de preparação documentam a adoção e a prontidão da campanha.
+**Estado em 04/12/2026:** configuração particular documental estabelecida pelo mandato; método Inteligência Dramática V7.2 adotado em 01B.07. Constituição, atualização protegida de entrada e vínculo da coleção ainda pendentes. Não há sessão, efeitos mecânicos ou preparação narrativa iniciada.
+
+## Identidade, autoridade e proposta
 
 - Nome: O Trono das Cinco Chamas.
-- Árbitro, jogadores, controle dos personagens e modalidade: pendentes.
-- Sistema, edição, cenário preexistente, período, região e fontes: pendentes.
-- Promessa, tom, extensão, progressão pretendida, liberdade e limites: pendentes.
-- Personagens, biografias e identificações técnicas de fichas: pendentes.
-- Regras da Casa, origem e atos competentes: consultar [fontes](../referencias/FONTES.md).
-- Repositório, revisão, destino e responsáveis: pendentes.
-- Autoridade mecânica de cada personagem, adaptador e verificações: pendentes.
-- Armazenamento de mídias, cópia e recuperação: pendentes.
-- Estética escolhida pelo jogador e origem da resposta: [perfil particular](perfil-campanha.json), inicialmente pendente e sem padrão predefinido.
-- Aplicação da estética às entregas visuais: [caderno da campanha](visual/CADERNO-ESTETICO.md), conforme escolha recebida; não preencher no Gerador.
-- Plugins específicos de Mestre e Ilustrador, versões de base, publicação e conexão: registrar após a etapa de geração, distinguindo esses estados.
-- Método e instrumentos adotados, versão e prova do ato: [manifesto](../governanca/MANIFESTO-ADOTADOS.md).
-- Preparação inicial integral, recortes autorizados e preferência de ritmo: pendentes.
-- Horizonte, eventuais frentes, estoques e avisos: conforme perfil efetivamente escolhido.
-- Política de secundárias, meta configurável, locais e vias de acesso: pendentes de definição e adoção no escopo aplicável.
-- Sessão e último marco comprovado: inexistentes até serem constituídos.
-- Dependências impeditivas e informações reservadas: pendentes quando pertinentes.
+- UUID preservado: `1f5b0631-cee3-42a1-aa4a-b7fb67453163`. A entrada conserva o estado provisório criado com o rascunho; não equivale a campanha homologada.
+- Jogador único e árbitro humano: o proprietário da campanha; controla ações, falas, pensamentos, decisões e progressão de Aelar. Mestre IA arbitra segundo regras e interpreta os demais agentes e o mundo, sem substituir escolhas do jogador.
+- Modalidade: solo, inicialmente sozinho, com possibilidade de recrutar NPCs por decisão e condições ficcionais; nenhum grupo fixo pressuposto.
+- Sistema: D&D 3.5; nenhuma Regra da Casa inicial. Regras futuras requerem decisão própria documentada; conversões de módulos de outras edições não constituem nova regra por si.
+- Cenário: Forgotten Realms, Faerûn em 1372 CV. Região inicial: Bosque dos Freixos, proximidades de Ardeep e Waterdeep conforme biografia. Dia e hora ficcionais não definidos. Preâmbulo breve de despedida e início efetivo possível na estrada cerca de dez minutos após a partida: decisão de configuração, não evento ocorrido.
+- Personagem: Aelar Valethor, elfo do sol, ranger de 1º nível, 126 anos, conforme mandato. [Biografia original integral](../governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md) preservada; ficha existente segundo jogador. Valores mecânicos e vínculo específico serão verificados na etapa 04. Não inferir equipamento, atributos, talentos, recursos ou revisão da ficha.
+- Motivação inicial: conhecer o mundo, culturas, ruínas e magia; interesse em grifos, formação intelectual e combate com duas espadas. Família viva; sem profecia, vingança, perseguição ou missão inicial de salvação. Preservar a liberdade de seguir, recusar, negociar, fugir, falhar e mudar objetivos.
+- Extensão e tom: campanha integral longa, heroica/épica conforme método adotado, com mundo verossímil e consequências autônomas; dois volumes de Tirania dos Dragões integralmente adaptados e exatamente cinco grandes aventuras publicadas integradas causalmente, não antologia. Submontanha AD&D convertida para 3.5, independente da contagem; trinta secundárias substanciais completas. Seleção, promessa dramática particular, núcleo, trama, progressão e frentes serão concebidos nas etapas próprias. Meta de nível 20 ou superior na culminação possível, sem garantir êxito, sobrevivência, nível ou alianças.
+- Preparação inicial: integral antes da primeira sessão (primárias, Submontanha, secundárias, agentes, cenários e recursos de jogo), com profundidade proporcional, sem cotas artificiais de cenas. Abertura somente após homologação e autorização. Horizonte de referência V7.2 ainda não particularizado: não fixar frentes nem estoques de situações nesta etapa; a meta de 30 aventuras não equivale ao estoque de situações.
+- Continuidade: agentes com fins, meios, conhecimento, recursos e limites próprios; tempo civil e preparação não avançam a ficção. Revelar ao jogador somente conhecimento legitimamente alcançado pelo personagem durante narração. Preparação pode armazenar bastidores normalmente; não antecipar títulos selecionados ou segredos desnecessários.
 
-Não preencher valores ou decisões por suposição. Separar não informado, desconhecido, proposto, autorizado, adotado, testado e não aplicável. Uma fotografia não é adoção; a preparação não avança o tempo de jogo.
+## Proprietários, fontes e operações
+
+- Hierarquia: decisões competentes do árbitro, normas efetivamente adotadas e fontes publicadas pertinentes conforme seu âmbito; distinguir cânone temporal, conversão/adaptação autorizada, criação própria e fato jogado. D&D 3.5 é autoridade mecânica de referência; o serviço de ficha é proprietário de seu estado mecânico verificado. Não substituir regras 3.5 por regras do módulo de origem. Fontes ainda não examinadas não contam como consultadas; [fontes](../referencias/FONTES.md).
+- Método: [manifesto adotado](../governanca/MANIFESTO-ADOTADOS.md); Gerador 5.6.0 fixado no commit `9553cca49a09e5777e18cf09861cc63b59f3e1f2`, arquitetura V2.2 e SV-2.0 como referências operacionais. A adoção formal do método não ratifica automaticamente todos os instrumentos históricos.
+- GitHub: [renatoemydio/O-Trono-das-Cinco-Chamas](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas), público, main, ID 1483862643, leitura e escrita disponíveis ao conector. Corte conferido: `43c318aa9abe755600c73dfdc26f1341ff5e35ae`. Não fixar esse corte como versão viva. Escrita de terceiros não concedida; nenhuma alteração administrativa.
+- Drive: [RPG/O Trono das Cinco Chamas](https://drive.google.com/drive/folders/1EwQ3FBgvl81hUdtEhVRO11UmAd0sjv4I), [Mapas](https://drive.google.com/drive/folders/1EAGGB8YltsXsWMVbgvqnY15s5VDX4Yl4) e [RPG/Livros](https://drive.google.com/drive/folders/1Nt49hJgkLbmiM78JQD9ejkddeVK8z47q), identificados por leitura de metadados e listagem. GitHub é autoridade de documentos e continuidade; Drive conserva originais e mídia, sem duplicar estado canônico. Backups e restauração serão comprovados em suas operações próprias. Credenciais nunca versionadas.
+- Projeto ChatGPT exclusivo existente, identificado pelo nome no contexto deste Projeto; identificador observado nos metadados de arquivo do Projeto: `g-p-6b101228d0408191b1e7413264937961`. URL exata de Projeto e vínculo no perfil não confirmados. Não criar outro.
+- Coleção geral Ficha 2.0 identificada por instrumento oficial: modo conta, contrato 1, instalação `appgprj_6b12f3b1c5b081919b2becf8804d763f`, [URL](https://gerador-de-fichas-2.renatoemydio.chatgpt.site), revisão pública 58 (manifesto fixado registra 57). App ID, cadastro por UUID, acesso do Gerador e vínculo operacional pendentes; não registrar como verificado. [Vinculação](operacional/VINCULACAO-E-FONTES.md).
+- Estética: opção C, realismo cinematográfico, resposta expressa registrada no [perfil](perfil-campanha.json) e [caderno](visual/CADERNO-ESTETICO.md). Nenhum plugin próprio gerado, publicado ou instalado.
+- Chat como regra; Work somente para operação concretamente bloqueada. [Mandato](../governanca/direcao/MANDATO-E-DELIBERACOES.md) e [plano](../governanca/direcao/PLANO-DE-EXECUCAO.md) prevalecem sobre modelos pendentes.
+
+## Pendências de constituição
+
+Entrada operacional protegida ainda não reflete publicação e destino de mídia: executar config-update isolado com checkout íntegro, autorização, base esperada e recibo (ver [LOTE-01C](../governanca/direcao/LOTE-01C.md)). Não alterar estado de identidade/homologação, donos de ficha, método ou sessão por suposição. Não iniciar 01E, pesquisa, preparação narrativa ou jogo neste lote.

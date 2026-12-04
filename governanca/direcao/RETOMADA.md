@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Etapas 01A e 01B concluídas e conferidas pela direção. Inteligência Dramática V7.2 adotada operacionalmente para a preparação e a continuidade da campanha, com estado `adopted` confirmado pelo leitor oficial.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
+Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (documentação e estética constituídas, config-update e cadastro/vínculo pendentes); 01D autorizada neste mesmo lote. Inteligência Dramática V7.2 permanece adotada.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
 
 ## Ler primeiro
 
@@ -12,6 +12,8 @@ Estado: **Etapas 01A e 01B concluídas e conferidas pela direção. Inteligênci
 4. Este registro e os registros de lote mais recentes no repositório. Quando existir o registro canônico de preparação do Gerador, consultá-lo também.
 
 ## Último lote efetivamente publicado
+
+- [LOTE-01C — checkpoint documental](LOTE-01C.md): configuração particular, fontes, vínculos conhecidos, acervo e estética C registrados; entrada protegida não atualizada por falha DNS do clone; cadastro da coleção e URL/ID técnico completo pendentes. 01D independente pode prosseguir; 01E e pesquisa não liberadas.
 
 - [Registro 01B, lote 07 — execução concluída](LOTE-01B-07.md): a operação oficial `method-adopt` publicou [a entrada operacional](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/c97a4d26453918db61b2921f2276cfb701a4982c/configuracao/entrada-operacional.json), [o manifesto de adoção](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/c97a4d26453918db61b2921f2276cfb701a4982c/governanca/MANIFESTO-ADOTADOS.md) e [o recibo](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/c97a4d26453918db61b2921f2276cfb701a4982c/controle/operacoes/recibos/c6bcf4fc5c023a6ad783b2cc2d94c074d97db43908e30d99d5f70eff1b64cf61.json) no commit [c97a4d26453918db61b2921f2276cfb701a4982c](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/c97a4d26453918db61b2921f2276cfb701a4982c). O leitor oficial confirmou `adopted`, V7.2, e a integridade do ato e da fonte. A autorização e o ato permanecem registrados em [5489e8684c2835e1e13cb4cd47fd5c268dbc7098](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/5489e8684c2835e1e13cb4cd47fd5c268dbc7098).
 
@@ -36,7 +38,7 @@ Estado: **Etapas 01A e 01B concluídas e conferidas pela direção. Inteligênci
 - A direção conferiu os 66 instrumentos e quatro manifestos parciais contra as árvores de origem e destino na revisão 1485a01bf638e2f3e202b210ef687dae51b64bc4: 66/66 caminhos e blobs correspondentes, 1.062.967 bytes de origem e 1.083.951 de destino, 173 reescritas registradas. 01B.05 fechada.
 - Na revisão `9be6a025d0f6e09884cbef133c757930d0a5cc1f`, a direção conferiu a conclusão de 01B.06 e a publicação da autorização e do ato de 01B.07. A retomada técnica em Work concluiu a operação pendente e confirmou a adoção na revisão `c97a4d26453918db61b2921f2276cfb701a4982c`.
 - A direção conferiu a conclusão de 01B.07 na revisão c07c6ad929bee5a73d69a782f2c4aa9054a15e0a: entrada operacional e manifesto de adoção coerentes, método V7.2 adotado, recibo publicado e resultado do leitor oficial documentado. 01B integralmente fechada.
-- **Próximo trabalho autorizado: 01C (configuração e vínculos operacionais) + 01D (infraestrutura de produção paralela), na mesma conversa Chat, com checkpoint intermediário.** Execute [PROMPT-01C-01D.md](PROMPT-01C-01D.md). Trabalhe nas partes independentes e registre bloqueios específicos; não contorne operações protegidas. A leitura/vinculação específica da ficha de Aelar pertence à etapa 04.
+- **Próximo trabalho neste lote: 01D, infraestrutura independente, após checkpoint 01C.** Execute somente o recorte correspondente de [PROMPT-01C-01D.md](PROMPT-01C-01D.md); pendências 01C delimitadas no registro, sem repetir trabalho concluído. Trabalhe nas partes independentes e registre bloqueios específicos; não contorne operações protegidas. A leitura/vinculação específica da ficha de Aelar pertence à etapa 04.
 - Mantém-se a orientação de lotes mais abrangentes e Chat como padrão. A exceção Work de 01B.07 está encerrada. Nenhuma frente paralela liberada até o fechamento de 01E pela direção. Não iniciar 01E, pesquisa ou narração.
 
 ## Pendências conhecidas
