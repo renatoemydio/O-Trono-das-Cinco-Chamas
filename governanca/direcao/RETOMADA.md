@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **01A e 01B concluídas e conferidas; 01C concluída no recorte necessário à pesquisa independente (documentação, estética e configuração protegida de repositório/mídia concluídas; cadastro/vínculo da coleção e Projeto permanecem pendentes para etapa 04); 01D constituída e conferida (fila e protocolo disponíveis, nenhuma unidade liberada). Inteligência Dramática V7.2 permanece adotada.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
+Estado: **01A e 01B concluídas e conferidas; 01C concluída no recorte necessário à pesquisa independente (documentação, estética e configuração protegida de repositório/mídia concluídas; Projeto e App identificados, cadastro/vínculo geral da coleção depende de acesso de Gerador); 01D constituída e conferida (fila e protocolo disponíveis, nenhuma unidade liberada). Inteligência Dramática V7.2 permanece adotada.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
 
 ## Ler primeiro
 
@@ -49,9 +49,10 @@ Estado: **01A e 01B concluídas e conferidas; 01C concluída no recorte necessá
 
 ## Pendências conhecidas
 
+- Para fechar o vínculo geral da coleção, o proprietário deve disponibilizar por canal privado autorizado um acesso de Gerador emitido em Campanhas → Acessos para o ChatGPT. O [registro do lote](LOTE-01C.md) contém as evidências e a sequência de retomada.
 - Os modelos documentais, o Controle V2, a fotografia e a adoção do método estão concluídos. A constituição e a homologação geral da instância, os vínculos e as demais configurações aguardam as etapas próprias.
-- Projeto ChatGPT existente identificado por nome e ID observado nos metadados do Projeto; URL exata e vínculo formal ainda não confirmados.
-- Coleção Ficha 2.0: modo conta, contrato 1, instalação já identificada. A direção verificou app_revision 58 tanto no serviço vivo quanto no manifesto mais recente da main do Gerador. A revisão não será fixada; atualizações ordinárias aceitas e conciliadas conforme decisão expressa do jogador no [mandato](MANDATO-E-DELIBERACOES.md). App ID real e acesso de Gerador/cadastro por UUID ainda pendentes. Presença de Aelar confirmada pelo jogador; leitura e vínculo específico na etapa 04. Divergência da fotografia 57 não é bloqueio.
+- [Projeto ChatGPT O Trono das Cinco Chamas [RPG]](https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/project) aberto e conferido pelo título e ID `g-p-6b101228d0408191b1e7413264937961`. URL confirmada para o vínculo formal.
+- Coleção Ficha 2.0: modo conta, contrato 1, instalação `appgprj_6b12f3b1c5b081919b2becf8804d763f`. O manifesto do [plugin conectado](https://chatgpt.com/plugins/plugin_asdk_app_sites_74935e4ae4dc8191859346a784471162) confirma o App `asdk_app_sites_74935e4ae4dc8191859346a784471162`. Revisão 58 observada em 04/12/2026 no serviço e no manifesto atual da main do Gerador. Atualizações ordinárias são aceitas e conciliadas conforme o [mandato](MANDATO-E-DELIBERACOES.md). O acesso de Gerador da conta é a dependência para consultar o cadastro por UUID e publicar o vínculo geral com recibo. A operação sobre a ficha de Aelar pertence à etapa 04.
 - Destinos do Drive e estrutura confirmados por leitura de metadados e listagem. O destino de mídia está na entrada operacional, com verificação de escrita/recuperação pendente. Fontes principais e mapas localizados no mandato; leitura e compatibilidade ainda pendentes.
 - Repositório público; não conceder escrita a terceiros. Verificação integral de colaboradores não disponível pelo conector examinado; não houve alterações administrativas.
 - Mecanismo documental de produção paralela instituído; fila II não liberada, reserva real somente após 01E. Sem execução automática ou ACL por caminho.
