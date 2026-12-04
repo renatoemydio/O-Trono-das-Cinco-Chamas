@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01 e 01B.02 concluídas e conferidas pela direção; 01B.03 concluída, aguardando conferência da direção.** Os dez utilitários operacionais, os 14 instrumentos dramáticos V7.2 e os 17 instrumentos visuais SV-2.0 estão incorporados integralmente (31/66 fontes da fotografia). Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
+Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01 e 01B.02 concluídas e conferidas pela direção; 01B.03 concluída e conferida pela direção; 01B.04 liberada.** Os dez utilitários operacionais, os 14 instrumentos dramáticos V7.2 e os 17 instrumentos visuais SV-2.0 estão incorporados integralmente (31/66 fontes da fotografia). Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
 
 ## Ler primeiro
 
@@ -25,8 +25,9 @@ Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.0
 - A direção conferiu o registro 01A-02 e os 47 blobs dos produtos na árvore de main, na revisão 6dfe2fd49b7a44c8b45d6f7efc3f452c7e09ac50. 01A fechada.
 - A direção conferiu a entrega 01B.01 na revisão 1e64fad37693c9769d393c9153c46109dcfd5416: os dez blobs dos utilitários correspondem à fonte oficial. 01B.01 fechada.
 - A direção conferiu a entrega 01B.02 na revisão 5137db129ead079b3b3d5de90bafdea6417f16fc: 14/14 blobs e tamanhos idênticos aos da fonte oficial e correspondentes ao manifesto parcial. 01B.02 fechada.
-- **01B.03 concluída nesta conversa Chat; aguarda conferência da central de direção.** Nenhum item visual pendente. Ler [LOTE-01B-03.md](LOTE-01B-03.md), o manifesto parcial e conferir a ponta real de main antes de liberar outro lote.
-- Fotografia oficial: 31/66 fontes incorporadas (14 dramáticas + 17 visuais). Restam 12 instrumentos de arquitetura/operacionais (primeiro caminho pendente: `documentacao/Geracao-Plugins-e-Escolha-Estetica.md`) e 23 constitutivos históricos, fechamento da fotografia e manifesto, ato competente e adoção formal. **Nenhum lote seguinte ou frente paralela liberada.** Não iniciar configuração estética particular (01C), pesquisa ou narração.
+- A direção conferiu a entrega 01B.03 na revisão 4b8c2482c76638abca4730be4dc5210e5522271a: 17/17 instrumentos correspondem aos blobs de origem e destino e tamanhos registrados, com as 22 reescritas de links conferidas nos três textos modificados. 01B.03 fechada.
+- **Próximo trabalho autorizado: 01B.04 — fotografia dos 12 instrumentos de arquitetura e operação.** Execute [PROMPT-01B-04.md](PROMPT-01B-04.md) em nova conversa Chat. Dividir em sublotes se necessário.
+- Fotografia oficial: 31/66 fontes incorporadas. O lote autorizado abrange somente as 12 operacionais; as 23 constitutivas históricas, fechamento da fotografia e manifesto, ato competente e adoção formal dependerão de comandos posteriores. Nenhuma frente paralela liberada. Não iniciar configuração estética particular (01C), pesquisa ou narração.
 
 ## Pendências conhecidas
 
