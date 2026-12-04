@@ -1,0 +1,11 @@
+# Instrumentos e atos de adoção
+
+Para Fundação, Constituição, Arquitetura, Implementação, Inteligência Dramática, regras, ficha e demais instrumentos, registrar identidade, fonte integral, versão, escopo, autoridade, ato expresso quando exigido, data, fotografia, substituições e pendências.
+
+O bloco de adoção do método registra o ato competente da campanha e é reproduzido na entrada operacional. Para adotá-lo ou substituí-lo, siga o [contrato de adoção](../instrumentos/documentacao/Contratos-Operacionais-Gerador-V2.md#3-adoção-e-retomada-do-método). Registre propostas em documentos próprios de Governança.
+
+Uma cópia é procedência, não ratificação. Versões antigas e atos particulares de outra campanha não se aplicam automaticamente. Quando houver atualização geral, identificar diferenças, preservar estado e efeitos da campanha e aplicar apenas após adesão competente; não presumir migração ou reforma.
+
+Para o Sistema Visual, registrar a versão dos instrumentos neutros e a escolha particular do jogador, recuperável no [perfil](../configuracao/perfil-campanha.json) e no [caderno estético](../configuracao/visual/CADERNO-ESTETICO.md). A resposta dada para esta campanha não altera o Gerador. Registrar também as versões de base e os identificadores reais dos plugins próprios quando gerados e publicados, sem tratar um arquivo local como instalação comprovada.
+
+Na estrutura gerada há fotografias de origem geral da [Fundação](../instrumentos/historico/fontes-gerador/paginas/3fbc6b4691e2810b901cd3db99f4fc61.md), [Constituição](../instrumentos/historico/fontes-gerador/paginas/3fbc6b4691e281c296f1e278d86cf891.md), [Arquitetura](../instrumentos/historico/fontes-gerador/paginas/3fcc6b4691e281be89e1f4157ed5cc21.md) e [Implementação](../instrumentos/historico/fontes-gerador/paginas/3fcc6b4691e2818eaaccf0320342fd2d.md) e de títulos selecionados, com hashes em `configuracao/manifesto-instrumentos.json`. Trata-se de documentação histórica do Gerador, inclusive com linguagem e rotinas anteriores. O título VII histórico da Implementação e outras dependências estão vinculados à fonte externa, sem cópia automática. Antes da constituição, verificar integralmente os instrumentos pertinentes e sua precedência em relação à arquitetura V2; material acessível não é, por si, adoção nem comprovação de autossuficiência.

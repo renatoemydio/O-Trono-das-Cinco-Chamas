@@ -1,0 +1,12 @@
+# Vinculação e Fontes — modelo
+
+1. **Identidade e entrada:** [entrada operacional](../entrada-operacional.json), [Configuração](../CONFIGURACAO.md), repositório, branch e corte efetivamente verificados. Não fixar revisão mutável em instrução permanente.
+2. **Normas.** Consulte as Cartas, decisões e o [manifesto de adoção](../../governanca/MANIFESTO-ADOTADOS.md). Para recuperar o método, coteje o manifesto e a entrada no corte verificado e abra a fonte e o ato nas revisões indicadas. Se houver divergência, registre a pendência antes de prosseguir com o trabalho que depende do método. [Contrato de adoção e retomada](../../instrumentos/documentacao/Contratos-Operacionais-Gerador-V2.md#3-adoção-e-retomada-do-método).
+3. **Regras e cenário:** [fontes](../../referencias/FONTES.md), edição, mundo, período, livros acessíveis, adaptações e Regras da Casa. Não presumir consulta, propriedade ou compatibilidade.
+4. **Ficha.** Consultar o [cadastro por personagem](../../ficha/README.md) na entrada operacional. Confirmar o ID técnico, o serviço, o adaptador e o escopo. O serviço adotado é proprietário dos saldos e informa as revisões e capacidades reais.
+5. **Componentes:** Livro para causas e estrutura; Atlas para entidades e conhecimento; Aventuras para módulos; Núcleos para processos; Preparação para horizonte e prontidão; Histórico para sessões e transcrições. Controle não é outro componente narrativo.
+6. **Consulta e continuidade:** seguir [procedimentos](PROCEDIMENTOS.md), recuperação proporcional e registro de fontes pertinentes. Não tratar zero em índice como prova de inexistência.
+7. **Fechamento e cópia:** seguir o fluxo adotado; preservar original, autoria, corte e recibos, sem repetir efeitos. A cópia documental não restaura a ficha por si.
+8. **Estética e plugins:** Mestre e Ilustrador consultam o mesmo [perfil](../perfil-campanha.json) e [caderno estético](../visual/CADERNO-ESTETICO.md). O pacote específico identifica campanha, repositório e caminhos em `campanha.json`. Conferir essa identidade contra a entrada operacional; não usar vínculos de uma campanha anterior. Na criação, perguntar o padrão ao jogador e registrar sua resposta somente nesta instância. Uma base geral atualizada não modifica a estética nem as regras já adotadas.
+
+Preencher os vínculos reais quando existirem. Não criar conta, URL, ficha, acesso, revisão, ferramenta, campanha ou ato humano fictício para completar o modelo.
