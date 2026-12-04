@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Etapas 01A e 01B concluídas. Inteligência Dramática V7.2 adotada operacionalmente para a preparação e a continuidade da campanha, com estado `adopted` confirmado pelo leitor oficial.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
+Estado: **Etapas 01A e 01B concluídas e conferidas pela direção. Inteligência Dramática V7.2 adotada operacionalmente para a preparação e a continuidade da campanha, com estado `adopted` confirmado pelo leitor oficial.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
 
 ## Ler primeiro
 
@@ -35,8 +35,9 @@ Estado: **Etapas 01A e 01B concluídas. Inteligência Dramática V7.2 adotada op
 - A direção conferiu a entrega 01B.04 na revisão 4c2a87938aacefc8dd78aec506e4e78ed8f5a42f: 12/12 instrumentos correspondem aos blobs de origem e destino e tamanhos registrados, com as duas reescritas de links conferidas. 01B.04 fechada.
 - A direção conferiu os 66 instrumentos e quatro manifestos parciais contra as árvores de origem e destino na revisão 1485a01bf638e2f3e202b210ef687dae51b64bc4: 66/66 caminhos e blobs correspondentes, 1.062.967 bytes de origem e 1.083.951 de destino, 173 reescritas registradas. 01B.05 fechada.
 - Na revisão `9be6a025d0f6e09884cbef133c757930d0a5cc1f`, a direção conferiu a conclusão de 01B.06 e a publicação da autorização e do ato de 01B.07. A retomada técnica em Work concluiu a operação pendente e confirmou a adoção na revisão `c97a4d26453918db61b2921f2276cfb701a4982c`.
-- **Retornar à central de direção em Chat.** A Etapa 01C aguarda comando próprio da direção.
-- Em 04/12/2026 o jogador solicitou: “Tente colocar no próximo prompt duas etapas . Acho que as etapas estão muito 'curtas'.” A direção agrupou os lotes compatíveis e manterá checkpoints intermediários, evitando fragmentação excessiva. Nenhuma frente paralela liberada. Não iniciar 01C, pesquisa ou narração.
+- A direção conferiu a conclusão de 01B.07 na revisão c07c6ad929bee5a73d69a782f2c4aa9054a15e0a: entrada operacional e manifesto de adoção coerentes, método V7.2 adotado, recibo publicado e resultado do leitor oficial documentado. 01B integralmente fechada.
+- **Próximo trabalho autorizado: 01C (configuração e vínculos operacionais) + 01D (infraestrutura de produção paralela), na mesma conversa Chat, com checkpoint intermediário.** Execute [PROMPT-01C-01D.md](PROMPT-01C-01D.md). Trabalhe nas partes independentes e registre bloqueios específicos; não contorne operações protegidas. A leitura/vinculação específica da ficha de Aelar pertence à etapa 04.
+- Mantém-se a orientação de lotes mais abrangentes e Chat como padrão. A exceção Work de 01B.07 está encerrada. Nenhuma frente paralela liberada até o fechamento de 01E pela direção. Não iniciar 01E, pesquisa ou narração.
 
 ## Pendências conhecidas
 
