@@ -11,12 +11,12 @@
     "method": "7.2"
   },
   "release": {
-    "state": "nao-liberada",
-    "condition": "Fechamento de 01E pela direção e comando específico de lote. Nenhuma pesquisa iniciada."
+    "state": "liberacao-parcial",
+    "condition": "01E fechada para pesquisa independente; somente unidades com ordem e reserva ativa podem executar. Rodada 01: PES-II-A, PES-II-B, PES-II-E e PES-II-G. Acesso efetivo às fontes deve ser confirmado pelo produtor antes da leitura."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": null,
+    "active_owner": "Central de direção — conversa de direção do Projeto O Trono das Cinco Chamas",
     "rule": "Um integrador de cada vez; somente ele reserva, libera e consolida. Sem reserva não há início."
   },
   "isolation": {
@@ -29,9 +29,9 @@
       "id": "PES-II-A",
       "scope": "Tirania I — leitura integral do volume I",
       "product": "Inventário por capítulos e blocos originais, causalidade, lugares, agentes, encontros, requisitos, consequências, mapas e incompatibilidades a converter; passagens e referências precisas.",
-      "owner": null,
+      "owner": "Produtor PES-II-A — rodada 01",
       "source_revision": {
-        "campaign": "35e6da4d5b2a1f7a72429a183c66d35434c85d0d",
+        "campaign": "8149bf8b84987aeb72794d873bd531d6c5eef333",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "O Tesouro da Rainha Dragão: PDF 1MxkGM4NCJdGmS5abtcuNxDUQ1qwkVebL; mapas I 1S1yXUgSRABDESxuGQVnujUPsq1stGa7l",
         "actual_source_revisions": null
@@ -41,21 +41,35 @@
         "relations": "Levantamento independente de B–J; conciliação posterior com B, E, G, H, I, F."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-A/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "PES-II-A-R01",
+        "owner": "Produtor PES-II-A — rodada 01",
+        "base_revision": "8149bf8b84987aeb72794d873bd531d6c5eef333",
+        "date": "2026-12-04",
+        "scope": "Tirania I — leitura integral do volume I",
+        "exclusive_path": "preparacao/producao/unidades/PES-II-A/",
+        "authorization": "governanca/direcao/PROMPT-PES-II-A.md"
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/PES-II-A/REGISTRO.md",
+        "source_base": "8149bf8b84987aeb72794d873bd531d6c5eef333",
+        "publication": "Commit de liberação da rodada 01; recuperar pela fila e histórico Git.",
+        "note": "Reserva real pela direção; nenhuma leitura iniciada."
+      },
       "delivery_criteria": "Cobrir todos os capítulos e apêndices pertinentes, indicar páginas/edição, lacunas de acesso, não decidir adaptações ou encaixes; interface com B.",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar direção após 01E."
+      "next_step": "Executar governanca/direcao/PROMPT-PES-II-A.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
     },
     {
       "id": "PES-II-B",
       "scope": "Tirania II — leitura integral do volume II",
       "product": "Inventário de blocos, causalidade, agentes, conselhos, condições da culminação, requisitos, lugares, encontros, mapas e divergências de edição/época.",
-      "owner": null,
+      "owner": "Produtor PES-II-B — rodada 01",
       "source_revision": {
-        "campaign": "35e6da4d5b2a1f7a72429a183c66d35434c85d0d",
+        "campaign": "8149bf8b84987aeb72794d873bd531d6c5eef333",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "A Ascensão de Tiamat: PDF 10RN4Y5tVdFzbbRMKyRl7KXX2Pkou3Ydr; mapas II 1nVyLCA1HoQJ7B6APu-tb_SsHd_RlnCsY",
         "actual_source_revisions": null
@@ -65,13 +79,27 @@
         "relations": "Levantamento independente de A–J; conciliação com A, E, G, H, I, F antes de concepção."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-B/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "PES-II-B-R01",
+        "owner": "Produtor PES-II-B — rodada 01",
+        "base_revision": "8149bf8b84987aeb72794d873bd531d6c5eef333",
+        "date": "2026-12-04",
+        "scope": "Tirania II — leitura integral do volume II",
+        "exclusive_path": "preparacao/producao/unidades/PES-II-B/",
+        "authorization": "governanca/direcao/PROMPT-PES-II-B.md"
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/PES-II-B/REGISTRO.md",
+        "source_base": "8149bf8b84987aeb72794d873bd531d6c5eef333",
+        "publication": "Commit de liberação da rodada 01; recuperar pela fila e histórico Git.",
+        "note": "Reserva real pela direção; nenhuma leitura iniciada."
+      },
       "delivery_criteria": "Cobrir todos os capítulos e apêndices pertinentes; distinguir condições possíveis de resultado obrigatório; referências e lacunas explícitas.",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar direção após 01E."
+      "next_step": "Executar governanca/direcao/PROMPT-PES-II-B.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
     },
     {
       "id": "PES-II-C",
@@ -125,9 +153,9 @@
       "id": "PES-II-E",
       "scope": "Faerûn 1372 CV — fundamentos históricos e de cenário",
       "product": "Dossiê histórico, cosmológico, político, religioso, geográfico e social por recortes de fonte; terminologia e conflitos cronológicos; limites do que está comprovado em 1372.",
-      "owner": null,
+      "owner": "Produtor PES-II-E — rodada 01",
       "source_revision": {
-        "campaign": "35e6da4d5b2a1f7a72429a183c66d35434c85d0d",
+        "campaign": "8149bf8b84987aeb72794d873bd531d6c5eef333",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "PDFs do Projeto: Cenário de Campanha Forgotten Realms, Crenças e Panteões, Livro do Jogador para Faerûn, Magia de Faerûn, Monstros de Faerûn; Culto do Dragão AD&D 1TsBnfY8UAiWCwMNUucZxNf-Q3H7vyFiw; acervo RPG/Livros",
         "actual_source_revisions": null
@@ -137,13 +165,27 @@
         "relations": "Levantamento independente; fornece corte de integração para A/B/C/D/G/H/I; cruzar recortes específicos quando identificados."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-E/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "PES-II-E-R01",
+        "owner": "Produtor PES-II-E — rodada 01",
+        "base_revision": "8149bf8b84987aeb72794d873bd531d6c5eef333",
+        "date": "2026-12-04",
+        "scope": "Faerûn 1372 CV — fundamentos históricos e de cenário",
+        "exclusive_path": "preparacao/producao/unidades/PES-II-E/",
+        "authorization": "governanca/direcao/PROMPT-PES-II-E.md"
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/PES-II-E/REGISTRO.md",
+        "source_base": "8149bf8b84987aeb72794d873bd531d6c5eef333",
+        "publication": "Commit de liberação da rodada 01; recuperar pela fila e histórico Git.",
+        "note": "Reserva real pela direção; nenhuma leitura iniciada."
+      },
       "delivery_criteria": "Citar edição e páginas; separar fatos da época, posteriores, lacunas e adaptação proposta; não estabelecer eventos ficcionais.",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar direção após 01E."
+      "next_step": "Executar governanca/direcao/PROMPT-PES-II-E.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
     },
     {
       "id": "PES-II-F",
@@ -173,9 +215,9 @@
       "id": "PES-II-G",
       "scope": "Regras 3.5, conversão e solo",
       "product": "Matriz de autoridade mecânica, compatibilidade 3.0/AD&D/5E→3.5, critérios de conversão e viabilidade solo, riscos e recursos segundo regras; sem conversões finais.",
-      "owner": null,
+      "owner": "Produtor PES-II-G — rodada 01",
       "source_revision": {
-        "campaign": "35e6da4d5b2a1f7a72429a183c66d35434c85d0d",
+        "campaign": "8149bf8b84987aeb72794d873bd531d6c5eef333",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "Livro do Jogador, Livro do Mestre, Livro dos Monstros v3.5; Livro Completo do Arcano e suplementos de Faerûn pertinentes; edição de origem dos módulos quando necessária",
         "actual_source_revisions": null
@@ -185,13 +227,27 @@
         "relations": "Fundamentos 3.5 independentes; casos específicos dependem de A/B/D/F/E."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-G/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "PES-II-G-R01",
+        "owner": "Produtor PES-II-G — rodada 01",
+        "base_revision": "8149bf8b84987aeb72794d873bd531d6c5eef333",
+        "date": "2026-12-04",
+        "scope": "Regras 3.5, conversão e solo",
+        "exclusive_path": "preparacao/producao/unidades/PES-II-G/",
+        "authorization": "governanca/direcao/PROMPT-PES-II-G.md"
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/PES-II-G/REGISTRO.md",
+        "source_base": "8149bf8b84987aeb72794d873bd531d6c5eef333",
+        "publication": "Commit de liberação da rodada 01; recuperar pela fila e histórico Git.",
+        "note": "Reserva real pela direção; nenhuma leitura iniciada."
+      },
       "delivery_criteria": "Indicar regra, página, edição, limites e conflitos; não criar regras da casa, níveis, fichas, estatísticas convertidas ou garantir êxito.",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar direção após 01E."
+      "next_step": "Executar governanca/direcao/PROMPT-PES-II-G.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
     },
     {
       "id": "PES-II-H",

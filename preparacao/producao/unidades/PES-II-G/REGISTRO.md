@@ -1,0 +1,17 @@
+# Registro individual — PES-II-G
+
+Campanha O Trono das Cinco Chamas, UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163.
+
+Reserva exclusiva real: **PES-II-G-R01**; responsável designado: Produtor PES-II-G — rodada 01; data 04/12/2026; base de trabalho: 8149bf8b84987aeb72794d873bd531d6c5eef333; Gerador documental 5.6.0, 9553cca49a09e5777e18cf09861cc63b59f3e1f2; método V7.2 adotado. Ordem: [PROMPT-PES-II-G](../../../../governanca/direcao/PROMPT-PES-II-G.md).
+
+Escopo: Regras 3.5, conversão e solo
+
+Produto: Matriz de autoridade mecânica, compatibilidade 3.0/AD&D/5E→3.5, critérios de conversão e viabilidade solo, riscos e recursos segundo regras; sem conversões finais.
+
+Prefixo exclusivo: `preparacao/producao/unidades/PES-II-G/`.
+
+Estado: reservado pela central de direção, sem execução, leitura ou entrega iniciada. Fonte autorizada e condições: PDFs anexados ao Projeto: D&D 3E — Livro do Jogador 3.5; Livro do Mestre 3.5; Livro dos Monstros 3.5; O Livro Completo do Arcano. Suplementos de Faerûn pertinentes e fontes das edições originais no acervo autorizado, quando necessárias e acessíveis.
+
+Critério de entrega: Indicar regra, página, edição, limites e conflitos; não criar regras da casa, níveis, fichas, estatísticas convertidas ou garantir êxito.
+
+Próximo passo: produtor recuperar ponta, confirmar esta reserva e executar seu comando; atualizar somente este registro e arquivos dentro do prefixo. Nenhum ID canônico, ação mecânica ou estado de jogo emitido.

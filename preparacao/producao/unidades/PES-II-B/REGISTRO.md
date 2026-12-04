@@ -1,0 +1,17 @@
+# Registro individual — PES-II-B
+
+Campanha O Trono das Cinco Chamas, UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163.
+
+Reserva exclusiva real: **PES-II-B-R01**; responsável designado: Produtor PES-II-B — rodada 01; data 04/12/2026; base de trabalho: 8149bf8b84987aeb72794d873bd531d6c5eef333; Gerador documental 5.6.0, 9553cca49a09e5777e18cf09861cc63b59f3e1f2; método V7.2 adotado. Ordem: [PROMPT-PES-II-B](../../../../governanca/direcao/PROMPT-PES-II-B.md).
+
+Escopo: Tirania II — leitura integral do volume II
+
+Produto: Inventário de blocos, causalidade, agentes, conselhos, condições da culminação, requisitos, lugares, encontros, mapas e divergências de edição/época.
+
+Prefixo exclusivo: `preparacao/producao/unidades/PES-II-B/`.
+
+Estado: reservado pela central de direção, sem execução, leitura ou entrega iniciada. Fonte autorizada e condições: A Ascensão de Tiamat (D&D 5E), arquivo Drive 10RN4Y5tVdFzbbRMKyRl7KXX2Pkou3Ydr, 68.976.587 bytes, SHA-256 informado pelo Drive 1481e53d621f7672ac42016fe39dfcd1431fdb3981d3b6d113006e4b3e3276e7, pasta de mapas 1nVyLCA1HoQJ7B6APu-tb_SsHd_RlnCsY. Metadados reconsultados; conteúdo ainda não lido.
+
+Critério de entrega: Cobrir todos os capítulos e apêndices pertinentes; distinguir condições possíveis de resultado obrigatório; referências e lacunas explícitas.
+
+Próximo passo: produtor recuperar ponta, confirmar esta reserva e executar seu comando; atualizar somente este registro e arquivos dentro do prefixo. Nenhum ID canônico, ação mecânica ou estado de jogo emitido.
