@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: Etapa 01A parcialmente executada. Lote 01 (32 modelos documentais estáticos) publicado e conferido. Constituição formal e preparação narrativa ainda não concluídas/iniciadas, respectivamente. Nenhuma sessão jogada.
+Estado: **Etapa 01A estruturalmente concluída**: lote 01 (32 modelos documentais estáticos) e lote 02 (inicialização do Controle V2 e entrada operacional) publicados e conferidos. Constituição formal ainda pendente; preparação narrativa não iniciada. Nenhuma sessão jogada.
 
 ## Ler primeiro
 
@@ -13,19 +13,19 @@ Estado: Etapa 01A parcialmente executada. Lote 01 (32 modelos documentais estát
 
 ## Último lote efetivamente publicado
 
-- [Registro 01A, lote 01](LOTE-01A-01.md): 32 modelos estáticos dos seis componentes e auxiliares, incorporados byte a byte conforme identificadores Git e relidos.
-- Commit de entrega: [60cbfd9b807acf1eca6599e1534ca1811d39f265](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/60cbfd9b807acf1eca6599e1534ca1811d39f265). Fonte: Gerador 5.6.0, [9553cca49a09e5777e18cf09861cc63b59f3e1f2](https://github.com/renatoemydio/Gerador-de-Campanha/commit/9553cca49a09e5777e18cf09861cc63b59f3e1f2).
-- Documentos originais de direção preservados; somente a retomada foi atualizada e o registro de lote foi acrescentado.
+- [Registro 01A, lote 02](LOTE-01A-02.md): execução do inicializador oficial em Python, com 45 produtos do inicializador e dois ajustes do criador; 44 arquivos novos e três modificados, sem exclusões. Commit de entrega estrutural: [9178a78ccd0bbc05ef224e0a27abbec2f794d882](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/9178a78ccd0bbc05ef224e0a27abbec2f794d882). Todos os 47 blobs conferidos; validação oficial aprovada; cinco bancos, 13 filas livres sem emissão, zero identidades e efeitos, onze índices vazios e catálogos. UUID provisório: `1f5b0631-cee3-42a1-aa4a-b7fb67453163`. Entrada operacional e perfil coerentes; método pendente de ato competente.
+- [Registro 01A, lote 01](LOTE-01A-01.md): 32 modelos estáticos dos seis componentes e auxiliares, incorporados byte a byte conforme identificadores Git e relidos; [commit 60cbfd9b807acf1eca6599e1534ca1811d39f265](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/60cbfd9b807acf1eca6599e1534ca1811d39f265).
+- Fonte fixada: Gerador 5.6.0, [9553cca49a09e5777e18cf09861cc63b59f3e1f2](https://github.com/renatoemydio/Gerador-de-Campanha/commit/9553cca49a09e5777e18cf09861cc63b59f3e1f2). Documentos originais da direção e histórico preservados. A limitação DNS foi contornada com recuperação dos programas pelo conector, execução local em Chat e publicação verificada; temporários descartáveis removidos.
 
 ## Próxima ação
 
-- Ciclo I, Etapa 01A, **lote 02 — inicialização estrutural do Controle V2**. Ler [PROMPT-01A.md](PROMPT-01A.md) e [LOTE-01A-01.md](LOTE-01A-01.md); recuperar a ponta e a fonte fixada. Produzir entrada operacional, UUID provisório, cinco cadastros e derivados, filas sem emissão e manifesto de método pendente conforme inicializador oficial; ajustar nome e perfil estritamente conforme o criador. Não antecipar adoção, vínculos ou preparação.
-- A central de direção conferiu o lote 01 e liberou o lote 02 em 04/12/2026. Execute o [PROMPT-01A-02.md](PROMPT-01A-02.md) em nova conversa Chat. Não emitir prompt 01B até conferir a conclusão de 01A. Nenhuma frente paralela liberada.
-- Limitação real: DNS impediu clone local; conector GitHub funcionou. Priorizar Chat para a próxima operação e delimitar eventual exceção apenas à inicialização.
+- Retornar à central de direção para conferir o [registro 01A-02](LOTE-01A-02.md) e o commit estrutural. **01A concluída; 01B ainda não iniciada nem liberada por este lote.**
+- Próximo ponto do plano, sujeito à ordem própria da direção: Ciclo I, Etapa 01B — incorporação dos utilitários aplicáveis, instrumentos normativos e fontes, fotografia e manifesto de procedência, adoção formal conforme contrato e ato competente. Dividir em lotes Chat se necessário. Não presumir adoção, vínculos ou prontidão; nenhuma frente paralela liberada.
+- Não executar 01B nesta conversa. Não iniciar narração.
 
 ## Pendências conhecidas
 
-- Modelos documentais estáticos incorporados; inicialização de Controle e entrada operacional pendentes (01A lote 02). Utilitários, instrumentos e manifesto de procedência, ato de adoção, vínculos e demais configurações ainda pendentes conforme as etapas próprias.
+- Modelos documentais estáticos e Controle V2 inicializados, com entrada operacional, UUID provisório e registro vazio. Os dez utilitários/teste, fotografia dos instrumentos, manifesto de procedência e ato de adoção permanecem pendentes para 01B. Vínculos e demais configurações pertencem às etapas próprias; não há homologação da constituição.
 - Projeto já existe segundo o jogador, mas URL/ID e vínculo técnico ainda não verificados.
 - Coleção Ficha 2.0 identificada; presença de Aelar confirmada pelo jogador, leitura e vínculo técnico ainda pendentes.
 - Fontes principais e mapas localizados por metadados; leitura e compatibilidade ainda pendentes.
