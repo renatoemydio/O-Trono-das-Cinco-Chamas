@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01, 01B.02 e 01B.03 concluídas e conferidas pela direção; 01B.04 concluída quanto à fotografia, aguardando conferência da direção.** Os dez utilitários operacionais, os 14 instrumentos dramáticos V7.2, os 17 instrumentos visuais SV-2.0 e os 12 instrumentos de arquitetura e operação estão incorporados integralmente (43/66 fontes da fotografia). Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
+Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01, 01B.02 e 01B.03 concluídas e conferidas pela direção; 01B.04 concluída e conferida pela direção; 01B.05 liberada.** Os dez utilitários operacionais, os 14 instrumentos dramáticos V7.2, os 17 instrumentos visuais SV-2.0 e os 12 instrumentos de arquitetura e operação estão incorporados integralmente (43/66 fontes da fotografia). Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
 
 ## Ler primeiro
 
@@ -27,8 +27,9 @@ Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.0
 - A direção conferiu a entrega 01B.01 na revisão 1e64fad37693c9769d393c9153c46109dcfd5416: os dez blobs dos utilitários correspondem à fonte oficial. 01B.01 fechada.
 - A direção conferiu a entrega 01B.02 na revisão 5137db129ead079b3b3d5de90bafdea6417f16fc: 14/14 blobs e tamanhos idênticos aos da fonte oficial e correspondentes ao manifesto parcial. 01B.02 fechada.
 - A direção conferiu a entrega 01B.03 na revisão 4b8c2482c76638abca4730be4dc5210e5522271a: 17/17 instrumentos correspondem aos blobs de origem e destino e tamanhos registrados, com as 22 reescritas de links conferidas nos três textos modificados. 01B.03 fechada.
-- O lote 01B.04 foi entregue conforme [PROMPT-01B-04.md](PROMPT-01B-04.md) e [registro de execução](LOTE-01B-04.md). **Próxima ação: conferência pela central de direção e emissão de nova ordem. Nenhum lote subsequente autorizado.**
-- Fotografia oficial: 43/66 fontes incorporadas. Restam as 23 constitutivas históricas do Gerador; primeiro caminho pendente na ordem oficial: `historico/fontes-gerador/paginas/3fbc6b4691e2810b901cd3db99f4fc61.md` (44/66). Fechamento da fotografia, README e manifesto definitivo, ato competente e adoção formal dependerão de comandos posteriores. Nenhuma frente paralela liberada. Não iniciar configuração estética particular (01C), pesquisa ou narração.
+- A direção conferiu a entrega 01B.04 na revisão 4c2a87938aacefc8dd78aec506e4e78ed8f5a42f: 12/12 instrumentos correspondem aos blobs de origem e destino e tamanhos registrados, com as duas reescritas de links conferidas. 01B.04 fechada.
+- **Próximo trabalho autorizado: 01B.05 — fotografia das 23 fontes constitutivas históricas do Gerador.** Execute [PROMPT-01B-05.md](PROMPT-01B-05.md) em nova conversa Chat. Dividir em sublotes se necessário.
+- Fotografia oficial: 43/66 fontes incorporadas. O lote autorizado abrange somente as 23 fontes históricas selecionadas pelo criador oficial. Fechamento da fotografia, README e manifesto definitivo, ato competente e adoção formal dependerão de comandos posteriores. Nenhuma frente paralela liberada. Não iniciar configuração estética particular (01C), pesquisa ou narração.
 
 ## Pendências conhecidas
 
