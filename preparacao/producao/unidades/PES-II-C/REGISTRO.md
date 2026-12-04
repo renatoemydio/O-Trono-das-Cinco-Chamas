@@ -10,7 +10,7 @@ Produto: Inventário de candidatas com título, edição, fonte, recorte regiona
 
 Prefixo exclusivo: `preparacao/producao/unidades/PES-II-C/`.
 
-Estado: reservado pela central de direção, sem execução, leitura ou entrega iniciada. Fonte autorizada e condições: Acervo RPG/Livros: https://drive.google.com/drive/folders/1Nt49hJgkLbmiM78JQD9ejkddeVK8z47q. Subpastas autorizadas: D&D 3E 1F33CsFKzjbu35l8CySknVFtqLMKqpxN1, D&D 5E 1lrUXKXoo9aqmtHkT8nd9r89txvDMud8d, Forgotten Realms 1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp, Dungeons & Dragons 1lblr89uMllueh-5oxqdJLFhdRx8ptfRj; outras subpastas pertinentes do mesmo acervo conforme descoberta autorizada. Não pesquisar pastas de outras campanhas. Recuperar as fontes e metadados reais, sem presumir leitura.
+Estado: em produção — início real em 04/12/2026. Ordem, reserva, proprietário, base e prefixo recuperados da fila; RETOMADA confirma liberação parcial do Ciclo II. Ponta inicial conferida: 137a59b1a2e2ed04730c725de25419f6deec5334. Inventário e leitura ainda por executar. Fonte autorizada e condições: Acervo RPG/Livros: https://drive.google.com/drive/folders/1Nt49hJgkLbmiM78JQD9ejkddeVK8z47q. Subpastas autorizadas: D&D 3E 1F33CsFKzjbu35l8CySknVFtqLMKqpxN1, D&D 5E 1lrUXKXoo9aqmtHkT8nd9r89txvDMud8d, Forgotten Realms 1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp, Dungeons & Dragons 1lblr89uMllueh-5oxqdJLFhdRx8ptfRj; outras subpastas pertinentes do mesmo acervo conforme descoberta autorizada. Não pesquisar pastas de outras campanhas. Recuperar as fontes e metadados reais, sem presumir leitura.
 
 Critério de entrega: Rastrear cobertura do acervo e distinguir lidas de apenas localizadas; não confundir aventura substancial com episódio trivial nem selecionar ou divulgar cinco escolhidas.
 
