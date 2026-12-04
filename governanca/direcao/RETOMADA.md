@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01 concluída e conferida pela direção; 01B.02 concluída, aguardando conferência e nova determinação da direção.** Os dez utilitários operacionais e os 14 instrumentos dramáticos V7.2 estão incorporados integralmente. Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
+Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01 concluída e conferida pela direção; 01B.02 concluída e conferida pela direção; 01B.03 liberada.** Os dez utilitários operacionais e os 14 instrumentos dramáticos V7.2 estão incorporados integralmente. Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
 
 ## Ler primeiro
 
@@ -23,8 +23,9 @@ Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.0
 
 - A direção conferiu o registro 01A-02 e os 47 blobs dos produtos na árvore de main, na revisão 6dfe2fd49b7a44c8b45d6f7efc3f452c7e09ac50. 01A fechada.
 - A direção conferiu a entrega 01B.01 na revisão 1e64fad37693c9769d393c9153c46109dcfd5416: os dez blobs dos utilitários correspondem à fonte oficial. 01B.01 fechada.
-- O [PROMPT-01B-02.md](PROMPT-01B-02.md) foi executado integralmente. **Próxima ação: retornar à central de direção para conferência da entrega 01B.02 e determinação expressa do próximo lote.** Não há item restante em 01B.02 e não há novo grupo autorizado.
-- A fotografia oficial contém 66 fontes: 14 dramáticas (incorporadas), 17 visuais, 12 operacionais e 23 constitutivas históricas do Gerador (52 pendentes). Os três grupos restantes, o fechamento da fotografia e do manifesto, o ato competente e a adoção formal dependem de comandos separados. Nenhuma frente paralela liberada. Não iniciar narração.
+- A direção conferiu a entrega 01B.02 na revisão 5137db129ead079b3b3d5de90bafdea6417f16fc: 14/14 blobs e tamanhos idênticos aos da fonte oficial e correspondentes ao manifesto parcial. 01B.02 fechada.
+- **Próximo trabalho autorizado: 01B.03 — fotografia dos 17 instrumentos do Sistema Visual SV-2.0.** Execute [PROMPT-01B-03.md](PROMPT-01B-03.md) em nova conversa Chat. Dividir em sublotes se necessário.
+- Fotografia oficial: 14/66 fontes incorporadas. O próximo lote abrange as 17 visuais; os 12 instrumentos operacionais, 23 constitutivos históricos, fechamento da fotografia e manifesto, ato competente e adoção formal dependerão de comandos posteriores. Nenhuma frente paralela liberada. Não iniciar narração.
 
 ## Pendências conhecidas
 
