@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **01A e 01B concluídas e conferidas; 01C concluída no recorte necessário à pesquisa independente (documentação, estética e configuração protegida de repositório/mídia concluídas; Projeto e App identificados, cadastro/vínculo geral da coleção depende de acesso de Gerador); 01D constituída e conferida (fila e protocolo disponíveis, nenhuma unidade liberada). Inteligência Dramática V7.2 permanece adotada.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
+Estado: **Ciclo I (01A–01E) fechado no recorte de infraestrutura necessário à pesquisa independente; 01E concluída nesse recorte e entregue à central de direção.** Inteligência Dramática V7.2 adotada, 66 fontes fotografadas, seis componentes e cinco bancos preservados. Configuração protegida de repositório/mídia concluída; vínculos gerais/específicos da ficha e Projeto permanecem para etapa 04/PES-II-F. Constituição/homologação geral, P1–P5, preparação narrativa e jogo não iniciados ou não concluídos conforme o recorte. Nenhuma unidade de pesquisa liberada ou reservada.
 
 ## Ler primeiro
 
@@ -12,6 +12,8 @@ Estado: **01A e 01B concluídas e conferidas; 01C concluída no recorte necessá
 4. Este registro e os registros de lote mais recentes no repositório. Quando existir o registro canônico de preparação do Gerador, consultá-lo também.
 
 ## Último lote efetivamente publicado
+
+- [LOTE-01E — consolidação constitutiva e prontidão para liberação de pesquisa](LOTE-01E.md): corte-base `6e137d7b8e30db27f4eadddcb145bc18464245fc`; 01A–01D consolidadas sem repetição, condições de passagem, proprietários, dependências e grupos de pesquisa documentados. O registro e esta atualização integram a mesma publicação. Dez unidades intactas, nenhuma liberada. A central de direção deverá conferir a entrega antes de emitir os primeiros prompts e reservar unidades específicas.
 
 - [LOTE-01C — retomada operacional](LOTE-01C.md): `config-update` de repositório e mídia publicado em [2a5cbb3](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/2a5cbb36b7b300129589517282269599489a36e5). [Entrada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/2a5cbb36b7b300129589517282269599489a36e5/configuracao/entrada-operacional.json) e [recibo](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/2a5cbb36b7b300129589517282269599489a36e5/controle/operacoes/recibos/f665bca2b705a688b21ff126aa639c3148792d53b92875b05656e4fd327a8356.json) conferidos. O destino está registrado com `verified: false`, pois a prova disponível confirma a localização e a leitura. Cadastro e vínculo geral da coleção continuam pendentes.
 
@@ -44,8 +46,8 @@ Estado: **01A e 01B concluídas e conferidas; 01C concluída no recorte necessá
 - A direção conferiu a conclusão de 01B.07 na revisão c07c6ad929bee5a73d69a782f2c4aa9054a15e0a: entrada operacional e manifesto de adoção coerentes, método V7.2 adotado, recibo publicado e resultado do leitor oficial documentado. 01B integralmente fechada.
 - A direção conferiu a entrega documental de 01C e a infraestrutura de 01D na revisão `132925d30aa6511a6ab3e75e65f29e134e9d63dd`. 01D constituída, sem liberação de unidades. 01C parcial por operação protegida e confirmação/cadastro da coleção; não repetir os produtos concluídos.
 - A direção conferiu a retomada de 01C na revisão `c70beb89e79d432bbbeb03b6966ac7d0bd343984`: entrada atualizada, recibo oficial publicado e método preservado. Não repetir a operação. Cadastro/vínculo geral da coleção e Projeto, assim como o vínculo específico de Aelar, seguem pendentes para etapa 04/PES-II-F antes de trabalho mecânico dependente; comprovação de escrita/recuperação de mídia antes da produção que a exigir. A postergação não equivale à conclusão integral desses vínculos. Art. 6.4 do Título II constitucional e seção 1 do fluxo V7.2 permitem construir com lacunas identificadas e conter só o trabalho dependente.
-- **Próximo trabalho autorizado: 01E — consolidação constitutiva e preparação da liberação de pesquisa.** Execute [PROMPT-01E.md](PROMPT-01E.md) em nova conversa Chat. Fechar infraestrutura para frentes independentes sem declarar homologação geral ou prontidão para jogo. Nenhuma pesquisa ou reserva autorizada ainda; a direção emitirá os comandos após conferir 01E.
-- Mantém-se a orientação de lotes abrangentes e Chat como padrão. Encerrada a exceção Work de 01C no recorte efetivamente executado. Não iniciar pesquisa ou narração até comando específico.
+- 01E concluída no recorte de infraestrutura para pesquisa, conforme [registro do lote](LOTE-01E.md). **Próximo trabalho: retornar à central de direção para conferência, distribuição dos primeiros lotes independentes do Ciclo II e reservas exclusivas.** Não executar pesquisas a partir deste registro. A/B, C, D, E, G, H, I, J e F biográfica podem ser distribuídas em paralelo quando houver acesso e autorização; parte mecânica de F fica condicionada à etapa 04.
+- Mantém-se Chat como padrão e lotes abrangentes. Work só para bloqueio concreto delimitado. A central emite prompts específicos e integra sequencialmente; não iniciar preparação narrativa, P2, seleção ou jogo.
 
 ## Pendências conhecidas
 
@@ -55,7 +57,7 @@ Estado: **01A e 01B concluídas e conferidas; 01C concluída no recorte necessá
 - Coleção Ficha 2.0: modo conta, contrato 1, instalação `appgprj_6b12f3b1c5b081919b2becf8804d763f`. O manifesto do [plugin conectado](https://chatgpt.com/plugins/plugin_asdk_app_sites_74935e4ae4dc8191859346a784471162) confirma o App `asdk_app_sites_74935e4ae4dc8191859346a784471162`. Revisão 58 observada em 04/12/2026 no serviço e no manifesto atual da main do Gerador. Atualizações ordinárias são aceitas e conciliadas conforme o [mandato](MANDATO-E-DELIBERACOES.md). O acesso de Gerador da conta é a dependência para consultar o cadastro por UUID e publicar o vínculo geral com recibo. A operação sobre a ficha de Aelar pertence à etapa 04.
 - Destinos do Drive e estrutura confirmados por leitura de metadados e listagem. O destino de mídia está na entrada operacional, com verificação de escrita/recuperação pendente. Fontes principais e mapas localizados no mandato; leitura e compatibilidade ainda pendentes.
 - Repositório público; não conceder escrita a terceiros. Verificação integral de colaboradores não disponível pelo conector examinado; não houve alterações administrativas.
-- Mecanismo documental de produção paralela instituído; fila II não liberada, reserva real somente após 01E. Sem execução automática ou ACL por caminho.
+- Mecanismo documental de produção paralela instituído; fila II não liberada. Reserva real somente pela central após conferir a entrega de 01E e publicar a liberação específica; sem execução automática ou ACL por caminho.
 - Documentos do Projeto e plugins ainda não produzidos.
 
 ## Como atualizar
