@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01 concluída e publicada, aguardando conferência e novo comando da central de direção.** Os dez utilitários operacionais estão incorporados integralmente. Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
+Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01 concluída e conferida pela direção; 01B.02 liberada.** Os dez utilitários operacionais estão incorporados integralmente. Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
 
 ## Ler primeiro
 
@@ -21,8 +21,9 @@ Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.0
 ## Próxima ação
 
 - A direção conferiu o registro 01A-02 e os 47 blobs dos produtos na árvore de main, na revisão 6dfe2fd49b7a44c8b45d6f7efc3f452c7e09ac50. 01A fechada.
-- **01B.01 executada e publicada.** A central de direção deve conferir [LOTE-01B-01.md](LOTE-01B-01.md) e a entrega, então emitir o próximo comando. Nenhum lote adicional está autorizado nesta conversa.
-- A fotografia dos instrumentos e a adoção formal serão tratadas nos lotes posteriores de 01B, a liberar pela direção. Não presumir adoção, vínculos ou prontidão; nenhuma frente paralela liberada. Não iniciar narração.
+- A direção conferiu a entrega 01B.01 na revisão 1e64fad37693c9769d393c9153c46109dcfd5416: os dez blobs dos utilitários correspondem à fonte oficial. 01B.01 fechada.
+- **Próximo trabalho autorizado: 01B.02 — fotografia dos 14 instrumentos da Inteligência Dramática V7.2.** Execute [PROMPT-01B-02.md](PROMPT-01B-02.md) em nova conversa Chat. Dividir em sublotes se necessário.
+- A fotografia oficial contém 66 fontes: 14 dramáticas, 17 visuais, 12 operacionais e 23 constitutivas históricas do Gerador. O próximo lote abrange somente o primeiro grupo; os demais grupos, o fechamento do manifesto e a adoção formal serão liberados separadamente. Nenhuma frente paralela liberada. Não iniciar narração.
 
 ## Pendências conhecidas
 
