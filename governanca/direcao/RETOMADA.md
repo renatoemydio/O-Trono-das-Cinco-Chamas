@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Etapa 01A estruturalmente concluída**: lote 01 (32 modelos documentais estáticos) e lote 02 (inicialização do Controle V2 e entrada operacional) publicados e conferidos. Constituição formal ainda pendente; preparação narrativa não iniciada. Nenhuma sessão jogada.
+Estado: **Etapa 01A estruturalmente concluída e conferida pela direção**; 01B.01 liberada: lote 01 (32 modelos documentais estáticos) e lote 02 (inicialização do Controle V2 e entrada operacional) publicados e conferidos. Constituição formal ainda pendente; preparação narrativa não iniciada. Nenhuma sessão jogada.
 
 ## Ler primeiro
 
@@ -19,9 +19,9 @@ Estado: **Etapa 01A estruturalmente concluída**: lote 01 (32 modelos documentai
 
 ## Próxima ação
 
-- Retornar à central de direção para conferir o [registro 01A-02](LOTE-01A-02.md) e o commit estrutural. **01A concluída; 01B ainda não iniciada nem liberada por este lote.**
-- Próximo ponto do plano, sujeito à ordem própria da direção: Ciclo I, Etapa 01B — incorporação dos utilitários aplicáveis, instrumentos normativos e fontes, fotografia e manifesto de procedência, adoção formal conforme contrato e ato competente. Dividir em lotes Chat se necessário. Não presumir adoção, vínculos ou prontidão; nenhuma frente paralela liberada.
-- Não executar 01B nesta conversa. Não iniciar narração.
+- A direção conferiu o registro 01A-02 e os 47 blobs dos produtos na árvore de main, na revisão 6dfe2fd49b7a44c8b45d6f7efc3f452c7e09ac50. 01A fechada.
+- **Próximo trabalho autorizado: 01B.01 — incorporação dos dez utilitários operacionais.** Execute [PROMPT-01B-01.md](PROMPT-01B-01.md) em nova conversa Chat.
+- A fotografia dos instrumentos e a adoção formal serão tratadas nos lotes posteriores de 01B, a liberar pela direção. Não presumir adoção, vínculos ou prontidão; nenhuma frente paralela liberada. Não iniciar narração.
 
 ## Pendências conhecidas
 
