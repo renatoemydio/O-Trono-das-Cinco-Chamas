@@ -60,3 +60,7 @@ As subdivisões podem exigir múltiplos chats. A direção decide o próximo lot
 - Novas deliberações materiais do jogador: registrar imediatamente em documento datado ou atualização versionada do memorial, distinguir decisão humana de proposta técnica; manter texto anterior recuperável. Não inventar transcrição de mensagens que não estejam acessíveis.
 - Toda conversa reporta resultado, pendências/bloqueios e links/caminhos dos produtos. A direção recupera do GitHub antes de emitir novos comandos. Não depender de cópia manual de resultados extensos; o jogador só precisa informar conclusão ou bloqueio.
 - Segredos narrativos não exigem criptografia ou acesso privado; não antecipá-los durante a narração. Não publicar credenciais nem material cuja redistribuição não seja autorizada.
+
+## Atualização da granularidade dos prompts — 04/12/2026
+
+O jogador solicitou reunir duas etapas no próximo prompt por considerar os recortes anteriores muito curtos. A direção adotará lotes mais abrangentes quando houver dependências compatíveis e capacidade suficiente em Chat. Agrupar operações sequenciais no mesmo comando, com persistência de checkpoints e passagem condicionada aos resultados reais; continuar a dividir quando a complexidade, o volume, uma decisão humana ou um impedimento técnico assim exigir. Não aumentar burocracia nem exigir retorno à direção entre operações já autorizadas conjuntamente. Mantêm-se Chat como padrão, Work como último recurso, integração coordenada e profundidade acima da quantidade de conversas. Primeira aplicação: 01B.06 + 01B.07.

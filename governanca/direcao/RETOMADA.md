@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01 a 01B.04 concluídas e conferidas pela direção; 01B.05 concluída quanto à incorporação, aguarda conferência da central de direção.** Os dez utilitários operacionais, os 14 instrumentos dramáticos V7.2, os 17 instrumentos visuais SV-2.0, os 12 instrumentos de arquitetura e operação e as 23 fontes constitutivas históricas estão incorporados integralmente (66/66 fontes da fotografia). Fechamento documental global ainda pendente. Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
+Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01 a 01B.04 concluídas e conferidas pela direção; 01B.05 concluída e conferida pela direção; 01B.06 e 01B.07 liberadas conjuntamente.** Os dez utilitários operacionais, os 14 instrumentos dramáticos V7.2, os 17 instrumentos visuais SV-2.0, os 12 instrumentos de arquitetura e operação e as 23 fontes constitutivas históricas estão incorporados integralmente (66/66 fontes da fotografia). Fechamento documental global ainda pendente. Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
 
 ## Ler primeiro
 
@@ -29,8 +29,9 @@ Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.0
 - A direção conferiu a entrega 01B.02 na revisão 5137db129ead079b3b3d5de90bafdea6417f16fc: 14/14 blobs e tamanhos idênticos aos da fonte oficial e correspondentes ao manifesto parcial. 01B.02 fechada.
 - A direção conferiu a entrega 01B.03 na revisão 4b8c2482c76638abca4730be4dc5210e5522271a: 17/17 instrumentos correspondem aos blobs de origem e destino e tamanhos registrados, com as 22 reescritas de links conferidas nos três textos modificados. 01B.03 fechada.
 - A direção conferiu a entrega 01B.04 na revisão 4c2a87938aacefc8dd78aec506e4e78ed8f5a42f: 12/12 instrumentos correspondem aos blobs de origem e destino e tamanhos registrados, com as duas reescritas de links conferidas. 01B.04 fechada.
-- 01B.05 executada e entregue na revisão [2ac1fabbde4ff34b62810f5ee61f3ccc4b39bbc6](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/2ac1fabbde4ff34b62810f5ee61f3ccc4b39bbc6); aguarda conferência da direção. Consultar [LOTE-01B-05.md](LOTE-01B-05.md) e o manifesto parcial correspondente.
-- **Próximo ponto a deliberar, não autorizado: fechamento da fotografia oficial (README oficial e manifesto definitivo de procedência).** A direção deverá conferir os resultados de 01B.05 e emitir o comando próprio. Fotografia física: 66/66 fontes incorporadas, sem faltas. O ato competente e a adoção formal dependem de comandos posteriores. Nenhuma frente paralela liberada. Não iniciar configuração estética particular (01C), pesquisa ou narração.
+- A direção conferiu os 66 instrumentos e quatro manifestos parciais contra as árvores de origem e destino na revisão 1485a01bf638e2f3e202b210ef687dae51b64bc4: 66/66 caminhos e blobs correspondentes, 1.062.967 bytes de origem e 1.083.951 de destino, 173 reescritas registradas. 01B.05 fechada.
+- **Próximo trabalho autorizado: 01B.06 (consolidação documental) + 01B.07 (adoção formal da Inteligência Dramática V7.2), na mesma conversa Chat, sequencialmente.** Execute [PROMPT-01B-06-07.md](PROMPT-01B-06-07.md). A adoção depende de ato humano expresso efetivamente recebido e da operação oficial; não presumir aceitação ou simular execução.
+- Em 04/12/2026 o jogador solicitou: “Tente colocar no próximo prompt duas etapas . Acho que as etapas estão muito 'curtas'.” A direção agrupou os lotes compatíveis e manterá checkpoints intermediários, evitando fragmentação excessiva. Nenhuma frente paralela liberada. Não iniciar 01C, pesquisa ou narração.
 
 ## Pendências conhecidas
 
