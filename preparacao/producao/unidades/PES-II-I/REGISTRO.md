@@ -10,7 +10,7 @@ Produto: Dossiê de autoridades, distritos, ruas, instituições, economia, esta
 
 Prefixo exclusivo: `preparacao/producao/unidades/PES-II-I/`.
 
-Estado: reservado pela central de direção, sem execução, leitura ou entrega iniciada. Fonte autorizada e condições: Acervo RPG/Livros/Forgotten Realms 1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp e Dungeons & Dragons 1lblr89uMllueh-5oxqdJLFhdRx8ptfRj; PDF Cenário de Campanha anexado ao Projeto, mapa Waterdeep 1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA, outros suplementos urbanos publicados localizados no acervo autorizado. Dossiês E já entregues. Verificar edição, acesso e páginas antes de afirmar.
+Estado: **em-producao**. Início efetivo em 04/12/2026, após recuperação do comando, mandato, retomada, 01E, protocolo, modelo, fila, registro e confirmação da reserva e UUID. Ponta de início: `3aafd3e9eacc8d9d96f8639e82774d054172a3b6`; base de trabalho preservada. Leitura de fontes e produtos ainda em curso; não integrado. Fonte autorizada e condições: Acervo RPG/Livros/Forgotten Realms 1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp e Dungeons & Dragons 1lblr89uMllueh-5oxqdJLFhdRx8ptfRj; PDF Cenário de Campanha anexado ao Projeto, mapa Waterdeep 1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA, outros suplementos urbanos publicados localizados no acervo autorizado. Dossiês E já entregues. Verificar edição, acesso e páginas antes de afirmar.
 
 Critério de entrega: Distinguir fonte/edição/época e confirmar identidade/presença do dragão sem pressupor; sem criar ruas, personagens ou tramas.
 
