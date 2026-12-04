@@ -10,11 +10,11 @@ Produto: Inventário de blocos, causalidade, agentes, conselhos, condições da 
 
 Prefixo exclusivo: `preparacao/producao/unidades/PES-II-B/`.
 
-Estado: **em-producao** — 04/12/2026. Reserva e identidade conferidas na fila; início efetivo da recuperação documental. Ponta de início: `3b5a858b3a6233edaedbdd5738f2db00ec66b239`. Nenhuma página da obra ainda lida. Fonte autorizada e condições: A Ascensão de Tiamat (D&D 5E), arquivo Drive 10RN4Y5tVdFzbbRMKyRl7KXX2Pkou3Ydr, 68.976.587 bytes, SHA-256 informado pelo Drive 1481e53d621f7672ac42016fe39dfcd1431fdb3981d3b6d113006e4b3e3276e7, pasta de mapas 1nVyLCA1HoQJ7B6APu-tb_SsHd_RlnCsY. Metadados reconsultados; conteúdo ainda não lido.
+Estado: **entregue** — pesquisa P1 integral no escopo autorizado, publicada e submetida à revisão da central (não homologação). Fonte autenticada, conferida e integralmente lida; 98 folhas PDF, sete imagens cartográficas únicas examinadas, 14 metadados confrontados. Último checkpoint anterior: ea1a00101fc5e57556e3a83146218ba331be5f60.
 
 Critério de entrega: Cobrir todos os capítulos e apêndices pertinentes; distinguir condições possíveis de resultado obrigatório; referências e lacunas explícitas.
 
-Próximo passo: produtor recuperar ponta, confirmar esta reserva e executar seu comando; atualizar somente este registro e arquivos dentro do prefixo. Nenhum ID canônico, ação mecânica ou estado de jogo emitido.
+Próximo passo: central de direção recuperar esta entrega, rever os conflitos e conciliar as unidades A, B, E e G conforme mandato. Nenhuma decisão de integração tomada pelo produtor; fila e direção preservadas.
 
 ## Checkpoint de início
 
@@ -41,3 +41,10 @@ Início publicado: c84e82343de577de27305400e91e84657018c2a9. Fonte original obti
 ### Checkpoint 05 — episódios 8–9 e apêndices
 - [08-EPISODIO-8.md](08-EPISODIO-8.md) pp.75–77, [09-EPISODIO-9.md](09-EPISODIO-9.md) pp.78–88 (mapas pp.80,84), [10-APENDICES.md](10-APENDICES.md) pp.89–95 e folhas 97–98. Matriz C examinada visualmente. Volume integral lido, incluindo preliminares e pós-texto; cobertura contínua p.4–95 e 98 folhas verificadas. Recorte anterior 9b23de675d2974de8737cb84649f1e813f8abbb0.
 - Sete mapas externos obtidos e inspecionados; hashes reais dos sete originais conferem com metadados de ambas as pastas. Próximo e último recorte: inventário cartográfico e síntese transversal, registrar lacunas e verificar publicação integral. Nenhuma conversão ou escolha de desfecho.
+
+### Checkpoint 06 — entrega consolidada
+- Produtos finais: [11-INVENTARIO-CARTOGRAFICO.md](11-INVENTARIO-CARTOGRAFICO.md) e [12-SINTESE-E-MATRIZ-DE-INTEGRACAO.md](12-SINTESE-E-MATRIZ-DE-INTEGRACAO.md). Último corte anterior ea1a00101fc5e57556e3a83146218ba331be5f60. Doze produtos documentais (01–12) e REGISTRO.md, todos no prefixo exclusivo existente.
+- Fonte: volume integral confirmado por SHA-256; cobertura de 98 folhas e 9 episódios, 3 apêndices. Seis mapas internos, 7 arquivos únicos externos (14 metadados de pares, hash local dos 7 masters correspondente a ambos os lados). Mapas associados examinados; Overland sem associação textual segura, duplicidade Mestre/Jogador com informação reservada. Suplemento 5e on-line apenas referido pela obra; não consultado como fonte adicional. Divergências, dependências com A/E/G e caso solo elfo registrados. Critério mínimo satisfeito; nenhuma lacuna impeditiva da pesquisa do volume, nem homologação ou adaptação final.
+- Checkpoints publicados recuperáveis: início c84e82343de577de27305400e91e84657018c2a9; 01 2ae6a5f6156b831041c9a38d9c368dd3f286a5fa; 02 842a0c0bf4b3257fec7b7feaba8aec63840719bd; 03 6dae5e1bba32f563dbccc85801d95ed889620d18; 04 9b23de675d2974de8737cb84649f1e813f8abbb0; 05 ea1a00101fc5e57556e3a83146218ba331be5f60. O commit desta entrega é identificado pelo retorno da publicação, evitando autorreferência impossível. Recortes anteriores relidos e comparados com o conteúdo submetido; a última publicação segue o mesmo procedimento de leitura por commit e atualização não forçada de main.
+- Organização: nenhuma pasta nova no GitHub/Drive além do prefixo previamente reservado, nenhuma alteração de fontes ou gravação fora do caminho. Temporária local /mnt/data/O-Trono-das-Cinco-Chamas/PES-II-B/_Temporários criada durante o trabalho, 22 derivados eliminados; oito cópias de trabalho montadas pelo conector em /mnt/data removidas após conferência dos hashes, sem alteração dos originais Drive; históricos Git preservados. Nenhuma transcrição extensa, mapa ou livro publicado. Não se fez pesquisa de outra unidade, escolha de aventuras, conversão final ou narração; não se registrou fato mecânico.
+- Retorno à central para integração semântica, sem escrever fila, RETOMADA ou outros proprietários. Fim da execução PES-II-B-R01.
