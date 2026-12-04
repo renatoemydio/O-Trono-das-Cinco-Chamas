@@ -19,3 +19,7 @@ Próximo passo: produtor recuperar ponta, confirmar esta reserva e executar seu 
 ## Checkpoint de início
 
 Comando específico, fila, mandato, plano, retomada, protocolo e modelo individual recuperados; leitura dos instrumentos de fundamentação e acesso autenticado à fonte em curso. Nenhuma escrita fora do prefixo. P1 somente; não há adoção de fatos nem conversão final.
+
+## Checkpoint 1 — acesso e recorte introdutório
+
+Início publicado: c84e82343de577de27305400e91e84657018c2a9. Fonte original obtida por download autenticado, conferida por SHA-256 e tamanho em bytes reais: 98 folhas PDF, p. impressa = folha PDF menos um. Autores e crédito ©2014 verificados. Leitura efetiva de créditos/índice, introdução e episódio 1 (pp. 4–23 / PDF 5–24); análise original em [01-FUNDAMENTOS-E-CONSELHO.md](01-FUNDAMENTOS-E-CONSELHO.md). Instrumentos Fluxo e Fundamentação V7.2 lidos. Sete arquivos em cada pasta cartográfica localizados; ainda não examinados os bytes dos mapas externos, nem a matriz C. Pastas existentes preservadas; área local temporária criada em /mnt/data/O-Trono-das-Cinco-Chamas/PES-II-B/_Temporários para renderização. O PDF original foi disponibilizado pelo conector, não alterado. Próximo recorte: p.24 (PDF 25), episódio 2, até p.37. Nenhum fato ou mecânica da campanha emitido.
