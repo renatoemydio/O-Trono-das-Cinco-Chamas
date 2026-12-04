@@ -27,3 +27,8 @@ Próximo passo: concluir recuperação dos instrumentos e obter conteúdo autent
 ### Checkpoint 02 — episódios 3–4
 - Leitura integral do recorte p.20–38 (PDF 21–39), incluídos os 12 eventos opcionais, os eventos planejados, o elenco e divergências internas. Produto: [DOSSIER-02.md](DOSSIER-02.md).
 - Checkpoint anterior: `6e34e7e28b975c07c7d3b1d999d00123ce87f8b6`. Continuidade: p.39/PDF40, episódio 5. Estado em produção; nada convertido ou canonizado.
+
+
+### Checkpoint 03 — episódios 5–6
+- Leitura p.39–61 (PDF 40–62), todas as áreas e recortes, facções, rotas, eventos, tesouros, pistas e transição; [DOSSIER-03.md](DOSSIER-03.md). Corrige o limite de informação do episódio 4 quanto ao assassino: autoria explícita apenas p.42, reservada ao mestre.
+- Checkpoint anterior: `9898411a8256b1363a29a76f87515480f5463019`. Próxima página p.62/PDF63, episódio 7. Estado em produção.
