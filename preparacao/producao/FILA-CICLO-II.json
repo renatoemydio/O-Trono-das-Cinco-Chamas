@@ -12,7 +12,7 @@
   },
   "release": {
     "state": "liberacao-parcial",
-    "condition": "01E fechada para pesquisa independente; somente unidades com ordem e reserva ativa podem executar. Rodada 01: PES-II-A, PES-II-B, PES-II-E e PES-II-G. Acesso efetivo às fontes deve ser confirmado pelo produtor antes da leitura."
+    "condition": "01E fechada para pesquisa independente. Rodada 01 A/B/E/G entregue e aguarda integração. Rodada 02 C/D/F/H/I/J autorizada por reservas exclusivas R01; acesso efetivo deve ser confirmado. F biográfica independente e vínculo mecânico condicionado aos acessos/contratos. Não iniciar P2/P3."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
@@ -41,7 +41,7 @@
         "relations": "Levantamento independente de B–J; conciliação posterior com B, E, G, H, I, F."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-A/",
-      "state": "reservado",
+      "state": "entregue",
       "reservation": {
         "id": "PES-II-A-R01",
         "owner": "Produtor PES-II-A — rodada 01",
@@ -52,16 +52,25 @@
         "authorization": "governanca/direcao/PROMPT-PES-II-A.md"
       },
       "checkpoint": {
-        "state": "reservado",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/PES-II-A/REGISTRO.md",
-        "source_base": "8149bf8b84987aeb72794d873bd531d6c5eef333",
-        "publication": "Commit de liberação da rodada 01; recuperar pela fila e histórico Git.",
-        "note": "Reserva real pela direção; nenhuma leitura iniciada."
+        "review_cut": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "record_git_blob": "f7e533699967d365f8db10dc5efca43c7c6dfb62",
+        "note": "Entrega publicada e conferida pela central no corte indicado; revisão é corte de conferência, não necessariamente commit de introdução."
       },
       "delivery_criteria": "Cobrir todos os capítulos e apêndices pertinentes, indicar páginas/edição, lacunas de acesso, não decidir adaptações ou encaixes; interface com B.",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "record": "preparacao/producao/unidades/PES-II-A/REGISTRO.md",
+        "record_git_blob": "f7e533699967d365f8db10dc5efca43c7c6dfb62",
+        "products": 8,
+        "summary": "97 páginas físicas, 8 episódios, 3 apêndices e 26 arquivos cartográficos examinados; cobertura integral registrada.",
+        "source_coverage": "PDF SHA-256 57f0c48244b4e63824962a597531b9cfd46e18ead71c812eb04420ca52f19642; inventário de mapas e matriz de interfaces publicados.",
+        "pending_integration": "Conciliação temporal, geográfica e mecânica, dependências externas da obra e divergências editoriais/cartográficas; não são lacunas de leitura do volume.",
+        "accepted_for_integration": true
+      },
       "integrated_revision": null,
-      "next_step": "Executar governanca/direcao/PROMPT-PES-II-A.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
+      "next_step": "Preservar entrega; aguardar integração semântica coordenada após os levantamentos complementares. Não iniciar novo recorte."
     },
     {
       "id": "PES-II-B",
@@ -79,7 +88,7 @@
         "relations": "Levantamento independente de A–J; conciliação com A, E, G, H, I, F antes de concepção."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-B/",
-      "state": "reservado",
+      "state": "entregue",
       "reservation": {
         "id": "PES-II-B-R01",
         "owner": "Produtor PES-II-B — rodada 01",
@@ -90,24 +99,33 @@
         "authorization": "governanca/direcao/PROMPT-PES-II-B.md"
       },
       "checkpoint": {
-        "state": "reservado",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/PES-II-B/REGISTRO.md",
-        "source_base": "8149bf8b84987aeb72794d873bd531d6c5eef333",
-        "publication": "Commit de liberação da rodada 01; recuperar pela fila e histórico Git.",
-        "note": "Reserva real pela direção; nenhuma leitura iniciada."
+        "review_cut": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "record_git_blob": "18e9602d34d9fdcbc82c77f301d1a0fb005d43cf",
+        "note": "Entrega publicada e conferida pela central no corte indicado; revisão é corte de conferência, não necessariamente commit de introdução."
       },
       "delivery_criteria": "Cobrir todos os capítulos e apêndices pertinentes; distinguir condições possíveis de resultado obrigatório; referências e lacunas explícitas.",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "record": "preparacao/producao/unidades/PES-II-B/REGISTRO.md",
+        "record_git_blob": "18e9602d34d9fdcbc82c77f301d1a0fb005d43cf",
+        "products": 12,
+        "summary": "98 folhas, 9 episódios e 3 apêndices; 6 mapas internos e 7 arquivos externos únicos examinados.",
+        "source_coverage": "PDF SHA-256 1481e53d621f7672ac42016fe39dfcd1431fdb3981d3b6d113006e4b3e3276e7; inventário cartográfico e matriz de integração publicados.",
+        "pending_integration": "Conciliação com A/E/G e demais fontes; associação cartográfica não demonstrada em caso localizado e suplemento externo referido, não consultado; não é lacuna de leitura do volume.",
+        "accepted_for_integration": true
+      },
       "integrated_revision": null,
-      "next_step": "Executar governanca/direcao/PROMPT-PES-II-B.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
+      "next_step": "Preservar entrega; aguardar integração semântica coordenada após os levantamentos complementares. Não iniciar novo recorte."
     },
     {
       "id": "PES-II-C",
       "scope": "Catálogo de candidatas — grandes aventuras publicadas",
       "product": "Inventário de candidatas com título, edição, fonte, recorte regional/temporal, extensão real, escala, temas, agentes, exigências e possível compatibilidade; lista sem seleção.",
-      "owner": null,
+      "owner": "Produtor PES-II-C — rodada 02",
       "source_revision": {
-        "campaign": "35e6da4d5b2a1f7a72429a183c66d35434c85d0d",
+        "campaign": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "RPG/Livros 1Nt49hJgkLbmiM78JQD9ejkddeVK8z47q; D&D 3E, D&D 5E, Forgotten Realms, Dungeons & Dragons e outras subpastas pertinentes verificadas",
         "actual_source_revisions": null
@@ -117,21 +135,35 @@
         "relations": "Catalogação independente; comparação aprofundada e escolha de cinco somente após A/B/E/F/G e direção no Ciclo III."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-C/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "PES-II-C-R01",
+        "owner": "Produtor PES-II-C — rodada 02",
+        "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "date": "2026-12-04",
+        "scope": "Catálogo de candidatas — grandes aventuras publicadas",
+        "exclusive_path": "preparacao/producao/unidades/PES-II-C/",
+        "authorization": "governanca/direcao/PROMPT-PES-II-C.md"
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/PES-II-C/REGISTRO.md",
+        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
+        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+      },
       "delivery_criteria": "Rastrear cobertura do acervo e distinguir lidas de apenas localizadas; não confundir aventura substancial com episódio trivial nem selecionar ou divulgar cinco escolhidas.",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar direção após 01E."
+      "next_step": "Executar governanca/direcao/PROMPT-PES-II-C.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
     },
     {
       "id": "PES-II-D",
       "scope": "Undermountain — conjunto AD&D",
       "product": "Inventário de níveis, setores, mapas, conexões, entradas, habitantes, facções e mecânica original; requisitos de conversão e fontes.",
-      "owner": null,
+      "owner": "Produtor PES-II-D — rodada 02",
       "source_revision": {
-        "campaign": "35e6da4d5b2a1f7a72429a183c66d35434c85d0d",
+        "campaign": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "Guia 1sa6I6rphp_SIfur6HEurMNrmUwT3uBt_; Aventuras 1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ; Monstros 1gVGHC7Qm6xbsm_997n14BhagCAeFiHEM; Encartes 1d7JoqvBuKPsXbu8BtJHVRh6BM5uQYqj0",
         "actual_source_revisions": null
@@ -141,13 +173,27 @@
         "relations": "Leitura independente; conciliação posterior com I/H/G e A/B para verificar eventual sobreposição, nunca presumir."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-D/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "PES-II-D-R01",
+        "owner": "Produtor PES-II-D — rodada 02",
+        "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "date": "2026-12-04",
+        "scope": "Undermountain — conjunto AD&D",
+        "exclusive_path": "preparacao/producao/unidades/PES-II-D/",
+        "authorization": "governanca/direcao/PROMPT-PES-II-D.md"
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/PES-II-D/REGISTRO.md",
+        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
+        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+      },
       "delivery_criteria": "Rastrear os quatro documentos e mapas pertinentes; registrar lacunas e contradições; manter Submontanha independente, não converter ou realocar agora.",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar direção após 01E."
+      "next_step": "Executar governanca/direcao/PROMPT-PES-II-D.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
     },
     {
       "id": "PES-II-E",
@@ -165,7 +211,7 @@
         "relations": "Levantamento independente; fornece corte de integração para A/B/C/D/G/H/I; cruzar recortes específicos quando identificados."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-E/",
-      "state": "reservado",
+      "state": "entregue",
       "reservation": {
         "id": "PES-II-E-R01",
         "owner": "Produtor PES-II-E — rodada 01",
@@ -176,24 +222,33 @@
         "authorization": "governanca/direcao/PROMPT-PES-II-E.md"
       },
       "checkpoint": {
-        "state": "reservado",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/PES-II-E/REGISTRO.md",
-        "source_base": "8149bf8b84987aeb72794d873bd531d6c5eef333",
-        "publication": "Commit de liberação da rodada 01; recuperar pela fila e histórico Git.",
-        "note": "Reserva real pela direção; nenhuma leitura iniciada."
+        "review_cut": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "record_git_blob": "be65dba10249d17d5e620254dcef0b441acc0330",
+        "note": "Entrega publicada e conferida pela central no corte indicado; revisão é corte de conferência, não necessariamente commit de introdução."
       },
       "delivery_criteria": "Citar edição e páginas; separar fatos da época, posteriores, lacunas e adaptação proposta; não estabelecer eventos ficcionais.",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "record": "preparacao/producao/unidades/PES-II-E/REGISTRO.md",
+        "record_git_blob": "be65dba10249d17d5e620254dcef0b441acc0330",
+        "products": 6,
+        "summary": "Seis dossiês de cenário e matriz de cobertura, oito fontes consultadas por recortes pertinentes.",
+        "source_coverage": "Cinco PDFs do Projeto, Culto do Dragão AD&D e dois suplementos complementares; proveniência e páginas na matriz 06.",
+        "pending_integration": "Data inicial precisa, conflitos de fonte/cronologia, verificações particulares e atualização de criaturas quando necessárias; leitura temática não equivale a leitura linear de todos os livros.",
+        "accepted_for_integration": true
+      },
       "integrated_revision": null,
-      "next_step": "Executar governanca/direcao/PROMPT-PES-II-E.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
+      "next_step": "Preservar entrega; aguardar integração semântica coordenada após os levantamentos complementares. Não iniciar novo recorte."
     },
     {
       "id": "PES-II-F",
       "scope": "Aelar e ficha existente — etapa 04",
       "product": "Conferência de identidade, escopo, revisão e dados mecânicos estritamente necessários conforme etapa 04; referência segura ao proprietário e pressupostos do protagonista.",
-      "owner": null,
+      "owner": "Produtor PES-II-F — rodada 02",
       "source_revision": {
-        "campaign": "35e6da4d5b2a1f7a72429a183c66d35434c85d0d",
+        "campaign": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "Biografia original e mandato no GitHub; coleção geral Ficha 2.0, instalação appgprj_6b12f3b1c5b081919b2becf8804d763f; ficha existente a confirmar",
         "actual_source_revisions": null
@@ -203,13 +258,27 @@
         "relations": "Biografia pode ser recuperada independentemente quando liberada; consulta mecânica aguarda vínculo, cadastro e acesso do escopo. Integração com G e concepção posterior."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-F/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "PES-II-F-R01",
+        "owner": "Produtor PES-II-F — rodada 02",
+        "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "date": "2026-12-04",
+        "scope": "Aelar e ficha existente — etapa 04",
+        "exclusive_path": "preparacao/producao/unidades/PES-II-F/",
+        "authorization": "governanca/direcao/PROMPT-PES-II-F.md"
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
+        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
+        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+      },
       "delivery_criteria": "Aelar único, sem duplicar ou alterar ficha, sem inventar valores; vínculo/consulta comprovados por contrato próprio antes de afirmar leitura mecânica; sem código de acesso ou checkpoint privado em GitHub.",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar direção após 01E."
+      "next_step": "Executar governanca/direcao/PROMPT-PES-II-F.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
     },
     {
       "id": "PES-II-G",
@@ -227,7 +296,7 @@
         "relations": "Fundamentos 3.5 independentes; casos específicos dependem de A/B/D/F/E."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-G/",
-      "state": "reservado",
+      "state": "entregue",
       "reservation": {
         "id": "PES-II-G-R01",
         "owner": "Produtor PES-II-G — rodada 01",
@@ -238,24 +307,33 @@
         "authorization": "governanca/direcao/PROMPT-PES-II-G.md"
       },
       "checkpoint": {
-        "state": "reservado",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/PES-II-G/REGISTRO.md",
-        "source_base": "8149bf8b84987aeb72794d873bd531d6c5eef333",
-        "publication": "Commit de liberação da rodada 01; recuperar pela fila e histórico Git.",
-        "note": "Reserva real pela direção; nenhuma leitura iniciada."
+        "review_cut": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "record_git_blob": "177092601a10ad16c100656874f485be88a412e0",
+        "note": "Entrega publicada e conferida pela central no corte indicado; revisão é corte de conferência, não necessariamente commit de introdução."
       },
       "delivery_criteria": "Indicar regra, página, edição, limites e conflitos; não criar regras da casa, níveis, fichas, estatísticas convertidas ou garantir êxito.",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "record": "preparacao/producao/unidades/PES-II-G/REGISTRO.md",
+        "record_git_blob": "177092601a10ad16c100656874f485be88a412e0",
+        "products": 4,
+        "summary": "Quatro documentos de autoridade mecânica, conversão, viabilidade solo e rastreabilidade.",
+        "source_coverage": "Quatro livros 3.5 e materiais pertinentes de conversão e comparação, por recortes documentados.",
+        "pending_integration": "ZIP completo de erratas não recuperado; confirmar erratas individuais e números relevantes na fonte antes de aplicação. Casos concretos e ficha ainda dependem das unidades próprias.",
+        "accepted_for_integration": true
+      },
       "integrated_revision": null,
-      "next_step": "Executar governanca/direcao/PROMPT-PES-II-G.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
+      "next_step": "Preservar entrega; aguardar integração semântica coordenada após os levantamentos complementares. Não iniciar novo recorte."
     },
     {
       "id": "PES-II-H",
       "scope": "Cartografia — acervo e compatibilidade",
       "product": "Catálogo de mapas por arquivo, origem, edição, escala, cobertura, orientação, legibilidade, lacunas, formatos e possíveis recortes; correspondência mapa–fonte.",
-      "owner": null,
+      "owner": "Produtor PES-II-H — rodada 02",
       "source_revision": {
-        "campaign": "35e6da4d5b2a1f7a72429a183c66d35434c85d0d",
+        "campaign": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "Drive RPG/O Trono das Cinco Chamas/Mapas 1EAGGB8YltsXsWMVbgvqnY15s5VDX4Yl4; mapas I/II e encartes D; identificações em referencias/ACERVO-E-COPIAS.md",
         "actual_source_revisions": null
@@ -265,21 +343,35 @@
         "relations": "Inventário independente; verificações contextuais dependem de E/A/B/D/I; interface com J."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-H/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "PES-II-H-R01",
+        "owner": "Produtor PES-II-H — rodada 02",
+        "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "date": "2026-12-04",
+        "scope": "Cartografia — acervo e compatibilidade",
+        "exclusive_path": "preparacao/producao/unidades/PES-II-H/",
+        "authorization": "governanca/direcao/PROMPT-PES-II-H.md"
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/PES-II-H/REGISTRO.md",
+        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
+        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+      },
       "delivery_criteria": "Conferir arquivos reais e geometria sem regenerar geografia; distinguir disponibilidade, leitura e adoção; não copiar mapas integrais publicamente.",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar direção após 01E."
+      "next_step": "Executar governanca/direcao/PROMPT-PES-II-H.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
     },
     {
       "id": "PES-II-I",
       "scope": "Waterdeep e fontes urbanas",
       "product": "Dossiê de autoridades, distritos, ruas, instituições, economia, estabelecimentos, grifos, Ardeep, Submontanha e questão do dragão dourado mencionado no mandato; fontes e lacunas.",
-      "owner": null,
+      "owner": "Produtor PES-II-I — rodada 02",
       "source_revision": {
-        "campaign": "35e6da4d5b2a1f7a72429a183c66d35434c85d0d",
+        "campaign": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "RPG/Livros/Forgotten Realms e Dungeons & Dragons, mapas Waterdeep; Cenário de Campanha e fontes urbanas publicadas localizáveis no acervo",
         "actual_source_revisions": null
@@ -289,21 +381,35 @@
         "relations": "Inventário e leitura independentes; conciliar 1372 com E, relações com D e mapas H, passagens de A/B quando pertinentes."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-I/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "PES-II-I-R01",
+        "owner": "Produtor PES-II-I — rodada 02",
+        "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "date": "2026-12-04",
+        "scope": "Waterdeep e fontes urbanas",
+        "exclusive_path": "preparacao/producao/unidades/PES-II-I/",
+        "authorization": "governanca/direcao/PROMPT-PES-II-I.md"
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/PES-II-I/REGISTRO.md",
+        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
+        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+      },
       "delivery_criteria": "Distinguir fonte/edição/época e confirmar identidade/presença do dragão sem pressupor; sem criar ruas, personagens ou tramas.",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar direção após 01E."
+      "next_step": "Executar governanca/direcao/PROMPT-PES-II-I.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
     },
     {
       "id": "PES-II-J",
       "scope": "Requisitos visuais — SV-2.0",
       "product": "Matriz de requisitos, famílias e perfis aplicáveis por tipo de necessidade, dados indispensáveis, fontes, reutilização e critérios de validação digital/cartográfica.",
-      "owner": null,
+      "owner": "Produtor PES-II-J — rodada 02",
       "source_revision": {
-        "campaign": "35e6da4d5b2a1f7a72429a183c66d35434c85d0d",
+        "campaign": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "configuracao/perfil-campanha.json; configuracao/visual/CADERNO-ESTETICO.md; instrumentos/fontes-gerador/paginas/3fec6b4691e281cc914ce222f7e2f178.md e referências de qualidade, famílias e cartografia",
         "actual_source_revisions": null
@@ -313,13 +419,27 @@
         "relations": "Levantamento técnico independente; necessidades específicas dependem de E/H/I e demais dossiês; fila artística pertence ao Atlas, não a este registro."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-J/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "PES-II-J-R01",
+        "owner": "Produtor PES-II-J — rodada 02",
+        "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "date": "2026-12-04",
+        "scope": "Requisitos visuais — SV-2.0",
+        "exclusive_path": "preparacao/producao/unidades/PES-II-J/",
+        "authorization": "governanca/direcao/PROMPT-PES-II-J.md"
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/PES-II-J/REGISTRO.md",
+        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
+        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+      },
       "delivery_criteria": "Aplicar escolha C, preservar invariantes e geometria; não gerar imagens, encomendar arte, definir entidades ou tornar arte requisito de prontidão.",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar direção após 01E."
+      "next_step": "Executar governanca/direcao/PROMPT-PES-II-J.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
     }
   ]
 }

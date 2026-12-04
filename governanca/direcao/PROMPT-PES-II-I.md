@@ -1,0 +1,27 @@
+# PES-II-I — Waterdeep — fontes urbanas e região próxima
+
+**Ordem de execução da central de direção — 04/12/2026.** Uma conversa Chat exclusiva neste Projeto. Reserva PES-II-I-R01, responsável Produtor PES-II-I — rodada 02, base de trabalho 8e9e35be1dbf0814b7ae978c512888dee9eff678, prefixo exclusivo `preparacao/producao/unidades/PES-II-I/`. Unidades C, D, F, H, I, J reservadas separadamente e podem trabalhar simultaneamente. A central é o integrador único da pesquisa; não escreva a fila ou registros da direção. Não assumir outra unidade.
+
+## Recuperação
+
+Campanha https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas, UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Leia governanca/direcao/RETOMADA.md, MANDATO-E-DELIBERACOES.md, PLANO-DE-EXECUCAO.md, LOTE-01E.md, preparacao/producao/FILA-CICLO-II.json, README.md, PROMPT-PRODUTOR.md e MODELO-REGISTRO.md nesse diretório, além dos instrumentos pertinentes V7.2, e seu registro individual. Confira a ponta de main, UUID, base de trabalho e reserva. A direção confirmou as entregas A/B/E/G no corte 8e9e35be1dbf0814b7ae978c512888dee9eff678; recupere os produtos pertinentes por caminhos e revisão, sem refazer pesquisa válida ou presumir integração canônica. Gerador documental 5.6.0, 9553cca49a09e5777e18cf09861cc63b59f3e1f2, método Inteligência Dramática V7.2 adotado.
+
+Registro individual: preparacao/producao/unidades/PES-II-I/REGISTRO.md. Atualize-o no início real da execução. 01E concluída apenas quanto à infraestrutura de pesquisa; não pressupor homologação geral, P1 global concluído ou jogo.
+
+## Fontes e escopo autorizado
+
+Acervo RPG/Livros/Forgotten Realms 1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp e Dungeons & Dragons 1lblr89uMllueh-5oxqdJLFhdRx8ptfRj; PDF Cenário de Campanha anexado ao Projeto, mapa Waterdeep 1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA, outros suplementos urbanos publicados localizados no acervo autorizado. Dossiês E já entregues. Verificar edição, acesso e páginas antes de afirmar.
+
+Pesquise Waterdeep no corte de 1372 CV e seu entorno relevante, com profundidade urbana: autoridades, formas de governo, distritos, ruas, portões, bairros, topografia, instituições, organizações, economia, comércio, vida social, crenças, estabelecimentos publicados (estalagens, tavernas e outros), personalidades, segurança e cavalaria de grifos, relações regionais, acessos a Ardeep e Submontanha. Verifique a identidade, condição e presença temporal do dragão dourado sob aparência humana mencionado pelo jogador, sem assumir a resposta. Distinguir o que se afirma para 1372, material anterior/posterior e localização não comprovada, fatos públicos, conhecimentos restritos e hipóteses. Examinar fontes urbanas efetivamente acessíveis, estabelecer proveniência, páginas, topônimos e nomes originais/traduções; registrar conflitos entre edições e cobertura espacial. Use E como fundamento, não duplique sua pesquisa geral. Use H para validação cartográfica posterior, D para o inventário específico de Submontanha; não elaborar níveis, novas localidades, NPCs, fichas ou tramas. Produza dossiês substanciais e índice pesquisável de fontes e lugares/entidades publicados, sem emitir IDs canônicos. Não revelar ao jogador bastidores ou identidade investigada no retorno.
+
+Produto conforme fila: Dossiê de autoridades, distritos, ruas, instituições, economia, estabelecimentos, grifos, Ardeep, Submontanha e questão do dragão dourado mencionado no mandato; fontes e lacunas.
+
+Critério mínimo: Distinguir fonte/edição/época e confirmar identidade/presença do dragão sem pressupor; sem criar ruas, personagens ou tramas.
+
+## Procedimento
+
+Pesquisa P1 ou operação de vínculo expressamente delimitada nesta ordem, não concepção, seleção, adaptação final, produção narrativa ou sessão. Leia as fontes efetivamente e registre obra, edição, páginas, recortes, proveniência, cobertura e limites. Use anexos do Projeto e acervo autorizado por localizadores reais; para PDF Drive não nativo obtenha arquivo autenticado quando disponível, materialize somente por meio autorizado e leia os bytes reais em área temporária do projeto; respeite instruções de PDF e direitos, sem publicar livro, mapa, transcrição extensa, credencial ou checkpoint privado. Não substituir fonte silenciosamente por outra edição ou conhecimento geral. Não consultar O Segundo Despertar. Desenvolver produtos substanciais em uma conversa sempre que possível, com checkpoints recuperáveis; subdividir apenas se volume, contexto ou bloqueio real exigir. Não pedir ao jogador transporte de relatórios ou repetição de decisões existentes. Limpe temporários descartáveis dentro da área própria, preserve originais e históricos.
+
+## Publicação e retorno
+
+Grave dossiês, catálogos, matrizes e REGISTRO.md somente em `preparacao/producao/unidades/PES-II-I/`. Não alterar Livro, Atlas, Aventuras, Núcleos, Histórico, configuração, controle, bancos, índices ou identidades. Não alterar fila central, registros de direção, outras unidades ou fontes. Releia reserva e ponta real, publique sobre árvore atual com expected_sha, commit pai correto e sem força; se a ponta mudou, concilie e preserve alterações concorrentes. Releia produtos após publicar; registre limites e ponto preciso de retomada se parcial. A integração semântica posterior pertence à central. Não declarar P1 global, prontidão, seleção, conversão final ou sessão. Retorno breve, sem revelar bastidores: PES-II-I, reserva PES-II-I-R01, estado real, commit, link de REGISTRO.md e bloqueio preciso se houver. Não atualizar RETOMADA.md ou fila central.

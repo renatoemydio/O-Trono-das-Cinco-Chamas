@@ -1,0 +1,27 @@
+# PES-II-D — Submontanha — levantamento integral do conjunto AD&D
+
+**Ordem de execução da central de direção — 04/12/2026.** Uma conversa Chat exclusiva neste Projeto. Reserva PES-II-D-R01, responsável Produtor PES-II-D — rodada 02, base de trabalho 8e9e35be1dbf0814b7ae978c512888dee9eff678, prefixo exclusivo `preparacao/producao/unidades/PES-II-D/`. Unidades C, D, F, H, I, J reservadas separadamente e podem trabalhar simultaneamente. A central é o integrador único da pesquisa; não escreva a fila ou registros da direção. Não assumir outra unidade.
+
+## Recuperação
+
+Campanha https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas, UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Leia governanca/direcao/RETOMADA.md, MANDATO-E-DELIBERACOES.md, PLANO-DE-EXECUCAO.md, LOTE-01E.md, preparacao/producao/FILA-CICLO-II.json, README.md, PROMPT-PRODUTOR.md e MODELO-REGISTRO.md nesse diretório, além dos instrumentos pertinentes V7.2, e seu registro individual. Confira a ponta de main, UUID, base de trabalho e reserva. A direção confirmou as entregas A/B/E/G no corte 8e9e35be1dbf0814b7ae978c512888dee9eff678; recupere os produtos pertinentes por caminhos e revisão, sem refazer pesquisa válida ou presumir integração canônica. Gerador documental 5.6.0, 9553cca49a09e5777e18cf09861cc63b59f3e1f2, método Inteligência Dramática V7.2 adotado.
+
+Registro individual: preparacao/producao/unidades/PES-II-D/REGISTRO.md. Atualize-o no início real da execução. 01E concluída apenas quanto à infraestrutura de pesquisa; não pressupor homologação geral, P1 global concluído ou jogo.
+
+## Fontes e escopo autorizado
+
+Quatro fontes do acervo: Guia https://drive.google.com/file/d/1sa6I6rphp_SIfur6HEurMNrmUwT3uBt_/view; Aventuras https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view; Monstros https://drive.google.com/file/d/1gVGHC7Qm6xbsm_997n14BhagCAeFiHEM/view; Encartes https://drive.google.com/file/d/1d7JoqvBuKPsXbu8BtJHVRh6BM5uQYqj0/view. Localizados previamente por metadados; confirmar acesso efetivo e edição. Mapas associados disponíveis no acervo pertinente conforme localização real.
+
+Leia integralmente os quatro documentos e examine seus encartes, plantas e relações cartográficas. Desenvolva inventário e dossiês analíticos por nível/setor e unidade de origem: história, acessos, conexões, passagens, topologia, habitantes, agentes, facções, recursos, perigos, encontros, relações entre áreas, elementos recorrentes, condições de exploração, mecânica AD&D, informação disponível e restrições de conhecimento. Distinguir áreas descritas, indicadas, não cobertas, lacunas e contradições entre os quatro documentos. Registre páginas e referência cartográfica e identifique o conteúdo que exigirá conversão fiel a 3.5 e compatibilização histórica em 1372 CV. Reaproveite os critérios entregues em G, as interfaces A/B e o contexto de E, sem presumir conclusão de I/H. Não desenvolver conversões finais, novos níveis, estatísticas, encontros ou adaptações definitivas. Não presumir sobreposição de Submontanha com Tirania; A/B registraram suas verificações circunscritas, que devem ser examinadas no momento da conciliação. Submontanha permanece unidade independente, fora da contagem das cinco grandes aventuras e trinta secundárias.
+
+Produto conforme fila: Inventário de níveis, setores, mapas, conexões, entradas, habitantes, facções e mecânica original; requisitos de conversão e fontes.
+
+Critério mínimo: Rastrear os quatro documentos e mapas pertinentes; registrar lacunas e contradições; manter Submontanha independente, não converter ou realocar agora.
+
+## Procedimento
+
+Pesquisa P1 ou operação de vínculo expressamente delimitada nesta ordem, não concepção, seleção, adaptação final, produção narrativa ou sessão. Leia as fontes efetivamente e registre obra, edição, páginas, recortes, proveniência, cobertura e limites. Use anexos do Projeto e acervo autorizado por localizadores reais; para PDF Drive não nativo obtenha arquivo autenticado quando disponível, materialize somente por meio autorizado e leia os bytes reais em área temporária do projeto; respeite instruções de PDF e direitos, sem publicar livro, mapa, transcrição extensa, credencial ou checkpoint privado. Não substituir fonte silenciosamente por outra edição ou conhecimento geral. Não consultar O Segundo Despertar. Desenvolver produtos substanciais em uma conversa sempre que possível, com checkpoints recuperáveis; subdividir apenas se volume, contexto ou bloqueio real exigir. Não pedir ao jogador transporte de relatórios ou repetição de decisões existentes. Limpe temporários descartáveis dentro da área própria, preserve originais e históricos.
+
+## Publicação e retorno
+
+Grave dossiês, catálogos, matrizes e REGISTRO.md somente em `preparacao/producao/unidades/PES-II-D/`. Não alterar Livro, Atlas, Aventuras, Núcleos, Histórico, configuração, controle, bancos, índices ou identidades. Não alterar fila central, registros de direção, outras unidades ou fontes. Releia reserva e ponta real, publique sobre árvore atual com expected_sha, commit pai correto e sem força; se a ponta mudou, concilie e preserve alterações concorrentes. Releia produtos após publicar; registre limites e ponto preciso de retomada se parcial. A integração semântica posterior pertence à central. Não declarar P1 global, prontidão, seleção, conversão final ou sessão. Retorno breve, sem revelar bastidores: PES-II-D, reserva PES-II-D-R01, estado real, commit, link de REGISTRO.md e bloqueio preciso se houver. Não atualizar RETOMADA.md ou fila central.

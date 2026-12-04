@@ -1,0 +1,17 @@
+# Registro individual — PES-II-D
+
+Campanha O Trono das Cinco Chamas, UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163.
+
+Reserva exclusiva real: **PES-II-D-R01**; responsável designado: Produtor PES-II-D — rodada 02; data 04/12/2026; base de trabalho: 8e9e35be1dbf0814b7ae978c512888dee9eff678; Gerador documental 5.6.0, 9553cca49a09e5777e18cf09861cc63b59f3e1f2; método V7.2 adotado. Ordem: [PROMPT-PES-II-D](../../../../governanca/direcao/PROMPT-PES-II-D.md).
+
+Escopo: Undermountain — conjunto AD&D
+
+Produto: Inventário de níveis, setores, mapas, conexões, entradas, habitantes, facções e mecânica original; requisitos de conversão e fontes.
+
+Prefixo exclusivo: `preparacao/producao/unidades/PES-II-D/`.
+
+Estado: reservado pela central de direção, sem execução, leitura ou entrega iniciada. Fonte autorizada e condições: Quatro fontes do acervo: Guia https://drive.google.com/file/d/1sa6I6rphp_SIfur6HEurMNrmUwT3uBt_/view; Aventuras https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view; Monstros https://drive.google.com/file/d/1gVGHC7Qm6xbsm_997n14BhagCAeFiHEM/view; Encartes https://drive.google.com/file/d/1d7JoqvBuKPsXbu8BtJHVRh6BM5uQYqj0/view. Localizados previamente por metadados; confirmar acesso efetivo e edição. Mapas associados disponíveis no acervo pertinente conforme localização real.
+
+Critério de entrega: Rastrear os quatro documentos e mapas pertinentes; registrar lacunas e contradições; manter Submontanha independente, não converter ou realocar agora.
+
+Próximo passo: confirmar reserva e executar o comando, registrando produtos e checkpoints no prefixo. Não gravar componentes canônicos nem outras unidades. Nenhuma alteração de estado de jogo.

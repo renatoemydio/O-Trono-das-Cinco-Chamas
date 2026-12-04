@@ -1,0 +1,27 @@
+# PES-II-J — Sistema Visual — matriz de requisitos e produção futura
+
+**Ordem de execução da central de direção — 04/12/2026.** Uma conversa Chat exclusiva neste Projeto. Reserva PES-II-J-R01, responsável Produtor PES-II-J — rodada 02, base de trabalho 8e9e35be1dbf0814b7ae978c512888dee9eff678, prefixo exclusivo `preparacao/producao/unidades/PES-II-J/`. Unidades C, D, F, H, I, J reservadas separadamente e podem trabalhar simultaneamente. A central é o integrador único da pesquisa; não escreva a fila ou registros da direção. Não assumir outra unidade.
+
+## Recuperação
+
+Campanha https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas, UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Leia governanca/direcao/RETOMADA.md, MANDATO-E-DELIBERACOES.md, PLANO-DE-EXECUCAO.md, LOTE-01E.md, preparacao/producao/FILA-CICLO-II.json, README.md, PROMPT-PRODUTOR.md e MODELO-REGISTRO.md nesse diretório, além dos instrumentos pertinentes V7.2, e seu registro individual. Confira a ponta de main, UUID, base de trabalho e reserva. A direção confirmou as entregas A/B/E/G no corte 8e9e35be1dbf0814b7ae978c512888dee9eff678; recupere os produtos pertinentes por caminhos e revisão, sem refazer pesquisa válida ou presumir integração canônica. Gerador documental 5.6.0, 9553cca49a09e5777e18cf09861cc63b59f3e1f2, método Inteligência Dramática V7.2 adotado.
+
+Registro individual: preparacao/producao/unidades/PES-II-J/REGISTRO.md. Atualize-o no início real da execução. 01E concluída apenas quanto à infraestrutura de pesquisa; não pressupor homologação geral, P1 global concluído ou jogo.
+
+## Fontes e escopo autorizado
+
+configuracao/perfil-campanha.json, configuracao/visual/CADERNO-ESTETICO.md, os 17 instrumentos SV-2.0 fotografados em instrumentos/fontes-gerador/paginas/ (lista completa no manifesto) e Geracao-Plugins-e-Escolha-Estetica.md. A escolha expressa C já está adotada. Interfaces cartográficas A/B e H e fontes E/I são referências para integração posterior.
+
+Leia os instrumentos pertinentes do SV-2.0 e constitua matriz operacional de requisitos do acervo visual futuro desta campanha. Preserve a escolha de realismo cinematográfico, distinguindo resposta expressa, especificação técnica já registrada e propostas. Relacione famílias, perfis, campos aplicáveis, referências, invariantes, necessidades de continuidade, identidade, anatomia e escala, enquadramentos/vistas, objetos e equipamentos, arquitetura, paisagens, cenas, inscrições e cartografia. Identifique requisitos de pesquisa e validação de qualidade, correspondência visual entre entregas, legibilidade e informação disponível ao jogador, preservando geometria e fatos canônicos; indicar dependências de E/H/I e dossiês de aventuras. Desenvolva matriz reutilizável por tipo de entrega e critérios objetivos de aceite, sem transformar requisitos em encomendas, fila artística paralela ou inventário de imagens já produzidas. A fila artística e identidade visual futuras pertencem ao Atlas; nenhuma arte, mapa novo, imagem de personagem, prompt final de geração ou plugin deve ser produzido agora. Não repetir a constituição estética nem perguntar novamente o estilo.
+
+Produto conforme fila: Matriz de requisitos, famílias e perfis aplicáveis por tipo de necessidade, dados indispensáveis, fontes, reutilização e critérios de validação digital/cartográfica.
+
+Critério mínimo: Aplicar escolha C, preservar invariantes e geometria; não gerar imagens, encomendar arte, definir entidades ou tornar arte requisito de prontidão.
+
+## Procedimento
+
+Pesquisa P1 ou operação de vínculo expressamente delimitada nesta ordem, não concepção, seleção, adaptação final, produção narrativa ou sessão. Leia as fontes efetivamente e registre obra, edição, páginas, recortes, proveniência, cobertura e limites. Use anexos do Projeto e acervo autorizado por localizadores reais; para PDF Drive não nativo obtenha arquivo autenticado quando disponível, materialize somente por meio autorizado e leia os bytes reais em área temporária do projeto; respeite instruções de PDF e direitos, sem publicar livro, mapa, transcrição extensa, credencial ou checkpoint privado. Não substituir fonte silenciosamente por outra edição ou conhecimento geral. Não consultar O Segundo Despertar. Desenvolver produtos substanciais em uma conversa sempre que possível, com checkpoints recuperáveis; subdividir apenas se volume, contexto ou bloqueio real exigir. Não pedir ao jogador transporte de relatórios ou repetição de decisões existentes. Limpe temporários descartáveis dentro da área própria, preserve originais e históricos.
+
+## Publicação e retorno
+
+Grave dossiês, catálogos, matrizes e REGISTRO.md somente em `preparacao/producao/unidades/PES-II-J/`. Não alterar Livro, Atlas, Aventuras, Núcleos, Histórico, configuração, controle, bancos, índices ou identidades. Não alterar fila central, registros de direção, outras unidades ou fontes. Releia reserva e ponta real, publique sobre árvore atual com expected_sha, commit pai correto e sem força; se a ponta mudou, concilie e preserve alterações concorrentes. Releia produtos após publicar; registre limites e ponto preciso de retomada se parcial. A integração semântica posterior pertence à central. Não declarar P1 global, prontidão, seleção, conversão final ou sessão. Retorno breve, sem revelar bastidores: PES-II-J, reserva PES-II-J-R01, estado real, commit, link de REGISTRO.md e bloqueio preciso se houver. Não atualizar RETOMADA.md ou fila central.
