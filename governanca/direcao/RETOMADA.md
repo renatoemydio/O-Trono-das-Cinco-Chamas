@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Etapa 01A e 01B.01 a 01B.05 concluídas e conferidas pela direção; 01B.06 concluída, publicada e confirmada; 01B.07 em execução autorizada.** Os dez utilitários operacionais, os 14 instrumentos dramáticos V7.2, os 17 instrumentos visuais SV-2.0, os 12 instrumentos de arquitetura e operação e as 23 fontes constitutivas históricas estão incorporados integralmente (66/66 fontes da fotografia). Fechamento documental da fotografia concluído. Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
+Estado: **Etapa 01A e 01B.01 a 01B.05 concluídas e conferidas pela direção; 01B.06 concluída, publicada e confirmada; 01B.07 parcialmente executada: ato humano publicado e confirmado; operação oficial bloqueada tecnicamente em Chat.** Os dez utilitários operacionais, os 14 instrumentos dramáticos V7.2, os 17 instrumentos visuais SV-2.0, os 12 instrumentos de arquitetura e operação e as 23 fontes constitutivas históricas estão incorporados integralmente (66/66 fontes da fotografia). Fechamento documental da fotografia concluído. Constituição formal ainda pendente; autorização e ato de adoção V7.2 confirmados, operação e confirmação da adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
 
 ## Ler primeiro
 
@@ -12,6 +12,8 @@ Estado: **Etapa 01A e 01B.01 a 01B.05 concluídas e conferidas pela direção; 0
 4. Este registro e os registros de lote mais recentes no repositório. Quando existir o registro canônico de preparação do Gerador, consultá-lo também.
 
 ## Último lote efetivamente publicado
+
+- [Registro 01B, lote 07 — checkpoint parcial](LOTE-01B-07.md): [decisão expressa do árbitro](../atos/decisao-adocao-metodo-2026-12-04.md) e [ato de adoção V7.2](../atos/adocao-01.json) publicados e relidos no [commit 5489e8684c2835e1e13cb4cd47fd5c268dbc7098](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/5489e8684c2835e1e13cb4cd47fd5c268dbc7098). Fonte adotável fixada no commit fe8ff5ffa1e9cdc31c5b0434d85e7e8963cae2be. Entrada e manifesto de adoção ainda inalterados; falta executar method-adopt no checkout Git íntegro, publicar pacote integral e confirmar pelo leitor oficial. DNS impede o clone direto em Chat; não se simulou operação.
 
 - [Registro 01B, lote 06](LOTE-01B-06.md): 66/66 entradas únicas na ordem e esquema oficiais; [README da fotografia](../../instrumentos/README.md) e [manifesto definitivo](../../configuracao/manifesto-instrumentos.json) publicados e relidos integralmente, sem divergências. Commit de entrega: [0d6375d56886ecfdd1aa3cd7e362c52a74098289](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/0d6375d56886ecfdd1aa3cd7e362c52a74098289). 175 blobs anteriores preservados; método disponível, ainda não adotado operacionalmente.
 
@@ -32,12 +34,12 @@ Estado: **Etapa 01A e 01B.01 a 01B.05 concluídas e conferidas pela direção; 0
 - A direção conferiu a entrega 01B.03 na revisão 4b8c2482c76638abca4730be4dc5210e5522271a: 17/17 instrumentos correspondem aos blobs de origem e destino e tamanhos registrados, com as 22 reescritas de links conferidas nos três textos modificados. 01B.03 fechada.
 - A direção conferiu a entrega 01B.04 na revisão 4c2a87938aacefc8dd78aec506e4e78ed8f5a42f: 12/12 instrumentos correspondem aos blobs de origem e destino e tamanhos registrados, com as duas reescritas de links conferidas. 01B.04 fechada.
 - A direção conferiu os 66 instrumentos e quatro manifestos parciais contra as árvores de origem e destino na revisão 1485a01bf638e2f3e202b210ef687dae51b64bc4: 66/66 caminhos e blobs correspondentes, 1.062.967 bytes de origem e 1.083.951 de destino, 173 reescritas registradas. 01B.05 fechada.
-- **Próximo trabalho autorizado: 01B.07 (adoção formal da Inteligência Dramática V7.2), na mesma conversa Chat, após confirmação de 01B.06.** Execute [PROMPT-01B-06-07.md](PROMPT-01B-06-07.md). A adoção depende de ato humano expresso efetivamente recebido e da operação oficial; não presumir aceitação ou simular execução.
+- **Próximo trabalho autorizado: finalizar exclusivamente a operação oficial method-adopt de 01B.07.** Retomar pelo [registro 01B.07](LOTE-01B-07.md), que contém o ato, as pré-condições e o pedido a preparar no HEAD real. Não repetir a 01B.06 nem a autorização ou o ato já publicado. Work somente para este recorte comprovadamente bloqueado em Chat; publicar entrada, manifesto de adoção e recibo, confirmar adopted e atualizar o registro antes de fechar 01B. Não iniciar 01C.
 - Em 04/12/2026 o jogador solicitou: “Tente colocar no próximo prompt duas etapas . Acho que as etapas estão muito 'curtas'.” A direção agrupou os lotes compatíveis e manterá checkpoints intermediários, evitando fragmentação excessiva. Nenhuma frente paralela liberada. Não iniciar 01C, pesquisa ou narração.
 
 ## Pendências conhecidas
 
-- Modelos documentais estáticos e Controle V2 inicializados, com entrada operacional, UUID provisório e registro vazio. Os dez utilitários/teste e a fotografia dos 14 instrumentos dramáticos, 17 visuais, 12 de arquitetura e operação e 23 fontes constitutivas históricas estão incorporados e verificados (66/66 fontes); README da fotografia e manifesto definitivo de procedência concluídos e confirmados; ato e operação de adoção permanecem pendentes para 01B. Vínculos e demais configurações pertencem às etapas próprias; não há homologação da constituição.
+- Modelos documentais estáticos e Controle V2 inicializados, com entrada operacional, UUID provisório e registro vazio. Os dez utilitários/teste e a fotografia dos 14 instrumentos dramáticos, 17 visuais, 12 de arquitetura e operação e 23 fontes constitutivas históricas estão incorporados e verificados (66/66 fontes); README da fotografia e manifesto definitivo de procedência concluídos e confirmados; ato de adoção publicado e confirmado; somente operação oficial, publicação de seu pacote e confirmação permanecem pendentes para 01B. Vínculos e demais configurações pertencem às etapas próprias; não há homologação da constituição.
 - Projeto já existe segundo o jogador, mas URL/ID e vínculo técnico ainda não verificados.
 - Coleção Ficha 2.0 identificada; presença de Aelar confirmada pelo jogador, leitura e vínculo técnico ainda pendentes.
 - Fontes principais e mapas localizados por metadados; leitura e compatibilidade ainda pendentes.
