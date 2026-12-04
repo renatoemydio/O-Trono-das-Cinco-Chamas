@@ -10,8 +10,12 @@ Produto: Inventário de blocos, causalidade, agentes, conselhos, condições da 
 
 Prefixo exclusivo: `preparacao/producao/unidades/PES-II-B/`.
 
-Estado: reservado pela central de direção, sem execução, leitura ou entrega iniciada. Fonte autorizada e condições: A Ascensão de Tiamat (D&D 5E), arquivo Drive 10RN4Y5tVdFzbbRMKyRl7KXX2Pkou3Ydr, 68.976.587 bytes, SHA-256 informado pelo Drive 1481e53d621f7672ac42016fe39dfcd1431fdb3981d3b6d113006e4b3e3276e7, pasta de mapas 1nVyLCA1HoQJ7B6APu-tb_SsHd_RlnCsY. Metadados reconsultados; conteúdo ainda não lido.
+Estado: **em-producao** — 04/12/2026. Reserva e identidade conferidas na fila; início efetivo da recuperação documental. Ponta de início: `3b5a858b3a6233edaedbdd5738f2db00ec66b239`. Nenhuma página da obra ainda lida. Fonte autorizada e condições: A Ascensão de Tiamat (D&D 5E), arquivo Drive 10RN4Y5tVdFzbbRMKyRl7KXX2Pkou3Ydr, 68.976.587 bytes, SHA-256 informado pelo Drive 1481e53d621f7672ac42016fe39dfcd1431fdb3981d3b6d113006e4b3e3276e7, pasta de mapas 1nVyLCA1HoQJ7B6APu-tb_SsHd_RlnCsY. Metadados reconsultados; conteúdo ainda não lido.
 
 Critério de entrega: Cobrir todos os capítulos e apêndices pertinentes; distinguir condições possíveis de resultado obrigatório; referências e lacunas explícitas.
 
 Próximo passo: produtor recuperar ponta, confirmar esta reserva e executar seu comando; atualizar somente este registro e arquivos dentro do prefixo. Nenhum ID canônico, ação mecânica ou estado de jogo emitido.
+
+## Checkpoint de início
+
+Comando específico, fila, mandato, plano, retomada, protocolo e modelo individual recuperados; leitura dos instrumentos de fundamentação e acesso autenticado à fonte em curso. Nenhuma escrita fora do prefixo. P1 somente; não há adoção de fatos nem conversão final.
