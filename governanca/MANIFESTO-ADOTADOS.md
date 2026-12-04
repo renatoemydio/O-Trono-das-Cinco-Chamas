@@ -9,3 +9,24 @@ Uma cópia é procedência, não ratificação. Versões antigas e atos particul
 Para o Sistema Visual, registrar a versão dos instrumentos neutros e a escolha particular do jogador, recuperável no [perfil](../configuracao/perfil-campanha.json) e no [caderno estético](../configuracao/visual/CADERNO-ESTETICO.md). A resposta dada para esta campanha não altera o Gerador. Registrar também as versões de base e os identificadores reais dos plugins próprios quando gerados e publicados, sem tratar um arquivo local como instalação comprovada.
 
 Na estrutura gerada há fotografias de origem geral da [Fundação](../instrumentos/historico/fontes-gerador/paginas/3fbc6b4691e2810b901cd3db99f4fc61.md), [Constituição](../instrumentos/historico/fontes-gerador/paginas/3fbc6b4691e281c296f1e278d86cf891.md), [Arquitetura](../instrumentos/historico/fontes-gerador/paginas/3fcc6b4691e281be89e1f4157ed5cc21.md) e [Implementação](../instrumentos/historico/fontes-gerador/paginas/3fcc6b4691e2818eaaccf0320342fd2d.md) e de títulos selecionados, com hashes em `configuracao/manifesto-instrumentos.json`. Trata-se de documentação histórica do Gerador, inclusive com linguagem e rotinas anteriores. O título VII histórico da Implementação e outras dependências estão vinculados à fonte externa, sem cópia automática. Antes da constituição, verificar integralmente os instrumentos pertinentes e sua precedência em relação à arquitetura V2; material acessível não é, por si, adoção nem comprovação de autossuficiência.
+
+## Método dramático
+
+<!-- adocao-metodo -->
+```json
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "method": {
+    "name": "Inteligência Dramática",
+    "adoption_manifest": "governanca/MANIFESTO-ADOTADOS.md",
+    "adoption": "pendente-de-ato-competente",
+    "version": null,
+    "source": null,
+    "revision": null,
+    "source_sha256": null,
+    "act": null
+  }
+}
+```
+<!-- /adocao-metodo -->

@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "name": "O Trono das Cinco Chamas",
+  "identity_status": "provisoria-criada-com-o-rascunho",
+  "repository": {
+    "full_name": null,
+    "operational_branch": "main",
+    "status": "nao-publicado"
+  },
+  "owners": {
+    "documentos": "repositorio-da-campanha",
+    "fichas": [],
+    "midias": {
+      "location": null,
+      "verified": false
+    }
+  },
+  "components": {
+    "livro": "livro/README.md",
+    "atlas": "atlas/README.md",
+    "aventuras": "aventuras/README.md",
+    "nucleos": "nucleos/README.md",
+    "preparacao": "preparacao/README.md",
+    "historico": "historico/README.md"
+  },
+  "routes": {
+    "configuracao": "configuracao/CONFIGURACAO.md",
+    "vinculacao": "configuracao/operacional/VINCULACAO-E-FONTES.md",
+    "procedimentos": "configuracao/operacional/PROCEDIMENTOS.md",
+    "controle": "controle/README.md"
+  },
+  "control_banks": [
+    {
+      "name": "Fila de numeração",
+      "database_id": "rpg:numeracao:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+      "path": "controle/numeracao/registros.json",
+      "rows": 13
+    },
+    {
+      "name": "Registro de IDs",
+      "database_id": "rpg:identidades:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+      "path": "controle/identidades/registro.json",
+      "rows": 0
+    },
+    {
+      "name": "Operações e Efeitos",
+      "database_id": "rpg:operacoes:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+      "path": "controle/operacoes/registros.json",
+      "rows": 0
+    },
+    {
+      "name": "Vínculos e Referências",
+      "database_id": "rpg:vinculos:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+      "path": "controle/vinculos/registros.json",
+      "rows": 0
+    },
+    {
+      "name": "Pendências e Conciliação",
+      "database_id": "rpg:pendencias:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+      "path": "controle/pendencias/registros.json",
+      "rows": 0
+    }
+  ],
+  "identity_storage": {
+    "schema_version": "2.0",
+    "manifest": "controle/identidades/registro.json",
+    "compatibility_descriptor": "controle/identidades/registros.json",
+    "namespace": "rpg",
+    "validation": "local-nao-homologado"
+  },
+  "method": {
+    "name": "Inteligência Dramática",
+    "adoption_manifest": "governanca/MANIFESTO-ADOTADOS.md",
+    "adoption": "pendente-de-ato-competente",
+    "version": null,
+    "source": null,
+    "revision": null,
+    "source_sha256": null,
+    "act": null
+  },
+  "status": {
+    "preparacao": "nao-iniciada",
+    "sessao": null,
+    "mechanical_effects": false
+  }
+}

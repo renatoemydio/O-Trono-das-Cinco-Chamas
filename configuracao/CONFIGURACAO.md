@@ -2,7 +2,7 @@
 
 **Estado inicial.** Rascunho com identidade gerada na entrada operacional. O manifesto e os registros de preparação documentam a adoção e a prontidão da campanha.
 
-- Nome: a informar.
+- Nome: O Trono das Cinco Chamas.
 - Árbitro, jogadores, controle dos personagens e modalidade: pendentes.
 - Sistema, edição, cenário preexistente, período, região e fontes: pendentes.
 - Promessa, tom, extensão, progressão pretendida, liberdade e limites: pendentes.

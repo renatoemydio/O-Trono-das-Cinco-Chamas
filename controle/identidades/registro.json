@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0",
+  "kind": "rpg.identity_registry",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "database_id": "rpg:identidades:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "row_count": 0,
+  "max_ordinal": 0,
+  "metadata": {
+    "schema_version": "1.0",
+    "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+    "database_id": "rpg:identidades:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+    "title": "Registro de IDs",
+    "columns": [
+      "Código",
+      "Classe",
+      "Estado",
+      "ID físico",
+      "Número",
+      "Origem",
+      "Proprietário",
+      "Prova",
+      "URL físico"
+    ],
+    "row_count": 0
+  },
+  "limits": {
+    "data_bytes": 262144,
+    "index_bytes": 65536
+  },
+  "partition_policy": {
+    "numeric_window": 25,
+    "overflow": "local_split"
+  },
+  "legacy": null,
+  "prefixes": []
+}
