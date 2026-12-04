@@ -10,8 +10,8 @@ Produto: Inventário por capítulos e blocos originais, causalidade, lugares, ag
 
 Prefixo exclusivo: `preparacao/producao/unidades/PES-II-A/`.
 
-Estado: reservado pela central de direção, sem execução, leitura ou entrega iniciada. Fonte autorizada e condições: O Tesouro da Rainha Dragão (D&D 5E), arquivo Drive 1MxkGM4NCJdGmS5abtcuNxDUQ1qwkVebL, 70.993.193 bytes, SHA-256 informado pelo Drive 57f0c48244b4e63824962a597531b9cfd46e18ead71c812eb04420ca52f19642, pasta de mapas 1S1yXUgSRABDESxuGQVnujUPsq1stGa7l. Metadados reconsultados pela direção; conteúdo ainda não lido.
+Estado: **em produção** — início real 04/12/2026, conversa Chat exclusiva. Reserva, UUID, escopo e prefixo confirmados na fila. Ponta observada no início: `2c835c70900334e4c6484901d897b2dc34d04326`. Acesso documental ao GitHub confirmado; conteúdo da obra ainda não lido. Fonte autorizada e condições: O Tesouro da Rainha Dragão (D&D 5E), arquivo Drive 1MxkGM4NCJdGmS5abtcuNxDUQ1qwkVebL, 70.993.193 bytes, SHA-256 informado pelo Drive 57f0c48244b4e63824962a597531b9cfd46e18ead71c812eb04420ca52f19642, pasta de mapas 1S1yXUgSRABDESxuGQVnujUPsq1stGa7l. Metadados reconsultados pela direção; conteúdo ainda não lido.
 
 Critério de entrega: Cobrir todos os capítulos e apêndices pertinentes, indicar páginas/edição, lacunas de acesso, não decidir adaptações ou encaixes; interface com B.
 
-Próximo passo: produtor recuperar ponta, confirmar esta reserva e executar seu comando; atualizar somente este registro e arquivos dentro do prefixo. Nenhum ID canônico, ação mecânica ou estado de jogo emitido.
+Próximo passo: concluir recuperação dos instrumentos e obter conteúdo autenticado do PDF e mapas; iniciar leitura pela primeira página e publicar dossiês incrementais. Nenhum ID canônico, ação mecânica ou estado de jogo emitido.
