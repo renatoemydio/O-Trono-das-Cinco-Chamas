@@ -32,3 +32,8 @@ Próximo passo: concluir recuperação dos instrumentos e obter conteúdo autent
 ### Checkpoint 03 — episódios 5–6
 - Leitura p.39–61 (PDF 40–62), todas as áreas e recortes, facções, rotas, eventos, tesouros, pistas e transição; [DOSSIER-03.md](DOSSIER-03.md). Corrige o limite de informação do episódio 4 quanto ao assassino: autoria explícita apenas p.42, reservada ao mestre.
 - Checkpoint anterior: `9898411a8256b1363a29a76f87515480f5463019`. Próxima página p.62/PDF63, episódio 7. Estado em produção.
+
+
+### Checkpoint 04 — episódios finais e apêndices
+- Leitura p.62–94/PDF63–95 e páginas finais PDF96–97; [DOSSIER-04.md](DOSSIER-04.md), [DOSSIER-05.md](DOSSIER-05.md). Revisão visual de todas as 97 páginas, incluindo p.76 e contracapa.
+- Cobertura textual completa do PDF autorizado. Pendência apenas da consolidação de inventário cartográfico, matriz de interfaces, fechamento e releitura de publicação. Checkpoint anterior: `8330d7d1c13baa69b04c295e3484e5ade0d9aac4`.
