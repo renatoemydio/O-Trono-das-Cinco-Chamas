@@ -20,7 +20,7 @@ Estado: Etapa 01A parcialmente executada. Lote 01 (32 modelos documentais estát
 ## Próxima ação
 
 - Ciclo I, Etapa 01A, **lote 02 — inicialização estrutural do Controle V2**. Ler [PROMPT-01A.md](PROMPT-01A.md) e [LOTE-01A-01.md](LOTE-01A-01.md); recuperar a ponta e a fonte fixada. Produzir entrada operacional, UUID provisório, cinco cadastros e derivados, filas sem emissão e manifesto de método pendente conforme inicializador oficial; ajustar nome e perfil estritamente conforme o criador. Não antecipar adoção, vínculos ou preparação.
-- A central de direção determinará o próximo comando. Não emitir prompt 01B até conferir a conclusão de 01A. Nenhuma frente paralela liberada.
+- A central de direção conferiu o lote 01 e liberou o lote 02 em 04/12/2026. Execute o [PROMPT-01A-02.md](PROMPT-01A-02.md) em nova conversa Chat. Não emitir prompt 01B até conferir a conclusão de 01A. Nenhuma frente paralela liberada.
 - Limitação real: DNS impediu clone local; conector GitHub funcionou. Priorizar Chat para a próxima operação e delimitar eventual exceção apenas à inicialização.
 
 ## Pendências conhecidas
