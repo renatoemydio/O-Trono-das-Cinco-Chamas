@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (documentação e estética constituídas, config-update e cadastro/vínculo pendentes); 01D autorizada neste mesmo lote. Inteligência Dramática V7.2 permanece adotada.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
+Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (documentação e estética constituídas, config-update e cadastro/vínculo pendentes); 01D constituída (fila e protocolo de produção disponíveis, nenhuma unidade liberada). Inteligência Dramática V7.2 permanece adotada.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
 
 ## Ler primeiro
 
@@ -12,6 +12,8 @@ Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (docum
 4. Este registro e os registros de lote mais recentes no repositório. Quando existir o registro canônico de preparação do Gerador, consultá-lo também.
 
 ## Último lote efetivamente publicado
+
+- [LOTE-01D — infraestrutura de produção paralela](LOTE-01D.md): fila inicial de dez unidades do Ciclo II, protocolo, registro individual e instruções de produtor/integrador publicados em [preparacao/producao/](../../preparacao/producao/README.md). Todos os itens nao-liberada, sem reserva ou execução. Isolamento por caminhos exclusivos e integração sequencial; nenhuma frente liberada. Base 01C: [35e6da4](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/35e6da4d5b2a1f7a72429a183c66d35434c85d0d).
 
 - [LOTE-01C — checkpoint documental](LOTE-01C.md): configuração particular, fontes, vínculos conhecidos, acervo e estética C registrados; entrada protegida não atualizada por falha DNS do clone; cadastro da coleção e URL/ID técnico completo pendentes. 01D independente pode prosseguir; 01E e pesquisa não liberadas.
 
@@ -38,17 +40,17 @@ Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (docum
 - A direção conferiu os 66 instrumentos e quatro manifestos parciais contra as árvores de origem e destino na revisão 1485a01bf638e2f3e202b210ef687dae51b64bc4: 66/66 caminhos e blobs correspondentes, 1.062.967 bytes de origem e 1.083.951 de destino, 173 reescritas registradas. 01B.05 fechada.
 - Na revisão `9be6a025d0f6e09884cbef133c757930d0a5cc1f`, a direção conferiu a conclusão de 01B.06 e a publicação da autorização e do ato de 01B.07. A retomada técnica em Work concluiu a operação pendente e confirmou a adoção na revisão `c97a4d26453918db61b2921f2276cfb701a4982c`.
 - A direção conferiu a conclusão de 01B.07 na revisão c07c6ad929bee5a73d69a782f2c4aa9054a15e0a: entrada operacional e manifesto de adoção coerentes, método V7.2 adotado, recibo publicado e resultado do leitor oficial documentado. 01B integralmente fechada.
-- **Próximo trabalho neste lote: 01D, infraestrutura independente, após checkpoint 01C.** Execute somente o recorte correspondente de [PROMPT-01C-01D.md](PROMPT-01C-01D.md); pendências 01C delimitadas no registro, sem repetir trabalho concluído. Trabalhe nas partes independentes e registre bloqueios específicos; não contorne operações protegidas. A leitura/vinculação específica da ficha de Aelar pertence à etapa 04.
+- **Próximo passo: retornar à central de direção.** 01C documental e estética concluídas; pendências técnicas precisas em [LOTE-01C.md](LOTE-01C.md). 01D constituída, [registro](LOTE-01D.md) e [fila](../../preparacao/producao/FILA-CICLO-II.json) disponíveis. Não repetir trabalho realizado. Resolver recorte protegido de 01C e vínculo geral conforme contrato, sem iniciar 01E por este comando. A leitura/vinculação específica de Aelar pertence à etapa 04.
 - Mantém-se a orientação de lotes mais abrangentes e Chat como padrão. A exceção Work de 01B.07 está encerrada. Nenhuma frente paralela liberada até o fechamento de 01E pela direção. Não iniciar 01E, pesquisa ou narração.
 
 ## Pendências conhecidas
 
 - Os modelos documentais, o Controle V2, a fotografia e a adoção do método estão concluídos. A constituição e a homologação geral da instância, os vínculos e as demais configurações aguardam as etapas próprias.
-- Projeto já existe segundo o jogador, mas URL/ID e vínculo técnico ainda não verificados.
-- Coleção Ficha 2.0 identificada; presença de Aelar confirmada pelo jogador, leitura e vínculo técnico ainda pendentes.
-- Fontes principais e mapas localizados por metadados; leitura e compatibilidade ainda pendentes.
+- Projeto ChatGPT existente identificado por nome e ID observado nos metadados do Projeto; URL exata e vínculo formal ainda não confirmados.
+- Coleção Ficha 2.0 respondeu com contrato 1 e revisão 58; manifesto fixado registra 57. App ID e acesso de Gerador/cadastro por UUID pendentes. Presença de Aelar confirmada pelo jogador; leitura e vínculo específico na etapa 04.
+- Destinos do Drive e estrutura confirmados por metadados/listagem. Fontes principais e mapas localizados no mandato; leitura e compatibilidade ainda pendentes. config-update de repositório/mídia bloqueado por DNS no clone Chat.
 - Repositório público; não conceder escrita a terceiros. Verificação integral de colaboradores não disponível pelo conector examinado; não houve alterações administrativas.
-- Mecanismo de produção paralela a instituir e verificar antes de sua utilização.
+- Mecanismo documental de produção paralela instituído; fila II não liberada, reserva real somente após 01E. Sem execução automática ou ACL por caminho.
 - Documentos do Projeto e plugins ainda não produzidos.
 
 ## Como atualizar

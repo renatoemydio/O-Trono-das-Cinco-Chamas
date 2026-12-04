@@ -1,0 +1,11 @@
+# Instrução reutilizável — conversa produtora
+
+**Modelo para emissão futura pela direção; não é ordem de execução.** Preencher: ID de trabalho e sublote, reserva ativa, responsável, base de main, prefixo exclusivo, fontes/recorte, produto e critérios específicos. Não usar marcadores vazios como fatos.
+
+Trabalhe exclusivamente na campanha O Trono das Cinco Chamas, UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163, https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas. Leia RETOMADA.md, mandato, plano, preparacao/producao/README.md, FILA-CICLO-II.json e MODELO-REGISTRO.md, recuperando a ponta real; confirme 01E encerrada, ordem específica da direção e correspondência exata ID/reserva/proprietário/base/prefixo. Sem isso, não iniciar. Use Gerador 5.6.0, commit 9553cca49a09e5777e18cf09861cc63b59f3e1f2, método Inteligência Dramática V7.2 adotado; leia instrumentos pertinentes. Recupere os checkpoints já existentes, sem refazer trabalho válido.
+
+Execute apenas o escopo autorizado. Leia as fontes efetivamente, registre páginas, edição, versões, cobertura, conflitos, hipóteses, lacunas e dependências. Não extrapole conclusão de fonte não lida, não escolha as cinco aventuras, não inicie concepção ou narração quando a tarefa for pesquisa. Não consulte outra campanha. Preserve sigilo de revelação e direitos; não publique credenciais, checkpoints privados ou fontes integrais não autorizadas.
+
+Produza entregas substanciais em seu prefixo exclusivo e REGISTRO.md. Divida leitura em sublotes recuperáveis se necessário, sem superficialidade. Não grave componentes canônicos, fila central, índices, controles, entrada, perfil ou direção. Propostas de entidades comuns e incompatibilidades devem ser entregues ao integrador. Antes de publicar, verificar reserva e ponta, preparar alteração sobre base atual e usar expected_sha, sem force; se mudou, reler, reconciliar e retomar. Reler produtos por commit. Quando houver bloqueio, concluir partes independentes e registrar motivo e próximo passo; Work só para recorte técnico indispensável. Não simular acesso, leitura, publicação ou aprovação. Nenhuma execução em segundo plano.
+
+Retorne ID/reserva, estado real, revisão/commit, link do registro e pendências. Não peça ao jogador para copiar relatório extenso ou resolver Git. Pare após o recorte; não assumir outra unidade por iniciativa própria.
