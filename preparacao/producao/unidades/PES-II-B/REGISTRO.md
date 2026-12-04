@@ -33,3 +33,7 @@ Início publicado: c84e82343de577de27305400e91e84657018c2a9. Fonte original obti
 - [03-EPISODIO-3.md](03-EPISODIO-3.md), pp.38–48 (inclui conclusão da p.48); [04-EPISODIO-4.md](04-EPISODIO-4.md), pp.48–53; mapas internos pp.40 e 51 examinados.
 - Cobertura cumulativa até p.53, episódios 1–4 e introdução; recorte anterior 842a0c0bf4b3257fec7b7feaba8aec63840719bd. Sobreposição na p.48 intencional: conclusão do 3 e início do 4.
 - Próxima leitura p.54 (folha 55), episódio 5 e seguintes. Mapas externos e apêndices pendentes.
+
+### Checkpoint 04 — episódios 5 a 7
+- [05-EPISODIO-5.md](05-EPISODIO-5.md) pp.54–57; [06-EPISODIO-6.md](06-EPISODIO-6.md) pp.58–61; [07-EPISODIO-7.md](07-EPISODIO-7.md) pp.62–74 (mapa p.65 examinado). Cobertura cumulativa até p.74. Recorte anterior 6dae5e1bba32f563dbccc85801d95ed889620d18.
+- Próximo recorte: p.75 (folha 76), episódios 8–9 e apêndices; catálogo de mapas externos e síntese final ainda pendentes. Nenhuma aprovação de adaptação, fato ou mecânica.

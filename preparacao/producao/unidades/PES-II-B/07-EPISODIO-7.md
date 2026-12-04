@@ -1,0 +1,38 @@
+# PES-II-B — Recorte 07: episódio 7
+A Ascensão de Tiamat, pp.62–74 (PDF 63–75). P1, reserva PES-II-B-R01. Mapa p.65 examinado visualmente.
+
+## Atores, causalidade, falsas aparências
+Pp.62–64: Jorgen Pawl, alma do dragão tradicionalista e Iskander, tenente mago, questionam reforma de Severin em favor dos vivos. Para ganhar tempo, Severin encomenda a Magos Vermelhos réplica não funcional da máscara azul e entrega aos tradicionalistas para estudo. Jorgen ignora fraude, permanece leal ao Culto, não necessariamente a Severin. Iskander, suspeitando de envenenamento e assassinatos internos, procura oposição para salvar a própria vida, promete máscara; não sabe ser falsa. Adivinhação pode indicar sinceridade dele sem comprovar autenticidade. Conselho vê grande retorno possível. Mensagem pode chegar por contatos ou intermediário; não predeterminar. Torre a sudeste do Monte Hlim, Xonthal viajou por Zakhara, Kara-Tur, Maztica, estudou magia elemental e espacial/temporal; expulsou aprendizes há mais de século e desapareceu, estado desconhecido (rumor lich não fato). Aldeia de ~300 originada das casas dos aprendizes; reocupação recente, suspeitas, relatos de dragão azul. Medo da destruição da aldeia e labirinto.
+Pp.63–66: defesas por desejos, torre invulnerável na fonte, antividência, entrada em espaço extradimensional. Caminhos externos/voo/escavação não alcançam entrada; varanda protegida. Observadores do culto podem alertar Iskander se percebem chegada. Ele mostra máscara e chave branca em forma de ampulheta da varanda, pretende fugir ao subsolo; enfrenta perseguidor. É possível não ser visto se precaução efetiva. Não tratar morte de Iskander ou falsa máscara como necessariamente já ocorridas em uma adaptação.
+## Cartografia e estrutura
+Mapa p.65, escala 1 quadrado = 10 pés, norte indicado, três conjuntos topologicamente distintos: nós extradimensionais 1–7 (sem continuidade geométrica ordinária), pavimentos circulares 8–13 ligados por círculos T, subsolo 14–23 com corredor e portas secretas. Aparência exterior quadrada não indica forma interna. Nenhuma ligação com Submontanha indicada.
+| Área | Função, mecanismo e consequência |
+|---|---|
+| 1 pp.64,66 | Relógio de sol de oito caminhos; etapas A, B, E, próprio relógio e sebe (sombras mudam); erro leva a nó e retorna à mesma etapa após obter chave/gema; marcas desaparecem; caminhos não funcionam como distância comum; pode sair expressando desejo. Não presumir necessidade de todas as provas; solução direta evita encontros. |
+| 2 p.67 | Piscina, granada e quatro chuuls; fascínio por magia pode distraí-los; risco de paralisia/afogamento. |
+| 3 p.67 | Dois ciclopes e competição de lançar pedra; solução física ou mágica criativa, matar ciclopes não resolve; topázio. |
+| 4 pp.67–68 | Flores carnívoras com pérolas, perigo ao remover; otyughs customizados como plantas imóveis; pérola é condição de saída. |
+| 5 p.68 | Pagoda, dao disfarçado, hospitalidade falsa, vapor venenoso, muralha, recipiente mágico e jade; reconhecer engano e lidar com recipiente/ambiente permite saída; não pressupõe combate. |
+| 6 pp.68–69 | Armaduras animadas recompõem-se; gema de sangue surge em condição aleatória; combate indefinido é risco, saída depende da gema. |
+| 7 p.69 | Gorgon, labirinto interno, sopro petrificante gera diamante temporário; gorgon reaparece se morto; objetivo não é matar. |
+| 8 pp.69–70 | Audiência, cultista morto, sacadas internas e controles; vestígios do trajeto de Iskander, estilo Maztica. |
+| 9 p.70 | Câmaras/quartéis, grupo de cultistas busca Iskander, pode recuar a 11. |
+| 10 p.70 | Antigo santuário Oghma, laboratório de dracoliches, antebraços esqueléticos animados por comando de magos, cultistas fanáticos e notas. |
+| 11 p.70 | Salão, esqueleto incompleto de dragão negro, laboratório/cozinha, cultistas tentam redirecionar visitantes por círculo; não presumir estar em mesmo nível. |
+| 12 pp.70–71 | Observatório, Jorgen e guardas aguardam emboscada; chave em poder dele. Telescópio e lente, notas; chave ativa acesso 14. |
+| 13 p.71 | Quarto compartilhado, pesquisas tradicionalistas. |
+| 14 p.71 | Teletransporte do subsolo, perseguidores mortos e sangue; volta a níveis superiores mas não ao relógio. |
+| 15 pp.71–72 | Dois elementais terra e um fogo obedecem última ordem; trilha de Iskander; baú com glifo/lentidão, pergaminhos protetores limitados; fugir ou usar proteção, não exige destruir guardiões. |
+| 16 p.72 | Laboratório e turbilhão com oito gemas elementais, perturbação convoca elementais; anotações indicam experimentos de fusão. |
+| 17 p.72 | Corredor cósmico, meteoros, queda aparente resulta em reaparecimento 18–21 se não houver retorno por meios próprios; importante para contradizer Taraz. |
+| 18 pp.72–73 | Estudo/biblioteca, portas secretas 19/20, enxames de papel animado desencadeados por abertura; coleção de ~5 mil itens e mapa da Cidade de Latão resistente a fogo, logística de transporte e pesquisa. |
+| 19 p.73 | Observação planar, cristal e bastão de controle, Plano do Fogo. |
+| 20 p.73 | Escrita de grimórios, livros foram com Xonthal, materiais restantes. |
+| 21 p.73 | Reagentes deteriorados, alguns materiais de conjuração úteis. |
+| 22 pp.73–74 | Efreeti Taraz, aprisionado por linha de sal; quer liberdade, mistura verdade (viu Iskander ferido) e mentira (queda infinita, desejo, impossibilidade de ferir). Segurança só fora de sua câmara enquanto confinado; não exigir pacto. |
+| 23 p.74 | Experimento de tempo abandonado, ampulhetas e diamantes de teleporte; Iskander morto por feridas no original, máscara falsa em mãos. |
+Círculos: símbolos de cadeira (8), duas cadeiras (sacadas de 8), cadeira invertida/L (9), retângulo (10), chama (11), estrela (12), ampulheta (13), quadrado (14 trancado), triângulo (saída a 1); p.71 contradiz p.69 ao chamar o símbolo de acesso ao calabouço de ampulheta. Registrar discrepância a resolver com mapa/edição antes da operação. Chave necessária para acesso; sua recuperação de Jorgen não determina morte obrigatória. No labirinto gemas desaparecem ao sair pelo percurso descrito; não inventar saldo de tesouro.
+
+## Culminação local e vínculos
+P.74: Jorgen chama Lennithon por mensagem para recuperar máscara; dragão azul adulto ataca aldeia para pressionar heróis, luta pelo culto mas não quer morrer, retira-se após ferimento severo. Depende de estado e sobrevivência do dragão de I; não pressupor continuidade de adversário já morto. Ações de resgate da aldeia, evitar escalada e preservar testemunhas têm relevância própria; não obrigar entregar ou lutar. Máscara falsificada identificada por especialistas de Waterdeep; possibilidade de suspeita de espionagem no conselho (suspeita não comprovação). Interrogatório e falar com mortos podem esclarecer fraude, mas tradicionalistas não conhecem segredos novos de Severin. Torre permanece objeto de decisão de propriedade no conselho final, não apropriação automática. Nível original 5e não adotado.
+Divergências: cronologia e história de Xonthal, aldeia, controle do culto, Maztica, portal/planos, Oghma, política de 1372; verificar em E. Falsa máscara exige propriedades e detecção verificadas, não inventar imunidade. 3.5: portais, desejos, teleporte, antividência, semiplanos, ações, construtos, gorgon, dao/efreeti, chuuls/ciclopes, dano, veneno, petrificação, recursos de grupo e logística; não converter CD, PV ou tesouro automaticamente. A torre é particularmente incompatível com pressupostos de um ranger solo sem recursos arcanos; privilegiar meios concretos, negociação e possibilidade de abandonar missão. Não elaborar solução final, história alternativa ou garantias.
