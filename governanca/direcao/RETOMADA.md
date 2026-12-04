@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (documentação, estética e configuração protegida de repositório/mídia concluídas; cadastro e vínculo da coleção pendentes); 01D constituída e conferida (fila e protocolo disponíveis, nenhuma unidade liberada). Inteligência Dramática V7.2 permanece adotada.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
+Estado: **01A e 01B concluídas e conferidas; 01C concluída no recorte necessário à pesquisa independente (documentação, estética e configuração protegida de repositório/mídia concluídas; cadastro/vínculo da coleção e Projeto permanecem pendentes para etapa 04); 01D constituída e conferida (fila e protocolo disponíveis, nenhuma unidade liberada). Inteligência Dramática V7.2 permanece adotada.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
 
 ## Ler primeiro
 
@@ -43,8 +43,9 @@ Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (docum
 - Na revisão `9be6a025d0f6e09884cbef133c757930d0a5cc1f`, a direção conferiu a conclusão de 01B.06 e a publicação da autorização e do ato de 01B.07. A retomada técnica em Work concluiu a operação pendente e confirmou a adoção na revisão `c97a4d26453918db61b2921f2276cfb701a4982c`.
 - A direção conferiu a conclusão de 01B.07 na revisão c07c6ad929bee5a73d69a782f2c4aa9054a15e0a: entrada operacional e manifesto de adoção coerentes, método V7.2 adotado, recibo publicado e resultado do leitor oficial documentado. 01B integralmente fechada.
 - A direção conferiu a entrega documental de 01C e a infraestrutura de 01D na revisão `132925d30aa6511a6ab3e75e65f29e134e9d63dd`. 01D constituída, sem liberação de unidades. 01C parcial por operação protegida e confirmação/cadastro da coleção; não repetir os produtos concluídos.
-- **Próximo trabalho autorizado:** finalizar somente as verificações, o cadastro por UUID e o vínculo geral da coleção que ainda faltam em 01C, conforme [PROMPT-01C-RETOMADA.md](PROMPT-01C-RETOMADA.md). A configuração protegida de repositório e mídia já tem recibo publicado.
-- Mantém-se a orientação de lotes mais abrangentes e Chat como padrão. A nova exceção Work é delimitada à 01C operacional, após a falha de DNS registrada em LOTE-01C. Nenhuma frente paralela liberada até decisão de fechamento 01E. Não iniciar pesquisa ou narração.
+- A direção conferiu a retomada de 01C na revisão `c70beb89e79d432bbbeb03b6966ac7d0bd343984`: entrada atualizada, recibo oficial publicado e método preservado. Não repetir a operação. Cadastro/vínculo geral da coleção e Projeto, assim como o vínculo específico de Aelar, seguem pendentes para etapa 04/PES-II-F antes de trabalho mecânico dependente; comprovação de escrita/recuperação de mídia antes da produção que a exigir. A postergação não equivale à conclusão integral desses vínculos. Art. 6.4 do Título II constitucional e seção 1 do fluxo V7.2 permitem construir com lacunas identificadas e conter só o trabalho dependente.
+- **Próximo trabalho autorizado: 01E — consolidação constitutiva e preparação da liberação de pesquisa.** Execute [PROMPT-01E.md](PROMPT-01E.md) em nova conversa Chat. Fechar infraestrutura para frentes independentes sem declarar homologação geral ou prontidão para jogo. Nenhuma pesquisa ou reserva autorizada ainda; a direção emitirá os comandos após conferir 01E.
+- Mantém-se a orientação de lotes abrangentes e Chat como padrão. Encerrada a exceção Work de 01C no recorte efetivamente executado. Não iniciar pesquisa ou narração até comando específico.
 
 ## Pendências conhecidas
 

@@ -68,3 +68,7 @@ O jogador solicitou reunir duas etapas no próximo prompt por considerar os reco
 ## Atualização operacional da Ficha 2.0 — 04/12/2026
 
 Aplicar a deliberação complementar em [MANDATO-E-DELIBERACOES.md](MANDATO-E-DELIBERACOES.md). A revisão da coleção geral não é fixada pela fotografia do Gerador de Campanhas. As frentes de preparação, integração, mestragem e consolidação da ficha recuperam a instalação e a versão em uso quando a operação depender dela, aceitando e conciliando atualizações ordinárias sem refazer etapas. Somente incompatibilidade concreta limita o trabalho dependente. Identidades, escopos, revisão do estado mecânico e efeitos já registrados permanecem protegidos.
+
+## Passagem à pesquisa independente — 04/12/2026
+
+Com a infraestrutura, configuração documental e publicação estabelecidas, a direção autoriza a consolidação 01E para preparar liberação de levantamentos independentes. A confirmação/cadastro/vínculo geral da Ficha 2.0 e do Projeto fica encaminhada à etapa 04/PES-II-F, juntamente com vínculo específico, antes do trabalho mecânico dependente e da geração dos plugins. Escrita/recuperação de mídia a confirmar antes de produção dependente. Não confundir esta passagem com homologação geral, P1 completo ou prontidão de jogo. Fundamentação: Título II constitucional art. 6.4 e fluxo V7.2 §1. Não iniciar pesquisas sem liberação e reserva da direção após 01E.
