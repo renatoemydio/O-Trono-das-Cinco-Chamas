@@ -10,8 +10,8 @@ Produto: Matriz de autoridade mecânica, compatibilidade 3.0/AD&D/5E→3.5, crit
 
 Prefixo exclusivo: `preparacao/producao/unidades/PES-II-G/`.
 
-Estado: reservado pela central de direção, sem execução, leitura ou entrega iniciada. Fonte autorizada e condições: PDFs anexados ao Projeto: D&D 3E — Livro do Jogador 3.5; Livro do Mestre 3.5; Livro dos Monstros 3.5; O Livro Completo do Arcano. Suplementos de Faerûn pertinentes e fontes das edições originais no acervo autorizado, quando necessárias e acessíveis.
+Estado: **em produção** — início real em 04/12/2026, conversa Chat exclusiva. Reserva e identidade confirmadas na ponta 597964e3fa2cadd67ca4a63b05cce0c517679aec. Base de trabalho preservada; comparação com a base mostrou somente liberação e registros de produtores, sem divergência impeditiva. Fonte autorizada e condições: PDFs anexados ao Projeto: D&D 3E — Livro do Jogador 3.5; Livro do Mestre 3.5; Livro dos Monstros 3.5; O Livro Completo do Arcano. Suplementos de Faerûn pertinentes e fontes das edições originais no acervo autorizado, quando necessárias e acessíveis.
 
 Critério de entrega: Indicar regra, página, edição, limites e conflitos; não criar regras da casa, níveis, fichas, estatísticas convertidas ou garantir êxito.
 
-Próximo passo: produtor recuperar ponta, confirmar esta reserva e executar seu comando; atualizar somente este registro e arquivos dentro do prefixo. Nenhum ID canônico, ação mecânica ou estado de jogo emitido.
+Checkpoint inicial: comando, mandato, fila, registro, protocolo e fluxo recuperados. Pesquisa por recortes de regras básicas 3.5, suplementos pertinentes, conversão e solo. Próximo recorte: Livro do Jogador, caps. 1–10, e Livro do Mestre, caps. 1–6/8, com Livro dos Monstros e Arcano; registrar páginas e limites em matriz. Atualizar somente este registro e arquivos dentro do prefixo. Nenhum ID canônico, ação mecânica ou estado de jogo emitido.
