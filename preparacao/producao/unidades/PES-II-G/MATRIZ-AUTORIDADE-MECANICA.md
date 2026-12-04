@@ -72,7 +72,7 @@ LMo glossário pp. 306–317 e LM pp. 289–300: redução de dano, resistência
 
 | Núcleo | Regra e análise | Fonte e restrição |
 |---|---|---|
-| PV e morte | A 0 PV, debilitado (disabled: atividade limitada); −1 a −9, morrendo; −10, morto. Estabilização por regra (10%/rodada, perda de PV quando falha), Cura ou magia cabível; dano maciço de 50 pode impor Fortitude CD 15 ou morte. | LJ pp. 123–125. Não aplicar testes de morte de 5E; solo não pressupõe terceiro capaz de estabilizar. |
+| PV e morte | A 0 PV, incapacitado (disabled: atividade limitada); −1 a −9, morrendo; −10, morto. Estabilização por regra (10%/rodada, perda de PV quando falha), Cura ou magia cabível; dano maciço de 50 pode impor Fortitude CD 15 ou morte. | LJ pp. 123–125. Não aplicar testes de morte de 5E; solo não pressupõe terceiro capaz de estabilizar. |
 | Recuperação | Descanso noturno adequado cura naturalmente 1 PV/nível; repouso completo de um dia, o dobro; dano de atributo segue ritmo próprio; dano não letal recupera conforme regra. Tratamento prolongado depende de cuidador e perícia. | LJ pp. 123–125 e perícia Cura no cap. 4. Não restaurar integralmente PV, atributos ou usos só por dormir. |
 | Morte e retorno | Magias de retorno têm requisitos, custos e consequências; LM pp. 41–42 discute perda de nível/XP. | Consultar magia exata, serviço realmente disponível, religião e situação do corpo. Não conceder ressurreição preventiva ou gratuita. |
 | Carga e exploração | Peso, carga, velocidade, armadura, iluminação, terreno, marcha e tempo real de atividade. Objetos têm dureza, PV e regras de dano. | LJ pp. 139–144; LM pp. 57–101 (masmorra, terreno, clima, urbano). Não dispensar suprimentos, nem inventar cargas ou tempos arbitrários. |
