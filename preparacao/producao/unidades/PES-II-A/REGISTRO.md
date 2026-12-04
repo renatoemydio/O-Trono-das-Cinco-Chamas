@@ -15,3 +15,10 @@ Estado: **em produção** — início real 04/12/2026, conversa Chat exclusiva. 
 Critério de entrega: Cobrir todos os capítulos e apêndices pertinentes, indicar páginas/edição, lacunas de acesso, não decidir adaptações ou encaixes; interface com B.
 
 Próximo passo: concluir recuperação dos instrumentos e obter conteúdo autenticado do PDF e mapas; iniciar leitura pela primeira página e publicar dossiês incrementais. Nenhum ID canônico, ação mecânica ou estado de jogo emitido.
+
+
+## Checkpoint de pesquisa — recorte 1
+- PDF autenticado e aberto: 97 páginas, bytes e SHA-256 conferidos. Introdução e episódios 1–2, p.5–19/PDF 6–20, lidos e analisados; elementos pré-textuais e índice PDF 1–5 inspecionados. Produto [DOSSIER-01.md](DOSSIER-01.md).
+- Mapas: 13 arquivos de jogador + 13 de mestre localizados e obtidos por bytes autenticados; correspondência visual por completar. Sem cópia de fonte ao GitHub.
+- Acesso a fonte e publicação em Chat funcional. Instrumentos de fluxo, fundamentação, mandato, plano, retomada, fila, protocolo, modelo e ordem recuperados; eventuais trechos truncados na visualização de governança devem ser relidos no corte, não se presumem integralmente inspecionados.
+- Próxima leitura: episódio 3, p.20/PDF 21 em diante; ainda faltam episódios 3–8, apêndices A–C, encerramento, inventário cartográfico e interfaces completas. Estado em produção; não entregue. Checkpoint anterior: 3b5a858b3a6233edaedbdd5738f2db00ec66b239.
