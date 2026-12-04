@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01 concluída e conferida pela direção; 01B.02 liberada.** Os dez utilitários operacionais estão incorporados integralmente. Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
+Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.01 concluída e conferida pela direção; 01B.02 concluída, aguardando conferência e nova determinação da direção.** Os dez utilitários operacionais e os 14 instrumentos dramáticos V7.2 estão incorporados integralmente. Constituição formal e adoção ainda pendentes; preparação narrativa não iniciada. Nenhuma sessão jogada.
 
 ## Ler primeiro
 
@@ -13,6 +13,7 @@ Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.0
 
 ## Último lote efetivamente publicado
 
+- [Registro 01B, lote 02](LOTE-01B-02.md): fotografia integral dos 14 instrumentos dramáticos V7.2 na revisão fixada; 269.017 bytes na origem e no destino, 14 blobs idênticos, nenhuma reescrita necessária segundo snapshot_text e a lista completa de 66 fontes. [Manifesto parcial de progresso](MANIFESTO-PARCIAL-01B-02-9553cca.json) com as 14 entradas canônicas e blobs de destino. Commit de entrega: [3b6e44fd93f677339cae4ea3ab953f8cac896813](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/3b6e44fd93f677339cae4ea3ab953f8cac896813). Controle, UUID provisório, configuração e utilitários preservados. 14/66 fontes fotografadas; sem adoção formal.
 - [Registro 01B, lote 01](LOTE-01B-01.md): dez utilitários/teste copiados integralmente da revisão fixada do Gerador, total de 120.776 bytes; todos os blobs e tamanhos conferidos na origem, na árvore candidata e na releitura remota. Commit de entrega: [70d89051db5ed2b8f89290cccebbb279b66279e1](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/70d89051db5ed2b8f89290cccebbb279b66279e1). 10 adições, 85 blobs anteriores preservados, nenhuma exclusão ou alteração na entrega. UUID provisório, bancos vazios e entrada operacional intactos; nenhuma reinicialização ou adoção.
 - [Registro 01A, lote 02](LOTE-01A-02.md): execução do inicializador oficial em Python, com 45 produtos do inicializador e dois ajustes do criador; 44 arquivos novos e três modificados, sem exclusões. Commit de entrega estrutural: [9178a78ccd0bbc05ef224e0a27abbec2f794d882](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/9178a78ccd0bbc05ef224e0a27abbec2f794d882). Todos os 47 blobs conferidos; validação oficial aprovada; cinco bancos, 13 filas livres sem emissão, zero identidades e efeitos, onze índices vazios e catálogos. UUID provisório: `1f5b0631-cee3-42a1-aa4a-b7fb67453163`. Entrada operacional e perfil coerentes; método pendente de ato competente.
 - [Registro 01A, lote 01](LOTE-01A-01.md): 32 modelos estáticos dos seis componentes e auxiliares, incorporados byte a byte conforme identificadores Git e relidos; [commit 60cbfd9b807acf1eca6599e1534ca1811d39f265](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/60cbfd9b807acf1eca6599e1534ca1811d39f265).
@@ -22,12 +23,12 @@ Estado: **Etapa 01A estruturalmente concluída e conferida pela direção; 01B.0
 
 - A direção conferiu o registro 01A-02 e os 47 blobs dos produtos na árvore de main, na revisão 6dfe2fd49b7a44c8b45d6f7efc3f452c7e09ac50. 01A fechada.
 - A direção conferiu a entrega 01B.01 na revisão 1e64fad37693c9769d393c9153c46109dcfd5416: os dez blobs dos utilitários correspondem à fonte oficial. 01B.01 fechada.
-- **Próximo trabalho autorizado: 01B.02 — fotografia dos 14 instrumentos da Inteligência Dramática V7.2.** Execute [PROMPT-01B-02.md](PROMPT-01B-02.md) em nova conversa Chat. Dividir em sublotes se necessário.
-- A fotografia oficial contém 66 fontes: 14 dramáticas, 17 visuais, 12 operacionais e 23 constitutivas históricas do Gerador. O próximo lote abrange somente o primeiro grupo; os demais grupos, o fechamento do manifesto e a adoção formal serão liberados separadamente. Nenhuma frente paralela liberada. Não iniciar narração.
+- O [PROMPT-01B-02.md](PROMPT-01B-02.md) foi executado integralmente. **Próxima ação: retornar à central de direção para conferência da entrega 01B.02 e determinação expressa do próximo lote.** Não há item restante em 01B.02 e não há novo grupo autorizado.
+- A fotografia oficial contém 66 fontes: 14 dramáticas (incorporadas), 17 visuais, 12 operacionais e 23 constitutivas históricas do Gerador (52 pendentes). Os três grupos restantes, o fechamento da fotografia e do manifesto, o ato competente e a adoção formal dependem de comandos separados. Nenhuma frente paralela liberada. Não iniciar narração.
 
 ## Pendências conhecidas
 
-- Modelos documentais estáticos e Controle V2 inicializados, com entrada operacional, UUID provisório e registro vazio. Os dez utilitários/teste estão incorporados e verificados; fotografia dos instrumentos, manifesto de procedência e ato de adoção permanecem pendentes para 01B. Vínculos e demais configurações pertencem às etapas próprias; não há homologação da constituição.
+- Modelos documentais estáticos e Controle V2 inicializados, com entrada operacional, UUID provisório e registro vazio. Os dez utilitários/teste e a fotografia dos 14 instrumentos dramáticos estão incorporados e verificados; os 52 instrumentos restantes, manifesto definitivo de procedência e ato de adoção permanecem pendentes para 01B. Vínculos e demais configurações pertencem às etapas próprias; não há homologação da constituição.
 - Projeto já existe segundo o jogador, mas URL/ID e vínculo técnico ainda não verificados.
 - Coleção Ficha 2.0 identificada; presença de Aelar confirmada pelo jogador, leitura e vínculo técnico ainda pendentes.
 - Fontes principais e mapas localizados por metadados; leitura e compatibilidade ainda pendentes.
