@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: planejamento e deliberações registrados. Constituição formal e preparação narrativa ainda não iniciadas. Nenhuma sessão jogada.
+Estado: Etapa 01A parcialmente executada. Lote 01 (32 modelos documentais estáticos) publicado e conferido. Constituição formal e preparação narrativa ainda não concluídas/iniciadas, respectivamente. Nenhuma sessão jogada.
 
 ## Ler primeiro
 
@@ -11,16 +11,21 @@ Estado: planejamento e deliberações registrados. Constituição formal e prepa
 3. [Biografia original de Aelar](BIOGRAFIA-AELAR-VALETHOR.md)
 4. Este registro e os registros de lote mais recentes no repositório. Quando existir o registro canônico de preparação do Gerador, consultá-lo também.
 
+## Último lote efetivamente publicado
+
+- [Registro 01A, lote 01](LOTE-01A-01.md): 32 modelos estáticos dos seis componentes e auxiliares, incorporados byte a byte conforme identificadores Git e relidos.
+- Commit de entrega: [60cbfd9b807acf1eca6599e1534ca1811d39f265](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/60cbfd9b807acf1eca6599e1534ca1811d39f265). Fonte: Gerador 5.6.0, [9553cca49a09e5777e18cf09861cc63b59f3e1f2](https://github.com/renatoemydio/Gerador-de-Campanha/commit/9553cca49a09e5777e18cf09861cc63b59f3e1f2).
+- Documentos originais de direção preservados; somente a retomada foi atualizada e o registro de lote foi acrescentado.
+
 ## Próxima ação
 
-- Ciclo I, Etapa 01A — constituição do modelo documental V2.
-- Prompt autorizado: [PROMPT-01A.md](PROMPT-01A.md). O jogador deverá executá-lo numa nova conversa Chat dentro do Projeto da campanha.
-- Nenhuma frente paralela liberada ainda. Não emitir prompt de 01B até conferir a entrega 01A ou determinar o próximo lote 01A.
-- Ao retomar a direção: verificar o estado real de main, os produtos gravados, a versão e as pendências. Se 01A estiver parcialmente concluída, emitir prompt específico de continuidade; se concluída, emitir 01B. Não pedir novamente decisões já documentadas.
+- Ciclo I, Etapa 01A, **lote 02 — inicialização estrutural do Controle V2**. Ler [PROMPT-01A.md](PROMPT-01A.md) e [LOTE-01A-01.md](LOTE-01A-01.md); recuperar a ponta e a fonte fixada. Produzir entrada operacional, UUID provisório, cinco cadastros e derivados, filas sem emissão e manifesto de método pendente conforme inicializador oficial; ajustar nome e perfil estritamente conforme o criador. Não antecipar adoção, vínculos ou preparação.
+- A central de direção determinará o próximo comando. Não emitir prompt 01B até conferir a conclusão de 01A. Nenhuma frente paralela liberada.
+- Limitação real: DNS impediu clone local; conector GitHub funcionou. Priorizar Chat para a próxima operação e delimitar eventual exceção apenas à inicialização.
 
 ## Pendências conhecidas
 
-- Esqueleto do Gerador, instrumentos, ato de adoção, identidades e configurações ainda não constituídos.
+- Modelos documentais estáticos incorporados; inicialização de Controle e entrada operacional pendentes (01A lote 02). Utilitários, instrumentos e manifesto de procedência, ato de adoção, vínculos e demais configurações ainda pendentes conforme as etapas próprias.
 - Projeto já existe segundo o jogador, mas URL/ID e vínculo técnico ainda não verificados.
 - Coleção Ficha 2.0 identificada; presença de Aelar confirmada pelo jogador, leitura e vínculo técnico ainda pendentes.
 - Fontes principais e mapas localizados por metadados; leitura e compatibilidade ainda pendentes.
