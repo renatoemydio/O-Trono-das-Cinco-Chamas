@@ -1,0 +1,62 @@
+# Plano de execução — preparação integral em Chat
+
+Data: 04/12/2026. Substitui a proposta de execução linear em Work. Autoridade: [mandato e deliberações](MANDATO-E-DELIBERACOES.md).
+Estado: plano aprovado em seus princípios; implementação técnica do paralelismo pendente de constituição e verificação. Não é adoção formal dos instrumentos nem preparação ficcional concluída.
+
+## 1. Coordenação
+
+A direção informa ao jogador apenas o próximo lote autorizado e os prompts completos correspondentes, com indicação de quais podem ser abertos simultaneamente e quais dependem de fechamento. Não fornecer centenas de prompts antecipadamente. A quantidade de conversas não constitui meta nem teto; 300 ou mais são admissíveis. Cada chat produz uma unidade verificável ou parte coerente, persiste e informa o ponto de retomada. Não delegar ao jogador a administração técnica da fila, a elaboração dos prompts ou a resolução rotineira de conflitos de Git. O jogador inicia os chats; nenhuma execução em segundo plano é pressuposta.
+
+Chat é o padrão inclusive para operações GitHub, Drive, ficha, escrita e execução Python quando disponível. Dividir em lotes menores, usar conectores e utilitários disponíveis, examinar alternativas antes de recorrer a Work. Work só para bloqueio concreto e delimitado (por exemplo, se acesso aos bytes de fonte, ferramenta local ou publicação de plugin for inviável em Chat após tentativas razoáveis). Registrar a causa, não mover automaticamente toda a etapa. Não simular publicação, leitura integral ou vínculo.
+
+## 2. Ciclos e dependências
+
+| Ciclo | Macroetapas anteriores | Passagem |
+|---|---|---|
+| I Constituição | 01A–01E | Sequencial até estrutura, instrumentos, fila e mecanismos compatíveis |
+| II Pesquisa/fundamentação P1 | 02, 03, 04, 05; levantamentos independentes de 09, 10, 14, 18 | Paralelizar pesquisa por fonte, ficha, regras, história, cartografia, Waterdeep e Submontanha; consolidar fundamentos antes de concepção dependente |
+| III Concepção P2/P3 | 06 seleção; 07 núcleo e trama; 08 progressão | Sequencial no núcleo comum. Estudos independentes podem continuar. Definir unidades, pressupostos, agentes e interfaces, possíveis consequências, geografia e progressão solo |
+| IV Produção P4.N | 09 Atlas, 10 Waterdeep, 11 demais regiões, 12 NPCs/agentes, 13 primárias (Tiamat e cinco grandes aventuras), 14 Submontanha, 15 concepção secundárias, 16 produção secundárias; 18 visual | Paralela por lotes definidos após aprovação de dependências; conceber estoque secundário antes de produzir suas unidades. Cidades e NPCs têm autoridade própria. Não depender de uma ação futura como fato consumado. |
+| V Integração P5 | 17 conciliação, 18 fechamento visual, 19 documentos do Projeto e plugins, 20 auditoria | Conciliação contínua e fechamento sequencial. Preparar documentos independentes em paralelo quando possível, finalizar vínculos/versões só após base confirmada. |
+| VI Abertura | 21 | Preparar a primeira sessão após homologação; iniciar apenas por autorização do jogador. |
+
+A divisão pode ser refinada pela direção conforme fontes e dependências reais, sem alterar escopo aprovado. Na primeira fase, respeitar a versão 5.6.0 e método V7.2 identificados, verificar a revisão operacional e formalizar a adoção segundo o contrato. Não inventar equivalência dos 807 campos históricos. Não consultar a campanha O Segundo Despertar.
+
+### Ciclo II — frentes inicialmente previstas
+
+A: Tirania volume I; B: Tirania volume II; C: catálogo das aventuras extensas candidatas; D: fontes de Undermountain; E: Faerûn 1372 CV; F: Aelar e ficha existente; G: regras 3.5, conversão e solo; H: cartografia; I: fontes urbanas Waterdeep; J: perfil visual. A direção dividirá cada frente em lotes de tamanho compatível com Chat e emitirá os prompts apenas quando liberadas. Pesquisa pode ocorrer em paralelo, conclusão de decisões dependentes e registro P1 por integração. Não publicar títulos das cinco escolhidas ao jogador salvo necessidade de consulta.
+
+### Ciclo IV — produção paralela
+
+Unidades primárias de Tiamat e das cinco grandes aventuras, secundárias (30), níveis e setores da Submontanha, distritos de Waterdeep, demais cidades/regiões, personagens importantes, facções e processos, cartografia e famílias visuais. Não impor número de cenas, páginas ou sessões para chamar uma aventura de completa; cada unidade deve possuir profundidade e material jogável. Se exigir dez chats, dividir em dez ou mais. Distribuir por recortes previamente estabelecidos, não simplesmente pedir a várias conversas simultâneas que executem "a próxima unidade" sem reserva.
+
+## 3. Controle de paralelismo e concorrência
+
+O Gerador possui seis componentes e cinco controles com proprietários e regras de revisão; respeitar os contratos. A fila de produção não substitui os cinco bancos nem cria segunda fonte de verdade. Implementar como instrumento de coordenação em Preparação, com remissões para os documentos canônicos.
+
+Proposta operacional: uma direção/integrador de cada vez na base oficial main; cada chat produtor recebe ID de unidade de produção (distinto do ID canônico da entidade/aventura quando ainda não emitido), escopo, ramo ou caminho exclusivo, commit-base, fontes, produtos esperados, dependências, responsável e critério de prontidão. Reservar a unidade antes de iniciar. Emissão de IDs canônicos e atualizações de bancos/índices compartilhados centralizadas segundo contratos, nunca inventar código ou alterar descritores para reservá-lo. O produtor pesquisa e desenvolve no ramo/caminho autorizado; não grava estado da ficha, Livro, cadastros e índices centrais sem mandato. Se identificar nova entidade comum, registrar proposta e dependência para o integrador. As ramificações são públicas e não constituem sigilo.
+
+Ao integrar: reler a revisão atual de main e os produtos, detectar conflitos semânticos (não só conflitos Git), resolver duplicidades, conferir pressupostos, registrar alterações autorizadas e publicar sem sobrescrever trabalho concorrente. Usar atualização não forçada e pré-condições de revisão; se mudou a ponta, reler e conciliar. Não presumir atomicidade entre GitHub, Drive e ficha. Não fazer merge cego de cadastros. Registrar corte, commit, links, estado e próximo passo. Usar uma integração para vários lotes compatíveis quando útil. Se ramificações não forem compatíveis com operação exigida, optar por caminhos de produção exclusivos e consolidação sequencial sem contornar contratos.
+
+Estados operacionais sugeridos: pendente, reservado, em produção, entregue para integração, integrado, bloqueado. Só marcar concluído quando produto real e dependências estiverem conferidos. Uma unidade parcial tem ponto de retomada explícito. Antes da execução paralela, verificar o mecanismo no Ciclo I. Não criar um protocolo de testes burocráticos: validar o necessário durante operações reais de constituição.
+
+## 4. Ciclo I — subdivisão sequencial
+
+| Código | Escopo | Condição de passagem |
+|---|---|---|
+| 01A | Fixar revisão do Gerador e constituir o modelo documental V2 em lotes, preservando governanca/direcao/ | Modelo base identificado, arquivos efetivamente gravados e relidos; registrar faltas e o próximo lote |
+| 01B | Incorporar instrumentos normativos, fontes, utilitários aplicáveis e manifesto de procedência; adotar formalmente método conforme contrato e ato competente | Fontes e ato recuperáveis; configuração preenchida, sem fingir adoção |
+| 01C | Configurar identidade da campanha, vínculos operacionais e perfil visual; identificar Projeto e coleção geral da ficha, sem duplicar o personagem | Identidades e dependências confirmadas ou explicitamente pendentes; vínculo específico será concluído na etapa 04 |
+| 01D | Instituir fila de produção, reserva por unidade, revisão, ramificação/caminho e integração; implementar controle persistente da preparação | Mecanismo utilizável em Chat e compatível com contratos; primeiros lotes de pesquisa delimitados |
+| 01E | Consolidar e fechar constituição; conferir configuração, fontes, documentos, controles e disponibilidade de ferramentas | Liberar exclusivamente frentes independentes do Ciclo II; dependências impeditivas registradas |
+
+As subdivisões podem exigir múltiplos chats. A direção decide o próximo lote após ler o retorno efetivo. Não iniciar Ciclo II por conta própria enquanto a constituição necessária não tiver sido concluída. A primeira ação autorizada neste momento é 01A, conforme [prompt registrado](PROMPT-01A.md).
+
+## 5. Registro e retomada
+
+- governanca/direcao/ contém memorial de decisões, biografia original, plano, prompts emitidos e ponte de retomada. Preservar registros e versionamento Git. A próxima conversa não precisa da transcrição integral do chat.
+- Preparação contém fila, produtos e checkpoints P1–P5 de preparação conforme Gerador, e não acontecimentos de jogo. Histórico pertence a fatos efetivamente jogados e permanece sem sessões.
+- Atualizar [RETOMADA.md](RETOMADA.md) em cada mudança de direção e fechamento de lote pela coordenação, indicando a revisão atual ou o link exato de registro mais recente. Produtores usam seus próprios registros exclusivos; não concorrem pelo mesmo arquivo.
+- Novas deliberações materiais do jogador: registrar imediatamente em documento datado ou atualização versionada do memorial, distinguir decisão humana de proposta técnica; manter texto anterior recuperável. Não inventar transcrição de mensagens que não estejam acessíveis.
+- Toda conversa reporta resultado, pendências/bloqueios e links/caminhos dos produtos. A direção recupera do GitHub antes de emitir novos comandos. Não depender de cópia manual de resultados extensos; o jogador só precisa informar conclusão ou bloqueio.
+- Segredos narrativos não exigem criptografia ou acesso privado; não antecipá-los durante a narração. Não publicar credenciais nem material cuja redistribuição não seja autorizada.
