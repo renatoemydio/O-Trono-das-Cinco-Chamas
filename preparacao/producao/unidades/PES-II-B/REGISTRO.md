@@ -37,3 +37,7 @@ Início publicado: c84e82343de577de27305400e91e84657018c2a9. Fonte original obti
 ### Checkpoint 04 — episódios 5 a 7
 - [05-EPISODIO-5.md](05-EPISODIO-5.md) pp.54–57; [06-EPISODIO-6.md](06-EPISODIO-6.md) pp.58–61; [07-EPISODIO-7.md](07-EPISODIO-7.md) pp.62–74 (mapa p.65 examinado). Cobertura cumulativa até p.74. Recorte anterior 6dae5e1bba32f563dbccc85801d95ed889620d18.
 - Próximo recorte: p.75 (folha 76), episódios 8–9 e apêndices; catálogo de mapas externos e síntese final ainda pendentes. Nenhuma aprovação de adaptação, fato ou mecânica.
+
+### Checkpoint 05 — episódios 8–9 e apêndices
+- [08-EPISODIO-8.md](08-EPISODIO-8.md) pp.75–77, [09-EPISODIO-9.md](09-EPISODIO-9.md) pp.78–88 (mapas pp.80,84), [10-APENDICES.md](10-APENDICES.md) pp.89–95 e folhas 97–98. Matriz C examinada visualmente. Volume integral lido, incluindo preliminares e pós-texto; cobertura contínua p.4–95 e 98 folhas verificadas. Recorte anterior 9b23de675d2974de8737cb84649f1e813f8abbb0.
+- Sete mapas externos obtidos e inspecionados; hashes reais dos sete originais conferem com metadados de ambas as pastas. Próximo e último recorte: inventário cartográfico e síntese transversal, registrar lacunas e verificar publicação integral. Nenhuma conversão ou escolha de desfecho.
