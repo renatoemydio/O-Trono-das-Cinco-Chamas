@@ -22,3 +22,8 @@ Próximo passo: concluir recuperação dos instrumentos e obter conteúdo autent
 - Mapas: 13 arquivos de jogador + 13 de mestre localizados e obtidos por bytes autenticados; correspondência visual por completar. Sem cópia de fonte ao GitHub.
 - Acesso a fonte e publicação em Chat funcional. Instrumentos de fluxo, fundamentação, mandato, plano, retomada, fila, protocolo, modelo e ordem recuperados; eventuais trechos truncados na visualização de governança devem ser relidos no corte, não se presumem integralmente inspecionados.
 - Próxima leitura: episódio 3, p.20/PDF 21 em diante; ainda faltam episódios 3–8, apêndices A–C, encerramento, inventário cartográfico e interfaces completas. Estado em produção; não entregue. Checkpoint anterior: 3b5a858b3a6233edaedbdd5738f2db00ec66b239.
+
+
+### Checkpoint 02 — episódios 3–4
+- Leitura integral do recorte p.20–38 (PDF 21–39), incluídos os 12 eventos opcionais, os eventos planejados, o elenco e divergências internas. Produto: [DOSSIER-02.md](DOSSIER-02.md).
+- Checkpoint anterior: `6e34e7e28b975c07c7d3b1d999d00123ce87f8b6`. Continuidade: p.39/PDF40, episódio 5. Estado em produção; nada convertido ou canonizado.
