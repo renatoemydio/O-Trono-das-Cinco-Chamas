@@ -2,7 +2,7 @@
 
 Atualização: 04/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (documentação e estética constituídas, config-update e cadastro/vínculo pendentes); 01D constituída e conferida (fila e protocolo disponíveis, nenhuma unidade liberada). Inteligência Dramática V7.2 permanece adotada.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
+Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (documentação, estética e configuração protegida de repositório/mídia concluídas; cadastro e vínculo da coleção pendentes); 01D constituída e conferida (fila e protocolo disponíveis, nenhuma unidade liberada). Inteligência Dramática V7.2 permanece adotada.** A fotografia definitiva reúne 66 fontes. A constituição e a homologação geral seguem pendentes. Preparação narrativa e sessões de jogo ainda por iniciar.
 
 ## Ler primeiro
 
@@ -13,9 +13,11 @@ Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (docum
 
 ## Último lote efetivamente publicado
 
+- [LOTE-01C — retomada operacional](LOTE-01C.md): `config-update` de repositório e mídia publicado em [2a5cbb3](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/2a5cbb36b7b300129589517282269599489a36e5). [Entrada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/2a5cbb36b7b300129589517282269599489a36e5/configuracao/entrada-operacional.json) e [recibo](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/2a5cbb36b7b300129589517282269599489a36e5/controle/operacoes/recibos/f665bca2b705a688b21ff126aa639c3148792d53b92875b05656e4fd327a8356.json) conferidos. O destino está registrado com `verified: false`, pois a prova disponível confirma a localização e a leitura. Cadastro e vínculo geral da coleção continuam pendentes.
+
 - [LOTE-01D — infraestrutura de produção paralela](LOTE-01D.md): fila inicial de dez unidades do Ciclo II, protocolo, registro individual e instruções de produtor/integrador publicados em [preparacao/producao/](../../preparacao/producao/README.md). Todos os itens nao-liberada, sem reserva ou execução. Isolamento por caminhos exclusivos e integração sequencial; nenhuma frente liberada. Base 01C: [35e6da4](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/35e6da4d5b2a1f7a72429a183c66d35434c85d0d).
 
-- [LOTE-01C — checkpoint documental](LOTE-01C.md): configuração particular, fontes, vínculos conhecidos, acervo e estética C registrados; entrada protegida não atualizada por falha DNS do clone; cadastro da coleção e URL/ID técnico completo pendentes. 01D independente pode prosseguir; 01E e pesquisa não liberadas.
+- [LOTE-01C — checkpoint documental](LOTE-01C.md): configuração particular, fontes, vínculos conhecidos, acervo e estética C constituídos no corte anterior. A falha de DNS do clone em Chat foi resolvida na retomada operacional acima.
 
 - [Registro 01B, lote 07 — execução concluída](LOTE-01B-07.md): a operação oficial `method-adopt` publicou [a entrada operacional](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/c97a4d26453918db61b2921f2276cfb701a4982c/configuracao/entrada-operacional.json), [o manifesto de adoção](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/c97a4d26453918db61b2921f2276cfb701a4982c/governanca/MANIFESTO-ADOTADOS.md) e [o recibo](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/c97a4d26453918db61b2921f2276cfb701a4982c/controle/operacoes/recibos/c6bcf4fc5c023a6ad783b2cc2d94c074d97db43908e30d99d5f70eff1b64cf61.json) no commit [c97a4d26453918db61b2921f2276cfb701a4982c](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/c97a4d26453918db61b2921f2276cfb701a4982c). O leitor oficial confirmou `adopted`, V7.2, e a integridade do ato e da fonte. A autorização e o ato permanecem registrados em [5489e8684c2835e1e13cb4cd47fd5c268dbc7098](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/5489e8684c2835e1e13cb4cd47fd5c268dbc7098).
 
@@ -41,7 +43,7 @@ Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (docum
 - Na revisão `9be6a025d0f6e09884cbef133c757930d0a5cc1f`, a direção conferiu a conclusão de 01B.06 e a publicação da autorização e do ato de 01B.07. A retomada técnica em Work concluiu a operação pendente e confirmou a adoção na revisão `c97a4d26453918db61b2921f2276cfb701a4982c`.
 - A direção conferiu a conclusão de 01B.07 na revisão c07c6ad929bee5a73d69a782f2c4aa9054a15e0a: entrada operacional e manifesto de adoção coerentes, método V7.2 adotado, recibo publicado e resultado do leitor oficial documentado. 01B integralmente fechada.
 - A direção conferiu a entrega documental de 01C e a infraestrutura de 01D na revisão `132925d30aa6511a6ab3e75e65f29e134e9d63dd`. 01D constituída, sem liberação de unidades. 01C parcial por operação protegida e confirmação/cadastro da coleção; não repetir os produtos concluídos.
-- **Próximo trabalho autorizado: finalizar somente os recortes pendentes de 01C.** Executar [PROMPT-01C-RETOMADA.md](PROMPT-01C-RETOMADA.md). Work excepcional para operação protegida que exige clone íntegro e para dependências operacionais desse mesmo recorte, preservando Chat como regra. Não repetir 01B, 01D, nem avançar para 01E.
+- **Próximo trabalho autorizado:** finalizar somente as verificações, o cadastro por UUID e o vínculo geral da coleção que ainda faltam em 01C, conforme [PROMPT-01C-RETOMADA.md](PROMPT-01C-RETOMADA.md). A configuração protegida de repositório e mídia já tem recibo publicado.
 - Mantém-se a orientação de lotes mais abrangentes e Chat como padrão. A nova exceção Work é delimitada à 01C operacional, após a falha de DNS registrada em LOTE-01C. Nenhuma frente paralela liberada até decisão de fechamento 01E. Não iniciar pesquisa ou narração.
 
 ## Pendências conhecidas
@@ -49,7 +51,7 @@ Estado: **01A e 01B concluídas e conferidas; 01C parcialmente concluída (docum
 - Os modelos documentais, o Controle V2, a fotografia e a adoção do método estão concluídos. A constituição e a homologação geral da instância, os vínculos e as demais configurações aguardam as etapas próprias.
 - Projeto ChatGPT existente identificado por nome e ID observado nos metadados do Projeto; URL exata e vínculo formal ainda não confirmados.
 - Coleção Ficha 2.0: modo conta, contrato 1, instalação já identificada. A direção verificou app_revision 58 tanto no serviço vivo quanto no manifesto mais recente da main do Gerador. A revisão não será fixada; atualizações ordinárias aceitas e conciliadas conforme decisão expressa do jogador no [mandato](MANDATO-E-DELIBERACOES.md). App ID real e acesso de Gerador/cadastro por UUID ainda pendentes. Presença de Aelar confirmada pelo jogador; leitura e vínculo específico na etapa 04. Divergência da fotografia 57 não é bloqueio.
-- Destinos do Drive e estrutura confirmados por metadados/listagem. Fontes principais e mapas localizados no mandato; leitura e compatibilidade ainda pendentes. config-update de repositório/mídia bloqueado por DNS no clone Chat.
+- Destinos do Drive e estrutura confirmados por leitura de metadados e listagem. O destino de mídia está na entrada operacional, com verificação de escrita/recuperação pendente. Fontes principais e mapas localizados no mandato; leitura e compatibilidade ainda pendentes.
 - Repositório público; não conceder escrita a terceiros. Verificação integral de colaboradores não disponível pelo conector examinado; não houve alterações administrativas.
 - Mecanismo documental de produção paralela instituído; fila II não liberada, reserva real somente após 01E. Sem execução automática ou ACL por caminho.
 - Documentos do Projeto e plugins ainda não produzidos.
