@@ -18,3 +18,7 @@ Tentativa real `git ls-remote https://github.com/renatoemydio/O-Trono-das-Cinco-
 - Não iniciar 01E. O trabalho de fila 01D independente pode prosseguir conforme comando; todas as frentes continuam não liberadas.
 
 Nenhuma alteração em Gerador, entrada protegida, controles, manifesto de procedência ou adoção, biografia, ficha, histórico, plugins ou Drive. Nenhum arquivo temporário criado no armazenamento do usuário. Este registro e RETOMADA integram o checkpoint documental, não recibo oficial de config-update.
+
+## Complemento da direção — 04/12/2026
+
+01C documental e estética conferidas; 01D constituída independentemente. A observação de revisão 58 frente à fotografia 57 não é impedimento. O jogador determinou expressamente que o Gerador de Fichas não seja congelado em uma revisão; a direção verificou a mesma revisão 58 na instalação viva e no manifesto BASE-COLECAO.json atual da main do Gerador. Aplicar a política registrada no mandato, sem nova instalação, atualização forçada ou nova adoção do método. A pendência é de vinculação técnica, não de versão. Mantêm-se o recorte protegido config-update de repositório/mídias e a identificação/cadastro da coleção geral. Não repetir os produtos documentais nem a infraestrutura de 01D. A ficha de Aelar continua reservada à etapa 04.

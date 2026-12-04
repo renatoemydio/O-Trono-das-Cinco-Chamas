@@ -66,3 +66,13 @@ Natureza: registro fiel das decisões e requisitos do jogador, não transcriçã
 > "E se você descrição de cem a duzentas e poucas conversas, pode ser trezentas. Eu quero que fique um trabalho excepcional"
 
 A última orientação substitui a proposta anterior de executar em Work. Ver [plano de execução](PLANO-DE-EXECUCAO.md) e [retomada](RETOMADA.md).
+
+## Deliberação complementar — atualização contínua da Ficha 2.0 (04/12/2026)
+
+Origem: mensagem expressa do jogador na conversa de direção, após retorno parcial de 01C/01D:
+
+> A versão do Gerador de Ficha não deve ser fixada, pois haverá atualizações constantes. Deve-se, se possível, verificar se se está usando a última versão do gerador, mas se durante o processo houver uma atualização, isso deve ser conciliado e aceito como procedimento normal.
+
+A instalação geral da Ficha 2.0 é serviço evolutivo; não fixar sua revisão de aplicativo como condição permanente da campanha. Antes de operações dependentes da ficha, quando possível, consultar identificar_instalacao_ficha e confrontar a revisão pública, identidade da instalação, contrato e manifesto mais recente BASE-COLECAO.json do Gerador oficial. O manifesto na revisão histórica adotada da campanha é proveniência, não teto da revisão da instalação. Registrar a revisão efetivamente usada como observação datada, não bloqueio. Atualizações ordinárias da mesma instalação são aceitas como procedimento normal; se ocorrerem durante preparação ou jogo, recuperar o estado atual, verificar compatibilidade das interfaces e do motor, conciliar mudanças relevantes e preservar identidade da campanha, ID técnico, revisão seq da ficha, estado mecânico, históricos e operações. Não criar cópias ou reinstalar por mera mudança de versão, não reabrir autorizações ou etapas concluídas, não alterar o código do Gerador por iniciativa própria. Se a mudança de contrato, instalação, escopo, regra ou dados produzir incompatibilidade concreta, limitar somente a operação afetada, registrar a causa e resolver conforme os contratos e autoridade aplicáveis. Não registrar vínculo não verificado nem presumir compatibilidade. O Gerador de Campanhas e a Inteligência Dramática mantêm seus próprios atos e revisões documentais adotados; esta decisão não os substitui.
+
+Consulta da direção em 04/12/2026: a instalação existente respondeu modo conta, contrato 1, app_revision 58; o manifesto [BASE-COLECAO.json na main atual do Gerador](https://github.com/renatoemydio/Gerador-de-Campanha/blob/main/integracoes/ficha-2.0/BASE-COLECAO.json) também indicou app_revision 58 e a mesma instalação/URL. Revisão 57 anteriormente observada é dado histórico. Nenhuma nova instalação ou atualização de software foi executada.

@@ -64,3 +64,7 @@ As subdivisões podem exigir múltiplos chats. A direção decide o próximo lot
 ## Atualização da granularidade dos prompts — 04/12/2026
 
 O jogador solicitou reunir duas etapas no próximo prompt por considerar os recortes anteriores muito curtos. A direção adotará lotes mais abrangentes quando houver dependências compatíveis e capacidade suficiente em Chat. Agrupar operações sequenciais no mesmo comando, com persistência de checkpoints e passagem condicionada aos resultados reais; continuar a dividir quando a complexidade, o volume, uma decisão humana ou um impedimento técnico assim exigir. Não aumentar burocracia nem exigir retorno à direção entre operações já autorizadas conjuntamente. Mantêm-se Chat como padrão, Work como último recurso, integração coordenada e profundidade acima da quantidade de conversas. Primeira aplicação: 01B.06 + 01B.07.
+
+## Atualização operacional da Ficha 2.0 — 04/12/2026
+
+Aplicar a deliberação complementar em [MANDATO-E-DELIBERACOES.md](MANDATO-E-DELIBERACOES.md). A revisão da coleção geral não é fixada pela fotografia do Gerador de Campanhas. As frentes de preparação, integração, mestragem e consolidação da ficha recuperam a instalação e a versão em uso quando a operação depender dela, aceitando e conciliando atualizações ordinárias sem refazer etapas. Somente incompatibilidade concreta limita o trabalho dependente. Identidades, escopos, revisão do estado mecânico e efeitos já registrados permanecem protegidos.
