@@ -10,7 +10,7 @@ Produto: Catálogo de mapas por arquivo, origem, edição, escala, cobertura, or
 
 Prefixo exclusivo: `preparacao/producao/unidades/PES-II-H/`.
 
-Estado: reservado pela central de direção, sem execução, leitura ou entrega iniciada. Fonte autorizada e condições: Pasta Mapas https://drive.google.com/drive/folders/1EAGGB8YltsXsWMVbgvqnY15s5VDX4Yl4, mapas e localizadores em referencias/ACERVO-E-COPIAS.md; Faerûn Interactive Map.pdf 1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_, Sword-Coast-Map_HighRes.jpg 1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3, Mapa_Waterdeep.jpeg 1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA, Baldurs Gate.png 12kYltQKu_HQ7TeDkY3VDNMWT3kQKIhWD. Inventários A e B entregues; encartes de D serão conciliados quando disponíveis.
+Estado: **em-producao**. Início efetivo em 04/12/2026: comando, fila, identidade e reserva conferidos na ponta `88c2e9ac3f870d15ad666789d48d12b49d6d4bc0`; base confirmada ancestral. Recuperação dos inventários A/B na revisão de entrega e exame do acervo próprio autorizados; nenhuma adoção realizada. Fonte autorizada e condições: Pasta Mapas https://drive.google.com/drive/folders/1EAGGB8YltsXsWMVbgvqnY15s5VDX4Yl4, mapas e localizadores em referencias/ACERVO-E-COPIAS.md; Faerûn Interactive Map.pdf 1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_, Sword-Coast-Map_HighRes.jpg 1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3, Mapa_Waterdeep.jpeg 1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA, Baldurs Gate.png 12kYltQKu_HQ7TeDkY3VDNMWT3kQKIhWD. Inventários A e B entregues; encartes de D serão conciliados quando disponíveis.
 
 Critério de entrega: Conferir arquivos reais e geometria sem regenerar geografia; distinguir disponibilidade, leitura e adoção; não copiar mapas integrais publicamente.
 
