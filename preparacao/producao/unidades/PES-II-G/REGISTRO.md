@@ -19,3 +19,7 @@ Checkpoint inicial: comando, mandato, fila, registro, protocolo e fluxo recupera
 ## Checkpoint 1 — matriz mecânica
 
 Em 04/12/2026, leitura por recortes dos quatro livros 3.5 autorizados, dos suplementos de cenário pertinentes e da regra de precedência da errata PHB. Publicado [MATRIZ-AUTORIDADE-MECANICA.md](MATRIZ-AUTORIDADE-MECANICA.md), com autoridades, testes, criação/progressão, ação, combate, magia, monstros, recuperação e recursos. O ZIP completo de erratas não foi recuperado pelo endpoint; verificar errata específica quando necessário. Próximo recorte: fechar comparação AD&D/3.0/5E e análise solo/XP/ND/NE, com fontes reais do acervo. Estado: em produção. Checkpoint inicial: c46fb2ace3cc01999bf7f5a59b5c64a8384e2608.
+
+## Checkpoint 2 — compatibilidade e conversão
+
+Publicado [COMPATIBILIDADE-E-CONVERSAO.md](COMPATIBILIDADE-E-CONVERSAO.md), após consulta real dos dois manuais de conversão e das regras básicas 5E v0.1 do acervo, com identificação por arquivo, hash e recortes. Corrigida localização do glossário brasileiro na matriz. Separadas transição AD&D→3.0, revisão 3.0→3.5 e reconstrução funcional 5E→3.5. Nenhum caso concreto convertido. Checkpoint anterior: 619c46e2b7b8388da521ca8a3284cf100288384e. Próximo: publicar dossiê solo, bibliografia auditável e fechamento da reserva.

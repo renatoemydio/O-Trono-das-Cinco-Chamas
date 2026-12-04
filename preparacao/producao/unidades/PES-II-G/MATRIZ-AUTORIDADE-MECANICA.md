@@ -44,7 +44,7 @@ Ordem de trabalho: mandato da campanha fixa edição e limites; identificar font
 | Oportunidade | Ameaça de quadrados, movimento que deixa quadrado ameaçado e ações provocadoras conforme regra; cobertura e outros impedimentos importam; limite ordinário uma por rodada salvo capacidade. | LJ pp. 117–118, 125–132. Não confundir com sair exclusivamente do alcance ou dar reação genérica; conjurar defensivamente exige Concentração CD 15 + nível da magia. |
 | Posição e manobras | Cobertura, ocultação, flanqueamento, alcance, terreno difícil, agarrar, derrubar, desarmar, investida, retirada e demais manobras possuem requisitos próprios. | LJ pp. 125–138; LM pp. 21–35. Não traduzir empurrões, vantagem e condições de 5E por rótulo apenas; não garantir fuga. |
 | Preparar/adiar | Adiar modifica momento da atuação; preparar consome ação e possui condição de disparo e ajuste de iniciativa conforme regra. | LJ pp. 137–138. Não são turnos adicionais. |
-| Condições | Identificar condição, fonte, duração, efeito sobre CA, testes, capacidade de agir e remoção; atualizar quando efetivamente aplicada. | LM pp. 300–301 e LJ glossário pp. 304–314 da edição inglesa apenas como localização genérica; para edição brasileira consultar glossário/índice e descrição efetiva. Não converter condições por nome nem somar penalidades incompatíveis. |
+| Condições | Identificar condição, fonte, duração, efeito sobre CA, testes, capacidade de agir e remoção; atualizar quando efetivamente aplicada. | LM pp. 299–301 e LJ glossário pp. 254–262; consultar também descrição efetiva. Não converter condições por nome nem somar penalidades incompatíveis. |
 
 ## 4. Magia e efeitos extraordinários
 
@@ -72,7 +72,7 @@ LMo glossário pp. 306–317 e LM pp. 289–300: redução de dano, resistência
 
 | Núcleo | Regra e análise | Fonte e restrição |
 |---|---|---|
-| PV e morte | A 0 PV, incapacitado no sentido da regra (disabled); −1 a −9, morrendo; −10, morto. Estabilização por regra (10%/rodada, perda de PV quando falha), Cura ou magia cabível; dano maciço de 50 pode impor Fortitude CD 15 ou morte. | LJ pp. 123–125. Não aplicar testes de morte de 5E; solo não pressupõe terceiro capaz de estabilizar. |
+| PV e morte | A 0 PV, debilitado (disabled: atividade limitada); −1 a −9, morrendo; −10, morto. Estabilização por regra (10%/rodada, perda de PV quando falha), Cura ou magia cabível; dano maciço de 50 pode impor Fortitude CD 15 ou morte. | LJ pp. 123–125. Não aplicar testes de morte de 5E; solo não pressupõe terceiro capaz de estabilizar. |
 | Recuperação | Descanso noturno adequado cura naturalmente 1 PV/nível; repouso completo de um dia, o dobro; dano de atributo segue ritmo próprio; dano não letal recupera conforme regra. Tratamento prolongado depende de cuidador e perícia. | LJ pp. 123–125 e perícia Cura no cap. 4. Não restaurar integralmente PV, atributos ou usos só por dormir. |
 | Morte e retorno | Magias de retorno têm requisitos, custos e consequências; LM pp. 41–42 discute perda de nível/XP. | Consultar magia exata, serviço realmente disponível, religião e situação do corpo. Não conceder ressurreição preventiva ou gratuita. |
 | Carga e exploração | Peso, carga, velocidade, armadura, iluminação, terreno, marcha e tempo real de atividade. Objetos têm dureza, PV e regras de dano. | LJ pp. 139–144; LM pp. 57–101 (masmorra, terreno, clima, urbano). Não dispensar suprimentos, nem inventar cargas ou tempos arbitrários. |
