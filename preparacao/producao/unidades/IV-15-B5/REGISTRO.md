@@ -1,3 +1,6 @@
 # IV-15-B5-R01 — Registro de produção P4
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Unidade IV-15-B5, reserva real IV-15-B5-R01, responsável Produtor IV-15-B5-R01, base 08e4c097ea376a9ba6e135af4c0ab9bff30788ce; prefixo preparacao/producao/unidades/IV-15-B5/. [Ordem](../../../../governanca/direcao/PROMPT-15-B5.md); [fila](../../FILA-CICLO-IV.json). Escopo: Concepção de 12 secundárias novas na faixa indicativa 15–20+; oferta alta distribuída entre regiões e rotas, sem D e antes/depois da culminação quando plausível. Gate: 09 aceita semanticamente, integração canônica pendente; trabalho independente autorizado, conciliação antes de aceite. Estado reservado, sem execução. Registrar início, fontes, produtos, verificações, dependências e próxima ação. Sem edição canônica, emissão de ID ou jogo.
+
+## Checkpoint 1 — em produção
+Primeiro produto substantivo S01–S04 (quatro propostas, 24 chaves candidatas, sem XP adjudicado) em 01-CONCEITOS-CIRCUITOS-HABITADOS.md. Base semântica e reserva verificadas, pai real 00cf7ef9e13abe4dc8c73561aa46e1877661e0b3; LM 3.5 pp.36–40 (PDF40–44), MM pp.319–320 (PDF323–324), 09/01–05, 08/04–05, G/E, método V7.2 recuperados. Próximo: S05–12 e matriz de prova; este checkpoint não é devolução final.
