@@ -36,3 +36,17 @@ A entrega é exclusivamente neste diretório. A fila central, RETOMADA, demais u
 ## Conferência da entrega
 
 Publicação dos seis produtos e registro: 06378a6e33f5b1028d8a68f1bc42d8626c401a3a. Os sete arquivos foram relidos pelo commit e comparados integralmente com os conteúdos produzidos, sem divergências. A comparação com o pai confirmou somente os sete caminhos da reserva. Os cinco recortes temporários locais do mapa foram excluídos, preservando a fonte original. Este complemento corrige a referência relativa ao comando e registra a verificação; não altera conteúdo de pesquisa nem estado da unidade.
+
+
+## Complemento da reserva PES-II-I-R02 — 05/12/2026
+
+- Reserva vigente: PES-II-I-R02, Produtor PES-II-I — complementação R02, base autorizada 3d7ba965090aaa2aa512e5f53eaf58a2511d3186.
+- Comandos: [retomada](../../../../governanca/direcao/PROMPT-PES-II-I-RETOMADA.md) e [recuperação de entrega](../../../../governanca/direcao/PROMPT-PES-II-I-ENTREGA-R02.md).
+- Pai real e revisão-base esperada desta publicação: 646d4f12b73c03d1217ae57a4e9e99256e81252d; blob anterior do registro 18a1c337465083e317168d3b104f5a859c350382.
+- Estado efetivo: **parcial — retorno anterior recuperado sem produto complementar final; novo recorte documental de interfaces H/D e busca nominal de fontes executado nesta entrega. Não homologado nem integrado.**
+- Produto novo: [07-COMPLEMENTO-INTERFACES-E-LIMITACOES-R02.md](07-COMPLEMENTO-INTERFACES-E-LIMITACOES-R02.md). Distingue histórico recuperado, evidências verificadas nesta entrega, proveniência, edição, páginas/fólios e lacunas.
+- Seis produtos originais preservados, 241 entradas do índice sem alteração. Não foi localizado produto R02 anterior em main, ramo ou busca de commits; contexto anterior disponível apenas por recuperação resumida. Não se alega recuperação de rascunho inacessível.
+- Controle de mapa: identidade material I/H corroborada; escala gráfica local de H incorporada como referência, não datação nem malha tática. Interface de superfície/Submontanha: remetida às leituras e grafo de D-R02, com condições, edição AD&D e limites temporais e geométricos preservados.
+- Bloqueio especializado: consultas nominais adicionais no Drive acessível não retornaram os exemplares de CW 2005, Volo's Guide to Waterdeep, Dragons of Faerûn ou Wyrms of the North; não se afirma ausência em todo o acervo. Sem leitura primária nova. Permanecem lacunas de cobertura urbana, datação editorial/ficcional e questão delimitada em 04. Ação concreta: disponibilizar fontes especializadas autorizadas e preencher apenas o recorte faltante, sem repetir R01.
+- Encaminhamento: entregar à central a evidência realmente produzida e permitir aproveitamento restrito pelo integrador P1 já autorizado; a central decide aceitação/continuidade e estado de fila. Não iniciar seleção, integração própria, P2/P3 ou jogo.
+- Escopo físico da publicação: somente este complemento de REGISTRO.md e o produto 07, no prefixo exclusivo existente. Sem arquivos temporários, alterações de Drive, exclusões ou alterações de outras unidades. O SHA do commit e a verificação pós-publicação serão informados no retorno à central (não se insere autorreferência impossível ao próprio commit).
