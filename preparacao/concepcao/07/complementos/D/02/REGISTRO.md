@@ -1,3 +1,6 @@
 # CON-07-D02-R01 — Registro de produção
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163, 05/12/2026. Reserva real CON-07-D02-R01, responsável Produtor CON-07-D02-R01, base b4ecafe45844951f37c4e3d6a2319ed6ec1f449d; prefixo exclusivo preparacao/concepcao/07/complementos/D/02/. [Ordem](../../../../../../governanca/direcao/PROMPT-07-D02.md), [recebimento MEC](../../../../../../governanca/direcao/LOTE-07-MEC-RECEBIMENTO.md). Escopo: Convergência MEC/03–04 com matéria A/B, recursos de implantação, cronograma, custódia, oportunidade concreta Q8/Q13 e condições de vitória. Estado reservado, sem execução. Produzir checkpoints substantivos e verificação; sem P2 global apto ou P3. Não editar o prefixo pai, outra unidade ou direção.
+
+## Checkpoint 01 — produção substantiva
+05/12/2026. HEAD de abertura 2b6fac0a30847be55c3a0a82ce0e19ef5e225b78; pai efetivo 7535529ca8ac0078ce3012ad537bd42a0f86a510. Reserva e base confirmadas, D histórico somente registro, nenhuma entrega substantiva recuperada no prefixo pai. [Produto 01](01-IMPLANTACAO-MATERIAL.md): contas, fonte original, cenário logístico, cronograma condicional, lacuna patrimonial estrita, adendos de integração. Sem reabrir MEC, sem P2 global. Próximo recorte Q8/Q13 e quadro de interfaces; ainda não entregue.
