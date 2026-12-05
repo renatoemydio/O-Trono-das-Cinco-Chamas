@@ -4,11 +4,15 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Corte c594baa6bec9a7c
 
 | Reserva | Responsável | Recorte | Registro | Estado |
 | --- | --- | --- | --- | --- |
-| CON-07-A-R01 | Produtor CON-07-A-R01 | Rito, máscaras, Hazirawn, emissário/manifestação; Q8/Q13 e prova de intervenção decisiva. | [registro](A/REGISTRO.md) | reservado |
-| CON-07-B-R01 | Produtor CON-07-B-R01 | Severin, Rath, Rezmir, Varram, Galvan, Neronvain; revisão das fichas-base, biografias e recursos pessoais, sem converter artefatos reservados A. | [registro](B/REGISTRO.md) | reservado |
-| CON-07-C-R01 | Produtor CON-07-C-R01 | Polos individuais centrais das cinco obras, C14/Storamere, Q11 e efeitos singulares locais; não duplicar artefatos/rito da Tirania. | [registro](C/REGISTRO.md) | reservado |
-| CON-07-D-R01 | Produtor CON-07-D-R01 | Interfaces econômicas/geográficas/temporais de 03–05, significância C07/C27/B, auditoria de fontes dirigida e data inicial. | [registro](D/REGISTRO.md) | reservado |
+| CON-07-A-R01 | Produtor CON-07-A-R01 | Rito, máscaras, Hazirawn, emissário/manifestação; Q8/Q13 e prova de intervenção decisiva. | [registro](A/REGISTRO.md) | recuperar publicação/resultado |
+| CON-07-B-R01 | Produtor CON-07-B-R01 | Severin, Rath, Rezmir, Varram, Galvan, Neronvain; revisão das fichas-base, biografias e recursos pessoais, sem converter artefatos reservados A. | [registro](B/REGISTRO.md) | recuperar publicação/resultado |
+| CON-07-C-R01 | Produtor CON-07-C-R01 | Polos individuais centrais das cinco obras, C14/Storamere, Q11 e efeitos singulares locais; não duplicar artefatos/rito da Tirania. | [registro](C/REGISTRO.md) | parcial recebido; complemento dirigido |
+| CON-07-D-R01 | Produtor CON-07-D-R01 | Interfaces econômicas/geográficas/temporais de 03–05, significância C07/C27/B, auditoria de fontes dirigida e data inicial. | [registro](D/REGISTRO.md) | recuperar publicação/resultado |
 
 Ordens: [CON-07-A-R01](../../../../governanca/direcao/PROMPT-07-A.md), [CON-07-B-R01](../../../../governanca/direcao/PROMPT-07-B.md), [CON-07-C-R01](../../../../governanca/direcao/PROMPT-07-C.md), [CON-07-D-R01](../../../../governanca/direcao/PROMPT-07-D.md).
 
 A é proprietária de propostas de conversão singular da empresa central e Q8/Q13; B das fichas ordinárias dos dirigentes centrais e campos a recalcular após A; C das fichas e mecanismos locais/Q11; D das interfaces materiais/implantação e verificação de fontes pertinentes. Nenhum produtor escreve em 01–08 nem edita esta coordenação, a fila ou a direção. A/B têm interface de equipamento singular, não dependência para concluir trabalho independente; a integração posterior aplicará sobreposições e conferirá fichas equipadas. Q8/Q13 e Q11 terão consolidação conjunta com D e os produtos já escritos. A central mantém integração exclusiva e autorizará revisão final única após receber os quatro resultados. Não iniciar P3/08 nem jogo.
+
+## Conferência de publicação — 05/12/2026
+
+Corte 44678649dbfe3841dbe94da24961cf86663fd5c9. [Registro da direção](../../../../governanca/direcao/LOTE-07-COMPLEMENTOS-RECEBIMENTO.md). A/B/D sem produtos publicados localizados: [recuperação de entrega](../../../../governanca/direcao/PROMPT-07-RECUPERAR-ENTREGAS.md) nas respectivas conversas originais, com ordens anteriores mantidas. C três produtos parciais recebidos; [complemento localizado](../../../../governanca/direcao/PROMPT-07-C-COMPLEMENTO.md), sem repetir Q11. Nenhuma nova reserva; não editar coordenação pelos produtores. Integração única e parecer final posteriores.

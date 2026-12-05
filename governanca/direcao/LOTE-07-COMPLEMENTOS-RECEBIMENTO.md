@@ -1,0 +1,12 @@
+# Recebimento dos complementos 07 — conferência de publicação e retomada dirigida
+
+Data 05/12/2026. Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Corte 44678649dbfe3841dbe94da24961cf86663fd5c9, árvore 6f6ce2136f1728881804e0fc5a1f148a419f220f, comparação com ee33abf637f9b29477890d9241e9d96ae6fcdd07: um commit, quatro caminhos alterados, exclusivamente C; somente main localizada na listagem de ramos. A direção leu os quatro registros, C/03, C/02 e trechos pertinentes de C/01. Não certifica conclusão de A/B/D por relato de término de chat; os três prefixos têm somente o registro inicial. A recuperação de contexto não forneceu um retorno final comprovado dessas conversas. Não concluir que trabalho válido inexistiu ou foi perdido.
+
+| Reserva | Evidência no corte | Decisão |
+| --- | --- | --- |
+| CON-07-A-R01 | REGISTRO inicial f7282219c2193475c409476a500b50a0f79ebae7 | Manter reserva; recuperar/publicar resultado real na conversa original e concluir recorte faltante. |
+| CON-07-B-R01 | REGISTRO inicial 71e2883f65d2ea15f836f3cec8e8a0441eca2735 | Idem. |
+| CON-07-C-R01 | REGISTRO df5b42e04d56003eb2b0d2ca92899abe06c04001; três produtos, 52.606 bytes (01 35036e0c38cc92ff5bcdfae2e45a816a088135f9; 02 eeea179aeb83a87863b1f1ed483d11fc2b78f02b; 03 b46c0222abb8f29774148f8d6e9533b55eef82ce) | Devolução parcial material recebida: oito dossiês e mecanismos locais com lacunas; correção estrutural Q11 aceita no recorte, não confundir com ficha/viabilidade pronta. Complementar apenas verificação visual, numérica, inventário e regras singulares descritas em 03 §3. Manter mesma reserva/conversa. |
+| CON-07-D-R01 | REGISTRO inicial f6db7bd57aa8857fcf74d7ea1ba66ae6277c5bcf | Manter reserva; recuperar/publicar resultado real e concluir apenas recorte faltante. |
+
+A direção opta por aproveitar as conversas e reservas existentes para não criar outra rodada duplicada. [Recuperação A/B/D](PROMPT-07-RECUPERAR-ENTREGAS.md) serve às três conversas originais, cada uma com sua ordem e prefixo; [complemento C](PROMPT-07-C-COMPLEMENTO.md) é dirigido aos pontos ainda não verificados. Nenhuma nova reserva ou autorização para escrita cruzada. Se houver produto posterior ao corte, verificar sem repetir. Se houver impedimento técnico, registrar causa e produto válido, Work somente no menor recorte necessário. A central só autorizará integração final quando tiver evidências dos resultados e recortes indispensáveis; não iniciar P3/08. A seleção 06 e a matéria R01 preservadas, nenhuma alteração de ficha, regra, mundo, componentes canônicos ou outros projetos.
