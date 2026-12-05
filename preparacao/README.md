@@ -29,3 +29,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## P2 — integração técnica recebida, conclusão material dirigida
 
 [LOTE-07-MEC-RECEBIMENTO](../governanca/direcao/LOTE-07-MEC-RECEBIMENTO.md). [Coordenação](concepcao/07/complementos/README.md). MEC-R01 recebido; D01/D02 são recortes exclusivos restantes antes da integração final P2, ainda não apto. Sem preparação jogável ou fatos.
+
+## P2 — todos os recortes recebidos, consolidação final autorizada
+
+[LOTE-07-D-RECEBIMENTO](../governanca/direcao/LOTE-07-D-RECEBIMENTO.md), [reserva de integração final](concepcao/07/consolidacao/REGISTRO.md). Vinte e nove produtos substantivos de P2 preservados; integrar, resolver ressalvas e publicar Livro/Origem. P2 não apto global até conferência e parecer, nenhuma preparação operacional pronta ou fato jogado.

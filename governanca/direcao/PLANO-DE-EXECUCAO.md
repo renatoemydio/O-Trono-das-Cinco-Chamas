@@ -80,3 +80,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Conclusão de 06 e autorização de 07 — 05/12/2026
 
 [LOTE-06C](LOTE-06C.md) recebe a seleção fundamentada de cinco obras, com substituição por veto material, preservação das outras quatro e viabilidade em princípio. A etapa 07/P2 será executada em lote sequencial abrangente: comparação inicial, prosa profunda de núcleo/trama, causalidade, antagonistas centrais completos e auditoria interna, com checkpoints e subdivisão somente por necessidade real. Os proprietários canônicos serão consolidados pela central após conferência; não antecipar 08/P3. Pendências especializadas localizadas não interrompem matéria independente; preservar protocolo de suficiência de 06C/03 e os limites da ficha. [Ordem](PROMPT-07.md).
+
+## Integração final de 07 — 05/12/2026
+
+[Recebimento D](LOTE-07-D-RECEBIMENTO.md): todos os recortes produtores de P2 recebidos, 29 produtos preservados. Uma única reserva de integração final para concluir dependências e consolidar prosa, fichas, matriz, Livro/Origem e auditoria. Sem nova rodada de revisão geral; usar as decisões particulares autorizadas, distinguir lacuna material de detalhe para produção. [Ordem](PROMPT-07-INTEGRACAO-FINAL.md). Não liberar 08 antes da conferência da central.

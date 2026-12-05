@@ -69,3 +69,7 @@ F-R02 concluída, nove frentes integradas; I especializado permanece etapa 10/us
 ## Recebimento MEC e divisão dos recortes D — 05/12/2026
 
 [LOTE-07-MEC-RECEBIMENTO](../../governanca/direcao/LOTE-07-MEC-RECEBIMENTO.md), corte b4ecafe45844951f37c4e3d6a2319ed6ec1f449d. Integração técnica publicada; D-R02 apenas início. D01/D02 autorizadas com escopos exclusivos; integração final e correções finas posteriores, sem repetir MEC. Não liberar P3 antes de decisão da central.
+
+## Recebimento D e autorização de integração final P2 — 05/12/2026
+
+[LOTE-07-D-RECEBIMENTO](../../governanca/direcao/LOTE-07-D-RECEBIMENTO.md), corte 1faa056d389da127e2076edabebc4366b4b96c4e, recebe seis produtos D e encerra todas as reservas produtoras. A direção delega [integração final única](../../governanca/direcao/PROMPT-07-INTEGRACAO-FINAL.md), com deliberação sobre criação particular finita de meios, prova de intervenção, revisão fina da forma divina, prosa e auditoria. P2 não certificado antes do resultado, sem P3. P1 global parcial, I especializada etapa 10/uso indispensável; lacunas técnicas somente no uso dependente.
