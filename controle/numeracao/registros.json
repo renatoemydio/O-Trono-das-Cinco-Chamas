@@ -214,11 +214,11 @@
       "ordinal": 12,
       "properties": {
         "Classe": "Atlas",
-        "Conferência": "fila inicial vazia",
+        "Conferência": "iv-01-identidades-centrais; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "ATL",
-        "Próximo disponível": "1",
+        "Próximo disponível": "16",
         "Situação": "Livre",
-        "Último emitido": "0"
+        "Último emitido": "15"
       },
       "raw_values": null,
       "property_values": {},
@@ -226,7 +226,30 @@
         "source_key": "git:controle/numeracao/ATL.md",
         "path": "controle/numeracao/ATL.md"
       },
-      "operational_history": []
+      "operational_history": [
+        {
+          "cause": "iv-01-identidades-centrais",
+          "author": "Integrador IV-INT-R01 — publicação Atlas e identidades",
+          "authorization": "Ordem da central de direção IV-INT-R01, 05/12/2026. https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/8098f0e6d90a1c0d38f5d1779d4f552b9c39c43a/governanca/direcao/PROMPT-IV-INT-R01.md",
+          "expected_commit": "a5b1a3d426f0dc78c4484390844bfc7f5e1aa76e",
+          "before": {
+            "Classe": "Atlas",
+            "Conferência": "fila inicial vazia",
+            "Prefixo": "ATL",
+            "Próximo disponível": "1",
+            "Situação": "Livre",
+            "Último emitido": "0"
+          },
+          "after": {
+            "Classe": "Atlas",
+            "Conferência": "iv-01-identidades-centrais; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "ATL",
+            "Próximo disponível": "16",
+            "Situação": "Livre",
+            "Último emitido": "15"
+          }
+        }
+      ]
     },
     {
       "ordinal": 13,
