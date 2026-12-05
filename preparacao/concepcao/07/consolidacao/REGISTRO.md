@@ -1,3 +1,7 @@
 # CON-07-INT-R01 — Registro de consolidação final P2
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Reserva real CON-07-INT-R01, proprietário Integrador CON-07-INT-R01 — consolidação final P2; base 1faa056d389da127e2076edabebc4366b4b96c4e; prefixo exclusivo preparacao/concepcao/07/consolidacao/. [Ordem](../../../../governanca/direcao/PROMPT-07-INTEGRACAO-FINAL.md), [recebimento e deliberação](../../../../governanca/direcao/LOTE-07-D-RECEBIMENTO.md). Estado reservado, sem execução. Escopo: integrar 29 produtos de 07, resolver as dependências finais da concepção, publicar conteúdo e auditoria, consolidar Livro/Origem pelo contrato oficial e devolver exclusividade à central. Sem P3, preparação jogável, registro de jogo, regra nova ou emissão de IDs. Registrar início real, checkpoints, fontes, decisões, provas de publicação e parecer, preservar produtores encerrados. Se houver bloqueio técnico, entregar material e pedido recuperável, sem simular recibo.
+
+## Início efetivo — 05/12/2026
+
+Mandato, ordem, deliberação D, fila e registro confrontados; reserva exclusiva confirmada. HEAD de início `6a0ab0c3bc0bdd51bd8501c850fbe518cf035ed1`. Inventário da árvore: 29 produtos substantivos, registros preservados. Execução iniciada, sem lançamento de jogo, sem P3. Próxima ação: leitura substantiva e integração dos recortes decisivos; publicação protegida do Livro depende de execução real do contrato.
