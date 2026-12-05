@@ -7,3 +7,6 @@ Reserva conferida na coordenação e ordem D01; HEAD imediatamente anterior 2b6f
 
 ## Checkpoint substantivo 02 — 05/12/2026
 HEAD anterior dd4e8459ab4c2c8f61bf2638d838a0a4c85e40bd; produto [02](02-FRETES-E-PROVISOES.md). Balanços de custo/estoque, contratos separados, opções de substituição e retificações Q2/Q3/Q5/Q9. Estado parcial: geografia/calendário e auditoria final do recorte em seguida. O checkpoint 01 permanece preservado.
+
+## Checkpoint substantivo 03 e devolução à direção — 05/12/2026
+HEAD anterior 9da9f898e69e84cc84ec912f26576771ccdc28df; produto [03](03-IMPLANTACAO-E-CALENDARIO.md). Reconsulta dirigida, cálculo de Harptos, autoridade, história, medidas cartográficas do Norte e recorte Delimbiyr; correção explícita do primeiro prazo/frete; interfaces para D02, retificações exatas e auditoria. Estado: recorte D01 entregue para integração central, suficiente em concepção condicional, com ressalva localizada: georreferência dos sítios adaptados, escala de percurso sul completo e comprovação de estoques/contratos no momento operacional. Não declarar P2 global apto. Não executar P3. A direção recebe o recorte e decidirá fechamento; nenhum conteúdo narrativo no retorno ao jogador. Publicação restrita ao prefixo e verificação pós-commit.
