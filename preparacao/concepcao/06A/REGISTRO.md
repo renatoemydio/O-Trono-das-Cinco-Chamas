@@ -1,3 +1,7 @@
 # CON-06A-R01 — Registro de produção reservado
 
 Campanha O Trono das Cinco Chamas, UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Data 05/12/2026. Reserva CON-06A-R01, proprietário Produtor CON-06A-R01, base 30eba866c460b01e9329953e27ad66a7de0e1fda, prefixo exclusivo preparacao/concepcao/06A/. [Comando](../../../governanca/direcao/PROMPT-06A.md) e [deliberação](../../../governanca/direcao/DELIBERACAO-PASSAGEM-06A.md). Estado: reservado, sem execução. Escopo: comparação das candidaturas e composição preliminar de conjuntos de cinco, sem seleção definitiva. Produtos de P1 válidos preservados; F/I com dependências delimitadas. Próxima ação: iniciar conforme ordem, registrar cobertura, produtos, critérios, revisões, lacunas e devolução à central. Nenhuma escolha ou resultado presumido.
+
+## Abertura da execução — 05/12/2026
+
+Estado atual: **em produção**. Mandato PROMPT-06A e deliberação conferidos; ponta real 4d1f05551fe4bd1990148a037aaf16cd377cd720, um commit à frente da base autorizada, contendo a própria liberação e alterações de coordenação, sem conflito com o prefixo reservado. P1 permanece parcial; F-B e I especializado fora do recorte salvo testes de dependência. Método: leitura dos fundamentos, comparação por precedência causal e vetos, exame de conjuntos de cinco, proposta preliminar e testes. Sem seleção final, P2/P3, alteração de ficha ou direção. Este registro constitui checkpoint inicial; somente produtos efetivamente verificados serão declarados entregues.
