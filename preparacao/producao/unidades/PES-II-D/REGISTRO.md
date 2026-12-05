@@ -41,3 +41,9 @@ Reserva ativa PES-II-D-R02, Produtor PES-II-D — complementação R02; base da 
 - Produto: [08-DOSSIE-NIVEL-1-CHAVES-22-42-E-AREAS.md](08-DOSSIE-NIVEL-1-CHAVES-22-42-E-AREAS.md).
 - GUA f.35–58 lidos; as 42 chaves principais e os tipos de áreas de interesse do nível 1 estão analisados em 07–08, com dependências, condições e conferência ampliada do núcleo numerado M1 e AV f.34. Corrigidas precisões pontuais de 06/07 no novo dossiê. Ainda não é grafo exaustivo de cada segmento.
 - Retomar GUA f.59, nível 2. Níveis seguintes, complementos, AV/MON/ENC e conferência cartográfica fina pendentes. Nenhuma seleção, conversão ou adoção.
+
+
+### R02 — checkpoint 04: nível 2, chaves 43–54
+- Produto: [09-DOSSIE-NIVEL-2-CHAVES-43-54.md](09-DOSSIE-NIVEL-2-CHAVES-43-54.md).
+- GUA f.59–76 até fim de 54, confrontação geral M2, topologia interna e vertical, mecanismos, agentes, tesouros, dependências e relações de portal. Correção de distinção espacial da chave 20.
+- Continuidade exata: GUA f.76, chave 55; continuar letras e M2, nível 3 e complementos de GUA; AV, MON e ENC permanecem para análise integral. Estado: complementação em produção, não concluída.
