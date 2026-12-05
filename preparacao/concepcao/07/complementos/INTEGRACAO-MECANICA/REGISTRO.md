@@ -9,3 +9,7 @@ Estado: **execução parcial substantiva; reserva mantida para fechamento e devo
 ## Checkpoint C — oito fichas e mecanismos
 
 Pai real 35833ff41f3ce1ce25c2e81ef116f90a585247ab. [Produto 02](02-FICHAS-LOCAIS-E-MECANISMOS-C.md): remissões completas aos oito blocos locais, decisões de patronato/domínios, equivalências e capacidade dos itens, condições de controle, lacre, efeitos FR e retificação do fantasma. Q11 preservada. A revisão não determina estados de jogo ou cooperação. Pendentes desta reserva: chifre, arquitetura, forma divina, auditoria Q8/Q13 e retorno final. Não declarar P2 apto.
+
+
+## Checkpoint 3 — culminação e forma atuante
+Publicado 03 com arquitetura local, prova de passagem, ficha divina e artefato/serviço. Estimativas de implantação dependem de D e de efetiva disponibilidade. Conflito editorial de duas habilidades e verificação final de graduações individualizados; não presumir solução por decreto. Parecer administrativo final e auditoria a seguir neste prefixo.
