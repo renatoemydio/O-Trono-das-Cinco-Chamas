@@ -93,3 +93,24 @@ O resumo oficial confirma raça, classe e nível do protagonista. A [fundamenta�
 ### Recorte técnico a devolver
 
 O [registro da unidade](REGISTRO.md) explicita o impedimento. A coleção e ler_ficha_2 já foram realmente consultadas e a prova de preservação foi confrontada; não há impedimento de UUID ou necessidade de novo código. Recuperar em Work somente fonte autorizada do motor indicada pelo manifesto (commit 5a5ed4bc4921eabd1fc96bd4daf2874fce9b2e34; revisão observada 59), validar a revisão viva e processar privadamente o checkpoint real de leitura; recuperar a prova de cadastro conciliado em formato autêntico aceito pelo gerador oficial. O código de gerar_ficha.py exige campaign no recibo de cadastro, não a lista campaigns de consultar_colecao; não apresentar projeção manual do envelope como recibo do serviço. Para config-update, confirmar dados reais e preservar todos os campos alheios: par de IDs acima, scope UUID documental, adaptador ficha-2.0-conta, URL base da coleção, ia_project e sheet_app verificados apenas com prova. Obter o pacote isolado pela ferramenta oficial sobre checkout Git íntegro/limpo com HEAD e hashes reais, publicar integralmente com recibo e verificar com o leitor oficial. Nenhuma escrita protegida manual, nenhuma conciliação repetida, nenhuma simulação, nenhum acesso secreto ou checkpoint no repositório. A central recebe parte B parcial e decide apenas a execução protegida restante.
+
+## 5. Complemento técnico — PES-II-F-R02
+
+### Vínculo publicado e verificado
+
+- A direção autorizou o pedido `config-update` direto conforme os Contratos Operacionais V2 §§ 2 e 2A. O pedido usou a prova de conciliação `5c656d4c-079b-4c8c-81c3-d976d5d69582` e a leitura autêntica de PES-II-F-R01, documentada na seção anterior. [Ordem da reserva](../../../../governanca/direcao/PROMPT-PES-II-F-WORK.md).
+- O pai efetivo foi `7b6f2bf4cb4b5f61bbf466451ad98ef7d19d87b4`, já contendo a publicação concorrente de CON-06B-02-R02. Os SHA-256 dos arquivos de entrada e perfil nesse corte eram, respectivamente, `128f50a9047724c8dbf6a02c0524b7a4bc799be934b50077cc345ba6b80f8203` e `5557532b61506751792fe20f9a114e82c505e71f71f2fff3936ef5afe6c3d92c`.
+- A entrada passou a registrar um vínculo de ficha verificado. O perfil recebeu o Projeto de IA e o App da coleção no mesmo pacote. O UUID documental e o escopo são `1f5b0631-cee3-42a1-aa4a-b7fb67453163`. O par de identificadores é o de Aelar e o adaptador é `ficha-2.0-conta`. O recibo registra `effect_execution: false`. [Entrada publicada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/dd3d3e3860c9e0d807c62bd3bffdfa5bbb0dcc7c/configuracao/entrada-operacional.json) · [Perfil publicado](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/dd3d3e3860c9e0d807c62bd3bffdfa5bbb0dcc7c/configuracao/perfil-campanha.json) · [Recibo documental](../../../../controle/operacoes/recibos/a998fdf4df6db08e752fd11e2e76b64cde6c0f86c2106a86d77e998ff61e3d36.json).
+- A conferência releu os três arquivos do commit `dd3d3e3860c9e0d807c62bd3bffdfa5bbb0dcc7c` e confirmou igualdade de bytes com o pacote preparado. O leitor `vinculos_ficha.py` retornou `resolved` para os dois identificadores `3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a`. O escritor reconheceu a causa já registrada e devolveu o mesmo commit sem gerar outro pacote.
+
+### Motor recuperado e condição para a leitura calculada
+
+| Evidência | Resultado nesta reserva |
+| --- | --- |
+| Instalação viva | `appgprj_6b12f3b1c5b081919b2becf8804d763f`, modo conta, revisão observada 59, contrato 1, publicação 5. |
+| Correspondência da fonte | Manifesto `BASE-COLECAO.json`, blob `4d9e156157c37793616eaf1ba2043ba9d6c96464`, e publicação `appgdep_6b13d76c07448191b0bca9f6c1a62d1e` apontam para `5a5ed4bc4921eabd1fc96bd4daf2874fce9b2e34`. |
+| Motor carregado | O carregador oficial de `scripts/operar-campanha.py` validou o pacote de regras e carregou os módulos da publicação. Identificação `ficha-2/sha256:b675002c0f9591740a7d052226ab56554e111e7f4662f1863e986d12fe3e7b05`. |
+| Estado individual | A leitura registrada em R01 sustenta o seq 2 e o SHA-256 `87b9bd39e979ce731303c178f6f9dc9b1595fbcfdb14f71d2fc7d8b050f9a7dd`. No ambiente R02, a consulta à rota de ficha retornou HTTP 403 e o acesso pelo navegador requereu autenticação. |
+| Projeção de Aelar | Pendente até recuperar o checkpoint original por acesso privado ou pela exportação oficial da ficha. Os valores individuais de T09/T10 devem vir do modo de consulta `inspect` com o checkpoint validado. |
+
+A fonte do motor foi recuperada para leitura. O vínculo no GitHub foi a única operação de configuração executada nesta reserva, sem gravação na ficha ou no cadastro do Gerador.
