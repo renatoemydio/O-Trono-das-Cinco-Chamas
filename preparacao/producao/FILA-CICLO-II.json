@@ -12,7 +12,7 @@
   },
   "release": {
     "state": "integracao-parcial",
-    "condition": "P1-INT-R01 conferido: oito unidades integradas; I e F parcialmente incorporadas. Identidade F conciliada e retomada F-R01 liberada para vínculo/leitura. 06A entregue e recebida; 06B/01 e 06B/02 reservadas para qualificação integral da proposta. P1 global parcial; sem seleção definitiva, P2/P3 ou jogo."
+    "condition": "P1 global parcial. Oito frentes integradas; I especializado encaminhado à etapa 10. F: identidade, acesso e integridade confirmados, reserva técnica R02 para projeção e config-update. 06A e 06B/01 recebidas, 06B/02 parcial com retomada exclusiva R02. Sem seleção definitiva ou P2/P3."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
@@ -369,9 +369,9 @@
       "id": "PES-II-F",
       "scope": "Aelar e ficha existente — etapa 04",
       "product": "Conferência de identidade, escopo, revisão e dados mecânicos estritamente necessários conforme etapa 04; referência segura ao proprietário e pressupostos do protagonista.",
-      "owner": "Produtor PES-II-F — rodada 02",
+      "owner": "Operador técnico PES-II-F-R02",
       "source_revision": {
-        "campaign": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "campaign": "44ba990e19562097f409578e0d394f9a0d05fa88",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "Biografia original e mandato no GitHub; coleção geral Ficha 2.0, instalação appgprj_6b12f3b1c5b081919b2becf8804d763f; ficha existente a confirmar",
         "actual_source_revisions": null
@@ -383,36 +383,34 @@
       "exclusive_path": "preparacao/producao/unidades/PES-II-F/",
       "state": "reservado",
       "reservation": {
-        "id": "PES-II-F-R01",
-        "owner": "Produtor PES-II-F — rodada 02",
-        "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
-        "date": "2026-12-04",
-        "scope": "Aelar e ficha existente — etapa 04",
+        "id": "PES-II-F-R02",
+        "owner": "Operador técnico PES-II-F-R02",
+        "base_revision": "44ba990e19562097f409578e0d394f9a0d05fa88",
+        "date": "2026-12-05",
+        "scope": "Projeção mecânica pelo motor correspondente e publicação oficial do vínculo existente",
         "exclusive_path": "preparacao/producao/unidades/PES-II-F/",
-        "authorization": "governanca/direcao/PROMPT-PES-II-F.md"
+        "authorization": "governanca/direcao/PROMPT-PES-II-F-WORK.md"
       },
       "checkpoint": {
         "state": "parcial",
         "path": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
-        "review_cut": "2d940d94bad4b37592fdd02c2817193bd2f045d8",
-        "record_git_blob": "d1d9b63e9205757ccb45dab9bcc4412cd0389925",
-        "note": "Conciliação de identidade aplicada e comprovada (recibo 5c656d4c-079b-4c8c-81c3-d976d5d69582, revisão pública 59 observada). Falta reconsulta de cadastro/escopo, leitura autorizada da ficha original e config-update oficial do vínculo geral/específico. Parte A preservada.",
-        "evidence": "governanca/direcao/REGISTRO-CONCILIACAO-IDENTIDADE-FICHA.md",
-        "evidence_blob": "9214ff6e33a6bfa6e5562fef83f501967d9dcb53"
+        "review_cut": "44ba990e19562097f409578e0d394f9a0d05fa88",
+        "record_git_blob": "81fb3b73164185d90bfeee3ce670c2b4c40fe387",
+        "note": "Leitura autorizada da ficha no UUID conciliado, seq 2 e integridade do checkpoint confirmados. Restam projeção pelo motor oficial correspondente e config-update de vínculo geral/específico. Bloqueio técnico de recuperação de código/clone em Chat; envelope de cadastro deve ser recuperado autenticamente ou usar pedido config-update documentado com dados reais, não fabricar recibo."
       },
       "delivery_criteria": "Aelar único, sem duplicar ou alterar ficha, sem inventar valores; vínculo/consulta comprovados por contrato próprio antes de afirmar leitura mecânica; sem código de acesso ou checkpoint privado em GitHub.",
       "delivery": {
-        "review_cut": "2d940d94bad4b37592fdd02c2817193bd2f045d8",
+        "review_cut": "44ba990e19562097f409578e0d394f9a0d05fa88",
         "record": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
-        "record_git_blob": "d1d9b63e9205757ccb45dab9bcc4412cd0389925",
+        "record_git_blob": "81fb3b73164185d90bfeee3ce670c2b4c40fe387",
         "products": 2,
-        "summary": "Parte A biográfica integrada. Identidade comum conciliada em produção e preservação da ficha confirmada pelo mantenedor; falta leitura e publicação de vínculo.",
-        "pending_integration": "Conciliação de identidade aplicada e comprovada (recibo 5c656d4c-079b-4c8c-81c3-d976d5d69582, revisão pública 59 observada). Falta reconsulta de cadastro/escopo, leitura autorizada da ficha original e config-update oficial do vínculo geral/específico. Parte A preservada.",
+        "summary": "Biografia integrada; conciliação de UUID, acesso de escopo e leitura oficial do checkpoint com hash confirmado. Nenhuma alteração mecânica.",
+        "pending_integration": "Leitura autorizada da ficha no UUID conciliado, seq 2 e integridade do checkpoint confirmados. Restam projeção pelo motor oficial correspondente e config-update de vínculo geral/específico. Bloqueio técnico de recuperação de código/clone em Chat; envelope de cadastro deve ser recuperado autenticamente ou usar pedido config-update documentado com dados reais, não fabricar recibo.",
         "accepted_for_integration": false,
         "partial": true
       },
       "integrated_revision": null,
-      "next_step": "Retomar parte B na conversa original F-R01 conforme PROMPT-PES-II-F-FINALIZACAO.md. Não repetir conciliação, cadastro, transferência ou biografia.",
+      "next_step": "Executar exclusivamente recorte técnico PES-II-F-R02 em Work conforme PROMPT-PES-II-F-WORK.md. R01 encerrada; não reabrir biografia, manutenção ou diagnóstico.",
       "integration": {
         "reservation": "P1-INT-R01",
         "state": "parcial",
@@ -423,8 +421,23 @@
           "preparacao/fundamentos/BASE-MECANICA.md",
           "preparacao/fundamentos/PASSAGEM-CICLO-III.md"
         ],
-        "scope": "Parte A biográfica integrada; conflito de identidade resolvido conforme recibo; vínculo/leitura pendentes para complemento de fundamentos pessoais."
-      }
+        "scope": "Parte A integrada; acesso/leitura confirmados; projeção mecânica e vínculo documental pendentes."
+      },
+      "reservation_history": [
+        {
+          "id": "PES-II-F-R01",
+          "owner": "Produtor PES-II-F — rodada 02",
+          "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+          "date": "2026-12-04",
+          "scope": "Aelar e ficha existente — etapa 04",
+          "exclusive_path": "preparacao/producao/unidades/PES-II-F/",
+          "authorization": "governanca/direcao/PROMPT-PES-II-F.md",
+          "state": "encerrada-por-devolucao-parcial",
+          "closed_at_cut": "44ba990e19562097f409578e0d394f9a0d05fa88",
+          "record_git_blob": "81fb3b73164185d90bfeee3ce670c2b4c40fe387",
+          "reason": "Identidade, acesso e checkpoint confirmados; resta recorte técnico de motor e config-update, transferido a um único operador Work."
+        }
+      ]
     },
     {
       "id": "PES-II-G",

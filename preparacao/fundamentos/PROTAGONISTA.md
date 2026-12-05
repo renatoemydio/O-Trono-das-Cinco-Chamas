@@ -26,3 +26,7 @@ F parte A integrada; unidade bloqueada no critério completo. Não certificar vi
 ## Atualização de identidade — 05/12/2026
 
 A conciliação oficial foi aplicada no cadastro original, preservando Aelar, IDs, seq e dados comprovados por hashes, conforme [registro](../../governanca/direcao/REGISTRO-CONCILIACAO-IDENTIDADE-FICHA.md). Revisão pública 59 observada pela direção; política evolutiva mantida. O conflito descrito acima é histórico. F-R01 retoma apenas leitura autorizada e vínculo oficial pelo [comando de finalização](../../governanca/direcao/PROMPT-PES-II-F-FINALIZACAO.md). Não se presume estado mecânico lido ou vínculo documental já publicado. Parte A preservada.
+
+## Complemento da direção — leitura efetiva (05/12/2026)
+
+No corte 44ba990e19562097f409578e0d394f9a0d05fa88 foi recebido o complemento F-R01: cadastro/escopo/identidade comuns, leitura ler_ficha_2, seq 2 e hash do checkpoint igual ao recibo de conciliação, JSON recuperado privadamente. Projeção pelo motor correspondente e vínculo documental ainda pendentes. [LOTE-06B](../../governanca/direcao/LOTE-06B.md) e [recorte técnico F-R02](../../governanca/direcao/PROMPT-PES-II-F-WORK.md). Não repetir biografia, manutenção ou leitura por rotina; não inferir valores calculados. Revisão pública observada 59, evolutiva.
