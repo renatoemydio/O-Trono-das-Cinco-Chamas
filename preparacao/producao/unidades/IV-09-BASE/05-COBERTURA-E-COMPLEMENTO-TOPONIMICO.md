@@ -48,6 +48,8 @@ IV-09-BASE-R01 · Mestre/central · 05/12/2026. Adendo ao catálogo 01; não ree
 | site-neth | Nethwatch | candidato de local de negociação site-thay em Lapendrar; distância original ~2000 km não certificada para rota | B/08; 11-EXTERIOR |
 | ref-adbar-ref | Refúgio das Terras Selvagens | sítio P, âncora de trilha C27; bifurcação ~19 km NE, ramal ~16 km com ponto inicial ~8 km a oeste na obra; cotejar p142 | C27 pp73–74,138–160; 11-NORTE |
 | reg-lower-mtn | Montanhas Inferiores | cordilheira P, sopés do mapa C27 | C27 p142 |
+| site-dead-pred | Pastos e ninhos do recorte Morte Vem de Cima | sítios P, relevo/caça e saídas próprios, não evento de predação consumado | C27 pp144–147, mapa144; 11-NORTE |
+| site-dead-camp | Acampamento Orc | sítio P/M, área de rio/penhasco, trilha e fissura; ocupação e acesso variáveis | C27 pp147–152, mapa148; 11-NORTE |
 | site-dead-pit | Poço da Escuridão | sítio P, não mina genérica nem outro poço | C27 mapas e texto pp138–160 |
 | site-yd-well | poço de entrada Yawning Portal | conexão vertical de site-yp a site-under, origem/destino não endereço de todos acessos | I/07 e D/16–18, GUA f9,19 |
 | site-under-l1 | primeiro nível | filho site-under; M1 1–42 e letras, não quatro níveis | D/01,07–08,16,18; 14 |
