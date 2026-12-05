@@ -13,3 +13,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## Fundamentos integrados — P1-INT-R01
 
 [Entrada dos fundamentos](fundamentos/README.md), [índice de fontes e revisões](fundamentos/INDICE-FONTES-E-REVISOES.md) e [condições de passagem](fundamentos/PASSAGEM-CICLO-III.md). Publicação e609d23ba384cfa2a141e70063ac7aea39578040. Nove frentes integradas no recorte recebido após conclusão F-R02; I especializada parcial. P1 global não fechado, suficiente para 06C no recorte pertinente. Não equivale a preparação operacional pronta, horizonte ficcional atualizado ou autorização de P2/P3. [Lote de direção](../governanca/direcao/LOTE-INTEGRACAO-P1-R01.md).
+
+## Concepção — etapa 06 concluída, etapa 07 autorizada
+
+[Recebimento da seleção](../governanca/direcao/LOTE-06C.md). Composição definitiva quanto às cinco obras no [documento de seleção](concepcao/06C/02-COMPATIBILIDADE-E-DECISAO.md), reservado ao Mestre; [viabilidade e condições](concepcao/06C/03-VIABILIDADE-SOLO-E-PROGRESSAO.md). P2 em [reserva 07](concepcao/07/REGISTRO.md), ainda não entregue; nenhuma preparação operacional pronta ou fato jogado.

@@ -2,7 +2,7 @@
 
 Atualização: 05/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Ciclo I fechado no recorte de infraestrutura; Ciclo II — integração P1-INT-R01 executada e devolvida à central. Nove frentes integradas e I parcialmente incorporada; P1 global parcial, suficiente no recorte de seleção.** Inteligência Dramática V7.2 adotada, 66 fontes fotografadas, componentes e bancos preservados. F concluída e integrada, ficha preservada e vínculo/projeção oficial confirmados; lacuna localizada de peso da aljava a verificar antes de aplicação dependente; I-R02 recebido com complemento documental H/D, mas fontes especializadas e lacunas de datação/presença ainda não resolvidas. Etapa 06A entregue e conferida; 06B/01 e 06B/02 entregues e conferidas; 06C reservada para seleção integrada; seleção definitiva, P2/P3/P5, preparação narrativa e jogo não liberados. P1 global parcial.
+Estado: **Ciclo I fechado no recorte de infraestrutura; Ciclo II — integração P1-INT-R01 executada e devolvida à central. Nove frentes integradas e I parcialmente incorporada; P1 global parcial, suficiente no recorte de concepção.** Inteligência Dramática V7.2 adotada, 66 fontes fotografadas, componentes e bancos preservados. F concluída e integrada, ficha preservada e vínculo/projeção oficial confirmados; lacuna localizada de peso da aljava a verificar antes de aplicação dependente; I-R02 recebido com complemento documental H/D, mas fontes especializadas e lacunas de datação/presença ainda não resolvidas. Etapa 06A entregue e conferida; 06B/01 e 06B/02 entregues e conferidas; 06C recebida, seleção definitiva quanto à composição concluída. CON-07-R01 reservada para P2 (núcleo e trama); 08/P3, P4/P5, preparação jogável e jogo não liberados. P1 global parcial.
 
 ## Ler primeiro
 
@@ -12,6 +12,8 @@ Estado: **Ciclo I fechado no recorte de infraestrutura; Ciclo II — integraçã
 4. Este registro e os registros de lote mais recentes no repositório. Quando existir o registro canônico de preparação do Gerador, consultá-lo também.
 
 ## Último lote efetivamente publicado
+
+- [LOTE-06C — recebimento da seleção e autorização de P2](LOTE-06C.md): corte fd46afe613f29b7bf5e17092b548ed2092fb7b3e. Três produtos e registro conferidos. Cinco obras definitivamente selecionadas quanto à composição; T09/T10 viáveis em princípio e plano de prova posterior. CON-07-R01 autorizada para núcleo e trama profundos, sem 08/P3 ou jogo.
 
 - [LOTE-06B — fechamento e autorização 06C](LOTE-06B.md#fechamento-dos-recortes-finais-e-autorização-06c--05122026): corte ec62cce49520acfbf7ce3478cc7750cae66b582e. F-R02 concluída, vínculo oficial e projeção conferidos. 06B concluída no recorte documental com veto material de uma candidatura e condição de outra; 06C decide substituição e seleção após testes. Não repetir os lotes válidos.
 
@@ -65,8 +67,8 @@ Estado: **Ciclo I fechado no recorte de infraestrutura; Ciclo II — integraçã
 - A direção conferiu a entrega documental de 01C e a infraestrutura de 01D na revisão `132925d30aa6511a6ab3e75e65f29e134e9d63dd`. 01D constituída, sem liberação de unidades. 01C parcial por operação protegida e confirmação/cadastro da coleção; não repetir os produtos concluídos.
 - A direção conferiu a retomada de 01C na revisão `c70beb89e79d432bbbeb03b6966ac7d0bd343984`: entrada atualizada, recibo oficial publicado e método preservado. Não repetir a operação. Cadastro/vínculo geral da coleção e Projeto, assim como o vínculo específico de Aelar, seguem pendentes para etapa 04/PES-II-F antes de trabalho mecânico dependente; comprovação de escrita/recuperação de mídia antes da produção que a exigir. A postergação não equivale à conclusão integral desses vínculos. Art. 6.4 do Título II constitucional e seção 1 do fluxo V7.2 permitem construir com lacunas identificadas e conter só o trabalho dependente.
 - A direção conferiu 01E na revisão `8149bf8b84987aeb72794d873bd531d6c5eef333`: infraestrutura necessária à pesquisa independente concluída, sem homologação geral. A identificação do Projeto e do App já consta dos complementos de 01C; acesso de Gerador e cadastro/vínculos continuam pendentes para etapa 04/F.
-- **Próximo trabalho:** [06C — seleção integrada e demonstração de viabilidade](PROMPT-06C.md), nova conversa Chat exclusiva, reserva CON-06C-R01, prefixo preparacao/concepcao/06C/. F-R02, 06A e 06B recebidas; não repetir. Concluir substituição/qualificação dirigida, condições materiais e T09/T10, fechar seleção se fundamentada. I especializado etapa 10/uso indispensável. Central recebe resultado para liberar 07/08; sem P2/P3 ou jogo nesta ordem.
-- Mantém-se Chat como padrão e lotes abrangentes. Work só para bloqueio concreto delimitado. A central emite prompts específicos e integra sequencialmente; não iniciar preparação narrativa, P2, seleção ou jogo.
+- **Próximo trabalho:** [07 — desenvolvimento profundo do núcleo dramático e da trama principal](PROMPT-07.md), nova conversa Chat exclusiva, reserva CON-07-R01, prefixo preparacao/concepcao/07/. [LOTE-06C](LOTE-06C.md) aceita a seleção. P2 autorizado no recorte de concepção, alternativas/centro, prosa, interfaces materiais, antagonistas centrais completos e auditoria. Não repetir 06 ou F. I especializado etapa 10/uso indispensável; carga e demais lacunas somente no uso dependente. Central decide consolidação Livro/Atlas e passagem 08 após retorno; P3/P4/P5 e jogo não liberados.
+- Mantém-se Chat como padrão e lotes abrangentes. Work só para bloqueio concreto delimitado. A central integra sequencialmente, P2 autorizado pela ordem 07, não iniciar P3, preparação jogável ou jogo.
 
 ## Pendências conhecidas
 
@@ -76,7 +78,7 @@ Estado: **Ciclo I fechado no recorte de infraestrutura; Ciclo II — integraçã
 - Coleção Ficha 2.0: modo conta, contrato 1, instalação `appgprj_6b12f3b1c5b081919b2becf8804d763f`. O manifesto do [plugin conectado](https://chatgpt.com/plugins/plugin_asdk_app_sites_74935e4ae4dc8191859346a784471162) confirma o App `asdk_app_sites_74935e4ae4dc8191859346a784471162`. Revisão 59 observada em 05/12/2026 no serviço e no manifesto atual da main do Gerador. Atualizações ordinárias são aceitas e conciliadas conforme o [mandato](MANDATO-E-DELIBERACOES.md). O acesso de Gerador foi comprovado na conversa F. Conciliação, leitura calculada e vínculo geral/específico com recibo estão concluídos; preservar versão evolutiva e revisão real da ficha. A operação sobre a ficha de Aelar pertence à etapa 04.
 - Destinos do Drive e estrutura confirmados por leitura de metadados e listagem. O destino de mídia está na entrada operacional, com verificação de escrita/recuperação pendente. Fontes principais e mapas investigados nas frentes A/B/C/D/E/G/H/I; cobertura e limites constam do índice integrado; apenas verificações específicas permanecem pendentes.
 - Repositório público; não conceder escrita a terceiros. Verificação integral de colaboradores não disponível pelo conector examinado; não houve alterações administrativas.
-- Mecanismo de produção: nove unidades integradas, I parcialmente incorporada; central mantém integração exclusiva. 06A/06B e F-R02 recebidas; CON-06C-R01 reservada. Nenhuma reserva anterior deve voltar a escrever.
+- Mecanismo de produção: nove unidades integradas, I parcialmente incorporada; central mantém integração exclusiva. 06A/06B/06C e F-R02 recebidas; CON-07-R01 reservada. Nenhuma reserva anterior deve voltar a escrever.
 - Documentos do Projeto e plugins ainda não produzidos.
 
 ## Como atualizar

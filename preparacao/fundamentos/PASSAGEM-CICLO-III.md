@@ -53,3 +53,7 @@ A identidade da ficha foi conciliada e a ficha original preservada, conforme [re
 ## Fechamento das dependências pessoais e liberação 06C — 05/12/2026
 
 F-R02 concluída, nove frentes integradas; I especializado permanece etapa 10/uso indispensável. T08 satisfeito. [Projeção](../producao/unidades/PES-II-F/PROJECAO-MECANICA-AELAR.md) e vínculo oficial comprovados. 06B entregue; C16 vetada no corte atual, C14 condicionada. [Deliberação](../../governanca/direcao/LOTE-06B.md) e [ordem de 06C](../../governanca/direcao/PROMPT-06C.md) autorizam seleção fundamentada após substituição e testes materiais T09/T10; não antecipar 07/08. P1 global parcial, sem homologação ou prontidão. Os estados anteriores de F são históricos.
+
+## Recebimento da seleção e passagem P2 — 05/12/2026
+
+[LOTE-06C](../../governanca/direcao/LOTE-06C.md) confirma entrega e decisão delegada quanto à composição das cinco obras (corte fd46afe613f29b7bf5e17092b548ed2092fb7b3e). T09/T10 satisfatórios em princípio, protocolo de suficiência obrigatório em 08/P3 e P4, sem progressão garantida. F integrada e I especializada parcial, P1 suficiente no recorte de concepção. A ordem [07](../../governanca/direcao/PROMPT-07.md) autoriza núcleo e trama profundos com comparação, antagonistas centrais e auditoria, não 08/P3, preparação jogável ou abertura. Os registros anteriores retratam seus cortes históricos. A central preserva a composição; reabrir apenas por incompatibilidade material nova comprovada.

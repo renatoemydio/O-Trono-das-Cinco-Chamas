@@ -76,3 +76,7 @@ Com a infraestrutura, configuração documental e publicação estabelecidas, a 
 ## Passagem limitada após integração dos fundamentos — 05/12/2026
 
 A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente aproveitadas. [Deliberação](DELIBERACAO-PASSAGEM-06A.md) libera apenas comparação e composição preliminar das cinco grandes aventuras em 06A, sem seleção definitiva. F depende de conciliação oficial e leitura da ficha; I especializado encaminhado à etapa 10 ou dado indispensável. Trabalho independente prossegue sem declarar P1 global completo. Não reabrir pesquisas válidas nem antecipar P2/P3. A manutenção da Ficha 2.0 é tarefa do projeto geral, mediante ordem expressa do proprietário, não uma alteração narrativa da campanha.
+
+## Conclusão de 06 e autorização de 07 — 05/12/2026
+
+[LOTE-06C](LOTE-06C.md) recebe a seleção fundamentada de cinco obras, com substituição por veto material, preservação das outras quatro e viabilidade em princípio. A etapa 07/P2 será executada em lote sequencial abrangente: comparação inicial, prosa profunda de núcleo/trama, causalidade, antagonistas centrais completos e auditoria interna, com checkpoints e subdivisão somente por necessidade real. Os proprietários canônicos serão consolidados pela central após conferência; não antecipar 08/P3. Pendências especializadas localizadas não interrompem matéria independente; preservar protocolo de suficiência de 06C/03 e os limites da ficha. [Ordem](PROMPT-07.md).
