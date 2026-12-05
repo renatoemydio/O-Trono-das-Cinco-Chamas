@@ -84,3 +84,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Integração final de 07 — 05/12/2026
 
 [Recebimento D](LOTE-07-D-RECEBIMENTO.md): todos os recortes produtores de P2 recebidos, 29 produtos preservados. Uma única reserva de integração final para concluir dependências e consolidar prosa, fichas, matriz, Livro/Origem e auditoria. Sem nova rodada de revisão geral; usar as decisões particulares autorizadas, distinguir lacuna material de detalhe para produção. [Ordem](PROMPT-07-INTEGRACAO-FINAL.md). Não liberar 08 antes da conferência da central.
+
+## Encerramento 07 e execução P3 — 05/12/2026
+
+[Fechamento 07](LOTE-07-FECHAMENTO.md) confirma publicação oficial de Origem e encerra P2 no recorte. [Ordem 08](PROMPT-08.md) integra progressão primária, cobertura dos dois volumes e cinco obras, cronologia, teste quantitativo 20+, escopo do estoque de trinta secundárias, Submontanha independente e desenho das unidades futuras. Central confere resultado e emite as primeiras reservas reais de Ciclo IV, sem antecipar os prompts todos nem liberar P4 neste ato.

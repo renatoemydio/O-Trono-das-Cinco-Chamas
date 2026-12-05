@@ -13,7 +13,7 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Corte c594baa6bec9a7c
 | CON-07-D01-R01 | Produtor CON-07-D01-R01 | Nexos econômicos das cinco obras e A/B, implantação regional e data inicial; Q5/Q7/Q9 e demais interfaces econômicas/cronológicas pertinentes. | [registro](D/01/REGISTRO.md) | encerrada, entrega recebida |
 | CON-07-D02-R01 | Produtor CON-07-D02-R01 | Convergência MEC/03–04 com matéria A/B, recursos de implantação, cronograma, custódia, oportunidade concreta Q8/Q13 e condições de vitória. | [registro](D/02/REGISTRO.md) | encerrada, entrega com ressalvas recebida |
 | CON-07-INT-R01 | Integrador CON-07-INT-R01 — consolidação final P2 | Consolidação final P2, dependências restantes, prosa, fichas e auditoria; Livro/Origem conforme contrato | [registro](../consolidacao/REGISTRO.md) | encerrada, conteúdo recebido; publicação pendente |
-| CON-07-LIVRO-R01 | Operador técnico CON-07-LIVRO-R01 — publicação de Origem | Somente pacote e recibo de Livro/Origem | [registro](../consolidacao/publicacao/REGISTRO.md) | reservado |
+| CON-07-LIVRO-R01 | Operador técnico CON-07-LIVRO-R01 — publicação de Origem | Somente pacote e recibo de Livro/Origem | [registro](../consolidacao/publicacao/REGISTRO.md) | encerrada, publicação e recibo conferidos |
 
 Ordens: [CON-07-A-R01](../../../../governanca/direcao/PROMPT-07-A.md), [CON-07-B-R01](../../../../governanca/direcao/PROMPT-07-B.md), [CON-07-C-R01](../../../../governanca/direcao/PROMPT-07-C.md), [CON-07-D-R01](../../../../governanca/direcao/PROMPT-07-D.md).
 
@@ -38,3 +38,7 @@ Corte 1faa056d389da127e2076edabebc4366b4b96c4e. [Deliberação](../../../../gove
 ## Recebimento da consolidação P2 — 05/12/2026
 
 Corte 7b0cabcd81d5baba51daad16261a70c0eacc8ba7. [Recebimento e decisão](../../../../governanca/direcao/LOTE-07-INTEGRACAO-RECEBIMENTO.md). CON-07-INT-R01 encerrada; proposta/pedido de Origem conferidos. [Recorte técnico único](../../../../governanca/direcao/PROMPT-07-PUBLICACAO-LIVRO.md), reserva CON-07-LIVRO-R01, base 7b0cabcd81d5baba51daad16261a70c0eacc8ba7, prefixo preparacao/concepcao/07/consolidacao/publicacao/. Work exclusivamente para execução oficial e recibo; não repetir concepção. Central confere prova e decide 08/P3.
+
+## Fechamento de 07 — 05/12/2026
+
+[Decisão da direção](../../../../governanca/direcao/LOTE-07-FECHAMENTO.md), corte 042658d2ab88ee3f31dad66a559955316322d4f6. Livro/Origem publicado e recibo conferido; todas as reservas de 07 encerradas. P2 apta no recorte de concepção, sem homologação geral. Próxima reserva CON-08-R01 em Preparação/Concepção/08, [ordem P3](../../../../governanca/direcao/PROMPT-08.md). Não voltar a escrever nos prefixos de 07.

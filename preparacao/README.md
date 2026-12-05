@@ -37,3 +37,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## P2 — concepção consolidada, publicação de Origem pendente
 
 [Recebimento](../governanca/direcao/LOTE-07-INTEGRACAO-RECEBIMENTO.md), [registro de consolidação](concepcao/07/consolidacao/REGISTRO.md) e [publicação técnica](concepcao/07/consolidacao/publicacao/REGISTRO.md). Conteúdo e parecer recebidos. Operação oficial de Livro pendente, sem P3 ou preparação jogável.
+
+## P2 encerrada — início autorizado de P3
+
+[Fechamento 07](../governanca/direcao/LOTE-07-FECHAMENTO.md). Livro/Origem publicado com recibo oficial. [Reserva 08](concepcao/08/REGISTRO.md) de progressão integral P3 autorizada; proposta de horizonte e fila futura, nenhuma unidade P4 pronta ou liberada. Não repetir a concepção nem registrar fato jogado.

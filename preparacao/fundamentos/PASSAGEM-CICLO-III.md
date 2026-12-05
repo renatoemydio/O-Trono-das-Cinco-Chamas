@@ -77,3 +77,7 @@ F-R02 concluída, nove frentes integradas; I especializado permanece etapa 10/us
 ## Recebimento da consolidação P2 — 05/12/2026
 
 [LOTE-07-INTEGRACAO-RECEBIMENTO](../../governanca/direcao/LOTE-07-INTEGRACAO-RECEBIMENTO.md). Conteúdo P2 integrado e parecer interno adequado com ressalvas recebido no corte 7b0cabcd81d5baba51daad16261a70c0eacc8ba7. Falta exclusivamente a publicação oficial de Livro/Origem, CON-07-LIVRO-R01 em Work. Não certificar fechamento documental ou liberar P3 antes de conferir recibo. Preservar condições localizadas para uso e protocolo de 06C/03.
+
+## Fechamento P2 e passagem a P3 — 05/12/2026
+
+[LOTE-07-FECHAMENTO](../../governanca/direcao/LOTE-07-FECHAMENTO.md) confirma a publicação oficial de Livro/Origem e o recibo, sem efeito. P2 encerrada no recorte de concepção, parecer adequado com ressalvas aceito. [Ordem 08](../../governanca/direcao/PROMPT-08.md) autoriza progressão P3, prova quantitativa e proposta de arquitetura da produção, não P4 ou jogo. Preservar 06C/03 e a base consolidada, I especializado na etapa10, D fino na14, carga da ficha no uso dependente. P1 global parcial; sem homologação geral.

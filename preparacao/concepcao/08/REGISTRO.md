@@ -1,0 +1,3 @@
+# CON-08-R01 — Registro de produção P3
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Reserva real CON-08-R01, responsável Produtor CON-08-R01 — progressão integral P3, base 042658d2ab88ee3f31dad66a559955316322d4f6; prefixo exclusivo preparacao/concepcao/08/. [Ordem](../../../governanca/direcao/PROMPT-08.md) e [fechamento P2](../../../governanca/direcao/LOTE-07-FECHAMENTO.md). Estado: reservado, sem execução. Escopo: progressão integral, cobertura, cronologia, viabilidade quantitativa, horizonte e organização proposta do Ciclo IV. Registrar início real, fontes, produtos, checkpoints, verificações e limites. Não repetir 07, produzir P4 ou fatos jogados. Central integra e decide passagem.
