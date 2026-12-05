@@ -4,3 +4,6 @@ Reserva real da direção, 05/12/2026. Campanha 1f5b0631-cee3-42a1-aa4a-b7fb6745
 
 ## Checkpoint 01 — 05/12/2026
 Em execução documental. Reserva verificada no comando e README; pai real 9fba66439a8632cdaec103472a50739a522e0234, avanços concorrentes da direção e F fora do prefixo, incorporados sem alteração. Fontes originais dos três recortes recuperadas de Drive por acesso autenticado; hashes C07/C09 coincidem com catálogo, C27 conferido com metadados. [Dossiê C27](03-DOSSIE-C27.md) publicado como checkpoint substancial, não entrega definitiva do lote. Faltam qualificação dos dois módulos compactos e síntese/validação conjunta; não alegar conclusão antecipada. Nenhum cânone, ficha, outro prefixo, mídia ou arquivo-fonte alterado.
+
+### Checkpoint 02 — qualificação do primeiro módulo compacto
+Dossiê [01-DOSSIE-C07.md](01-DOSSIE-C07.md): leitura textual de corpo/apêndice e inspeção visual da estrutura cartográfica e do intervalo editorial; densidade e elegibilidade condicionais, sem seleção. A leitura do outro módulo compacto está em curso. Pai real c0975f21d751a59650fd05ad5f2029f819f28d45, prefixo conferido; alterações concorrentes externas preservadas. Nenhuma mudança de cânone ou de outra unidade.
