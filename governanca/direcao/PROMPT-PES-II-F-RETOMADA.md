@@ -1,5 +1,7 @@
 # PES-II-F — retomada exclusiva do vínculo da ficha (etapa 04)
 
+**Atualização vigente — 05/12/2026:** a conciliação oficial foi aplicada e comprovada (ver REGISTRO-CONCILIACAO-IDENTIDADE-FICHA.md). Este comando anterior fica substituído pela [finalização da parte B](PROMPT-PES-II-F-FINALIZACAO.md). Não repetir a obtenção de acesso, cadastro, transferência ou manutenção. Abaixo permanece o histórico.
+
 **Atualização da direção (04/12/2026):** suspender a execução deste comando até conciliação oficial da divergência de UUID registrada em [PENDENCIA-IDENTIDADE-FICHA.md](PENDENCIA-IDENTIDADE-FICHA.md). O acesso de Gerador já foi comprovado; as instruções anteriores de obtenção de código são históricas. Não repetir cadastro, transferência ou tentativas de acesso como solução para a divergência. Preservar F-R01 e a parte biográfica.
 
 Ordem da direção de 04/12/2026. A reserva PES-II-F-R01 permanece ativa na conversa original, bloqueada até o acesso autorizado. Não abrir outra conversa produtora concorrente. A parte biográfica foi recebida e não deve ser refeita.

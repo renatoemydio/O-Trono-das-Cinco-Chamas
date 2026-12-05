@@ -1,0 +1,15 @@
+# LOTE-06A — recebimento, conciliação da ficha e liberação 06B
+
+Data 05/12/2026. Corte conferido 2d940d94bad4b37592fdd02c2817193bd2f045d8. Direção recebeu CON-06A-R01 e leu seu registro e os três produtos substantivos no corte, confirmados na árvore:
+- 01-MATRIZ-COMPARATIVA.md blob 3deedece3f7dae3054096a56249e7317cd1bc524 (27 candidaturas);
+- 02-COMPOSICOES-E-RECOMENDACAO.md blob 680e86711e080b979303879e13c4dea90c1b4c94 (quatro conjuntos de cinco, recomendação e hipóteses causais);
+- 03-DEPENDENCIAS-E-VALIDACAO.md blob c4eb9be300093bd3d9b389feceebab00a103179d (T01–T12 e protocolo pessoal/mecânico).
+Registro blob c21a7ce33b6769541213149f8f8f2d4c084eec3c. 80.013 bytes de produtos, sem repetir fontes. 06A entregue e aceita no recorte de comparação independente, não seleção definitiva. Nenhum título, composição ou bastidor divulgado ao jogador. A preferência preliminar deve ser validada materialmente, não adotada por conveniência.
+
+## Identidade da ficha conciliada
+
+[Registro de conciliação](REGISTRO-CONCILIACAO-IDENTIDADE-FICHA.md), blob 9214ff6e33a6bfa6e5562fef83f501967d9dcb53, documenta aplicação real, recibo 5c656d4c-079b-4c8c-81c3-d976d5d69582, preservação de ID técnico/character_id 3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a, seq 2, hashes do checkpoint e linha persistida, cadastro e dependências. A direção confirmou a instalação viva e o manifesto atual na revisão 59 (contrato 1), Gerador main 9ffe94915d8c5252520162a6aa84ed189b7ffe8a, e guia oficial atualizado. Entrada e perfil conservam UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163; owners.fichas vazio e ia_project/sheet_app nulos. Não se repetiu consulta privada ou manutenção. Conflito de identidade resolvido conforme provas do mantenedor; vínculo/leitura ainda pendentes. [F-R01 — finalização](PROMPT-PES-II-F-FINALIZACAO.md) autorizada na conversa original. Preservar biografia e ficha, nenhum novo cadastro ou transferência.
+
+## Passagem limitada
+
+A direção libera duas reservas exclusivas de qualificação das cinco obras da recomendação preliminar, conforme [coordenação 06B](../../preparacao/concepcao/06B/README.md). Agrupamento por volume e dependências para reduzir fragmentação: lote 01 C07/C09/C27; lote 02 C14/C16 (trilogia única). Ler integralmente as cinco obras/recortes pertinentes, conferir substância, cronologia, geografia, cosmologia, agência e causalidade (T01–T07), reunir requisitos mecânicos para T09/T10 e visuais T12. Não repetir 27 levantamentos; alternativas só se teste material exigir. F em paralelo. A central, após entregas, confrontará viabilidade pessoal e oportunidade legítima até nível 20+, sem garantia, resolverá eventuais vetos/alternativas T11, e autorizará decisão de seleção. O aprofundamento especializado de I segue etapa 10, apenas dado indispensável antecipado. Topologia fina D e aplicação visual continuam nas etapas competentes. P1 global parcial; nenhuma seleção definitiva, núcleo, trama, progressão, produção ficcional ou sessão autorizada. Nenhuma nova regra ou alteração da ficha.

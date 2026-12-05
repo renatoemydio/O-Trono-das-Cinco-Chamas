@@ -41,3 +41,7 @@ Ação seguinte da central: receber esta revisão e lote, preservar todos os pro
 ## Deliberação posterior da direção — 05/12/2026
 
 [Passagem limitada](../../governanca/direcao/DELIBERACAO-PASSAGEM-06A.md): fica autorizada apenas a comparação independente e proposta preliminar de composição na etapa 06A. A falta de fonte urbana especializada não bloqueia essa comparação; o recorte urbano faltante fica na etapa 10 ou uso específico indispensável. F mantém bloqueio de identidade; não certificar viabilidade mecânica pessoal ou finalizar seleção sem resolver a dependência pertinente. P1 global parcial, nenhuma liberação geral de P2/P3. O comando vigente é [06A](../../governanca/direcao/PROMPT-06A.md). Os estados acima retratam o corte de integração original.
+
+## Atualização da direção — recebimento 06A e conciliação (05/12/2026)
+
+A identidade da ficha foi conciliada e a ficha original preservada, conforme [recibo e provas](../../governanca/direcao/REGISTRO-CONCILIACAO-IDENTIDADE-FICHA.md). A etapa F-R01 está liberada exclusivamente para leitura/vínculo oficial, sem repetir manutenção. 06A entregue no recorte independente; [LOTE-06A](../../governanca/direcao/LOTE-06A.md) autoriza qualificação 06B das cinco obras da proposta preliminar, em dois lotes e em paralelo à finalização F. T09/T10 e decisão final posteriores aos resultados. P1 global parcial até sanar dependências materiais; I especializado permanece etapa 10/uso indispensável. Não inferir seleção definitiva ou liberação de P2/P3.

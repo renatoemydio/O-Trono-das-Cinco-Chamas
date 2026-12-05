@@ -12,7 +12,7 @@
   },
   "release": {
     "state": "integracao-parcial",
-    "condition": "P1-INT-R01 recebido e conferido: oito unidades integradas; F/I parcialmente incorporadas. P1 global parcial. Liberação independente CON-06A-R01 registrada em governanca/direcao/DELIBERACAO-PASSAGEM-06A.md; não declarar seleção definitiva nem iniciar P2/P3. F depende da conciliação oficial; I especializado encaminhado à etapa 10/uso indispensável."
+    "condition": "P1-INT-R01 conferido: oito unidades integradas; I e F parcialmente incorporadas. Identidade F conciliada e retomada F-R01 liberada para vínculo/leitura. 06A entregue e recebida; 06B/01 e 06B/02 reservadas para qualificação integral da proposta. P1 global parcial; sem seleção definitiva, P2/P3 ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
@@ -381,7 +381,7 @@
         "relations": "Biografia pode ser recuperada independentemente quando liberada; consulta mecânica aguarda vínculo, cadastro e acesso do escopo. Integração com G e concepção posterior."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-F/",
-      "state": "bloqueado",
+      "state": "reservado",
       "reservation": {
         "id": "PES-II-F-R01",
         "owner": "Produtor PES-II-F — rodada 02",
@@ -394,23 +394,25 @@
       "checkpoint": {
         "state": "parcial",
         "path": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
-        "review_cut": "74cc0155b4667747e0957251bdec02fdb959ed5f",
+        "review_cut": "2d940d94bad4b37592fdd02c2817193bd2f045d8",
         "record_git_blob": "d1d9b63e9205757ccb45dab9bcc4412cd0389925",
-        "note": "Divergência de UUID: campanha documental 1f5b0631-cee3-42a1-aa4a-b7fb67453163; mesmo Projeto/cadastro na coleção d48fe75b-e339-423b-b8bf-7523469316b7. Acesso de Gerador válido conforme última consulta privada registrada. Aelar existente, vinculado ao UUID divergente, seq 2. Cadastro rascunho/revision 2. Ausência de vínculo formal e leitura mecânica; conciliação oficial de identidade necessária."
+        "note": "Conciliação de identidade aplicada e comprovada (recibo 5c656d4c-079b-4c8c-81c3-d976d5d69582, revisão pública 59 observada). Falta reconsulta de cadastro/escopo, leitura autorizada da ficha original e config-update oficial do vínculo geral/específico. Parte A preservada.",
+        "evidence": "governanca/direcao/REGISTRO-CONCILIACAO-IDENTIDADE-FICHA.md",
+        "evidence_blob": "9214ff6e33a6bfa6e5562fef83f501967d9dcb53"
       },
       "delivery_criteria": "Aelar único, sem duplicar ou alterar ficha, sem inventar valores; vínculo/consulta comprovados por contrato próprio antes de afirmar leitura mecânica; sem código de acesso ou checkpoint privado em GitHub.",
       "delivery": {
-        "review_cut": "74cc0155b4667747e0957251bdec02fdb959ed5f",
+        "review_cut": "2d940d94bad4b37592fdd02c2817193bd2f045d8",
         "record": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
         "record_git_blob": "d1d9b63e9205757ccb45dab9bcc4412cd0389925",
         "products": 2,
-        "summary": "Fundamentação biográfica recebida; acesso válido; incompatibilidade de identidade confirmada pelo último registro de consulta privada.",
-        "pending_integration": "Divergência de UUID: campanha documental 1f5b0631-cee3-42a1-aa4a-b7fb67453163; mesmo Projeto/cadastro na coleção d48fe75b-e339-423b-b8bf-7523469316b7. Acesso de Gerador válido conforme última consulta privada registrada. Aelar existente, vinculado ao UUID divergente, seq 2. Cadastro rascunho/revision 2. Ausência de vínculo formal e leitura mecânica; conciliação oficial de identidade necessária.",
+        "summary": "Parte A biográfica integrada. Identidade comum conciliada em produção e preservação da ficha confirmada pelo mantenedor; falta leitura e publicação de vínculo.",
+        "pending_integration": "Conciliação de identidade aplicada e comprovada (recibo 5c656d4c-079b-4c8c-81c3-d976d5d69582, revisão pública 59 observada). Falta reconsulta de cadastro/escopo, leitura autorizada da ficha original e config-update oficial do vínculo geral/específico. Parte A preservada.",
         "accepted_for_integration": false,
         "partial": true
       },
       "integrated_revision": null,
-      "next_step": "Encaminhamento oficial ao mantenedor em PROMPT-CONCILIACAO-IDENTIDADE-FICHA.md, a executar somente mediante ordem expressa do proprietário. Retomar F-R01 parte B após identidade comum comprovada. Não repetir acesso/diagnóstico.",
+      "next_step": "Retomar parte B na conversa original F-R01 conforme PROMPT-PES-II-F-FINALIZACAO.md. Não repetir conciliação, cadastro, transferência ou biografia.",
       "integration": {
         "reservation": "P1-INT-R01",
         "state": "parcial",
@@ -421,7 +423,7 @@
           "preparacao/fundamentos/BASE-MECANICA.md",
           "preparacao/fundamentos/PASSAGEM-CICLO-III.md"
         ],
-        "scope": "Parte A biográfica integrada, parte B permanece bloqueada. Não repetir diagnóstico; esperar conciliação oficial e leitura/vínculo."
+        "scope": "Parte A biográfica integrada; conflito de identidade resolvido conforme recibo; vínculo/leitura pendentes para complemento de fundamentos pessoais."
       }
     },
     {
