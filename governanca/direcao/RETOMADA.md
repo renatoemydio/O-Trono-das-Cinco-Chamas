@@ -1,8 +1,8 @@
 # Retomada da direção — ponto de entrada
 
-Atualização: 04/12/2026.
+Atualização: 05/12/2026.
 Campanha: O Trono das Cinco Chamas.
-Estado: **Ciclo I (01A–01E) fechado no recorte de infraestrutura necessário à pesquisa independente; 01E concluída nesse recorte e conferida pela central de direção. Ciclo II aberto por liberação parcial.** Inteligência Dramática V7.2 adotada, 66 fontes fotografadas, seis componentes e cinco bancos preservados. Configuração protegida de repositório/mídia concluída; vínculos gerais/específicos da ficha e Projeto permanecem para etapa 04/PES-II-F. Constituição/homologação geral, P1–P5, preparação narrativa e jogo não iniciados ou não concluídos conforme o recorte. Seis unidades A/B/E/G/H/J entregues para integração. C/D/I com entregas parciais recebidas e complementação R02 reservada; F biográfica entregue, parte B bloqueada por divergência de UUID entre GitHub e coleção, acesso de Gerador já comprovado; reserva R01 mantida. P1 global ainda não concluído.
+Estado: **Ciclo I (01A–01E) fechado no recorte de infraestrutura necessário à pesquisa independente; 01E concluída nesse recorte e conferida pela central de direção. Ciclo II aberto por liberação parcial.** Inteligência Dramática V7.2 adotada, 66 fontes fotografadas, seis componentes e cinco bancos preservados. Configuração protegida de repositório/mídia concluída; vínculos gerais/específicos da ficha e Projeto permanecem para etapa 04/PES-II-F. Constituição/homologação geral, P1–P5, preparação narrativa e jogo não iniciados ou não concluídos conforme o recorte. Oito unidades A/B/C/D/E/G/H/J entregues para integração. I-R02 aguarda recuperação de publicação da complementação; F biográfica entregue, parte B bloqueada por divergência de UUID. Integração P1-INT-R01 autorizada para os fundamentos comprovados, sem P1 global concluído.
 
 ## Ler primeiro
 
@@ -12,6 +12,8 @@ Estado: **Ciclo I (01A–01E) fechado no recorte de infraestrutura necessário �
 4. Este registro e os registros de lote mais recentes no repositório. Quando existir o registro canônico de preparação do Gerador, consultá-lo também.
 
 ## Último lote efetivamente publicado
+
+- [Recebimento da complementação e mandato de integração](RODADA-04-PESQUISA.md): no corte `9c557ff8f29ee209a2676ecaafc80f80c9d7a71e`, C/D entregues e aceitas para P1. I-R02 não tem complemento localizado na árvore; F mantém conflito de UUID. Oito unidades entregues; integrador exclusivo P1-INT-R01 autorizado para fundamentos independentes.
 
 - [Conferência de identidade da ficha](PENDENCIA-IDENTIDADE-FICHA.md): acesso válido conforme registro de F; incompatibilidade de UUID impede o vínculo operacional. Instalação e manifesto vivo concordam na revisão 58. Nenhuma alteração de ficha ou cadastro realizada. Aguardar procedimento oficial de conciliação.
 
@@ -53,7 +55,7 @@ Estado: **Ciclo I (01A–01E) fechado no recorte de infraestrutura necessário �
 - A direção conferiu a entrega documental de 01C e a infraestrutura de 01D na revisão `132925d30aa6511a6ab3e75e65f29e134e9d63dd`. 01D constituída, sem liberação de unidades. 01C parcial por operação protegida e confirmação/cadastro da coleção; não repetir os produtos concluídos.
 - A direção conferiu a retomada de 01C na revisão `c70beb89e79d432bbbeb03b6966ac7d0bd343984`: entrada atualizada, recibo oficial publicado e método preservado. Não repetir a operação. Cadastro/vínculo geral da coleção e Projeto, assim como o vínculo específico de Aelar, seguem pendentes para etapa 04/PES-II-F antes de trabalho mecânico dependente; comprovação de escrita/recuperação de mídia antes da produção que a exigir. A postergação não equivale à conclusão integral desses vínculos. Art. 6.4 do Título II constitucional e seção 1 do fluxo V7.2 permitem construir com lacunas identificadas e conter só o trabalho dependente.
 - A direção conferiu 01E na revisão `8149bf8b84987aeb72794d873bd531d6c5eef333`: infraestrutura necessária à pesquisa independente concluída, sem homologação geral. A identificação do Projeto e do App já consta dos complementos de 01C; acesso de Gerador e cadastro/vínculos continuam pendentes para etapa 04/F.
-- A direção recebeu as quatro entregas A/B/E/G no corte anterior, e as seis devoluções C/D/F/H/I/J no corte 3d7ba965090aaa2aa512e5f53eaf58a2511d3186. [Registro de recebimento e complemento](RODADA-03-PESQUISA.md). A/B/E/G/H/J entregues para integração; C/D/I ainda parciais e F parte B bloqueada por divergência de UUID conforme conferência posterior. **Próximos trabalhos: [C-R02](PROMPT-PES-II-C-RETOMADA.md), [D-R02](PROMPT-PES-II-D-RETOMADA.md) e [I-R02](PROMPT-PES-II-I-RETOMADA.md), em três novas conversas Chat simultâneas.** Reservas R01 dessas três revogadas após devolução. [F-R01 — retomada condicionada](PROMPT-PES-II-F-RETOMADA.md) exclusivamente na conversa original, após conciliação de identidade e confirmação de escopo autorizado; não repetir biografia. Não iniciar integração global, seleção, P2/P3 ou jogo.
+- **Próximos trabalhos:** [P1-INT-R01 — integração dos fundamentos](PROMPT-INTEGRACAO-P1-R01.md), em nova conversa Chat exclusiva como único integrador, e [I-R02 — recuperar publicação](PROMPT-PES-II-I-ENTREGA-R02.md), na mesma conversa I-R02. C/D aceitas e não repetir. F-R01 aguarda conciliação de identidade; parte A aproveitável. Integração somente dos fundamentos comprovados, preservando pendências e sem seleção, P2/P3 ou jogo. A central decide passagem após retorno.
 - Mantém-se Chat como padrão e lotes abrangentes. Work só para bloqueio concreto delimitado. A central emite prompts específicos e integra sequencialmente; não iniciar preparação narrativa, P2, seleção ou jogo.
 
 ## Pendências conhecidas
@@ -64,7 +66,7 @@ Estado: **Ciclo I (01A–01E) fechado no recorte de infraestrutura necessário �
 - Coleção Ficha 2.0: modo conta, contrato 1, instalação `appgprj_6b12f3b1c5b081919b2becf8804d763f`. O manifesto do [plugin conectado](https://chatgpt.com/plugins/plugin_asdk_app_sites_74935e4ae4dc8191859346a784471162) confirma o App `asdk_app_sites_74935e4ae4dc8191859346a784471162`. Revisão 58 observada em 04/12/2026 no serviço e no manifesto atual da main do Gerador. Atualizações ordinárias são aceitas e conciliadas conforme o [mandato](MANDATO-E-DELIBERACOES.md). O acesso de Gerador foi comprovado na conversa F. O impedimento atual é divergência de UUID, a resolver oficialmente antes do vínculo geral e específico com recibo. A operação sobre a ficha de Aelar pertence à etapa 04.
 - Destinos do Drive e estrutura confirmados por leitura de metadados e listagem. O destino de mídia está na entrada operacional, com verificação de escrita/recuperação pendente. Fontes principais e mapas localizados no mandato; leitura e compatibilidade ainda pendentes.
 - Repositório público; não conceder escrita a terceiros. Verificação integral de colaboradores não disponível pelo conector examinado; não houve alterações administrativas.
-- Mecanismo de produção paralela: seis unidades entregues, três reservas R02 de complementação e uma reserva F-R01 bloqueada até conciliação oficial de identidade; fila e direção sob integrador único.
+- Mecanismo de produção: oito unidades entregues, I-R02 com complemento a recuperar e F-R01 bloqueada por identidade; integrador único P1-INT-R01 designado, sem concorrência de edição de fila/direção.
 - Documentos do Projeto e plugins ainda não produzidos.
 
 ## Como atualizar

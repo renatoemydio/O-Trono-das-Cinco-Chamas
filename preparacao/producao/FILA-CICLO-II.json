@@ -11,13 +11,22 @@
     "method": "7.2"
   },
   "release": {
-    "state": "liberacao-parcial",
-    "condition": "A/B/E/G/H/J entregues para integração; C/D/I R01 encerradas por devolução parcial e R02 reservadas para complementos; F-R01 mantida bloqueada na parte B por UUID divergente; acesso já comprovado. Retomar somente após conciliação oficial de identidade. Não iniciar P2/P3."
+    "state": "integracao-parcial",
+    "condition": "A/B/C/D/E/G/H/J entregues; I-R02 aguardando persistência/conferência da complementação, F-R01 parte B bloqueada pela divergência de UUID. Integrador único P1-INT-R01 autorizado para fundamentos comprovados; não fechar P1 global nem iniciar P2/P3 com dependência impeditiva."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Central de direção — conversa de direção do Projeto O Trono das Cinco Chamas",
-    "rule": "Um integrador de cada vez; somente ele reserva, libera e consolida. Sem reserva não há início."
+    "active_owner": "Integrador P1-INT-R01 — conversa exclusiva de integração dos fundamentos",
+    "rule": "Um integrador de cada vez; somente ele reserva, libera e consolida. Sem reserva não há início.",
+    "reservation": {
+      "id": "P1-INT-R01",
+      "owner": "Integrador P1-INT-R01 — conversa exclusiva de integração dos fundamentos",
+      "base_revision": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
+      "date": "2026-12-05",
+      "scope": "Integração P1 dos oito recortes entregues e das partes comprovadas de F/I, sem concepção dependente",
+      "authorization": "governanca/direcao/PROMPT-INTEGRACAO-P1-R01.md",
+      "exclusive_path": "preparacao/fundamentos/"
+    }
   },
   "isolation": {
     "mode": "caminhos-exclusivos-em-main",
@@ -135,7 +144,7 @@
         "relations": "Catalogação independente; comparação aprofundada e escolha de cinco somente após A/B/E/F/G e direção no Ciclo III."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-C/",
-      "state": "reservado",
+      "state": "entregue",
       "reservation": {
         "id": "PES-II-C-R02",
         "owner": "Produtor PES-II-C — complementação R02",
@@ -146,25 +155,25 @@
         "authorization": "governanca/direcao/PROMPT-PES-II-C-RETOMADA.md"
       },
       "checkpoint": {
-        "state": "parcial",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/PES-II-C/REGISTRO.md",
-        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
-        "record_git_blob": "4baefbe8e0ae31702b0801fc289b3b8ca4ac6422",
-        "note": "Recorte publicado e recebido; unidade integral não concluída."
+        "review_cut": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
+        "record_git_blob": "d7e56647287bfa790a6f2858f89eb3f1ab3e18c5",
+        "note": "Complementação R02 recebida pela direção; escopo P1 suficiente. Não integrada."
       },
       "delivery_criteria": "Rastrear cobertura do acervo e distinguir lidas de apenas localizadas; não confundir aventura substancial com episódio trivial nem selecionar ou divulgar cinco escolhidas.",
       "delivery": {
-        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "review_cut": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
         "record": "preparacao/producao/unidades/PES-II-C/REGISTRO.md",
-        "record_git_blob": "4baefbe8e0ae31702b0801fc289b3b8ca4ac6422",
-        "products": 7,
-        "summary": "26 candidaturas, 18 centrais e oito condicionadas, 30 PDFs examinados seletivamente; sete produtos.",
-        "pending_integration": "Cobertura complementar de obras pertinentes, títulos ambíguos e lacunas de identificação assinaladas em INVENTARIO-COBERTURA.md; não exigir exaustão indiscriminada de cenários alheios.",
-        "accepted_for_integration": false,
-        "partial": true
+        "record_git_blob": "d7e56647287bfa790a6f2858f89eb3f1ab3e18c5",
+        "products": 8,
+        "summary": "27 candidaturas (19 núcleo, oito condicionais); catálogo/dossiês R01 preservados; complemento R02 cobre lacunas relevantes.",
+        "pending_integration": "Variantes, mapas, dados editoriais e fontes facultativas delimitados no complemento; verificar os elementos efetivamente acionados na comparação/seleção, sem alegar acervo exaurido.",
+        "accepted_for_integration": true,
+        "partial": false
       },
       "integrated_revision": null,
-      "next_step": "Executar somente complemento governanca/direcao/PROMPT-PES-II-C-RETOMADA.md em nova conversa Chat, preservando R01.",
+      "next_step": "Aguardar integração sequencial P1-INT-R01; não executar outra pesquisa.",
       "reservation_history": [
         {
           "id": "PES-II-C-R01",
@@ -197,7 +206,7 @@
         "relations": "Leitura independente; conciliação posterior com I/H/G e A/B para verificar eventual sobreposição, nunca presumir."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-D/",
-      "state": "reservado",
+      "state": "entregue",
       "reservation": {
         "id": "PES-II-D-R02",
         "owner": "Produtor PES-II-D — complementação R02",
@@ -208,25 +217,25 @@
         "authorization": "governanca/direcao/PROMPT-PES-II-D-RETOMADA.md"
       },
       "checkpoint": {
-        "state": "parcial",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/PES-II-D/REGISTRO.md",
-        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
-        "record_git_blob": "b98ddc1cd424a48ae1043bfca4c077b8e65ffa3a",
-        "note": "Recorte publicado e recebido; unidade integral não concluída."
+        "review_cut": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
+        "record_git_blob": "b4a7c792d6230c52f0d0e26b1fa1ed7b7bf85083",
+        "note": "Complementação R02 recebida pela direção; escopo P1 suficiente. Não integrada."
       },
       "delivery_criteria": "Rastrear os quatro documentos e mapas pertinentes; registrar lacunas e contradições; manter Submontanha independente, não converter ou realocar agora.",
       "delivery": {
-        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "review_cut": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
         "record": "preparacao/producao/unidades/PES-II-D/REGISTRO.md",
-        "record_git_blob": "b98ddc1cd424a48ae1043bfca4c077b8e65ffa3a",
-        "products": 5,
-        "summary": "Quatro PDFs, 200 fólios, quatro mapas recuperados, 70 chaves principais indexadas; cinco produtos.",
-        "pending_integration": "Leitura semântica integral dos quatro documentos, subchaves, mapas e conexões finas conforme 05-CONCILIACAO-E-PENDENCIAS.md.",
-        "accepted_for_integration": false,
-        "partial": true
+        "record_git_blob": "b4a7c792d6230c52f0d0e26b1fa1ed7b7bf85083",
+        "products": 18,
+        "summary": "Quatro documentos, 200 fólios; 70 chaves principais e áreas de interesse analisadas semanticamente; grafo setorial das quatro folhas, síntese e retificações.",
+        "pending_integration": "Limites da topologia fina, marcadores repetidos, corredores e portas anônimos e áreas não descritas: detalhar quando necessário à preparação tática da etapa 14. Retificações em 18 prevalecem sobre afirmações anteriores conflitantes. Não exigir vetorização exaustiva em P1.",
+        "accepted_for_integration": true,
+        "partial": false
       },
       "integrated_revision": null,
-      "next_step": "Executar somente complemento governanca/direcao/PROMPT-PES-II-D-RETOMADA.md em nova conversa Chat, preservando R01.",
+      "next_step": "Aguardar integração sequencial P1-INT-R01; não executar outra pesquisa.",
       "reservation_history": [
         {
           "id": "PES-II-D-R01",
@@ -460,23 +469,23 @@
       "checkpoint": {
         "state": "parcial",
         "path": "preparacao/producao/unidades/PES-II-I/REGISTRO.md",
-        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "review_cut": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
         "record_git_blob": "18a1c337465083e317168d3b104f5a859c350382",
-        "note": "Recorte publicado e recebido; unidade integral não concluída."
+        "note": "Devolução R01 permanece a última publicação; usuário informou término dos chats, mas árvore main não contém complemento R02. Não presumir conclusão nem repetir pesquisa válida."
       },
       "delivery_criteria": "Distinguir fonte/edição/época e confirmar identidade/presença do dragão sem pressupor; sem criar ruas, personagens ou tramas.",
       "delivery": {
-        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "review_cut": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
         "record": "preparacao/producao/unidades/PES-II-I/REGISTRO.md",
         "record_git_blob": "18a1c337465083e317168d3b104f5a859c350382",
         "products": 6,
         "summary": "Seis produtos, incluindo índice de 241 referências urbanas; fontes do Projeto, mapa fornecido e fontes adicionais examinados.",
-        "pending_integration": "Fonte urbana integral especializada não localizada no recorte examinado; data do mapa e identificação/presença temporal de agente solicitado não comprovadas. Complemento dirigido a fontes autorizadas e evidência de 1372.",
+        "pending_integration": "Recuperar resultado efetivo da conversa R02 e publicá-lo no prefixo; se não houve complemento material, registrar bloqueio e recorte exato, sem refazer R01.",
         "accepted_for_integration": false,
         "partial": true
       },
       "integrated_revision": null,
-      "next_step": "Executar somente complemento governanca/direcao/PROMPT-PES-II-I-RETOMADA.md em nova conversa Chat, preservando R01.",
+      "next_step": "Na mesma conversa I-R02, executar PROMPT-PES-II-I-ENTREGA-R02.md somente para persistir/reconciliar resultado efetivo. Reserva R02 mantida; nenhuma nova reserva.",
       "reservation_history": [
         {
           "id": "PES-II-I-R01",
