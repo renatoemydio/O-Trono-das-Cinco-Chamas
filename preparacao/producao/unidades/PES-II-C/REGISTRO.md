@@ -10,8 +10,40 @@ Produto: Inventário de candidatas com título, edição, fonte, recorte regiona
 
 Prefixo exclusivo: `preparacao/producao/unidades/PES-II-C/`.
 
-Estado: em produção — início real em 04/12/2026. Ordem, reserva, proprietário, base e prefixo recuperados da fila; RETOMADA confirma liberação parcial do Ciclo II. Ponta inicial conferida: 137a59b1a2e2ed04730c725de25419f6deec5334. Inventário e leitura ainda por executar. Fonte autorizada e condições: Acervo RPG/Livros: https://drive.google.com/drive/folders/1Nt49hJgkLbmiM78JQD9ejkddeVK8z47q. Subpastas autorizadas: D&D 3E 1F33CsFKzjbu35l8CySknVFtqLMKqpxN1, D&D 5E 1lrUXKXoo9aqmtHkT8nd9r89txvDMud8d, Forgotten Realms 1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp, Dungeons & Dragons 1lblr89uMllueh-5oxqdJLFhdRx8ptfRj; outras subpastas pertinentes do mesmo acervo conforme descoberta autorizada. Não pesquisar pastas de outras campanhas. Recuperar as fontes e metadados reais, sem presumir leitura.
+## Estado e devolução
 
-Critério de entrega: Rastrear cobertura do acervo e distinguir lidas de apenas localizadas; não confundir aventura substancial com episódio trivial nem selecionar ou divulgar cinco escolhidas.
+**PARCIAL — entrega substancial publicada, conferida e devolvida à central de direção.** Pesquisa realizada em 04/12/2026 (horário de Brasília). O núcleo solicitado foi desenvolvido: catálogo analítico de 26 candidaturas, 18 no núcleo e oito condicionadas à avaliação de Ravenloft/Dark Sun, fundamentado em consulta seletiva de 30 PDFs de candidatas (arcos em vários volumes contados uma vez). A cobertura complementar do acervo não é exaustiva. Não houve seleção definitiva das cinco, aprovação cosmológica, adaptação canônica, escolha de aventuras secundárias, criação de acontecimentos ou integração à campanha.
 
-Próximo passo: confirmar reserva e executar o comando, registrando produtos e checkpoints no prefixo. Não gravar componentes canônicos nem outras unidades. Nenhuma alteração de estado de jogo.
+## Produtos e recuperação
+
+| Produto | Conteúdo |
+|---|---|
+| [CATALOGO-CANDIDATAS.md](CATALOGO-CANDIDATAS.md) | 18 candidaturas do núcleo, evidências, edições, porte, fontes, exigências e compatibilidade. |
+| [DOSSIER-5E.md](DOSSIER-5E.md) | Cinco análises de módulos 5e. |
+| [DOSSIER-3E-D20.md](DOSSIER-3E-D20.md) | Dez análises de módulos 3E/d20. |
+| [DOSSIER-FORGOTTEN-REALMS-ADND.md](DOSSIER-FORGOTTEN-REALMS-ADND.md) | Três análises de módulos AD&D de Forgotten Realms. |
+| [CATALOGO-COMPLEMENTAR-RAVENLOFT-DARK-SUN.md](CATALOGO-COMPLEMENTAR-RAVENLOFT-DARK-SUN.md) | Oito candidaturas adicionais, condicionadas a decisão histórica e cosmológica. |
+| [MATRIZ-COMPARATIVA.md](MATRIZ-COMPARATIVA.md) | 26 entradas comparáveis, sem classificação definitiva ou seleção. |
+| [INVENTARIO-COBERTURA.md](INVENTARIO-COBERTURA.md) | Pasta de origem, IDs, materiais consultados, apenas localizados, excluídos por critério, variantes e lacunas. |
+
+Fonte autorizada: [RPG/Livros](https://drive.google.com/drive/folders/1Nt49hJgkLbmiM78JQD9ejkddeVK8z47q). A listagem da raiz abrangeu 30 itens, incluindo 21 subpastas; 17 foram listadas em nível de filhos imediatos e quatro não aprofundadas em função da identificação temática. A consulta é por recortes (sumários, introduções, estrutura, passagens internas e níveis), não leitura integral de todos os módulos. Não se presumiu leitura de materiais apenas localizados. As fontes, edições, referências de páginas, extensão física e escala narrativa constam nos produtos. Não há bloqueio de acesso aos exemplares efetivamente consultados. Usaram-se os produtos-base A/B/E/G como contexto, não como integração antecipada de F ou de outras unidades.
+
+## Checkpoints e conferência
+
+- 300524a598fea321e9fb7b6daf26d3f6e8b057e3: registro inicial.
+- 4c0608d8dff542fc7f4bf57595dd3eceebb30f8e: catálogo do núcleo.
+- e2afa987407311db4a2e6957b46747e9991d50f0: dossiê 5e.
+- d16616f51ee0c3d214b648348aefaf8851e34bf1: dossiê 3E/d20.
+- d47d867839c59c3db432649976ff530347884008: dossiê FR/AD&D.
+- 5ab8f480415b02245ea928d3847370f0a7835cb0: catálogo ampliado, inventário e matriz.
+- Este commit: encerramento documental e correção de localizador do inventário.
+
+Os sete produtos foram reabertos na revisão 5ab8f480415b02245ea928d3847370f0a7835cb0; confrontados os quantitativos de entradas e os caminhos. A consulta individual dos seis commits confirmou que cada um alterou exclusivamente arquivos do prefixo reservado. Erro transitório de GitHub na publicação agrupada inicial foi superado por quatro criações individuais de arquivos novos pela API Contents, sem força e sem recurso a uma expectativa explícita de SHA da ponta (não disponível nessa operação); os caminhos efetivamente alterados foram conferidos. O registro inicial, a publicação ampliada e a presente devolução empregaram atualização não forçada com expectativa explícita da ponta. Limite transitório de chamadas ao Drive recuperado para seis fontes remanescentes.
+
+Organização: nenhum arquivo de direção, fila, configuração, ferramenta, componente de jogo ou outra unidade foi alterado por esta execução. A pasta reservada existente foi respeitada. A pasta temporária local criada para os downloads foi /mnt/data/O-Trono-das-Cinco-Chamas/preparacao/producao/unidades/PES-II-C/_Temporários; suas 64 cópias PDF descartáveis e a pasta temporária foram removidas. Os nove anexos originais do projeto e as fontes no Drive foram preservados. Nenhum produto colocado na raiz do repositório.
+
+## Limites, dependências e próximo recorte
+
+O critério de rastreabilidade, diferenciação de escala e não seleção foi atendido para as candidaturas documentadas. Não se certifica exaustão do acervo. A central deverá decidir se autoriza complemento: conforme [Limites e retomada](INVENTARIO-COBERTURA.md#limites-e-retomada), examinar módulos Dark Sun ainda localizados, caixas Planescape, revistas, suplementos e materiais ambíguos; conferir estatísticas C04, continuação C17, versão C21, mapas complementares, equivalência de variantes e referências de cronologia/nível assinaladas. Não tratar esses itens como inexistentes nem como lidos. As oito candidaturas condicionais não são aprovadas para Faerûn; a avaliação de sua pertinência cabe à direção. Os módulos A/B e a Submontanha não integram a seleção das cinco candidatas.
+
+Reserva devolvida para revisão e eventual autorização da complementação. A central é o único integrador e responsável pelas decisões subsequentes. Nenhuma promoção de estado global, atualização da fila ou avanço automático de unidade.
