@@ -5,3 +5,7 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Reserva exclusiva rea
 ## Início real — 05/12/2026
 
 Comando PROMPT-07 e LOTE-06C lidos; reserva e prefixo conferidos. HEAD de entrada `419f5958da9903adad029379eae884bfd4ce682e`, um commit à frente da base, exclusivamente autorização/coordenação da direção; nenhuma concorrência no prefixo. Repositório público já reconhecido em RETOMADA; nenhuma exposição narrativa na conversa com jogador, nenhuma alteração de visibilidade. Não confundir publicação com sigilo técnico. Escopo exclusivo P2. Próximo checkpoint: recuperação dos instrumentos, fundamentos, fontes e dossiês; comparação e concepção substancial. Não há efeitos de jogo.
+
+## Checkpoint P2-01 — concepção substancial publicada
+
+Quatro produtos: comparação e escolha estrutural, prosa do núcleo, implantação inicial, trama dos sete componentes e interfaces econômicas/políticas. A seleção e o vínculo F permanecem intactos. Estado **parcial, não apto a P3**: falta fechar matriz de elos/vias e auditoria, concluir fichas dos antagonistas centrais, esclarecer conversão particular do rito/máscaras e eventual manifestação, cotejar recortes normativos e fontes restantes. Não se declara leitura nova integral dos módulos; foram lidos dossiês P1/06B/06C e reconsultados trechos primários de cosmologia, culto, governo e magia. Verificar cronologia/localização fina e dependências 3.5, sem alterações canônicas. Próximo recorte substantivo: matriz e dossiês centrais com fichas e avaliação quantitativa do propósito. Não iniciar 08.
