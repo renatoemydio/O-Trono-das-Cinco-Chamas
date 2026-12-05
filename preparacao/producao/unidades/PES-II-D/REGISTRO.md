@@ -29,3 +29,9 @@ Produtos adicionais: 02-ESTRUTURA-E-CONEXOES.md; 03-INVENTARIO-NIVEIS-E-SETORES.
 ## Checkpoint R02.01 — fundação e rede de acessos
 
 Reserva ativa PES-II-D-R02, Produtor PES-II-D — complementação R02; base da direção 3d7ba965090aaa2aa512e5f53eaf58a2511d3186, HEAD de início c7494cfc55e065adb58000479322fe72f5d7eff5. R01 encerrada; preservados 01–05 e seu histórico. Quatro PDFs e quatro folhas novamente recuperados, oito SHA-256 conferidos contra 01. [06-DOSSIE-FUNDACAO-ACESSOS.md](06-DOSSIE-FUNDACAO-ACESSOS.md): leitura semântica GUA f.4–19, inspeção visual dirigida e grafo de acessos externos/inter-níveis, distinções de disponibilidade e regras. Estado em produção, parcial. Retomada GUA f.20; demais faixas de 05 ainda pendentes; não confundir grafo de conexões externas com adjacência completa. Sem conversões, seleção ou alteração fora do prefixo.
+
+
+### Checkpoint R02.02 — nível 1, chaves 1–21
+- Produto: [07-DOSSIE-NIVEL-1-CHAVES-01-21.md](07-DOSSIE-NIVEL-1-CHAVES-01-21.md).
+- Leitura semântica GUA f.20–35 até fim de 21; inspeção ampliada de M1 (regiões de ingresso/centro/sul), AV f.34. Relações físicas, mágicas, condicionais, agentes e evidência informativa separados. Não é grafo integral nem conversão.
+- Retomar GUA f.35, **chave 22**, e prosseguir até 42 e letras f.58; demais blocos e quatro documentos seguem pendentes de cobertura integral. Preservar os checkpoints, sem repetir 1–21.
