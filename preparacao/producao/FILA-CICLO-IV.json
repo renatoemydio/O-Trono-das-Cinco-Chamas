@@ -36,22 +36,29 @@
   },
   "release": {
     "state": "producao-paralela",
-    "condition": "Primeira recepção: 09/12 entregues e aceitos semanticamente, integração canônica pendente; 10 parcial bloqueada por fontes precisas. Nove novas reservas independentes (09-ROTAS, sete 11, 15-B5) com gate de integração mantido. IV-INT-R01 integrador único técnico. T09/T10, Q8, carga e demais requisitos de prontidão pendentes; sem P5/jogo."
+    "condition": "09 integrada no Atlas e 12 integrada com 15 identidades confirmadas. 10 tem recorte parcial publicado e continua bloqueada por fontes precisas. Prioridade e reservas independentes conforme a fila. IV-INT-R01 encerrada e devolvida à central de direção. T09/T10, Q8, carga e demais requisitos de prontidão pendentes; sem P5/jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Integrador IV-INT-R01 — publicação Atlas e identidades",
+    "active_owner": "central de direção",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "IV-INT-R01",
       "owner": "Integrador IV-INT-R01 — publicação Atlas e identidades",
       "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
       "date": "2026-12-05",
       "scope": "Integração documental das entregas 09/10/12 no Atlas, registro de identidades centrais comprovadas e recibos oficiais; sem jogo, nova produção ou liberação de unidades.",
       "exclusive_path": "preparacao/producao/integracoes/IV-INT-R01/",
-      "authorization": "governanca/direcao/PROMPT-IV-INT-R01.md"
-    },
-    "last_reservation": null
+      "authorization": "governanca/direcao/PROMPT-IV-INT-R01.md",
+      "state": "encerrada",
+      "date_closed": "2026-12-05",
+      "source_cut": "92da419893f2a62a0ab275e896ba529dda5a92b1",
+      "returned_to": "central de direção",
+      "publication_revision": "3acdfcadf1a4c176789514b30597c58d345947f4",
+      "result": "Atlas, registro oficial de 15 identidades e índice publicados e verificados. 10-WATERDEEP mantém bloqueio parcial por fontes.",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R01/REGISTRO.md"
+    }
   },
   "isolation": {
     "branch": "main",
@@ -80,7 +87,7 @@
       },
       "dependencies": [],
       "exclusive_path": "preparacao/producao/unidades/IV-09-BASE/",
-      "state": "entregue",
+      "state": "integrado",
       "reservation": null,
       "checkpoint": {
         "state": "entregue",
@@ -130,8 +137,8 @@
         "partial": false,
         "summary": "Base comum aceita semanticamente para produção por referência ao corte; publicação Atlas ainda pendente. Q8 medida dirigida não certifica itinerário: IV-09-ROTAS recebe os seis testes restantes. Sem reabrir catálogo ou P2."
       },
-      "integrated_revision": null,
-      "next_step": "Base comum aceita semanticamente para produção por referência ao corte; publicação Atlas ainda pendente. Q8 medida dirigida não certifica itinerário: IV-09-ROTAS recebe os seis testes restantes. Sem reabrir catálogo ou P2.",
+      "integrated_revision": "a117f8fd4cb3d448d06a4f290ec69970e25c5c1c",
+      "next_step": "IV-09-ROTAS conserva as seis verificações de itinerário e de condições de Q8.",
       "reservation_history": [
         {
           "id": "IV-09-BASE-R01",
@@ -147,7 +154,17 @@
           "source_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
           "result": "Base comum aceita semanticamente para produção por referência ao corte; publicação Atlas ainda pendente. Q8 medida dirigida não certifica itinerário: IV-09-ROTAS recebe os seis testes restantes. Sem reabrir catálogo ou P2."
         }
-      ]
+      ],
+      "integration": {
+        "state": "integrado",
+        "revision": "a117f8fd4cb3d448d06a4f290ec69970e25c5c1c",
+        "products": [
+          "atlas/BASE-REGIONAL.md",
+          "atlas/README.md"
+        ],
+        "receipt": "controle/operacoes/recibos/f45154869b1418e4c8254d7ba5b0e75d21796ab9129a6cce5254b67eed94a8d5.json",
+        "scope": "Base regional e interfaces por referência; Q8 sem certificação."
+      }
     },
     {
       "id": "IV-09-ROTAS",
@@ -295,7 +312,7 @@
         "summary": "Entrega parcial independente recebida; integrar apenas recortes sustentados e qualificações. Quatro suplementos especializados/recortes autorizados indisponíveis, lacuna temporal da identidade dracônica, efetivos/lei/serviços e mapa no uso dependente. Aguardar fonte nova; não repetir buscas infrutíferas. Não declarar cidade pronta."
       },
       "integrated_revision": null,
-      "next_step": "Entrega parcial independente recebida; integrar apenas recortes sustentados e qualificações. Quatro suplementos especializados/recortes autorizados indisponíveis, lacuna temporal da identidade dracônica, efetivos/lei/serviços e mapa no uso dependente. Aguardar fonte nova; não repetir buscas infrutíferas. Não declarar cidade pronta.",
+      "next_step": "Recorte parcial publicado no Atlas. Conclusão segue bloqueada pelos recortes especializados indicados na entrega. Retomar com nova prova de fonte, vigência, presença e condições de uso.",
       "reservation_history": [
         {
           "id": "IV-10-WATERDEEP-R01",
@@ -311,7 +328,13 @@
           "source_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
           "result": "Entrega parcial independente recebida; integrar apenas recortes sustentados e qualificações. Quatro suplementos especializados/recortes autorizados indisponíveis, lacuna temporal da identidade dracônica, efetivos/lei/serviços e mapa no uso dependente. Aguardar fonte nova; não repetir buscas infrutíferas. Não declarar cidade pronta."
         }
-      ]
+      ],
+      "partial_publication": {
+        "revision": "a117f8fd4cb3d448d06a4f290ec69970e25c5c1c",
+        "path": "atlas/AGUAS-PROFUNDAS.md",
+        "receipt": "controle/operacoes/recibos/f45154869b1418e4c8254d7ba5b0e75d21796ab9129a6cce5254b67eed94a8d5.json",
+        "scope": "Recorte sustentado e referências qualificadas."
+      }
     },
     {
       "id": "IV-11-DELIMBIYR",
@@ -710,7 +733,7 @@
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-12-CENTRAIS/",
-      "state": "entregue",
+      "state": "integrado",
       "reservation": null,
       "checkpoint": {
         "state": "entregue",
@@ -761,8 +784,8 @@
         "partial": false,
         "summary": "14 indivíduos e forma divina consolidados; 09/04 cruzou propostas e aliases. Aceito o conjunto documental independente; integração canônica e emissão oficial pendentes. Não recriar fichas ou cadastro de Aelar."
       },
-      "integrated_revision": null,
-      "next_step": "14 indivíduos e forma divina consolidados; 09/04 cruzou propostas e aliases. Aceito o conjunto documental independente; integração canônica e emissão oficial pendentes. Não recriar fichas ou cadastro de Aelar.",
+      "integrated_revision": "3acdfcadf1a4c176789514b30597c58d345947f4",
+      "next_step": "Central recebe as correspondências oficiais e decide as próximas reservas em ato próprio.",
       "reservation_history": [
         {
           "id": "IV-12-CENTRAIS-R01",
@@ -778,7 +801,20 @@
           "source_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
           "result": "14 indivíduos e forma divina consolidados; 09/04 cruzou propostas e aliases. Aceito o conjunto documental independente; integração canônica e emissão oficial pendentes. Não recriar fichas ou cadastro de Aelar."
         }
-      ]
+      ],
+      "integration": {
+        "state": "integrado",
+        "revision": "3acdfcadf1a4c176789514b30597c58d345947f4",
+        "atlas_revision": "a117f8fd4cb3d448d06a4f290ec69970e25c5c1c",
+        "identities_revision": "f7808f617967cf4ceec2bc7bab224c3e94c4cf4f",
+        "products": [
+          "atlas/INDICE-PERSONAGENS-CENTRAIS.md",
+          "preparacao/producao/integracoes/IV-INT-R01/MANIFESTO-DE-PUBLICACAO.json"
+        ],
+        "identity_receipt": "controle/operacoes/recibos/2f8fecccf28f1a53fb72cd504e7eb4306e9be1f7956aaf9c7661999af0d53f6f.json",
+        "index_receipt": "controle/operacoes/recibos/ddc4eb06a818821cece7e06d6615bdc28cffeaf8219af73ea8c254d261685e28.json",
+        "scope": "14 indivíduos e uma divindade com sua forma, com ficha e estados por remissão."
+      }
     },
     {
       "id": "IV-12-A",
