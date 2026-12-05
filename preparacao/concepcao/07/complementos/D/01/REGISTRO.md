@@ -1,3 +1,6 @@
 # CON-07-D01-R01 — Registro de produção
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163, 05/12/2026. Reserva real CON-07-D01-R01, responsável Produtor CON-07-D01-R01, base b4ecafe45844951f37c4e3d6a2319ed6ec1f449d; prefixo exclusivo preparacao/concepcao/07/complementos/D/01/. [Ordem](../../../../../../governanca/direcao/PROMPT-07-D01.md), [recebimento MEC](../../../../../../governanca/direcao/LOTE-07-MEC-RECEBIMENTO.md). Escopo: Nexos econômicos das cinco obras e A/B, implantação regional e data inicial; Q5/Q7/Q9 e demais interfaces econômicas/cronológicas pertinentes. Estado reservado, sem execução. Produzir checkpoints substantivos e verificação; sem P2 global apto ou P3. Não editar o prefixo pai, outra unidade ou direção.
+
+## Checkpoint substantivo 01 — 05/12/2026
+Reserva conferida na coordenação e ordem D01; HEAD imediatamente anterior 2b6fac0a30847be55c3a0a82ce0e19ef5e225b78. Produto [01](01-NEXOS-MATERIAIS.md), adendo material quantitativo e contraprovas; Q7 em caráter de concepção condicional. Estado: execução parcial substantiva, pendentes interfaces restantes e matriz histórico-geográfica/temporal. Nenhum produto histórico D-R01/R02 localizado na árvore de início além de registro; não declarar inexistência de trabalho não publicado. Não editar produtos comuns. Verificação pós-publicação por releitura da main.
