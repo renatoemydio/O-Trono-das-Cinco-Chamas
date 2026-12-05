@@ -1,3 +1,7 @@
 # CON-07-D-R01 — Registro individual
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Reserva exclusiva real CON-07-D-R01; responsável Produtor CON-07-D-R01; base c594baa6bec9a7cc73114cf9948dd296ffeb8ebf; prefixo preparacao/concepcao/07/complementos/D/. [Ordem oficial](../../../../../governanca/direcao/PROMPT-07-D.md); [recebimento R01](../../../../../governanca/direcao/LOTE-07-PARCIAL.md). Escopo: Interfaces econômicas/geográficas/temporais de 03–05, significância C07/C27/B, auditoria de fontes dirigida e data inicial. Estado: reservado, sem execução. Registre início efetivo, fontes, cobertura, produtos, verificações e dependências. Preserve oito produtos de R01, sem editar arquivos comuns, fila ou direção. Não declarar P2 global ou iniciar P3.
+
+## CON-07-D-R02 — início efetivo, 05/12/2026
+
+Reserva exclusiva confirmada na ordem PROMPT-07-D-R02.md e na convergência da direção; base 7b1a9a41415acd1211b2e4e191714d217c9976b7. R01 encerrada conforme direção; registro acima preservado. HEAD observado para início: b4b409cbd86b823fa04940edc3ea61d1c2f451c6. Árvore consultada: somente REGISTRO.md no prefixo D; nenhum produto anterior identificado nesse corte, sem inferir inexistência de trabalho não recuperado. Início efetivo com leitura das ordens R01/R02, coordenação, recebimentos e convergência; execução substantiva em curso, não entregue. Nenhuma escrita fora do prefixo, nenhum avanço de jogo ou P3.
