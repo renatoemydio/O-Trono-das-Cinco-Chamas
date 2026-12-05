@@ -37,3 +37,7 @@ Confrontar cada candidatura com fonte, páginas, edição, cobertura, limites e 
 | Seleção, núcleo, trama, progressão, P2/P3 e jogo | Não autorizados. Central competente delibera após condições reais |
 
 Ação seguinte da central: receber esta revisão e lote, preservar todos os produtos; deliberar solução oficial de F, solicitar fontes faltantes de I somente para recorte essencial, verificar resultado e emitir ordem própria de passagem. Pendências pontuais de mapas, erratas e suplementos não justificam reabertura geral. Nenhuma seleção ou produção narrativa; nenhuma reserva nova.
+
+## Deliberação posterior da direção — 05/12/2026
+
+[Passagem limitada](../../governanca/direcao/DELIBERACAO-PASSAGEM-06A.md): fica autorizada apenas a comparação independente e proposta preliminar de composição na etapa 06A. A falta de fonte urbana especializada não bloqueia essa comparação; o recorte urbano faltante fica na etapa 10 ou uso específico indispensável. F mantém bloqueio de identidade; não certificar viabilidade mecânica pessoal ou finalizar seleção sem resolver a dependência pertinente. P1 global parcial, nenhuma liberação geral de P2/P3. O comando vigente é [06A](../../governanca/direcao/PROMPT-06A.md). Os estados acima retratam o corte de integração original.

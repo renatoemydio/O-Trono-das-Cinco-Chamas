@@ -72,3 +72,7 @@ Aplicar a deliberação complementar em [MANDATO-E-DELIBERACOES.md](MANDATO-E-DE
 ## Passagem à pesquisa independente — 04/12/2026
 
 Com a infraestrutura, configuração documental e publicação estabelecidas, a direção autoriza a consolidação 01E para preparar liberação de levantamentos independentes. A confirmação/cadastro/vínculo geral da Ficha 2.0 e do Projeto fica encaminhada à etapa 04/PES-II-F, juntamente com vínculo específico, antes do trabalho mecânico dependente e da geração dos plugins. Escrita/recuperação de mídia a confirmar antes de produção dependente. Não confundir esta passagem com homologação geral, P1 completo ou prontidão de jogo. Fundamentação: Título II constitucional art. 6.4 e fluxo V7.2 §1. Não iniciar pesquisas sem liberação e reserva da direção após 01E.
+
+## Passagem limitada após integração dos fundamentos — 05/12/2026
+
+A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente aproveitadas. [Deliberação](DELIBERACAO-PASSAGEM-06A.md) libera apenas comparação e composição preliminar das cinco grandes aventuras em 06A, sem seleção definitiva. F depende de conciliação oficial e leitura da ficha; I especializado encaminhado à etapa 10 ou dado indispensável. Trabalho independente prossegue sem declarar P1 global completo. Não reabrir pesquisas válidas nem antecipar P2/P3. A manutenção da Ficha 2.0 é tarefa do projeto geral, mediante ordem expressa do proprietário, não uma alteração narrativa da campanha.
