@@ -5,3 +5,7 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163, 05/12/2026. Reserva exclusiva rea
 ## Checkpoint de execução — integração de relíquias e B
 
 Estado: **execução parcial substantiva; reserva mantida para fechamento e devolução**. HEAD pai real 8dfc6284a451c82acf5f67e09b2e7f70763901c4; base de direção preservada. Recuperados os onze produtos A/B/C e os documentos de direção e concepção de referência; mantidas as retificações B/03 e C/04. Produto 01: [relíquias e interface B](01-RELIQUIAS-E-INTERFACE-B.md), cinco máscaras e composição, arma inteligente, absorção, transferência, seis fichas por remissão e deltas, cargas e limites. Este checkpoint não declara D concluído, P2 apto, nem libera 08. Chifre, forma/implantação, revisão C e prova final ainda a integrar. Nenhum teste de motor ou fato de jogo.
+
+## Checkpoint C — oito fichas e mecanismos
+
+Pai real 35833ff41f3ce1ce25c2e81ef116f90a585247ab. [Produto 02](02-FICHAS-LOCAIS-E-MECANISMOS-C.md): remissões completas aos oito blocos locais, decisões de patronato/domínios, equivalências e capacidade dos itens, condições de controle, lacre, efeitos FR e retificação do fantasma. Q11 preservada. A revisão não determina estados de jogo ou cooperação. Pendentes desta reserva: chifre, arquitetura, forma divina, auditoria Q8/Q13 e retorno final. Não declarar P2 apto.
