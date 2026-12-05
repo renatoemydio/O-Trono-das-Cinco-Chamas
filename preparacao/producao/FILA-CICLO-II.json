@@ -12,35 +12,27 @@
   },
   "release": {
     "state": "integracao-parcial",
-    "condition": "P1 suficiente ao recorte de concepção; seleção 06 encerrada. Todos os recortes de 07 recebidos e reservas produtoras encerradas. D01/D02 seis produtos e MEC quatro produtos; 29 produtos de P2 preservados. CON-07-INT-R01 único integrador autorizado a fechar dependências, prosa, matriz, fichas, Livro/Origem e auditoria conforme LOTE-07-D-RECEBIMENTO.md. P2 ainda não certificado; sem 08/P3/P4/P5 ou jogo."
+    "condition": "P1 suficiente ao recorte de concepção, seleção 06 encerrada. CON-07-INT-R01 devolvida à central: 29 originais preservados, 11 produtos de integração publicados no corte fcc940213b82236d82dd25583d5fb32cb7afd0d6. Parecer interno P2 adequado com ressalvas; publicação canônica de Livro/Origem pendente por checkout. Designar somente recorte técnico Work conforme RETOMADA-TECNICA-LIVRO.md, depois conferência e decisão da central. Sem 08/P3/P4/P5 ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Integrador CON-07-INT-R01 — consolidação final P2",
+    "active_owner": null,
     "rule": "Um integrador de cada vez; somente ele reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "CON-07-INT-R01",
       "owner": "Integrador CON-07-INT-R01 — consolidação final P2",
       "base_revision": "1faa056d389da127e2076edabebc4366b4b96c4e",
       "date": "2026-12-05",
       "scope": "Consolidação final de P2, dependências materiais e revisão fina, Livro/Origem e auditoria; sem liberação de P3",
       "authorization": "governanca/direcao/PROMPT-07-INTEGRACAO-FINAL.md",
-      "exclusive_path": "preparacao/concepcao/07/consolidacao/"
-    },
-    "last_reservation": {
-      "id": "P1-INT-R01",
-      "owner": "Integrador P1-INT-R01 — conversa exclusiva de integração dos fundamentos",
-      "base_revision": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
-      "date": "2026-12-05",
-      "scope": "Integração P1 dos oito recortes entregues e das partes comprovadas de F/I, sem concepção dependente",
-      "authorization": "governanca/direcao/PROMPT-INTEGRACAO-P1-R01.md",
-      "exclusive_path": "preparacao/fundamentos/",
+      "exclusive_path": "preparacao/concepcao/07/consolidacao/",
       "state": "encerrada",
-      "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
-      "publication_revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+      "source_cut": "1faa056d389da127e2076edabebc4366b4b96c4e",
+      "publication_revision": "fcc940213b82236d82dd25583d5fb32cb7afd0d6",
       "returned_to": "central de direção",
       "date_closed": "2026-12-05",
-      "result": "integração parcial P1, sem passagem"
+      "result": "Consolidação substantiva e parecer interno P2 adequado com ressalvas publicados; Livro/ORIGEM.md e recibo oficial ainda pendentes por bloqueio técnico de checkout. Proposta e pedido idênticos conferidos; central recebe a exclusividade e decide a publicação protegida via Work e eventual passagem. Sem 08/P3/P4/P5 ou jogo."
     }
   },
   "isolation": {
