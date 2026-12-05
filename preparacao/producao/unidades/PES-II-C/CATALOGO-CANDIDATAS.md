@@ -47,3 +47,6 @@ C18 115703a2ffef800641d667141cef6e7fd19a83b6b10bf1d44b70e7c221ef03c4
 
 ## Limites
 18 chaves comparáveis, 20 PDFs; não total exaustivo do acervo. As duas partes da Tirania e Undermountain não entram na contagem; estoque secundário separado. Ver dossiês, inventário e matriz; revisão de data, conteúdo integral, mecânica e cartografia só na etapa autorizada. 
+
+## Ampliação do levantamento
+[Catálogo complementar Ravenloft/Dark Sun](CATALOGO-COMPLEMENTAR-RAVENLOFT-DARK-SUN.md): oito chaves adicionais C19–C26, condicionais por cosmologia e mundo. Total 26 chaves (18 núcleo e oito condicionais), 30 PDFs das candidatas. Matriz única [MATRIZ-COMPARATIVA](MATRIZ-COMPARATIVA.md). Inventário geral [INVENTARIO-COBERTURA](INVENTARIO-COBERTURA.md).
