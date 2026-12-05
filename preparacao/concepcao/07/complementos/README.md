@@ -8,8 +8,10 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Corte c594baa6bec9a7c
 | CON-07-B-R01 | Produtor CON-07-B-R01 | Severin, Rath, Rezmir, Varram, Galvan, Neronvain; revisão das fichas-base, biografias e recursos pessoais, sem converter artefatos reservados A. | [registro](B/REGISTRO.md) | encerrada, ordinário recebido |
 | CON-07-C-R01 | Produtor CON-07-C-R01 | Polos individuais centrais das cinco obras, C14/Storamere, Q11 e efeitos singulares locais; não duplicar artefatos/rito da Tirania. | [registro](C/REGISTRO.md) | encerrada, retificações recebidas |
 | CON-07-D-R01 | Produtor CON-07-D-R01 | Interfaces econômicas/geográficas/temporais de 03–05, significância C07/C27/B, auditoria de fontes dirigida e data inicial. | [registro](D/REGISTRO.md) | encerrada, sem produto localizado |
-| CON-07-MEC-R01 | Integrador técnico CON-07-MEC-R01 | Integração A/B/C, resolver dependências singulares e aplicar sobreposições | [registro](INTEGRACAO-MECANICA/REGISTRO.md) | reservado |
-| CON-07-D-R02 | Produtor CON-07-D-R02 | Conclusão causal, econômica, histórica e geográfica conforme ordem 07D | [registro](D/REGISTRO.md) | reservado |
+| CON-07-MEC-R01 | Integrador técnico CON-07-MEC-R01 | Integração A/B/C, resolver dependências singulares e aplicar sobreposições | [registro](INTEGRACAO-MECANICA/REGISTRO.md) | encerrada, integração recebida com ressalvas |
+| CON-07-D-R02 | Produtor CON-07-D-R02 | Conclusão causal, econômica, histórica e geográfica conforme ordem 07D | [registro](D/REGISTRO.md) | encerrada, apenas início publicado |
+| CON-07-D01-R01 | Produtor CON-07-D01-R01 | Nexos econômicos das cinco obras e A/B, implantação regional e data inicial; Q5/Q7/Q9 e demais interfaces econômicas/cronológicas pertinentes. | [registro](D/01/REGISTRO.md) | reservado |
+| CON-07-D02-R01 | Produtor CON-07-D02-R01 | Convergência MEC/03–04 com matéria A/B, recursos de implantação, cronograma, custódia, oportunidade concreta Q8/Q13 e condições de vitória. | [registro](D/02/REGISTRO.md) | reservado |
 
 Ordens: [CON-07-A-R01](../../../../governanca/direcao/PROMPT-07-A.md), [CON-07-B-R01](../../../../governanca/direcao/PROMPT-07-B.md), [CON-07-C-R01](../../../../governanca/direcao/PROMPT-07-C.md), [CON-07-D-R01](../../../../governanca/direcao/PROMPT-07-D.md).
 
@@ -22,3 +24,7 @@ Corte 44678649dbfe3841dbe94da24961cf86663fd5c9. [Registro da direção](../../..
 ## Convergência de 05/12/2026
 
 Corte 7b1a9a41415acd1211b2e4e191714d217c9976b7. [Recebimento e deliberação](../../../../governanca/direcao/LOTE-07-CONVERGENCIA.md). R01 anteriores encerradas. Base das duas novas reservas: 7b1a9a41415acd1211b2e4e191714d217c9976b7. [Integração mecânica](../../../../governanca/direcao/PROMPT-07-MEC.md) exclusiva em INTEGRACAO-MECANICA/; [D-R02](../../../../governanca/direcao/PROMPT-07-D-R02.md) exclusiva em D/. As duas conversas são independentes no trabalho e devem indicar interfaces a conciliar. A central mantém integração global, sem alterar 01–08 ou proprietários canônicos até ordem própria.
+
+## Recebimento MEC e nova divisão D — 05/12/2026
+
+Corte b4ecafe45844951f37c4e3d6a2319ed6ec1f449d. [Decisão de direção](../../../../governanca/direcao/LOTE-07-MEC-RECEBIMENTO.md). MEC-R01 e D-R02 encerradas. Reservas novas, base b4ecafe45844951f37c4e3d6a2319ed6ec1f449d: [D01](../../../../governanca/direcao/PROMPT-07-D01.md), prefixo D/01/, e [D02](../../../../governanca/direcao/PROMPT-07-D02.md), prefixo D/02/. D01 assume interfaces comerciais e calendário/regiões; D02 implantação da culminação, logística, custódia e oportunidade Q8/Q13. Não editar D/REGISTRO.md ou outros produtos históricos. Integração final única após entregas, com revisão fina da forma divina. Não reabrir MEC ou iniciar P3.

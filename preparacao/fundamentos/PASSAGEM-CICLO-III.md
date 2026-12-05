@@ -65,3 +65,7 @@ F-R02 concluída, nove frentes integradas; I especializado permanece etapa 10/us
 ## Convergência dos complementos 07 — 05/12/2026
 
 [LOTE-07-CONVERGENCIA](../../governanca/direcao/LOTE-07-CONVERGENCIA.md): A/B/C recebidas e encerradas com dependências localizadas, D sem publicação recuperada. Nova integração técnica única e execução D-R02 em paralelo, sem repetir recortes válidos. P2 não apto a 08/P3 até resultado e integração global. A deliberação de adaptação particular não adota regras gerais novas nem certifica prontidão.
+
+## Recebimento MEC e divisão dos recortes D — 05/12/2026
+
+[LOTE-07-MEC-RECEBIMENTO](../../governanca/direcao/LOTE-07-MEC-RECEBIMENTO.md), corte b4ecafe45844951f37c4e3d6a2319ed6ec1f449d. Integração técnica publicada; D-R02 apenas início. D01/D02 autorizadas com escopos exclusivos; integração final e correções finas posteriores, sem repetir MEC. Não liberar P3 antes de decisão da central.

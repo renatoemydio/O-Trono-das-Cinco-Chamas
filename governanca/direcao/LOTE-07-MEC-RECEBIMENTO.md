@@ -1,0 +1,17 @@
+# LOTE-07-MEC-RECEBIMENTO — conclusão do recorte técnico e divisão de D
+
+05/12/2026. Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Corte b4ecafe45844951f37c4e3d6a2319ed6ec1f449d, árvore 41b568f16dae32b86ee9db739af3ec5e7d82472d. A direção conferiu registros, árvore recursiva, comparação com b4b409cbd86b823fa04940edc3ea61d1c2f451c6, produtos MEC/01–04 por leitura dirigida (03–04 integralmente recuperados; 01–02 recortes pertinentes) e a preservação dos onze produtos A/B/C na árvore. Não repetir leituras válidas nem declarar auditoria integral nesta conferência.
+
+| Produto MEC | Blob | Bytes |
+| --- | --- | ---: |
+| 01-RELIQUIAS-E-INTERFACE-B.md | 6cc0f8bd17a9b7e88ecd3e4da6a7925e418a6c9a | 14587 |
+| 02-FICHAS-LOCAIS-E-MECANISMOS-C.md | e2799724dc38843ccc0afd50dccdcc2e875c61c9 | 22106 |
+| 03-CULMINACAO-FORMA-E-OPERACAO.md | e519eea7299336ef771873f6fbd423a2537cb3d8 | 30239 |
+| 04-AUDITORIA-E-RETORNO.md | 7fad3f2576d472cf77daccfd12074a5aa79a09fd | 9167 |
+
+Total 76.099 bytes de produtos, mais registro 4deca94c818a9fa865dc7c6bde9074ddcbb8d81c. MEC-R01 recebido e encerrado por devolução substantiva parcial: conversões particulares, seis fichas centrais e oito locais consolidadas por remissões e deltas, patronato, itens, mecanismos, arquitetura autorizada, chifre, forma plena e passagem. Não certificar ficha divina plenamente homologada: dois conflitos de pré-requisitos editoriais e revisão final de graduações/sinergias/domínios e números afetados. Não reabrir as outras quatorze fichas; correções remanescentes serão integradas no fechamento de P2, observando autoridade 3.5, errata, distinção de regra geral/exceção individual, sem enfraquecer a oposição arbitrariamente. Estado e pesos dependentes de uso, componentes e custódias devem ser verificados antes de aplicação; lacuna localizada de Aelar permanece independente. Nenhuma ficha ou regra geral alterada pela direção.
+
+D-R02 publicou exclusivamente checkpoint de início (commit 8dfc6284a451c82acf5f67e09b2e7f70763901c4, registro 8ef61af9dbf94c547bbf60e416e34a03b1c45f3b), sem produto substantivo localizado em main. A direção não presume que tenha sido perdido trabalho não recuperado; relato de término não certifica entrega. D-R02 encerrada para evitar concorrência e repetição de comando amplo.
+
+## Deliberação
+A direção aceita os resultados materiais de MEC e preserva a adaptação arquitetônica e a prova de forma/passagem desenvolvidas. A necessidade de resolver a logística e materializar oportunidade de intervenção decisiva Q8/Q13, apontada no retorno, é independente da revisão mecânica fina. Dividir D em dois recortes exclusivos, com produção por checkpoints substantivos: CON-07-D01-R01 (nexos materiais, implantação regional e calendário) e CON-07-D02-R01 (financiamento/logística da culminação, custódia, oportunidade decisiva e cronologia particular). [Coordenação](../../preparacao/concepcao/07/complementos/README.md). Nenhum novo produtor pode escrever no prefixo pai D nem em MEC ou no núcleo comum. Os dois recortes podem avançar simultaneamente por parâmetros compartilhados, explicitando interfaces. A direção autorizará depois uma única integração final com atualização do núcleo/trama/matriz, decisão acerca das ressalvas mecânicas finas e auditoria V7.2, sem repetir todo corpus. P2 global continua parcial, não liberar 08/P3, P4/P5 ou jogo. I especializado etapa10/uso indispensável; detalhe fino D de Submontanha etapa14. Nenhum evento ou efeito aplicado, nenhuma autorização de regra doméstica. 

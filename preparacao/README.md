@@ -25,3 +25,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## P2 — convergência dos complementos
 
 [Recebimento](../governanca/direcao/LOTE-07-CONVERGENCIA.md) e [coordenação](concepcao/07/complementos/README.md). Onze produtos complementares preservados. Duas reservas seguintes: MEC-R01 e D-R02; P2 ainda parcial, sem preparação jogável ou fatos.
+
+## P2 — integração técnica recebida, conclusão material dirigida
+
+[LOTE-07-MEC-RECEBIMENTO](../governanca/direcao/LOTE-07-MEC-RECEBIMENTO.md). [Coordenação](concepcao/07/complementos/README.md). MEC-R01 recebido; D01/D02 são recortes exclusivos restantes antes da integração final P2, ainda não apto. Sem preparação jogável ou fatos.
