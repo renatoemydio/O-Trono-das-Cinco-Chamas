@@ -19,3 +19,9 @@ Próximo passo: confirmar reserva e executar o comando, registrando produtos e c
 Checkpoint inicial: acesso aos quatro originais e mapas será verificado antes de qualquer inventário. Publicação isolada em main; direção integra posteriormente.
 
 Checkpoint 02 — recuperação material: quatro PDFs (200 fólios; hashes conferidos), quatro mapas associados recuperados e examinados em visão geral; [01-FONTES-E-CARTOGRAFIA.md](01-FONTES-E-CARTOGRAFIA.md). Leitura semântica integral e cruzamento fino ainda pendentes. Estado em-producao. Checkpoint inicial publicado em `678d80a022d8ab9f54ca9f7035f1974238c748b9`.
+
+## Checkpoint 03 — inventário analítico parcial
+
+Estado real: **PARCIAL — em produção, não entregue.** Não constitui levantamento integral. Reserva PES-II-D-R01 mantida para conciliação/retomada pela central; fonte acessível, limitação de cobertura semântica e cartográfica fina nesta execução. Base de trabalho 8e9e35be1dbf0814b7ae978c512888dee9eff678.
+
+Produtos adicionais: 02-ESTRUTURA-E-CONEXOES.md; 03-INVENTARIO-NIVEIS-E-SETORES.md (70 chaves principais indexadas); 04-AVENTURAS-MONSTROS-ENCARTES.md; 05-CONCILIACAO-E-PENDENCIAS.md. Quatro PDFs e quatro folhas recuperados, identificados e referenciados. Conferência visual geral dos mapas e plantas AV f.2, 34, 35; GUA f.94 é ilustração integral. Não se confunde índice estrutural e extração de texto com leitura integral. As subchaves, áreas de interesse, corredores, blocos de mecânica, itens, magias, agentes e adjacências exigem aprofundamento. O ponto preciso de retomada, por obra e fólio, está em 05. Reaproveitados A/B/E/G no corte base. Submontanha preservada como unidade independente. Não produzida conversão, nova regra, encontro, área ou escolha de cânone. Nenhuma mudança fora do prefixo reservado. Retorno à direção apenas nesta conversa, sem editar seus arquivos.
