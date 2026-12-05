@@ -1,0 +1,39 @@
+# Condições de passagem ao Ciclo III
+
+P1-INT-R01 · 05/12/2026 · Corte de integração 444a6156f7e651d92038def320e99b858e3662e1 (inclui complemento concorrente I-R02).
+
+**Estatuto:** pesquisa integrada de preparação, não cânone novo, acontecimento, seleção, conversão final, P2/P3/P5 ou abertura do jogo. [Índice de fontes e revisões](INDICE-FONTES-E-REVISOES.md).
+
+**Integração P1 realizada no alcance comprovado; P1 global parcial.** A/B/C/D/E/G/H/J integradas no recorte recebido. F parte A e I R01+R02 incorporadas parcialmente. I-R02 resolveu interface documental H/D, não o acesso especializado ou datação/presença. F permanece bloqueada pela identidade. Não liberar Ciclo III nem P2/P3 nesta ordem. Constituição art. 6.4: construir com lacunas explícitas, conter operação dependente; art. 10.4: não jogar sem prontidão verificada e autorização.
+
+## Critérios de comparação futura
+
+Confrontar cada candidatura com fonte, páginas, edição, cobertura, limites e condições. Usar comprovado/condicional/lacuna decisiva/incompatível no uso proposto como estados de evidência, não notas ou ranking. 
+
+| Critério | Evidência e teste futuro |
+|---|---|
+| Extensão substancial | Estrutura de situações, agentes, lugares, decisões, dependências e consequências; distinguir grande aventura, módulo concentrado, covil e ideia |
+| Compatibilidade histórica | Data original e situação em 1372; fatos anteriores vs posteriores, identidades e instituições; não trocar ano apenas |
+| Compatibilidade geográfica | Regiões, topônimos, mapas, escalas, acesso, trânsito planar, recursos e tempo; não inventar junções |
+| Custo de adaptação | Edições, fontes disponíveis, reconstrução funcional 3.5, lacunas e erratas; preservar substância sem regra da casa |
+| Agência | Entrada e recusa, obtenção/perda de informação, opções reais, consequências, autonomia de agentes; não forçar captura ou aliança |
+| Pertinência causal | Interesses, meios, efeitos independentes e interfaces com A/B; não transformar todos os antagonistas em agentes do Culto |
+| Escala e risco solo | Níveis editoriais como referência, ameaças, ações, controle, retirada, ajuda voluntária, recursos, recuperação e oportunidades XP; confrontar ficha real |
+| Diversidade e identidade | Sobreposição e dependência editorial; respeitar cinco adicionais, dois volumes e D/trinta secundárias independentes |
+
+27 candidaturas documentadas (19+8), não acervo exaustivo nem seleção. Sem pesos, pontuação, ordem ou eliminação definitiva. 
+
+## Dependências e decisão de passagem
+
+| Condição | Estado / responsável |
+|---|---|
+| Identidade e estado de Aelar | Bloqueio de P1 global. Mantenedor oficial concilia identidade; F-R01 parte B verifica vínculo e leitura; sem refazer biografia |
+| Fontes urbanas especializadas | I-R02 parcial documentado. CW 2005 integral (pp.13–21,22–37,38–75,91–111,126–129 conforme pertinência), Volo, Dragons of Faerûn, Wyrms of the North não localizados; obter exemplar/recortes autorizados e completar somente o faltante quando indispensável. Direção define uso de I e lacuna, não presume presença |
+| Comparação documental/histórica/geográfica independente | Insumos constituídos; somente por ordem própria; dia inicial a fixar quando decisivo. Não depende de novo inventário total |
+| Comparação dependente de Aelar | Não certificada: capacidades, risco, requisitos, recursos, progressão e viabilidade exigem F |
+| Encaixe urbano específico | Exige somente dado I/H/D necessário, fonte e época; não repetir tudo |
+| Conversão mecânica concreta | G, fonte primária e errata individual; posterior etapa autorizada |
+| Detalhe cartográfico e mídia | Etapa 14 para D, Atlas para identidade/derivação; verificar geometria e revelação quando acionadas |
+| Seleção, núcleo, trama, progressão, P2/P3 e jogo | Não autorizados. Central competente delibera após condições reais |
+
+Ação seguinte da central: receber esta revisão e lote, preservar todos os produtos; deliberar solução oficial de F, solicitar fontes faltantes de I somente para recorte essencial, verificar resultado e emitir ordem própria de passagem. Pendências pontuais de mapas, erratas e suplementos não justificam reabertura geral. Nenhuma seleção ou produção narrativa; nenhuma reserva nova.

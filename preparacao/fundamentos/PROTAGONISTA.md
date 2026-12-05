@@ -1,0 +1,24 @@
+# Aelar — fundamentos pessoais e dependência operacional
+
+P1-INT-R01 · 05/12/2026 · Corte de integração 444a6156f7e651d92038def320e99b858e3662e1 (inclui complemento concorrente I-R02).
+
+**Estatuto:** pesquisa integrada de preparação, não cânone novo, acontecimento, seleção, conversão final, P2/P3/P5 ou abertura do jogo. [Índice de fontes e revisões](INDICE-FONTES-E-REVISOES.md).
+
+[Biografia original](../../governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md) é autoridade pessoal: elfo do sol, 126 anos, ranger nível 1 no mandato, Bosque dos Freixos nas proximidades de Ardeep e Waterdeep; pais Elandor e Naeviel vivos, formação erudita, artes, trabalho, interesse histórico e arcano, floresta, ruínas, armas e grifos. Família relativamente modesta, origem antiga sem título presumido. Saída por desejo de conhecer o mundo, não trauma, vingança, profecia ou missão obrigatória. GJ p.31: ranger elfo 110+6d6, 116–146; 126 compatível, sem fixar data de nascimento. Presença continental dos elfos solares e herança élfica local permitem o contexto, não demonstram local publicado, coordenada, governo, religião, clã ou direito de acesso.
+
+| Dado biográfico | Limite |
+|---|---|
+| Educação, reflexão e curiosidade | Não gera Conhecimento graduado, idiomas, magia, leitura de inscrições ou informação secreta |
+| Familiaridade com floresta e vestígios | Não fornece mapa integral, localização de entradas ou bônus não lido |
+| Preferência por duas espadas | Não é talento, inventário ou ataque adicional; conferir classe e ficha |
+| Observação de grifos e admiração pela liberdade | Não é vínculo militar, montaria ou treinamento garantido |
+| Relações familiares e aspiração de viajar | Não impor ataque à família, dívida, companheiro, aliança ou destino |
+| Desejo de evolução | Não é nível, XP, multiclasse, escolha futura ou resultado assegurado |
+
+A autonomia permite aceitar, recusar, adiar, investigar e aprender com consequências. O mestre conhece a preparação; o protagonista conhece apenas o que sua experiência e meios legítimos sustentarem. Nenhuma ampliação da biografia. [F/parte A](../producao/unidades/PES-II-F/FUNDAMENTACAO-BIOGRAFICA.md), [E/05](../producao/unidades/PES-II-E/05-POVOS-CRIATURAS-E-TRADICOES.md), [G](BASE-MECANICA.md).
+
+## Parte B bloqueada
+
+Último registro de F: acesso válido, cadastro e ficha existentes, divergência UUID documental 1f5b0631-cee3-42a1-aa4a-b7fb67453163 vs coleção d48fe75b-e339-423b-b8bf-7523469316b7; seq 2, cadastro rascunho/revisão 2, instalação e manifesto então na revisão 58. Não se consultou novamente serviço privado nem se leu checkpoint mecânico. Revisão do aplicativo é observação, não fixação de versão. Não duplicar cadastro, pedir novo acesso, transferir ficha, modificar UUID documental ou software por iniciativa própria. Mantenedor competente deve conciliar oficialmente a identidade in situ preservando ficha, histórico, referências, escopo, revisão e recibo. Depois F-R01 retoma somente parte B: conferir identidade comum, efetuar leitura autorizada e vínculo verificável. [F/diagnóstico](../producao/unidades/PES-II-F/VINCULOS-E-CONFERENCIA-OPERACIONAL.md), [pendência oficial](../../governanca/direcao/PENDENCIA-IDENTIDADE-FICHA.md).
+
+F parte A integrada; unidade bloqueada no critério completo. Não certificar viabilidade pessoal, recursos, equipamento, progressão, vínculo ou P1 completo. Os fundamentos independentes não precisam ser refeitos.
