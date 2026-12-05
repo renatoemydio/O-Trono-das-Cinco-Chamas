@@ -52,3 +52,8 @@ Reserva ativa PES-II-D-R02, Produtor PES-II-D — complementação R02; base da 
 ### R02 — checkpoint 05: nível 2, fechamento semântico
 - [10-DOSSIE-NIVEL-2-CHAVES-55-59-E-AREAS.md](10-DOSSIE-NIVEL-2-CHAVES-55-59-E-AREAS.md) cobre GUA f.76–89; 55–59 e 2A–2Z, mecanismos, relações internas, contingências e opções não escolhidas. N1 e N2 totalizam 59/70 chaves numeradas analisadas semanticamente neste R02.
 - M2 consultado, sem certificação de adjacências finas exaustivas. Próxima leitura GUA f.90, chave 60. Complementos GUA, AV, MON, ENC e conciliação cartográfica continuam abertos.
+
+
+### R02 — checkpoint 06: nível 3 e chaves numeradas
+- [11-DOSSIE-NIVEL-3-CHAVES-60-70-E-SARGAUTH.md](11-DOSSIE-NIVEL-3-CHAVES-60-70-E-SARGAUTH.md), GUA f.90–105, f.94 ilustração conferida, M3N/M3S em vista geral. 70/70 chaves numeradas agora analisadas semanticamente no R02; letras N1/N2 também. Conciliação de 64: disco Perdição, não piscina.
+- Prosseguir em GUA f.106 (complementos até 130), depois AV, MON, ENC e conferência cartográfica fina. Estado segue parcial, não declarar conclusão. Nenhuma conversão, seleção ou alteração de cânone.
