@@ -1,0 +1,20 @@
+# Dossiês — Forgotten Realms AD&D
+
+[Fontes e páginas](CATALOGO-CANDIDATAS.md). Cronologia original precisa de reconciliação com 1372. Apêndices 3.5 de traduções são fontes comparativas, não mecânica homologada.
+
+## C16 — Marco Volo: Partida, Jornada, Chegada
+Três PDFs de 38 folhas; créditos Anthony Pryor e trilogia expressa (Partida PDF 3–6, Jornada e Chegada 3–7). Partida cinco capítulos, Jornada etapas próprias, Chegada três capítulos e epílogo, apêndices de estatísticas 3.5. Uma candidata longa com três partes, não três escolhas independentes. Níveis iniciais 6–8 para 4–8.
+- Partida: crise urbana em Águas Profundas, Marcus Wands assume identidade Marco Volo, acusações, guarda e Maskar, incumbência e perseguição. A entrada presume implicação e prisão dos PJs, portanto não impor a Aelar crime/acusação/prisão como fato anterior à resolução. 
+- Jornada: Berdusk, monges, acusações em Cormyr, Dragões Púrpuras, Heino e artistas, eventos na estrada e escolhas sociais (PDF 4–7,20). Perseguidores mantêm ações quando se viaja.
+- Chegada: identidade e roubo do Olho do Dragão Rei, Sabbas, assassinos, githyanki, floresta e fortaleza ligada ao artefato (PDF 4–7,20,34). Artefato tem dinâmica própria, não é máscara de Tiamat. Temas: identidade, lealdade, mentira, responsabilidade, autoridade, consequências de poder.
+Exigências: verificar Wands, Mourngrym, Volo, Cormyr, Berdusk e data em 1372; conferir apêndices/mapas com G; alternativas de defesa legal, recusa, negociação ou desvio; perseguidor mago e githyanki tornam combate frontal perigoso. Interface possível: reputação, instituições e circulação de informações entre Waterdeep/Cormyr/Vales, sem reduzir a trama a logística da Tirania. Reconsultar D/I/E no uso de Águas Profundas. 
+
+## C17 — Castelo Spulzeer
+PDF 4 índice, 5–8 história e níveis 8–12 para 4–6 (recomenda mago e clérigo); 20 Eshpurta, 35/40 castelo, 54 desfecho, 59–60 regras e conversão. 74 folhas: história familiar, investigação inicial, caminhos Keshla/Torbold/Tethir, exterior, pisos e masmorras, conflito e apêndices. L pela viagem, múltiplos interesses, complexidade causal. 
+Núcleo: casa Spellseer desde 795 CV, crimes, decadência e retorno de Kartak, conflito com Chardath, Gaspard deLouca, recuperação de itens e adaga Aggarath com gema, prazo de aniversário de crime. Informações desiguais: atores querem o mesmo objeto por motivos diferentes. Temas linhagem, maldição, culpa e necromancia. PDF 35 presume chegada no aniversário, não tornar atraso destino inevitável. 
+Exigências: datar evento original e conciliar estado em 1372, jurisdição e relações Amn/Tethyr; PDF 54 indica névoa/desfecho com possível interface Ravenloft, verificar continuação não comprovada. Confrontar apêndice 3.5, grande assimetria solo diante de lich e mortos-vivos, prazo, cura e conjuração; saídas e negociação condicionais, nunca reduzir arbitrariamente Kartak. Interface: redes de comércio, necromancia, memória e reputação, sem atrelar à Tirania nem transformar adaga em máscara.
+
+## C18 — Sob a Torre Retorcida
+Shadowdale — O Vale das Sombras tem 94 folhas, história/geografia PDF 3–7, estrutura 41; a aventura efetiva começa na folha 43, nível 1–3, taverna/rumores 44–48, exploração 60,70,75,80,90. Não confundir extensão do suplemento com a da aventura. M: comunidade, rumores e complexo subterrâneo, substância demonstrada. 
+Núcleo: antigos acessos sob Vale das Sombras, drows e aliados, rumores de moradores, defesa e reconhecimento, prisioneiros e fortaleza. Atores: autoridades, Elminster, taverneiros, comerciantes, guardas e drows, com informação própria; pistas e entradas permitem reconhecer, resgatar, negociar ou retirar-se. Temas memória, ameaça subterrânea, proteção de comunidade. 
+Exigências: conferir governo de Mourngrym, Elminster, presença drow e data em 1372; reconstruir TAC0, CA, testes, criatura, iluminação, tesouro e encontros. Solo de nível baixo vulnerável a multidões; não usar PdM célebre como resgate automático. Interface: Vales, história élfica, superfície/Subterrâneo, informação; não confundir com Submontanha. Avaliar escala com as demais sem exclusão ou adoção.
