@@ -73,3 +73,8 @@ Reserva ativa PES-II-D-R02, Produtor PES-II-D — complementação R02; base da 
 - `14-DOSSIE-MONSTROS.md`: MON f1–16, dez blocos, variantes, ecologia, comportamento e mecânica original; cruzamentos GUA/AV/ENC e Shar/Ibrandul como revelação da fonte.
 - `15-DOSSIE-ENCARTES.md`: ENC f3–18, dez tipos de poço, dez armadilhas devastadoras, ciladas/atrativos, três tabelas de detalhes, doze modelos de portas, tabelas de tesouros. Nenhuma instalação, rolagem ou conversão.
 - Leitura semântica dos quatro documentos concluída nos intervalos oficiais. Resta revisão cartográfica fina e síntese final; não declarar R02 fechada antes de verificá-las.
+
+
+### R02 — checkpoint 10: conciliação e retorno
+- [16-GRAFO-E-CONCILIACAO-CARTOGRAFICA.md](16-GRAFO-E-CONCILIACAO-CARTOGRAFICA.md): revisão visual em setores das quatro folhas, legenda, 70 chaves/subchaves e tipos de interesse, grafo das conexões setoriais, pares de teleportadores, escadas A–D, cotas, bloqueios, rede fluvial e plantas internas AV f2,34,35/GUA f19.
+- [17-SINTESE-ENTREGA-R02.md](17-SINTESE-ENTREGA-R02.md): matriz de cobertura integral das faixas oficiais, confronto das divergências, requisitos para integração e limite real do grafo. O conjunto R01 01–05 foi preservado, R02 06–17 publicados no prefixo. Sem falha de acesso, sem conversões, sem escolha/integração. **Estado do produtor: entregue à conferência da direção quanto à análise semântica e cartografia setorial; limitação de topologia fina explicitada.** A cartografia não é vetorização exaustiva de quadrículas, portas anônimas e ocorrências repetidas; caso seja exigida para fechar o critério, retomar apenas o ponto preciso de 17. Não declarar integração. Fila não modificada; devolver código, reserva, commit publicado, registro e limite à central.
