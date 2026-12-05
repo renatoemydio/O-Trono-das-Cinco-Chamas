@@ -1,0 +1,42 @@
+# Conferência operacional — Aelar e coleção existente (parte B)
+
+Reserva PES-II-F-R01; data 04/12/2026; campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Estado: **bloqueado por ausência de acesso de Gerador emitido pelo proprietário**. A parte A é independente e foi entregue. Não há vínculo, consulta mecânica ou recibo novo nesta execução.
+
+## 1. Identificação e revisão, efetivamente observadas
+
+| Item | Resultado e proveniência |
+| --- | --- |
+| Instalação | Resposta real de identificar_instalacao_ficha: modo conta, instalação appgprj_6b12f3b1c5b081919b2becf8804d763f, contrato 1, app_revision 58, endereço https://gerador-de-fichas-2.renatoemydio.chatgpt.site. |
+| Manifesto vivo | [BASE-COLECAO.json da main do Gerador](https://github.com/renatoemydio/Gerador-de-Campanha/blob/main/integracoes/ficha-2.0/BASE-COLECAO.json), blob 009bddf44ff37d35eb1b20b2b96c9db2b5fbb7ae; version 4, contract_version 1, app_revision 58, mesmo project_id e URL. Consulta nesta execução. |
+| App | asdk_app_sites_74935e4ae4dc8191859346a784471162, conforme evidência recuperada de 01C e confirmação da direção; conector correspondente disponível. Não confundir App ID, instalação e UUID da campanha. |
+| Projeto | [Projeto existente](https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/project), ID g-p-6b101228d0408191b1e7413264937961, confirmação anterior registrada em 01C/01E; não declarar novo cadastro ou nova verificação de abertura. |
+| Configuração protegida | entrada-operacional.json, blob d36fdffa71708d3234b8c0fd811afcafa51d02b3, owners.fichas vazio; perfil-campanha.json, blob b222c3520100e334f98c5513a0e3faa4f50d60ca, ia_project e integrations.sheet_app nulos. Conferidos no HEAD 163b754e289e333fbe9d133e5194c27f891be9dc. Repositório/mídia e método adotado preservados. |
+| Ficha Aelar | Existência segundo o jogador. Cadastro/escopo, ID estável/technical_id, seq, estado, dados e eventual vínculo não consultados nem comprovados. |
+
+A revisão 58 coincide com o manifesto vigente. É observação datada, não versão fixada. A fotografia documental 5.6.0 e o ato V7.2 são de outra natureza. A cada operação dependente, verificar a instalação viva e o manifesto atual; aceitar atualização ordinária da mesma instalação e conciliar interface, contrato, motor e estado. Não reinstalar, copiar, congelar ou alterar o Gerador. Se houver incompatibilidade concreta, conter somente a operação afetada.
+
+## 2. Dependência e procedimento exato
+
+Leitura efetiva de [Integração Ficha 2.0](../../../../instrumentos/documentacao/Integracao-Ficha-2.0.md) (blob f5c9296c627bcd7f129879caada44748d2462e33), [Contratos Operacionais V2](../../../../instrumentos/documentacao/Contratos-Operacionais-Gerador-V2.md) (404c6d96b0063d07ca1686cbd698a3d43dcf8b77, seção 2A e config-update), [Fluxo P1–P5](../../../../instrumentos/documentacao/Fluxo-Preparacao-e-Recuperacao-V7.2.md) (a680a256011252a321dfbdf56502a3f97f0fb04d), LOTE-01C, LOTE-01E e mandato. As ferramentas oficiais foram localizadas: consultar_colecao exige acesso de Gerador; registrar_campanha_ficha e transferir_ficha_campanha exigem o mesmo acesso; listar_fichas_2 e ler_ficha_2 exigem o acesso do escopo informado. O identificador público não é credencial nem autoriza essas operações. Não foi fornecido um acesso de Gerador nesta conversa ou no contexto operacional autorizado. Não chamar com credencial vazia, presumida, de outra campanha ou por tentativa de autenticação; não consultar outros cadastros.
+
+Providência indispensável do proprietário: na coleção já existente, **Campanhas → Acessos para o ChatGPT**, emitir/disponibilizar o acesso de Gerador por canal privado autorizado; jamais publicar no GitHub. Se o acesso de escopo Mestre pertinente não estiver disponível após o cadastro/vínculo, emitir também esse acesso especificamente para o UUID. Não solicitar transporte de relatórios nem repetir decisões.
+
+Sequência de retomada, condicionada aos acessos e recibos reais:
+
+1. Confirmar novamente HEAD, reserva e UUID; verificar instalação/contrato/revisão atual e App já conectado, sem repetir 01C ou reinstalar. Consultar_colecao com acesso legítimo, processando apenas cadastro deste UUID e ficha inequivocamente Aelar. Reutilizar o cadastro existente e seu recibo; se ausente de maneira comprovada, usar gerar_ficha.py --campanha ... --colecao ... --saida ... --projeto-ia URL --estado rascunho para preparar pedido conforme contrato e registrar_campanha_ficha com revision 0 somente na criação. Se já cadastrado, recuperar revision real e conservar estado, alterando somente o vínculo de Projeto necessário. Reler cadastro e obter recibo.
+2. Se a ficha já está no escopo deste UUID, reutilizar. Se avulsa e inequívoca, preparar pedido oficial de transferência action vincular com source_campaign_id null, seq real, target_campaign_id deste UUID e UUID de operação estável para a mesma causa. Executar uma vez e reler; em resposta incerta reconciliar antes de repetir. Se ambígua ou pertencente a outra campanha, não mover/copiar/duplicar; encaminhar decisão à central. Não salvar criação ou ficha nova.
+3. Obter acesso do escopo; listar/ler por ferramenta oficial apenas Aelar. Confirmar ID técnico, UUID, seq e resumo, sem gravar ou operar efeitos. Recuperar identidade estável reconhecida pela campanha; se inexistente, encaminhar à central, não inventar código. A leitura efetiva, sob autoridade de acesso, fornece a base para compatibilidade de motor e confirmação de dados necessários; checkpoint privado não deve ser publicado nem transportado por repositório.
+4. Produzir com gerar_ficha.py --campanha ... --colecao ... --confirmar-campanha RECIBO_REAL e, para vínculo específico, --ficha-confirmada LEITURA_REAL, conforme contrato. Preparar config-update pelo programa oficial operar-documentos.py sobre checkout íntegro/limpo e HEAD vigente, expected_sha256 da entrada e expected_profile_sha256 do perfil, causa/autorização legítimas, conjunto completo de vínculos vigentes, perfil ia_project e sheet_app verificados somente com prova, adaptador ficha-2.0-conta e scope UUID. Não modificar identidade de campanha, estética, mídia, repositório, método ou outros componentes. Publicar pacote integral e recibos próprios com pai e expected_sha, sem força; se houver mudança concorrente, reconciliar e reaplicar somente pedido legítimo. Se não houver clone íntegro em Chat, encaminhar exclusivamente essa operação protegida a Work; nenhum pacote manual substitutivo.
+5. Reler serviços, entrada/perfil e recibos; registrar apenas metadados e confirmação estritamente necessários, referência de autoridade e lacunas. Entrega integral F somente com vínculo e leitura demonstrados. Direção integra o estado na fila e retomada; não escrever nesses arquivos como produtor.
+
+## 3. Matriz de conferência mecânica — todos os dados concretos não verificados
+
+| Recorte mínimo | O que deve ser confirmado sem alterar a ficha | Uso permitido e limite |
+| --- | --- | --- |
+| Identidade e escopo | Nome, raça/sub-raça, classe/nível, tipo de ficha, ID técnico e ID estável, campanha, seq, proprietário e vínculo; estado da revisão. | Reconciliar biografia e mandato; não usar nome como prova suficiente. |
+| Escolhas | Idade se disponível, tendência, patrono, região, idiomas, inimigo predileto, talentos, proficiências e perícias relevantes. | Distinguir saber, aptidão e preferência; não selecionar escolhas novas. |
+| Capacidade | Condições iniciais, atributos e derivados pertinentes, PV, defesas e movimento, armas, armadura, carga, itens/recursos, efeitos vigentes, XP e nível, somente conforme necessidade e escopo. | Base para G e preparação dependente; não transcrever ficha integral nem criar saldo alternativo; não alterar nenhum valor. |
+| Duas espadas e grifo | Confirmar armas/talentos/proficiências e competências de trato/cavalgar, eventual montaria somente se já constar. | Não atribuir bônus, treinamento, posse ou promessa; regras no dossiê biográfico. |
+| Conhecimento/magia | Perícias e idiomas pertinentes, eventual capacidade mágica comprovada. | Não converter curiosidade ou erudição em habilidades novas. |
+
+Nenhuma consulta de estado, ação de transferência, cadastro, escrita de perfil, emissão de identidade, operação mecânica, alteração da ficha ou publicação de recibo aconteceu nesta execução. Não foi preciso tentar clone ou preparar config-update: a condição anterior, de acesso legítimo, está ausente. Não há falha de versão. Não houve uso de outra campanha, armazenamento temporário ou exposição de credencial.
