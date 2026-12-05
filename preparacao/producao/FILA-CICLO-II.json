@@ -12,13 +12,21 @@
   },
   "release": {
     "state": "integracao-parcial",
-    "condition": "P1 suficiente ao recorte de concepção, seleção 06 encerrada. CON-07-INT-R01 devolvida à central: 29 originais preservados, 11 produtos de integração publicados no corte fcc940213b82236d82dd25583d5fb32cb7afd0d6. Parecer interno P2 adequado com ressalvas; publicação canônica de Livro/Origem pendente por checkout. Designar somente recorte técnico Work conforme RETOMADA-TECNICA-LIVRO.md, depois conferência e decisão da central. Sem 08/P3/P4/P5 ou jogo."
+    "condition": "P2 consolidado materialmente e recebido com ressalvas. 29 produtos produtores preservados e 11 consolidados. CON-07-LIVRO-R01 autorizado exclusivamente para publicação oficial de Livro/Origem e recibo em Work; não reabrir conteúdo. Sem 08/P3/P4/P5 ou jogo até conferência e decisão da central."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": null,
+    "active_owner": "Operador técnico CON-07-LIVRO-R01 — publicação de Origem",
     "rule": "Um integrador de cada vez; somente ele reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": null,
+    "reservation": {
+      "id": "CON-07-LIVRO-R01",
+      "owner": "Operador técnico CON-07-LIVRO-R01 — publicação de Origem",
+      "base_revision": "7b0cabcd81d5baba51daad16261a70c0eacc8ba7",
+      "date": "2026-12-05",
+      "scope": "Publicação oficial da proposta exata de Livro/Origem e recibo; sem alteração de conteúdo ou liberação P3",
+      "authorization": "governanca/direcao/PROMPT-07-PUBLICACAO-LIVRO.md",
+      "exclusive_path": "preparacao/concepcao/07/consolidacao/publicacao/"
+    },
     "last_reservation": {
       "id": "CON-07-INT-R01",
       "owner": "Integrador CON-07-INT-R01 — consolidação final P2",

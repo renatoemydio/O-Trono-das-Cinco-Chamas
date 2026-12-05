@@ -33,3 +33,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## P2 — todos os recortes recebidos, consolidação final autorizada
 
 [LOTE-07-D-RECEBIMENTO](../governanca/direcao/LOTE-07-D-RECEBIMENTO.md), [reserva de integração final](concepcao/07/consolidacao/REGISTRO.md). Vinte e nove produtos substantivos de P2 preservados; integrar, resolver ressalvas e publicar Livro/Origem. P2 não apto global até conferência e parecer, nenhuma preparação operacional pronta ou fato jogado.
+
+## P2 — concepção consolidada, publicação de Origem pendente
+
+[Recebimento](../governanca/direcao/LOTE-07-INTEGRACAO-RECEBIMENTO.md), [registro de consolidação](concepcao/07/consolidacao/REGISTRO.md) e [publicação técnica](concepcao/07/consolidacao/publicacao/REGISTRO.md). Conteúdo e parecer recebidos. Operação oficial de Livro pendente, sem P3 ou preparação jogável.

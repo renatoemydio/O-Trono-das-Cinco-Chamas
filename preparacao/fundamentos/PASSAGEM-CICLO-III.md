@@ -73,3 +73,7 @@ F-R02 concluída, nove frentes integradas; I especializado permanece etapa 10/us
 ## Recebimento D e autorização de integração final P2 — 05/12/2026
 
 [LOTE-07-D-RECEBIMENTO](../../governanca/direcao/LOTE-07-D-RECEBIMENTO.md), corte 1faa056d389da127e2076edabebc4366b4b96c4e, recebe seis produtos D e encerra todas as reservas produtoras. A direção delega [integração final única](../../governanca/direcao/PROMPT-07-INTEGRACAO-FINAL.md), com deliberação sobre criação particular finita de meios, prova de intervenção, revisão fina da forma divina, prosa e auditoria. P2 não certificado antes do resultado, sem P3. P1 global parcial, I especializada etapa 10/uso indispensável; lacunas técnicas somente no uso dependente.
+
+## Recebimento da consolidação P2 — 05/12/2026
+
+[LOTE-07-INTEGRACAO-RECEBIMENTO](../../governanca/direcao/LOTE-07-INTEGRACAO-RECEBIMENTO.md). Conteúdo P2 integrado e parecer interno adequado com ressalvas recebido no corte 7b0cabcd81d5baba51daad16261a70c0eacc8ba7. Falta exclusivamente a publicação oficial de Livro/Origem, CON-07-LIVRO-R01 em Work. Não certificar fechamento documental ou liberar P3 antes de conferir recibo. Preservar condições localizadas para uso e protocolo de 06C/03.

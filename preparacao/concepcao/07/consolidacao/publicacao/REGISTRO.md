@@ -1,0 +1,3 @@
+# CON-07-LIVRO-R01 — Registro técnico de publicação
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163. 05/12/2026. Reserva real CON-07-LIVRO-R01, proprietário Operador técnico CON-07-LIVRO-R01 — publicação de Origem, base 7b0cabcd81d5baba51daad16261a70c0eacc8ba7; prefixo preparacao/concepcao/07/consolidacao/publicacao/. [Ordem](../../../../../governanca/direcao/PROMPT-07-PUBLICACAO-LIVRO.md), [recebimento da concepção](../../../../../governanca/direcao/LOTE-07-INTEGRACAO-RECEBIMENTO.md). Estado reservado, sem execução. Escopo: publicar somente Livro/Origem mediante pacote oficial e recibo, com a proposta existente e pedido íntegro. Não repetir conteúdo, alterar Evolução/ficha ou liberar P3. Registrar provas e devolução.
