@@ -1,5 +1,7 @@
 # Pendência de identidade da Ficha 2.0 — etapa 04 / PES-II-F
 
+**Atualização de 05/12/2026.** A identidade foi conciliada na revisão 59 da coleção. O cadastro original adotou o UUID documental e a ficha de Aelar foi preservada. O [registro da conciliação](REGISTRO-CONCILIACAO-IDENTIDADE-FICHA.md) traz o recibo e a conferência em produção. A situação de 04/12 abaixo permanece como histórico da pendência.
+
 Data: 04/12/2026. Conferência da direção solicitada pelo jogador. Corte 74cc0155b4667747e0957251bdec02fdb959ed5f. Fonte: [REGISTRO de F](../../preparacao/producao/unidades/PES-II-F/REGISTRO.md), blob d1d9b63e9205757ccb45dab9bcc4412cd0389925; última seção de revalidação. A direção leu a entrada e o perfil atuais e consultou a identidade pública da instalação e a main do Gerador (590103722de122f856236fe4cf0409453ecac2d1). Não repetiu a consulta privada da coleção, cujo acesso foi utilizado na conversa produtora. Os estados da ficha/cadastro abaixo são os dessa última consulta registrada, não nova leitura mecânica nesta conversa.
 
 Divergência de UUID: campanha documental 1f5b0631-cee3-42a1-aa4a-b7fb67453163; mesmo Projeto/cadastro na coleção d48fe75b-e339-423b-b8bf-7523469316b7. Acesso de Gerador válido conforme última consulta privada registrada. Aelar existente, vinculado ao UUID divergente, seq 2. Cadastro rascunho/revision 2. Ausência de vínculo formal e leitura mecânica; conciliação oficial de identidade necessária.

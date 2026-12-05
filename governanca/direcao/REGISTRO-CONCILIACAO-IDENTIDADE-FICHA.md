@@ -10,12 +10,27 @@
 
 ## 2. Evidência de teste
 
-Os ensaios com dados sintéticos passaram. Foram conferidos o isolamento por conta e por campanha, a recusa de destino ocupado e de prévia obsoleta, a recusa em caso de mudança de revisão durante a aplicação, a reexecução concorrente, a igualdade do checkpoint e dos identificadores da ficha, a continuidade dos acessos e das imagens e a reversão condicionada. O ensaio executa o serviço real da coleção sobre dados isolados. A prova de preservação em produção depende de um recibo emitido após a aplicação na campanha.
+Os ensaios com dados sintéticos passaram. Foram conferidos o isolamento por conta e por campanha, a recusa de destino ocupado e de prévia obsoleta, a recusa em caso de mudança de revisão durante a aplicação, a reexecução concorrente, a igualdade do checkpoint e dos identificadores da ficha, a continuidade dos acessos e das imagens e a reversão condicionada. O ensaio executa o serviço real da coleção sobre dados isolados. A seção seguinte registra a conferência separada da campanha real.
 
-## 3. Estado da aplicação
+## 3. Aplicação e verificação em produção
 
-**Aguardando conferência autenticada do cadastro real.** Nesta execução, ainda não foi feita a aplicação ao cadastro existente. A versão publicada disponibiliza a [página de manutenção](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/manutencao-identidade.html), restrita ao proprietário e ao cadastro autorizado. A nova operação não está exposta no conector da conversa. A abertura da instalação no navegador exigiu autenticação da conta.
+**Conciliação aplicada e confirmada em leitura independente.** O Gerador resolveu o cadastro original para o mesmo UUID da entrada operacional do GitHub. A alteração ocorreu em 05/12/2026 às 06:55:39 (horário de Brasília). Recibo `5c656d4c-079b-4c8c-81c3-d976d5d69582`.
 
-Depois da prévia real, a aplicação exige o Projeto exato, o destino livre e a identificação inequívoca de Aelar. O recibo deve comprovar a permanência do UUID técnico, do identificador de personagem, da revisão e do SHA-256 do checkpoint, além das dependências e mídias. A leitura e o vínculo documental oficial continuam sob PES-II-F-R01 após a confirmação da identidade comum.
+| Item | Antes | Depois |
+| --- | --- | --- |
+| UUID público da campanha | `d48fe75b-e339-423b-b8bf-7523469316b7` | `1f5b0631-cee3-42a1-aa4a-b7fb67453163` |
+| Cadastro | rascunho, revisão 2 | rascunho, revisão 3 |
+| Projeto de IA | URL conferida | Mesma URL |
+| Ficha original | Aelar Valethor | Aelar Valethor |
+| UUID técnico da ficha | `3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a` | `3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a` |
+| Identificador do personagem | `3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a` | `3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a` |
+| Revisão da ficha | 2 | 2 |
+| SHA-256 do checkpoint comprimido | `87b9bd39e979ce731303c178f6f9dc9b1595fbcfdb14f71d2fc7d8b050f9a7dd` | Igual |
+| SHA-256 da ficha persistida | `b9aa8056352e05bb7b846a5ed1ebc2f259837c5eb8670ad1dbd4b522affea34c` | Igual |
+| Fichas, rascunhos e Extras | 1, 0 e 0 | Iguais |
+| Acessos, transferências, cópias e exclusões | 1, 1, 0 e 0 | Iguais |
+| Objetos de mídia | 0 | 0 |
 
-A entrada operacional e o perfil da campanha foram preservados.
+A prévia autenticada confirmou o destino livre, o Projeto exato e a única ficha ativa de jogador antes da gravação. A leitura independente retomou o mesmo recibo e confirmou a igualdade integral do checkpoint, da linha persistida e do conjunto de referências. O UUID anterior serve de chave interna do cadastro original. A ficha já existente foi mantida no mesmo registro.
+
+O UUID documental permanece `1f5b0631-cee3-42a1-aa4a-b7fb67453163` na entrada operacional e no perfil do GitHub. A prova acima atende à condição de conciliação para que PES-II-F-R01 retome a leitura de escopo e o vínculo documental pelo `config-update` oficial.
