@@ -8,4 +8,8 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 
 ## Coordenação de produção paralela — 01D
 
-[Protocolo de produção](producao/README.md) e [fila inicial do Ciclo II](producao/FILA-CICLO-II.json) constituídos. São controle de trabalho, não banco canônico, horizonte ficcional ou registro P1 concluído. Nenhuma unidade está liberada, reservada ou em execução. A direção decide liberação após 01E. [Registro 01D](../governanca/direcao/LOTE-01D.md).
+[Protocolo de produção](producao/README.md) e [fila inicial do Ciclo II](producao/FILA-CICLO-II.json) constituídos. São controle de trabalho, não banco canônico, horizonte ficcional ou registro P1 concluído. A direção liberou o Ciclo II após 01E; consultar a fila atual para os estados efetivos, não o estado inicial. [Registro 01D](../governanca/direcao/LOTE-01D.md).
+
+## Fundamentos integrados — P1-INT-R01
+
+[Entrada dos fundamentos](fundamentos/README.md), [índice de fontes e revisões](fundamentos/INDICE-FONTES-E-REVISOES.md) e [condições de passagem](fundamentos/PASSAGEM-CICLO-III.md). Publicação e609d23ba384cfa2a141e70063ac7aea39578040. Oito frentes integradas no recorte recebido; F e I parciais. P1 global não fechado. Não equivale a preparação operacional pronta, horizonte ficcional atualizado ou autorização de P2/P3. [Lote de direção](../governanca/direcao/LOTE-INTEGRACAO-P1-R01.md).

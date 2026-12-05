@@ -12,20 +12,27 @@
   },
   "release": {
     "state": "integracao-parcial",
-    "condition": "A/B/C/D/E/G/H/J entregues; I-R02 aguardando persistência/conferência da complementação, F-R01 parte B bloqueada pela divergência de UUID. Integrador único P1-INT-R01 autorizado para fundamentos comprovados; não fechar P1 global nem iniciar P2/P3 com dependência impeditiva."
+    "condition": "P1-INT-R01 publicado e verificado: A/B/C/D/E/G/H/J integradas no recorte; F parte A e I-R01/R02 integradas parcialmente. F parte B bloqueada por UUID; I bloqueada no recorte especializado sem fonte primária adicional. Central recebe exclusividade; não fechar P1 global nem liberar Ciclo III, seleção, P2/P3 ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Integrador P1-INT-R01 — conversa exclusiva de integração dos fundamentos",
+    "active_owner": "central de direção",
     "rule": "Um integrador de cada vez; somente ele reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "P1-INT-R01",
       "owner": "Integrador P1-INT-R01 — conversa exclusiva de integração dos fundamentos",
       "base_revision": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
       "date": "2026-12-05",
       "scope": "Integração P1 dos oito recortes entregues e das partes comprovadas de F/I, sem concepção dependente",
       "authorization": "governanca/direcao/PROMPT-INTEGRACAO-P1-R01.md",
-      "exclusive_path": "preparacao/fundamentos/"
+      "exclusive_path": "preparacao/fundamentos/",
+      "state": "encerrada",
+      "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+      "publication_revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+      "returned_to": "central de direção",
+      "date_closed": "2026-12-05",
+      "result": "integração parcial P1, sem passagem"
     }
   },
   "isolation": {
@@ -50,7 +57,7 @@
         "relations": "Levantamento independente de B–J; conciliação posterior com B, E, G, H, I, F."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-A/",
-      "state": "entregue",
+      "state": "integrado",
       "reservation": {
         "id": "PES-II-A-R01",
         "owner": "Produtor PES-II-A — rodada 01",
@@ -78,8 +85,20 @@
         "pending_integration": "Conciliação temporal, geográfica e mecânica, dependências externas da obra e divergências editoriais/cartográficas; não são lacunas de leitura do volume.",
         "accepted_for_integration": true
       },
-      "integrated_revision": null,
-      "next_step": "Preservar entrega; aguardar integração semântica coordenada após os levantamentos complementares. Não iniciar novo recorte."
+      "integrated_revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+      "next_step": "Preservar entrega e integrar somente os usos futuros autorizados; Cadeia causal, interfaces de continuidade, conflitos de custódia, contagem, capacidades e recorte histórico; sem adaptação final.",
+      "integration": {
+        "reservation": "P1-INT-R01",
+        "state": "integrado",
+        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "products": [
+          "preparacao/fundamentos/CORPUS-E-INTERFACES.md",
+          "preparacao/fundamentos/MUNDO-E-TEMPO.md",
+          "preparacao/fundamentos/MATRIZ-CONFLITOS.md"
+        ],
+        "scope": "Cadeia causal, interfaces de continuidade, conflitos de custódia, contagem, capacidades e recorte histórico; sem adaptação final."
+      }
     },
     {
       "id": "PES-II-B",
@@ -97,7 +116,7 @@
         "relations": "Levantamento independente de A–J; conciliação com A, E, G, H, I, F antes de concepção."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-B/",
-      "state": "entregue",
+      "state": "integrado",
       "reservation": {
         "id": "PES-II-B-R01",
         "owner": "Produtor PES-II-B — rodada 01",
@@ -125,8 +144,20 @@
         "pending_integration": "Conciliação com A/E/G e demais fontes; associação cartográfica não demonstrada em caso localizado e suplemento externo referido, não consultado; não é lacuna de leitura do volume.",
         "accepted_for_integration": true
       },
-      "integrated_revision": null,
-      "next_step": "Preservar entrega; aguardar integração semântica coordenada após os levantamentos complementares. Não iniciar novo recorte."
+      "integrated_revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+      "next_step": "Preservar entrega e integrar somente os usos futuros autorizados; Interfaces A/B/E/G, agentes, efeitos independentes, condições e problemas solo; suplemento externo e Overland somente se necessários.",
+      "integration": {
+        "reservation": "P1-INT-R01",
+        "state": "integrado",
+        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "products": [
+          "preparacao/fundamentos/CORPUS-E-INTERFACES.md",
+          "preparacao/fundamentos/BASE-MECANICA.md",
+          "preparacao/fundamentos/MATRIZ-CONFLITOS.md"
+        ],
+        "scope": "Interfaces A/B/E/G, agentes, efeitos independentes, condições e problemas solo; suplemento externo e Overland somente se necessários."
+      }
     },
     {
       "id": "PES-II-C",
@@ -144,7 +175,7 @@
         "relations": "Catalogação independente; comparação aprofundada e escolha de cinco somente após A/B/E/F/G e direção no Ciclo III."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-C/",
-      "state": "entregue",
+      "state": "integrado",
       "reservation": {
         "id": "PES-II-C-R02",
         "owner": "Produtor PES-II-C — complementação R02",
@@ -172,8 +203,8 @@
         "accepted_for_integration": true,
         "partial": false
       },
-      "integrated_revision": null,
-      "next_step": "Aguardar integração sequencial P1-INT-R01; não executar outra pesquisa.",
+      "integrated_revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+      "next_step": "Preservar entrega e integrar somente os usos futuros autorizados; 27 candidaturas e critérios comparáveis sem ranking ou escolha; leitura integral somente se escolhida em etapa própria.",
       "reservation_history": [
         {
           "id": "PES-II-C-R01",
@@ -188,7 +219,18 @@
           "record_git_blob": "4baefbe8e0ae31702b0801fc289b3b8ca4ac6422",
           "reason": "Retorno do jogador; produtos R01 conferidos e preservados. Reserva anterior revogada para nova tentativa delimitada."
         }
-      ]
+      ],
+      "integration": {
+        "reservation": "P1-INT-R01",
+        "state": "integrado",
+        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "products": [
+          "preparacao/fundamentos/CORPUS-E-INTERFACES.md",
+          "preparacao/fundamentos/PASSAGEM-CICLO-III.md"
+        ],
+        "scope": "27 candidaturas e critérios comparáveis sem ranking ou escolha; leitura integral somente se escolhida em etapa própria."
+      }
     },
     {
       "id": "PES-II-D",
@@ -206,7 +248,7 @@
         "relations": "Leitura independente; conciliação posterior com I/H/G e A/B para verificar eventual sobreposição, nunca presumir."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-D/",
-      "state": "entregue",
+      "state": "integrado",
       "reservation": {
         "id": "PES-II-D-R02",
         "owner": "Produtor PES-II-D — complementação R02",
@@ -234,8 +276,8 @@
         "accepted_for_integration": true,
         "partial": false
       },
-      "integrated_revision": null,
-      "next_step": "Aguardar integração sequencial P1-INT-R01; não executar outra pesquisa.",
+      "integrated_revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+      "next_step": "Preservar entrega e integrar somente os usos futuros autorizados; Cobertura semântica/grafo setorial suficiente; 18 retifica 14/16/17; granularidade fina apenas etapa 14.",
       "reservation_history": [
         {
           "id": "PES-II-D-R01",
@@ -250,7 +292,19 @@
           "record_git_blob": "b98ddc1cd424a48ae1043bfca4c077b8e65ffa3a",
           "reason": "Retorno do jogador; produtos R01 conferidos e preservados. Reserva anterior revogada para nova tentativa delimitada."
         }
-      ]
+      ],
+      "integration": {
+        "reservation": "P1-INT-R01",
+        "state": "integrado",
+        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "products": [
+          "preparacao/fundamentos/CORPUS-E-INTERFACES.md",
+          "preparacao/fundamentos/GEOGRAFIA-CARTOGRAFIA-VISUAL.md",
+          "preparacao/fundamentos/MATRIZ-CONFLITOS.md"
+        ],
+        "scope": "Cobertura semântica/grafo setorial suficiente; 18 retifica 14/16/17; granularidade fina apenas etapa 14."
+      }
     },
     {
       "id": "PES-II-E",
@@ -268,7 +322,7 @@
         "relations": "Levantamento independente; fornece corte de integração para A/B/C/D/G/H/I; cruzar recortes específicos quando identificados."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-E/",
-      "state": "entregue",
+      "state": "integrado",
       "reservation": {
         "id": "PES-II-E-R01",
         "owner": "Produtor PES-II-E — rodada 01",
@@ -296,8 +350,20 @@
         "pending_integration": "Data inicial precisa, conflitos de fonte/cronologia, verificações particulares e atualização de criaturas quando necessárias; leitura temática não equivale a leitura linear de todos os livros.",
         "accepted_for_integration": true
       },
-      "integrated_revision": null,
-      "next_step": "Preservar entrega; aguardar integração semântica coordenada após os levantamentos complementares. Não iniciar novo recorte."
+      "integrated_revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+      "next_step": "Preservar entrega e integrar somente os usos futuros autorizados; Base de 1372, autoridade, calendário, facções, cosmologia e lacunas específicas.",
+      "integration": {
+        "reservation": "P1-INT-R01",
+        "state": "integrado",
+        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "products": [
+          "preparacao/fundamentos/MUNDO-E-TEMPO.md",
+          "preparacao/fundamentos/PROTAGONISTA.md",
+          "preparacao/fundamentos/MATRIZ-CONFLITOS.md"
+        ],
+        "scope": "Base de 1372, autoridade, calendário, facções, cosmologia e lacunas específicas."
+      }
     },
     {
       "id": "PES-II-F",
@@ -344,7 +410,19 @@
         "partial": true
       },
       "integrated_revision": null,
-      "next_step": "Aguardar conciliação oficial de UUID, a deliberar e implementar pelo mantenedor competente. Não pedir novo acesso, repetir cadastro ou transferir ficha; preservar parte A e reserva F-R01. Consultar PENDENCIA-IDENTIDADE-FICHA.md."
+      "next_step": "Conciliação oficial de identidade pelo mantenedor; retomar exclusivamente parte B com prova, leitura e vínculo legítimos.",
+      "integration": {
+        "reservation": "P1-INT-R01",
+        "state": "parcial",
+        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "products": [
+          "preparacao/fundamentos/PROTAGONISTA.md",
+          "preparacao/fundamentos/BASE-MECANICA.md",
+          "preparacao/fundamentos/PASSAGEM-CICLO-III.md"
+        ],
+        "scope": "Parte A biográfica integrada, parte B permanece bloqueada. Não repetir diagnóstico; esperar conciliação oficial e leitura/vínculo."
+      }
     },
     {
       "id": "PES-II-G",
@@ -362,7 +440,7 @@
         "relations": "Fundamentos 3.5 independentes; casos específicos dependem de A/B/D/F/E."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-G/",
-      "state": "entregue",
+      "state": "integrado",
       "reservation": {
         "id": "PES-II-G-R01",
         "owner": "Produtor PES-II-G — rodada 01",
@@ -390,8 +468,20 @@
         "pending_integration": "ZIP completo de erratas não recuperado; confirmar erratas individuais e números relevantes na fonte antes de aplicação. Casos concretos e ficha ainda dependem das unidades próprias.",
         "accepted_for_integration": true
       },
-      "integrated_revision": null,
-      "next_step": "Preservar entrega; aguardar integração semântica coordenada após os levantamentos complementares. Não iniciar novo recorte."
+      "integrated_revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+      "next_step": "Preservar entrega e integrar somente os usos futuros autorizados; Autoridade 3.5, método de conversão e solo, erratas acionadas conforme uso; sem estatísticas.",
+      "integration": {
+        "reservation": "P1-INT-R01",
+        "state": "integrado",
+        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "products": [
+          "preparacao/fundamentos/BASE-MECANICA.md",
+          "preparacao/fundamentos/MATRIZ-CONFLITOS.md",
+          "preparacao/fundamentos/PASSAGEM-CICLO-III.md"
+        ],
+        "scope": "Autoridade 3.5, método de conversão e solo, erratas acionadas conforme uso; sem estatísticas."
+      }
     },
     {
       "id": "PES-II-H",
@@ -409,7 +499,7 @@
         "relations": "Inventário independente; verificações contextuais dependem de E/A/B/D/I; interface com J."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-H/",
-      "state": "entregue",
+      "state": "integrado",
       "reservation": {
         "id": "PES-II-H-R01",
         "owner": "Produtor PES-II-H — rodada 02",
@@ -437,8 +527,19 @@
         "accepted_for_integration": true,
         "partial": false
       },
-      "integrated_revision": null,
-      "next_step": "Aguardar integração semântica; não iniciar outra pesquisa."
+      "integrated_revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+      "next_step": "Preservar entrega e integrar somente os usos futuros autorizados; Conciliação H/D/I/J, datação, escala e revelação; não certificar mapas completos.",
+      "integration": {
+        "reservation": "P1-INT-R01",
+        "state": "integrado",
+        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "products": [
+          "preparacao/fundamentos/GEOGRAFIA-CARTOGRAFIA-VISUAL.md",
+          "preparacao/fundamentos/MATRIZ-CONFLITOS.md"
+        ],
+        "scope": "Conciliação H/D/I/J, datação, escala e revelação; não certificar mapas completos."
+      }
     },
     {
       "id": "PES-II-I",
@@ -456,7 +557,7 @@
         "relations": "Inventário e leitura independentes; conciliar 1372 com E, relações com D e mapas H, passagens de A/B quando pertinentes."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-I/",
-      "state": "reservado",
+      "state": "bloqueado",
       "reservation": {
         "id": "PES-II-I-R02",
         "owner": "Produtor PES-II-I — complementação R02",
@@ -475,17 +576,17 @@
       },
       "delivery_criteria": "Distinguir fonte/edição/época e confirmar identidade/presença do dragão sem pressupor; sem criar ruas, personagens ou tramas.",
       "delivery": {
-        "review_cut": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
+        "review_cut": "444a6156f7e651d92038def320e99b858e3662e1",
         "record": "preparacao/producao/unidades/PES-II-I/REGISTRO.md",
-        "record_git_blob": "18a1c337465083e317168d3b104f5a859c350382",
-        "products": 6,
-        "summary": "Seis produtos, incluindo índice de 241 referências urbanas; fontes do Projeto, mapa fornecido e fontes adicionais examinados.",
-        "pending_integration": "Recuperar resultado efetivo da conversa R02 e publicá-lo no prefixo; se não houve complemento material, registrar bloqueio e recorte exato, sem refazer R01.",
+        "record_git_blob": "ee8c5d78eec55dfff2ead062b1a5e48e9dd91f8a",
+        "products": 7,
+        "summary": "Seis produtos R01 preservados; I/07 R02 publicado e conferido: conciliação H/D e tentativa nominal adicional de acesso, sem leitura primária nova; 241 referências.",
+        "pending_integration": "Fontes especializadas integrais não localizadas; datação do mapa, cobertura urbana e presença/identidade solicitada permanecem não demonstradas. Disponibilizar fontes e retomar exclusivamente o recorte indispensável.",
         "accepted_for_integration": false,
         "partial": true
       },
       "integrated_revision": null,
-      "next_step": "Na mesma conversa I-R02, executar PROMPT-PES-II-I-ENTREGA-R02.md somente para persistir/reconciliar resultado efetivo. Reserva R02 mantida; nenhuma nova reserva.",
+      "next_step": "Aguardar disponibilização de fonte especializada autorizada ou decisão da central sobre lacuna essencial. R02 entregue parcialmente; não repetir R01/buscas sem nova evidência.",
       "reservation_history": [
         {
           "id": "PES-II-I-R01",
@@ -500,7 +601,32 @@
           "record_git_blob": "18a1c337465083e317168d3b104f5a859c350382",
           "reason": "Retorno do jogador; produtos R01 conferidos e preservados. Reserva anterior revogada para nova tentativa delimitada."
         }
-      ]
+      ],
+      "delivery_history": [
+        {
+          "review_cut": "9c557ff8f29ee209a2676ecaafc80f80c9d7a71e",
+          "record": "preparacao/producao/unidades/PES-II-I/REGISTRO.md",
+          "record_git_blob": "18a1c337465083e317168d3b104f5a859c350382",
+          "products": 6,
+          "summary": "Seis produtos, incluindo índice de 241 referências urbanas; fontes do Projeto, mapa fornecido e fontes adicionais examinados.",
+          "pending_integration": "Recuperar resultado efetivo da conversa R02 e publicá-lo no prefixo; se não houve complemento material, registrar bloqueio e recorte exato, sem refazer R01.",
+          "accepted_for_integration": false,
+          "partial": true
+        }
+      ],
+      "integration": {
+        "reservation": "P1-INT-R01",
+        "state": "parcial",
+        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "products": [
+          "preparacao/fundamentos/GEOGRAFIA-CARTOGRAFIA-VISUAL.md",
+          "preparacao/fundamentos/MUNDO-E-TEMPO.md",
+          "preparacao/fundamentos/MATRIZ-CONFLITOS.md",
+          "preparacao/fundamentos/PASSAGEM-CICLO-III.md"
+        ],
+        "scope": "R01 e complemento R02 aproveitados, sem concluir critério integral. Interfaces H/D conciliadas; acesso a fontes especializadas, datação e identidade/presença ainda não demonstrados."
+      }
     },
     {
       "id": "PES-II-J",
@@ -518,7 +644,7 @@
         "relations": "Levantamento técnico independente; necessidades específicas dependem de E/H/I e demais dossiês; fila artística pertence ao Atlas, não a este registro."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-J/",
-      "state": "entregue",
+      "state": "integrado",
       "reservation": {
         "id": "PES-II-J-R01",
         "owner": "Produtor PES-II-J — rodada 02",
@@ -546,8 +672,19 @@
         "accepted_for_integration": true,
         "partial": false
       },
-      "integrated_revision": null,
-      "next_step": "Aguardar integração semântica; não iniciar outra pesquisa."
+      "integrated_revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+      "next_step": "Preservar entrega e integrar somente os usos futuros autorizados; Aplicação dos requisitos SV-2.0 e estética C; sem produção de arte.",
+      "integration": {
+        "reservation": "P1-INT-R01",
+        "state": "integrado",
+        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
+        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "products": [
+          "preparacao/fundamentos/GEOGRAFIA-CARTOGRAFIA-VISUAL.md",
+          "preparacao/fundamentos/MATRIZ-CONFLITOS.md"
+        ],
+        "scope": "Aplicação dos requisitos SV-2.0 e estética C; sem produção de arte."
+      }
     }
   ]
 }
