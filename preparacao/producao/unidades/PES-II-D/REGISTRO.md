@@ -62,3 +62,8 @@ Reserva ativa PES-II-D-R02, Produtor PES-II-D — complementação R02; base da 
 ### R02 — checkpoint 07
 - Complemento `12-DOSSIE-COMPLEMENTOS-GUA.md`: leitura semântica GUA f106–129, quarta capa f130 conferida, atores/itens/magias/níveis inferiores. Guia f4–130 coberto pelos dossiês 06–12, com 70 chaves e áreas de interesse.
 - Ainda pendentes: aprofundamento integral AV f4–33, MON f1–16, ENC f3–18 e conferência cartográfica de precisão. Não equivale a conclusão integral da reserva. Próximo: AV f4.
+
+
+### R02 — checkpoint 08
+- `13-DOSSIE-AVENTURAS-INTERFACES-BESTIARIO.md`: AV f4–33, mapas f34–35 examinados, cenários e interfaces sem adoção, bestiário e divergências. F36 quarta capa. Conciliação com GUA sem conversão. Alteração concorrente da fila conferida: refere-se à PES-II-F, reserva R02 permanece intacta.
+- Pendências: MON f1–16, ENC f3–18, cartografia fina e conciliação. Próximo: MON f1.
