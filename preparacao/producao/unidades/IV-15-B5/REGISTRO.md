@@ -7,3 +7,6 @@ Primeiro produto substantivo S01–S04 (quatro propostas, 24 chaves candidatas, 
 
 ## Checkpoint 2 — em produção
 Checkpoint anterior c67d5fb536d78b80b8726745cb5c5f06d55507bb confirmado. Produto 02: S05–S08, total 8 concepções/48 chaves brutas. Base P2/01–04,08 e P3/03 recuperada por recortes, inclusive calendário; 09 e 11 interfaces preservadas. Próximo: quatro conceitos restantes, auditoria e prova quantitativa. Não pronto.
+
+## Checkpoint 3 — em produção
+Checkpoint 2 c0f19f81c0a8dfb7308dc498ed74ac9b888b7449 recuperável. Produto 03: S09–S12; doze conceitos, 72 chaves candidatas brutas. Tentativa anterior retornou erro; releitura comprovou não publicação e entregas de 11-COSTA/INTERIOR, conciliadas no novo pai 6eca1d0a4d0fd1881b2e1de9be1341543f00f3ea. Necessária auditoria transversal, teste de acesso/escala e eventuais correções. Não pronto.
