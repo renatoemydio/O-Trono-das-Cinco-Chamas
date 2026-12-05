@@ -1,0 +1,3 @@
+# CON-07-C-R01 — Registro individual
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Reserva exclusiva real CON-07-C-R01; responsável Produtor CON-07-C-R01; base c594baa6bec9a7cc73114cf9948dd296ffeb8ebf; prefixo preparacao/concepcao/07/complementos/C/. [Ordem oficial](../../../../../governanca/direcao/PROMPT-07-C.md); [recebimento R01](../../../../../governanca/direcao/LOTE-07-PARCIAL.md). Escopo: Polos individuais centrais das cinco obras, C14/Storamere, Q11 e efeitos singulares locais; não duplicar artefatos/rito da Tirania. Estado: reservado, sem execução. Registre início efetivo, fontes, cobertura, produtos, verificações e dependências. Preserve oito produtos de R01, sem editar arquivos comuns, fila ou direção. Não declarar P2 global ou iniciar P3.

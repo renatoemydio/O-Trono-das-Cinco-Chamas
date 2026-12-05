@@ -17,3 +17,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## Concepção — etapa 06 concluída, etapa 07 autorizada
 
 [Recebimento da seleção](../governanca/direcao/LOTE-06C.md). Composição definitiva quanto às cinco obras no [documento de seleção](concepcao/06C/02-COMPATIBILIDADE-E-DECISAO.md), reservado ao Mestre; [viabilidade e condições](concepcao/06C/03-VIABILIDADE-SOLO-E-PROGRESSAO.md). P2 em [reserva 07](concepcao/07/REGISTRO.md), ainda não entregue; nenhuma preparação operacional pronta ou fato jogado.
+
+## P2 — concepção substancial, complementos em execução autorizada
+
+[Recebimento parcial 07](../governanca/direcao/LOTE-07-PARCIAL.md), [registro R01](concepcao/07/REGISTRO.md) e [coordenação dos complementos](concepcao/07/complementos/README.md). Oito produtos preservados; quatro reservas especializadas para dependências materiais. Ainda sem consolidação final no Livro/Atlas, P3 ou preparação de jogo pronta.
