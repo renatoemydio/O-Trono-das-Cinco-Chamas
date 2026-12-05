@@ -1,3 +1,7 @@
 # CON-07-MEC-R01 — Registro de produção
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163, 05/12/2026. Reserva exclusiva real CON-07-MEC-R01; responsável Integrador técnico CON-07-MEC-R01; base 7b1a9a41415acd1211b2e4e191714d217c9976b7; prefixo preparacao/concepcao/07/complementos/INTEGRACAO-MECANICA/. [Ordem](../../../../../governanca/direcao/PROMPT-07-MEC.md) e [deliberação](../../../../../governanca/direcao/LOTE-07-CONVERGENCIA.md). Estado: reservado, sem execução. A/B/C-R01 encerradas, onze produtos preservados; D-R02 independente. Resolver lacunas singulares, aplicar sobreposições, consolidar fichas e provas, sem alterar produtos anteriores, direção ou proprietários comuns. Não declarar P2 global ou iniciar P3.
+
+## Checkpoint de execução — integração de relíquias e B
+
+Estado: **execução parcial substantiva; reserva mantida para fechamento e devolução**. HEAD pai real 8dfc6284a451c82acf5f67e09b2e7f70763901c4; base de direção preservada. Recuperados os onze produtos A/B/C e os documentos de direção e concepção de referência; mantidas as retificações B/03 e C/04. Produto 01: [relíquias e interface B](01-RELIQUIAS-E-INTERFACE-B.md), cinco máscaras e composição, arma inteligente, absorção, transferência, seis fichas por remissão e deltas, cargas e limites. Este checkpoint não declara D concluído, P2 apto, nem libera 08. Chifre, forma/implantação, revisão C e prova final ainda a integrar. Nenhum teste de motor ou fato de jogo.
