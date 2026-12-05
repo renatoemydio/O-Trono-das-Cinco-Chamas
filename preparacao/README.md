@@ -41,3 +41,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## P2 encerrada — início autorizado de P3
 
 [Fechamento 07](../governanca/direcao/LOTE-07-FECHAMENTO.md). Livro/Origem publicado com recibo oficial. [Reserva 08](concepcao/08/REGISTRO.md) de progressão integral P3 autorizada; proposta de horizonte e fila futura, nenhuma unidade P4 pronta ou liberada. Não repetir a concepção nem registrar fato jogado.
+
+## P3 encerrado no recorte de planejamento; Ciclo IV iniciado
+
+[Fechamento 08](../governanca/direcao/LOTE-08-FECHAMENTO.md), [registro P3](concepcao/08/REGISTRO.md), [fila administrativa vigente](producao/FILA-CICLO-IV.json). Dezesseis primárias planejadas e trinta secundárias por conceber/produzir, D independente. Primeiras três reservas; nenhuma aventura pronta. Proposta de horizonte permanece em 08/05 até adoção competente. T09/T10, Q8 e ficha: validação conforme critérios de produção e prontidão.

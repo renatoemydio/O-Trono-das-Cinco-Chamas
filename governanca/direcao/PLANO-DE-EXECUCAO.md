@@ -88,3 +88,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Encerramento 07 e execução P3 — 05/12/2026
 
 [Fechamento 07](LOTE-07-FECHAMENTO.md) confirma publicação oficial de Origem e encerra P2 no recorte. [Ordem 08](PROMPT-08.md) integra progressão primária, cobertura dos dois volumes e cinco obras, cronologia, teste quantitativo 20+, escopo do estoque de trinta secundárias, Submontanha independente e desenho das unidades futuras. Central confere resultado e emite as primeiras reservas reais de Ciclo IV, sem antecipar os prompts todos nem liberar P4 neste ato.
+
+## Encerramento P3 e primeira liberação do Ciclo IV — 05/12/2026
+
+[LOTE-08-FECHAMENTO](LOTE-08-FECHAMENTO.md). Adotada [fila administrativa de 50 chaves](../../preparacao/producao/FILA-CICLO-IV.json) a partir de proposta P3. Liberadas inicialmente 09-BASE, 10-WATERDEEP e 12-CENTRAIS, duas últimas em partes independentes antes da base comum; nenhuma integração canônica concorrente. Oferta concreta de evolução e rotas são gates de prontidão, priorizar planejamento/produção de faixa alta após base. Novas reservas somente após retorno e conferência; sem P5/19–21 ou jogo.

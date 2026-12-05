@@ -1,0 +1,2231 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "cycle": "IV",
+  "kind": "fila-administrativa-de-producao-p4",
+  "created": "2026-12-05",
+  "generator": {
+    "version": "5.6.0",
+    "source_revision": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
+    "method": "Inteligência Dramática V7.2"
+  },
+  "source_revision": {
+    "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+    "proposal": "preparacao/concepcao/08/07-PROPOSTA-FILA-CICLO-IV.json",
+    "proposal_blob": "1d3f36ed5be273634a4c1e05d4a7611ba72f09a9",
+    "progression_blob": "2d5b625acb63373eb8de199f8a5d1cc372acd909",
+    "coverage_blob": "68fac67c01d438909b9ca334e5737f3d3f9f7213",
+    "correction": "Referência cover da proposta estava desatualizada após o checkpoint de verificação de 08; usar o blob efetivo do corte, sem alterar o produto original."
+  },
+  "sources": {
+    "P3": "preparacao/concepcao/08/01-PROGRESSAO-INTEGRAL.md@2d5b625acb63373eb8de199f8a5d1cc372acd909",
+    "cover": "preparacao/concepcao/08/02-MATRIZ-COBERTURA-E-CONTINUIDADE.md@68fac67c01d438909b9ca334e5737f3d3f9f7213",
+    "calendar": "preparacao/concepcao/08/03-MATRIZ-C-E-JANELAS.md@2c3827d32db1da8eff35180d1f55c1208f981710",
+    "P2": "preparacao/concepcao/07/consolidacao/08-INVENTARIO-E-PRECEDENCIA.md@439aff88fa6357f8a6eaa27e7082389df849b273",
+    "A": "PES-II-A/INVENTARIO-COBERTURA.md@98918c5e1ef6adadfd73db7a03f5f1e7b4bf89e5",
+    "B": "PES-II-B/12-SINTESE-E-MATRIZ-DE-INTEGRACAO.md@304bd3bbaef21c99a001396a3bf5a65cd529f9c3",
+    "C": "preparacao/concepcao/06C/02@a08a5104dd84d6f0bbd3e78df7ef7c8589132cac; 02 da etapa08, recortes C07/C08/C09/C14/C27",
+    "D": "PES-II-D/13@d4f2c23191141b6b2f53801f6a0aa7c5bb7ff150; D/18@73e44246e7df72b6f449068eadad490cc4e8bf13; D/03@e381982ca1a6bad49ad8fe3f448d57865cb",
+    "H": "PES-II-H/04@003af7308a26a3f03b2f11b7f011d1eba9443644; H/02@84fd174c86ae6799841294e03c5e0160887295d8",
+    "I": "PES-II-I/07@c8c39e6aaf48acea5d5ffd3f1e76ddd5ad0ebfc4",
+    "J": "PES-II-J/01@8015399fdc3f7335f0d5f7940375473a93ce4253",
+    "G": "PES-II-G/VIABILIDADE-SOLO-E-RECURSOS.md@4493f7e70b2bcf503f6d11b9074f27acde2eb0ba; 06C/03@cb084e6098ea6c9e21e9047f7d2da70229d64b60",
+    "F": "PES-II-F/PROJECAO-MECANICA-AELAR.md@9644aefa4c735dee0d9ddb32d98413c6343478cc",
+    "NPC": "preparacao/concepcao/07/consolidacao/05-INDICE-E-FICHAS-ANTAGONISTAS-CONSOLIDADAS.md@f09a3ede688f4786a8dcd7ccf07d066e8bad6adb; 06@3634caa1600a27cca8693cf02ddbbba944720d45",
+    "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
+  },
+  "release": {
+    "state": "liberacao-inicial",
+    "condition": "P3 recebido no recorte de planejamento condicionado; só três reservas iniciais, Atlas base e partes independentes 10/12. Todas as dependências de aceite final preservadas. P4 não equivale a prontidão; T09/T10 oferta concreta ainda não demonstrada; sem P5/19–21 ou jogo."
+  },
+  "integration": {
+    "role": "central de direção / integrador único designado",
+    "active_owner": "central de direção",
+    "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
+    "reservation": null,
+    "last_reservation": null
+  },
+  "isolation": {
+    "branch": "main",
+    "rule": "Prefixo exclusivo por produtor. Pai real, revisão esperada, sem força, releitura. Produtores não escrevem proprietários canônicos ou fila; integração e identidades conforme contrato oficial."
+  },
+  "units": [
+    {
+      "id": "IV-09-BASE",
+      "stage": 9,
+      "scope": "Atlas comum: mapa regional, inventário/toponímia, escalas, jurisdições, épocas, tipos de entidade e protocolo de identidade",
+      "product": [
+        "índice de regiões, rotas verificáveis, regras de escalas e topônimos",
+        "tabela de identidade/alias; origem e destino de acesso; distinção de conhecimento/realidade"
+      ],
+      "owner": "Produtor IV-09-BASE-R01",
+      "document_owner": "Atlas (integração central)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "E",
+          "H",
+          "P2",
+          "calendar",
+          "P3"
+        ]
+      },
+      "dependencies": [],
+      "exclusive_path": "preparacao/producao/unidades/IV-09-BASE/",
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-09-BASE-R01",
+        "owner": "Produtor IV-09-BASE-R01",
+        "base_revision": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "date": "2026-12-05",
+        "scope": "Constituir a base regional comum, inventário de entidades/lugares e critérios cartográficos e de identidade; Q8 no alcance necessário.",
+        "exclusive_path": "preparacao/producao/unidades/IV-09-BASE/",
+        "authorization": "governanca/direcao/PROMPT-09-BASE.md",
+        "dependency_gate": "Sem dependência anterior no Ciclo IV. Produto comum precede integração dependente das demais unidades."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-09-BASE/REGISTRO.md"
+      },
+      "delivery_criteria": "Conferir 1372; sem rota fictícia; mapa e fonte por segmento; resolver colisões antes de gravar no Atlas; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "Q8: medir Parnast–Boareskyr, intervalo/estação/meio; distinguir distância reta e caminho; estado de rotas; se insuficiente bloquear a via",
+      "shared_interfaces": [
+        "Q1–Q13",
+        "mapas comuns",
+        "cidades"
+      ],
+      "parallelism": "primeiro; outras pesquisas independentes podem começar após reserva real",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Executar somente recorte autorizado; Sem dependência anterior no Ciclo IV. Produto comum precede integração dependente das demais unidades."
+    },
+    {
+      "id": "IV-09-ROTAS",
+      "stage": 9,
+      "scope": "Rotas do Delimbiyr, sul, costa, norte, mar e circuitos condicionais; recursos e acessos",
+      "product": [
+        "tabela segmento/escala/tempo/terreno/custo",
+        "mapa de acesso/saída e limite climático"
+      ],
+      "owner": null,
+      "document_owner": "Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "E",
+          "H",
+          "calendar",
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-09-ROTAS/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Percurso de prova Q8 e alternativa sem D medidos ou intervalo demonstrável; custo e viagem por meios reais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "inverno, carga, portal unilateral, distância não certificada",
+      "shared_interfaces": [
+        "P01–P16",
+        "D",
+        "custódia"
+      ],
+      "parallelism": "paralelo à topografia de cidades após base",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-10-WATERDEEP",
+      "stage": 10,
+      "scope": "Waterdeep: aprofundamento especializado I, cidades dentro da cidade, história, distritos, autoridades, economia, facções, infraestrutura, mapas, conhecimento local, acessos D",
+      "product": [
+        "dossiê urbano 1372, mapas e legenda com fontes",
+        "vida autônoma, serviços e oferta; ligação física documentada à Submontanha",
+        "lacunas especializadas I resolvidas ou justificadas"
+      ],
+      "owner": "Produtor IV-10-WATERDEEP-R01",
+      "document_owner": "Atlas / núcleos locais (propostas distintas)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "E",
+          "H",
+          "I",
+          "P2",
+          "D",
+          "B"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-10-WATERDEEP/",
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-10-WATERDEEP-R01",
+        "owner": "Produtor IV-10-WATERDEEP-R01",
+        "base_revision": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "date": "2026-12-05",
+        "scope": "Recuperar fontes urbanas especializadas e desenvolver o dossiê urbano autônomo no alcance independente; integração final dependente da base Atlas.",
+        "exclusive_path": "preparacao/producao/unidades/IV-10-WATERDEEP/",
+        "authorization": "governanca/direcao/PROMPT-10-WATERDEEP.md",
+        "dependency_gate": "Liberação antecipada explícita somente de pesquisa e desenvolvimento local independente; IV-09-BASE permanece dependência para conciliação, integração e aceite final."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-10-WATERDEEP/REGISTRO.md"
+      },
+      "delivery_criteria": "Cidade jogável por si, não corredor de quests; diferença do corte de 1372, endereço e caminho não inventados; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "informação e acesso por distrito; conselhos, comércio, entrada D; lacunas I de uso impeditivo",
+      "shared_interfaces": [
+        "A4–5",
+        "B1",
+        "D"
+      ],
+      "parallelism": "paralelo a 11 e 12 por recorte",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Executar somente recorte autorizado; Liberação antecipada explícita somente de pesquisa e desenvolvimento local independente; IV-09-BASE permanece dependência para conciliação, integração e aceite final."
+    },
+    {
+      "id": "IV-11-DELIMBIYR",
+      "stage": 11,
+      "scope": "Bosque dos Freixos, Secomber e corredor Delimbiyr; povoado C09 e entorno C14",
+      "product": [
+        "dossiês locais, mapa/serviços/entidades por fonte",
+        "economia e conflitos autônomos, agentes, vias de informação e saídas",
+        "interfaces com rotas e NPCs"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / núcleos locais",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "E",
+          "H",
+          "C",
+          "P2",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-11-DELIMBIYR/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
+      "shared_interfaces": [
+        "P01",
+        "P05",
+        "Q4–6",
+        "Q9–11"
+      ],
+      "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-11-SUL",
+      "stage": 11,
+      "scope": "Ninho Verde, Elturel, Portal de Baldur, Chionthar e Vau Brindin, paradas comerciais e acesso Boareskyr",
+      "product": [
+        "dossiês locais, mapa/serviços/entidades por fonte",
+        "economia e conflitos autônomos, agentes, vias de informação e saídas",
+        "interfaces com rotas e NPCs"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / núcleos locais",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "E",
+          "H",
+          "A",
+          "C",
+          "P2",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-11-SUL/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
+      "shared_interfaces": [
+        "P02",
+        "P03",
+        "P04",
+        "P12",
+        "Q2–3",
+        "Q8"
+      ],
+      "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-11-COSTA",
+      "stage": 11,
+      "scope": "Daggerford, norte costeiro, Carnath, acessos pântano, Naerytar, Parnast e transportes",
+      "product": [
+        "dossiês locais, mapa/serviços/entidades por fonte",
+        "economia e conflitos autônomos, agentes, vias de informação e saídas",
+        "interfaces com rotas e NPCs"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / núcleos locais",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "E",
+          "H",
+          "A",
+          "P2",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-11-COSTA/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
+      "shared_interfaces": [
+        "P04",
+        "P06",
+        "P07",
+        "Q8"
+      ],
+      "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-11-NORTE",
+      "stage": 11,
+      "scope": "Longa Estrada, Sela Longa, Triboar, Yartar, Maranheterna, Lua Argêntea, Sundabar, Neve Morta, entorno C07/C27",
+      "product": [
+        "dossiês locais, mapa/serviços/entidades por fonte",
+        "economia e conflitos autônomos, agentes, vias de informação e saídas",
+        "interfaces com rotas e NPCs"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / núcleos locais",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "E",
+          "H",
+          "C",
+          "calendar",
+          "P2"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-11-NORTE/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
+      "shared_interfaces": [
+        "P09",
+        "P11",
+        "Q6–7"
+      ],
+      "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-11-MAR",
+      "stage": 11,
+      "scope": "Acesso marítimo ao Mar do Gelo, portos, ilha/iceberg, tripulação e rotas",
+      "product": [
+        "dossiês locais, mapa/serviços/entidades por fonte",
+        "economia e conflitos autônomos, agentes, vias de informação e saídas",
+        "interfaces com rotas e NPCs"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / núcleos locais",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "E",
+          "H",
+          "B",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-11-MAR/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
+      "shared_interfaces": [
+        "P10"
+      ],
+      "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-11-INTERIOR",
+      "stage": 11,
+      "scope": "Colinas das Serpentes, Floresta Nebulosa, Xonthal, Poço dos Dragões e localidades pertinentes",
+      "product": [
+        "dossiês locais, mapa/serviços/entidades por fonte",
+        "economia e conflitos autônomos, agentes, vias de informação e saídas",
+        "interfaces com rotas e NPCs"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / núcleos locais",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "E",
+          "H",
+          "B",
+          "P2",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-11-INTERIOR/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
+      "shared_interfaces": [
+        "P12",
+        "P13",
+        "P14",
+        "P16",
+        "Q8",
+        "Q13"
+      ],
+      "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-11-EXTERIOR",
+      "stage": 11,
+      "scope": "Thay, contatos externos e locais efetivos de negociação dos dragões metálicos; acesso somente se pertinente",
+      "product": [
+        "dossiês locais, mapa/serviços/entidades por fonte",
+        "economia e conflitos autônomos, agentes, vias de informação e saídas",
+        "interfaces com rotas e NPCs"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / núcleos locais",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "E",
+          "H",
+          "B",
+          "P2"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-11-EXTERIOR/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
+      "shared_interfaces": [
+        "P15"
+      ],
+      "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-12-CENTRAIS",
+      "stage": 12,
+      "scope": "14 fichas e forma divina consolidadas, identidades, custodias, correções e operações; sem recriar",
+      "product": [
+        "dossiês identidade/biografia/meios/interesses",
+        "fichas completas de relevantes 3.5 com fontes e cálculos; tipos comuns em catálogo referenciado",
+        "estado, acesso, conhecimento e proposta de vínculos"
+      ],
+      "owner": "Produtor IV-12-CENTRAIS-R01",
+      "document_owner": "Atlas / Núcleos; Ficha para estatística conforme autoridade",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "NPC",
+          "P2",
+          "G"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-12-CENTRAIS/",
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-12-CENTRAIS-R01",
+        "owner": "Produtor IV-12-CENTRAIS-R01",
+        "base_revision": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "date": "2026-12-05",
+        "scope": "Transformar o conjunto vigente de 14 dossiês e forma divina em propostas recuperáveis de identidade, estados e fichas para Atlas/Núcleos, sem recriar.",
+        "exclusive_path": "preparacao/producao/unidades/IV-12-CENTRAIS/",
+        "authorization": "governanca/direcao/PROMPT-12-CENTRAIS.md",
+        "dependency_gate": "Liberação antecipada explícita do trabalho independente de identificação e consolidação documental; IV-09-BASE permanece dependência para reconciliar referências e integração canônica."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-12-CENTRAIS/REGISTRO.md"
+      },
+      "delivery_criteria": "Priorizar influência narrativa, social e mecânica; 14+forma por referência/deltas vigentes; não duplicar ficha nem cadastro; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "nível e idade real, controle, itens, língua, meios limitados e fontes; ficha não garante encontro",
+      "shared_interfaces": [
+        "identidades comuns",
+        "custódias",
+        "eventos",
+        "inventário ND"
+      ],
+      "parallelism": "paralelo por elenco após catálogo comum de identidades; central resolve interseções",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Executar somente recorte autorizado; Liberação antecipada explícita do trabalho independente de identificação e consolidação documental; IV-09-BASE permanece dependência para reconciliar referências e integração canônica."
+    },
+    {
+      "id": "IV-12-A",
+      "stage": 12,
+      "scope": "Agentes dos episódios A e Célula/mercadores, incluindo líderes locais, guardas e interlocutores",
+      "product": [
+        "dossiês identidade/biografia/meios/interesses",
+        "fichas completas de relevantes 3.5 com fontes e cálculos; tipos comuns em catálogo referenciado",
+        "estado, acesso, conhecimento e proposta de vínculos"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Núcleos; Ficha para estatística conforme autoridade",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "A",
+          "NPC",
+          "E",
+          "G"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-12-CENTRAIS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-12-A/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Priorizar influência narrativa, social e mecânica; 14+forma por referência/deltas vigentes; não duplicar ficha nem cadastro; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "nível e idade real, controle, itens, língua, meios limitados e fontes; ficha não garante encontro",
+      "shared_interfaces": [
+        "identidades comuns",
+        "custódias",
+        "eventos",
+        "inventário ND"
+      ],
+      "parallelism": "paralelo por elenco após catálogo comum de identidades; central resolve interseções",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-12-B",
+      "stage": 12,
+      "scope": "Agentes de B, autoridades, delegados, dragões, Magos Vermelhos, intermediários; não repetir centrais",
+      "product": [
+        "dossiês identidade/biografia/meios/interesses",
+        "fichas completas de relevantes 3.5 com fontes e cálculos; tipos comuns em catálogo referenciado",
+        "estado, acesso, conhecimento e proposta de vínculos"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Núcleos; Ficha para estatística conforme autoridade",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "B",
+          "NPC",
+          "E",
+          "G",
+          "I"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-12-CENTRAIS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-12-B/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Priorizar influência narrativa, social e mecânica; 14+forma por referência/deltas vigentes; não duplicar ficha nem cadastro; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "nível e idade real, controle, itens, língua, meios limitados e fontes; ficha não garante encontro",
+      "shared_interfaces": [
+        "identidades comuns",
+        "custódias",
+        "eventos",
+        "inventário ND"
+      ],
+      "parallelism": "paralelo por elenco após catálogo comum de identidades; central resolve interseções",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-12-C",
+      "stage": 12,
+      "scope": "Agentes das cinco obras, vilas, aliados e oponentes; não repetir centrais",
+      "product": [
+        "dossiês identidade/biografia/meios/interesses",
+        "fichas completas de relevantes 3.5 com fontes e cálculos; tipos comuns em catálogo referenciado",
+        "estado, acesso, conhecimento e proposta de vínculos"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Núcleos; Ficha para estatística conforme autoridade",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "C",
+          "NPC",
+          "E",
+          "G"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-12-CENTRAIS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-12-C/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Priorizar influência narrativa, social e mecânica; 14+forma por referência/deltas vigentes; não duplicar ficha nem cadastro; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "nível e idade real, controle, itens, língua, meios limitados e fontes; ficha não garante encontro",
+      "shared_interfaces": [
+        "identidades comuns",
+        "custódias",
+        "eventos",
+        "inventário ND"
+      ],
+      "parallelism": "paralelo por elenco após catálogo comum de identidades; central resolve interseções",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-12-D",
+      "stage": 12,
+      "scope": "Agentes de D, facções, mercadores, criaturas identificáveis e guardiões",
+      "product": [
+        "dossiês identidade/biografia/meios/interesses",
+        "fichas completas de relevantes 3.5 com fontes e cálculos; tipos comuns em catálogo referenciado",
+        "estado, acesso, conhecimento e proposta de vínculos"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Núcleos; Ficha para estatística conforme autoridade",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "D",
+          "I",
+          "NPC",
+          "G"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-12-CENTRAIS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-12-D/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Priorizar influência narrativa, social e mecânica; 14+forma por referência/deltas vigentes; não duplicar ficha nem cadastro; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "nível e idade real, controle, itens, língua, meios limitados e fontes; ficha não garante encontro",
+      "shared_interfaces": [
+        "identidades comuns",
+        "custódias",
+        "eventos",
+        "inventário ND"
+      ],
+      "parallelism": "paralelo por elenco após catálogo comum de identidades; central resolve interseções",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P01",
+      "stage": 13,
+      "scope": "C09, todas cenas1–14 e apêndices",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "C",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-DELIMBIYR",
+        "IV-12-C"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P01/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P01",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P02",
+      "stage": 13,
+      "scope": "A1–3, ataque/acampamento/incubadora, todos recortes",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "A",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-SUL",
+        "IV-12-A"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P02/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P02",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P03",
+      "stage": 13,
+      "scope": "C08, feira/instituições/forte/portal, todos recortes",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "C",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-SUL",
+        "IV-12-C"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P03/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P03",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P04",
+      "stage": 13,
+      "scope": "A4, caravana/12 incidentes/estruturais",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "A",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-SUL",
+        "IV-11-COSTA",
+        "IV-12-A",
+        "IV-10-WATERDEEP"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P04/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P04",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P05",
+      "stage": 13,
+      "scope": "C14, todas áreas e mecanismos/saídas",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "C",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-DELIMBIYR",
+        "IV-12-C"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P05/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P05",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P06",
+      "stage": 13,
+      "scope": "A5–6, Carnath e Naerytar, todos níveis e entradas",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "A",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-COSTA",
+        "IV-12-A",
+        "IV-10-WATERDEEP"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P06/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P06",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P07",
+      "stage": 13,
+      "scope": "A7–8, 22 áreas, Parnast e fortaleza completa",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "A",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-COSTA",
+        "IV-12-A"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P07/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P07",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P08",
+      "stage": 13,
+      "scope": "B1, conselhos e processo recorrente B5: três reações condicionais",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "B",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-12-B",
+        "IV-10-WATERDEEP"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P08/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P08",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P09",
+      "stage": 13,
+      "scope": "C07, fortificação/ecologia/forja/lago e apêndices",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "C",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-NORTE",
+        "IV-12-C"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P09/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P09",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P10",
+      "stage": 13,
+      "scope": "B2, expedição, áreas1–20 incl.18a/b",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "B",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-MAR",
+        "IV-12-B"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P10/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P10",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P11",
+      "stage": 13,
+      "scope": "C27, vila, minas, Posseiros, caçadores, ninho, orcs e Poço",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "C",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-NORTE",
+        "IV-12-C"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P11/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P11",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P12",
+      "stage": 13,
+      "scope": "B3, tumba e complexo yuan-ti, Q8/custódia, via de prova",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "B",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-INTERIOR",
+        "IV-11-SUL",
+        "IV-12-B"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P12/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P12",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P13",
+      "stage": 13,
+      "scope": "B4, investigações e covil1–10, cativos",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "B",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-INTERIOR",
+        "IV-12-B"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P13/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P13",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P14",
+      "stage": 13,
+      "scope": "B7, 23 áreas, labirinto e alternativas, réplica",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "B",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-INTERIOR",
+        "IV-12-B"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P14/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P14",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P15",
+      "stage": 13,
+      "scope": "B6 e B8, duas frentes diplomáticas independentes",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "B",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-EXTERIOR",
+        "IV-12-B"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P15/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P15",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-13-P16",
+      "stage": 13,
+      "scope": "B9, todo Poço/santuário/rito e alternativas, via Q8",
+      "product": [
+        "documento de aventura integral com situações substanciais, alternativas, estados e consequências",
+        "inventário de cobertura de origem inclusive apêndices; fichas por referência, mapas/arte necessários",
+        "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
+        "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "B",
+          "P3",
+          "cover",
+          "P2",
+          "calendar",
+          "G",
+          "F"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS",
+        "IV-11-INTERIOR",
+        "IV-12-B"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-13-P16/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P16",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-14-N1",
+      "stage": 14,
+      "scope": "GUA nível1, chaves1–42, letras, acesso e retorno",
+      "product": [
+        "inventário de cobertura e planta documentada, conexões verificadas",
+        "situações/aventuras, perigos, recursos e facções",
+        "fichas e ND/XP por componente; entradas/saídas, regras especiais e riscos"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Aventuras (D independente) / Núcleos",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "D",
+          "I",
+          "E",
+          "H",
+          "G"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-10-WATERDEEP",
+        "IV-12-D"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-14-N1/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Conferir correções D/18 e sem duplicar AV/áreas; entrada não garante retorno; não alegar mapa integral inexistente; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "controle e cárcere, magia morta, portal unilateral; status Ibrandul em 1372; risco alto, autonomia; D não exigida",
+      "shared_interfaces": [
+        "Waterdeep",
+        "acessos",
+        "D/13 e D/18",
+        "XP sem obrigação"
+      ],
+      "parallelism": "paralelo por setores; integrar fronteiras e separar aventura de setor",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-14-N2",
+      "stage": 14,
+      "scope": "GUA nível2, chaves43–59 e letras; Nester e interfaces",
+      "product": [
+        "inventário de cobertura e planta documentada, conexões verificadas",
+        "situações/aventuras, perigos, recursos e facções",
+        "fichas e ND/XP por componente; entradas/saídas, regras especiais e riscos"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Aventuras (D independente) / Núcleos",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "D",
+          "I",
+          "E",
+          "H",
+          "G"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-10-WATERDEEP",
+        "IV-12-D"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-14-N2/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Conferir correções D/18 e sem duplicar AV/áreas; entrada não garante retorno; não alegar mapa integral inexistente; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "controle e cárcere, magia morta, portal unilateral; status Ibrandul em 1372; risco alto, autonomia; D não exigida",
+      "shared_interfaces": [
+        "Waterdeep",
+        "acessos",
+        "D/13 e D/18",
+        "XP sem obrigação"
+      ],
+      "parallelism": "paralelo por setores; integrar fronteiras e separar aventura de setor",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-14-N3",
+      "stage": 14,
+      "scope": "GUA nível3, chaves60–70 e letras, Thearyn/Olho/Spadreera",
+      "product": [
+        "inventário de cobertura e planta documentada, conexões verificadas",
+        "situações/aventuras, perigos, recursos e facções",
+        "fichas e ND/XP por componente; entradas/saídas, regras especiais e riscos"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Aventuras (D independente) / Núcleos",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "D",
+          "I",
+          "E",
+          "H",
+          "G"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-10-WATERDEEP",
+        "IV-12-D"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-14-N3/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Conferir correções D/18 e sem duplicar AV/áreas; entrada não garante retorno; não alegar mapa integral inexistente; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "controle e cárcere, magia morta, portal unilateral; status Ibrandul em 1372; risco alto, autonomia; D não exigida",
+      "shared_interfaces": [
+        "Waterdeep",
+        "acessos",
+        "D/13 e D/18",
+        "XP sem obrigação"
+      ],
+      "parallelism": "paralelo por setores; integrar fronteiras e separar aventura de setor",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-14-AV",
+      "stage": 14,
+      "scope": "AV f4–20, sete aventuras e recortes; ideias f21–22 separadas, bestiário f23–30 e encartes",
+      "product": [
+        "inventário de cobertura e planta documentada, conexões verificadas",
+        "situações/aventuras, perigos, recursos e facções",
+        "fichas e ND/XP por componente; entradas/saídas, regras especiais e riscos"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Aventuras (D independente) / Núcleos",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "D",
+          "I",
+          "E",
+          "H",
+          "G"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-10-WATERDEEP",
+        "IV-12-D"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-14-AV/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Conferir correções D/18 e sem duplicar AV/áreas; entrada não garante retorno; não alegar mapa integral inexistente; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "controle e cárcere, magia morta, portal unilateral; status Ibrandul em 1372; risco alto, autonomia; D não exigida",
+      "shared_interfaces": [
+        "Waterdeep",
+        "acessos",
+        "D/13 e D/18",
+        "XP sem obrigação"
+      ],
+      "parallelism": "paralelo por setores; integrar fronteiras e separar aventura de setor",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-14-PROFUNDO",
+      "stage": 14,
+      "scope": "Setores/profundezas documentadas, interfaces e limites de mapa; não inventar planta",
+      "product": [
+        "inventário de cobertura e planta documentada, conexões verificadas",
+        "situações/aventuras, perigos, recursos e facções",
+        "fichas e ND/XP por componente; entradas/saídas, regras especiais e riscos"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Aventuras (D independente) / Núcleos",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "D",
+          "I",
+          "E",
+          "H",
+          "G"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-10-WATERDEEP",
+        "IV-12-D"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-14-PROFUNDO/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Conferir correções D/18 e sem duplicar AV/áreas; entrada não garante retorno; não alegar mapa integral inexistente; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "controle e cárcere, magia morta, portal unilateral; status Ibrandul em 1372; risco alto, autonomia; D não exigida",
+      "shared_interfaces": [
+        "Waterdeep",
+        "acessos",
+        "D/13 e D/18",
+        "XP sem obrigação"
+      ],
+      "parallelism": "paralelo por setores; integrar fronteiras e separar aventura de setor",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-15-B1",
+      "stage": 15,
+      "scope": "Concepção de 6 secundárias novas na faixa indicativa 1–3; Delimbiyr/estradas e comunidades de partida, risco baixo e recuperação",
+      "product": [
+        "conceitos substanciais, problemas próprios e alternativas",
+        "diversidade, gatilhos e regiões, risco e potencial ND; sem ficha definitiva"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras (propostas, integração central)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "P3",
+          "G",
+          "E",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-15-B1/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Exatamente 6 propostas distintas neste recorte; sem rumores/fragmentos, D ou cinco, não presumir participação; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "teste da capacidade quantitativa 04; respeitar vida própria e janelas; não desenhar por XP fictício",
+      "shared_interfaces": [
+        "30 total",
+        "ND",
+        "Atlas"
+      ],
+      "parallelism": "paralelo por faixas após base; integrar contagem e evitar colisões",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-16-B1",
+      "stage": 16,
+      "scope": "Preparar integralmente as 6 secundárias aprovadas de IV-15-B1; Delimbiyr/estradas e comunidades de partida, risco baixo e recuperação",
+      "product": [
+        "aventuras integrais uma por problema, dossiês, mapa se necessário, regras/fichas 3.5, opções e condições",
+        "oportunidades ND individualizadas e contabilidade, disponibilidade, recuperação e risco"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras / Atlas / Núcleos por referência",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "P3",
+          "G",
+          "E",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-15-B1",
+        "IV-09-ROTAS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-16-B1/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Concepção aprovada, fontes, geografia, NPCs e mapas pertinentes liberados; satisfazer 04/05 e contraprovas, não total por cota de encontros; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "se oferta alta insuficiente, apontar déficit; não fabricar inimigos nem forçar 30 participações",
+      "shared_interfaces": [
+        "30 total",
+        "ND",
+        "Atlas/NPCs",
+        "sem D obrigatório"
+      ],
+      "parallelism": "paralelo por obra/recorte, somente após aprovação da concepção e dependências específicas",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-15-B2",
+      "stage": 15,
+      "scope": "Concepção de 6 secundárias novas na faixa indicativa 4–7; circuito de cidades e viagens de costa/sul/norte, escolhas regionais",
+      "product": [
+        "conceitos substanciais, problemas próprios e alternativas",
+        "diversidade, gatilhos e regiões, risco e potencial ND; sem ficha definitiva"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras (propostas, integração central)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "P3",
+          "G",
+          "E",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-15-B2/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Exatamente 6 propostas distintas neste recorte; sem rumores/fragmentos, D ou cinco, não presumir participação; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "teste da capacidade quantitativa 04; respeitar vida própria e janelas; não desenhar por XP fictício",
+      "shared_interfaces": [
+        "30 total",
+        "ND",
+        "Atlas"
+      ],
+      "parallelism": "paralelo por faixas após base; integrar contagem e evitar colisões",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-16-B2",
+      "stage": 16,
+      "scope": "Preparar integralmente as 6 secundárias aprovadas de IV-15-B2; circuito de cidades e viagens de costa/sul/norte, escolhas regionais",
+      "product": [
+        "aventuras integrais uma por problema, dossiês, mapa se necessário, regras/fichas 3.5, opções e condições",
+        "oportunidades ND individualizadas e contabilidade, disponibilidade, recuperação e risco"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras / Atlas / Núcleos por referência",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "P3",
+          "G",
+          "E",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-15-B2",
+        "IV-09-ROTAS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-16-B2/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Concepção aprovada, fontes, geografia, NPCs e mapas pertinentes liberados; satisfazer 04/05 e contraprovas, não total por cota de encontros; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "se oferta alta insuficiente, apontar déficit; não fabricar inimigos nem forçar 30 participações",
+      "shared_interfaces": [
+        "30 total",
+        "ND",
+        "Atlas/NPCs",
+        "sem D obrigatório"
+      ],
+      "parallelism": "paralelo por obra/recorte, somente após aprovação da concepção e dependências específicas",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-15-B3",
+      "stage": 15,
+      "scope": "Concepção de 4 secundárias novas na faixa indicativa 8–11; cidades/ruínas/campo, expansão regional não compulsória",
+      "product": [
+        "conceitos substanciais, problemas próprios e alternativas",
+        "diversidade, gatilhos e regiões, risco e potencial ND; sem ficha definitiva"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras (propostas, integração central)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "P3",
+          "G",
+          "E",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-15-B3/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Exatamente 4 propostas distintas neste recorte; sem rumores/fragmentos, D ou cinco, não presumir participação; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "teste da capacidade quantitativa 04; respeitar vida própria e janelas; não desenhar por XP fictício",
+      "shared_interfaces": [
+        "30 total",
+        "ND",
+        "Atlas"
+      ],
+      "parallelism": "paralelo por faixas após base; integrar contagem e evitar colisões",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-16-B3",
+      "stage": 16,
+      "scope": "Preparar integralmente as 4 secundárias aprovadas de IV-15-B3; cidades/ruínas/campo, expansão regional não compulsória",
+      "product": [
+        "aventuras integrais uma por problema, dossiês, mapa se necessário, regras/fichas 3.5, opções e condições",
+        "oportunidades ND individualizadas e contabilidade, disponibilidade, recuperação e risco"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras / Atlas / Núcleos por referência",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "P3",
+          "G",
+          "E",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-15-B3",
+        "IV-09-ROTAS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-16-B3/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Concepção aprovada, fontes, geografia, NPCs e mapas pertinentes liberados; satisfazer 04/05 e contraprovas, não total por cota de encontros; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "se oferta alta insuficiente, apontar déficit; não fabricar inimigos nem forçar 30 participações",
+      "shared_interfaces": [
+        "30 total",
+        "ND",
+        "Atlas/NPCs",
+        "sem D obrigatório"
+      ],
+      "parallelism": "paralelo por obra/recorte, somente após aprovação da concepção e dependências específicas",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-15-B4",
+      "stage": 15,
+      "scope": "Concepção de 2 secundárias novas na faixa indicativa 12–14; centros e locais remotos, problemas de preparação exigente",
+      "product": [
+        "conceitos substanciais, problemas próprios e alternativas",
+        "diversidade, gatilhos e regiões, risco e potencial ND; sem ficha definitiva"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras (propostas, integração central)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "P3",
+          "G",
+          "E",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-15-B4/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Exatamente 2 propostas distintas neste recorte; sem rumores/fragmentos, D ou cinco, não presumir participação; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "teste da capacidade quantitativa 04; respeitar vida própria e janelas; não desenhar por XP fictício",
+      "shared_interfaces": [
+        "30 total",
+        "ND",
+        "Atlas"
+      ],
+      "parallelism": "paralelo por faixas após base; integrar contagem e evitar colisões",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-16-B4",
+      "stage": 16,
+      "scope": "Preparar integralmente as 2 secundárias aprovadas de IV-15-B4; centros e locais remotos, problemas de preparação exigente",
+      "product": [
+        "aventuras integrais uma por problema, dossiês, mapa se necessário, regras/fichas 3.5, opções e condições",
+        "oportunidades ND individualizadas e contabilidade, disponibilidade, recuperação e risco"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras / Atlas / Núcleos por referência",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "P3",
+          "G",
+          "E",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-15-B4",
+        "IV-09-ROTAS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-16-B4/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Concepção aprovada, fontes, geografia, NPCs e mapas pertinentes liberados; satisfazer 04/05 e contraprovas, não total por cota de encontros; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "se oferta alta insuficiente, apontar déficit; não fabricar inimigos nem forçar 30 participações",
+      "shared_interfaces": [
+        "30 total",
+        "ND",
+        "Atlas/NPCs",
+        "sem D obrigatório"
+      ],
+      "parallelism": "paralelo por obra/recorte, somente após aprovação da concepção e dependências específicas",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-15-B5",
+      "stage": 15,
+      "scope": "Concepção de 12 secundárias novas na faixa indicativa 15–20+; oferta alta distribuída entre regiões e rotas, sem D e antes/depois da culminação quando plausível",
+      "product": [
+        "conceitos substanciais, problemas próprios e alternativas",
+        "diversidade, gatilhos e regiões, risco e potencial ND; sem ficha definitiva"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras (propostas, integração central)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "P3",
+          "G",
+          "E",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-15-B5/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Exatamente 12 propostas distintas neste recorte; sem rumores/fragmentos, D ou cinco, não presumir participação; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "teste da capacidade quantitativa 04; respeitar vida própria e janelas; não desenhar por XP fictício",
+      "shared_interfaces": [
+        "30 total",
+        "ND",
+        "Atlas"
+      ],
+      "parallelism": "paralelo por faixas após base; integrar contagem e evitar colisões",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-16-B5",
+      "stage": 16,
+      "scope": "Preparar integralmente as 12 secundárias aprovadas de IV-15-B5; oferta alta distribuída entre regiões e rotas, sem D e antes/depois da culminação quando plausível",
+      "product": [
+        "aventuras integrais uma por problema, dossiês, mapa se necessário, regras/fichas 3.5, opções e condições",
+        "oportunidades ND individualizadas e contabilidade, disponibilidade, recuperação e risco"
+      ],
+      "owner": null,
+      "document_owner": "Aventuras / Atlas / Núcleos por referência",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "P3",
+          "G",
+          "E",
+          "calendar"
+        ]
+      },
+      "dependencies": [
+        "IV-15-B5",
+        "IV-09-ROTAS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-16-B5/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Concepção aprovada, fontes, geografia, NPCs e mapas pertinentes liberados; satisfazer 04/05 e contraprovas, não total por cota de encontros; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "se oferta alta insuficiente, apontar déficit; não fabricar inimigos nem forçar 30 participações",
+      "shared_interfaces": [
+        "30 total",
+        "ND",
+        "Atlas/NPCs",
+        "sem D obrigatório"
+      ],
+      "parallelism": "paralelo por obra/recorte, somente após aprovação da concepção e dependências específicas",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-18-ATLAS",
+      "stage": 18,
+      "scope": "Mapas/plantas e recortes perceptíveis",
+      "product": [
+        "plano de mídia, ativos produzidos quando etapa autorizada, proveniência/licença e referências",
+        "registro de escrita/recuperação por hash, recorte do Mestre e do jogador separado"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Aventuras / configuração visual (integração central)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "J",
+          "H",
+          "E",
+          "P2",
+          "cover"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE",
+        "IV-09-ROTAS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-18-ATLAS/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Estética C/SV-2.0, continuidade de identidade, fidelidade a fonte/época, validação escrita e recuperação antes de usar; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não revelar planta secreta, imagem não comprova fato; se faltam direitos/fonte não publicar ativo",
+      "shared_interfaces": [
+        "identidade visual",
+        "proveniência",
+        "separação de acesso"
+      ],
+      "parallelism": "paralelo por famílias após identidades/situações específicas, sem produzir agora",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-18-AGENTES",
+      "stage": 18,
+      "scope": "Retratos/identidades visuais NPCs e criaturas de referência",
+      "product": [
+        "plano de mídia, ativos produzidos quando etapa autorizada, proveniência/licença e referências",
+        "registro de escrita/recuperação por hash, recorte do Mestre e do jogador separado"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Aventuras / configuração visual (integração central)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "J",
+          "H",
+          "E",
+          "P2",
+          "cover"
+        ]
+      },
+      "dependencies": [
+        "IV-12-CENTRAIS"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-18-AGENTES/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Estética C/SV-2.0, continuidade de identidade, fidelidade a fonte/época, validação escrita e recuperação antes de usar; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não revelar planta secreta, imagem não comprova fato; se faltam direitos/fonte não publicar ativo",
+      "shared_interfaces": [
+        "identidade visual",
+        "proveniência",
+        "separação de acesso"
+      ],
+      "parallelism": "paralelo por famílias após identidades/situações específicas, sem produzir agora",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-18-CENARIOS",
+      "stage": 18,
+      "scope": "Ambientes, vistas, locais de aventura e materiais de jogo",
+      "product": [
+        "plano de mídia, ativos produzidos quando etapa autorizada, proveniência/licença e referências",
+        "registro de escrita/recuperação por hash, recorte do Mestre e do jogador separado"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Aventuras / configuração visual (integração central)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "J",
+          "H",
+          "E",
+          "P2",
+          "cover"
+        ]
+      },
+      "dependencies": [
+        "IV-09-BASE"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-18-CENARIOS/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Estética C/SV-2.0, continuidade de identidade, fidelidade a fonte/época, validação escrita e recuperação antes de usar; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não revelar planta secreta, imagem não comprova fato; se faltam direitos/fonte não publicar ativo",
+      "shared_interfaces": [
+        "identidade visual",
+        "proveniência",
+        "separação de acesso"
+      ],
+      "parallelism": "paralelo por famílias após identidades/situações específicas, sem produzir agora",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    },
+    {
+      "id": "IV-18-D",
+      "stage": 18,
+      "scope": "Cartografia e ambientes de D, respeitar mapas efetivos",
+      "product": [
+        "plano de mídia, ativos produzidos quando etapa autorizada, proveniência/licença e referências",
+        "registro de escrita/recuperação por hash, recorte do Mestre e do jogador separado"
+      ],
+      "owner": null,
+      "document_owner": "Atlas / Aventuras / configuração visual (integração central)",
+      "source_revision": {
+        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "keys": [
+          "J",
+          "H",
+          "E",
+          "P2",
+          "cover"
+        ]
+      },
+      "dependencies": [
+        "IV-14-N1",
+        "IV-14-N2",
+        "IV-14-N3",
+        "IV-14-AV",
+        "IV-14-PROFUNDO"
+      ],
+      "exclusive_path": "preparacao/producao/unidades/IV-18-D/",
+      "state": "nao-liberada",
+      "reservation": null,
+      "checkpoint": null,
+      "delivery_criteria": "Estética C/SV-2.0, continuidade de identidade, fidelidade a fonte/época, validação escrita e recuperação antes de usar; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não revelar planta secreta, imagem não comprova fato; se faltam direitos/fonte não publicar ativo",
+      "shared_interfaces": [
+        "identidade visual",
+        "proveniência",
+        "separação de acesso"
+      ],
+      "parallelism": "paralelo por famílias após identidades/situações específicas, sem produzir agora",
+      "delivery": null,
+      "integrated_revision": null,
+      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+    }
+  ],
+  "totals": {
+    "primarias": 16,
+    "obras_adicionais": 5,
+    "secundarias_planejadas": 30,
+    "submontanha": "corpus independente",
+    "unidades_de_trabalho": 50
+  },
+  "subsequent_not_released": [
+    17,
+    19,
+    20,
+    21
+  ]
+}

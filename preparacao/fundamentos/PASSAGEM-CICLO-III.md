@@ -81,3 +81,7 @@ F-R02 concluída, nove frentes integradas; I especializado permanece etapa 10/us
 ## Fechamento P2 e passagem a P3 — 05/12/2026
 
 [LOTE-07-FECHAMENTO](../../governanca/direcao/LOTE-07-FECHAMENTO.md) confirma a publicação oficial de Livro/Origem e o recibo, sem efeito. P2 encerrada no recorte de concepção, parecer adequado com ressalvas aceito. [Ordem 08](../../governanca/direcao/PROMPT-08.md) autoriza progressão P3, prova quantitativa e proposta de arquitetura da produção, não P4 ou jogo. Preservar 06C/03 e a base consolidada, I especializado na etapa10, D fino na14, carga da ficha no uso dependente. P1 global parcial; sem homologação geral.
+
+## Recebimento P3 e início do Ciclo IV — 05/12/2026
+
+[LOTE-08-FECHAMENTO](../../governanca/direcao/LOTE-08-FECHAMENTO.md), corte c0b80175d708bd28e187a5db5cb768449306f4ba. P3 recebido no recorte de planejamento condicionado. [Fila Ciclo IV](../producao/FILA-CICLO-IV.json): produção inicial autorizada somente em três reservas, com base comum e partes independentes; I especializado 10. Oferta concreta T09/T10, janelas Q8 e conciliação localizada de carga permanecem requisitos de prontidão. P1 global parcial; não repetir P2/P3 ou declarar jogo pronto.
