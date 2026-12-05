@@ -67,3 +67,9 @@ Reserva ativa PES-II-D-R02, Produtor PES-II-D — complementação R02; base da 
 ### R02 — checkpoint 08
 - `13-DOSSIE-AVENTURAS-INTERFACES-BESTIARIO.md`: AV f4–33, mapas f34–35 examinados, cenários e interfaces sem adoção, bestiário e divergências. F36 quarta capa. Conciliação com GUA sem conversão. Alteração concorrente da fila conferida: refere-se à PES-II-F, reserva R02 permanece intacta.
 - Pendências: MON f1–16, ENC f3–18, cartografia fina e conciliação. Próximo: MON f1.
+
+
+### R02 — checkpoint 09
+- `14-DOSSIE-MONSTROS.md`: MON f1–16, dez blocos, variantes, ecologia, comportamento e mecânica original; cruzamentos GUA/AV/ENC e Shar/Ibrandul como revelação da fonte.
+- `15-DOSSIE-ENCARTES.md`: ENC f3–18, dez tipos de poço, dez armadilhas devastadoras, ciladas/atrativos, três tabelas de detalhes, doze modelos de portas, tabelas de tesouros. Nenhuma instalação, rolagem ou conversão.
+- Leitura semântica dos quatro documentos concluída nos intervalos oficiais. Resta revisão cartográfica fina e síntese final; não declarar R02 fechada antes de verificá-las.
