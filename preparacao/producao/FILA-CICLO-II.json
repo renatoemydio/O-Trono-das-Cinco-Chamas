@@ -12,7 +12,7 @@
   },
   "release": {
     "state": "liberacao-parcial",
-    "condition": "01E fechada para pesquisa independente. Rodada 01 A/B/E/G entregue e aguarda integração. Rodada 02 C/D/F/H/I/J autorizada por reservas exclusivas R01; acesso efetivo deve ser confirmado. F biográfica independente e vínculo mecânico condicionado aos acessos/contratos. Não iniciar P2/P3."
+    "condition": "A/B/E/G/H/J entregues para integração; C/D/I R01 encerradas por devolução parcial e R02 reservadas para complementos; F-R01 mantida bloqueada na parte B, retomada na conversa original somente com acesso autorizado. Não iniciar P2/P3."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
@@ -123,9 +123,9 @@
       "id": "PES-II-C",
       "scope": "Catálogo de candidatas — grandes aventuras publicadas",
       "product": "Inventário de candidatas com título, edição, fonte, recorte regional/temporal, extensão real, escala, temas, agentes, exigências e possível compatibilidade; lista sem seleção.",
-      "owner": "Produtor PES-II-C — rodada 02",
+      "owner": "Produtor PES-II-C — complementação R02",
       "source_revision": {
-        "campaign": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "campaign": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "RPG/Livros 1Nt49hJgkLbmiM78JQD9ejkddeVK8z47q; D&D 3E, D&D 5E, Forgotten Realms, Dungeons & Dragons e outras subpastas pertinentes verificadas",
         "actual_source_revisions": null
@@ -137,33 +137,57 @@
       "exclusive_path": "preparacao/producao/unidades/PES-II-C/",
       "state": "reservado",
       "reservation": {
-        "id": "PES-II-C-R01",
-        "owner": "Produtor PES-II-C — rodada 02",
-        "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "id": "PES-II-C-R02",
+        "owner": "Produtor PES-II-C — complementação R02",
+        "base_revision": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
         "date": "2026-12-04",
-        "scope": "Catálogo de candidatas — grandes aventuras publicadas",
+        "scope": "Complementação dirigida do catálogo de aventuras",
         "exclusive_path": "preparacao/producao/unidades/PES-II-C/",
-        "authorization": "governanca/direcao/PROMPT-PES-II-C.md"
+        "authorization": "governanca/direcao/PROMPT-PES-II-C-RETOMADA.md"
       },
       "checkpoint": {
-        "state": "reservado",
+        "state": "parcial",
         "path": "preparacao/producao/unidades/PES-II-C/REGISTRO.md",
-        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
-        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
-        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record_git_blob": "4baefbe8e0ae31702b0801fc289b3b8ca4ac6422",
+        "note": "Recorte publicado e recebido; unidade integral não concluída."
       },
       "delivery_criteria": "Rastrear cobertura do acervo e distinguir lidas de apenas localizadas; não confundir aventura substancial com episódio trivial nem selecionar ou divulgar cinco escolhidas.",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record": "preparacao/producao/unidades/PES-II-C/REGISTRO.md",
+        "record_git_blob": "4baefbe8e0ae31702b0801fc289b3b8ca4ac6422",
+        "products": 7,
+        "summary": "26 candidaturas, 18 centrais e oito condicionadas, 30 PDFs examinados seletivamente; sete produtos.",
+        "pending_integration": "Cobertura complementar de obras pertinentes, títulos ambíguos e lacunas de identificação assinaladas em INVENTARIO-COBERTURA.md; não exigir exaustão indiscriminada de cenários alheios.",
+        "accepted_for_integration": false,
+        "partial": true
+      },
       "integrated_revision": null,
-      "next_step": "Executar governanca/direcao/PROMPT-PES-II-C.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
+      "next_step": "Executar somente complemento governanca/direcao/PROMPT-PES-II-C-RETOMADA.md em nova conversa Chat, preservando R01.",
+      "reservation_history": [
+        {
+          "id": "PES-II-C-R01",
+          "owner": "Produtor PES-II-C — rodada 02",
+          "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+          "date": "2026-12-04",
+          "scope": "Catálogo de candidatas — grandes aventuras publicadas",
+          "exclusive_path": "preparacao/producao/unidades/PES-II-C/",
+          "authorization": "governanca/direcao/PROMPT-PES-II-C.md",
+          "state": "encerrada-por-devolucao-parcial",
+          "closed_at_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+          "record_git_blob": "4baefbe8e0ae31702b0801fc289b3b8ca4ac6422",
+          "reason": "Retorno do jogador; produtos R01 conferidos e preservados. Reserva anterior revogada para nova tentativa delimitada."
+        }
+      ]
     },
     {
       "id": "PES-II-D",
       "scope": "Undermountain — conjunto AD&D",
       "product": "Inventário de níveis, setores, mapas, conexões, entradas, habitantes, facções e mecânica original; requisitos de conversão e fontes.",
-      "owner": "Produtor PES-II-D — rodada 02",
+      "owner": "Produtor PES-II-D — complementação R02",
       "source_revision": {
-        "campaign": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "campaign": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "Guia 1sa6I6rphp_SIfur6HEurMNrmUwT3uBt_; Aventuras 1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ; Monstros 1gVGHC7Qm6xbsm_997n14BhagCAeFiHEM; Encartes 1d7JoqvBuKPsXbu8BtJHVRh6BM5uQYqj0",
         "actual_source_revisions": null
@@ -175,25 +199,49 @@
       "exclusive_path": "preparacao/producao/unidades/PES-II-D/",
       "state": "reservado",
       "reservation": {
-        "id": "PES-II-D-R01",
-        "owner": "Produtor PES-II-D — rodada 02",
-        "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "id": "PES-II-D-R02",
+        "owner": "Produtor PES-II-D — complementação R02",
+        "base_revision": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
         "date": "2026-12-04",
-        "scope": "Undermountain — conjunto AD&D",
+        "scope": "Submontanha — conclusão da análise integral",
         "exclusive_path": "preparacao/producao/unidades/PES-II-D/",
-        "authorization": "governanca/direcao/PROMPT-PES-II-D.md"
+        "authorization": "governanca/direcao/PROMPT-PES-II-D-RETOMADA.md"
       },
       "checkpoint": {
-        "state": "reservado",
+        "state": "parcial",
         "path": "preparacao/producao/unidades/PES-II-D/REGISTRO.md",
-        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
-        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
-        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record_git_blob": "b98ddc1cd424a48ae1043bfca4c077b8e65ffa3a",
+        "note": "Recorte publicado e recebido; unidade integral não concluída."
       },
       "delivery_criteria": "Rastrear os quatro documentos e mapas pertinentes; registrar lacunas e contradições; manter Submontanha independente, não converter ou realocar agora.",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record": "preparacao/producao/unidades/PES-II-D/REGISTRO.md",
+        "record_git_blob": "b98ddc1cd424a48ae1043bfca4c077b8e65ffa3a",
+        "products": 5,
+        "summary": "Quatro PDFs, 200 fólios, quatro mapas recuperados, 70 chaves principais indexadas; cinco produtos.",
+        "pending_integration": "Leitura semântica integral dos quatro documentos, subchaves, mapas e conexões finas conforme 05-CONCILIACAO-E-PENDENCIAS.md.",
+        "accepted_for_integration": false,
+        "partial": true
+      },
       "integrated_revision": null,
-      "next_step": "Executar governanca/direcao/PROMPT-PES-II-D.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
+      "next_step": "Executar somente complemento governanca/direcao/PROMPT-PES-II-D-RETOMADA.md em nova conversa Chat, preservando R01.",
+      "reservation_history": [
+        {
+          "id": "PES-II-D-R01",
+          "owner": "Produtor PES-II-D — rodada 02",
+          "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+          "date": "2026-12-04",
+          "scope": "Undermountain — conjunto AD&D",
+          "exclusive_path": "preparacao/producao/unidades/PES-II-D/",
+          "authorization": "governanca/direcao/PROMPT-PES-II-D.md",
+          "state": "encerrada-por-devolucao-parcial",
+          "closed_at_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+          "record_git_blob": "b98ddc1cd424a48ae1043bfca4c077b8e65ffa3a",
+          "reason": "Retorno do jogador; produtos R01 conferidos e preservados. Reserva anterior revogada para nova tentativa delimitada."
+        }
+      ]
     },
     {
       "id": "PES-II-E",
@@ -258,7 +306,7 @@
         "relations": "Biografia pode ser recuperada independentemente quando liberada; consulta mecânica aguarda vínculo, cadastro e acesso do escopo. Integração com G e concepção posterior."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-F/",
-      "state": "reservado",
+      "state": "bloqueado",
       "reservation": {
         "id": "PES-II-F-R01",
         "owner": "Produtor PES-II-F — rodada 02",
@@ -269,16 +317,25 @@
         "authorization": "governanca/direcao/PROMPT-PES-II-F.md"
       },
       "checkpoint": {
-        "state": "reservado",
+        "state": "parcial",
         "path": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
-        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
-        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
-        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record_git_blob": "3117ff31e1d6e1729d5d49f241ee00604e155c41",
+        "note": "Recorte publicado e recebido; unidade integral não concluída."
       },
       "delivery_criteria": "Aelar único, sem duplicar ou alterar ficha, sem inventar valores; vínculo/consulta comprovados por contrato próprio antes de afirmar leitura mecânica; sem código de acesso ou checkpoint privado em GitHub.",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
+        "record_git_blob": "3117ff31e1d6e1729d5d49f241ee00604e155c41",
+        "products": 2,
+        "summary": "Fundamentação biográfica concluída; dossiê de vínculos publicado, instalação e versão verificadas.",
+        "pending_integration": "Acesso de Gerador emitido pelo proprietário, cadastro por UUID, ficha/escopo e config-update oficiais ainda não comprovados. Parte B bloqueada; não repetir A.",
+        "accepted_for_integration": false,
+        "partial": true
+      },
       "integrated_revision": null,
-      "next_step": "Executar governanca/direcao/PROMPT-PES-II-F.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
+      "next_step": "Retomar na conversa original PES-II-F-R01 somente quando houver acesso de Gerador legítimo; concluir exclusivamente parte B conforme PROMPT-PES-II-F-RETOMADA.md. Parte A preservada."
     },
     {
       "id": "PES-II-G",
@@ -343,7 +400,7 @@
         "relations": "Inventário independente; verificações contextuais dependem de E/A/B/D/I; interface com J."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-H/",
-      "state": "reservado",
+      "state": "entregue",
       "reservation": {
         "id": "PES-II-H-R01",
         "owner": "Produtor PES-II-H — rodada 02",
@@ -354,24 +411,33 @@
         "authorization": "governanca/direcao/PROMPT-PES-II-H.md"
       },
       "checkpoint": {
-        "state": "reservado",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/PES-II-H/REGISTRO.md",
-        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
-        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
-        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record_git_blob": "eff0b2c0480abf365033844b62cc441d419494e0",
+        "note": "Entrega conferida pela central; não integrada."
       },
       "delivery_criteria": "Conferir arquivos reais e geometria sem regenerar geografia; distinguir disponibilidade, leitura e adoção; não copiar mapas integrais publicamente.",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record": "preparacao/producao/unidades/PES-II-H/REGISTRO.md",
+        "record_git_blob": "eff0b2c0480abf365033844b62cc441d419494e0",
+        "products": 4,
+        "summary": "Quatro produtos de pesquisa cartográfica: quatro originais próprios examinados, inventários A/B reaproveitados e checkpoint D documentado.",
+        "pending_integration": "Conciliação com D/I/J, escalas, datação, variantes e segurança de revelação conforme aplicação posterior; não repetir levantamento.",
+        "accepted_for_integration": true,
+        "partial": false
+      },
       "integrated_revision": null,
-      "next_step": "Executar governanca/direcao/PROMPT-PES-II-H.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
+      "next_step": "Aguardar integração semântica; não iniciar outra pesquisa."
     },
     {
       "id": "PES-II-I",
       "scope": "Waterdeep e fontes urbanas",
       "product": "Dossiê de autoridades, distritos, ruas, instituições, economia, estabelecimentos, grifos, Ardeep, Submontanha e questão do dragão dourado mencionado no mandato; fontes e lacunas.",
-      "owner": "Produtor PES-II-I — rodada 02",
+      "owner": "Produtor PES-II-I — complementação R02",
       "source_revision": {
-        "campaign": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "campaign": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
         "generator": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
         "sources": "RPG/Livros/Forgotten Realms e Dungeons & Dragons, mapas Waterdeep; Cenário de Campanha e fontes urbanas publicadas localizáveis no acervo",
         "actual_source_revisions": null
@@ -383,25 +449,49 @@
       "exclusive_path": "preparacao/producao/unidades/PES-II-I/",
       "state": "reservado",
       "reservation": {
-        "id": "PES-II-I-R01",
-        "owner": "Produtor PES-II-I — rodada 02",
-        "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+        "id": "PES-II-I-R02",
+        "owner": "Produtor PES-II-I — complementação R02",
+        "base_revision": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
         "date": "2026-12-04",
-        "scope": "Waterdeep e fontes urbanas",
+        "scope": "Waterdeep — fontes especializadas e fechamento das lacunas",
         "exclusive_path": "preparacao/producao/unidades/PES-II-I/",
-        "authorization": "governanca/direcao/PROMPT-PES-II-I.md"
+        "authorization": "governanca/direcao/PROMPT-PES-II-I-RETOMADA.md"
       },
       "checkpoint": {
-        "state": "reservado",
+        "state": "parcial",
         "path": "preparacao/producao/unidades/PES-II-I/REGISTRO.md",
-        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
-        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
-        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record_git_blob": "18a1c337465083e317168d3b104f5a859c350382",
+        "note": "Recorte publicado e recebido; unidade integral não concluída."
       },
       "delivery_criteria": "Distinguir fonte/edição/época e confirmar identidade/presença do dragão sem pressupor; sem criar ruas, personagens ou tramas.",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record": "preparacao/producao/unidades/PES-II-I/REGISTRO.md",
+        "record_git_blob": "18a1c337465083e317168d3b104f5a859c350382",
+        "products": 6,
+        "summary": "Seis produtos, incluindo índice de 241 referências urbanas; fontes do Projeto, mapa fornecido e fontes adicionais examinados.",
+        "pending_integration": "Fonte urbana integral especializada não localizada no recorte examinado; data do mapa e identificação/presença temporal de agente solicitado não comprovadas. Complemento dirigido a fontes autorizadas e evidência de 1372.",
+        "accepted_for_integration": false,
+        "partial": true
+      },
       "integrated_revision": null,
-      "next_step": "Executar governanca/direcao/PROMPT-PES-II-I.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
+      "next_step": "Executar somente complemento governanca/direcao/PROMPT-PES-II-I-RETOMADA.md em nova conversa Chat, preservando R01.",
+      "reservation_history": [
+        {
+          "id": "PES-II-I-R01",
+          "owner": "Produtor PES-II-I — rodada 02",
+          "base_revision": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
+          "date": "2026-12-04",
+          "scope": "Waterdeep e fontes urbanas",
+          "exclusive_path": "preparacao/producao/unidades/PES-II-I/",
+          "authorization": "governanca/direcao/PROMPT-PES-II-I.md",
+          "state": "encerrada-por-devolucao-parcial",
+          "closed_at_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+          "record_git_blob": "18a1c337465083e317168d3b104f5a859c350382",
+          "reason": "Retorno do jogador; produtos R01 conferidos e preservados. Reserva anterior revogada para nova tentativa delimitada."
+        }
+      ]
     },
     {
       "id": "PES-II-J",
@@ -419,7 +509,7 @@
         "relations": "Levantamento técnico independente; necessidades específicas dependem de E/H/I e demais dossiês; fila artística pertence ao Atlas, não a este registro."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-J/",
-      "state": "reservado",
+      "state": "entregue",
       "reservation": {
         "id": "PES-II-J-R01",
         "owner": "Produtor PES-II-J — rodada 02",
@@ -430,16 +520,25 @@
         "authorization": "governanca/direcao/PROMPT-PES-II-J.md"
       },
       "checkpoint": {
-        "state": "reservado",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/PES-II-J/REGISTRO.md",
-        "source_base": "8e9e35be1dbf0814b7ae978c512888dee9eff678",
-        "publication": "Commit de liberação da rodada 02; recuperar pela fila e histórico Git.",
-        "note": "Reserva real pela direção; nenhuma nova leitura iniciada."
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record_git_blob": "91713710fe8e469953b737c024322bdb26c5d450",
+        "note": "Entrega conferida pela central; não integrada."
       },
       "delivery_criteria": "Aplicar escolha C, preservar invariantes e geometria; não gerar imagens, encomendar arte, definir entidades ou tornar arte requisito de prontidão.",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "record": "preparacao/producao/unidades/PES-II-J/REGISTRO.md",
+        "record_git_blob": "91713710fe8e469953b737c024322bdb26c5d450",
+        "products": 3,
+        "summary": "Três matrizes, 23 campos, 43 perfis, dez famílias e 12 critérios Q; requisitos e critérios de aceite.",
+        "pending_integration": "Conciliação de aplicação com demais dossiês; sem produção de arte, sem necessidade de repetir pesquisa.",
+        "accepted_for_integration": true,
+        "partial": false
+      },
       "integrated_revision": null,
-      "next_step": "Executar governanca/direcao/PROMPT-PES-II-J.md em Chat exclusivo; entregar ou registrar impedimento e retornar à direção."
+      "next_step": "Aguardar integração semântica; não iniciar outra pesquisa."
     }
   ]
 }
