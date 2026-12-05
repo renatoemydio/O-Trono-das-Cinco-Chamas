@@ -17,3 +17,5 @@ Critério de entrega: Rastrear os quatro documentos e mapas pertinentes; registr
 Próximo passo: confirmar reserva e executar o comando, registrando produtos e checkpoints no prefixo. Não gravar componentes canônicos nem outras unidades. Nenhuma alteração de estado de jogo.
 
 Checkpoint inicial: acesso aos quatro originais e mapas será verificado antes de qualquer inventário. Publicação isolada em main; direção integra posteriormente.
+
+Checkpoint 02 — recuperação material: quatro PDFs (200 fólios; hashes conferidos), quatro mapas associados recuperados e examinados em visão geral; [01-FONTES-E-CARTOGRAFIA.md](01-FONTES-E-CARTOGRAFIA.md). Leitura semântica integral e cruzamento fino ainda pendentes. Estado em-producao. Checkpoint inicial publicado em `678d80a022d8ab9f54ca9f7035f1974238c748b9`.
