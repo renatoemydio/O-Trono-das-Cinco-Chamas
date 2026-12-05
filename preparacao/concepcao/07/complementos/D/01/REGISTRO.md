@@ -4,3 +4,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163, 05/12/2026. Reserva real CON-07-D
 
 ## Checkpoint substantivo 01 — 05/12/2026
 Reserva conferida na coordenação e ordem D01; HEAD imediatamente anterior 2b6fac0a30847be55c3a0a82ce0e19ef5e225b78. Produto [01](01-NEXOS-MATERIAIS.md), adendo material quantitativo e contraprovas; Q7 em caráter de concepção condicional. Estado: execução parcial substantiva, pendentes interfaces restantes e matriz histórico-geográfica/temporal. Nenhum produto histórico D-R01/R02 localizado na árvore de início além de registro; não declarar inexistência de trabalho não publicado. Não editar produtos comuns. Verificação pós-publicação por releitura da main.
+
+## Checkpoint substantivo 02 — 05/12/2026
+HEAD anterior dd4e8459ab4c2c8f61bf2638d838a0a4c85e40bd; produto [02](02-FRETES-E-PROVISOES.md). Balanços de custo/estoque, contratos separados, opções de substituição e retificações Q2/Q3/Q5/Q9. Estado parcial: geografia/calendário e auditoria final do recorte em seguida. O checkpoint 01 permanece preservado.
