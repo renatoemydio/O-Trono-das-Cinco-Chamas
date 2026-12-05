@@ -12,35 +12,27 @@
   },
   "release": {
     "state": "integracao-parcial",
-    "condition": "P2 consolidado materialmente e recebido com ressalvas. 29 produtos produtores preservados e 11 consolidados. CON-07-LIVRO-R01 autorizado exclusivamente para publicação oficial de Livro/Origem e recibo em Work; não reabrir conteúdo. Sem 08/P3/P4/P5 ou jogo até conferência e decisão da central."
+    "condition": "P2 consolidado materialmente e recebido com ressalvas. 29 produtos produtores preservados e 11 consolidados. Livro/Origem e recibo publicados e verificados na main pela reserva CON-07-LIVRO-R01. A central confere o recibo e decide eventual passagem a 08/P3. P4/P5, preparação jogável e jogo seguem sem liberação."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Operador técnico CON-07-LIVRO-R01 — publicação de Origem",
+    "active_owner": null,
     "rule": "Um integrador de cada vez; somente ele reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "CON-07-LIVRO-R01",
       "owner": "Operador técnico CON-07-LIVRO-R01 — publicação de Origem",
       "base_revision": "7b0cabcd81d5baba51daad16261a70c0eacc8ba7",
       "date": "2026-12-05",
       "scope": "Publicação oficial da proposta exata de Livro/Origem e recibo; sem alteração de conteúdo ou liberação P3",
       "authorization": "governanca/direcao/PROMPT-07-PUBLICACAO-LIVRO.md",
-      "exclusive_path": "preparacao/concepcao/07/consolidacao/publicacao/"
-    },
-    "last_reservation": {
-      "id": "CON-07-INT-R01",
-      "owner": "Integrador CON-07-INT-R01 — consolidação final P2",
-      "base_revision": "1faa056d389da127e2076edabebc4366b4b96c4e",
-      "date": "2026-12-05",
-      "scope": "Consolidação final de P2, dependências materiais e revisão fina, Livro/Origem e auditoria; sem liberação de P3",
-      "authorization": "governanca/direcao/PROMPT-07-INTEGRACAO-FINAL.md",
-      "exclusive_path": "preparacao/concepcao/07/consolidacao/",
+      "exclusive_path": "preparacao/concepcao/07/consolidacao/publicacao/",
       "state": "encerrada",
-      "source_cut": "1faa056d389da127e2076edabebc4366b4b96c4e",
-      "publication_revision": "fcc940213b82236d82dd25583d5fb32cb7afd0d6",
+      "source_cut": "e51b70a02e4872baff5f5ca4b45ca6fe2fe2053d",
+      "publication_revision": "0b930b9a83e4c45508b2b6ed2b3318c64511b0a4",
       "returned_to": "central de direção",
       "date_closed": "2026-12-05",
-      "result": "Consolidação substantiva e parecer interno P2 adequado com ressalvas publicados; Livro/ORIGEM.md e recibo oficial ainda pendentes por bloqueio técnico de checkout. Proposta e pedido idênticos conferidos; central recebe a exclusividade e decide a publicação protegida via Work e eventual passagem. Sem 08/P3/P4/P5 ou jogo."
+      "result": "Livro/ORIGEM.md publicado byte a byte conforme a proposta e confirmado com o recibo oficial controle/operacoes/recibos/b717c656cddf5349c99790905e35fb3cb271ba9c0bd970ac89a9ceecb9efe74d.json. O preparador reconheceu a mesma causa como already_recorded no commit de publicação. Exclusividade devolvida à central."
     }
   },
   "isolation": {
