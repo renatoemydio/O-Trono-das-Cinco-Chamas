@@ -7,9 +7,20 @@
     "status": "adotado"
   },
   "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
-  "ia_project": null,
+  "ia_project": {
+    "provider": "chatgpt",
+    "url": "https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/project"
+  },
   "integrations": {
-    "sheet_app": null
+    "sheet_app": {
+      "id": "asdk_app_sites_74935e4ae4dc8191859346a784471162",
+      "mode": "conta",
+      "installation_id": "appgprj_6b12f3b1c5b081919b2becf8804d763f",
+      "url": "https://gerador-de-fichas-2.renatoemydio.chatgpt.site",
+      "scope": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+      "verified": true,
+      "proof": "Recibo de conciliação 5c656d4c-079b-4c8c-81c3-d976d5d69582, governanca/direcao/REGISTRO-CONCILIACAO-IDENTIDADE-FICHA.md (blob 9214ff6e33a6bfa6e5562fef83f501967d9dcb53) e leitura oficial ler_ficha_2 da reserva PES-II-F-R01 no UUID público, com ficha e personagem 3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a, seq 2 e stateHash conferido, em preparacao/producao/unidades/PES-II-F/VINCULOS-E-CONFERENCIA-OPERACIONAL.md (corte 44ba990e19562097f409578e0d394f9a0d05fa88, blob a8e63214316205695d20f29765f0fe81e7097a61)."
+    }
   },
   "name": "O Trono das Cinco Chamas",
   "schema_version": 1
