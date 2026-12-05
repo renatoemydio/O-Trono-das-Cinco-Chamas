@@ -1,3 +1,6 @@
 # CON-06B-01-R01 — Registro de produção
 
 Reserva real da direção, 05/12/2026. Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163, proprietário Produtor CON-06B-01-R01, base 2d940d94bad4b37592fdd02c2817193bd2f045d8, caminho exclusivo preparacao/concepcao/06B/01/. [Ordem](../../../../governanca/direcao/PROMPT-06B-01.md), [recebimento 06A](../../../../governanca/direcao/LOTE-06A.md). Escopo reservado: C07, C09 e C27 conforme recomendação preliminar 06A. Estado: reservado, sem execução, leitura ou entrega iniciadas. Registrar início, cobertura, checkpoints, produtos, critérios, fontes e eventual impedimento; preservar decisões da central. Sem escolha definitiva ou estado de jogo.
+
+## Checkpoint 01 — 05/12/2026
+Em execução documental. Reserva verificada no comando e README; pai real 9fba66439a8632cdaec103472a50739a522e0234, avanços concorrentes da direção e F fora do prefixo, incorporados sem alteração. Fontes originais dos três recortes recuperadas de Drive por acesso autenticado; hashes C07/C09 coincidem com catálogo, C27 conferido com metadados. [Dossiê C27](03-DOSSIE-C27.md) publicado como checkpoint substancial, não entrega definitiva do lote. Faltam qualificação dos dois módulos compactos e síntese/validação conjunta; não alegar conclusão antecipada. Nenhum cânone, ficha, outro prefixo, mídia ou arquivo-fonte alterado.
