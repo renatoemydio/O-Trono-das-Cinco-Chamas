@@ -38,7 +38,9 @@ Resolução documental não é adoção ficcional. A referência D/18 prevalece 
 | Superfície/subsolo | I/07, D/06,16,18 | C48 poço/talha, docas/esgotos, Skullport: interfaces, não conexão livre/taxa vigente | D/I/Atlas etapa própria |
 | Catálogo urbano e grifos | I/01–07, H | 241 referências ≠ locais ativos; códigos distrito+código; cavalaria existência, não efetivo | I recorte especializado |
 | Identidade/presença dracônica | I/04,06–07 E | Hipótese forte posterior ≠ presença comprovada em 1372; novas fontes não localizadas | Central após disponibilização |
-| Ficha | F B, pendência oficial | UUID incompatível, sem estado mecânico ou vínculo | Mantenedor/F-R01; bloqueio P1 global |
+| Ficha | F-R02, projeção calculada e recibo oficial | Identidade, vínculo e leitura resolvidos; peso da aljava indeterminado no motor, afeta carga/CA/movimento/perícias | T09/T10 e sanar antes de aplicação dependente |
 | Visual | J/01–03, H | C adotada, perfis seletivos, Q, fidelidade e informação reservada; sem arte | Atlas, validação material quando necessário |
 
 Não repetir pesquisa integral para qualquer conflito acima. Reabrir fonte exata quando decisão concreta depender de evidência ainda ausente; declarar lacuna se acesso não for possível. [Passagem](PASSAGEM-CICLO-III.md).
+
+Complemento de 05/12/2026: [06B/02/06](../concepcao/06B/02/06-MATRIZ-E-DEVOLUCAO-R02.md) estabelece veto material atual de C16 e condições particulares C14, a resolver na seleção 06C. Não reabrir leitura válida. [Recebimento](../../governanca/direcao/LOTE-06B.md).

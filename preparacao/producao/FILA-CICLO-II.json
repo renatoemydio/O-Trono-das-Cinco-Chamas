@@ -12,7 +12,7 @@
   },
   "release": {
     "state": "integracao-parcial",
-    "condition": "P1 global parcial. Oito frentes integradas; I especializado encaminhado à etapa 10. F: identidade, acesso e integridade confirmados, reserva técnica R02 para projeção e config-update. 06A e 06B/01 recebidas, 06B/02 parcial com retomada exclusiva R02. Sem seleção definitiva ou P2/P3."
+    "condition": "Nove frentes integradas; I especializado parcial encaminhado à etapa 10/uso indispensável. F-R02 concluída, leitura/vínculo verificados. 06A e 06B entregues; veto C16 no corte atual, C14 condicionada. CON-06C-R01 autorizada para seleção integrada com substituição, qualificação dirigida e T09/T10. P1 suficiente para seleção no recorte pertinente; não declarar P1 global completo, 07/08 ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
@@ -381,7 +381,7 @@
         "relations": "Biografia pode ser recuperada independentemente quando liberada; consulta mecânica aguarda vínculo, cadastro e acesso do escopo. Integração com G e concepção posterior."
       },
       "exclusive_path": "preparacao/producao/unidades/PES-II-F/",
-      "state": "reservado",
+      "state": "integrado",
       "reservation": {
         "id": "PES-II-F-R02",
         "owner": "Operador técnico PES-II-F-R02",
@@ -392,36 +392,36 @@
         "authorization": "governanca/direcao/PROMPT-PES-II-F-WORK.md"
       },
       "checkpoint": {
-        "state": "parcial",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
-        "review_cut": "44ba990e19562097f409578e0d394f9a0d05fa88",
-        "record_git_blob": "81fb3b73164185d90bfeee3ce670c2b4c40fe387",
-        "note": "Leitura autorizada da ficha no UUID conciliado, seq 2 e integridade do checkpoint confirmados. Restam projeção pelo motor oficial correspondente e config-update de vínculo geral/específico. Bloqueio técnico de recuperação de código/clone em Chat; envelope de cadastro deve ser recuperado autenticamente ou usar pedido config-update documentado com dados reais, não fabricar recibo."
+        "review_cut": "ec62cce49520acfbf7ce3478cc7750cae66b582e",
+        "record_git_blob": "8d19a4363c3ff4f5eea1fa23fd06da53b68d24ed",
+        "note": "F-R02 concluída: projeção oficial em modo inspect, seq 2, hash conferido; vínculo oficial Projeto/App/personagem publicado e leitor resolved no commit dd3d3e3860c9e0d807c62bd3bffdfa5bbb0dcc7c. Lacuna localizada de carga (peso da aljava não informado no motor), sem efeito aplicado. Não reabrir F; resolver campo pertinente antes da aplicação mecânica dependente."
       },
       "delivery_criteria": "Aelar único, sem duplicar ou alterar ficha, sem inventar valores; vínculo/consulta comprovados por contrato próprio antes de afirmar leitura mecânica; sem código de acesso ou checkpoint privado em GitHub.",
       "delivery": {
-        "review_cut": "44ba990e19562097f409578e0d394f9a0d05fa88",
+        "review_cut": "ec62cce49520acfbf7ce3478cc7750cae66b582e",
         "record": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
-        "record_git_blob": "81fb3b73164185d90bfeee3ce670c2b4c40fe387",
-        "products": 2,
-        "summary": "Biografia integrada; conciliação de UUID, acesso de escopo e leitura oficial do checkpoint com hash confirmado. Nenhuma alteração mecânica.",
-        "pending_integration": "Leitura autorizada da ficha no UUID conciliado, seq 2 e integridade do checkpoint confirmados. Restam projeção pelo motor oficial correspondente e config-update de vínculo geral/específico. Bloqueio técnico de recuperação de código/clone em Chat; envelope de cadastro deve ser recuperado autenticamente ou usar pedido config-update documentado com dados reais, não fabricar recibo.",
-        "accepted_for_integration": false,
-        "partial": true
+        "record_git_blob": "8d19a4363c3ff4f5eea1fa23fd06da53b68d24ed",
+        "products": 3,
+        "summary": "F-R02 concluída: projeção oficial em modo inspect, seq 2, hash conferido; vínculo oficial Projeto/App/personagem publicado e leitor resolved no commit dd3d3e3860c9e0d807c62bd3bffdfa5bbb0dcc7c. Lacuna localizada de carga (peso da aljava não informado no motor), sem efeito aplicado. Não reabrir F; resolver campo pertinente antes da aplicação mecânica dependente.",
+        "pending_integration": "Nenhuma pendência impeditiva da fundamentação pessoal; verificar peso da aljava/carga e campos calculados afetados antes do jogo; T09/T10 em 06C.",
+        "accepted_for_integration": true,
+        "partial": false
       },
-      "integrated_revision": null,
-      "next_step": "Executar exclusivamente recorte técnico PES-II-F-R02 em Work conforme PROMPT-PES-II-F-WORK.md. R01 encerrada; não reabrir biografia, manutenção ou diagnóstico.",
+      "integrated_revision": "ec62cce49520acfbf7ce3478cc7750cae66b582e",
+      "next_step": "F concluída. Reusar projeção seq 2 conforme corte e consultar revisão viva quando necessário; lacuna localizada de carga a sanear antes da aplicação. Não repetir conciliação, motor ou vínculo por rotina.",
       "integration": {
         "reservation": "P1-INT-R01",
-        "state": "parcial",
-        "revision": "e609d23ba384cfa2a141e70063ac7aea39578040",
-        "source_cut": "444a6156f7e651d92038def320e99b858e3662e1",
+        "state": "integrado",
+        "revision": "ec62cce49520acfbf7ce3478cc7750cae66b582e",
+        "source_cut": "ec62cce49520acfbf7ce3478cc7750cae66b582e",
         "products": [
           "preparacao/fundamentos/PROTAGONISTA.md",
           "preparacao/fundamentos/BASE-MECANICA.md",
-          "preparacao/fundamentos/PASSAGEM-CICLO-III.md"
+          "preparacao/producao/unidades/PES-II-F/PROJECAO-MECANICA-AELAR.md"
         ],
-        "scope": "Parte A integrada; acesso/leitura confirmados; projeção mecânica e vínculo documental pendentes."
+        "scope": "Parte A já integrada e parte B comprovada; integração pessoal recebida pela direção neste ato; fundamento de dados efetivos, não certificação de prontidão ou efeito."
       },
       "reservation_history": [
         {

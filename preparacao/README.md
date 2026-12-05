@@ -12,4 +12,4 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 
 ## Fundamentos integrados — P1-INT-R01
 
-[Entrada dos fundamentos](fundamentos/README.md), [índice de fontes e revisões](fundamentos/INDICE-FONTES-E-REVISOES.md) e [condições de passagem](fundamentos/PASSAGEM-CICLO-III.md). Publicação e609d23ba384cfa2a141e70063ac7aea39578040. Oito frentes integradas no recorte recebido; F e I parciais. P1 global não fechado. Não equivale a preparação operacional pronta, horizonte ficcional atualizado ou autorização de P2/P3. [Lote de direção](../governanca/direcao/LOTE-INTEGRACAO-P1-R01.md).
+[Entrada dos fundamentos](fundamentos/README.md), [índice de fontes e revisões](fundamentos/INDICE-FONTES-E-REVISOES.md) e [condições de passagem](fundamentos/PASSAGEM-CICLO-III.md). Publicação e609d23ba384cfa2a141e70063ac7aea39578040. Nove frentes integradas no recorte recebido após conclusão F-R02; I especializada parcial. P1 global não fechado, suficiente para 06C no recorte pertinente. Não equivale a preparação operacional pronta, horizonte ficcional atualizado ou autorização de P2/P3. [Lote de direção](../governanca/direcao/LOTE-INTEGRACAO-P1-R01.md).

@@ -49,3 +49,7 @@ A identidade da ficha foi conciliada e a ficha original preservada, conforme [re
 ## Complemento da direção — recebimento 06B (05/12/2026)
 
 [LOTE-06B](../../governanca/direcao/LOTE-06B.md) aceita lote 01 no recorte documental; lote 02 parcial requer conclusão dirigida. A identidade/acesso/leitura de F estão confirmados; faltam projeção pelo motor e vínculo oficial. Dois recortes em paralelo, sem repetir pesquisas válidas. Depois, avaliação integrada T09/T10 e conflitos materiais. P1 global parcial e seleção ainda não definitiva; 07/08 e jogo não liberados.
+
+## Fechamento das dependências pessoais e liberação 06C — 05/12/2026
+
+F-R02 concluída, nove frentes integradas; I especializado permanece etapa 10/uso indispensável. T08 satisfeito. [Projeção](../producao/unidades/PES-II-F/PROJECAO-MECANICA-AELAR.md) e vínculo oficial comprovados. 06B entregue; C16 vetada no corte atual, C14 condicionada. [Deliberação](../../governanca/direcao/LOTE-06B.md) e [ordem de 06C](../../governanca/direcao/PROMPT-06C.md) autorizam seleção fundamentada após substituição e testes materiais T09/T10; não antecipar 07/08. P1 global parcial, sem homologação ou prontidão. Os estados anteriores de F são históricos.

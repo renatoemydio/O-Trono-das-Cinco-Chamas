@@ -183,3 +183,14 @@ Recebimento: 3d7ba965090aaa2aa512e5f53eaf58a2511d3186; registro no corte 9171371
 [Mandato](../../governanca/direcao/MANDATO-E-DELIBERACOES.md), [ordem](../../governanca/direcao/PROMPT-INTEGRACAO-P1-R01.md), [fila congelada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/444a6156f7e651d92038def320e99b858e3662e1/preparacao/producao/FILA-CICLO-II.json), [fluxo](../../instrumentos/documentacao/Fluxo-Preparacao-e-Recuperacao-V7.2.md), [fundamentação](../../instrumentos/documentacao/Fundamentacao-do-Mundo-e-dos-Agentes-V7.2.md), [manifesto](../../governanca/MANIFESTO-ADOTADOS.md), [fontes](../../referencias/FONTES.md), [biografia](../../governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md), [pendência](../../governanca/direcao/PENDENCIA-IDENTIDADE-FICHA.md).
 
 A/B/D: inventários de originais, hashes, mapas; E/G: recortes por edição/páginas, não leitura linear de todos os livros; C: consulta seletiva, não exaustão; H: inspeção comprovada pelo produtor; I: fontes contemporâneas, históricas, amostras/excertos e pistas posteriores distintas, R02 acrescenta confronto documental sem leitura primária nova; J: corpus normativo SV, não inspeção de mídia; F: biografia e diagnóstico, sem novo acesso. Nenhum original, livro, mapa, credencial ou dado privado copiado. Retificações R02 C/D prevalecem nos pontos específicos. Diligências futuras exclusivamente quando fonte decisiva não sustentada.
+
+## Complemento PES-II-F-R02 — fonte pessoal e vínculo, corte ec62cce49520acfbf7ce3478cc7750cae66b582e
+
+| Arquivo conferido | Blob | Uso |
+| --- | --- | --- |
+| [PROJECAO-MECANICA-AELAR.md](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/ec62cce49520acfbf7ce3478cc7750cae66b582e/preparacao/producao/unidades/PES-II-F/PROJECAO-MECANICA-AELAR.md) | 9644aefa4c735dee0d9ddb32d98413c6343478cc | Base calculada do seq 2, motor oficial, limites de carga |
+| [VINCULOS-E-CONFERENCIA-OPERACIONAL.md](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/ec62cce49520acfbf7ce3478cc7750cae66b582e/preparacao/producao/unidades/PES-II-F/VINCULOS-E-CONFERENCIA-OPERACIONAL.md) | ac376af855cd166befd097f78333d6796a6533e1 | Prova de leitura e vínculo |
+| [REGISTRO.md](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/ec62cce49520acfbf7ce3478cc7750cae66b582e/preparacao/producao/unidades/PES-II-F/REGISTRO.md) | 8d19a4363c3ff4f5eea1fa23fd06da53b68d24ed | Fechamento F-R02 |
+| [Recibo documental](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/dd3d3e3860c9e0d807c62bd3bffdfa5bbb0dcc7c/controle/operacoes/recibos/a998fdf4df6db08e752fd11e2e76b64cde6c0f86c2106a86d77e998ff61e3d36.json) | be7b170356c143f9f01f6655c484b68629630e30 | Publicação protegida, sem efeito |
+
+O fechamento posterior supera o diagnóstico histórico de F no índice original, sem apagar a procedência. Nenhum checkpoint privado ou credencial publicado.
