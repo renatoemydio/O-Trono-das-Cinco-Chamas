@@ -61,3 +61,7 @@ F-R02 concluída, nove frentes integradas; I especializado permanece etapa 10/us
 ## Recebimento parcial de P2 — 05/12/2026
 
 [LOTE-07-PARCIAL](../../governanca/direcao/LOTE-07-PARCIAL.md), corte c594baa6bec9a7cc73114cf9948dd296ffeb8ebf, recebe oito produtos de concepção, com lacunas em fichas, culminação, vias e interfaces. R01 encerrada por devolução parcial, quatro complementos exclusivos A/B/C/D autorizados. Não repetir a seleção ou pesquisa. A integração e auditoria final serão autorizadas após a entrega; P2 não apto a 08/P3. P1 suficiente para este recorte, I especializada segue etapa10/uso indispensável.
+
+## Convergência dos complementos 07 — 05/12/2026
+
+[LOTE-07-CONVERGENCIA](../../governanca/direcao/LOTE-07-CONVERGENCIA.md): A/B/C recebidas e encerradas com dependências localizadas, D sem publicação recuperada. Nova integração técnica única e execução D-R02 em paralelo, sem repetir recortes válidos. P2 não apto a 08/P3 até resultado e integração global. A deliberação de adaptação particular não adota regras gerais novas nem certifica prontidão.

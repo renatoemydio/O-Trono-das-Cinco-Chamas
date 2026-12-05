@@ -21,3 +21,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## P2 — concepção substancial, complementos em execução autorizada
 
 [Recebimento parcial 07](../governanca/direcao/LOTE-07-PARCIAL.md), [registro R01](concepcao/07/REGISTRO.md) e [coordenação dos complementos](concepcao/07/complementos/README.md). Oito produtos preservados; quatro reservas especializadas para dependências materiais. Ainda sem consolidação final no Livro/Atlas, P3 ou preparação de jogo pronta.
+
+## P2 — convergência dos complementos
+
+[Recebimento](../governanca/direcao/LOTE-07-CONVERGENCIA.md) e [coordenação](concepcao/07/complementos/README.md). Onze produtos complementares preservados. Duas reservas seguintes: MEC-R01 e D-R02; P2 ainda parcial, sem preparação jogável ou fatos.
