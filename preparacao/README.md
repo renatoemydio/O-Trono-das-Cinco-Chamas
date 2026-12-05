@@ -45,3 +45,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## P3 encerrado no recorte de planejamento; Ciclo IV iniciado
 
 [Fechamento 08](../governanca/direcao/LOTE-08-FECHAMENTO.md), [registro P3](concepcao/08/REGISTRO.md), [fila administrativa vigente](producao/FILA-CICLO-IV.json). Dezesseis primárias planejadas e trinta secundárias por conceber/produzir, D independente. Primeiras três reservas; nenhuma aventura pronta. Proposta de horizonte permanece em 08/05 até adoção competente. T09/T10, Q8 e ficha: validação conforme critérios de produção e prontidão.
+
+## Ciclo IV — primeira recepção e expansão regional
+
+[LOTE-IV-01-RECEBIMENTO](../governanca/direcao/LOTE-IV-01-RECEBIMENTO.md). 18 produtos de 09/10/12 recebidos; base 09 aceita semanticamente, 10 parcial por fontes, 12 pronto para integração documental. [Fila](producao/FILA-CICLO-IV.json) autoriza nove produtores independentes e [integrador técnico](producao/integracoes/IV-INT-R01/REGISTRO.md); publicação canônica e demais gates preservados, nenhuma aventura pronta.

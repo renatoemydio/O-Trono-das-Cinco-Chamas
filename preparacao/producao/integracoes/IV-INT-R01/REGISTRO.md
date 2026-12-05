@@ -1,0 +1,3 @@
+# IV-INT-R01 — Registro de integração técnica P4
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Reserva real IV-INT-R01, responsável Integrador IV-INT-R01 — publicação Atlas e identidades, base 08e4c097ea376a9ba6e135af4c0ab9bff30788ce; prefixo preparacao/producao/integracoes/IV-INT-R01/. [Ordem](../../../../governanca/direcao/PROMPT-IV-INT-R01.md); [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo: integrar base 09, parte comprovada de 10 e 15 referentes centrais 12, publicação Atlas e emissão de identidade comprovada por contrato. Registrar provas e devolução. Não repetir pesquisa, liberar unidade ou jogar. Nove reservas independentes preservadas.

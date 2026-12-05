@@ -35,14 +35,22 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "liberacao-inicial",
-    "condition": "P3 recebido no recorte de planejamento condicionado; só três reservas iniciais, Atlas base e partes independentes 10/12. Todas as dependências de aceite final preservadas. P4 não equivale a prontidão; T09/T10 oferta concreta ainda não demonstrada; sem P5/19–21 ou jogo."
+    "state": "producao-paralela",
+    "condition": "Primeira recepção: 09/12 entregues e aceitos semanticamente, integração canônica pendente; 10 parcial bloqueada por fontes precisas. Nove novas reservas independentes (09-ROTAS, sete 11, 15-B5) com gate de integração mantido. IV-INT-R01 integrador único técnico. T09/T10, Q8, carga e demais requisitos de prontidão pendentes; sem P5/jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "central de direção",
+    "active_owner": "Integrador IV-INT-R01 — publicação Atlas e identidades",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": null,
+    "reservation": {
+      "id": "IV-INT-R01",
+      "owner": "Integrador IV-INT-R01 — publicação Atlas e identidades",
+      "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+      "date": "2026-12-05",
+      "scope": "Integração documental das entregas 09/10/12 no Atlas, registro de identidades centrais comprovadas e recibos oficiais; sem jogo, nova produção ou liberação de unidades.",
+      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R01/",
+      "authorization": "governanca/direcao/PROMPT-IV-INT-R01.md"
+    },
     "last_reservation": null
   },
   "isolation": {
@@ -72,20 +80,13 @@
       },
       "dependencies": [],
       "exclusive_path": "preparacao/producao/unidades/IV-09-BASE/",
-      "state": "reservado",
-      "reservation": {
-        "id": "IV-09-BASE-R01",
-        "owner": "Produtor IV-09-BASE-R01",
-        "base_revision": "c0b80175d708bd28e187a5db5cb768449306f4ba",
-        "date": "2026-12-05",
-        "scope": "Constituir a base regional comum, inventário de entidades/lugares e critérios cartográficos e de identidade; Q8 no alcance necessário.",
-        "exclusive_path": "preparacao/producao/unidades/IV-09-BASE/",
-        "authorization": "governanca/direcao/PROMPT-09-BASE.md",
-        "dependency_gate": "Sem dependência anterior no Ciclo IV. Produto comum precede integração dependente das demais unidades."
-      },
+      "state": "entregue",
+      "reservation": null,
       "checkpoint": {
-        "state": "reservado",
-        "path": "preparacao/producao/unidades/IV-09-BASE/REGISTRO.md"
+        "state": "entregue",
+        "path": "preparacao/producao/unidades/IV-09-BASE/REGISTRO.md",
+        "review_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "record_git_blob": "8733881ca83db11d14ae66a95d0b4ab95ff74502"
       },
       "delivery_criteria": "Conferir 1372; sem rota fictícia; mapa e fonte por segmento; resolver colisões antes de gravar no Atlas; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "Q8: medir Parnast–Boareskyr, intervalo/estação/meio; distinguir distância reta e caminho; estado de rotas; se insuficiente bloquear a via",
@@ -95,9 +96,58 @@
         "cidades"
       ],
       "parallelism": "primeiro; outras pesquisas independentes podem começar após reserva real",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "record_git_blob": "8733881ca83db11d14ae66a95d0b4ab95ff74502",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-09-BASE/01-CATALOGO-REGIONAL.md",
+            "git_blob": "a897b430c51432824b7795de572c55bbb3ade5d0",
+            "bytes": 16582
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-09-BASE/02-CARTOGRAFIA-E-PROVENIENCIA.md",
+            "git_blob": "a4e8bad962bb0c711c1e40ac9ae9bd853d4701a7",
+            "bytes": 8842
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-09-BASE/03-Q8-E-INTERFACES-DE-ROTAS.md",
+            "git_blob": "8295c6bac6fe5d20ef035f3b234eec18d24750ba",
+            "bytes": 9773
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-09-BASE/04-IDENTIDADES-E-CONCILIACAO.md",
+            "git_blob": "5708731f957c2f4e688b93e1cf15a46ebbd15e07",
+            "bytes": 9614
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-09-BASE/05-COBERTURA-E-COMPLEMENTO-TOPONIMICO.md",
+            "git_blob": "2405c1e70e64d93761df9f9710bc1ec70690527d",
+            "bytes": 12650
+          }
+        ],
+        "accepted_for_integration": true,
+        "partial": false,
+        "summary": "Base comum aceita semanticamente para produção por referência ao corte; publicação Atlas ainda pendente. Q8 medida dirigida não certifica itinerário: IV-09-ROTAS recebe os seis testes restantes. Sem reabrir catálogo ou P2."
+      },
       "integrated_revision": null,
-      "next_step": "Executar somente recorte autorizado; Sem dependência anterior no Ciclo IV. Produto comum precede integração dependente das demais unidades."
+      "next_step": "Base comum aceita semanticamente para produção por referência ao corte; publicação Atlas ainda pendente. Q8 medida dirigida não certifica itinerário: IV-09-ROTAS recebe os seis testes restantes. Sem reabrir catálogo ou P2.",
+      "reservation_history": [
+        {
+          "id": "IV-09-BASE-R01",
+          "owner": "Produtor IV-09-BASE-R01",
+          "base_revision": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+          "date": "2026-12-05",
+          "scope": "Constituir a base regional comum, inventário de entidades/lugares e critérios cartográficos e de identidade; Q8 no alcance necessário.",
+          "exclusive_path": "preparacao/producao/unidades/IV-09-BASE/",
+          "authorization": "governanca/direcao/PROMPT-09-BASE.md",
+          "dependency_gate": "Sem dependência anterior no Ciclo IV. Produto comum precede integração dependente das demais unidades.",
+          "state": "encerrada",
+          "date_closed": "2026-12-05",
+          "source_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+          "result": "Base comum aceita semanticamente para produção por referência ao corte; publicação Atlas ainda pendente. Q8 medida dirigida não certifica itinerário: IV-09-ROTAS recebe os seis testes restantes. Sem reabrir catálogo ou P2."
+        }
+      ]
     },
     {
       "id": "IV-09-ROTAS",
@@ -107,10 +157,10 @@
         "tabela segmento/escala/tempo/terreno/custo",
         "mapa de acesso/saída e limite climático"
       ],
-      "owner": null,
+      "owner": "Produtor IV-09-ROTAS-R01",
       "document_owner": "Atlas",
       "source_revision": {
-        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "campaign": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
         "keys": [
           "E",
           "H",
@@ -119,15 +169,28 @@
           "B",
           "C",
           "D"
-        ]
+        ],
+        "base_09_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce"
       },
       "dependencies": [
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-09-ROTAS/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-09-ROTAS-R01",
+        "owner": "Produtor IV-09-ROTAS-R01",
+        "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "date": "2026-12-05",
+        "scope": "Rotas do Delimbiyr, sul, costa, norte, mar e circuitos condicionais; recursos e acessos",
+        "exclusive_path": "preparacao/producao/unidades/IV-09-ROTAS/",
+        "authorization": "governanca/direcao/PROMPT-09-ROTAS.md",
+        "dependency_gate": "IV-09-BASE aceito semanticamente; integração canônica ainda pendente. Autorizado trabalho independente por LOTE-IV-01-RECEBIMENTO; gate de aceite/integração preservado."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-09-ROTAS/REGISTRO.md"
+      },
       "delivery_criteria": "Percurso de prova Q8 e alternativa sem D medidos ou intervalo demonstrável; custo e viagem por meios reais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "inverno, carga, portal unilateral, distância não certificada",
       "shared_interfaces": [
@@ -138,7 +201,7 @@
       "parallelism": "paralelo à topografia de cidades após base",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+      "next_step": "Produzir recorte autorizado; revalidar interfaces com integração Atlas e demais produtos."
     },
     {
       "id": "IV-10-WATERDEEP",
@@ -166,20 +229,13 @@
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-10-WATERDEEP/",
-      "state": "reservado",
-      "reservation": {
-        "id": "IV-10-WATERDEEP-R01",
-        "owner": "Produtor IV-10-WATERDEEP-R01",
-        "base_revision": "c0b80175d708bd28e187a5db5cb768449306f4ba",
-        "date": "2026-12-05",
-        "scope": "Recuperar fontes urbanas especializadas e desenvolver o dossiê urbano autônomo no alcance independente; integração final dependente da base Atlas.",
-        "exclusive_path": "preparacao/producao/unidades/IV-10-WATERDEEP/",
-        "authorization": "governanca/direcao/PROMPT-10-WATERDEEP.md",
-        "dependency_gate": "Liberação antecipada explícita somente de pesquisa e desenvolvimento local independente; IV-09-BASE permanece dependência para conciliação, integração e aceite final."
-      },
+      "state": "bloqueado",
+      "reservation": null,
       "checkpoint": {
-        "state": "reservado",
-        "path": "preparacao/producao/unidades/IV-10-WATERDEEP/REGISTRO.md"
+        "state": "bloqueado",
+        "path": "preparacao/producao/unidades/IV-10-WATERDEEP/REGISTRO.md",
+        "review_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "record_git_blob": "7befb01a377b57ca166fa527d640abafb8dec811"
       },
       "delivery_criteria": "Cidade jogável por si, não corredor de quests; diferença do corte de 1372, endereço e caminho não inventados; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "informação e acesso por distrito; conselhos, comércio, entrada D; lacunas I de uso impeditivo",
@@ -189,9 +245,73 @@
         "D"
       ],
       "parallelism": "paralelo a 11 e 12 por recorte",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "record_git_blob": "7befb01a377b57ca166fa527d640abafb8dec811",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-10-WATERDEEP/01-CIDADE-AUTONOMA-HISTORIA-E-INSTITUICOES.md",
+            "git_blob": "f73a3e2b0da4b3fcc2997425b80e91ad8d813a7e",
+            "bytes": 11812
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-10-WATERDEEP/02-DISTRITOS-MARITIMO-NORTE-CASTELO.md",
+            "git_blob": "16e4fdea2c09b45d126198767da47bb47e20ecc8",
+            "bytes": 16210
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-10-WATERDEEP/03-DISTRITOS-COMERCIAL-SUL-DOCAS-E-PORTO.md",
+            "git_blob": "79e06934976b47cf230d7a5e6b30146aa90c8ec0",
+            "bytes": 17027
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-10-WATERDEEP/04-DEFESA-AEREA-E-PROTECAO-ARCANA.md",
+            "git_blob": "715556d4f4c96a81cbced132f89c27dd1daf05f9",
+            "bytes": 11429
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-10-WATERDEEP/05-QUESTAO-DRACONICA-COMPARACAO-BIBLIOGRAFICA.md",
+            "git_blob": "6197af845882a5774a8e24acd631897f714d49ac",
+            "bytes": 6022
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-10-WATERDEEP/06-CARTOGRAFIA-INTERFACES-E-ENTORNO.md",
+            "git_blob": "1250884515f8bdd6b663fd798129c334394f29df",
+            "bytes": 10196
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-10-WATERDEEP/07-CATALOGO-OPERACIONAL-DE-LOCAIS-E-AGENTES.md",
+            "git_blob": "c482838329e34e8486cb5e393e254f83ded5e2de",
+            "bytes": 11553
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-10-WATERDEEP/08-COBERTURA-LACUNAS-E-DEVOLUCAO.md",
+            "git_blob": "2852005ad92d11edd73d97233da1686819653b4c",
+            "bytes": 8681
+          }
+        ],
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "Entrega parcial independente recebida; integrar apenas recortes sustentados e qualificações. Quatro suplementos especializados/recortes autorizados indisponíveis, lacuna temporal da identidade dracônica, efetivos/lei/serviços e mapa no uso dependente. Aguardar fonte nova; não repetir buscas infrutíferas. Não declarar cidade pronta."
+      },
       "integrated_revision": null,
-      "next_step": "Executar somente recorte autorizado; Liberação antecipada explícita somente de pesquisa e desenvolvimento local independente; IV-09-BASE permanece dependência para conciliação, integração e aceite final."
+      "next_step": "Entrega parcial independente recebida; integrar apenas recortes sustentados e qualificações. Quatro suplementos especializados/recortes autorizados indisponíveis, lacuna temporal da identidade dracônica, efetivos/lei/serviços e mapa no uso dependente. Aguardar fonte nova; não repetir buscas infrutíferas. Não declarar cidade pronta.",
+      "reservation_history": [
+        {
+          "id": "IV-10-WATERDEEP-R01",
+          "owner": "Produtor IV-10-WATERDEEP-R01",
+          "base_revision": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+          "date": "2026-12-05",
+          "scope": "Recuperar fontes urbanas especializadas e desenvolver o dossiê urbano autônomo no alcance independente; integração final dependente da base Atlas.",
+          "exclusive_path": "preparacao/producao/unidades/IV-10-WATERDEEP/",
+          "authorization": "governanca/direcao/PROMPT-10-WATERDEEP.md",
+          "dependency_gate": "Liberação antecipada explícita somente de pesquisa e desenvolvimento local independente; IV-09-BASE permanece dependência para conciliação, integração e aceite final.",
+          "state": "encerrada",
+          "date_closed": "2026-12-05",
+          "source_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+          "result": "Entrega parcial independente recebida; integrar apenas recortes sustentados e qualificações. Quatro suplementos especializados/recortes autorizados indisponíveis, lacuna temporal da identidade dracônica, efetivos/lei/serviços e mapa no uso dependente. Aguardar fonte nova; não repetir buscas infrutíferas. Não declarar cidade pronta."
+        }
+      ]
     },
     {
       "id": "IV-11-DELIMBIYR",
@@ -202,25 +322,38 @@
         "economia e conflitos autônomos, agentes, vias de informação e saídas",
         "interfaces com rotas e NPCs"
       ],
-      "owner": null,
+      "owner": "Produtor IV-11-DELIMBIYR-R01",
       "document_owner": "Atlas / núcleos locais",
       "source_revision": {
-        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "campaign": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
         "keys": [
           "E",
           "H",
           "C",
           "P2",
           "calendar"
-        ]
+        ],
+        "base_09_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce"
       },
       "dependencies": [
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-11-DELIMBIYR/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-11-DELIMBIYR-R01",
+        "owner": "Produtor IV-11-DELIMBIYR-R01",
+        "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "date": "2026-12-05",
+        "scope": "Bosque dos Freixos, Secomber e corredor Delimbiyr; povoado C09 e entorno C14",
+        "exclusive_path": "preparacao/producao/unidades/IV-11-DELIMBIYR/",
+        "authorization": "governanca/direcao/PROMPT-11-DELIMBIYR.md",
+        "dependency_gate": "IV-09-BASE aceito semanticamente; integração canônica ainda pendente. Autorizado trabalho independente por LOTE-IV-01-RECEBIMENTO; gate de aceite/integração preservado."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-11-DELIMBIYR/REGISTRO.md"
+      },
       "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
       "shared_interfaces": [
@@ -232,7 +365,7 @@
       "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+      "next_step": "Produzir recorte autorizado; revalidar interfaces com integração Atlas e demais produtos."
     },
     {
       "id": "IV-11-SUL",
@@ -243,10 +376,10 @@
         "economia e conflitos autônomos, agentes, vias de informação e saídas",
         "interfaces com rotas e NPCs"
       ],
-      "owner": null,
+      "owner": "Produtor IV-11-SUL-R01",
       "document_owner": "Atlas / núcleos locais",
       "source_revision": {
-        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "campaign": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
         "keys": [
           "E",
           "H",
@@ -254,15 +387,28 @@
           "C",
           "P2",
           "calendar"
-        ]
+        ],
+        "base_09_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce"
       },
       "dependencies": [
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-11-SUL/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-11-SUL-R01",
+        "owner": "Produtor IV-11-SUL-R01",
+        "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "date": "2026-12-05",
+        "scope": "Ninho Verde, Elturel, Portal de Baldur, Chionthar e Vau Brindin, paradas comerciais e acesso Boareskyr",
+        "exclusive_path": "preparacao/producao/unidades/IV-11-SUL/",
+        "authorization": "governanca/direcao/PROMPT-11-SUL.md",
+        "dependency_gate": "IV-09-BASE aceito semanticamente; integração canônica ainda pendente. Autorizado trabalho independente por LOTE-IV-01-RECEBIMENTO; gate de aceite/integração preservado."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-11-SUL/REGISTRO.md"
+      },
       "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
       "shared_interfaces": [
@@ -276,7 +422,7 @@
       "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+      "next_step": "Produzir recorte autorizado; revalidar interfaces com integração Atlas e demais produtos."
     },
     {
       "id": "IV-11-COSTA",
@@ -287,25 +433,38 @@
         "economia e conflitos autônomos, agentes, vias de informação e saídas",
         "interfaces com rotas e NPCs"
       ],
-      "owner": null,
+      "owner": "Produtor IV-11-COSTA-R01",
       "document_owner": "Atlas / núcleos locais",
       "source_revision": {
-        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "campaign": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
         "keys": [
           "E",
           "H",
           "A",
           "P2",
           "calendar"
-        ]
+        ],
+        "base_09_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce"
       },
       "dependencies": [
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-11-COSTA/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-11-COSTA-R01",
+        "owner": "Produtor IV-11-COSTA-R01",
+        "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "date": "2026-12-05",
+        "scope": "Daggerford, norte costeiro, Carnath, acessos pântano, Naerytar, Parnast e transportes",
+        "exclusive_path": "preparacao/producao/unidades/IV-11-COSTA/",
+        "authorization": "governanca/direcao/PROMPT-11-COSTA.md",
+        "dependency_gate": "IV-09-BASE aceito semanticamente; integração canônica ainda pendente. Autorizado trabalho independente por LOTE-IV-01-RECEBIMENTO; gate de aceite/integração preservado."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-11-COSTA/REGISTRO.md"
+      },
       "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
       "shared_interfaces": [
@@ -317,7 +476,7 @@
       "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+      "next_step": "Produzir recorte autorizado; revalidar interfaces com integração Atlas e demais produtos."
     },
     {
       "id": "IV-11-NORTE",
@@ -328,25 +487,38 @@
         "economia e conflitos autônomos, agentes, vias de informação e saídas",
         "interfaces com rotas e NPCs"
       ],
-      "owner": null,
+      "owner": "Produtor IV-11-NORTE-R01",
       "document_owner": "Atlas / núcleos locais",
       "source_revision": {
-        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "campaign": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
         "keys": [
           "E",
           "H",
           "C",
           "calendar",
           "P2"
-        ]
+        ],
+        "base_09_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce"
       },
       "dependencies": [
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-11-NORTE/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-11-NORTE-R01",
+        "owner": "Produtor IV-11-NORTE-R01",
+        "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "date": "2026-12-05",
+        "scope": "Longa Estrada, Sela Longa, Triboar, Yartar, Maranheterna, Lua Argêntea, Sundabar, Neve Morta, entorno C07/C27",
+        "exclusive_path": "preparacao/producao/unidades/IV-11-NORTE/",
+        "authorization": "governanca/direcao/PROMPT-11-NORTE.md",
+        "dependency_gate": "IV-09-BASE aceito semanticamente; integração canônica ainda pendente. Autorizado trabalho independente por LOTE-IV-01-RECEBIMENTO; gate de aceite/integração preservado."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-11-NORTE/REGISTRO.md"
+      },
       "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
       "shared_interfaces": [
@@ -357,7 +529,7 @@
       "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+      "next_step": "Produzir recorte autorizado; revalidar interfaces com integração Atlas e demais produtos."
     },
     {
       "id": "IV-11-MAR",
@@ -368,24 +540,37 @@
         "economia e conflitos autônomos, agentes, vias de informação e saídas",
         "interfaces com rotas e NPCs"
       ],
-      "owner": null,
+      "owner": "Produtor IV-11-MAR-R01",
       "document_owner": "Atlas / núcleos locais",
       "source_revision": {
-        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "campaign": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
         "keys": [
           "E",
           "H",
           "B",
           "calendar"
-        ]
+        ],
+        "base_09_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce"
       },
       "dependencies": [
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-11-MAR/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-11-MAR-R01",
+        "owner": "Produtor IV-11-MAR-R01",
+        "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "date": "2026-12-05",
+        "scope": "Acesso marítimo ao Mar do Gelo, portos, ilha/iceberg, tripulação e rotas",
+        "exclusive_path": "preparacao/producao/unidades/IV-11-MAR/",
+        "authorization": "governanca/direcao/PROMPT-11-MAR.md",
+        "dependency_gate": "IV-09-BASE aceito semanticamente; integração canônica ainda pendente. Autorizado trabalho independente por LOTE-IV-01-RECEBIMENTO; gate de aceite/integração preservado."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-11-MAR/REGISTRO.md"
+      },
       "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
       "shared_interfaces": [
@@ -394,7 +579,7 @@
       "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+      "next_step": "Produzir recorte autorizado; revalidar interfaces com integração Atlas e demais produtos."
     },
     {
       "id": "IV-11-INTERIOR",
@@ -405,25 +590,38 @@
         "economia e conflitos autônomos, agentes, vias de informação e saídas",
         "interfaces com rotas e NPCs"
       ],
-      "owner": null,
+      "owner": "Produtor IV-11-INTERIOR-R01",
       "document_owner": "Atlas / núcleos locais",
       "source_revision": {
-        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "campaign": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
         "keys": [
           "E",
           "H",
           "B",
           "P2",
           "calendar"
-        ]
+        ],
+        "base_09_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce"
       },
       "dependencies": [
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-11-INTERIOR/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-11-INTERIOR-R01",
+        "owner": "Produtor IV-11-INTERIOR-R01",
+        "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "date": "2026-12-05",
+        "scope": "Colinas das Serpentes, Floresta Nebulosa, Xonthal, Poço dos Dragões e localidades pertinentes",
+        "exclusive_path": "preparacao/producao/unidades/IV-11-INTERIOR/",
+        "authorization": "governanca/direcao/PROMPT-11-INTERIOR.md",
+        "dependency_gate": "IV-09-BASE aceito semanticamente; integração canônica ainda pendente. Autorizado trabalho independente por LOTE-IV-01-RECEBIMENTO; gate de aceite/integração preservado."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-11-INTERIOR/REGISTRO.md"
+      },
       "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
       "shared_interfaces": [
@@ -437,7 +635,7 @@
       "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+      "next_step": "Produzir recorte autorizado; revalidar interfaces com integração Atlas e demais produtos."
     },
     {
       "id": "IV-11-EXTERIOR",
@@ -448,24 +646,37 @@
         "economia e conflitos autônomos, agentes, vias de informação e saídas",
         "interfaces com rotas e NPCs"
       ],
-      "owner": null,
+      "owner": "Produtor IV-11-EXTERIOR-R01",
       "document_owner": "Atlas / núcleos locais",
       "source_revision": {
-        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "campaign": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
         "keys": [
           "E",
           "H",
           "B",
           "P2"
-        ]
+        ],
+        "base_09_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce"
       },
       "dependencies": [
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-11-EXTERIOR/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-11-EXTERIOR-R01",
+        "owner": "Produtor IV-11-EXTERIOR-R01",
+        "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "date": "2026-12-05",
+        "scope": "Thay, contatos externos e locais efetivos de negociação dos dragões metálicos; acesso somente se pertinente",
+        "exclusive_path": "preparacao/producao/unidades/IV-11-EXTERIOR/",
+        "authorization": "governanca/direcao/PROMPT-11-EXTERIOR.md",
+        "dependency_gate": "IV-09-BASE aceito semanticamente; integração canônica ainda pendente. Autorizado trabalho independente por LOTE-IV-01-RECEBIMENTO; gate de aceite/integração preservado."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-11-EXTERIOR/REGISTRO.md"
+      },
       "delivery_criteria": "Vida social, geografia, autoridades, serviços, identidade e data coerentes; distinguir núcleo urbano, recorte regional e sítio; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não inventar data, localização, presença, preço, identidade dracônica ou apoio; estado local independente",
       "shared_interfaces": [
@@ -474,7 +685,7 @@
       "parallelism": "paralelo por área; recortes que dependem de rota aguardam IV-09-ROTAS",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+      "next_step": "Produzir recorte autorizado; revalidar interfaces com integração Atlas e demais produtos."
     },
     {
       "id": "IV-12-CENTRAIS",
@@ -499,20 +710,13 @@
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-12-CENTRAIS/",
-      "state": "reservado",
-      "reservation": {
-        "id": "IV-12-CENTRAIS-R01",
-        "owner": "Produtor IV-12-CENTRAIS-R01",
-        "base_revision": "c0b80175d708bd28e187a5db5cb768449306f4ba",
-        "date": "2026-12-05",
-        "scope": "Transformar o conjunto vigente de 14 dossiês e forma divina em propostas recuperáveis de identidade, estados e fichas para Atlas/Núcleos, sem recriar.",
-        "exclusive_path": "preparacao/producao/unidades/IV-12-CENTRAIS/",
-        "authorization": "governanca/direcao/PROMPT-12-CENTRAIS.md",
-        "dependency_gate": "Liberação antecipada explícita do trabalho independente de identificação e consolidação documental; IV-09-BASE permanece dependência para reconciliar referências e integração canônica."
-      },
+      "state": "entregue",
+      "reservation": null,
       "checkpoint": {
-        "state": "reservado",
-        "path": "preparacao/producao/unidades/IV-12-CENTRAIS/REGISTRO.md"
+        "state": "entregue",
+        "path": "preparacao/producao/unidades/IV-12-CENTRAIS/REGISTRO.md",
+        "review_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "record_git_blob": "0c764b95d1e5bb904a7d65ef5e754cc1f8c3b021"
       },
       "delivery_criteria": "Priorizar influência narrativa, social e mecânica; 14+forma por referência/deltas vigentes; não duplicar ficha nem cadastro; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "nível e idade real, controle, itens, língua, meios limitados e fontes; ficha não garante encontro",
@@ -523,9 +727,58 @@
         "inventário ND"
       ],
       "parallelism": "paralelo por elenco após catálogo comum de identidades; central resolve interseções",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "record_git_blob": "0c764b95d1e5bb904a7d65ef5e754cc1f8c3b021",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-12-CENTRAIS/01-INDICE-OPERACIONAL.md",
+            "git_blob": "256319f08336385664cd3d8d242b2c7af2c13a9a",
+            "bytes": 16946
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-12-CENTRAIS/02-DOSSIES-E-IDENTIDADES.md",
+            "git_blob": "b584cdccfbbcbd4e99f68a7cd0b9eacecc62b483",
+            "bytes": 20753
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-12-CENTRAIS/03-CUSTODIAS-E-ESTADOS.md",
+            "git_blob": "df3e938737e7ab5a44ed4d65a084c7577bec0018",
+            "bytes": 7285
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-12-CENTRAIS/04-INTEGRACAO-E-VERIFICACAO.md",
+            "git_blob": "5acc7000724acfa11165dac21997caa7b35e82a4",
+            "bytes": 11644
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-12-CENTRAIS/05-PROPOSTA-IDENTIDADES.json",
+            "git_blob": "b15018c91c99c3859b41bb629446890d549d7e8c",
+            "bytes": 17566
+          }
+        ],
+        "accepted_for_integration": true,
+        "partial": false,
+        "summary": "14 indivíduos e forma divina consolidados; 09/04 cruzou propostas e aliases. Aceito o conjunto documental independente; integração canônica e emissão oficial pendentes. Não recriar fichas ou cadastro de Aelar."
+      },
       "integrated_revision": null,
-      "next_step": "Executar somente recorte autorizado; Liberação antecipada explícita do trabalho independente de identificação e consolidação documental; IV-09-BASE permanece dependência para reconciliar referências e integração canônica."
+      "next_step": "14 indivíduos e forma divina consolidados; 09/04 cruzou propostas e aliases. Aceito o conjunto documental independente; integração canônica e emissão oficial pendentes. Não recriar fichas ou cadastro de Aelar.",
+      "reservation_history": [
+        {
+          "id": "IV-12-CENTRAIS-R01",
+          "owner": "Produtor IV-12-CENTRAIS-R01",
+          "base_revision": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+          "date": "2026-12-05",
+          "scope": "Transformar o conjunto vigente de 14 dossiês e forma divina em propostas recuperáveis de identidade, estados e fichas para Atlas/Núcleos, sem recriar.",
+          "exclusive_path": "preparacao/producao/unidades/IV-12-CENTRAIS/",
+          "authorization": "governanca/direcao/PROMPT-12-CENTRAIS.md",
+          "dependency_gate": "Liberação antecipada explícita do trabalho independente de identificação e consolidação documental; IV-09-BASE permanece dependência para reconciliar referências e integração canônica.",
+          "state": "encerrada",
+          "date_closed": "2026-12-05",
+          "source_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+          "result": "14 indivíduos e forma divina consolidados; 09/04 cruzou propostas e aliases. Aceito o conjunto documental independente; integração canônica e emissão oficial pendentes. Não recriar fichas ou cadastro de Aelar."
+        }
+      ]
     },
     {
       "id": "IV-12-A",
@@ -1983,24 +2236,37 @@
         "conceitos substanciais, problemas próprios e alternativas",
         "diversidade, gatilhos e regiões, risco e potencial ND; sem ficha definitiva"
       ],
-      "owner": null,
+      "owner": "Produtor IV-15-B5-R01",
       "document_owner": "Aventuras (propostas, integração central)",
       "source_revision": {
-        "campaign": "c0b80175d708bd28e187a5db5cb768449306f4ba",
+        "campaign": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
         "keys": [
           "P3",
           "G",
           "E",
           "calendar"
-        ]
+        ],
+        "base_09_cut": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce"
       },
       "dependencies": [
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-15-B5/",
-      "state": "nao-liberada",
-      "reservation": null,
-      "checkpoint": null,
+      "state": "reservado",
+      "reservation": {
+        "id": "IV-15-B5-R01",
+        "owner": "Produtor IV-15-B5-R01",
+        "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
+        "date": "2026-12-05",
+        "scope": "Concepção de 12 secundárias novas na faixa indicativa 15–20+; oferta alta distribuída entre regiões e rotas, sem D e antes/depois da culminação quando plausível",
+        "exclusive_path": "preparacao/producao/unidades/IV-15-B5/",
+        "authorization": "governanca/direcao/PROMPT-15-B5.md",
+        "dependency_gate": "IV-09-BASE aceito semanticamente; integração canônica ainda pendente. Autorizado trabalho independente por LOTE-IV-01-RECEBIMENTO; gate de aceite/integração preservado."
+      },
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/unidades/IV-15-B5/REGISTRO.md"
+      },
       "delivery_criteria": "Exatamente 12 propostas distintas neste recorte; sem rumores/fragmentos, D ou cinco, não presumir participação; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "teste da capacidade quantitativa 04; respeitar vida própria e janelas; não desenhar por XP fictício",
       "shared_interfaces": [
@@ -2011,7 +2277,7 @@
       "parallelism": "paralelo por faixas após base; integrar contagem e evitar colisões",
       "delivery": null,
       "integrated_revision": null,
-      "next_step": "Aguardar liberação expressa e dependências; nenhuma reserva."
+      "next_step": "Produzir recorte autorizado; revalidar interfaces com integração Atlas e demais produtos."
     },
     {
       "id": "IV-16-B5",

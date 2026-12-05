@@ -92,3 +92,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Encerramento P3 e primeira liberação do Ciclo IV — 05/12/2026
 
 [LOTE-08-FECHAMENTO](LOTE-08-FECHAMENTO.md). Adotada [fila administrativa de 50 chaves](../../preparacao/producao/FILA-CICLO-IV.json) a partir de proposta P3. Liberadas inicialmente 09-BASE, 10-WATERDEEP e 12-CENTRAIS, duas últimas em partes independentes antes da base comum; nenhuma integração canônica concorrente. Oferta concreta de evolução e rotas são gates de prontidão, priorizar planejamento/produção de faixa alta após base. Novas reservas somente após retorno e conferência; sem P5/19–21 ou jogo.
+
+## Primeira recepção Ciclo IV — 05/12/2026
+
+[LOTE-IV-01-RECEBIMENTO](LOTE-IV-01-RECEBIMENTO.md). Base comum 09 aceita para produção; 10 parcial por fonte, 12 documental entregue. Liberadas as sete frentes regionais 11, rotas e concepção secundária alta 15-B5, em paralelo ao integrador técnico único do Atlas/identidades. Nenhuma edição canônica concorrente ou liberação dos demais lotes. Verificar oferta concreta de XP e trajetos antes de prontidão.

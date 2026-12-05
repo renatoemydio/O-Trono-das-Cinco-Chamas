@@ -1,0 +1,3 @@
+# IV-11-DELIMBIYR-R01 — Registro de produção P4
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Unidade IV-11-DELIMBIYR, reserva real IV-11-DELIMBIYR-R01, responsável Produtor IV-11-DELIMBIYR-R01, base 08e4c097ea376a9ba6e135af4c0ab9bff30788ce; prefixo preparacao/producao/unidades/IV-11-DELIMBIYR/. [Ordem](../../../../governanca/direcao/PROMPT-11-DELIMBIYR.md); [fila](../../FILA-CICLO-IV.json). Escopo: Bosque dos Freixos, Secomber e corredor Delimbiyr; povoado C09 e entorno C14. Gate: 09 aceita semanticamente, integração canônica pendente; trabalho independente autorizado, conciliação antes de aceite. Estado reservado, sem execução. Registrar início, fontes, produtos, verificações, dependências e próxima ação. Sem edição canônica, emissão de ID ou jogo.
