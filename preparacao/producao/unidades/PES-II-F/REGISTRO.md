@@ -83,3 +83,9 @@ O vínculo documental de Aelar Valethor foi publicado e conferido em `main` no c
 O motor da revisão observada 59 foi recuperado da fonte oficial no commit `5a5ed4bc4921eabd1fc96bd4daf2874fce9b2e34` e carregado localmente com a identificação `ficha-2/sha256:b675002c0f9591740a7d052226ab56554e111e7f4662f1863e986d12fe3e7b05`. A projeção de Aelar continua pendente neste corte. A rota privada de leitura retornou HTTP 403 e o navegador pediu autenticação. Para retomar o cálculo, basta a cópia JSON exportada privadamente da ficha oficial ou concluir o acesso autenticado à mesma ficha. O estado do serviço, o cadastro e o resultado de R01 foram preservados. [Conferência operacional](VINCULOS-E-CONFERENCIA-OPERACIONAL.md#5-complemento-técnico--pes-ii-f-r02).
 
 **Retorno à central:** vínculo oficial conferido. A fundamentação biográfica e a evidência de preservação de R01 sustentam seus respectivos recortes. O uso de valores individuais em T09/T10 aguarda a projeção calculada.
+
+## Fechamento técnico da reserva PES-II-F-R02 — 05/12/2026
+
+**Projeção mecânica e vínculo documental concluídos.** O arquivo exportado pelo proprietário corresponde ao estado da revisão 2 pela igualdade do SHA-256 com a leitura R01. O motor oficial da revisão observada 59 calculou Aelar Valethor em modo de leitura. A ficha existente permaneceu íntegra. O vínculo publicado em `dd3d3e3860c9e0d807c62bd3bffdfa5bbb0dcc7c` continua verificado.
+
+A [projeção para T09/T10](PROJECAO-MECANICA-AELAR.md) documenta as capacidades comprovadas e a lacuna de peso da aljava. O peso total, o deslocamento efetivo, as CAs normal e de toque e as perícias afetadas pela carga ficaram indeterminados no motor. A central recebe a base calculada para integrar T09/T10.

@@ -114,3 +114,9 @@ O [registro da unidade](REGISTRO.md) explicita o impedimento. A coleção e ler_
 | Projeção de Aelar | Pendente até recuperar o checkpoint original por acesso privado ou pela exportação oficial da ficha. Os valores individuais de T09/T10 devem vir do modo de consulta `inspect` com o checkpoint validado. |
 
 A fonte do motor foi recuperada para leitura. O vínculo no GitHub foi a única operação de configuração executada nesta reserva, sem gravação na ficha ou no cadastro do Gerador.
+
+## 6. Leitura calculada concluída — PES-II-F-R02
+
+O proprietário forneceu a exportação da ficha. O SHA-256 do estado comprimido, `87b9bd39e979ce731303c178f6f9dc9b1595fbcfdb14f71d2fc7d8b050f9a7dd`, prova a correspondência com a revisão 2 autenticada em R01 e com o recibo de preservação. O motor oficial `ficha-2/sha256:b675002c0f9591740a7d052226ab56554e111e7f4662f1863e986d12fe3e7b05` validou e calculou a leitura em modo `inspect`, sem emissão de gravação. A extração dos ataques usou a consulta oficial do motor sobre os perfis salvos.
+
+A [síntese mecânica](PROJECAO-MECANICA-AELAR.md) é o produto desta leitura. O vínculo documental segue comprovado pelo [registro da publicação](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/dd3d3e3860c9e0d807c62bd3bffdfa5bbb0dcc7c) e seu [recibo](../../../../controle/operacoes/recibos/a998fdf4df6db08e752fd11e2e76b64cde6c0f86c2106a86d77e998ff61e3d36.json).
