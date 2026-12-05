@@ -12,7 +12,7 @@
   },
   "release": {
     "state": "liberacao-parcial",
-    "condition": "A/B/E/G/H/J entregues para integração; C/D/I R01 encerradas por devolução parcial e R02 reservadas para complementos; F-R01 mantida bloqueada na parte B, retomada na conversa original somente com acesso autorizado. Não iniciar P2/P3."
+    "condition": "A/B/E/G/H/J entregues para integração; C/D/I R01 encerradas por devolução parcial e R02 reservadas para complementos; F-R01 mantida bloqueada na parte B por UUID divergente; acesso já comprovado. Retomar somente após conciliação oficial de identidade. Não iniciar P2/P3."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
@@ -319,23 +319,23 @@
       "checkpoint": {
         "state": "parcial",
         "path": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
-        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
-        "record_git_blob": "3117ff31e1d6e1729d5d49f241ee00604e155c41",
-        "note": "Recorte publicado e recebido; unidade integral não concluída."
+        "review_cut": "74cc0155b4667747e0957251bdec02fdb959ed5f",
+        "record_git_blob": "d1d9b63e9205757ccb45dab9bcc4412cd0389925",
+        "note": "Divergência de UUID: campanha documental 1f5b0631-cee3-42a1-aa4a-b7fb67453163; mesmo Projeto/cadastro na coleção d48fe75b-e339-423b-b8bf-7523469316b7. Acesso de Gerador válido conforme última consulta privada registrada. Aelar existente, vinculado ao UUID divergente, seq 2. Cadastro rascunho/revision 2. Ausência de vínculo formal e leitura mecânica; conciliação oficial de identidade necessária."
       },
       "delivery_criteria": "Aelar único, sem duplicar ou alterar ficha, sem inventar valores; vínculo/consulta comprovados por contrato próprio antes de afirmar leitura mecânica; sem código de acesso ou checkpoint privado em GitHub.",
       "delivery": {
-        "review_cut": "3d7ba965090aaa2aa512e5f53eaf58a2511d3186",
+        "review_cut": "74cc0155b4667747e0957251bdec02fdb959ed5f",
         "record": "preparacao/producao/unidades/PES-II-F/REGISTRO.md",
-        "record_git_blob": "3117ff31e1d6e1729d5d49f241ee00604e155c41",
+        "record_git_blob": "d1d9b63e9205757ccb45dab9bcc4412cd0389925",
         "products": 2,
-        "summary": "Fundamentação biográfica concluída; dossiê de vínculos publicado, instalação e versão verificadas.",
-        "pending_integration": "Acesso de Gerador emitido pelo proprietário, cadastro por UUID, ficha/escopo e config-update oficiais ainda não comprovados. Parte B bloqueada; não repetir A.",
+        "summary": "Fundamentação biográfica recebida; acesso válido; incompatibilidade de identidade confirmada pelo último registro de consulta privada.",
+        "pending_integration": "Divergência de UUID: campanha documental 1f5b0631-cee3-42a1-aa4a-b7fb67453163; mesmo Projeto/cadastro na coleção d48fe75b-e339-423b-b8bf-7523469316b7. Acesso de Gerador válido conforme última consulta privada registrada. Aelar existente, vinculado ao UUID divergente, seq 2. Cadastro rascunho/revision 2. Ausência de vínculo formal e leitura mecânica; conciliação oficial de identidade necessária.",
         "accepted_for_integration": false,
         "partial": true
       },
       "integrated_revision": null,
-      "next_step": "Retomar na conversa original PES-II-F-R01 somente quando houver acesso de Gerador legítimo; concluir exclusivamente parte B conforme PROMPT-PES-II-F-RETOMADA.md. Parte A preservada."
+      "next_step": "Aguardar conciliação oficial de UUID, a deliberar e implementar pelo mantenedor competente. Não pedir novo acesso, repetir cadastro ou transferir ficha; preservar parte A e reserva F-R01. Consultar PENDENCIA-IDENTIDADE-FICHA.md."
     },
     {
       "id": "PES-II-G",

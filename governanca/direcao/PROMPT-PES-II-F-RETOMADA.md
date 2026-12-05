@@ -1,5 +1,7 @@
 # PES-II-F — retomada exclusiva do vínculo da ficha (etapa 04)
 
+**Atualização da direção (04/12/2026):** suspender a execução deste comando até conciliação oficial da divergência de UUID registrada em [PENDENCIA-IDENTIDADE-FICHA.md](PENDENCIA-IDENTIDADE-FICHA.md). O acesso de Gerador já foi comprovado; as instruções anteriores de obtenção de código são históricas. Não repetir cadastro, transferência ou tentativas de acesso como solução para a divergência. Preservar F-R01 e a parte biográfica.
+
 Ordem da direção de 04/12/2026. A reserva PES-II-F-R01 permanece ativa na conversa original, bloqueada até o acesso autorizado. Não abrir outra conversa produtora concorrente. A parte biográfica foi recebida e não deve ser refeita.
 
 Campanha O Trono das Cinco Chamas, UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas. Gerador documental 5.6.0, 9553cca49a09e5777e18cf09861cc63b59f3e1f2; método Inteligência Dramática V7.2 adotado. Leia RETOMADA.md, MANDATO-E-DELIBERACOES.md, PLANO-DE-EXECUCAO.md, fila e protocolo em preparacao/producao/, o registro individual e produtos já publicados na unidade; confirme reserva e HEAD real. A direção conferiu o corte 3d7ba965090aaa2aa512e5f53eaf58a2511d3186. Não refazer entregas válidas. Os produtos de A/B/E/G/H/J estão entregues para integração, não são cânone adotado.
