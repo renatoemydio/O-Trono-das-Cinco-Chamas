@@ -1,4 +1,6 @@
 # 07C — Dossiês dos antagonismos individuais centrais
+
+> **Controle de revisão:** a leitura visual dos originais e as retificações vinculantes estão em [04 — Validação de fontes e retificações](04-VALIDACAO-FONTES-E-RETIFICACOES.md). Em qualquer divergência, prevalece 04. Este documento preserva o primeiro checkpoint para rastreabilidade; não usar seus valores superados na mesa.
 Reserva CON-07-C-R01 | Adendo a 07/06 §6, 07/08 e 06C/02–03. Matéria reservada ao Mestre; preparação P2, não fatos jogados. Reconstruções de indivíduos da edição de origem segundo regras 3.5. Nenhum ajuste na ficha do protagonista. Não constitui autorização de P3.
 
 ## 1. Delimitação e proveniência

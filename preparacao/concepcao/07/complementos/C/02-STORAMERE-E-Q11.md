@@ -1,4 +1,6 @@
 # 07C — Storamere, corporeidade e Q11
+
+> **Controle de revisão:** a leitura visual dos originais e as retificações vinculantes estão em [04 — Validação de fontes e retificações](04-VALIDACAO-FONTES-E-RETIFICACOES.md). Em qualquer divergência, prevalece 04. Este documento preserva o primeiro checkpoint para rastreabilidade; não usar seus valores superados na mesa.
 Adendo a 07/05 Q11, 07/06 §6, 07/08, 06C/02–03. Não substituir a seleção nem reescrever os oito produtos. Fonte original C14 [Além do Véu](https://drive.google.com/file/d/1Zl0tMwr9gOj9ogbRi57yA8RS-L8OxpnN/view), d20 3.0, pp.15–16, 24–27, 30, 32–37, 41–46 (f = impressa+1); MM 3.5 pp.76–83, 124–125, 306–315; LM pp.147,151 e cap.8. A leitura textual desta execução recuperou passagens integrais das áreas 20–21 e estatística individual, porém não certificou geometria por medidas gráficas do mapa. 
 
 ## 1. Causa pessoal e domínio

@@ -1,4 +1,6 @@
 # 07C — Matriz de mecanismos locais, dependências e contraprovas
+
+> **Controle de revisão:** a leitura visual dos originais e as retificações vinculantes estão em [04 — Validação de fontes e retificações](04-VALIDACAO-FONTES-E-RETIFICACOES.md). Em qualquer divergência, prevalece 04. Este documento preserva o primeiro checkpoint para rastreabilidade; não usar seus valores superados na mesa.
 Adendo a 07/05 Q4/Q6/Q10/Q11/Q12, 07/08 e 06C/02–03. Regras do método V7.2 §3.2B: máximo três elos explicativos novos totais, máximo três dependências indispensáveis sucessivas por via conclusiva. Não contar toda ação de exploração como dependência investigativa nem ocultar pré-condições distintas em rótulos. Matéria publicada não reescrita; resultado narrativo não garantido.
 
 | Questão / agente | Verdade e via conclusiva (dependências) | Contraprova / limite | Estado |
