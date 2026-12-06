@@ -135,3 +135,8 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Retomada exclusivamente técnica da publicação — 06/12/2026
 
 [Autorização IV-13](LOTE-IV-13-AUTORIZACAO.md) reserva [IV-INT-R06](PROMPT-IV-INT-R06.md) para publicar os 66 alvos de R05 pelo Gerador V2, em Work apenas por DNS/clone/escritor comprovadamente bloqueados em Chat. Preservar matéria recebida, estados condicionais, retenções e deliberação adaptativa; sem nova pesquisa ou prova de XP. Central recebe publicação/recibos antes das próximas etapas.
+
+
+## Retomada protegida condicionada — 06/12/2026
+
+[Autorização IV-14](LOTE-IV-14-AUTORIZACAO.md). IV-INT-R06 encerrou sem publicação, tendo sido executada em Chat e não em Work. IV-INT-R07 única reserva condicional a Work efetivo e prova de capacidade técnica; escopo R06 preservado, sem repetir preparação, cálculos, ficha ou tentativa em Chat. Central recebe antes de nova liberação.

@@ -35,14 +35,26 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "integracao-material-publicacao",
-    "condition": "IV-13: IV-INT-R06 encerrada por bloqueio técnico sem publicação protegida, exclusividade devolvida à central. 77 produtos R05 preservados; 66 alvos pendentes, zero identidades e recibos novos. Nenhum novo lote liberado; direção decide próxima operação técnica em ambiente comprovadamente apto. Deliberação adaptativa e retenções preservadas. Ativos definitivos, 19–21, homologação e jogo não liberados."
+    "state": "publicacao-protegida-r07-condicional",
+    "condition": "IV-14: R06 recebida sem publicação. 66 alvos íntegros e 9 recibos preexistentes. IV-INT-R07 reservada, execução somente após Work efetivo e pré-verificação técnica bem-sucedida. Nenhum lote narrativo, visual definitivo, 19–21, homologação ou jogo liberado."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "central de direção",
+    "active_owner": "Operador IV-INT-R07 — publicação protegida em Work comprovado",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": null,
+    "reservation": {
+      "id": "IV-INT-R07",
+      "owner": "Operador IV-INT-R07 — publicação protegida em Work comprovado",
+      "base_revision": "1847d5b1372d264381d78f7665433e7c6baa2e66",
+      "date": "2026-12-06",
+      "scope": "Retomada única da operação técnica IV-INT-R06, 66 alvos de R05 no mesmo escopo, sem nova preparação. Execução condicionada à abertura efetiva de Work e comprovação de acesso Git, checkout íntegro e escritor oficial. Não executar em Chat.",
+      "authorization": "governanca/direcao/PROMPT-IV-INT-R07.md",
+      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R07/",
+      "state": "reservado",
+      "environment": "Work efetivamente selecionado pelo jogador antes de enviar o prompt; instrução textual não converte Chat em Work.",
+      "dependency_gate": "Porta técnica antes de executar: Work efetivo e capacidade real de clone/escritor oficial. R06 foi executada em Chat e encerrou sem publicação; não repetir falha em Chat. Sem prova do ambiente, não iniciar publicação, informar central e preservar estado. 66 alvos íntegros, 9 recibos históricos preservados. Sem ampliação de escopo, pesquisa, cálculo, ficha ou jogo.",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R07/REGISTRO.md"
+    },
     "last_reservation": {
       "id": "IV-INT-R06",
       "owner": "Operador IV-INT-R06 — publicação protegida de matéria R05",
@@ -442,7 +454,7 @@
         }
       }
     ],
-    "preparation_rule": "R05 recebida parcialmente e encerrada. IV-INT-R06 único operador autorizado, Work exclusivamente pela falha comprovada de clone/escritor em Chat. Escopo fechado 66 alvos de R05, acabamento técnico, identidade/registro necessário por contrato. Não reabrir integração narrativa, pesquisa, cálculos de XP ou preparação de ficha. Publicar matéria condicional e conservar retenções reais; central recebe os recibos antes de próxima autorização.",
+    "preparation_rule": "IV-INT-R06 encerrada sem publicação, execução ocorreu em Chat apesar da ordem Work. IV-INT-R07 única reserva condicional, somente ambiente Work efetivamente aberto e aptidão técnica demonstrada. Mesmo escopo de 66 alvos R06, contratos V2 e recibos reais. Sem nova tentativa em Chat; sem pesquisa, cálculo, ficha ou narração.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
