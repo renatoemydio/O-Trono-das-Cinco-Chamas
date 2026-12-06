@@ -4,3 +4,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva real IV-18-CE
 
 ## Checkpoint 01 — referências e primárias
 Estado: preparação documental em execução. Pai real 28483a704e37403b40debd19a6095d40792ef6f8. [01](01-MATRIZES-E-REFERENCIAS.md): 12 pares locais A (Costa remetida ao Atlas), seis pares B selecionados e Overland excluído, cinco PDFs C com recortes, revisão, escala e lacunas. Evidência herdada, nenhuma nova inspeção visual ou download. [02](02-BRIEFS-PRIMARIAS.md): 16/16 primárias por unidade e 17 episódios A/B + cinco C; briefs e critérios de geometria/estado/reuso. Repositório público verificado; não anexar mídia nem novas informações reservadas. Próximo: 30 secundárias AP, matriz final e devolução. Sem alterações fora do prefixo.
+
+## Checkpoint 02 — secundárias
+Pai real d63b606f6bcd59b2bb55f38ac7223f90aab6f7db. Checkpoint 01: f7671abd12a319a473b8725fba900567a36634ef. [03](03-BRIEFS-SECUNDARIAS-B1-B4.md) contém 18/18 briefs AP; [04](04-BRIEFS-SECUNDARIAS-B5.md) contém 12/12. Referências IV-16 por arquivo/blob e invariantes dimensionais; cruzamento S1–S4, estados condicionais, não georreferenciar AP. Sem imagens, adoção, edição de permissões ou escrita externa. Próximo: matriz de derivação, acesso, cobertura, verificação e devolução.

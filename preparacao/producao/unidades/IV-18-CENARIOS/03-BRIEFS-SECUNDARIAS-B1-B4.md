@@ -1,0 +1,45 @@
+# IV-18-CENARIOS-R01 — 03 | Briefs de secundárias B1–B4 (18)
+
+**Natureza:** briefs concretos de preparação, não encomendas de geração, nem cadastro de ativos. AP = planta de arbitragem proposta em IV-16, não mapa histórico comprovado. Fonte de cada linha: arquivo indicado em `../`, blob explicitado; consultar a planta inteira e deltas, não reconstruir a partir do resumo. A fonte dimensional é o texto original, não uma imagem nova. Nenhum arquivo visual existente foi identificado para estas plantas: preferir o diagrama original ou futura tradução geométrica controlada, sem inventar coordenadas. Não confundir locais distintos ou inserir no atlas histórico sem prova. Estado: proposta documental, não adotada, não produzida. Titular documental: central/direção com a unidade IV-16 correspondente; licença de material externo não presumida. Destinação M (Mestre): base integral e camadas; J (jogador): recorte independente conforme conhecimento efetivo, sem segredos, somente se necessário. Prioridades propostas subordinadas ao horizonte real: P2 se próximo/alcançável, P3 reserva, P4 se condicional/distante. Todo OPE usa Q11 e a escala original declarada (1,5 m/célula onde prevista); MAP-04 Q10 para ligações relacionais, sem transformar distâncias em coordenadas; ARC Q8/Q10/Q11 conforme função; CEN Q9 e OBJ/SIG Q7/Q12 conforme o caso. A estética C não autoriza mudar forma, escala ou conteúdo. Se a informação necessária não estiver fixada, reter a peça, não preencher a lacuna pela imagem.
+
+## B1 — seis propostas
+
+| Unidade / fonte AP e blob | Necessidade concreta e tratamento | Invariantes, condição e aceitação |
+|---|---|---|
+| B01 — IV-16-B1/01/01-PACOTE.md · 41667b0cc06eb29f30374cd94b32dca990b4c88f | OPE-01 + ARC-05: planta e corte da cava, rampa e área de socorro. CEN-03 da borda só se útil. P2 condicional. | 16×12 células; z0 exterior, fundo z−3; rampa oeste (4–5,6–8), 4,5 m; borda frágil e aproximação do original. Testar desnível e acesso, sem acrescentar criatura ou presença. |
+| B02 — IV-16-B1/01/02-PACOTE.md · f00acc5d4d13ea461a18d891cc0be5f4df021ed6 | ARC-04/OPE-01: pátio, oficina, tanque e depósito; OBJ-03/04 do gabarito se material e dimensões forem suficientes. P2 condicional. | 12×8 células (18×12 m), portas (4,4) e (9,4), divisória x9, gabarito (10,2). Não inventar acesso oculto nem exigir mapa tático de interação social. |
+| B03 — IV-16-B1/01/03-PACOTE.md · 78618101c5d295ceacdd16296bc8fb90c4cd6070 | MAP-04 da ligação olaria–ponto de extração; OPE-01/ARC-05 da jazida; CEN-03 vista acessível. P2 condicional. | O–S 150 m e S–P 900 m; P 18×12 células, banco z−1,5, rampa 4,5 m, lábio frágil, cavidade 1,5×1,5 m com 3 m de extensão. Não converter microhabitat em túnel extenso ou colônia; espécie e presença condicionadas a IV-17. |
+| B04 — IV-16-B1/02/01-PACOTE.md · c9186459fd912d0dfccda14b40aa1b2cb2236107 | MAP-04 do trajeto e OPE-01 do acesso ao abrigo; ARC-01 da cabana, quando vista. P2 condicional. | Via 3 m, J–P–C–D 148,5 m, D–H 46,2 m; P 12×9, C 15×12, H 3×3 m, porta oeste 1,5 m. Não criar saída adicional nem representar ocupante antes de conhecimento. |
+| B05 — IV-16-B1/02/02-PACOTE.md · 0aa4102f2fd6e0fdfb59cb6f3dcf6852fb1b39ea | OPE-01 + ARC-05 pátio/anexo; CEN-03 beiral e depressão, se observáveis. P2 condicional. | Y 15×12 m, A 6×6 m, cota +1, beiral +4, porta oeste 1,5 m, fresta N 0,75×0,45 m; depressão úmida 20×30 m. Fresta não é saída humana; não pressupor colônia. |
+| B06 — IV-16-B1/02/03-PACOTE.md · 87642ba3b2a7baa240c2932908921bf56c69e481 | ARC-04/OPE-01 do pátio e recintos; ARC-02 da vista pelo acesso se necessária. P2 condicional. | P 9×9 m, portão sul 3 m, D 6×6, S 6×4,5; soleira 0,15 m, teto 3 m, janela alta não transitável. Respeitar eixos deslocados das aberturas; sem saída secreta e sem criatura renderizada por hipótese. Não fundir com B2-04. |
+
+## B2 — seis propostas
+
+| Unidade / fonte AP e blob | Necessidade concreta e tratamento | Invariantes, condição e aceitação |
+|---|---|---|
+| B2-01 — IV-16-B2/01/01-B2-01.md · fae53e8a74f6be4205967cc002911ccf8254e7fa | OPE-02/ARC-05 do pátio e carga suspensa, OBJ-05 do aparelho se medidas confirmadas. P2 condicional. | 24×18 m; portões 3/4,5 m, altura do aparelho 4,5 m, caixote 1,5×1,5 m; faixa de exclusão e berço exatamente como fonte. Carga/posição e falha somente na camada de estado comprovado. |
+| B2-02 — IV-16-B2/01/02-B2-02.md · c39237879098c0d68b0f9b70b066c5b4b1d5cc27 | ARC-05 e OPE-02: perfis do terreno, água, saídas e camadas de nível. P2 condicional. | 36×30 m; D 15×6 z0,3, P 12×6 z1,5, G z0,6, H z4,5; escarpa 3 m; fluxo no eixo x conforme AP. Não criar barragem, nem fixar nível/chuva futura. |
+| B2-03 — IV-16-B2/01/03-B2-03.md · d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd | OPE-01/OPE-02 via interrompida, CEN-03 da aproximação. P2 condicional. | 60×45 m, estrada 6 m; veículo 4,5×3 m deixa passagem 1,5 m no trecho previsto; bosque sul, muro 1,2 m. Distinguir carro e carcaça; não georreferenciar por distância estimada. |
+| B2-04 — IV-16-B2/02/01-B2-04.md · c1a5632a5c2d811ae8bce20459282e46c46a7900 | OPE-01 do recinto, OBJ-03 do vestígio se examinado, camada retrospectiva M apenas se fundamentada. P2 condicional. | 16×12 células; poste (11,8) e posição antecedente (7,8), 6 m; oficina, biombo e portão alternativo. Geometria não prova autoria, posição atual nem trajetória; não reencenar como fato. |
+| B2-05 — IV-16-B2/02/02-B2-05.md · 8297210f00959735e8d586dbca183d36842a3df9 | OPE-01 do barracão, acesso e nicho; CEN-03 vista do ingresso quando visto. P2 condicional. | 24×18 células (36×27 m), nicho 4,5×3 m, abertura 1,8×1,5 m e curva. Sem ampliar a mina ou criar rede subterrânea; habitabilidade condicionada. |
+| B2-06 — IV-16-B2/02/03-B2-06.md · 8d0f1539e66397807fe2e90494a9b8f740c26efb | OPE-01/ARC-05 das barreiras, recinto e corredor de soltura; CEN-03 do acesso. P2 condicional. | 28×24 células (42×36 m), recinto 9×9 m, teto 6 m, portão duplo 3 m, corredor 6×9 m aberto ao céu, visor protegido. Não assegurar voo/transferência; presença, força e ecologia verificadas em separado. |
+
+## B3 — quatro propostas
+
+| Unidade / fonte AP e blob | Necessidade concreta e tratamento | Invariantes, condição e aceitação |
+|---|---|---|
+| B3-01 — IV-16-B3/01/01-B3-01.md · d0e3402828f6c2c535447693c1618678a31dbbf7 | ARC-04/OPE-02 oficinas/aposentos e ligação ao pátio; OBJ-01 das peças comprovadas. P3. | A/R/S/D 6×4,5 m cada, divisões e portas da planta, W 9×6 m a 30 m, recinto distinto, sem túnel. Cortina limita visão, não efeito; aposento privado não exposto ao J. |
+| B3-02 — IV-16-B3/01/02-B3-02.md · c30ef15b92b2b9ce39276160f1edc1385c761aee | MAP-04 da relação entre sítios; ARC-04 apenas recintos necessários; SIG-03 registros/contrato se texto fixado. P3. | B/T independentes 6×6 m, C 4,5×4,5, E 8×6 células (12×9 m), arquivo P e G 9×6 m. Grafo não significa coordenadas simultâneas; não inventar atalho. |
+| B3-03 — IV-16-B3/02/01-B3-03.md · 4d33722db3aeb6a280373c2bf491dda417d9034a | MAP-04 acessos estimados; OPE-01 refúgio e saídas, CEN-03 crista. P3. | Sela Longa–J 6 km, J–F 2 km, J–V 0,8 km conforme AP; F pátio 18×15, casa 9×6, curral 12×9; R boca 4,5 m, corredor 4,5×6, câmara 9×9 e teto 6 m. Não converter estimativa em posição histórica. |
+| B3-04 — IV-16-B3/02/02-B3-04.md · 74e06eac036869ca845947f75f4a833fdf8b38d2 | MAP-04 margens/rota condicionada; ARC-04/05 e OPE-01 do local de socorro. P3. | Margem sul, N–C 8 km, C 12×9 m, U a 120 m, superfície 24×18 m, rocha 4,5 m de altura; rampa/recintos da fonte. Não comprovar barco ou travessia por desenho; capacidade incluindo operador e retorno dependem de S2. |
+
+## B4 — duas propostas
+
+| Unidade / fonte AP e blob | Necessidade concreta e tratamento | Invariantes, condição e aceitação |
+|---|---|---|
+| B4-A — IV-16-B4/01-AVENTURA.md · b7542476d90aa916db996674cf5275de95254d91 | OPE-01/ARC-05 arena, rampa, plataforma e saídas; vista de acesso somente útil. P3. | A1 30×18 m; A2 x30–48/y0–15, teto 4,5 m; A3 60×36 m, subida 3 m de y24–42, plataforma 12×9 m, saída leste. Não ilustrar chamada ou criatura por antecipação; distinguir chamada de invocação (S2). |
+| B4-B — IV-16-B4/02-AVENTURA.md · 48460e243f26479a9f7726bc67913daacca5f217 | CEN-03/OPE-02 e ARC-05 do talude, abrigo e vias de retirada. P4 condicional. | B3 90×90 m, deslizamento anterior x30–60/y36–66, talude +9–24 m, contorno oeste; B4 120×90 m, plataforma 30×18 z+3, abrigo 6×6, entrada 1,5 m. Deslizamento prévio ≠ avalanche ativa; espécie retida não entra na imagem. |
+
+## Conciliação necessária
+
+S1 (blob 6f13ecbbf71901784945754232f579fa6632f1b7) e S2 (fd983958c0fb8f40036e988cb2b98cb593c6da48): conservar AP como proposta, acessos/retornos não demonstrados, distinção B06/B2-04, microhabitats B03/B05/B2-05/B2-06, transporte B3-04 e restrições B4. As camadas de presença, risco, ocupação e posição são variáveis de jogo, não conteúdo fixo do mapa. Toda linha tem referência concreta, necessidade e teste de aceitação; não se encomendam vistas adicionais automaticamente. Cobertura: 6+6+4+2 = 18/18.
