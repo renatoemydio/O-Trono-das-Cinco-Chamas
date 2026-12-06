@@ -8,3 +8,6 @@ Reserva conferida na ordem oficial. Leitura de referência `acb3db56daa516fd6d4a
 
 ## Segundo checkpoint material — 2026-12-06
 DELTAS-E-CORRECOES: efeito 3.5 de observação de lugar e quatro complementos de fichas/tipos de origem A. Atualização das propostas próprias, sem alteração de fontes proprietárias. AP não homologadas. Inventário estruturado ainda por publicar.
+
+## Terceiro checkpoint e devolução — 2026-12-06
+Checkpoints f6e3c06eec10b85e9615ac169d56f32b114a17b0 e 719ad3b3938fe100d4e6ccf82efc3ac7ae701540. Inventário T10 normalizado: 317 linhas em 55 contextos; não saldo, não número de vitórias. C/D/F, manifesto e prova atualizados. Quatro páginas, oito episódios recuperáveis por remissão, Atlas, Núcleos, correções e complementos efetivos. **Conciliação parcial com retenções localizadas**: revisão visual e integral transversal não demonstrada, efetivo não individualizado em alguns grupos, urd/perfis dependentes, água/abrigo de inverno, geometria/retorno e capacidade/lotação. AP dependem recepção. Somente prefixo preexistente; nenhum original alterado, nenhum temporário. Retorno à central sem liberar nova reserva nem homologação.

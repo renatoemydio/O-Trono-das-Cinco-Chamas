@@ -43,6 +43,21 @@
       "arquivo": "MANIFESTO.json",
       "proprietario": "Central",
       "acao": "rastrear revisões"
+    },
+    {
+      "arquivo": "DELTAS-E-CORRECOES.md",
+      "proprietario": "A/P02/P06, Atlas/elenco",
+      "acao": "incorporar campos e AP fundamentada após recepção"
+    },
+    {
+      "arquivo": "INVENTARIO-T10.json",
+      "proprietario": "Preparação/T10",
+      "acao": "agregar uma vez, sem saldo"
+    },
+    {
+      "arquivo": "VERIFICACAO-CDF.md",
+      "proprietario": "Central",
+      "acao": "receber limites e parte adequada"
     }
   ],
   "fontes": [
@@ -503,5 +518,38 @@
     "sem duplicação de NPC",
     "sem mídia nova",
     "sem publicação de outras reservas"
-  ]
+  ],
+  "quantidade_inventario": {
+    "linhas": 317,
+    "contextos": 55,
+    "por_unidade": {
+      "P02": {
+        "total": 109,
+        "elegível condicional": 101,
+        "retido por lacuna material": 6,
+        "não prêmio": 1,
+        "excluído por duplicidade": 1
+      },
+      "P04": {
+        "total": 32,
+        "não prêmio": 5,
+        "elegível condicional": 24,
+        "retido por lacuna material": 3
+      },
+      "P06": {
+        "total": 85,
+        "retido por lacuna material": 22,
+        "elegível condicional": 59,
+        "não prêmio": 2,
+        "excluído por duplicidade": 2
+      },
+      "P07": {
+        "total": 91,
+        "elegível condicional": 85,
+        "excluído por duplicidade": 3,
+        "retido por lacuna material": 2,
+        "não prêmio": 1
+      }
+    }
+  }
 }
