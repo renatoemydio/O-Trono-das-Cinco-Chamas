@@ -1,0 +1,16 @@
+# Deltas localizados — IV-17-S4-R01
+Propostas, não operação nos proprietários. Fonte IV-16-B5 em 5f9bfbbaf1129fa7702196cc01abd8671e66eb83, pareceres 03/04 e 04/PROVA, precedência página de uso > parecer > pacote > conceito; cânone 1372 e D&D3.5 acima de AP. 
+| Campo | Anterior/conflito | Proposto, prova e efeito |
+|---|---|---|
+| Halven / Oren | Homônimos | S07 guarda Gue9 vs S10 cirurgião Esp3; S08 Mag16 vs S12 Lad8. Papéis/fichas originais provam distinção; não fundir. Vessa/Tavrek e Nereth/Oren apenas remissão mecânica. |
+| S07 ladinos/ponte/frete | CA surpresa sem Des; carga de ponte e frete não provados | Esquiva sobrenatural conserva Des conforme condição; gigantes em terra, blocos MM136–142; LJ112 remo 2–3 Médios, não seis; f retida, alternativa em terra. |
+| S08 ingresso/retirada | Mecanismo de portal e tranca | Portal de viagem, concentração ≤17 rodadas, boca raio3/tranca raio6/centros15m →6m livres; criatura independente, não invocada; Enorme não passa em 1,5m por movimento ordinário; voo não bloqueado. Oren não dispõe de círculo9; muro 1 rodada/NC, não dissipável, d só oposição material própria. Parecer 03/04 e LJ230–231; b suprimida; a/d condicionais. |
+| S09 rangers, peso, dragão | Preparação incompatível e remoção de 90–100kg; presença aterradora 63m | Curar ferimentos leves Rgr2 substitui proteção contra venenos, manter slots (LJ164 e parecer). For12 máximo ~65kg (LJ140); preservar in situ ou meios coletivos reais. MM78 10m×7=70m na edição portuguesa, aplicar a Orvath e Araneth. d suprimida/f retida. |
+| S10 abastecimento | 4 dias sem discriminar auxiliares | 96L/24 rações =4d para seis, 2,67d para nove; 144L/36 =2d para 18; 3×2,4km=7,2km, 2,4h só com capacidade real; 40 PO segregados. |
+| S11 lich/água | Remissão errada do conceito; água e morte definitiva | MM182–184, filactério 120k PO/4800 XP, não exigir ou premiar reaparecimento. 132L/33 rações para 11 =3d; 44L/d; rota seca, galpão e transporte condicionais; marut retido. |
+| S12 transporte | 8 pessoas a 72km/d | LJ112/PDF116 barcaça 8–15 tripulantes a36km/d; veleiro20 a72km/d; corrigir 9/21 incluindo PJ, prazo, custos e socorro; cálculos na página 06. 45PO insuficiente para garantir serviço. |
+| S12e | Kraken de oceano profundo com posição de costa não provada | MM168; reter e até prova de corredor, ecologia, oposição e retirada; sem oponente compensatório. d admite prova em porto se bens chegam e tentativa real existe. |
+| F/carga | Base antiga 24,9+x | F-R02 + IV-F-CARGA-R01 seq2: 23,4–24,9 kg leve, CA16/toque13/sem Des13, deslocamento9m, Esconder-se/Furtividade/Saltar +6. Sete rações 3,5kg +8L≈8kg →34,9–36,4kg antes de recipientes. Corda seda2,5kg →37,4–38,9; cânhamo5kg →39,9–41,4; leve até38kg. Não garantir leve; revalidar carga, marcha, perícias e força real. |
+| XP | Somatórios locais separados; retidos não confundidos com componentes | 36 chaves únicas; ND situado nulo até prova; e S12 fora da soma; não repetir 99 chaves P3, não atribuir XP. |
+ 
+As remissões a Atlas BASE-REGIONAL, ROTAS, NORTE, DELIMBIYR, COSTA, SUL, MAR e IV-INT-R02 mantêm autoridade; AP não prova local exato, serviço, jurisdição ou presença. T0 apenas parâmetro. Consultas dirigidas a LJ/LM/MM, pareceres e fontes regionais, não nova auditoria integral de fichas, mapa visual, bibliografia ausente ou motor.
