@@ -10,3 +10,6 @@ S10 publicado e relido em 3d252575c2cfde9d04bc60d91b7992dc8b95c43b, blob 0243359
 
 ## Checkpoint 3 — em produção
 S11 publicado e relido em f30225d3c4f894f6b244b5104e07d22bbf217de8, blob 47c9e138309dd5a29b5a669e6d6e7747f855e0f9. HEAD a784893a3b10d0999b61273757698ebd88f75334. S12.md desenvolvido, variante retida e implantação marítima condicionada. Próximo: FICHAS.md, quadro calculado, revisão e parecer.
+
+## Checkpoint 4 — material entregue, condicional à central
+S12 publicado e relido em f936482df30385f83241c84f870942e9aa886a89 (blob f981fd573f0f40c030ade3ea02489f364f9a89bc). HEAD anterior 11f1b2377890cc4c67d2f8aa236828f538e74214. Produtos: S10.md, S11.md, S12.md, FICHAS.md (blocos AP, remissões e escolhas condicionadas), PROVA.md (cálculo, teste local, contraprova, fontes e parecer individual). 3/3 desenvolvidos documentalmente, 0/3 certificados prontos. 18 chaves brutas, 12 M/R não retidas, seis ND≥11 já existentes no inventário 15-B5; duas retidas, quatro H/C sem ND demonstrado. Nenhum XP de percurso territorial certificado; T10 global não resolvido. Central recebe e decide, IV-INT-R02 e aceite mantidos; revisar implantação, acessos, meios e fichas antes de oferecer. Não iniciar jogo, outro lote ou alterar outros prefixos. Publicação sem força com pai real, escopo comparado e releitura. Sem temporários criados.
