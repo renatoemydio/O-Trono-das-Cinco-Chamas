@@ -1,5 +1,7 @@
 # IV-CAP — Complementação material dirigida de capacidade (seis reservas exclusivas)
 
+**Ordem histórica encerrada em 06/12/2026.** [Recepção IV-11](LOTE-IV-11-RECEBIMENTO.md) e [deliberação adaptativa](DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md) prevalecem sobre prova matemática integral e simulação antecipada do PJ. Não reexecutar.
+
 Ordem de direção 06/12/2026. Campanha O Trono das Cinco Chamas, UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163, https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas. Base bb8be90d77d571125cf8b88d1ec03bdbc84e3854. Leia [recepção IV-10](LOTE-IV-10-RECEBIMENTO.md), [fila](../../preparacao/producao/FILA-CICLO-IV.json), [coordenação](../../preparacao/producao/integracoes/IV-CAP/README.md), RETOMADA, mandato, 06C/03, 08/03–05, protocolo, Método V7.2, Preparação de Aventuras/Aventuras Secundárias V7.2, matrizes C/D/F e contratos V2. Gerador documental 5.6.0 (9553cca49a09e5777e18cf09861cc63b59f3e1f2), método V7.2 adotado, arquitetura V2.2. **A conversa executa somente o ID expressamente indicado pelo jogador e confirmado na fila/REGISTRO.** Não execute os demais recortes nem se torne integrador. Chat padrão, Work só impedimento técnico concreto delimitado após alternativas em Chat. Não consultar O Segundo Despertar.
 
 ## Fundamento e missão comum

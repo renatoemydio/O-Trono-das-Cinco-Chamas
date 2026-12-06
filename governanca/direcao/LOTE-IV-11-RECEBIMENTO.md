@@ -1,0 +1,14 @@
+# LOTE-IV-11-RECEBIMENTO — IV-CAP recebida; aplicação da condução adaptativa
+
+06/12/2026. Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Corte e55de909d544ced3153132487865d9ee306bf0fc, árvore 76cae91cc450afec8fce273a29d602dba4fe3a8e; autorização 1936d35fb51d86d4473f28be11c49b5fcf5eb05b. Seis devoluções conferidas; 52 novos produtos em 58 caminhos (52 novos e seis registros atualizados). A revisão adicional após a primeira conferência modificou cinco arquivos do recorte ALTA-SUL; o manifesto usa o corte mais recente. [Manifesto](../../preparacao/producao/integracoes/IV-CAP/RECEPCAO-IV-11.json). Conferência estrutural e dos registros, não auditoria integral de fichas, AP, regras e conteúdo. Reservas encerradas administrativamente, produtos preservados, integração/aceite individual não realizados.
+
+| Reserva | Produtos | Resultado |
+| --- | ---: | --- |
+| [IV-CAP-INI-R01](../../preparacao/producao/integracoes/IV-CAP/INI/REGISTRO.md) | 8 | Seis aventuras complementadas, implantação/meios e 18 linhas incrementais; preservar matéria e arbitragem local, sem exigir itinerário até L4. |
+| [IV-CAP-M1-R01](../../preparacao/producao/integracoes/IV-CAP/M1/REGISTRO.md) | 10 | Seis adendos e deltas, 24 chaves preexistentes; sem exigir saldo hipotético L8. |
+| [IV-CAP-M2-R01](../../preparacao/producao/integracoes/IV-CAP/M2/REGISTRO.md) | 10 | Seis adendos e deltas; retenções específicas de habitat/implantação, sem concatenação obrigatória das faixas. |
+| [IV-CAP-ALTA-A-R01](../../preparacao/producao/integracoes/IV-CAP/ALTA-A/REGISTRO.md) | 8 | Três adendos e quatro localizadores AP; preservar situações e limites reais. |
+| [IV-CAP-ALTA-B-R01](../../preparacao/producao/integracoes/IV-CAP/ALTA-B/REGISTRO.md) | 7 | Três adendos; não fixar prêmios por equivalências hipotéticas; variantes retidas. |
+| [IV-CAP-ALTA-SUL-R01](../../preparacao/producao/integracoes/IV-CAP/ALTA-SUL/REGISTRO.md) | 9 | Quatro adendos, conexões e complementos finais de S12; condições singulares de transporte/custódia/retorno, sem projetar despesas do protagonista. |
+
+[Deliberação de condução adaptativa](DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md) registra a instrução do jogador: substitui o teste obrigatório de percurso/XP encadeado pela avaliação contextual de dificuldade, oferta plausível e ajuste durante/entre sessões. Mantém objetivo nível20+ na culminação, composição, regras, autonomia, preparação integral e método V7.2. Base do PJ: biografia, elfo do sol ranger1, 340 PO para equipamento inicial. Ficha/logística pertinentes à arbitragem real, não previsão permanente. Nenhuma declaração retroativa de suficiência matemática. Não reabrir as seis reservas; central integra material útil e conserva retenções específicas. Nenhuma nova reserva, publicação canônica, arte definitiva, homologação ou jogo.

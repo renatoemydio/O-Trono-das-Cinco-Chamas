@@ -35,8 +35,8 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "correcao-material-capacidade",
-    "condition": "IV-10: R04 recebida com 5 produtos; 169 blobs anteriores preservados. T10 não demonstrado. Seis reservas IV-CAP para complementos orgânicos de oferta e implantação nas secundárias existentes, sem repetir cálculo genérico. Sem publicação canônica, geração definitiva, 19–21, homologação ou jogo."
+    "state": "integracao-material-conducao-adaptativa",
+    "condition": "IV-11: 52 produtos e seis devoluções recebidos administrativamente. Meta nível20+ na culminação como objetivo de projeto, não roteiro/garantia. Base preparatória: biografia, elfo do sol ranger1, orçamento inicial de equipamento 340 PO. Ficha/logística somente quando efetivamente pertinentes. Sem prova obrigatória de XP encadeado; integração material, preparação continuada e dependências reais pendentes. Nenhuma nova reserva ativa; sem publicação canônica, mídia definitiva, 19–21, homologação ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
@@ -454,7 +454,7 @@
         }
       }
     ],
-    "preparation_rule": "IV-INT-R04 encerrada. Seis recortes propositivos exclusivos de correção material IV-CAP, fora das 50 unidades originais; central única integradora. Não reabrir seleção, alterar contagem, rebaixar meta ou escrever proprietários. Depois da recepção, central autoriza prova global única e publicação conforme resultado.",
+    "preparation_rule": "IV-CAP encerrada; central única integradora. Deliberação adaptativa de 06/12 prevalece: T09/T10 aferem viabilidade contextual, oferta e equilíbrio aproximado, com ajuste durante/entre sessões; não exigir percurso fechado, XP/nível em marcos ou simulação de ficha futura. Cálculos anteriores preservados como diagnóstico histórico. Não abrir nova prova quantitativa; conciliar material útil e publicar por contrato quando autorizado.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
@@ -634,7 +634,7 @@
       {
         "id": "IV-CAP-INI-R01",
         "owner": "Produtor INI — correção material de capacidade",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
         "scope": "B1: seis secundárias de partida; Delimbiyr, Ardeep e acessos iniciais; corrigir oferta 1–3 e implantação do primeiro segmento.",
@@ -646,14 +646,29 @@
         "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
         "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-CAP/INI/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-CAP/INI/REGISTRO.md",
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "8b4dfd146f2f40b9f67634a95631818cbaf6c01c"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "returned_to": "central de direção",
+        "result": "Devolução documental recebida com ressalvas. Seis aventuras complementadas, implantação/meios e 18 linhas incrementais; preservar matéria e arbitragem local, sem exigir itinerário até L4.",
+        "delivery": {
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "8b4dfd146f2f40b9f67634a95631818cbaf6c01c",
+          "new_products": 8,
+          "manifest": "preparacao/producao/integracoes/IV-CAP/RECEPCAO-IV-11.json",
+          "accepted_for_integration": true,
+          "partial": true,
+          "summary": "Recepção administrativa; integração material e aceite individual pendentes. Seis aventuras complementadas, implantação/meios e 18 linhas incrementais; preservar matéria e arbitragem local, sem exigir itinerário até L4."
         }
       },
       {
         "id": "IV-CAP-M1-R01",
         "owner": "Produtor M1 — correção material de capacidade",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
         "scope": "B2: seis secundárias de faixa indicativa 4–7; conexão entre oferta inicial e circuitos médios.",
@@ -665,14 +680,29 @@
         "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
         "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-CAP/M1/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-CAP/M1/REGISTRO.md",
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "77db5bc05956f27d4ba69df2c76425fcc2ca8824"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "returned_to": "central de direção",
+        "result": "Devolução documental recebida com ressalvas. Seis adendos e deltas, 24 chaves preexistentes; sem exigir saldo hipotético L8.",
+        "delivery": {
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "77db5bc05956f27d4ba69df2c76425fcc2ca8824",
+          "new_products": 10,
+          "manifest": "preparacao/producao/integracoes/IV-CAP/RECEPCAO-IV-11.json",
+          "accepted_for_integration": true,
+          "partial": true,
+          "summary": "Recepção administrativa; integração material e aceite individual pendentes. Seis adendos e deltas, 24 chaves preexistentes; sem exigir saldo hipotético L8."
         }
       },
       {
         "id": "IV-CAP-M2-R01",
         "owner": "Produtor M2 — correção material de capacidade",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
         "scope": "B3/B4: quatro secundárias de faixa 8–11 e duas de faixa 12–14; continuidade intermediária.",
@@ -686,14 +716,29 @@
         "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
         "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-CAP/M2/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-CAP/M2/REGISTRO.md",
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "ca7d8953407f69855d35221f33d5d7c9bfdfd538"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "returned_to": "central de direção",
+        "result": "Devolução documental recebida com ressalvas. Seis adendos e deltas; retenções específicas de habitat/implantação, sem concatenação obrigatória das faixas.",
+        "delivery": {
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "ca7d8953407f69855d35221f33d5d7c9bfdfd538",
+          "new_products": 10,
+          "manifest": "preparacao/producao/integracoes/IV-CAP/RECEPCAO-IV-11.json",
+          "accepted_for_integration": true,
+          "partial": true,
+          "summary": "Recepção administrativa; integração material e aceite individual pendentes. Seis adendos e deltas; retenções específicas de habitat/implantação, sem concatenação obrigatória das faixas."
         }
       },
       {
         "id": "IV-CAP-ALTA-A-R01",
         "owner": "Produtor ALTA-A — correção material de capacidade",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
         "scope": "B5 S05/S06/S09, circuito Delimbiyr–Ardeep–Secomber–Água Ruidosa.",
@@ -707,14 +752,29 @@
         "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
         "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-CAP/ALTA-A/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-CAP/ALTA-A/REGISTRO.md",
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "60be5141e466f11e88f728b7f7f1fdb92ed980b8"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "returned_to": "central de direção",
+        "result": "Devolução documental recebida com ressalvas. Três adendos e quatro localizadores AP; preservar situações e limites reais.",
+        "delivery": {
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "60be5141e466f11e88f728b7f7f1fdb92ed980b8",
+          "new_products": 8,
+          "manifest": "preparacao/producao/integracoes/IV-CAP/RECEPCAO-IV-11.json",
+          "accepted_for_integration": true,
+          "partial": true,
+          "summary": "Recepção administrativa; integração material e aceite individual pendentes. Três adendos e quatro localizadores AP; preservar situações e limites reais."
         }
       },
       {
         "id": "IV-CAP-ALTA-B-R01",
         "owner": "Produtor ALTA-B — correção material de capacidade",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
         "scope": "B5 S01/S10/S11, circuito Vau da Adaga–Dragonspear–Boareskyr.",
@@ -727,14 +787,29 @@
         "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
         "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/REGISTRO.md",
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "594a59975376816521ef7b81ec2f2a54dfeac679"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "returned_to": "central de direção",
+        "result": "Devolução documental recebida com ressalvas. Três adendos; não fixar prêmios por equivalências hipotéticas; variantes retidas.",
+        "delivery": {
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "594a59975376816521ef7b81ec2f2a54dfeac679",
+          "new_products": 7,
+          "manifest": "preparacao/producao/integracoes/IV-CAP/RECEPCAO-IV-11.json",
+          "accepted_for_integration": true,
+          "partial": true,
+          "summary": "Recepção administrativa; integração material e aceite individual pendentes. Três adendos; não fixar prêmios por equivalências hipotéticas; variantes retidas."
         }
       },
       {
         "id": "IV-CAP-ALTA-SUL-R01",
         "owner": "Produtor ALTA-SUL — correção material de capacidade",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
         "scope": "B5 S02/S03/S04/S12, circuito meridional e seus acessos mercantis/fluviais/marítimos.",
@@ -748,8 +823,23 @@
         "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
         "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-CAP/ALTA-SUL/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-CAP/ALTA-SUL/REGISTRO.md",
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "9e30f21ad00c7b730e81d827c9b6427f3740e949"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "returned_to": "central de direção",
+        "result": "Devolução documental recebida com ressalvas. Quatro adendos, conexões e complementos finais de S12; condições singulares de transporte/custódia/retorno, sem projetar despesas do protagonista.",
+        "delivery": {
+          "review_cut": "e55de909d544ced3153132487865d9ee306bf0fc",
+          "record_git_blob": "9e30f21ad00c7b730e81d827c9b6427f3740e949",
+          "new_products": 9,
+          "manifest": "preparacao/producao/integracoes/IV-CAP/RECEPCAO-IV-11.json",
+          "accepted_for_integration": true,
+          "partial": true,
+          "summary": "Recepção administrativa; integração material e aceite individual pendentes. Quatro adendos, conexões e complementos finais de S12; condições singulares de transporte/custódia/retorno, sem projetar despesas do protagonista."
         }
       }
     ]

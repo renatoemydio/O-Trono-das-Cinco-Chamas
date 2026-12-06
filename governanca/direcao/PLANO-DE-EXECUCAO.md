@@ -120,3 +120,8 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Sétima recepção — passagem à conciliação IV-17, 06/12/2026
 
 [LOTE-IV-07-RECEBIMENTO](LOTE-IV-07-RECEBIMENTO.md). Produção narrativa inicial materialmente devolvida, sem prontidão. Dez recortes propositivos exclusivos de conciliação (IV-17) e quatro preparações visuais (IV-18) autorizados, central é única integradora. Não reabrir elaboração/pesquisa por rotina. Consolidar versões recuperáveis, fichas/deltas, prova local, condições de acesso e processos; depois prova global T09/T10/Q8 e publicação oficial, geração/adoção de mídia adequada, etapas 19–21 por decisão posterior. Mídia capacidade verificada, controle de acesso ressalvado; sem alteração de permissões.
+
+
+## Deliberação adaptativa — 06/12/2026
+
+[Recepção IV-11](LOTE-IV-11-RECEBIMENTO.md) e [deliberação](DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md). Seis IV-CAP encerradas; T09/T10: viabilidade contextual e capacidade de ajuste durante/entre sessões, sem prova integral de XP, níveis, itinerário ou logística antecipada do PJ. Meta nível20+ na culminação, composição e preparação integral preservadas. Central concilia matéria útil, sem nova revisão geral de XP; sem homologação ou jogo.
