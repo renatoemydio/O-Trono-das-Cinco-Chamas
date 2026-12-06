@@ -1,0 +1,717 @@
+{
+  "reserva": "IV-CAP-M2-R01",
+  "campanha": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "data": "2026-12-06",
+  "base_ordem": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+  "checkpoint_materia": "984a981840eaf9e1a96101aaf603b84754d2b1bf",
+  "pai_real_do_fecho": "0d2fefc0628fb9814c9afc7578f93ce6036e4a2f",
+  "prefixo": "preparacao/producao/integracoes/IV-CAP/M2/",
+  "estado": "devolvida_para_recepcao_central_com_limites_nao_homologada",
+  "escopo": {
+    "secundarias": [
+      "B3-01",
+      "B3-02",
+      "B3-03",
+      "B3-04",
+      "B4-A",
+      "B4-B"
+    ],
+    "novas_aventuras": 0,
+    "novas_criaturas": 0,
+    "primarias": "referencias de contribuição e acesso, sem edição",
+    "produtos": 10,
+    "registro": "preparacao/producao/integracoes/IV-CAP/M2/REGISTRO.md"
+  },
+  "produtos_fixados": [
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/M2/B3-01-ADENDO.md",
+      "blob": "10bd7c5cda940b15cdbeb635c76230a342e6d817",
+      "checkpoint": "984a981840eaf9e1a96101aaf603b84754d2b1bf"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/M2/B3-02-ADENDO.md",
+      "blob": "766af469edb1350a26857ebe0d09b8fb11a2e8cd",
+      "checkpoint": "984a981840eaf9e1a96101aaf603b84754d2b1bf"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/M2/B3-03-ADENDO.md",
+      "blob": "aa1afef5f115b7e9170b60dbb97d3dacd86c01b8",
+      "checkpoint": "984a981840eaf9e1a96101aaf603b84754d2b1bf"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/M2/B3-04-ADENDO.md",
+      "blob": "1933a6f1e2b39a07b26f3d993e097da456d73d8e",
+      "checkpoint": "984a981840eaf9e1a96101aaf603b84754d2b1bf"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/M2/B4-A-ADENDO.md",
+      "blob": "e1dbb229a0f775c892eb17e065d7ffb27e693d0f",
+      "checkpoint": "984a981840eaf9e1a96101aaf603b84754d2b1bf"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/M2/B4-B-ADENDO.md",
+      "blob": "b32b5fd5e136e8e6950ed091449f82a7e0b8e40c",
+      "checkpoint": "984a981840eaf9e1a96101aaf603b84754d2b1bf"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/M2/DELTAS.md",
+      "blob": "847752cbd4774e2d8c19248bd4815f16ff7c86d6",
+      "checkpoint": "fecho desta reserva"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/M2/INVENTARIO-INCREMENTAL.json",
+      "blob": "22e2c1cb2a52a6b0f669b2929a733af8d53433c5",
+      "checkpoint": "fecho desta reserva"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/M2/PROVA-LOCAL.md",
+      "blob": "287715335391f05d7bee651341d9043ae43bcc8d",
+      "checkpoint": "fecho desta reserva"
+    }
+  ],
+  "manifesto_e_registro": "Autorreferência excluída dos hashes internos; árvore do commit de fecho fixa ambos. 9 produtos pinados + este manifesto + atualização REGISTRO.",
+  "fontes_ancoradas": {
+    "atlas/ROTAS-REGIONAIS.md": "3ea84878ec5cf670d97b46a67949e58f788b8b96",
+    "atlas/regioes/DELIMBIYR.md": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+    "atlas/regioes/NORTE.md": "0efb6c840165a8fa9592a4a181f21c62211e7a51",
+    "atlas/regioes/SUL.md": "fa7ca981181404add3f345975d5052f09cc94270",
+    "governanca/direcao/LOTE-IV-10-RECEBIMENTO.md": "fb649ca4211edbb319f083d93438857b1028678e",
+    "governanca/direcao/PROMPT-IV-CAPACIDADE.md": "3e9a93aa7e531e1e76e7f79fbb44b89b82413e82",
+    "preparacao/producao/integracoes/IV-17/C/P05.md": "c547b24e918cc0ec6e23b6b0182b19211060e69c",
+    "preparacao/producao/integracoes/IV-17/S2/B3-01.md": "45925e9bc3f41d27c76fc12d2e17db8c2759b415",
+    "preparacao/producao/integracoes/IV-17/S2/B3-02.md": "5760ab937e7435d33c4e1ca21c8914ef9ab3952d",
+    "preparacao/producao/integracoes/IV-17/S2/B3-03.md": "c488e8b22518d1e4c0350bdccb981cd1090cdfc9",
+    "preparacao/producao/integracoes/IV-17/S2/B3-04.md": "1496add00c4b1e067e433ad9c3aa54553d550235",
+    "preparacao/producao/integracoes/IV-17/S2/B4-A.md": "8e645f6e89833f227f06cee0848e4482aa68688a",
+    "preparacao/producao/integracoes/IV-17/S2/B4-B.md": "3b4115791be8a090af0a0c99c6dc24bf5ce82d38",
+    "preparacao/producao/integracoes/IV-17/S2/DELTAS.md": "fd983958c0fb8f40036e988cb2b98cb593c6da48",
+    "preparacao/producao/integracoes/IV-17/S2/INVENTARIO.json": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+    "preparacao/producao/integracoes/IV-17/S2/MANIFESTO.json": "bc7373f717e32646dd1f7651ea57f8e7d0456fb7",
+    "preparacao/producao/integracoes/IV-17/S2/PROVA-LOCAL.md": "a0413e069ac3055e91fb2aac3a83aa8f4d143b22",
+    "preparacao/producao/integracoes/IV-17/S2/REGISTRO.md": "e62f6be5f6e91cf6856c46b77ab2f3d76e0fda14",
+    "preparacao/producao/integracoes/IV-INT-R03/01-TABELA-XP.json": "afc4f5b02342fb11df810099ac1548d573bf9474",
+    "preparacao/producao/integracoes/IV-INT-R03/02-INVENTARIO-A-B-C-META.json": "ac334e7d22e1d54e63208632d1225894a9b99f77",
+    "preparacao/producao/integracoes/IV-INT-R03/02-INVENTARIO-A-B-C.jsonl": "fe9b75be6d3c90f635ad1705e18a277c6636c51b",
+    "preparacao/producao/integracoes/IV-INT-R03/04-INVENTARIO-D2-S-META.json": "afcc1c7c824c482782442abd50049a5f96995073",
+    "preparacao/producao/integracoes/IV-INT-R03/04-INVENTARIO-D2-S.jsonl": "554adc98e86cef17f034d3974ae3dd8c3883695d",
+    "preparacao/producao/integracoes/IV-INT-R03/05C-VINCULOS-E-EXCLUSOES.json": "05515dada3e8a7110b6654e6a7db91fbb71600f6",
+    "preparacao/producao/integracoes/IV-INT-R03/06-INTEGRACAO-MATERIAL.md": "908b5cede97c0653c20f2ed77b60091c8497b2e9",
+    "preparacao/producao/integracoes/IV-INT-R03/06A-Q8-Q13-IMPLANTACAO.md": "71d7c0cfa7ea95ce8c26f4af52c257184a55dd32",
+    "preparacao/producao/integracoes/IV-INT-R03/07-MANIFESTO-PROPRIETARIOS.json": "709ef140c19c8d5ddd417b25a1ab100752043a64",
+    "preparacao/producao/integracoes/IV-INT-R03/07A-ALVOS-PROPOSITIVOS.json": "470f2df1bf73bcf93e13d40f62a8bb38b8293606",
+    "preparacao/producao/integracoes/IV-INT-R03/08-PROVAS-GLOBAIS.md": "68c68c4a18199980f8f5312f7c0a3b4a114f977d",
+    "preparacao/producao/integracoes/IV-INT-R03/09-HORIZONTE-E-VISUAIS.md": "24624e33881581630f0aea472beb82436e887369",
+    "preparacao/producao/integracoes/IV-INT-R04/01-MATRIZ-SITUADA.json": "21dda395eeb761421736e320eed041e568e36625",
+    "preparacao/producao/integracoes/IV-INT-R04/02-BUSCA-E-RESULTADOS.json": "3e7358d3cbb99f5d4e103f12321e38a24cf354c7",
+    "preparacao/producao/integracoes/IV-INT-R04/03-SUPLEMENTO-BUSCA.json": "b0f80afa52dcf290d82f466fbb84d1abc8e752c6",
+    "preparacao/producao/integracoes/IV-INT-R04/04-ITINERARIOS-E-CONTRAPROVAS.md": "3adc32a0f4990daf9b90c877f12d5016cc10f2b7",
+    "preparacao/producao/integracoes/IV-INT-R04/05-DELTAS-E-PARECER.md": "54977c34f6b7536649a9f215fe82213eb5f98ce1"
+  },
+  "fontes_originais": [
+    {
+      "unidade": "B3-01",
+      "fonte": {
+        "pacote": "preparacao/producao/unidades/IV-16-B3/01/01-B3-01.md",
+        "blob": "d0e3402828f6c2c535447693c1618678a31dbbf7",
+        "parecer": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+        "blob_parecer": "610f8c234e5b33fcf728910f340b79a576464262",
+        "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+        "secao": "Antecedentes, agentes e relógio; Implantação e mapa local AP; Condução; Fichas próprias e uso; Prova local; Adendo de verificação e uso dependente",
+        "paginas": "MM pp192–193/PDF196–197; LM p38/PDF42, tabela 2–6"
+      }
+    },
+    {
+      "unidade": "B3-02",
+      "fonte": {
+        "pacote": "preparacao/producao/unidades/IV-16-B3/01/02-B3-02.md",
+        "blob": "c30ef15b92b2b9ce39276160f1edc1385c761aee",
+        "parecer": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+        "blob_parecer": "610f8c234e5b33fcf728910f340b79a576464262",
+        "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+        "secao": "Antecedentes e situação; Região e microimplantação AP; Situações de condução; Efeitos, recuperação e meios; Fichas e mecânica; Prova e limites; Adendo de verificação e uso dependente",
+        "paginas": "LdJ p198/PDF202; LM p38/PDF42, tabela 2–6"
+      }
+    },
+    {
+      "unidade": "B3-03",
+      "fonte": {
+        "pacote": "preparacao/producao/unidades/IV-16-B3/02/01-B3-03.md",
+        "blob": "4d33722db3aeb6a280373c2bf491dda417d9034a",
+        "parecer": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+        "blob_parecer": "4426a6000b4af75931832c1a5af063fc1c98e138",
+        "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+        "secao": "§§1–6, O que está acontecendo; Implantação; Condução; Estatísticas; Recursos; Prova própria",
+        "paginas": "MM pp139–140/PDF143–144; LM p38/PDF42, tabela 2–6"
+      }
+    },
+    {
+      "unidade": "B3-04",
+      "fonte": {
+        "pacote": "preparacao/producao/unidades/IV-16-B3/02/02-B3-04.md",
+        "blob": "74e06eac036869ca845947f75f4a833fdf8b38d2",
+        "parecer": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+        "blob_parecer": "4426a6000b4af75931832c1a5af063fc1c98e138",
+        "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+        "secao": "Antecedentes e estado preparado; Implantação e mapas de condução; Prosa de condução; Fichas completas; Recursos; Prova local",
+        "paginas": "MM pp131–132/PDF135–136; LM p304/PDF308; LM p38/PDF42, tabela 2–6"
+      }
+    },
+    {
+      "unidade": "B4-A",
+      "fonte": {
+        "pacote": "preparacao/producao/unidades/IV-16-B4/01-AVENTURA.md",
+        "blob": "b7542476d90aa916db996674cf5275de95254d91",
+        "parecer": "preparacao/producao/unidades/IV-16-B4/03-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob_parecer": "e395d82dcde8f632cf53e16e9ba1677497b7feee",
+        "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+        "secao": "§§1–7, Bastidores; Implantação; Situações A1–A4; Processos; Antecedente mágico; Dossiês; Economia/oposição/saída",
+        "paginas": "MM p54/PDF58; LJ pp171–172/182–183; LM p38/PDF42, tabela 2–6"
+      }
+    },
+    {
+      "unidade": "B4-B",
+      "fonte": {
+        "pacote": "preparacao/producao/unidades/IV-16-B4/02-AVENTURA.md",
+        "blob": "48460e243f26479a9f7726bc67913daacca5f217",
+        "parecer": "preparacao/producao/unidades/IV-16-B4/03-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob_parecer": "e395d82dcde8f632cf53e16e9ba1677497b7feee",
+        "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+        "secao": "§§1–8, História; Geografia; Situações B0–B4/retorno; Cronologia; Dossiês; Arbitragem; Viabilidade/contraprova numérica; Resolução",
+        "paginas": "MM pp253–254/PDF257–258; LM pp86–93,303–304; LM p38/PDF42, tabela 2–6"
+      }
+    }
+  ],
+  "regras": [
+    "LM3.5 pp36–42, p38 tabela2–6, p40",
+    "LJ3.5 carga, marcha, perícias, magia, serviços",
+    "MM3.5 medusa, gárgula, glabrezu, gigantes das colinas e verme do gelo pp253–254",
+    "CC Faerûn pp172–175,222–229; Atlas NORTE/SUL/DELIMBIYR e ROTAS; FP p85",
+    "Método V7.2, Matrizes C/D/F, P3/08/03–05, 06C/03, contratos V2"
+  ],
+  "parecer": {
+    "C": "seis núcleos preservados; AP material em cada adendo",
+    "D": "rotas e estados distintos; sem ligação L8–L12–L15 demonstrada",
+    "F": "meios e custos condicionais, sem alterar ficha ou fichas de oposição",
+    "T09": "local condicionado, não vitória garantida",
+    "T10": "não demonstrado; déficits e interfaces no PROVA-LOCAL"
+  },
+  "retencoes": [
+    "B4-Bc ND12 continua R: prova singular de habitat, alimentação, estação, implantação e retorno necessária; não incluir em E.",
+    "B4-B retorno lento somente com cache/fonte/abrigo/carga e marcha demonstrados.",
+    "B3-01 restauração integral exige financiamento/consentimento/serviço; custódia independente.",
+    "B3-02 dissipação condicionada a recursos e resultado; não presumir libertação.",
+    "B4-A oposição planar e serviços condicionados, não exigir combate.",
+    "Seis candidatos C não são ND publicados ou créditos fixos; recepção e adjudicação independente. Nenhum XP real."
+  ],
+  "alvos_propositivos": [
+    {
+      "origem": "preparacao/producao/integracoes/IV-CAP/M2/B3-01-ADENDO.md",
+      "alvo": "aventuras/secundarias/B3-01.md",
+      "acao": "integracao posterior exclusiva da central, sem escrever proprietário"
+    },
+    {
+      "origem": "preparacao/producao/integracoes/IV-CAP/M2/B3-02-ADENDO.md",
+      "alvo": "aventuras/secundarias/B3-02.md",
+      "acao": "integracao posterior exclusiva da central, sem escrever proprietário"
+    },
+    {
+      "origem": "preparacao/producao/integracoes/IV-CAP/M2/B3-03-ADENDO.md",
+      "alvo": "aventuras/secundarias/B3-03.md",
+      "acao": "integracao posterior exclusiva da central, sem escrever proprietário"
+    },
+    {
+      "origem": "preparacao/producao/integracoes/IV-CAP/M2/B3-04-ADENDO.md",
+      "alvo": "aventuras/secundarias/B3-04.md",
+      "acao": "integracao posterior exclusiva da central, sem escrever proprietário"
+    },
+    {
+      "origem": "preparacao/producao/integracoes/IV-CAP/M2/B4-A-ADENDO.md",
+      "alvo": "aventuras/secundarias/B4-A.md",
+      "acao": "integracao posterior exclusiva da central, sem escrever proprietário"
+    },
+    {
+      "origem": "preparacao/producao/integracoes/IV-CAP/M2/B4-B-ADENDO.md",
+      "alvo": "aventuras/secundarias/B4-B.md",
+      "acao": "integracao posterior exclusiva da central, sem escrever proprietário"
+    }
+  ],
+  "calculos": {
+    "b301": {
+      "entrada": 28000,
+      "saida": 33200,
+      "passos": [
+        {
+          "chave": "B3-01a/b",
+          "ND": [
+            8,
+            7
+          ],
+          "nivel_anterior": 8,
+          "bruto": 4000,
+          "divisor": 1,
+          "ganho": 4000,
+          "antes": 28000,
+          "depois": 32000,
+          "nivel_novo": 8
+        },
+        {
+          "chave": "B3-01c C",
+          "ND": [
+            6
+          ],
+          "nivel_anterior": 8,
+          "bruto": 1200,
+          "divisor": 1,
+          "ganho": 1200,
+          "antes": 32000,
+          "depois": 33200,
+          "nivel_novo": 8
+        }
+      ]
+    },
+    "b302": {
+      "entrada": 28000,
+      "saida": 32800,
+      "passos": [
+        {
+          "chave": "B3-02a",
+          "ND": [
+            9
+          ],
+          "nivel_anterior": 8,
+          "bruto": 3600,
+          "divisor": 1,
+          "ganho": 3600,
+          "antes": 28000,
+          "depois": 31600,
+          "nivel_novo": 8
+        },
+        {
+          "chave": "B3-02b C",
+          "ND": [
+            6
+          ],
+          "nivel_anterior": 8,
+          "bruto": 1200,
+          "divisor": 1,
+          "ganho": 1200,
+          "antes": 31600,
+          "depois": 32800,
+          "nivel_novo": 8
+        }
+      ]
+    },
+    "b303": {
+      "entrada": 28000,
+      "saida": 32400,
+      "passos": [
+        {
+          "chave": "B3-03a/b",
+          "ND": [
+            7,
+            7
+          ],
+          "nivel_anterior": 8,
+          "bruto": 3200,
+          "divisor": 1,
+          "ganho": 3200,
+          "antes": 28000,
+          "depois": 31200,
+          "nivel_novo": 8
+        },
+        {
+          "chave": "B3-03c C",
+          "ND": [
+            6
+          ],
+          "nivel_anterior": 8,
+          "bruto": 1200,
+          "divisor": 1,
+          "ganho": 1200,
+          "antes": 31200,
+          "depois": 32400,
+          "nivel_novo": 8
+        }
+      ]
+    },
+    "b304": {
+      "entrada": 28000,
+      "saida": 32600,
+      "passos": [
+        {
+          "chave": "B3-04a:G1…G5 (concessão única)",
+          "ND": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "nivel_anterior": 8,
+          "bruto": 3000,
+          "divisor": 1,
+          "ganho": 3000,
+          "antes": 28000,
+          "depois": 31000,
+          "nivel_novo": 8
+        },
+        {
+          "chave": "B3-04c C",
+          "ND": [
+            7
+          ],
+          "nivel_anterior": 8,
+          "bruto": 1600,
+          "divisor": 1,
+          "ganho": 1600,
+          "antes": 31000,
+          "depois": 32600,
+          "nivel_novo": 8
+        }
+      ]
+    },
+    "carry": {
+      "entrada": 35000,
+      "saida": 40700,
+      "passos": [
+        {
+          "chave": "B3-04a:G1…G5",
+          "ND": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "nivel_anterior": 8,
+          "bruto": 3000,
+          "divisor": 1,
+          "ganho": 3000,
+          "antes": 35000,
+          "depois": 38000,
+          "nivel_novo": 9
+        },
+        {
+          "chave": "B3-04c C",
+          "ND": [
+            7
+          ],
+          "nivel_anterior": 9,
+          "bruto": 1350,
+          "divisor": 1,
+          "ganho": 1350,
+          "antes": 38000,
+          "depois": 39350,
+          "nivel_novo": 9
+        },
+        {
+          "chave": "P05 C14-M-03:pudim-negro",
+          "ND": [
+            7
+          ],
+          "nivel_anterior": 9,
+          "bruto": 1350,
+          "divisor": 1,
+          "ganho": 1350,
+          "antes": 39350,
+          "depois": 40700,
+          "nivel_novo": 9
+        }
+      ]
+    },
+    "delimbiyr": {
+      "entrada": 28000,
+      "saida": 34200,
+      "passos": [
+        {
+          "chave": "B3-04a:G1…G5",
+          "ND": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "nivel_anterior": 8,
+          "bruto": 3000,
+          "divisor": 1,
+          "ganho": 3000,
+          "antes": 28000,
+          "depois": 31000,
+          "nivel_novo": 8
+        },
+        {
+          "chave": "B3-04c C",
+          "ND": [
+            7
+          ],
+          "nivel_anterior": 8,
+          "bruto": 1600,
+          "divisor": 1,
+          "ganho": 1600,
+          "antes": 31000,
+          "depois": 32600,
+          "nivel_novo": 8
+        },
+        {
+          "chave": "P05 C14-M-03:pudim-negro",
+          "ND": [
+            7
+          ],
+          "nivel_anterior": 8,
+          "bruto": 1600,
+          "divisor": 1,
+          "ganho": 1600,
+          "antes": 32600,
+          "depois": 34200,
+          "nivel_novo": 8
+        }
+      ]
+    },
+    "delimbiyr2": {
+      "entrada": 35000,
+      "saida": 37850,
+      "passos": [
+        {
+          "chave": "B3-04a:G1…G5",
+          "ND": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "nivel_anterior": 8,
+          "bruto": 3000,
+          "divisor": 2,
+          "ganho": 1500,
+          "antes": 35000,
+          "depois": 36500,
+          "nivel_novo": 9
+        },
+        {
+          "chave": "B3-04c C",
+          "ND": [
+            7
+          ],
+          "nivel_anterior": 9,
+          "bruto": 1350,
+          "divisor": 2,
+          "ganho": 675,
+          "antes": 36500,
+          "depois": 37175,
+          "nivel_novo": 9
+        },
+        {
+          "chave": "P05 C14-M-03:pudim-negro",
+          "ND": [
+            7
+          ],
+          "nivel_anterior": 9,
+          "bruto": 1350,
+          "divisor": 2,
+          "ganho": 675,
+          "antes": 37175,
+          "depois": 37850,
+          "nivel_novo": 9
+        }
+      ]
+    },
+    "b4a": {
+      "entrada": 66000,
+      "saida": 74700,
+      "passos": [
+        {
+          "chave": "B4-Aa C",
+          "ND": [
+            8
+          ],
+          "nivel_anterior": 12,
+          "bruto": 900,
+          "divisor": 1,
+          "ganho": 900,
+          "antes": 66000,
+          "depois": 66900,
+          "nivel_novo": 12
+        },
+        {
+          "chave": "B4-Ab/Ac",
+          "ND": [
+            11,
+            13
+          ],
+          "nivel_anterior": 12,
+          "bruto": 7800,
+          "divisor": 1,
+          "ganho": 7800,
+          "antes": 66900,
+          "depois": 74700,
+          "nivel_novo": 12
+        }
+      ]
+    },
+    "b4a2": {
+      "entrada": 66000,
+      "saida": 70350,
+      "passos": [
+        {
+          "chave": "B4-Aa C",
+          "ND": [
+            8
+          ],
+          "nivel_anterior": 12,
+          "bruto": 900,
+          "divisor": 2,
+          "ganho": 450,
+          "antes": 66000,
+          "depois": 66450,
+          "nivel_novo": 12
+        },
+        {
+          "chave": "B4-Ab/Ac",
+          "ND": [
+            11,
+            13
+          ],
+          "nivel_anterior": 12,
+          "bruto": 7800,
+          "divisor": 2,
+          "ganho": 3900,
+          "antes": 66450,
+          "depois": 70350,
+          "nivel_novo": 12
+        }
+      ]
+    },
+    "carry12": {
+      "entrada": 76000,
+      "saida": 82300,
+      "passos": [
+        {
+          "chave": "B4-Ab",
+          "ND": [
+            11
+          ],
+          "nivel_anterior": 12,
+          "bruto": 2400,
+          "divisor": 1,
+          "ganho": 2400,
+          "antes": 76000,
+          "depois": 78400,
+          "nivel_novo": 13
+        },
+        {
+          "chave": "B4-Ac",
+          "ND": [
+            13
+          ],
+          "nivel_anterior": 13,
+          "bruto": 3900,
+          "divisor": 1,
+          "ganho": 3900,
+          "antes": 78400,
+          "depois": 82300,
+          "nivel_novo": 13
+        }
+      ]
+    },
+    "carry12joint": {
+      "entrada": 76000,
+      "saida": 83800,
+      "passos": [
+        {
+          "chave": "B4-Ab/Ac",
+          "ND": [
+            11,
+            13
+          ],
+          "nivel_anterior": 12,
+          "bruto": 7800,
+          "divisor": 1,
+          "ganho": 7800,
+          "antes": 76000,
+          "depois": 83800,
+          "nivel_novo": 13
+        }
+      ]
+    },
+    "b4b": {
+      "entrada": 66000,
+      "saida": 68400,
+      "passos": [
+        {
+          "chave": "B4-Ba",
+          "ND": [
+            7
+          ],
+          "nivel_anterior": 12,
+          "bruto": 600,
+          "divisor": 1,
+          "ganho": 600,
+          "antes": 66000,
+          "depois": 66600,
+          "nivel_novo": 12
+        },
+        {
+          "chave": "B4-Bb C",
+          "ND": [
+            10
+          ],
+          "nivel_anterior": 12,
+          "bruto": 1800,
+          "divisor": 1,
+          "ganho": 1800,
+          "antes": 66600,
+          "depois": 68400,
+          "nivel_novo": 12
+        }
+      ]
+    },
+    "b4bR": {
+      "entrada": 66000,
+      "saida": 72000,
+      "passos": [
+        {
+          "chave": "B4-Ba",
+          "ND": [
+            7
+          ],
+          "nivel_anterior": 12,
+          "bruto": 600,
+          "divisor": 1,
+          "ganho": 600,
+          "antes": 66000,
+          "depois": 66600,
+          "nivel_novo": 12
+        },
+        {
+          "chave": "B4-Bb C",
+          "ND": [
+            10
+          ],
+          "nivel_anterior": 12,
+          "bruto": 1800,
+          "divisor": 1,
+          "ganho": 1800,
+          "antes": 66600,
+          "depois": 68400,
+          "nivel_novo": 12
+        },
+        {
+          "chave": "B4-Bc R",
+          "ND": [
+            12
+          ],
+          "nivel_anterior": 12,
+          "bruto": 3600,
+          "divisor": 1,
+          "ganho": 3600,
+          "antes": 68400,
+          "depois": 72000,
+          "nivel_novo": 12
+        }
+      ]
+    }
+  },
+  "verificacao": "Publicação por árvore baseada no pai real, sem força, com expected_sha; conferência posterior no main. Não altera outros prefixos, não homologa."
+}

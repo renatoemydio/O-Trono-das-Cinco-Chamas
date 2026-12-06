@@ -1,0 +1,594 @@
+{
+  "reserva": "IV-CAP-M2-R01",
+  "base_ordem": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+  "checkpoint_materia": "984a981840eaf9e1a96101aaf603b84754d2b1bf",
+  "base_inventario": {
+    "arquivo": "../../IV-17/S2/INVENTARIO.json",
+    "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+    "tabela_xp": "../../IV-INT-R03/01-TABELA-XP.json",
+    "blob_tabela": "afc4f5b02342fb11df810099ac1548d573bf9474"
+  },
+  "regra": "Delta não aditivo por chave; C não é elegível até aceitação e dificuldade real; R não conta. null fora da tabela significa indeterminado, não zero. Não recalcular outras reservas. Nenhum XP real.",
+  "linhas_corrigidas_ou_recuperadas": [
+    {
+      "chave_estavel": "IV-15-B3/B3-01c",
+      "referencia_original": {
+        "arquivo": "../../IV-17/S2/INVENTARIO.json",
+        "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+        "unidade": "B3-01",
+        "referente": "Custódia",
+        "fonte": {
+          "pacote": "preparacao/producao/unidades/IV-16-B3/01/01-B3-01.md",
+          "blob": "d0e3402828f6c2c535447693c1618678a31dbbf7",
+          "parecer": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob_parecer": "610f8c234e5b33fcf728910f340b79a576464262",
+          "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+          "secao": "Antecedentes, agentes e relógio; Implantação e mapa local AP; Condução; Fichas próprias e uso; Prova local; Adendo de verificação e uso dependente",
+          "paginas": "MM pp192–193/PDF196–197; LM p38/PDF42, tabela 2–6"
+        }
+      },
+      "localizador_propositivo": "B3-01-ADENDO.md",
+      "tipo": "recuperacao_da_mesma_chave",
+      "estado_anterior": "nao_premio_tabelado",
+      "estado_proposto": "recuperado_C",
+      "nd_anterior": null,
+      "nd_candidato_nao_fixado": 6,
+      "nd_publicado": null,
+      "xp_bruto_candidato_por_nivel": {
+        "8": 1200,
+        "9": 900,
+        "10": 750,
+        "11": 550,
+        "12": 450,
+        "13": 325,
+        "14": null,
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "objetivo_superacao": "Custódia em risco concreto independente: controle contestado/remoção adversa e entrega segura.",
+      "meios_janela_tempo_custo": "D0–6, carroça/depósito/autoridade/contrato; 8 PO+1,2/d+1/d; 30–60 min/peça",
+      "exclusoes": "Não repetir a/b, nem depósito rotineiro; restauração separada.",
+      "territorio": "Portal de Baldur; AP urbano na zona baixa/ribeirinha, não endereço histórico.",
+      "acesso_retirada": "A/R/S/D/P/W conforme planta original. Saídas A→rua, D→P→rua, S→R→A ou S→D→P quando abertas. Não criar túnel. Guarda urbana e Punho Flamejante são competências distintas; acesso por meios efetivos.",
+      "fonte_julgamento": "LM 3.5 pp.36–42, p.38 tabela 2–6, p.40; DELTAS.md, critérios e adendo específico",
+      "divisor": "Participantes efetivos computáveis, nível individual; 1 só solo; concessão única se resolução simultânea",
+      "contar_no_total_E": false
+    },
+    {
+      "chave_estavel": "IV-15-B3/B3-02b",
+      "referencia_original": {
+        "arquivo": "../../IV-17/S2/INVENTARIO.json",
+        "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+        "unidade": "B3-02",
+        "referente": "Proteção/evacuação",
+        "fonte": {
+          "pacote": "preparacao/producao/unidades/IV-16-B3/01/02-B3-02.md",
+          "blob": "c30ef15b92b2b9ce39276160f1edc1385c761aee",
+          "parecer": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob_parecer": "610f8c234e5b33fcf728910f340b79a576464262",
+          "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+          "secao": "Antecedentes e situação; Região e microimplantação AP; Situações de condução; Efeitos, recuperação e meios; Fichas e mecânica; Prova e limites; Adendo de verificação e uso dependente",
+          "paginas": "LdJ p198/PDF202; LM p38/PDF42, tabela 2–6"
+        }
+      },
+      "localizador_propositivo": "B3-02-ADENDO.md",
+      "tipo": "recuperacao_da_mesma_chave",
+      "estado_anterior": "nao_premio_tabelado",
+      "estado_proposto": "recuperado_C",
+      "nd_anterior": null,
+      "nd_candidato_nao_fixado": 6,
+      "nd_publicado": null,
+      "xp_bruto_candidato_por_nivel": {
+        "8": 1200,
+        "9": 900,
+        "10": 750,
+        "11": 550,
+        "12": 450,
+        "13": 325,
+        "14": null,
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "objetivo_superacao": "Proteção e saída eficaz de pessoa ainda sujeita a controle ou exposição independente.",
+      "meios_janela_tempo_custo": "D−2/D−1 até D7/D8; proteção NC1 10 PO ou NC5 50 PO; dissipação NC5 150 PO,30%; acolhimento autorizado",
+      "exclusoes": "Não premiar liberação automática, dissipação comprada ou vitória sobre a já contada.",
+      "territorio": "Maranheterna (Everlund), AP urbano; não Evereska; Conselho municipal dos Anciãos distinto da Liga.",
+      "acesso_retirada": "Microimplantação AP do pacote; A/H para rua se abertas. Solicitar proteção por meios locais, sem deslocamento externo obrigatório.",
+      "fonte_julgamento": "LM 3.5 pp.36–42, p.38 tabela 2–6, p.40; DELTAS.md, critérios e adendo específico",
+      "divisor": "Participantes efetivos computáveis, nível individual; 1 só solo; concessão única se resolução simultânea",
+      "contar_no_total_E": false
+    },
+    {
+      "chave_estavel": "IV-15-B3/B3-02c",
+      "referencia_original": {
+        "arquivo": "../../IV-17/S2/INVENTARIO.json",
+        "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+        "unidade": "B3-02",
+        "referente": "Restituição civil",
+        "fonte": {
+          "pacote": "preparacao/producao/unidades/IV-16-B3/01/02-B3-02.md",
+          "blob": "c30ef15b92b2b9ce39276160f1edc1385c761aee",
+          "parecer": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob_parecer": "610f8c234e5b33fcf728910f340b79a576464262",
+          "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+          "secao": "Antecedentes e situação; Região e microimplantação AP; Situações de condução; Efeitos, recuperação e meios; Fichas e mecânica; Prova e limites; Adendo de verificação e uso dependente",
+          "paginas": "LdJ p198/PDF202; LM p38/PDF42, tabela 2–6"
+        }
+      },
+      "localizador_propositivo": "B3-02-ADENDO.md",
+      "tipo": "correcao_da_mesma_chave",
+      "estado_anterior": "nao_premio_tabelado",
+      "estado_proposto": "corrigido_HC",
+      "nd_anterior": null,
+      "nd_candidato_nao_fixado": null,
+      "nd_publicado": null,
+      "xp_bruto_candidato_por_nivel": null,
+      "objetivo_superacao": "Restituição de bens, direitos e encomendas após liberação, se ainda efetivamente controversa.",
+      "meios_janela_tempo_custo": "C/T/B/G; 2 caixas 48kg + embalagem; carrinho 1 PO/d ou frete 3 PO",
+      "exclusoes": "Não duplicar a/b; sem prêmio por caixa, cliente, recebimento, rotina.",
+      "territorio": "Maranheterna (Everlund), AP urbano; não Evereska; Conselho municipal dos Anciãos distinto da Liga.",
+      "acesso_retirada": "Microimplantação AP do pacote; A/H para rua se abertas. Solicitar proteção por meios locais, sem deslocamento externo obrigatório.",
+      "fonte_julgamento": "LM 3.5 pp.36–42, p.38 tabela 2–6, p.40; DELTAS.md, critérios e adendo específico",
+      "divisor": "Participantes efetivos computáveis, nível individual; 1 só solo; concessão única se resolução simultânea",
+      "contar_no_total_E": false
+    },
+    {
+      "chave_estavel": "IV-15-B3/B3-03c",
+      "referencia_original": {
+        "arquivo": "../../IV-17/S2/INVENTARIO.json",
+        "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+        "unidade": "B3-03",
+        "referente": "Darven — cativeiro",
+        "fonte": {
+          "pacote": "preparacao/producao/unidades/IV-16-B3/02/01-B3-03.md",
+          "blob": "4d33722db3aeb6a280373c2bf491dda417d9034a",
+          "parecer": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob_parecer": "4426a6000b4af75931832c1a5af063fc1c98e138",
+          "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+          "secao": "§§1–6, O que está acontecendo; Implantação; Condução; Estatísticas; Recursos; Prova própria",
+          "paginas": "MM pp139–140/PDF143–144; LM p38/PDF42, tabela 2–6"
+        }
+      },
+      "localizador_propositivo": "B3-03-ADENDO.md",
+      "tipo": "recuperacao_da_mesma_chave",
+      "estado_anterior": "nao_premio_tabelado",
+      "estado_proposto": "recuperado_C",
+      "nd_anterior": null,
+      "nd_candidato_nao_fixado": 6,
+      "nd_publicado": null,
+      "xp_bruto_candidato_por_nivel": {
+        "8": 1200,
+        "9": 900,
+        "10": 750,
+        "11": 550,
+        "12": 450,
+        "13": 325,
+        "14": null,
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "objetivo_superacao": "Retirada material difícil de Darven ainda isolado/debilitado por fatos reais depois de neutralizar oposição.",
+      "meios_janela_tempo_custo": "Segundo poente após mensagem; via C/R leste 4,5m, corda emprestada ou 1 PO; F água; intérprete até 2 PO",
+      "exclusoes": "Não criar ferida, novo cativo, ou repetir a/b; liberação simples não pontua.",
+      "territorio": "Oeste rural da Longa Estrada perto de Sela Longa; distinto do C07 a leste, de Neve Morta e C27; 8 km por sentido.",
+      "acesso_retirada": "F/E/C/R e saídas sul/oeste de E conforme planta; entrada leste de R exige vencer 4,5 m, Escalar CD15 e meios reais. Retirar por trajeto aberto.",
+      "fonte_julgamento": "LM 3.5 pp.36–42, p.38 tabela 2–6, p.40; DELTAS.md, critérios e adendo específico",
+      "divisor": "Participantes efetivos computáveis, nível individual; 1 só solo; concessão única se resolução simultânea",
+      "contar_no_total_E": false
+    },
+    {
+      "chave_estavel": "IV-15-B3/B3-03d",
+      "referencia_original": {
+        "arquivo": "../../IV-17/S2/INVENTARIO.json",
+        "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+        "unidade": "B3-03",
+        "referente": "Subsistência",
+        "fonte": {
+          "pacote": "preparacao/producao/unidades/IV-16-B3/02/01-B3-03.md",
+          "blob": "4d33722db3aeb6a280373c2bf491dda417d9034a",
+          "parecer": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob_parecer": "4426a6000b4af75931832c1a5af063fc1c98e138",
+          "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+          "secao": "§§1–6, O que está acontecendo; Implantação; Condução; Estatísticas; Recursos; Prova própria",
+          "paginas": "MM pp139–140/PDF143–144; LM p38/PDF42, tabela 2–6"
+        }
+      },
+      "localizador_propositivo": "B3-03-ADENDO.md",
+      "tipo": "correcao_da_mesma_chave",
+      "estado_anterior": "nao_premio_tabelado",
+      "estado_proposto": "corrigido_HC",
+      "nd_anterior": null,
+      "nd_candidato_nao_fixado": null,
+      "nd_publicado": null,
+      "xp_bruto_candidato_por_nivel": null,
+      "objetivo_superacao": "Reconstruir meio de subsistência familiar, mediante consentimento e estoque remanescente real.",
+      "meios_janela_tempo_custo": "F/Longa Estrada; proposta 8 PO/novilho, não preço garantido; uso de pastagem/tração por acordo",
+      "exclusoes": "Não pagar XP por venda/compra, bens de moradores não recompensa.",
+      "territorio": "Oeste rural da Longa Estrada perto de Sela Longa; distinto do C07 a leste, de Neve Morta e C27; 8 km por sentido.",
+      "acesso_retirada": "F/E/C/R e saídas sul/oeste de E conforme planta; entrada leste de R exige vencer 4,5 m, Escalar CD15 e meios reais. Retirar por trajeto aberto.",
+      "fonte_julgamento": "LM 3.5 pp.36–42, p.38 tabela 2–6, p.40; DELTAS.md, critérios e adendo específico",
+      "divisor": "Participantes efetivos computáveis, nível individual; 1 só solo; concessão única se resolução simultânea",
+      "contar_no_total_E": false
+    },
+    {
+      "chave_estavel": "IV-15-B3/B3-04b",
+      "referencia_original": {
+        "arquivo": "../../IV-17/S2/INVENTARIO.json",
+        "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+        "unidade": "B3-04",
+        "referente": "Bloqueio/colapso",
+        "fonte": {
+          "pacote": "preparacao/producao/unidades/IV-16-B3/02/02-B3-04.md",
+          "blob": "74e06eac036869ca845947f75f4a833fdf8b38d2",
+          "parecer": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob_parecer": "4426a6000b4af75931832c1a5af063fc1c98e138",
+          "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+          "secao": "Antecedentes e estado preparado; Implantação e mapas de condução; Prosa de condução; Fichas completas; Recursos; Prova local",
+          "paginas": "MM pp131–132/PDF135–136; LM p304/PDF308; LM p38/PDF42, tabela 2–6"
+        }
+      },
+      "localizador_propositivo": "B3-04-ADENDO.md",
+      "tipo": "correcao_da_mesma_chave",
+      "estado_anterior": "nao_premio_tabelado",
+      "estado_proposto": "corrigido_condicional_R",
+      "nd_anterior": null,
+      "nd_candidato_nao_fixado": 8,
+      "nd_publicado": 8,
+      "xp_bruto_candidato_por_nivel": {
+        "8": 2400,
+        "9": 1800,
+        "10": 1500,
+        "11": 1100,
+        "12": 900,
+        "13": 650,
+        "14": 525,
+        "15": 375,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "objetivo_superacao": "Somente variante já existente R03 de colapso novo, ativo e independente efetivamente superado; bloqueio antigo H/C.",
+      "meios_janela_tempo_custo": "A1/A2, desobstrução e suporte reais; água 12L/dia para três; risco conforme LM p.66–67",
+      "exclusoes": "Não produzir desabamento para prêmio; alternativa a c se mesma resolução; não incluída em ensaio-base.",
+      "territorio": "Secomber, AP outeiro firme ao sul; separado de B2-04 ao norte.",
+      "acesso_retirada": "A1 rampa para A; bloqueio A/B ~1.000 kg, fresta 0,25 m para som/ar, não passagem. A2 vertical 3 m, exige ancoragem e força. Sem terceira saída. AP 4 PP/pessoa/sentido; barco 3 Médios+100 kg adicionais: contar operador e carga; não presumir 3 passageiros além de operador. Fracionar só se espera/custódia seguras; margem sul não exige rio.",
+      "fonte_julgamento": "LM 3.5 pp.36–42, p.38 tabela 2–6, p.40; DELTAS.md, critérios e adendo específico",
+      "divisor": "Participantes efetivos computáveis, nível individual; 1 só solo; concessão única se resolução simultânea",
+      "contar_no_total_E": false
+    },
+    {
+      "chave_estavel": "IV-15-B3/B3-04c",
+      "referencia_original": {
+        "arquivo": "../../IV-17/S2/INVENTARIO.json",
+        "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+        "unidade": "B3-04",
+        "referente": "Evacuação",
+        "fonte": {
+          "pacote": "preparacao/producao/unidades/IV-16-B3/02/02-B3-04.md",
+          "blob": "74e06eac036869ca845947f75f4a833fdf8b38d2",
+          "parecer": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob_parecer": "4426a6000b4af75931832c1a5af063fc1c98e138",
+          "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+          "secao": "Antecedentes e estado preparado; Implantação e mapas de condução; Prosa de condução; Fichas completas; Recursos; Prova local",
+          "paginas": "MM pp131–132/PDF135–136; LM p304/PDF308; LM p38/PDF42, tabela 2–6"
+        }
+      },
+      "localizador_propositivo": "B3-04-ADENDO.md",
+      "tipo": "recuperacao_da_mesma_chave",
+      "estado_anterior": "nao_premio_tabelado",
+      "estado_proposto": "recuperado_C",
+      "nd_anterior": null,
+      "nd_candidato_nao_fixado": 7,
+      "nd_publicado": null,
+      "xp_bruto_candidato_por_nivel": {
+        "8": 1600,
+        "9": 1350,
+        "10": 1000,
+        "11": 825,
+        "12": 600,
+        "13": 488,
+        "14": 350,
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "objetivo_superacao": "Retirada de feridos sob risco material substancial próprio (ancoragem, estabilidade, suprimentos e tempo).",
+      "meios_janela_tempo_custo": "Sul 9,12km por sentido; 4 dias, 2,4 PO ajudantes se aceitam, cura NC1 10 PO, estoque de Helma se cedido",
+      "exclusoes": "Excluir se mera retirada depois de a:G1…G5; não somar b se mesmo perigo; não por pessoa.",
+      "territorio": "Secomber, AP outeiro firme ao sul; separado de B2-04 ao norte.",
+      "acesso_retirada": "A1 rampa para A; bloqueio A/B ~1.000 kg, fresta 0,25 m para som/ar, não passagem. A2 vertical 3 m, exige ancoragem e força. Sem terceira saída. AP 4 PP/pessoa/sentido; barco 3 Médios+100 kg adicionais: contar operador e carga; não presumir 3 passageiros além de operador. Fracionar só se espera/custódia seguras; margem sul não exige rio.",
+      "fonte_julgamento": "LM 3.5 pp.36–42, p.38 tabela 2–6, p.40; DELTAS.md, critérios e adendo específico",
+      "divisor": "Participantes efetivos computáveis, nível individual; 1 só solo; concessão única se resolução simultânea",
+      "contar_no_total_E": false
+    },
+    {
+      "chave_estavel": "IV-15-B4/B4-Aa",
+      "referencia_original": {
+        "arquivo": "../../IV-17/S2/INVENTARIO.json",
+        "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+        "unidade": "B4-A",
+        "referente": "Segurança civil",
+        "fonte": {
+          "pacote": "preparacao/producao/unidades/IV-16-B4/01-AVENTURA.md",
+          "blob": "b7542476d90aa916db996674cf5275de95254d91",
+          "parecer": "preparacao/producao/unidades/IV-16-B4/03-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob_parecer": "e395d82dcde8f632cf53e16e9ba1677497b7feee",
+          "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+          "secao": "§§1–7, Bastidores; Implantação; Situações A1–A4; Processos; Antecedente mágico; Dossiês; Economia/oposição/saída",
+          "paginas": "MM p54/PDF58; LJ pp171–172/182–183; LM p38/PDF42, tabela 2–6"
+        }
+      },
+      "localizador_propositivo": "B4-A-ADENDO.md",
+      "tipo": "recuperacao_da_mesma_chave",
+      "estado_anterior": "nao_premio_tabelado",
+      "estado_proposto": "recuperado_C",
+      "nd_anterior": null,
+      "nd_candidato_nao_fixado": 8,
+      "nd_publicado": null,
+      "xp_bruto_candidato_por_nivel": {
+        "8": 2400,
+        "9": 1800,
+        "10": 1500,
+        "11": 1100,
+        "12": 900,
+        "13": 650,
+        "14": 525,
+        "15": 375,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "objetivo_superacao": "Segurança civil quando risco na rampa já é ativo e intervenção resolve perigo significativo independente do mago.",
+      "meios_janela_tempo_custo": "D−3 a D5, A2–A3; local 2,4–4,8 PO; inspeção 15 depósito/10 remuneração se pactuada",
+      "exclusoes": "Sem acidente fabricado; simples aviso/cancelamento ou mesma ação Ab/Ac = zero.",
+      "territorio": "Iriaebor, AP centro de passagem, demonstração de carga; não Elturel nem torneio obrigatório.",
+      "acesso_retirada": "Croqui §2 e A1–A4: reunião, equipamento, prova, proposta. Retirada por circulação livre; A4 não porta obrigatória.",
+      "fonte_julgamento": "LM 3.5 pp.36–42, p.38 tabela 2–6, p.40; DELTAS.md, critérios e adendo específico",
+      "divisor": "Participantes efetivos computáveis, nível individual; 1 só solo; concessão única se resolução simultânea",
+      "contar_no_total_E": false
+    },
+    {
+      "chave_estavel": "IV-15-B4/B4-Bb",
+      "referencia_original": {
+        "arquivo": "../../IV-17/S2/INVENTARIO.json",
+        "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+        "unidade": "B4-B",
+        "referente": "Resgate/retorno",
+        "fonte": {
+          "pacote": "preparacao/producao/unidades/IV-16-B4/02-AVENTURA.md",
+          "blob": "48460e243f26479a9f7726bc67913daacca5f217",
+          "parecer": "preparacao/producao/unidades/IV-16-B4/03-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob_parecer": "e395d82dcde8f632cf53e16e9ba1677497b7feee",
+          "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+          "secao": "§§1–8, História; Geografia; Situações B0–B4/retorno; Cronologia; Dossiês; Arbitragem; Viabilidade/contraprova numérica; Resolução",
+          "paginas": "MM pp253–254/PDF257–258; LM pp86–93,303–304; LM p38/PDF42, tabela 2–6"
+        }
+      },
+      "localizador_propositivo": "B4-B-ADENDO.md",
+      "tipo": "recuperacao_da_mesma_chave",
+      "estado_anterior": "nao_premio_tabelado",
+      "estado_proposto": "recuperado_C",
+      "nd_anterior": null,
+      "nd_candidato_nao_fixado": 10,
+      "nd_publicado": null,
+      "xp_bruto_candidato_por_nivel": {
+        "8": 4800,
+        "9": 4050,
+        "10": 3000,
+        "11": 2200,
+        "12": 1800,
+        "13": 1300,
+        "14": 1050,
+        "15": 750,
+        "16": 600,
+        "17": 425,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "objetivo_superacao": "Resgate/retorno severo se sobreviventes, risco residual e logística realmente superados.",
+      "meios_janela_tempo_custo": "B0–B4 30km; 3+3 ou 5+6 dias; cesta 16,6 PO; reserva B1 24L+6 rações, 5 PO+tara/preço real; B2 12 rações/8L",
+      "exclusoes": "Não contar rotina, mero relato, mesma avalanche Ba ou verme Bc, nem trabalho exclusivo de terceiros.",
+      "territorio": "Sundabar, bacia AP nas Montanhas Inferiores; não C27/Neve Morta. Habitat de planície fria não equivale a qualquer ambiente alpino; ND12 retido até prova regional/ecológica.",
+      "acesso_retirada": "B0→B1 8 km; B2 base 24; B3 27; B4 estação 29/30 pela alternativa. Usar recortes existentes, verificar rota aberta. Apoios não garantidos.",
+      "fonte_julgamento": "LM 3.5 pp.36–42, p.38 tabela 2–6, p.40; DELTAS.md, critérios e adendo específico",
+      "divisor": "Participantes efetivos computáveis, nível individual; 1 só solo; concessão única se resolução simultânea",
+      "contar_no_total_E": false
+    },
+    {
+      "chave_estavel": "IV-15-B4/B4-Bc",
+      "referencia_original": {
+        "arquivo": "../../IV-17/S2/INVENTARIO.json",
+        "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+        "unidade": "B4-B",
+        "referente": "Verme do gelo",
+        "fonte": {
+          "pacote": "preparacao/producao/unidades/IV-16-B4/02-AVENTURA.md",
+          "blob": "48460e243f26479a9f7726bc67913daacca5f217",
+          "parecer": "preparacao/producao/unidades/IV-16-B4/03-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob_parecer": "e395d82dcde8f632cf53e16e9ba1677497b7feee",
+          "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+          "secao": "§§1–8, História; Geografia; Situações B0–B4/retorno; Cronologia; Dossiês; Arbitragem; Viabilidade/contraprova numérica; Resolução",
+          "paginas": "MM pp253–254/PDF257–258; LM pp86–93,303–304; LM p38/PDF42, tabela 2–6"
+        }
+      },
+      "localizador_propositivo": "B4-B-ADENDO.md",
+      "tipo": "correcao_da_mesma_chave",
+      "estado_anterior": "retido_lacuna_material",
+      "estado_proposto": "retido_R",
+      "nd_anterior": 12,
+      "nd_candidato_nao_fixado": 12,
+      "nd_publicado": 12,
+      "xp_bruto_candidato_por_nivel": {
+        "8": 9600,
+        "9": 8100,
+        "10": 6000,
+        "11": 4950,
+        "12": 3600,
+        "13": 2600,
+        "14": 2100,
+        "15": 1500,
+        "16": 1200,
+        "17": 850,
+        "18": 675,
+        "19": 475,
+        "20": null
+      },
+      "objetivo_superacao": "Oposição efetiva de verme do gelo somente após compatibilidade de habitat, implantação e retorno.",
+      "meios_janela_tempo_custo": "Bacia AP de 800×600m conectada a planície sazonal, rota/estação/presas e capacidade real ainda não confirmadas.",
+      "exclusoes": "Retenção mantida, não contar no cenário-base; não substituir espécie/idade/ND, nem ativar por observação ou fuga.",
+      "territorio": "Sundabar, bacia AP nas Montanhas Inferiores; não C27/Neve Morta. Habitat de planície fria não equivale a qualquer ambiente alpino; ND12 retido até prova regional/ecológica.",
+      "acesso_retirada": "B0→B1 8 km; B2 base 24; B3 27; B4 estação 29/30 pela alternativa. Usar recortes existentes, verificar rota aberta. Apoios não garantidos.",
+      "fonte_julgamento": "LM 3.5 pp.36–42, p.38 tabela 2–6, p.40; DELTAS.md, critérios e adendo específico",
+      "divisor": "Participantes efetivos computáveis, nível individual; 1 só solo; concessão única se resolução simultânea",
+      "contar_no_total_E": false
+    }
+  ],
+  "referencias_inalteradas": [
+    {
+      "chave": "IV-15-B3/B3-01a",
+      "nd_3_5": 8,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B3/B3-01b",
+      "nd_3_5": 7,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B3/B3-02a",
+      "nd_3_5": 9,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B3/B3-03a",
+      "nd_3_5": 7,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B3/B3-03b",
+      "nd_3_5": 7,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B3/B3-04a:G1",
+      "nd_3_5": 4,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B3/B3-04a:G2",
+      "nd_3_5": 4,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B3/B3-04a:G3",
+      "nd_3_5": 4,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B3/B3-04a:G4",
+      "nd_3_5": 4,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B3/B3-04a:G5",
+      "nd_3_5": 4,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B4/B4-Ab",
+      "nd_3_5": 11,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B4/B4-Ac",
+      "nd_3_5": 13,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    },
+    {
+      "chave": "IV-15-B4/B4-Ba",
+      "nd_3_5": 7,
+      "estado": "elegivel_condicional",
+      "referencia": "../../IV-17/S2/INVENTARIO.json",
+      "observacao": "Sem alteração; não adicionar novamente ao inventário R03. Meios complementados no adendo pertinente."
+    }
+  ],
+  "situacoes_novas_AP": [
+    {
+      "localizador": "M2/AP/B3-01/reparacao-financiamento",
+      "unidade": "B3-01",
+      "fonte": "B3-01-ADENDO.md §3",
+      "tipo": "situacao_AP_nova",
+      "estado": "H/C_sem_premio_tabelado",
+      "objetivo": "Autorização, restituição e financiamento legal de conjurações após custódia; risco de sobrevivência; possibilidade de resultado parcial",
+      "meios": "Cidade baixa; 660 PO por conjuração NC11, 3 dias úteis; teto condicional 1.140/1.290 sem direitos e despesas",
+      "exclusao": "Não duplicar B3-01c/a/b, compra não é conquista; só prêmio de história autônomo motivado",
+      "nd": null,
+      "xp": null
+    },
+    {
+      "localizador": "M2/AP/B4-B/parecer-sazonal",
+      "unidade": "B4-B",
+      "fonte": "B4-B-ADENDO.md §4",
+      "tipo": "situacao_AP_nova",
+      "estado": "H/C_sem_premio_tabelado",
+      "objetivo": "Entregar diagnóstico verdadeiro da passagem quando resgate impossível ou sem oposição",
+      "meios": "B0, após levantamento real, registro da fonte, abrigo, água e retorno; orçamento do contrato, sem remuneração automática",
+      "exclusao": "Não duplicar B4-Bb/a/c; parecer rotineiro não pontua",
+      "nd": null,
+      "xp": null
+    }
+  ],
+  "totais": {
+    "chaves_originais": 23,
+    "inalteradas": 13,
+    "corrigidas_ou_recuperadas": 10,
+    "novos_localizadores_HC": 2,
+    "novas_criaturas": 0,
+    "novas_aventuras": 0,
+    "creditos_reais": 0
+  }
+}
