@@ -9,3 +9,12 @@ Ponta real 3651484c15488232ea7edfcc0f73bdf5f5278fc2, reserva ativa conferida na 
 ## Checkpoint 02 — cobertura narrativa 4–14
 
 Publicado junto dos produtos 02, 03 e 04. Cobertura material de todas as 14 cenas (01–04), 18 chaves do povoado, espaços, acesso, alternativas, risco, consequências, ritos e três conclusões FP. Não é homologação dos blocos pendentes. Elenco IV-12-C em revisão independente; não substituído. Próximo checkpoint: apêndices, testes T09/T10, matrizes e materiais operacionais. Registro técnico: parent 5eb1394294670a09ae528ccb899c5dba4960d3e5.
+
+
+## Checkpoint 03 — apêndices, cartografia referencial, cálculos e parecer
+Recepção concorrente conferida: IV-12-C/04-R02-C09-ADENDO.md, blob 0bbf184f20efb7a2d642f3bffb992477229a8ba9; não reescrever. Ponta efetiva conciliada 80067228e60dfaa0c0f2914205e8d89da468d7b6. Produtos 05–08: apêndices e regras, mapas referenciados e limites, T09/T10, auditoria de cobertura e devolução. Leitura da tabela LM3.5 p38/f42 em imagem/texto, MM3.5 pp104,106,166–167,234–235,318–319; confronto de erros localizados com SRD 3.5. R02 comprova cotejos f12–15,30–34; esta reserva recuperou texto da fonte, não a geometria visual integral. Não alegar mapa tático ou fichas homologados.
+
+## Provas e estado de entrega
+Checkpoint 01 commit 1bd5f4f1588843db8ae4a96c71686f77210a0cbb, 01 blob efab80c324f98f3ea79f653cc83350d8d1289d01, escrita e releitura exatas. Checkpoint 02 commit a16b5ff1fd1e5ed9f316c61dd073911dbb7ff5c8: 02 b1485d1db245bc8f93afbdfeb654a7845ca2aa80; 03 968e99bee3b00ea45407c74d3898d7301bf21180; 04 53d1895a158a814ef2fd07c61a138f70f33a1294, releitura exata. Checkpoint 03 inclui 05–08 e registro, comprovação de publicação por commit e releitura em main após a operação; não pregravar SHA do próprio commit. 
+
+**Entrega material substantiva / parcial para aceite integral, não pronta para jogo dependente.** Cobertura textual de 14/14 cenas, 18 chaves locais e três apêndices, oito produtos 01–08. Próximo recorte exato no [parecer](08-PARECER-E-COBERTURA.md): validar complementos de elenco com o proprietário; concluir conversões singulares/armadilhas e cotejo gráfico/cotas/legenda; revalidar oferta T09/T10 apenas nas dependências, sem marcos ou inflação. Nenhum estado ou XP atribuído; 0 XP de oferta integrada certificada neste recorte, residual 190.000 e 85.000. Recepção e integração canônica exclusivamente pela central. Prefixo exclusivo preservado, sem criação na raiz, novos diretórios, temporários ou mudanças fora dele. 

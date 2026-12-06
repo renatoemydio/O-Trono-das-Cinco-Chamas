@@ -1,0 +1,22 @@
+# IV-13-P01 — Cartografia referencial e condução
+
+**Mestre.** Fonte principal C09 36 folhas; [exemplar de acervo](https://drive.google.com/file/d/1cUhP2BIRKz5kJ5ED3rQHKnWn9xextdtc/view) SHA256 registrado em 01; mapa regional f2, plantas f35 (p33), escala gráfica e legenda de origem. Cotejo histórico em 06B/01/02 blob 849d0061ac3d91cd39a3484afcb429cbd4f13c57; novo R02 confirma cenas f12–15, não inspeção da planta f35. Atlas BASE-REGIONAL 42fb1f45449709af2d35694f6e04c25198f14222, ROTAS-REGIONAIS 3ea84878ec5cf670d97b46a67949e58f788b8b96, DELIMBIYR 6d655bb9c72c82a1092d23ea3047aab1f3220f3d, IV-INT-R02 44339c218927a5c42bd52d996bb61442c54e69c6. Não publicar mapa integral nem coordenada inventada; referências de consulta reservada. O esquema relacional é material próprio, não nova cartografia canônica. 
+
+## Mapa operacional relacional (sem escala gráfica)
+- Eixo regional Secomber ⇄ ramal de 25–80 km (envelope AP) ⇄ povoado. O eixo maior e o ramal têm custos/autoridade diferentes. A estrada da cena 1 e a quinta da 2 pertencem ao acesso; localização relativa exata depende da f2. A capela da 3 pode ser visitada ou contornada. 
+- Povoado: via de pedras → espaço de reunião, anel exterior, anel interior → trilito norte junto da torre; chaves 0–17 em 02. Não usar sequência dos números como coordenada. Saída do anel interno → bosque ou estrada; limite da manifestação é particular, não portão fechado.
+- Bosque: trilhas e setores densos, aldeia antiga a ~25 km SO (FP), vestígios e áreas de patrulha; nenhuma trilha garantida a cada ponto. 
+- Colina do Cavalo Vermelho e lago adjacente: locais de referência distintos; monte funerário → acesso W → câmara/mesa → três portas secretas e passagens → anéis 1–13 → escada espiral ↓ → nicho/câmara inferior/quatro arcos. O lago não é atalho ao sepulcro. 
+- Mapa f35 legenda: passagem, S porta secreta, + ponte, beco sem saída, escada, A armadilha, I inumano, IS inumano do sepulcro. Não atribuir número a marcas ilegíveis. Cada mapa será mantido na sua proveniência; sem planta confirmada, não arbitrar geometria decisiva em combate/teletransporte. 
+
+| Recorte | Escala e dimensão disponíveis | Elementos que exigem confirmação visual / implantação |
+|---|---|---|
+| Estrada/quinta | Distâncias FP de encontro, carroça, entrada, dois pisos em 01 | Curvas, largura real, linha de visão, degraus/portas se relevantes; não desenhar corredor fictício. |
+| Capela | Diâmetro10m, altura exterior3,5m/interior1,8m, muralha rasa, oito sombras | Posições dos poços, acessos e cobertura/alcance; não resolver emboscada sem posição. |
+| Povoado | Avenida pedras ~10m, anéis e trilitos, chaves 0–17 | Orientação/distâncias exatas e planta torre; f35 original; chave não é coordenada. |
+| Floresta | Ramal estimado, 25km SO, terreno variável | Posição de patrulhas e armadilhas; só fixar pelo contexto efetivo ou mapa conferido. |
+| Túmulo | Diâm150m, altura30m, 13 anéis, 1,5m quadrados de armadilha | Cotas, percurso exato, marcas A/I/IS e quantidades, portas e rampas. Cotejar f35 antes de incursão tática. |
+| Lago | ~10m da margem até submersão FP | Profundidade/visibilidade/condição, entradas/saídas; não inventar batimetria. |
+
+**Folha de uso futuro** (preencher em jogo autorizado, não agora): tempo inicial e final; origem e destino; meio, deslocamento efetivo, carga, km, terreno/pausas e suprimentos; posição inicial e rota de retirada; perigo percebido (não revelar ND/segredo); ações e seus meios; resultado real; estado de cada agente/objeto e testemunhas; prova, transmissão e destino; desafio-chave efetivamente resolvido; XP validado e participantes. As condições da unidade não substituem a ficha, Atlas, relógio ou Histórico. 
+**Controle de acesso:** caminho livre não significa que todo lugar é público; propriedade e consentimento por agente, jurisdição local da integração regional, não supor autorização de ingresso. A descoberta de rotas depende de notícia, visão, mapa disponível ao personagem, competência e tempo. Volta exige caminho ainda acessível, riscos reais, provisão e capacidade (ver 01 e 03). Arte final é etapa posterior; a produção textual e a remissão cartográfica estão gravadas, mas recorte tático georreferenciado/transcrito não foi concluído porque a extração disponível não contém a geometria gráfica; não simular inspeção visual.
