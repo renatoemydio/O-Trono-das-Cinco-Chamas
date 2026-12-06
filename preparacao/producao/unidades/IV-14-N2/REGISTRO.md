@@ -1,3 +1,7 @@
 # IV-14-N2-R01 — Registro de produção P4
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Unidade IV-14-N2; reserva IV-14-N2-R01; responsável Produtor IV-14-N2-R01; base 5f9bfbbaf1129fa7702196cc01abd8671e66eb83; prefixo preparacao/producao/unidades/IV-14-N2/. [Ordem](../../../../governanca/direcao/PROMPT-14-N2.md), [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo: GUA nível2, chaves43–59 e letras; Nester e interfaces. Autorização expressa do recorte independente, com Atlas/IV-INT-R02 publicado; elencos 12-R02 em conclusão, 10/09-ROTAS/11 têm condições localizadas. Dependências originais preservadas para integração e aceite final. Registrar início real, produtos, fontes, cobertura, cálculos, verificação e lacunas. Não editar proprietários ou jogar.
+
+
+## Checkpoint 01 — produção iniciada
+HEAD de leitura inicial: 4bc1a5ee311192130755b92814e232448797b58f; corte de conciliação de elenco: d532dd645f0f425c8cb8f3a0f3d85d0a72a3415e; pai efetivo: 942aeab9e9f36b6d119e6e119eef51b7d7f7c097. Reserva conferida, demais unidades preservadas. Produção independente: `01-CHAVES-43-48.md`. D/09, D/16–18 e M2 por recuperação; 12-D-R02/04–06 incorporados. Estado: **parcial em execução**, não homologado, sem fato jogado. Variantes, armadilhas e parâmetros de edição não equivalentes permanecem bloqueios de prontidão. Próximo recorte 49–59 e letras; balanço T09/T10 e verificação final. Alterações concorrentes conciliadas pela exclusividade de prefixos; demais integrações ainda condicionadas.
