@@ -1,3 +1,8 @@
 # IV-13-P03-R01 — Registro de produção P4
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Unidade IV-13-P03; reserva IV-13-P03-R01; responsável Produtor IV-13-P03-R01; base 5f9bfbbaf1129fa7702196cc01abd8671e66eb83; prefixo preparacao/producao/unidades/IV-13-P03/. [Ordem](../../../../governanca/direcao/PROMPT-13-P03.md), [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo: C08, feira/instituições/forte/portal, todos recortes. Autorização expressa do recorte independente, com Atlas/IV-INT-R02 publicado; elencos 12-R02 em conclusão, 10/09-ROTAS/11 têm condições localizadas. Dependências originais preservadas para integração e aceite final. Registrar início real, produtos, fontes, cobertura, cálculos, verificação e lacunas. Não editar proprietários ou jogar.
+
+## Checkpoint 01 — produção material iniciada
+- HEAD lido: dd6221986af889f6d8c1db476f0b2fc3b0a4999f. Reserva ativa confirmada; prefixo exclusivo preservado.
+- [01-FEIRA-E-CIDADE.md](01-FEIRA-E-CIDADE.md): origem 1–10; implantação, acessos, feira, ataques, investigação, comércio, perseguição, saída e contraprovas. P4 provisório, sem publicação canônica, sem jogo.
+- Base de concepção e Atlas publicados recuperados; cotejo textual direto da edição 3.0 em Drive, com OCR irregular e verificação visual anterior documentada em 06C/01, não repetida. Dependência 12-C-R02 e verificações cartográficas/me mecânicas permanecem.
