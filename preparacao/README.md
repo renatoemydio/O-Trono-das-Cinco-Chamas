@@ -69,3 +69,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## Ciclo IV — sexta recepção, 06/12/2026
 
 [LOTE-IV-06-RECEBIMENTO](../governanca/direcao/LOTE-IV-06-RECEBIMENTO.md): 23 novos produtos, 16 primárias com matéria, 29 secundárias desenvolvidas, níveis e sete AV, profundezas parcial. Três reservas residuais R02; capacidade de mídia verificada por [registro](producao/integracoes/IV-MIDIA-VERIF-R01/REGISTRO.md), ressalva de permissões de escrita por link. [Fila](producao/FILA-CICLO-IV.json). Nenhuma homologação ou produção visual liberada.
+
+## Ciclo IV — sétima recepção e início da conciliação, 06/12/2026
+
+[LOTE-IV-07-RECEBIMENTO](../governanca/direcao/LOTE-IV-07-RECEBIMENTO.md). Seis novos produtos finais, 16 primárias/30 secundárias e D no recorte documentado desenvolvidos e devolvidos. [Coordenação IV-17](producao/integracoes/IV-17/README.md), [fila](producao/FILA-CICLO-IV.json): dez conciliações propositivas e quatro preparações visuais sem geração definitiva. Central integra e publica depois de prova/deltas; nenhuma homologação ou fato jogado.

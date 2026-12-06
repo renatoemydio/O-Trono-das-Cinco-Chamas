@@ -46,3 +46,7 @@ A direção emite [prompt de produtor](PROMPT-PRODUTOR.md) e [prompt de integra�
 ## Ciclo IV — extensão da coordenação (05/12/2026)
 
 A fila administrativa vigente da produção P4 é [FILA-CICLO-IV.json](FILA-CICLO-IV.json), adotada por [LOTE-08-FECHAMENTO](../../governanca/direcao/LOTE-08-FECHAMENTO.md). FILA-CICLO-II.json preserva histórico P1 e situação da integração; não distribuir trabalho P4 nela. Aplicam-se os mesmos estados, exclusividade, pai/revisão esperada, checkpoints e integração única. Dependências são de entrega semântica; antecipação independente só por autorização expressa e sem remover gate de aceite/integração. A fila propõe escopos, não identidades do jogo. Nenhum produtor escreve os proprietários canônicos. Novos sublotes exclusivamente por direção e prefixos não sobrepostos.
+
+## Recortes propositivos IV-17 — 06/12/2026
+
+[LOTE-IV-07-RECEBIMENTO](../../governanca/direcao/LOTE-IV-07-RECEBIMENTO.md) autoriza preparação paralela de integração, não escrita canônica concorrente. A fila de 50 unidades conserva seus estados; `integration.reconciliation_reservations` registra os dez recortes exclusivos de conciliação (fora da contagem), [coordenação](integracoes/IV-17/README.md). `integration.active_owner` permanece central de direção. Só integrador único posterior publica proprietários com recibo e altera estados, após conciliar deltas e prova global. IV-18 reservada inicialmente só para referências/briefs, sem geração/adoção. Nenhuma preparação homologada ou jogo.

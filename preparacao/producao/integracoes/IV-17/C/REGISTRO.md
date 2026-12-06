@@ -1,0 +1,3 @@
+# IV-17-C-R01 — Registro de conciliação IV-17
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva real IV-17-C-R01, responsável Conciliador IV-17-C-R01, base 2af3e8fd952a10dc5ccee77f82a3a9b312c83a52; prefixo preparacao/producao/integracoes/IV-17/C/. [Ordem](../../../../../governanca/direcao/PROMPT-17-C.md); [coordenação](../README.md). Escopo P01/P03/P05/P09/P11 e elenco IV-12-C, sem revelar seleção ao jogador.. Estado reservado, sem execução. Produzir conteúdo integrado propositivo, correções/deltas, manifesto de proprietários e prova local. Registrar início, revisões, produtos, cálculos, condições e devolução. Não editar proprietários, emitir ID, atualizar fila ou jogar.

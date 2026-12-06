@@ -116,3 +116,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Sexta recepção — três recortes finais, 06/12/2026
 
 [LOTE-IV-06-RECEBIMENTO](LOTE-IV-06-RECEBIMENTO.md). 23 produtos recebidos; P10 anexo, PROFUNDO e B2.2 último pacote/prova em três R02 exclusivas, preservar tudo já produzido. Mídia oficialmente verificada, ressalva de permissões de escrita por link e necessidade de destino adequado para ativos reservados. Após os recortes, direção avaliará integração 17 e visual 18, sem repetir auditorias gerais. Sem P5/jogo.
+
+## Sétima recepção — passagem à conciliação IV-17, 06/12/2026
+
+[LOTE-IV-07-RECEBIMENTO](LOTE-IV-07-RECEBIMENTO.md). Produção narrativa inicial materialmente devolvida, sem prontidão. Dez recortes propositivos exclusivos de conciliação (IV-17) e quatro preparações visuais (IV-18) autorizados, central é única integradora. Não reabrir elaboração/pesquisa por rotina. Consolidar versões recuperáveis, fichas/deltas, prova local, condições de acesso e processos; depois prova global T09/T10/Q8 e publicação oficial, geração/adoção de mídia adequada, etapas 19–21 por decisão posterior. Mídia capacidade verificada, controle de acesso ressalvado; sem alteração de permissões.

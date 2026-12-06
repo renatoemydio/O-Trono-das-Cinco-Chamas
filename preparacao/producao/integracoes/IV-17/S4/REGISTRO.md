@@ -1,0 +1,3 @@
+# IV-17-S4-R01 — Registro de conciliação IV-17
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva real IV-17-S4-R01, responsável Conciliador IV-17-S4-R01, base 2af3e8fd952a10dc5ccee77f82a3a9b312c83a52; prefixo preparacao/producao/integracoes/IV-17/S4/. [Ordem](../../../../../governanca/direcao/PROMPT-17-S4.md); [coordenação](../README.md). Escopo B5 S07–S12, subunidades IV-16-B5.3/4.. Estado reservado, sem execução. Produzir conteúdo integrado propositivo, correções/deltas, manifesto de proprietários e prova local. Registrar início, revisões, produtos, cálculos, condições e devolução. Não editar proprietários, emitir ID, atualizar fila ou jogar.
