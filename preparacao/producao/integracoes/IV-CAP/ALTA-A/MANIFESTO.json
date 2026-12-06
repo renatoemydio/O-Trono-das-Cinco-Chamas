@@ -1,0 +1,75 @@
+{
+  "reserva": "IV-CAP-ALTA-A-R01",
+  "campanha": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "data": "2026-12-06",
+  "base_autorizada": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+  "pai_publicacao": "984a981840eaf9e1a96101aaf603b84754d2b1bf",
+  "prefixo": "preparacao/producao/integracoes/IV-CAP/ALTA-A/",
+  "estado": "devolvida à central com ressalvas; integração e prontidão não declaradas",
+  "escopo": [
+    "S05",
+    "S06",
+    "S09"
+  ],
+  "produtos": [
+    {
+      "caminho": "preparacao/producao/integracoes/IV-CAP/ALTA-A/S05-ADENDO.md",
+      "blob": "6aa436100753ee79cad2f99969a411d26746d18d"
+    },
+    {
+      "caminho": "preparacao/producao/integracoes/IV-CAP/ALTA-A/S06-ADENDO.md",
+      "blob": "ac91e1ac36b170b5bacecf8263b8aee3263ec546"
+    },
+    {
+      "caminho": "preparacao/producao/integracoes/IV-CAP/ALTA-A/S09-ADENDO.md",
+      "blob": "9063e5b66e7ea3ec1d2a3ab48a04a976eac8827a"
+    },
+    {
+      "caminho": "preparacao/producao/integracoes/IV-CAP/ALTA-A/DELTAS.md",
+      "blob": "7870a8e0fc0604abadea6e98378c4937a4fec2a3"
+    },
+    {
+      "caminho": "preparacao/producao/integracoes/IV-CAP/ALTA-A/INVENTARIO-INCREMENTAL.json",
+      "blob": "4f7dab1c83fc6e3176d5b7fe6a27f145d67c921c"
+    },
+    {
+      "caminho": "preparacao/producao/integracoes/IV-CAP/ALTA-A/PROVA-LOCAL.md",
+      "blob": "91991e66ff6f49509a2282a7a5545cb806cdc135"
+    },
+    {
+      "caminho": "preparacao/producao/integracoes/IV-CAP/ALTA-A/PARECER-CDF.md",
+      "blob": "2416616ae87574dc25828da560589eaf20716cbc"
+    }
+  ],
+  "registro": {
+    "caminho": "preparacao/producao/integracoes/IV-CAP/ALTA-A/REGISTRO.md",
+    "blob_anterior": "07a2b9d9ecd2b0506981fce296484b49161cfe0e"
+  },
+  "manifesto": {
+    "caminho": "preparacao/producao/integracoes/IV-CAP/ALTA-A/MANIFESTO.json",
+    "integridade": "O manifesto e o registro são identificados pela árvore do commit que os contém; não há hash autorreferente."
+  },
+  "fontes": {
+    "ordem": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
+    "ordem_blob": "3e9a93aa7e531e1e76e7f79fbb44b89b82413e82",
+    "originais_IV16_B5_02": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+    "originais_IV16_B5_03": "5f9bfbbaf1129fa7702196cc01abd8671e66eb83",
+    "IV17_R03": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+    "inventario_R03_blob": "554adc98e86cef17f034d3974ae3dd8c3883695d",
+    "R04_matriz_blob": "21dda395eeb761421736e320eed041e568e36625",
+    "atlas_rotas_blob": "3ea84878ec5cf670d97b46a67949e58f788b8b96",
+    "regra": "D&D 3.5, Livro do Mestre pp. 36–42, especialmente pp. 38 e 40; Livro do Jogador; fontes específicas nos adendos."
+  },
+  "resultado": {
+    "adendos": 3,
+    "chaves_preexistentes_tratadas": 18,
+    "localizadores_AP_novos": 4,
+    "novas_chaves_E_base": 0,
+    "novas_aventuras": 0,
+    "T09": "condicionado",
+    "T10": "não demonstrado; depende de integração e prova transversal",
+    "retencoes": "preservadas; ver DELTAS e PARECER-CDF",
+    "decisao": "Central recebe e decide integração; não iniciar narração nem declarar prontidão global."
+  },
+  "limites": "Prova local situada e contrafactual; não atribui XP, não modifica fichas, fila, outras reservas, fatos canônicos ou resultados do jogador. Leitura dirigida, não reauditoria integral do ciclo."
+}

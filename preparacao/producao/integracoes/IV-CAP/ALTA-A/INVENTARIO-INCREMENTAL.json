@@ -1,0 +1,687 @@
+{
+  "reserva": "IV-CAP-ALTA-A-R01",
+  "base": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+  "estado": "propositivo, zero XP real; sem novos IDs",
+  "regra": "LM3.5 pp36–42, tabela2–6 p38 e p40; valores L15–20 antes de divisor, null fora da tabela ou não atribuído; divisor efetivo, carry; dificuldade real, não mero ND de ficha; 05C vinculante",
+  "fontes_R03": "04-INVENTARIO-D2-S.jsonl blob 554adc98e86cef17f034d3974ae3dd8c3883695d; R04/01 blob 21dda395eeb761421736e320eed041e568e36625",
+  "recuperados_e_corrigidos": [
+    {
+      "key": "S05a",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 25,
+        "d": "IV-16-B5:S05a"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 25
+      },
+      "tipo": "recuperado",
+      "estado": "N",
+      "nd": null,
+      "secao": "S05 §3/5",
+      "condicoes_exclusoes": "Ecologia/presença de crias, perigo e resgate independente; meios margem, corda, recipiente, língua/respirar água; se liberadas por cessação ou terceiro, zero.",
+      "logistica": {
+        "local": "Secomber",
+        "janela": "sinais presentes e depósito/ordens/água/custódia em estado real",
+        "tempo": "4–7 ativos +1–3 recuperação; 5,1 km para visita completa única",
+        "custo": "4–8 PO por estadia se disponível; corda 1 PO/5kg se necessária; trabalho 40 PO sob autorização de investidores; água 4 L/d, reserva 8 L",
+        "saida": "N–M por margem seca"
+      },
+      "xp_base_l15_l20": null
+    },
+    {
+      "key": "S05b",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 26,
+        "d": "IV-16-B5:S05b"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 26
+      },
+      "tipo": "preservado",
+      "estado": "R",
+      "nd": 11,
+      "secao": "S05 §5",
+      "condicoes_exclusoes": "Origem singular, presença, circulação/volume e oposição não provadas; não contabilizar.",
+      "logistica": {
+        "local": "Secomber",
+        "janela": "sinais presentes e depósito/ordens/água/custódia em estado real",
+        "tempo": "4–7 ativos +1–3 recuperação; 5,1 km para visita completa única",
+        "custo": "4–8 PO por estadia se disponível; corda 1 PO/5kg se necessária; trabalho 40 PO sob autorização de investidores; água 4 L/d, reserva 8 L",
+        "saida": "N–M por margem seca"
+      },
+      "xp_base_l15_l20": null
+    },
+    {
+      "key": "S05c",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 27,
+        "d": "IV-16-B5:S05c"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 27
+      },
+      "tipo": "corrigido",
+      "estado": "E",
+      "nd": 15,
+      "secao": "S05 §2",
+      "condicoes_exclusoes": "Ato próprio para impedir represamento lesivo: depósito/efeito residual, resistência real; se e já resolve, excluir; simples prova aceita não ND.",
+      "logistica": {
+        "local": "Secomber",
+        "janela": "sinais presentes e depósito/ordens/água/custódia em estado real",
+        "tempo": "4–7 ativos +1–3 recuperação; 5,1 km para visita completa única",
+        "custo": "4–8 PO por estadia se disponível; corda 1 PO/5kg se necessária; trabalho 40 PO sob autorização de investidores; água 4 L/d, reserva 8 L",
+        "saida": "N–M por margem seca"
+      },
+      "xp_base_l15_l20": [
+        4500,
+        3200,
+        2550,
+        1800,
+        1425,
+        1000
+      ]
+    },
+    {
+      "key": "S05d",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 28,
+        "d": "IV-16-B5:S05d"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 28
+      },
+      "tipo": "corrigido",
+      "estado": "E",
+      "nd": 8,
+      "secao": "S05 §2",
+      "condicoes_exclusoes": "Custódia específica; se ordem de e já restitui, excluir; sem resistência zero.",
+      "logistica": {
+        "local": "Secomber",
+        "janela": "sinais presentes e depósito/ordens/água/custódia em estado real",
+        "tempo": "4–7 ativos +1–3 recuperação; 5,1 km para visita completa única",
+        "custo": "4–8 PO por estadia se disponível; corda 1 PO/5kg se necessária; trabalho 40 PO sob autorização de investidores; água 4 L/d, reserva 8 L",
+        "saida": "N–M por margem seca"
+      },
+      "xp_base_l15_l20": [
+        375,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "key": "S05e",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 29,
+        "d": "IV-16-B5:S05e"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 29
+      },
+      "tipo": "corrigido",
+      "estado": "E",
+      "nd": 14,
+      "secao": "S05 §2",
+      "condicoes_exclusoes": "Ordem de cessação executada, contrato e oposição de Daven efetivamente superada; distinta de c somente se risco residual e resistência de Irrel ainda existem.",
+      "logistica": {
+        "local": "Secomber",
+        "janela": "sinais presentes e depósito/ordens/água/custódia em estado real",
+        "tempo": "4–7 ativos +1–3 recuperação; 5,1 km para visita completa única",
+        "custo": "4–8 PO por estadia se disponível; corda 1 PO/5kg se necessária; trabalho 40 PO sob autorização de investidores; água 4 L/d, reserva 8 L",
+        "saida": "N–M por margem seca"
+      },
+      "xp_base_l15_l20": [
+        3000,
+        2400,
+        1700,
+        1350,
+        950,
+        750
+      ]
+    },
+    {
+      "key": "S05f",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 30,
+        "d": "IV-16-B5:S05f"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 30
+      },
+      "tipo": "recuperado",
+      "estado": "H/C",
+      "nd": null,
+      "secao": "S05 §3",
+      "condicoes_exclusoes": "F permanece exposta após c/e; resgate de pessoa real com dificuldade própria. Comparador ND12, não ND fixado; se terceiros, simples prejuízo, evacuação ou mesma resolução, zero.",
+      "logistica": {
+        "local": "Secomber",
+        "janela": "sinais presentes e depósito/ordens/água/custódia em estado real",
+        "tempo": "4–7 ativos +1–3 recuperação; 5,1 km para visita completa única",
+        "custo": "4–8 PO por estadia se disponível; corda 1 PO/5kg se necessária; trabalho 40 PO sob autorização de investidores; água 4 L/d, reserva 8 L",
+        "saida": "N–M por margem seca"
+      },
+      "xp_base_l15_l20": null,
+      "comparador_nao_combativo": {
+        "nd": 12,
+        "xp_base_l15_l20": [
+          1500,
+          1200,
+          850,
+          675,
+          475,
+          null
+        ],
+        "nao_e_base": true,
+        "regra": "LM p40; somente se dificuldade efetiva semelhante ao exemplo e real risco; avaliar antes de conceder; reduzir ou zero se trivial"
+      }
+    },
+    {
+      "key": "S06a",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 31,
+        "d": "IV-16-B5:S06a"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 31
+      },
+      "tipo": "corrigido",
+      "estado": "E",
+      "nd": 8,
+      "secao": "S06 §3",
+      "condicoes_exclusoes": "Passagem necessária e oposição efetiva do ente; não árvores animadas, visita consentida ou desvio livre.",
+      "logistica": {
+        "local": "Água Ruidosa/Vau do Freixo AP",
+        "janela": "carga, corte, estoque, vento, combustível e pacto reais",
+        "tempo": "4–8 ativos+1–3 recuperação; 9 km C–A ida/volta e 5–10 internos sem sobreposição",
+        "custo": "4–8,8 PO estadia; 20 PO fundo Talern para salários, não PJ; sementes 15 kg por saco hipótese a pesar, água 4 L/d",
+        "saida": "A–C ou leste 180 m se livre"
+      },
+      "xp_base_l15_l20": [
+        375,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "key": "S06b",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 32,
+        "d": "IV-16-B5:S06b"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 32
+      },
+      "tipo": "corrigido",
+      "estado": "E",
+      "nd": 11,
+      "secao": "S06 §2",
+      "condicoes_exclusoes": "Cessação real retirada de Talern; contrato e execução próprios, não mero assentimento; não duplicar c/inverno.",
+      "logistica": {
+        "local": "Água Ruidosa/Vau do Freixo AP",
+        "janela": "carga, corte, estoque, vento, combustível e pacto reais",
+        "tempo": "4–8 ativos+1–3 recuperação; 9 km C–A ida/volta e 5–10 internos sem sobreposição",
+        "custo": "4–8,8 PO estadia; 20 PO fundo Talern para salários, não PJ; sementes 15 kg por saco hipótese a pesar, água 4 L/d",
+        "saida": "A–C ou leste 180 m se livre"
+      },
+      "xp_base_l15_l20": [
+        1125,
+        800,
+        638,
+        450,
+        null,
+        null
+      ]
+    },
+    {
+      "key": "S06c",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 33,
+        "d": "IV-16-B5:S06c"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 33
+      },
+      "tipo": "corrigido",
+      "estado": "E",
+      "nd": 8,
+      "secao": "S06 §2",
+      "condicoes_exclusoes": "Jarek mantém custódia distinta, proprietários consentem; se b restitui, extingue; se só livro ou sacos entregues sem oposição zero.",
+      "logistica": {
+        "local": "Água Ruidosa/Vau do Freixo AP",
+        "janela": "carga, corte, estoque, vento, combustível e pacto reais",
+        "tempo": "4–8 ativos+1–3 recuperação; 9 km C–A ida/volta e 5–10 internos sem sobreposição",
+        "custo": "4–8,8 PO estadia; 20 PO fundo Talern para salários, não PJ; sementes 15 kg por saco hipótese a pesar, água 4 L/d",
+        "saida": "A–C ou leste 180 m se livre"
+      },
+      "xp_base_l15_l20": [
+        375,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "key": "S06d",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 34,
+        "d": "IV-16-B5:S06d"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 34
+      },
+      "tipo": "corrigido",
+      "estado": "E",
+      "nd": 16,
+      "secao": "S06 §3",
+      "condicoes_exclusoes": "Oposição real Serith ao manejo seguro/adiamento; ver três verificações, meios finitos, cede trivialmente zero. Não somar f se mesma evacuação.",
+      "logistica": {
+        "local": "Água Ruidosa/Vau do Freixo AP",
+        "janela": "carga, corte, estoque, vento, combustível e pacto reais",
+        "tempo": "4–8 ativos+1–3 recuperação; 9 km C–A ida/volta e 5–10 internos sem sobreposição",
+        "custo": "4–8,8 PO estadia; 20 PO fundo Talern para salários, não PJ; sementes 15 kg por saco hipótese a pesar, água 4 L/d",
+        "saida": "A–C ou leste 180 m se livre"
+      },
+      "xp_base_l15_l20": [
+        6750,
+        4800,
+        3400,
+        2700,
+        1900,
+        1500
+      ]
+    },
+    {
+      "key": "S06e",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 35,
+        "d": "IV-16-B5:S06e"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 35
+      },
+      "tipo": "preservado",
+      "estado": "R",
+      "nd": 16,
+      "secao": "S06 §5",
+      "condicoes_exclusoes": "Identidade/território/presença/posição/oposição não provados, sem covil/hostilidade.",
+      "logistica": {
+        "local": "Água Ruidosa/Vau do Freixo AP",
+        "janela": "carga, corte, estoque, vento, combustível e pacto reais",
+        "tempo": "4–8 ativos+1–3 recuperação; 9 km C–A ida/volta e 5–10 internos sem sobreposição",
+        "custo": "4–8,8 PO estadia; 20 PO fundo Talern para salários, não PJ; sementes 15 kg por saco hipótese a pesar, água 4 L/d",
+        "saida": "A–C ou leste 180 m se livre"
+      },
+      "xp_base_l15_l20": null
+    },
+    {
+      "key": "S06f",
+      "referencia_R03": {
+        "s": "S3",
+        "r": 36,
+        "d": "IV-16-B5:S06f"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 36
+      },
+      "tipo": "recuperado",
+      "estado": "H/C",
+      "nd": null,
+      "secao": "S06 §4",
+      "condicoes_exclusoes": "Incêndio real e gente exposta, dificuldade de retirada; comparador ND12 só se independente; se d impede fogo ou já evacua, zero.",
+      "logistica": {
+        "local": "Água Ruidosa/Vau do Freixo AP",
+        "janela": "carga, corte, estoque, vento, combustível e pacto reais",
+        "tempo": "4–8 ativos+1–3 recuperação; 9 km C–A ida/volta e 5–10 internos sem sobreposição",
+        "custo": "4–8,8 PO estadia; 20 PO fundo Talern para salários, não PJ; sementes 15 kg por saco hipótese a pesar, água 4 L/d",
+        "saida": "A–C ou leste 180 m se livre"
+      },
+      "xp_base_l15_l20": null,
+      "comparador_nao_combativo": {
+        "nd": 12,
+        "xp_base_l15_l20": [
+          1500,
+          1200,
+          850,
+          675,
+          475,
+          null
+        ],
+        "nao_e_base": true,
+        "regra": "LM p40; somente se dificuldade efetiva semelhante ao exemplo e real risco; avaliar antes de conceder; reduzir ou zero se trivial"
+      }
+    },
+    {
+      "key": "S09a",
+      "referencia_R03": {
+        "s": "S4",
+        "r": 13,
+        "d": "S09a/ravina"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 13
+      },
+      "tipo": "recuperado",
+      "estado": "H/C",
+      "nd": null,
+      "secao": "S09 §3",
+      "condicoes_exclusoes": "Perigo real, objetivo necessário, desvio insuficiente, resgate/retirada própria; comparador ND12, sem criar vítima; mapa/desvio seguro zero.",
+      "logistica": {
+        "local": "Ardeep/bifurcação confirmada",
+        "janela": "remoção/custódia, condição da ravina e bloqueio ativos",
+        "tempo": "4–8 ativos; ramal 16 km ida/volta; desvio 600 m se necessário",
+        "custo": "6 dias: 3 PO ração+3 PO pouso se pago; corda 1 PO/5kg, água8 L; Ilmar 60 PO, 2 PO cópia dentro do fundo",
+        "saida": "B–ramal, desvio se livre"
+      },
+      "xp_base_l15_l20": null,
+      "comparador_nao_combativo": {
+        "nd": 12,
+        "xp_base_l15_l20": [
+          1500,
+          1200,
+          850,
+          675,
+          475,
+          null
+        ],
+        "nao_e_base": true,
+        "regra": "LM p40; somente se dificuldade efetiva semelhante ao exemplo e real risco; avaliar antes de conceder; reduzir ou zero se trivial"
+      }
+    },
+    {
+      "key": "S09b",
+      "referencia_R03": {
+        "s": "S4",
+        "r": 14,
+        "d": "S09b/Rhedan"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 14
+      },
+      "tipo": "corrigido",
+      "estado": "E",
+      "nd": 10,
+      "secao": "S09 §2",
+      "condicoes_exclusoes": "Marco de bifurcação distinto, resistência de Rhedan vencida, cessação executável; não carregar sem meio.",
+      "logistica": {
+        "local": "Ardeep/bifurcação confirmada",
+        "janela": "remoção/custódia, condição da ravina e bloqueio ativos",
+        "tempo": "4–8 ativos; ramal 16 km ida/volta; desvio 600 m se necessário",
+        "custo": "6 dias: 3 PO ração+3 PO pouso se pago; corda 1 PO/5kg, água8 L; Ilmar 60 PO, 2 PO cópia dentro do fundo",
+        "saida": "B–ramal, desvio se livre"
+      },
+      "xp_base_l15_l20": [
+        750,
+        600,
+        425,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "key": "S09c",
+      "referencia_R03": {
+        "s": "S4",
+        "r": 15,
+        "d": "S09c/Vessa"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 15
+      },
+      "tipo": "corrigido",
+      "estado": "E",
+      "nd": 10,
+      "secao": "S09 §2",
+      "condicoes_exclusoes": "Peça vendida e ainda no depósito, recibo e título/anuência; resistência autônoma após b; sem duplicar b, sem perseguir peça não localizada.",
+      "logistica": {
+        "local": "Ardeep/bifurcação confirmada",
+        "janela": "remoção/custódia, condição da ravina e bloqueio ativos",
+        "tempo": "4–8 ativos; ramal 16 km ida/volta; desvio 600 m se necessário",
+        "custo": "6 dias: 3 PO ração+3 PO pouso se pago; corda 1 PO/5kg, água8 L; Ilmar 60 PO, 2 PO cópia dentro do fundo",
+        "saida": "B–ramal, desvio se livre"
+      },
+      "xp_base_l15_l20": [
+        750,
+        600,
+        425,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "key": "S09d",
+      "referencia_R03": {
+        "s": "S4",
+        "r": 16,
+        "d": "S09d/golem de pedra"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 16
+      },
+      "tipo": "preservado",
+      "estado": "X",
+      "nd": null,
+      "secao": "S09 §5",
+      "condicoes_exclusoes": "Suprimido; tranca não substitui criatura/ND.",
+      "logistica": {
+        "local": "Ardeep/bifurcação confirmada",
+        "janela": "remoção/custódia, condição da ravina e bloqueio ativos",
+        "tempo": "4–8 ativos; ramal 16 km ida/volta; desvio 600 m se necessário",
+        "custo": "6 dias: 3 PO ração+3 PO pouso se pago; corda 1 PO/5kg, água8 L; Ilmar 60 PO, 2 PO cópia dentro do fundo",
+        "saida": "B–ramal, desvio se livre"
+      },
+      "xp_base_l15_l20": null
+    },
+    {
+      "key": "S09e",
+      "referencia_R03": {
+        "s": "S4",
+        "r": 17,
+        "d": "S09e/Nereth"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 17
+      },
+      "tipo": "corrigido",
+      "estado": "E",
+      "nd": 16,
+      "secao": "S09 §4",
+      "condicoes_exclusoes": "Acesso ou retirada contra oposição arcana real; alternativa de duas cartas, não mera cópia ou tranca; resolução única.",
+      "logistica": {
+        "local": "Ardeep/bifurcação confirmada",
+        "janela": "remoção/custódia, condição da ravina e bloqueio ativos",
+        "tempo": "4–8 ativos; ramal 16 km ida/volta; desvio 600 m se necessário",
+        "custo": "6 dias: 3 PO ração+3 PO pouso se pago; corda 1 PO/5kg, água8 L; Ilmar 60 PO, 2 PO cópia dentro do fundo",
+        "saida": "B–ramal, desvio se livre"
+      },
+      "xp_base_l15_l20": [
+        6750,
+        4800,
+        3400,
+        2700,
+        1900,
+        1500
+      ]
+    },
+    {
+      "key": "S09f",
+      "referencia_R03": {
+        "s": "S4",
+        "r": 18,
+        "d": "S09f/Orvath"
+      },
+      "fonte": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 18
+      },
+      "tipo": "preservado",
+      "estado": "R",
+      "nd": null,
+      "secao": "S09 §5",
+      "condicoes_exclusoes": "Referência nominal ND16 do módulo; inventário R03 n=null, retido por implantação, presença e oposição autônoma. Sem prêmio.",
+      "logistica": {
+        "local": "Ardeep/bifurcação confirmada",
+        "janela": "remoção/custódia, condição da ravina e bloqueio ativos",
+        "tempo": "4–8 ativos; ramal 16 km ida/volta; desvio 600 m se necessário",
+        "custo": "6 dias: 3 PO ração+3 PO pouso se pago; corda 1 PO/5kg, água8 L; Ilmar 60 PO, 2 PO cópia dentro do fundo",
+        "saida": "B–ramal, desvio se livre"
+      },
+      "xp_base_l15_l20": null
+    }
+  ],
+  "novos_localizadores": [
+    {
+      "localizador": "S05/uso-reposto",
+      "referencia": [
+        "S05d",
+        "S05e",
+        "S05f"
+      ],
+      "secao": "S05-ADENDO §4",
+      "estado": "AP, H/C não monetizado",
+      "condicoes": "restituição de uso e registro ainda necessários após cessação; não repetir d/e/f",
+      "xp": null,
+      "logistica": {
+        "local": "Secomber",
+        "janela": "sinais presentes e depósito/ordens/água/custódia em estado real",
+        "tempo": "4–7 ativos +1–3 recuperação; 5,1 km para visita completa única",
+        "custo": "4–8 PO por estadia se disponível; corda 1 PO/5kg se necessária; trabalho 40 PO sob autorização de investidores; água 4 L/d, reserva 8 L",
+        "saida": "N–M por margem seca"
+      }
+    },
+    {
+      "localizador": "S06/inverno",
+      "referencia": [
+        "S06b",
+        "S06c"
+      ],
+      "secao": "S06-ADENDO §2",
+      "estado": "AP, H/C não monetizado",
+      "condicoes": "déficit de subsistência que persiste; trabalho/estoque efetivos; se b já resolve ou simples contrato, zero",
+      "xp": null,
+      "logistica": {
+        "local": "Água Ruidosa/Vau do Freixo AP",
+        "janela": "carga, corte, estoque, vento, combustível e pacto reais",
+        "tempo": "4–8 ativos+1–3 recuperação; 9 km C–A ida/volta e 5–10 internos sem sobreposição",
+        "custo": "4–8,8 PO estadia; 20 PO fundo Talern para salários, não PJ; sementes 15 kg por saco hipótese a pesar, água 4 L/d",
+        "saida": "A–C ou leste 180 m se livre"
+      }
+    },
+    {
+      "localizador": "S09/rota-utilizavel",
+      "referencia": [
+        "S09a",
+        "S09b",
+        "S09e"
+      ],
+      "secao": "S09-ADENDO §3",
+      "estado": "AP, H/C não monetizado",
+      "condicoes": "rota ainda insegura após outras ações; croqui real/retorno; não repetir a/b/e",
+      "xp": null,
+      "logistica": {
+        "local": "Ardeep/bifurcação confirmada",
+        "janela": "remoção/custódia, condição da ravina e bloqueio ativos",
+        "tempo": "4–8 ativos; ramal 16 km ida/volta; desvio 600 m se necessário",
+        "custo": "6 dias: 3 PO ração+3 PO pouso se pago; corda 1 PO/5kg, água8 L; Ilmar 60 PO, 2 PO cópia dentro do fundo",
+        "saida": "B–ramal, desvio se livre"
+      }
+    },
+    {
+      "localizador": "S09/arquivo-limitado",
+      "referencia": [
+        "S09c",
+        "S09e"
+      ],
+      "secao": "S09-ADENDO §4",
+      "estado": "AP, H/C não monetizado",
+      "condicoes": "prova ou sigilo realmente ameaçados após passagem resolvida; não repetir c/e; mera cópia zero",
+      "xp": null,
+      "logistica": {
+        "local": "Ardeep/bifurcação confirmada",
+        "janela": "remoção/custódia, condição da ravina e bloqueio ativos",
+        "tempo": "4–8 ativos; ramal 16 km ida/volta; desvio 600 m se necessário",
+        "custo": "6 dias: 3 PO ração+3 PO pouso se pago; corda 1 PO/5kg, água8 L; Ilmar 60 PO, 2 PO cópia dentro do fundo",
+        "saida": "B–ramal, desvio se livre"
+      }
+    }
+  ],
+  "exclusoes_gerais": [
+    "nenhuma invocação, inimigo novo, repetição, prêmio por viagem, fato, auxílio alheio ou XP por conversa trivial",
+    "P01/P05 apenas interface; nenhum componente acrescentado",
+    "não computar S05b/S06e/S09f e S09d; a/f recuperados são as chaves existentes, comparadores não se somam a prêmio de história pelo mesmo objetivo",
+    "não combinar saldo de outra reserva com este percurso",
+    "não modificar 30 secundárias; não afirmar prontidão"
+  ]
+}
