@@ -4,3 +4,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-14-PROFUND
 
 ## Recuperação 06/12/2026 — checkpoint 1
 Reserva original confirmada na fila, autorização PROMPT-IV-RECUPERAR-ENTREGAS-05. HEAD de trabalho 673ada353c55b1f5ffac1cd8af7517f187fdc7b1; apenas REGISTRO inicial no prefixo. Produto real: [01-FAZENDAS-E-ACESSO-FLUVIAL.md](01-FAZENDAS-E-ACESSO-FLUVIAL.md), condução N4 e limites, GUA f127–129 por D/12, D/06/16/18, LJ/LM3.5. AP explícitas não implantadas. Nenhum dado canônico editado. Estado parcial: próximo recorte Porto/Colinas e setores inferiores mencionados, interfaces e grafo, blocos/XP e auditoria. Não confundir checkpoint com aceite.
+
+## R02 — checkpoint substantivo 02, 06/12/2026
+Reserva IV-14-PROFUNDO-R02, proprietário Produtor IV-14-PROFUNDO-R02, base e914311d4bd1b28e652fe0ce4528017b361b5eb3; pai real 5bbcf9de394701a77e24f37d88df4a0bdfeea65b; [ordem](../../../../governanca/direcao/PROMPT-14-PROFUNDO-R02.md), fila conferida. Gerador 5.6.0, Método V7.2. R01 preservada. [02](02-PORTO-E-COLINAS.md) — dossiê e condução substantiva Porto/Colinas, AV f31–33 e GUA f127–129 recuperados diretamente no recorte textual, D/06/12/13/16/17/18 e I/03/07, Atlas; distinção editorial/1372, acesso e retirada. Estado em produção; faltam aprofundamento inferior, grafo, anexo 3.5 e parecer; sem prontidão ou efeito. Nenhum arquivo fora do prefixo.
