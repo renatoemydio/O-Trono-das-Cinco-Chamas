@@ -5,10 +5,18 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Unidade IV-13-P03; re
 ## Checkpoint 01 — produção material iniciada
 - HEAD lido: dd6221986af889f6d8c1db476f0b2fc3b0a4999f. Reserva ativa confirmada; prefixo exclusivo preservado.
 - [01-FEIRA-E-CIDADE.md](01-FEIRA-E-CIDADE.md): origem 1–10; implantação, acessos, feira, ataques, investigação, comércio, perseguição, saída e contraprovas. P4 provisório, sem publicação canônica, sem jogo.
-- Base de concepção e Atlas publicados recuperados; cotejo textual direto da edição 3.0 em Drive, com OCR irregular e verificação visual anterior documentada em 06C/01, não repetida. Dependência 12-C-R02 e verificações cartográficas/me mecânicas permanecem.
+- Base de concepção e Atlas publicados recuperados; cotejo textual direto da edição 3.0 em Drive, com OCR irregular e verificação visual anterior documentada em 06C/01, não repetida. Dependência 12-C-R02 e verificações cartográficas/mecânicas permanecem.
 
 ## Checkpoint 02 — desenvolvimento dos recortes restantes
 - HEAD de partida bc61d835163c02c7430e3195464662b8b1c197a7; preservado o checkpoint 01 publicado em 6d1519305bdd06e0659ca1032c27cc886a014aa2.
 - [02-INVESTIGACAO-E-INSTITUICOES.md](02-INVESTIGACAO-E-INSTITUICOES.md): origem 11–16, áreas 12a–g e 15a–h, alternativas e limites mecânicos.
 - [03-COERCAO-PORTAL-E-FORTE.md](03-COERCAO-PORTAL-E-FORTE.md): origem 17–25, 24a–i, conclusão, estados independentes, rito e contraprovas.
 - Material original textual relido; identificadas divergências 3.0/3.5, de efeito singular, rito e identidade/estoque; não utilizadas como regras confirmadas. A cobertura precisa de quadro de verificação, prova de XP, causalidade e interface final.
+
+## Checkpoint 03 — contabilidade, interfaces, revisão e retorno
+- HEAD reconciliado: 98b14c26e3efc7993805454a02974f55da42fe9e. Checkpoint 02: f1d6cff2831f277fc804cbaf7ba4aade6082d8cb. Verificados os arquivos anteriores e reserva; corrigidos apontadores de regras e distinções locais nos três produtos, preservado histórico.
+- [04-MATERIAL-E-XP.md](04-MATERIAL-E-XP.md): cobertura de 25 encontros, subáreas e apêndice, blocos comuns por fonte, deltas 3.5, inventário T09/T10, cálculos por componente, dois cenários sem crédito e déficit residual.
+- [05-CAUSALIDADE-E-VERIFICACAO.md](05-CAUSALIDADE-E-VERIFICACAO.md): matriz de questões, interfaces, economia, material perceptível, relógios/contraprovas, auditoria e próximo recorte exato.
+- Releitura de LM p38 (f42) e MM 3.5 por verbetes, modelo p49 e p74; OCR da obra de origem relido, sem inspeção visual nova. 12-C-R02 ainda não traz complemento C08 integral na árvore examinada. Verificados limites do rito e contabilidade; não promover proposta a regra aprovada. Nenhum saldo ou fato de jogo alterado.
+
+**Estado de retorno: entrega substantiva condicionada, não pronta para aceite integral.** Cobertura narrativa dos recortes preparada. Pendências indispensáveis: complemento de elenco 12-C-R02, verificação visual/cartográfica e conversões locais, divergência mecânica do fechamento, prova de oferta/condições de percurso T09/T10. Detalhes e próximos passos em 04–05. A central conserva a competência sobre fila, integração, homologação e publicação. Não houve publicação no Atlas, Livro ou ficha. Nenhuma pasta fora do prefixo, nenhum temporário. Retorno sem spoilers; recibos GitHub por SHA e releitura de main, não simulação.
