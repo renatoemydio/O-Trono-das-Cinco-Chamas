@@ -1,6 +1,6 @@
 # B4-A — A vitória que não se compra
 
-Proposta de página do proprietário Aventuras, não publicação vigente ou ID. 1372 DR, sequência 2, sem avanço. O pacote integral fixado abaixo (inclusive plantas, fichas, prosa e adendos) é parte indispensável desta interface: não o substituir por resumo. Precedência: mandato vigente e fatos estabelecidos > retificações válidas IV-16 e adendos > pacote IV-16 > concepção IV-15 nos detalhes de execução. Os deltas desta conciliação são propostas, só terão efeito depois da integração autorizada; preservar todos os demais elementos. Nenhuma decisão de jogador presumida.
+Proposta de página do proprietário Aventuras, não publicação vigente ou ID. Faerûn 1372 CV (DR), T0 1 Eleasis como parâmetro de preparação, não data imposta ao encontro; sequência 2, sem avanço. O pacote integral fixado abaixo (inclusive plantas, fichas, prosa e adendos) é parte indispensável desta interface: não o substituir por resumo. Precedência: mandato vigente e fatos estabelecidos > retificações válidas IV-16 e adendos > pacote IV-16 > concepção IV-15 nos detalhes de execução. Os deltas desta conciliação são propostas, só terão efeito depois da integração autorizada; preservar todos os demais elementos. Nenhuma decisão de jogador presumida.
 
 ## Identidade, fundamento e função
 Secundária facultativa. Proteger trabalho e vida, distinguir prova, segurança civil e oposição da criatura livre.
@@ -37,3 +37,7 @@ Equipamento, autoridade, existência legal/real da chamada e independência de o
 - [Condução integral, mapas, blocos e adendos](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/acb3db56daa516fd6d4aff0695160d34414a7d8e/preparacao/producao/unidades/IV-16-B4/01-AVENTURA.md), blob b7542476d90aa916db996674cf5275de95254d91.
 - [Parecer/retificações](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/acb3db56daa516fd6d4aff0695160d34414a7d8e/preparacao/producao/unidades/IV-16-B4/03-VERIFICACAO-E-DEVOLUCAO.md), blob e395d82dcde8f632cf53e16e9ba1677497b7feee.
 - [Deltas](DELTAS.md), [manifesto](MANIFESTO.json), [prova](PROVA-LOCAL.md), [inventário](INVENTARIO.json).
+
+## Complemento de condução — Método §3.2B
+Medo/ruína → chamada; entidade livre → oferta corruptora; Halven → sabotagem concreta. Via I fonte direta suficiente → pessoa com poder de suspender → cessação; via II localizar perigo → neutralizar acesso/ação → responsabilização/retirada; via III localizar planar → superar oposição real → verificar cessação. Não condicionar proteção à identificação planar. Oren Diplomacia +10: 7 graduações −1 Car +2 Negociador +2 sinergia Intuição, substitui +8. LdJ p57; pp171–172/182–183; MM p54/PDF58.
+Cada via tem até três dependências indispensáveis, sem etapa artificial quando fonte suficiente já conclui; recusa/falha deixam agentes agir, vitória antecipada encerra ocasião sem reativação para XP. Leitura única do pacote integral: §§1–7, Bastidores; Implantação; Situações A1–A4; Processos; Antecedente mágico; Dossiês; Economia/oposição/saída. Adendos/parecer e deltas aprovados prevalecem nos campos retificados.
