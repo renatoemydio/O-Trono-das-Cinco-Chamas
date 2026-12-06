@@ -1,0 +1,63 @@
+{
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "kind": "recepcao-administrativa-IV-10",
+  "source_cut": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+  "source_tree": "810906dd104c09a87f646605fdb670685ea8b564",
+  "authorization_commit": "26433c0f811bed282a7989d93ee52b95a5b732dd",
+  "received_reservation": "IV-INT-R04",
+  "record": {
+    "path": "preparacao/producao/integracoes/IV-INT-R04/REGISTRO.md",
+    "git_blob": "9f9e657ac9b699ef267a358a49d45778fc8b088e",
+    "bytes": 3655
+  },
+  "previous_manifest_preserved": {
+    "path": "preparacao/producao/integracoes/IV-INT-R04/RECEPCAO-IV-09.json",
+    "git_blob": "ace0da86a80f43bd2c8909136adbc371f6d72e8c",
+    "bytes": 4767
+  },
+  "products": [
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R04/01-MATRIZ-SITUADA.json",
+      "git_blob": "21dda395eeb761421736e320eed041e568e36625",
+      "bytes": 593909
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R04/02-BUSCA-E-RESULTADOS.json",
+      "git_blob": "3e7358d3cbb99f5d4e103f12321e38a24cf354c7",
+      "bytes": 227061
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R04/03-SUPLEMENTO-BUSCA.json",
+      "git_blob": "b0f80afa52dcf290d82f466fbb84d1abc8e752c6",
+      "bytes": 27069
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R04/04-ITINERARIOS-E-CONTRAPROVAS.md",
+      "git_blob": "3adc32a0f4990daf9b90c877f12d5016cc10f2b7",
+      "bytes": 22701
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R04/05-DELTAS-E-PARECER.md",
+      "git_blob": "54977c34f6b7536649a9f215fe82213eb5f98ce1",
+      "bytes": 13311
+    }
+  ],
+  "new_products": 5,
+  "previous_blobs_verified": 169,
+  "previous_divergences": 0,
+  "matrix_rows": 211,
+  "proof": {
+    "state": "nao-demonstrada",
+    "early": [
+      800,
+      2600
+    ],
+    "late_hypothetical": {
+      "A": 126525,
+      "B": 132088,
+      "C": 136863
+    },
+    "correction_scope": "reforçar oferta orgânica dentro de 30, corrigir implantação e meios, sem alteração da meta, calendário causal ou composição"
+  },
+  "review_scope": "Dois commits, seis caminhos exclusivamente no prefixo, cinco produtos, registro e manifesto preservado; lidos 04/05, registros, estrutura/contagem 01 e 02/03, conferidos 169 blobs anteriores. Não auditoria exaustiva dos anexos/ND, nem repetição dos ensaios."
+}

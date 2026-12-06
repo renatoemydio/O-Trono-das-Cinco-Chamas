@@ -35,14 +35,15 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "prova-global-situada",
-    "condition": "IV-09: 16 novos produtos e registro IV-INT-R03 recebidos; 151 blobs anteriores íntegros. T10 não demonstrado, T09/Q8/Q13 condicionais. IV-INT-R04 única reserva dirigida, sem publicação canônica, visual definitiva, P5 final, 19–21, homologação ou jogo."
+    "state": "correcao-material-capacidade",
+    "condition": "IV-10: R04 recebida com 5 produtos; 169 blobs anteriores preservados. T10 não demonstrado. Seis reservas IV-CAP para complementos orgânicos de oferta e implantação nas secundárias existentes, sem repetir cálculo genérico. Sem publicação canônica, geração definitiva, 19–21, homologação ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Integrador IV-INT-R04 — fechamento situado T09/T10",
+    "active_owner": "central de direção",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "IV-INT-R04",
       "owner": "Integrador IV-INT-R04 — fechamento situado T09/T10",
       "base_revision": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
@@ -50,114 +51,47 @@
       "scope": "Fechamento dirigido da prova global situada T09/T10, concatenação de itinerários, oferta alta, meios e condições Q8/Q13/implantação determinantes; correções materiais localizadas e decisão específica se necessário, sem repetir integração geral nem publicar proprietários.",
       "authorization": "governanca/direcao/PROMPT-IV-INT-R04.md",
       "exclusive_path": "preparacao/producao/integracoes/IV-INT-R04/",
-      "state": "reservado",
-      "dependency_gate": "IV-INT-R03 recebido parcialmente. Preservar 16+30 e D facultativa, meta 20+, decisões e fontes. Prova global e central precedem publicação canônica, visual definitiva, 19–21, homologação.",
-      "record_path": "preparacao/producao/integracoes/IV-INT-R04/REGISTRO.md"
-    },
-    "last_reservation": {
-      "id": "IV-INT-R03",
-      "owner": "Integrador IV-INT-R03 — conciliação transversal e prova global",
-      "base_revision": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
-      "date": "2026-12-06",
-      "scope": "Integração documental única de IV-17, prova T09/T10/Q8/Q13 e implantação, manifesto para futura publicação; sem publicação canônica.",
-      "authorization": "governanca/direcao/PROMPT-IV-INT-R03.md",
-      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R03/",
       "state": "encerrada",
-      "dependency_gate": "14 devoluções recebidas; prova global e decisão da central antes de publicação oficial, produção visual, 19–21, homologação.",
-      "record_path": "preparacao/producao/integracoes/IV-INT-R03/REGISTRO.md",
+      "dependency_gate": "IV-INT-R03 recebido parcialmente. Preservar 16+30 e D facultativa, meta 20+, decisões e fontes. Prova global e central precedem publicação canônica, visual definitiva, 19–21, homologação.",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R04/REGISTRO.md",
       "date_closed": "2026-12-06",
-      "source_cut": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
+      "source_cut": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
       "returned_to": "central de direção",
-      "record_git_blob": "5504303659b34786c9c7508f7a1073d53bc06c29",
+      "record_git_blob": "9f9e657ac9b699ef267a358a49d45778fc8b088e",
       "delivery": {
-        "review_cut": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
+        "review_cut": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
         "products": [
           {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/01-TABELA-XP.json",
-            "git_blob": "afc4f5b02342fb11df810099ac1548d573bf9474",
-            "bytes": 5372
+            "path": "preparacao/producao/integracoes/IV-INT-R04/01-MATRIZ-SITUADA.json",
+            "git_blob": "21dda395eeb761421736e320eed041e568e36625",
+            "bytes": 593909
           },
           {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/02-INVENTARIO-A-B-C-META.json",
-            "git_blob": "ac334e7d22e1d54e63208632d1225894a9b99f77",
-            "bytes": 1974
+            "path": "preparacao/producao/integracoes/IV-INT-R04/02-BUSCA-E-RESULTADOS.json",
+            "git_blob": "3e7358d3cbb99f5d4e103f12321e38a24cf354c7",
+            "bytes": 227061
           },
           {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/02-INVENTARIO-A-B-C.jsonl",
-            "git_blob": "fe9b75be6d3c90f635ad1705e18a277c6636c51b",
-            "bytes": 135618
+            "path": "preparacao/producao/integracoes/IV-INT-R04/03-SUPLEMENTO-BUSCA.json",
+            "git_blob": "b0f80afa52dcf290d82f466fbb84d1abc8e752c6",
+            "bytes": 27069
           },
           {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/03-INVENTARIO-D1-META.json",
-            "git_blob": "419f3a230a38f6c07df4d30e6bf5bf9f1140d6ca",
-            "bytes": 2618
+            "path": "preparacao/producao/integracoes/IV-INT-R04/04-ITINERARIOS-E-CONTRAPROVAS.md",
+            "git_blob": "3adc32a0f4990daf9b90c877f12d5016cc10f2b7",
+            "bytes": 22701
           },
           {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/03-INVENTARIO-D1.jsonl",
-            "git_blob": "bccd6d909978dd1bf16ab8d99211754ec2c71323",
-            "bytes": 143055
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/04-INVENTARIO-D2-S-META.json",
-            "git_blob": "afcc1c7c824c482782442abd50049a5f96995073",
-            "bytes": 2188
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/04-INVENTARIO-D2-S.jsonl",
-            "git_blob": "554adc98e86cef17f034d3974ae3dd8c3883695d",
-            "bytes": 26849
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/05-CONSISTENCIA-E-LIMITES.json",
-            "git_blob": "2aed64490247071112fedd716f0ec4147c820374",
-            "bytes": 9336
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/05B-ENSAIOS-ARITMETICOS.json",
-            "git_blob": "d8bdcac974b92e6671623256433d76c0a5680de0",
-            "bytes": 92059
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/05C-VINCULOS-E-EXCLUSOES.json",
-            "git_blob": "05515dada3e8a7110b6654e6a7db91fbb71600f6",
-            "bytes": 6909
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/06-INTEGRACAO-MATERIAL.md",
-            "git_blob": "908b5cede97c0653c20f2ed77b60091c8497b2e9",
-            "bytes": 12557
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/06A-Q8-Q13-IMPLANTACAO.md",
-            "git_blob": "71d7c0cfa7ea95ce8c26f4af52c257184a55dd32",
-            "bytes": 7227
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/07-MANIFESTO-PROPRIETARIOS.json",
-            "git_blob": "709ef140c19c8d5ddd417b25a1ab100752043a64",
-            "bytes": 127529
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/07A-ALVOS-PROPOSITIVOS.json",
-            "git_blob": "470f2df1bf73bcf93e13d40f62a8bb38b8293606",
-            "bytes": 36622
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/08-PROVAS-GLOBAIS.md",
-            "git_blob": "68c68c4a18199980f8f5312f7c0a3b4a114f977d",
-            "bytes": 14763
-          },
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R03/09-HORIZONTE-E-VISUAIS.md",
-            "git_blob": "24624e33881581630f0aea472beb82436e887369",
-            "bytes": 4434
+            "path": "preparacao/producao/integracoes/IV-INT-R04/05-DELTAS-E-PARECER.md",
+            "git_blob": "54977c34f6b7536649a9f215fe82213eb5f98ce1",
+            "bytes": 13311
           }
         ],
         "accepted_for_integration": true,
         "partial": true,
-        "summary": "16 produtos recebidos e preservados; 2.038 linhas normalizadas, 59 unidades propositivas, conciliação dirigida, T10 global não demonstrado. Nenhuma publicação canônica ou prontidão."
+        "summary": "Cinco produtos e 211 linhas situadas, busca finita, vias e contraprovas. T09 condicionado, T10 integral não demonstrado. Não impossibilidade global. Correção material de oferta autorizada por direção."
       },
-      "result": "Devolução parcial substantiva recebida. T09 condicionado, Q8/Q13 e implantação com condições de aplicação, T10 aberto. Não repetir integração geral; fechar prova situada e lacunas determinantes."
+      "result": "Recebida devolução parcial; preservada meta 20+ na culminação. Não repetir tentativas genéricas de prova; completar material orgânico dentro do estoque existente."
     },
     "reconciliation_reservations": [
       {
@@ -520,7 +454,7 @@
         }
       }
     ],
-    "preparation_rule": "IV-INT-R03 encerrada por devolução parcial. IV-INT-R04 único integrador documental para fechar prova situada e lacunas determinantes, preservando R03; central decide publicação ou decisão material após retorno. Sem produtores concorrentes.",
+    "preparation_rule": "IV-INT-R04 encerrada. Seis recortes propositivos exclusivos de correção material IV-CAP, fora das 50 unidades originais; central única integradora. Não reabrir seleção, alterar contagem, rebaixar meta ou escrever proprietários. Depois da recepção, central autoriza prova global única e publicação conforme resultado.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
@@ -644,6 +578,179 @@
           "summary": "16 produtos recebidos e preservados; 2.038 linhas normalizadas, 59 unidades propositivas, conciliação dirigida, T10 global não demonstrado. Nenhuma publicação canônica ou prontidão."
         },
         "result": "Devolução parcial substantiva recebida. T09 condicionado, Q8/Q13 e implantação com condições de aplicação, T10 aberto. Não repetir integração geral; fechar prova situada e lacunas determinantes."
+      },
+      {
+        "id": "IV-INT-R04",
+        "owner": "Integrador IV-INT-R04 — fechamento situado T09/T10",
+        "base_revision": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
+        "date": "2026-12-06",
+        "scope": "Fechamento dirigido da prova global situada T09/T10, concatenação de itinerários, oferta alta, meios e condições Q8/Q13/implantação determinantes; correções materiais localizadas e decisão específica se necessário, sem repetir integração geral nem publicar proprietários.",
+        "authorization": "governanca/direcao/PROMPT-IV-INT-R04.md",
+        "exclusive_path": "preparacao/producao/integracoes/IV-INT-R04/",
+        "state": "encerrada",
+        "dependency_gate": "IV-INT-R03 recebido parcialmente. Preservar 16+30 e D facultativa, meta 20+, decisões e fontes. Prova global e central precedem publicação canônica, visual definitiva, 19–21, homologação.",
+        "record_path": "preparacao/producao/integracoes/IV-INT-R04/REGISTRO.md",
+        "date_closed": "2026-12-06",
+        "source_cut": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+        "returned_to": "central de direção",
+        "record_git_blob": "9f9e657ac9b699ef267a358a49d45778fc8b088e",
+        "delivery": {
+          "review_cut": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+          "products": [
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R04/01-MATRIZ-SITUADA.json",
+              "git_blob": "21dda395eeb761421736e320eed041e568e36625",
+              "bytes": 593909
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R04/02-BUSCA-E-RESULTADOS.json",
+              "git_blob": "3e7358d3cbb99f5d4e103f12321e38a24cf354c7",
+              "bytes": 227061
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R04/03-SUPLEMENTO-BUSCA.json",
+              "git_blob": "b0f80afa52dcf290d82f466fbb84d1abc8e752c6",
+              "bytes": 27069
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R04/04-ITINERARIOS-E-CONTRAPROVAS.md",
+              "git_blob": "3adc32a0f4990daf9b90c877f12d5016cc10f2b7",
+              "bytes": 22701
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R04/05-DELTAS-E-PARECER.md",
+              "git_blob": "54977c34f6b7536649a9f215fe82213eb5f98ce1",
+              "bytes": 13311
+            }
+          ],
+          "accepted_for_integration": true,
+          "partial": true,
+          "summary": "Cinco produtos e 211 linhas situadas, busca finita, vias e contraprovas. T09 condicionado, T10 integral não demonstrado. Não impossibilidade global. Correção material de oferta autorizada por direção."
+        },
+        "result": "Recebida devolução parcial; preservada meta 20+ na culminação. Não repetir tentativas genéricas de prova; completar material orgânico dentro do estoque existente."
+      }
+    ],
+    "capacity_reservations": [
+      {
+        "id": "IV-CAP-INI-R01",
+        "owner": "Produtor INI — correção material de capacidade",
+        "state": "reservado",
+        "date": "2026-12-06",
+        "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+        "scope": "B1: seis secundárias de partida; Delimbiyr, Ardeep e acessos iniciais; corrigir oferta 1–3 e implantação do primeiro segmento.",
+        "source_units": [
+          "IV-15-B1",
+          "IV-16-B1"
+        ],
+        "exclusive_path": "preparacao/producao/integracoes/IV-CAP/INI/",
+        "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
+        "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
+        "checkpoint": {
+          "state": "reservado",
+          "path": "preparacao/producao/integracoes/IV-CAP/INI/REGISTRO.md"
+        }
+      },
+      {
+        "id": "IV-CAP-M1-R01",
+        "owner": "Produtor M1 — correção material de capacidade",
+        "state": "reservado",
+        "date": "2026-12-06",
+        "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+        "scope": "B2: seis secundárias de faixa indicativa 4–7; conexão entre oferta inicial e circuitos médios.",
+        "source_units": [
+          "IV-15-B2",
+          "IV-16-B2"
+        ],
+        "exclusive_path": "preparacao/producao/integracoes/IV-CAP/M1/",
+        "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
+        "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
+        "checkpoint": {
+          "state": "reservado",
+          "path": "preparacao/producao/integracoes/IV-CAP/M1/REGISTRO.md"
+        }
+      },
+      {
+        "id": "IV-CAP-M2-R01",
+        "owner": "Produtor M2 — correção material de capacidade",
+        "state": "reservado",
+        "date": "2026-12-06",
+        "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+        "scope": "B3/B4: quatro secundárias de faixa 8–11 e duas de faixa 12–14; continuidade intermediária.",
+        "source_units": [
+          "IV-15-B3",
+          "IV-16-B3",
+          "IV-15-B4",
+          "IV-16-B4"
+        ],
+        "exclusive_path": "preparacao/producao/integracoes/IV-CAP/M2/",
+        "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
+        "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
+        "checkpoint": {
+          "state": "reservado",
+          "path": "preparacao/producao/integracoes/IV-CAP/M2/REGISTRO.md"
+        }
+      },
+      {
+        "id": "IV-CAP-ALTA-A-R01",
+        "owner": "Produtor ALTA-A — correção material de capacidade",
+        "state": "reservado",
+        "date": "2026-12-06",
+        "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+        "scope": "B5 S05/S06/S09, circuito Delimbiyr–Ardeep–Secomber–Água Ruidosa.",
+        "source_units": [
+          "IV-15-B5",
+          "IV-16-B5.1",
+          "IV-16-B5.2",
+          "IV-16-B5.3"
+        ],
+        "exclusive_path": "preparacao/producao/integracoes/IV-CAP/ALTA-A/",
+        "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
+        "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
+        "checkpoint": {
+          "state": "reservado",
+          "path": "preparacao/producao/integracoes/IV-CAP/ALTA-A/REGISTRO.md"
+        }
+      },
+      {
+        "id": "IV-CAP-ALTA-B-R01",
+        "owner": "Produtor ALTA-B — correção material de capacidade",
+        "state": "reservado",
+        "date": "2026-12-06",
+        "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+        "scope": "B5 S01/S10/S11, circuito Vau da Adaga–Dragonspear–Boareskyr.",
+        "source_units": [
+          "IV-15-B5",
+          "IV-16-B5.1",
+          "IV-16-B5.4"
+        ],
+        "exclusive_path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/",
+        "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
+        "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
+        "checkpoint": {
+          "state": "reservado",
+          "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/REGISTRO.md"
+        }
+      },
+      {
+        "id": "IV-CAP-ALTA-SUL-R01",
+        "owner": "Produtor ALTA-SUL — correção material de capacidade",
+        "state": "reservado",
+        "date": "2026-12-06",
+        "base_revision": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+        "scope": "B5 S02/S03/S04/S12, circuito meridional e seus acessos mercantis/fluviais/marítimos.",
+        "source_units": [
+          "IV-15-B5",
+          "IV-16-B5.1",
+          "IV-16-B5.2",
+          "IV-16-B5.4"
+        ],
+        "exclusive_path": "preparacao/producao/integracoes/IV-CAP/ALTA-SUL/",
+        "authorization": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
+        "role": "complemento substantivo propositivo em secundárias já aprovadas; sem escrita canônica, seleção ou alteração da contagem de 30",
+        "checkpoint": {
+          "state": "reservado",
+          "path": "preparacao/producao/integracoes/IV-CAP/ALTA-SUL/REGISTRO.md"
+        }
       }
     ]
   },
