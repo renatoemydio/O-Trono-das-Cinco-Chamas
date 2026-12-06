@@ -4,7 +4,7 @@ Material de trabalho, não publicado; chave não é ID. Destino candidato: `aven
 
 ## Precedência R05
 
-Círculo: iniciar a conjuração de calling no intervalo de 1 rodada, duração de conjuração 10 minutos. Oponente e meio efetivos conforme regras e CAP; não criar substituto para preencher faixa.
+Círculo contra o mal voltado para dentro: iniciar Ligação Planar (6º) até uma rodada após completar o círculo, conjuração contínua 10 min/100 rodadas, até 12 DV. Círculo raio 3 m/prata; diagrama opcional 10 min, Identificar Magia CD20, escolher 10 apenas quando permitido. Âncora dimensional no círculo diagramado antes da chamada se disponível. Glabrezu12DV possível, Vontade+11 vs CD21 resiste 55%, RM não impede chamada. Sem contenção válida, teletransporte maior pessoal é saída possível; não é invocação temporária. Sem sequência/meio/slot viável, não postular criatura; preservar proteção dos trabalhadores e responsabilização autônomas.
 
 Adendo CAP incorpora meios locais motivados e vias condicionais, sem impor aquisição, consentimento, conhecimento, participação ou vitória. Dificuldade de oposição efetiva e resultado real governam arbitragem; equivalências hipotéticas não são ND de pessoa, saldo, prêmio fixo ou XP automático. Deliberação adaptativa prevalece sobre provas aritméticas, faixas rígidas, seq2 e simulação de carga/caixa futura. Números históricos do PJ são evidência de origem; usar ficha real só se exigida. Condição futura arbitrável não é lacuna documental. Bloquear apenas aplicação dependente de lacuna real.
 
