@@ -7,3 +7,14 @@ Reserva ativa relida na main em aeb37c5f249ec8c55ffbfd45fd8a0088064d0a03; prefix
 
 ## Checkpoint 02 — expedição independente
 Checkpoint anterior confirmado: 21c657225bd6e517f786f1c65878c69292aed43f (blob 4665c7f2ee6ff9c5337e5d07aeabd98ce56d68f9). Pai real para 02: 2c453a905e10d5242d30c8b9cd11688fe144f430. Segundo produto 02-CONCEITO-EXPEDICAO-INDEPENDENTE.md; duas propostas materialmente distintas. Fontes de regras recuperadas em LJ pp108–109,139–141,173–174; LM pp38,90,302–304; MM pp54,253–254. Envelope local explicitamente hipotético e contraprova de transporte/carga, sem inventar posição ou suprimentos. Estado em-producao. Próximo recorte: matriz comparativa e auditabilidade (inclusive correções de referências e oferta T10), verificar colisões atuais, registrar lacunas e devolver.
+
+## Checkpoint 03 — verificação, revisão concorrente e devolução (05/12/2026)
+
+Pai real 6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2; reserva IV-15-B4-R01 confirmada ativa antes de gravar, escopo exclusivo. Checkpoints materiais 21c657225bd6e517f786f1c65878c69292aed43f e 940f009eda7da3288b021dd78d2a8e8f5d7ee77f preservados no histórico. Corrigida coincidência temática de ambientação com produção paralela, mantendo os problemas próprios; reforçada autonomia de 02. Comparação e fontes no produto 03. IV-INT-R02 publicada em concorrência, referências regionais relidas no corte 6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2; implantação localizada e aceite central continuam exigidos. Nenhuma mudança relevante posterior ao corte de revalidação no comparativo do pai.
+
+Produtos finais (blobs):
+- [01](01-CONCEITO-CENTRO-DE-PASSAGEM.md) 1e77b67e2bf3fabd6ea9434818b0175594040ccf
+- [02](02-CONCEITO-EXPEDICAO-INDEPENDENTE.md) 41c966178803f1e4fa082ed62e76289aef10fe38
+- [03](03-DIVERSIDADE-OPORTUNIDADES-VERIFICACAO.md) 6e891133c546f0013dbffce3786fabfc4ea4a6d5
+
+**Estado: entregue — concepção 2/2, condicionada; não integrada, não pronta nem homologada.** Entregues conceitos substanciais, diversidade, oportunidades, fontes, critérios, contraprovas e requisitos de 16. T10 global não demonstrado; sem extensão artificial de faixa, contagem ou XP. Recorte seguinte exato: central recebe e decide o aceite após conciliar os produtos das reservas paralelas e o Atlas publicado; se aprovar, reserva IV-16-B4 separadamente, com verificações de implantação/acesso/retorno, capacidade, segurança e mecânica 3.5 discriminadas no produto 03. Não iniciar essa etapa nesta conversa. Sem emissão de ID, ficha definitiva, jogo, alteração de fila, relógio, XP, recursos, outros prefixos ou artefatos canônicos. Nenhum arquivo temporário no repositório; preservação das versões e do registro. Retorno administrativo sem spoilers.
