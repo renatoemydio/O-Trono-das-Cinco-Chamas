@@ -1,3 +1,7 @@
 # IV-16-B2.1-R01 — Registro de produção P4
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-16-B2.1-R01, responsável Produtor IV-16-B2.1-R01, base d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0; prefixo preparacao/producao/unidades/IV-16-B2/01/. [Ordem](../../../../../governanca/direcao/PROMPT-16-B2-1.md), [fila](../../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo Preparação integral de 3 secundárias B2-01–03. Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final. Registrar início real, produtos, fontes, cobertura, cálculos, provas e lacunas. Sem jogo ou edição canônica.
+
+
+## Checkpoint 1 — produção material
+Reserva filha confirmada na fila c04f61e7d5c4ffd1b9de05a7b7973f3639d8e6c4; HEAD real c08063c3b3b001a7aaab91f76d756b8242bfb114; árvore d198841dca048b5ee011b7f1453ba730fa80c307; prefixo exclusivo continha somente registro reservado. Produto [01](01-B2-01.md): condução, implantação AP, agentes próprios, geometria, regras e prova T09/T10. Estado em produção, 1/3. CC3.0 pp.226–228/f227–229; LM3.5 p.38/f42 (tabela cotejada visualmente), pp.107–110, 303/f307; LdJ3.5 pp.37–39,139–143; conceitos IV-15-B2 preservados, Atlas/SUL e COSTA vigentes; ordem e instrumentos V7.2 recuperados. Próximo: B2-02, depois B2-03, verificação comum e devolução. Nenhuma prontidão/XP nem escrita fora do prefixo.
