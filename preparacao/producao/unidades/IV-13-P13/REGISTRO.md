@@ -7,3 +7,8 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 06/12/2026. Reserva original IV-1
 - Checkpoint 3: [03 regras e elenco local](03-REGRAS-E-ELENCO-LOCAL.md), remissões/deltas e AP de uso, mecanismos, custos e retificação de item; [04 prova e parecer](04-PROVA-E-PARECER.md), T09/T10 local com tabela 2–6 LM p38/PDF42 cotejada, 10/10 áreas, auditoria C/D/F, retificação de marcha e condições/ressalvas. Mapa mestre hash conferido, não página diagramada; leitura dirigida de fontes e não de todos os documentos integrais.
 
 **Estado: produção substantiva do recorte entregue para recepção crítica, com ressalvas de aplicação delimitadas em 03/04.** Não é aceite central. Próximo ponto da central: conferir produtos, precedência, AP e ND de eventual combate com árvores/cinto ativo; validar condições factuais de instalação/aquisição antes de uso; integrar só após autorização. Nenhum impedimento para situações independentes. Sem P5, outra reserva, XP ou estado jogado; prefixos alheios, Atlas, ficha oficial, fila, direção e jogo intactos.
+
+
+- Revisão de conferência posterior ao checkpoint 3 (668e08ef0d0896d6a931e351266d4405faaa9146): correção de magia preparada de nível6 da druidesa conforme LJ p163/PDF165 e remissões inequívocas dos agentes compartilhados, sem alterar blocos dos proprietários. Produtos 01/02 permanecem com os mesmos blobs. 03/04 atualizados e histórico preservado; estado de devolução inalterado.
+
+- Objeto de retificação 1e5bebe99abe1779411462701c489d563fbf59d2 criado, update_ref retornou erro GraphQL durante avanço concorrente; produto íntegro recuperado pelos blobs, conciliado com pai real 4af38c49b4060f84ec98b4772e039ca7b890adaf, sem sobrescrever trabalho alheio e sem força.
