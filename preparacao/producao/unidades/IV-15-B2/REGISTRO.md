@@ -1,0 +1,3 @@
+# IV-15-B2-R01 — Registro de produção P4
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Unidade IV-15-B2, reserva IV-15-B2-R01, responsável Produtor IV-15-B2-R01, base 3132a673238417f5cab04ca9a81e10eceb271608; prefixo preparacao/producao/unidades/IV-15-B2/. [Ordem](../../../../governanca/direcao/PROMPT-15-B2.md); [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo Concepção de 6 secundárias novas na faixa indicativa 4–7; circuito de cidades e viagens de costa/sul/norte, escolhas regionais. Registrar fontes, início real, produtos/checkpoints, provas, dependências e devolução. Sem edição canônica ou jogo.

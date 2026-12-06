@@ -1,0 +1,3 @@
+# IV-INT-R02 — Registro de integração regional
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Reserva real IV-INT-R02, responsável Integrador IV-INT-R02 — consolidação regional e rotas, base 3132a673238417f5cab04ca9a81e10eceb271608; prefixo preparacao/producao/integracoes/IV-INT-R02/. [Ordem](../../../../governanca/direcao/PROMPT-IV-INT-R02.md); [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo: conciliar 36 produtos regionais e rotas e publicar Atlas pelo contrato, sem novos IDs, regra, ficha ou jogo; devolver exclusividade. Preservar reservas concorrentes.

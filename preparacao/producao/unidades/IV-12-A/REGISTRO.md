@@ -1,0 +1,3 @@
+# IV-12-A-R01 — Registro de produção P4
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Unidade IV-12-A, reserva IV-12-A-R01, responsável Produtor IV-12-A-R01, base 3132a673238417f5cab04ca9a81e10eceb271608; prefixo preparacao/producao/unidades/IV-12-A/. [Ordem](../../../../governanca/direcao/PROMPT-12-A.md); [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo Agentes dos episódios A e Célula/mercadores, incluindo líderes locais, guardas e interlocutores. Registrar fontes, início real, produtos/checkpoints, provas, dependências e devolução. Sem edição canônica ou jogo.

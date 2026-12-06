@@ -1,0 +1,3 @@
+# IV-15-B1-R01 — Registro de produção P4
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Unidade IV-15-B1, reserva IV-15-B1-R01, responsável Produtor IV-15-B1-R01, base 3132a673238417f5cab04ca9a81e10eceb271608; prefixo preparacao/producao/unidades/IV-15-B1/. [Ordem](../../../../governanca/direcao/PROMPT-15-B1.md); [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo Concepção de 6 secundárias novas na faixa indicativa 1–3; Delimbiyr/estradas e comunidades de partida, risco baixo e recuperação. Registrar fontes, início real, produtos/checkpoints, provas, dependências e devolução. Sem edição canônica ou jogo.

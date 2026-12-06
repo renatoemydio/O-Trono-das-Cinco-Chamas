@@ -96,3 +96,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Primeira recepção Ciclo IV — 05/12/2026
 
 [LOTE-IV-01-RECEBIMENTO](LOTE-IV-01-RECEBIMENTO.md). Base comum 09 aceita para produção; 10 parcial por fonte, 12 documental entregue. Liberadas as sete frentes regionais 11, rotas e concepção secundária alta 15-B5, em paralelo ao integrador técnico único do Atlas/identidades. Nenhuma edição canônica concorrente ou liberação dos demais lotes. Verificar oferta concreta de XP e trajetos antes de prontidão.
+
+## Segunda recepção Ciclo IV — 05/12/2026
+
+[LOTE-IV-02-RECEBIMENTO](LOTE-IV-02-RECEBIMENTO.md). IV-INT-R01 confirmado. 09-ROTAS/11 entregues com ressalvas, 15-B5 concepção aceita. Integração regional única IV-INT-R02 e oito unidades de elenco/concepção + quatro recortes de produção alta autorizados; 50 chaves originais preservadas, subunidades não contam novas aventuras. Prova T10 continua requisito de prontidão. Demais reservas só por decisão da central.

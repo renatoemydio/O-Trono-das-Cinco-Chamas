@@ -49,3 +49,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## Ciclo IV — primeira recepção e expansão regional
 
 [LOTE-IV-01-RECEBIMENTO](../governanca/direcao/LOTE-IV-01-RECEBIMENTO.md). 18 produtos de 09/10/12 recebidos; base 09 aceita semanticamente, 10 parcial por fontes, 12 pronto para integração documental. [Fila](producao/FILA-CICLO-IV.json) autoriza nove produtores independentes e [integrador técnico](producao/integracoes/IV-INT-R01/REGISTRO.md); publicação canônica e demais gates preservados, nenhuma aventura pronta.
+
+## Ciclo IV — segunda recepção e produção de elencos/secundárias
+
+[LOTE-IV-02-RECEBIMENTO](../governanca/direcao/LOTE-IV-02-RECEBIMENTO.md). Atlas e 15 identidades conferidos, 40 produtos seguintes preservados. 09-ROTAS e sete 11 em conciliação/publicação IV-INT-R02; 12 secundárias altas concebidas, prova T10 insuficiente. Oito reservas 12/15 e quatro recortes de 16-B5, nenhuma aventura pronta. [Fila](producao/FILA-CICLO-IV.json).
