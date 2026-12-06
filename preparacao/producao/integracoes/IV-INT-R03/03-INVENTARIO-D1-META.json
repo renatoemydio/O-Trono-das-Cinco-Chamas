@@ -1,0 +1,79 @@
+{
+  "base": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+  "sources": [
+    {
+      "id": "D1-N1",
+      "path": "preparacao/producao/integracoes/IV-17/D1/OPORTUNIDADES-N1.tsv",
+      "blob": "2c2d1818841edec182a94cc0c2c2aace1765bcef",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "count": 188,
+      "context": {
+        "path": "preparacao/producao/integracoes/IV-17/D1/CONTEXTOS-N1.tsv",
+        "blob": "49dd2b093f58c62fe78cf9b97cbd41a3a43d3163",
+        "count": 69,
+        "join": "grupo_contexto"
+      }
+    },
+    {
+      "id": "D1-N2",
+      "path": "preparacao/producao/integracoes/IV-17/D1/OPORTUNIDADES-N2.tsv",
+      "blob": "3b6dc2a76f9035dd18ad067e16703c9c25497f4f",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "count": 58,
+      "context": {
+        "path": "preparacao/producao/integracoes/IV-17/D1/CONTEXTOS-N2.tsv",
+        "blob": "7f7c64aef9133ef9ef0eefb3afda3e94ef713a6c",
+        "count": 21,
+        "join": "grupo_contexto"
+      }
+    },
+    {
+      "id": "D1-N3",
+      "path": "preparacao/producao/integracoes/IV-17/D1/OPORTUNIDADES-N3.tsv",
+      "blob": "68cfe32cd38b878f856fabde6667d92546ef457d",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "count": 529,
+      "context": {
+        "path": "preparacao/producao/integracoes/IV-17/D1/CONTEXTOS-N3.tsv",
+        "blob": "7d13c3512576cacead5f3a553dc5d6c0b294c25e",
+        "count": 48,
+        "join": "grupo_contexto"
+      }
+    }
+  ],
+  "n": 775,
+  "counts": {
+    "D1-N1": {
+      "E": 24,
+      "R": 162,
+      "X": 0,
+      "N": 2
+    },
+    "D1-N2": {
+      "E": 25,
+      "R": 33,
+      "X": 0,
+      "N": 0
+    },
+    "D1-N3": {
+      "E": 106,
+      "R": 418,
+      "X": 0,
+      "N": 5
+    }
+  },
+  "missing_context": [],
+  "method": {
+    "path": "preparacao/producao/integracoes/IV-17/D1/OPORTUNIDADES-METODO.json",
+    "blob": "b79ca76b5ab2fe8c10c0744b35b162fff02fc27b",
+    "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+  },
+  "source_states": {
+    "E": "elegível condicional; ND de tipo demonstrado, não prova estado/viabilidade",
+    "R": "retido por lacuna material; ND comparador não oferta",
+    "N": "não prêmio; não contar",
+    "X": "excluído duplicidade; não duplicar subconjuntos e AV"
+  },
+  "warning": "D facultativa; todas as linhas pre=false no mínimo T10. ND comparador não elegível. Não somar grupo aberto, N, R, partes, AV repetidas; a junção mantém os campos narrativos, de condição, evidência e ligação da fonte pinada. Original ND demonstrado e comparador preservados por ordinal; tabela normalizada 01.",
+  "actual_xp": 0
+}
