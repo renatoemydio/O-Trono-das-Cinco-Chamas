@@ -65,3 +65,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## Ciclo IV — quinta recepção, 06/12/2026
 
 [LOTE-IV-05-RECEBIMENTO](../governanca/direcao/LOTE-IV-05-RECEBIMENTO.md): 49 novos produtos, 11 devoluções produtoras, 25 secundárias, 13 primárias com matéria, três níveis e sete AV desenvolvidos. [Complemento de carga](producao/unidades/PES-II-F/complementos/CARGA/PARECER-CARGA-AELAR.md) recebido. [Fila](producao/FILA-CICLO-IV.json): seis recuperações, P09 fechamento original, P07-R02 exclusiva e apoio de mídia. Nenhuma homologação.
+
+## Ciclo IV — sexta recepção, 06/12/2026
+
+[LOTE-IV-06-RECEBIMENTO](../governanca/direcao/LOTE-IV-06-RECEBIMENTO.md): 23 novos produtos, 16 primárias com matéria, 29 secundárias desenvolvidas, níveis e sete AV, profundezas parcial. Três reservas residuais R02; capacidade de mídia verificada por [registro](producao/integracoes/IV-MIDIA-VERIF-R01/REGISTRO.md), ressalva de permissões de escrita por link. [Fila](producao/FILA-CICLO-IV.json). Nenhuma homologação ou produção visual liberada.

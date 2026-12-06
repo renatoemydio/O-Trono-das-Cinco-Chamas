@@ -112,3 +112,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Quinta recepção — recuperação e preparação visual, 06/12/2026
 
 [LOTE-IV-05-RECEBIMENTO](LOTE-IV-05-RECEBIMENTO.md). Recebidos 48 produtos de produção e parecer técnico de carga; 11 devoluções, seis sem produtos e dois fechamentos. Recuperar seis nas conversas originais e concluir P09; P07-R02 exclusiva porque fechamento anterior não publicado. Verificação técnica de mídia antecede reservas visuais. Integrar após receber material restante; sem P5/jogo ou repetição de revisão geral.
+
+## Sexta recepção — três recortes finais, 06/12/2026
+
+[LOTE-IV-06-RECEBIMENTO](LOTE-IV-06-RECEBIMENTO.md). 23 produtos recebidos; P10 anexo, PROFUNDO e B2.2 último pacote/prova em três R02 exclusivas, preservar tudo já produzido. Mídia oficialmente verificada, ressalva de permissões de escrita por link e necessidade de destino adequado para ativos reservados. Após os recortes, direção avaliará integração 17 e visual 18, sem repetir auditorias gerais. Sem P5/jogo.

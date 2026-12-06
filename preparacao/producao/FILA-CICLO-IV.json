@@ -36,7 +36,7 @@
   },
   "release": {
     "state": "producao-paralela",
-    "condition": "Recepção IV-05: 48 novos produtos de produção + parecer de carga; 11 reservas produtoras encerradas, N1 e AV recebidos, 13 primárias com material e 25/30 secundárias. Seis reservas sem produto, P09 fechamento na conversa original, P07-R01 encerrada e P07-R02 exclusiva para anexos. IV-F-CARGA-R01 encerrado, carga leve e efeitos demonstrados seq2, massa pontual indeterminada. Novo apoio técnico IV-MIDIA-VERIF-R01, escrita/recuperação e verificação oficial somente após prova; sem geração de arte. T09/T10, Q8, condições de prontidão e 10 parcial preservados; sem P5/jogo."
+    "condition": "IV-06: 23 produtos novos, cinco devoluções produtoras, três checkpoints recebidos parcialmente. 16/16 primárias com material (15 devolvidas), 29/30 secundárias, N1–3 e AV 7/7 recebidas, profundezas iniciadas. IV-MIDIA-VERIF-R01 encerrada, verified true por recibo; acesso anyone:writer observado, não certifica sigilo/controle de acesso. Três R02 novas exclusivas (P10, PROFUNDO, B2.2), sem repetição de trabalho; T09/T10/Q8 e demais gates preservados. Sem P5, geração visual ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
@@ -2519,40 +2519,13 @@
         "IV-12-A"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-13-P07/",
-      "state": "reservado",
-      "reservation": {
-        "id": "IV-13-P07-R02",
-        "owner": "Produtor IV-13-P07-R02",
-        "base_revision": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
-        "date": "2026-12-06",
-        "scope": "Fechar exclusivamente anexos, mecanismos singulares, regras/ND/XP, prova e devolução; sem repetir A7–8.",
-        "exclusive_path": "preparacao/producao/unidades/IV-13-P07/",
-        "authorization": "governanca/direcao/PROMPT-13-P07-R02.md",
-        "dependency_gate": "R01 encerrada; 12-A/08–11 e F carga recebidos, integração final localizada preservada."
-      },
+      "state": "entregue",
+      "reservation": null,
       "checkpoint": {
-        "state": "reservado",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/IV-13-P07/REGISTRO.md",
-        "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
-        "record_git_blob": "19c315fb3604f5040b955f3f93b07d191954ce3c",
-        "products": [
-          {
-            "path": "preparacao/producao/unidades/IV-13-P07/01-CABANA-E-ACESSOS.md",
-            "git_blob": "f1123318dbe873cbad445a9d8ec6e090494e9998",
-            "bytes": 28024
-          },
-          {
-            "path": "preparacao/producao/unidades/IV-13-P07/02-PARNAST-Q8-E-RETIRADA.md",
-            "git_blob": "6d057ca5d48f6491c796c2aded6b86cdb0e317e5",
-            "bytes": 17286
-          },
-          {
-            "path": "preparacao/producao/unidades/IV-13-P07/03-FORTALEZA-E-CONTINUIDADE.md",
-            "git_blob": "09623aa038b0503e14d8ccb7bedb8d6c5c26e9d0",
-            "bytes": 23965
-          }
-        ],
-        "note": "Três produtos A7–8; checkpoint03 sem anexo final de regras, contabilidade e parecer."
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "1bab5d119c00dc0f9a4fc9890649ee0e46ac3c8c"
       },
       "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
@@ -2564,8 +2537,8 @@
       ],
       "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
       "delivery": {
-        "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
-        "record_git_blob": "19c315fb3604f5040b955f3f93b07d191954ce3c",
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "1bab5d119c00dc0f9a4fc9890649ee0e46ac3c8c",
         "products": [
           {
             "path": "preparacao/producao/unidades/IV-13-P07/01-CABANA-E-ACESSOS.md",
@@ -2581,14 +2554,25 @@
             "path": "preparacao/producao/unidades/IV-13-P07/03-FORTALEZA-E-CONTINUIDADE.md",
             "git_blob": "09623aa038b0503e14d8ccb7bedb8d6c5c26e9d0",
             "bytes": 23965
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P07/04-ANEXO-MECANICO-E-DELTAS-R02.md",
+            "git_blob": "a8037f0652647cdfd65ea3d4a3881d210af18380",
+            "bytes": 18231
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P07/05-VERIFICACOES-T09-T10-E-PARECER-R02.md",
+            "git_blob": "9caf48e132439ef2e1939a2464f88577e52758bf",
+            "bytes": 27197
           }
         ],
+        "new_products": 2,
         "accepted_for_integration": true,
         "partial": true,
-        "summary": "Três produtos A7–8 preservados; anexo final ainda faltante."
+        "summary": "Fechamento residual 04–05 publicado; 01–03 preservados, mecanismo particular 19 proposto com operação/custo/recusa/transferência, retificações e prova local. AP e capacidade/lotação, saídas, inverno/água/abrigo e jurisdição dependem de conciliação; não repetir A7–8 ou o anexo."
       },
       "integrated_revision": null,
-      "next_step": "Nova Chat R02 para fechamento exclusivo; R01 não volta a escrever.",
+      "next_step": "Fechamento residual 04–05 publicado; 01–03 preservados, mecanismo particular 19 proposto com operação/custo/recusa/transferência, retificações e prova local. AP e capacidade/lotação, saídas, inverno/água/abrigo e jurisdição dependem de conciliação; não repetir A7–8 ou o anexo. Conciliação localizada, sem repetir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P07-R01",
@@ -2605,6 +2589,46 @@
           "date_closed": "2026-12-06",
           "source_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
           "result": "Três produtos preservados, fechamento anterior sem anexo/commit localizado e retorno incompleto. Encerrar R01, novo produtor estritamente para anexos."
+        },
+        {
+          "id": "IV-13-P07-R02",
+          "owner": "Produtor IV-13-P07-R02",
+          "base_revision": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+          "date": "2026-12-06",
+          "scope": "Fechar exclusivamente anexos, mecanismos singulares, regras/ND/XP, prova e devolução; sem repetir A7–8.",
+          "exclusive_path": "preparacao/producao/unidades/IV-13-P07/",
+          "authorization": "governanca/direcao/PROMPT-13-P07-R02.md",
+          "dependency_gate": "R01 encerrada; 12-A/08–11 e F carga recebidos, integração final localizada preservada.",
+          "state": "encerrada",
+          "date_closed": "2026-12-06",
+          "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+          "result": "Fechamento residual 04–05 publicado; 01–03 preservados, mecanismo particular 19 proposto com operação/custo/recusa/transferência, retificações e prova local. AP e capacidade/lotação, saídas, inverno/água/abrigo e jurisdição dependem de conciliação; não repetir A7–8 ou o anexo."
+        }
+      ],
+      "delivery_history": [
+        {
+          "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+          "record_git_blob": "19c315fb3604f5040b955f3f93b07d191954ce3c",
+          "products": [
+            {
+              "path": "preparacao/producao/unidades/IV-13-P07/01-CABANA-E-ACESSOS.md",
+              "git_blob": "f1123318dbe873cbad445a9d8ec6e090494e9998",
+              "bytes": 28024
+            },
+            {
+              "path": "preparacao/producao/unidades/IV-13-P07/02-PARNAST-Q8-E-RETIRADA.md",
+              "git_blob": "6d057ca5d48f6491c796c2aded6b86cdb0e317e5",
+              "bytes": 17286
+            },
+            {
+              "path": "preparacao/producao/unidades/IV-13-P07/03-FORTALEZA-E-CONTINUIDADE.md",
+              "git_blob": "09623aa038b0503e14d8ccb7bedb8d6c5c26e9d0",
+              "bytes": 23965
+            }
+          ],
+          "accepted_for_integration": true,
+          "partial": true,
+          "summary": "Três produtos A7–8 preservados; anexo final ainda faltante."
         }
       ]
     },
@@ -2738,24 +2762,26 @@
         "IV-12-C"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-13-P09/",
-      "state": "em-producao",
-      "reservation": {
-        "id": "IV-13-P09-R01",
-        "owner": "Produtor IV-13-P09-R01",
-        "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
-        "date": "2026-12-06",
-        "scope": "C07, fortificação/ecologia/forja/lago e apêndices",
-        "exclusive_path": "preparacao/producao/unidades/IV-13-P09/",
-        "authorization": "governanca/direcao/PROMPT-13-P09.md",
-        "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
-        "continuation_authorization": "governanca/direcao/PROMPT-13-P09-FECHAMENTO.md",
-        "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb"
-      },
+      "state": "entregue",
+      "reservation": null,
       "checkpoint": {
-        "state": "em-producao",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/IV-13-P09/REGISTRO.md",
-        "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
-        "record_git_blob": "02f03bfdb591958e983670974134965da2e52441",
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "faca99566b0f5a2ffe2b243fd94da4d84d7ed3e1"
+      },
+      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
+      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
+      "shared_interfaces": [
+        "P09",
+        "Q1–Q13 conforme 01/03",
+        "NPCs/rotas/custódias",
+        "ND e relógio"
+      ],
+      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
+      "delivery": {
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "faca99566b0f5a2ffe2b243fd94da4d84d7ed3e1",
         "products": [
           {
             "path": "preparacao/producao/unidades/IV-13-P09/01-ENTRADA-E-FORTIFICACAO.md",
@@ -2771,22 +2797,48 @@
             "path": "preparacao/producao/unidades/IV-13-P09/03-FUNDICAO-LAGO-E-DESFECHOS.md",
             "git_blob": "c97d1c52d922eb9ec2d8190bac426392c3af57b0",
             "bytes": 17703
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P09/04-ANEXO-CARTOGRAFICO-E-MATERIAL.md",
+            "git_blob": "e7eb4df4e5d103daf5aa854ae9b619e4d0d9cdf8",
+            "bytes": 13086
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P09/05-APENDICE-OPERACIONAL-3.5.md",
+            "git_blob": "45ce5f4481c05d6606eee46537b4b5df97ee4d0e",
+            "bytes": 31093
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P09/06-PROVA-T09-T10-E-PARECER.md",
+            "git_blob": "3b94ed433d5eac7fa296e1823e7634a284ded859",
+            "bytes": 34016
           }
         ],
-        "note": "Três produtos, matéria narrativa, falta anexo cartográfico/mecânico, T09/T10 e parecer."
+        "new_products": 3,
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "Fechamento 04–06, 54/54 chaves, 35 chaves de prova e 89 componentes potenciais; fontes e mapas cotejados, correção CD13 e 30% falha por5+ final. Deltas/efeitos e escala AP, condições de acesso, oferta situada e T10 a conciliar; não repetir."
       },
-      "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
-      "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
-      "shared_interfaces": [
-        "P09",
-        "Q1–Q13 conforme 01/03",
-        "NPCs/rotas/custódias",
-        "ND e relógio"
-      ],
-      "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
-      "delivery": null,
       "integrated_revision": null,
-      "next_step": "Fechar somente anexos na conversa original, mesma reserva."
+      "next_step": "Fechamento 04–06, 54/54 chaves, 35 chaves de prova e 89 componentes potenciais; fontes e mapas cotejados, correção CD13 e 30% falha por5+ final. Deltas/efeitos e escala AP, condições de acesso, oferta situada e T10 a conciliar; não repetir. Conciliação localizada, sem repetir produção.",
+      "reservation_history": [
+        {
+          "id": "IV-13-P09-R01",
+          "owner": "Produtor IV-13-P09-R01",
+          "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
+          "date": "2026-12-06",
+          "scope": "C07, fortificação/ecologia/forja/lago e apêndices",
+          "exclusive_path": "preparacao/producao/unidades/IV-13-P09/",
+          "authorization": "governanca/direcao/PROMPT-13-P09.md",
+          "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
+          "continuation_authorization": "governanca/direcao/PROMPT-13-P09-FECHAMENTO.md",
+          "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+          "state": "encerrada",
+          "date_closed": "2026-12-06",
+          "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+          "result": "Fechamento 04–06, 54/54 chaves, 35 chaves de prova e 89 componentes potenciais; fontes e mapas cotejados, correção CD13 e 30% falha por5+ final. Deltas/efeitos e escala AP, condições de acesso, oferta situada e T10 a conciliar; não repetir."
+        }
+      ]
     },
     {
       "id": "IV-13-P10",
@@ -2798,7 +2850,7 @@
         "contabilidade ND/XP 3.5, acesso/saída, risco, custo/tempo, conhecimento e transição",
         "contraprova recusa/falha/êxito antecipado; pacote de informações perceptíveis"
       ],
-      "owner": "Produtor IV-13-P10-R01",
+      "owner": "Produtor IV-13-P10-R02",
       "document_owner": "Aventuras; processos compartilhados em Núcleos; mapas em Atlas",
       "source_revision": {
         "campaign": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
@@ -2822,23 +2874,38 @@
       "exclusive_path": "preparacao/producao/unidades/IV-13-P10/",
       "state": "reservado",
       "reservation": {
-        "id": "IV-13-P10-R01",
-        "owner": "Produtor IV-13-P10-R01",
-        "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
+        "id": "IV-13-P10-R02",
+        "owner": "Produtor IV-13-P10-R02",
+        "base_revision": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
         "date": "2026-12-06",
-        "scope": "B2, expedição, áreas1–20 incl.18a/b",
+        "scope": "Fechamento exclusivo do anexo de contabilidade, contraprovas, cobertura e parecer de P10; três produtos preservados.",
         "exclusive_path": "preparacao/producao/unidades/IV-13-P10/",
-        "authorization": "governanca/direcao/PROMPT-13-P10.md",
-        "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
-        "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
-        "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb"
+        "authorization": "governanca/direcao/PROMPT-13-P10-R02.md",
+        "dependency_gate": "Recortes R01 preservados e recebidos parcialmente; dependências originais de integração/aceite continuam. Sem nova auditoria geral."
       },
       "checkpoint": {
         "state": "reservado",
         "path": "preparacao/producao/unidades/IV-13-P10/REGISTRO.md",
-        "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
-        "record_git_blob": "b6faf6857ccb249e6f61481caf2b6a28220660cc",
-        "note": "Sem produto localizado no corte; não equivale a entrega perdida. Recuperar trabalho efetivo e executar recorte faltante na conversa original."
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "1c19a1b22ea70a9e9f1e426ebd6c81a934ad00dd",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-13-P10/01-EXPEDICAO-E-ALDEIA.md",
+            "git_blob": "33ffbf7dd8b6f7426941d8175c21a6678cca37d3",
+            "bytes": 17283
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P10/02-CAVERNAS-E-COVIL.md",
+            "git_blob": "b281613748a3b8e641d77c36364611b4fc4dc475",
+            "bytes": 24778
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P10/03-APLICACAO-3.5-E-RECURSOS.md",
+            "git_blob": "f7b78c5c844bc78a7209f42ed2a62d14ba9a0176",
+            "bytes": 34404
+          }
+        ],
+        "note": "Fechamento exclusivo do anexo de contabilidade, contraprovas, cobertura e parecer de P10; três produtos preservados."
       },
       "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
@@ -2849,9 +2916,50 @@
         "ND e relógio"
       ],
       "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "1c19a1b22ea70a9e9f1e426ebd6c81a934ad00dd",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-13-P10/01-EXPEDICAO-E-ALDEIA.md",
+            "git_blob": "33ffbf7dd8b6f7426941d8175c21a6678cca37d3",
+            "bytes": 17283
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P10/02-CAVERNAS-E-COVIL.md",
+            "git_blob": "b281613748a3b8e641d77c36364611b4fc4dc475",
+            "bytes": 24778
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P10/03-APLICACAO-3.5-E-RECURSOS.md",
+            "git_blob": "f7b78c5c844bc78a7209f42ed2a62d14ba9a0176",
+            "bytes": 34404
+          }
+        ],
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "Fechamento exclusivo do anexo de contabilidade, contraprovas, cobertura e parecer de P10; três produtos preservados. R01 encerrada, somente recorte restante em R02."
+      },
       "integrated_revision": null,
-      "next_step": "Mesma conversa original: recuperar e publicar material efetivo e concluir recorte pendente conforme governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md"
+      "next_step": "Nova Chat R02 exclusivamente para lacuna; preservar produtos, R01 encerrada.",
+      "reservation_history": [
+        {
+          "id": "IV-13-P10-R01",
+          "owner": "Produtor IV-13-P10-R01",
+          "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
+          "date": "2026-12-06",
+          "scope": "B2, expedição, áreas1–20 incl.18a/b",
+          "exclusive_path": "preparacao/producao/unidades/IV-13-P10/",
+          "authorization": "governanca/direcao/PROMPT-13-P10.md",
+          "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
+          "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
+          "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+          "state": "encerrada",
+          "date_closed": "2026-12-06",
+          "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+          "result": "Recuperação R01 produziu material substantivo, mas registro termina em checkpoint sem devolução. Preservar produtos; R01 não volta a escrever."
+        }
+      ]
     },
     {
       "id": "IV-13-P11",
@@ -2885,25 +2993,13 @@
         "IV-12-C"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-13-P11/",
-      "state": "reservado",
-      "reservation": {
-        "id": "IV-13-P11-R01",
-        "owner": "Produtor IV-13-P11-R01",
-        "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
-        "date": "2026-12-06",
-        "scope": "C27, vila, minas, Posseiros, caçadores, ninho, orcs e Poço",
-        "exclusive_path": "preparacao/producao/unidades/IV-13-P11/",
-        "authorization": "governanca/direcao/PROMPT-13-P11.md",
-        "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
-        "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
-        "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb"
-      },
+      "state": "entregue",
+      "reservation": null,
       "checkpoint": {
-        "state": "reservado",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/IV-13-P11/REGISTRO.md",
-        "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
-        "record_git_blob": "42f2ba37435687cc35f5d09398d5453e1349003c",
-        "note": "Sem produto localizado no corte; não equivale a entrega perdida. Recuperar trabalho efetivo e executar recorte faltante na conversa original."
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "1f7e9c92b4c20ab6b718042c844d808521df9211"
       },
       "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
@@ -2914,9 +3010,61 @@
         "ND e relógio"
       ],
       "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "1f7e9c92b4c20ab6b718042c844d808521df9211",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-13-P11/01-VILA-E-POSSEIROS.md",
+            "git_blob": "f052398014139120f8b2b6028adffa4a06b4112d",
+            "bytes": 9907
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P11/02-PASTOS-CACADORES-E-ACAMPAMENTO.md",
+            "git_blob": "aedfdd0396b8d37ae4646c872eb55e45fa26629f",
+            "bytes": 18287
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P11/03-MINA-CONDUCAO-INTEGRAL.md",
+            "git_blob": "760d726c3aaa2c44dabe7d37d0dcc189f688718b",
+            "bytes": 23057
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P11/04-MECANICA-DELTA-E-CARTOGRAFIA.md",
+            "git_blob": "f1044cd905cf1a2b5098142b95f3b11ae46b826d",
+            "bytes": 27645
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P11/05-PROVA-T09-T10-E-PARECER.md",
+            "git_blob": "10f7002884742ae3e6fb18ab67d4004405376793",
+            "bytes": 28727
+          }
+        ],
+        "new_products": 5,
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "Cinco produtos, todos recortes C27, mapa e deltas, Q7, 48 componentes base e exclusões, sete chaves-mãe. Divergências texto/planta B, serviço10, rótulos 1/2 mina, glifo, custódia/controle de mortos-vivos e varinha, campos de uso de fichas e oferta situada. Receber sem reabrir C27."
+      },
       "integrated_revision": null,
-      "next_step": "Mesma conversa original: recuperar e publicar material efetivo e concluir recorte pendente conforme governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md"
+      "next_step": "Cinco produtos, todos recortes C27, mapa e deltas, Q7, 48 componentes base e exclusões, sete chaves-mãe. Divergências texto/planta B, serviço10, rótulos 1/2 mina, glifo, custódia/controle de mortos-vivos e varinha, campos de uso de fichas e oferta situada. Receber sem reabrir C27. Conciliação localizada, sem repetir produção.",
+      "reservation_history": [
+        {
+          "id": "IV-13-P11-R01",
+          "owner": "Produtor IV-13-P11-R01",
+          "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
+          "date": "2026-12-06",
+          "scope": "C27, vila, minas, Posseiros, caçadores, ninho, orcs e Poço",
+          "exclusive_path": "preparacao/producao/unidades/IV-13-P11/",
+          "authorization": "governanca/direcao/PROMPT-13-P11.md",
+          "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
+          "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
+          "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+          "state": "encerrada",
+          "date_closed": "2026-12-06",
+          "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+          "result": "Cinco produtos, todos recortes C27, mapa e deltas, Q7, 48 componentes base e exclusões, sete chaves-mãe. Divergências texto/planta B, serviço10, rótulos 1/2 mina, glifo, custódia/controle de mortos-vivos e varinha, campos de uso de fichas e oferta situada. Receber sem reabrir C27."
+        }
+      ]
     },
     {
       "id": "IV-13-P12",
@@ -3049,25 +3197,13 @@
         "IV-12-B"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-13-P13/",
-      "state": "reservado",
-      "reservation": {
-        "id": "IV-13-P13-R01",
-        "owner": "Produtor IV-13-P13-R01",
-        "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
-        "date": "2026-12-06",
-        "scope": "B4, investigações e covil1–10, cativos",
-        "exclusive_path": "preparacao/producao/unidades/IV-13-P13/",
-        "authorization": "governanca/direcao/PROMPT-13-P13.md",
-        "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
-        "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
-        "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb"
-      },
+      "state": "entregue",
+      "reservation": null,
       "checkpoint": {
-        "state": "reservado",
+        "state": "entregue",
         "path": "preparacao/producao/unidades/IV-13-P13/REGISTRO.md",
-        "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
-        "record_git_blob": "ffdc09e1b453bfb4bf2251642152d6d0bf55981a",
-        "note": "Sem produto localizado no corte; não equivale a entrega perdida. Recuperar trabalho efetivo e executar recorte faltante na conversa original."
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "2771634e6f9c9d232d3ca643b57715253843a4ae"
       },
       "delivery_criteria": "Cobrir 02, cumprir D1–D10/C/F e T09/T10; simulação hipotética sem marcos; estado jogável somente se central validar fontes, geografia, fichas e materiais; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não impor entrada, custódia, vitória, aliado ou avanço; se evento perdido, aftermath; dependências exatas em 03/04",
@@ -3078,9 +3214,56 @@
         "ND e relógio"
       ],
       "parallelism": "paralelo por unidade e subrecortes independentes; não aguardar execução ficcional de outra aventura",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "2771634e6f9c9d232d3ca643b57715253843a4ae",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-13-P13/01-ALTAND-E-INVESTIGACAO.md",
+            "git_blob": "4a2486c9095658d3acccb1ce2185f0c9396a9e9f",
+            "bytes": 12379
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P13/02-FORTALEZA-E-CATIVOS.md",
+            "git_blob": "f087072b0b7767b067f83ae506708c4cedf569e5",
+            "bytes": 31271
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P13/03-REGRAS-E-ELENCO-LOCAL.md",
+            "git_blob": "0e4d161e0e5acc132a733e623bc61d20e0543191",
+            "bytes": 21818
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-13-P13/04-PROVA-E-PARECER.md",
+            "git_blob": "6c8cdee9973a4e889fec6df810fbd2cf9aaf761b",
+            "bytes": 14448
+          }
+        ],
+        "new_products": 4,
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "10/10 áreas, mapa mestre hash confirmado, condução, regras/efeitos/deltas e prova; revisão posterior retifica magia preparada e remissões. AP, ND de situação com árvores/cinto e instalação/aquisição condicionados. Nenhum impedimento de produção independente; não repetir narrativa."
+      },
       "integrated_revision": null,
-      "next_step": "Mesma conversa original: recuperar e publicar material efetivo e concluir recorte pendente conforme governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md"
+      "next_step": "10/10 áreas, mapa mestre hash confirmado, condução, regras/efeitos/deltas e prova; revisão posterior retifica magia preparada e remissões. AP, ND de situação com árvores/cinto e instalação/aquisição condicionados. Nenhum impedimento de produção independente; não repetir narrativa. Conciliação localizada, sem repetir produção.",
+      "reservation_history": [
+        {
+          "id": "IV-13-P13-R01",
+          "owner": "Produtor IV-13-P13-R01",
+          "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
+          "date": "2026-12-06",
+          "scope": "B4, investigações e covil1–10, cativos",
+          "exclusive_path": "preparacao/producao/unidades/IV-13-P13/",
+          "authorization": "governanca/direcao/PROMPT-13-P13.md",
+          "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
+          "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
+          "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+          "state": "encerrada",
+          "date_closed": "2026-12-06",
+          "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+          "result": "10/10 áreas, mapa mestre hash confirmado, condução, regras/efeitos/deltas e prova; revisão posterior retifica magia preparada e remissões. AP, ND de situação com árvores/cinto e instalação/aquisição condicionados. Nenhum impedimento de produção independente; não repetir narrativa."
+        }
+      ]
     },
     {
       "id": "IV-13-P14",
@@ -3924,7 +4107,7 @@
         "situações/aventuras, perigos, recursos e facções",
         "fichas e ND/XP por componente; entradas/saídas, regras especiais e riscos"
       ],
-      "owner": "Produtor IV-14-PROFUNDO-R01",
+      "owner": "Produtor IV-14-PROFUNDO-R02",
       "document_owner": "Atlas / Aventuras (D independente) / Núcleos",
       "source_revision": {
         "campaign": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
@@ -3945,23 +4128,28 @@
       "exclusive_path": "preparacao/producao/unidades/IV-14-PROFUNDO/",
       "state": "reservado",
       "reservation": {
-        "id": "IV-14-PROFUNDO-R01",
-        "owner": "Produtor IV-14-PROFUNDO-R01",
-        "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
+        "id": "IV-14-PROFUNDO-R02",
+        "owner": "Produtor IV-14-PROFUNDO-R02",
+        "base_revision": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
         "date": "2026-12-06",
-        "scope": "Setores/profundezas documentadas, interfaces e limites de mapa; não inventar planta",
+        "scope": "Completar setores inferiores documentados e complementos de Porto/Colinas, interfaces e regras, sem repetir N4 já desenvolvido ou N1–3/AV.",
         "exclusive_path": "preparacao/producao/unidades/IV-14-PROFUNDO/",
-        "authorization": "governanca/direcao/PROMPT-14-PROFUNDO.md",
-        "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
-        "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
-        "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb"
+        "authorization": "governanca/direcao/PROMPT-14-PROFUNDO-R02.md",
+        "dependency_gate": "Recortes R01 preservados e recebidos parcialmente; dependências originais de integração/aceite continuam. Sem nova auditoria geral."
       },
       "checkpoint": {
         "state": "reservado",
         "path": "preparacao/producao/unidades/IV-14-PROFUNDO/REGISTRO.md",
-        "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
-        "record_git_blob": "b3a2ec3b0957a2d3aaef399598f5f6b7dd7e25a4",
-        "note": "Sem produto localizado no corte; não equivale a entrega perdida. Recuperar trabalho efetivo e executar recorte faltante na conversa original."
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "d6b089634b21bafc86c6354381fc0805a81d4575",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-14-PROFUNDO/01-FAZENDAS-E-ACESSO-FLUVIAL.md",
+            "git_blob": "812a6f6a2c19fbe535c7597384f2493c8474c5d2",
+            "bytes": 13435
+          }
+        ],
+        "note": "Completar setores inferiores documentados e complementos de Porto/Colinas, interfaces e regras, sem repetir N4 já desenvolvido ou N1–3/AV."
       },
       "delivery_criteria": "Conferir correções D/18 e sem duplicar AV/áreas; entrada não garante retorno; não alegar mapa integral inexistente; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "controle e cárcere, magia morta, portal unilateral; status Ibrandul em 1372; risco alto, autonomia; D não exigida",
@@ -3972,9 +4160,40 @@
         "XP sem obrigação"
       ],
       "parallelism": "paralelo por setores; integrar fronteiras e separar aventura de setor",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "d6b089634b21bafc86c6354381fc0805a81d4575",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-14-PROFUNDO/01-FAZENDAS-E-ACESSO-FLUVIAL.md",
+            "git_blob": "812a6f6a2c19fbe535c7597384f2493c8474c5d2",
+            "bytes": 13435
+          }
+        ],
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "Completar setores inferiores documentados e complementos de Porto/Colinas, interfaces e regras, sem repetir N4 já desenvolvido ou N1–3/AV. R01 encerrada, somente recorte restante em R02."
+      },
       "integrated_revision": null,
-      "next_step": "Mesma conversa original: recuperar e publicar material efetivo e concluir recorte pendente conforme governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md"
+      "next_step": "Nova Chat R02 exclusivamente para lacuna; preservar produtos, R01 encerrada.",
+      "reservation_history": [
+        {
+          "id": "IV-14-PROFUNDO-R01",
+          "owner": "Produtor IV-14-PROFUNDO-R01",
+          "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
+          "date": "2026-12-06",
+          "scope": "Setores/profundezas documentadas, interfaces e limites de mapa; não inventar planta",
+          "exclusive_path": "preparacao/producao/unidades/IV-14-PROFUNDO/",
+          "authorization": "governanca/direcao/PROMPT-14-PROFUNDO.md",
+          "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
+          "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
+          "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+          "state": "encerrada",
+          "date_closed": "2026-12-06",
+          "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+          "result": "Recuperação R01 produziu material substantivo, mas registro termina em checkpoint sem devolução. Preservar produtos; R01 não volta a escrever."
+        }
+      ]
     },
     {
       "id": "IV-15-B1",
@@ -4419,7 +4638,7 @@
       ],
       "parallelism": "paralelo por obra/recorte, somente após aprovação da concepção e dependências específicas",
       "delivery": {
-        "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
         "products": [
           {
             "path": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
@@ -4440,14 +4659,24 @@
             "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
             "git_blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6",
             "bytes": 8601
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+            "git_blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+            "bytes": 8795
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+            "git_blob": "8297210f00959735e8d586dbca183d36842a3df9",
+            "bytes": 12607
           }
         ],
         "accepted_for_integration": true,
         "partial": true,
-        "summary": "Primeira subunidade entregue, segunda ainda sem produto localizado. Unidade-mãe sem escritor."
+        "summary": "5/6 pacotes B2 desenvolvidos (3 primeira subunidade, 2 segunda). R02 exclusiva para último e prova; mãe sem escritor."
       },
       "integrated_revision": null,
-      "next_step": "Recuperar e concluir somente a segunda subunidade, sem duplicar a primeira.",
+      "next_step": "Aguardar apenas B2.2-R02, integrar seis pacotes.",
       "subunits": [
         {
           "id": "IV-16-B2.1",
@@ -4533,34 +4762,80 @@
           ],
           "exclusive_path": "preparacao/producao/unidades/IV-16-B2/02/",
           "state": "reservado",
-          "owner": "Produtor IV-16-B2.2-R01",
+          "owner": "Produtor IV-16-B2.2-R02",
           "reservation": {
-            "id": "IV-16-B2.2-R01",
-            "owner": "Produtor IV-16-B2.2-R01",
-            "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
+            "id": "IV-16-B2.2-R02",
+            "owner": "Produtor IV-16-B2.2-R02",
+            "base_revision": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
             "date": "2026-12-06",
-            "scope": "Preparação integral de 3 secundárias B2-04–06",
+            "scope": "Preparar exclusivamente B2-06 e finalizar verificação dos três pacotes; preservar B2-04/05 já desenvolvidos.",
             "exclusive_path": "preparacao/producao/unidades/IV-16-B2/02/",
-            "authorization": "governanca/direcao/PROMPT-16-B2-2.md",
-            "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
-            "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
-            "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb"
+            "authorization": "governanca/direcao/PROMPT-16-B2-2-R02.md",
+            "dependency_gate": "Recortes R01 preservados e recebidos parcialmente; dependências originais de integração/aceite continuam. Sem nova auditoria geral."
           },
           "checkpoint": {
             "state": "reservado",
             "path": "preparacao/producao/unidades/IV-16-B2/02/REGISTRO.md",
-            "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
-            "record_git_blob": "39f8747fb2bdef44ba573e675985f8749a718439",
-            "note": "Sem produto localizado no corte; não equivale a entrega perdida. Recuperar trabalho efetivo e executar recorte faltante na conversa original."
+            "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+            "record_git_blob": "4ad9773fbff787c143242261daeb9dcbb7607bbf",
+            "products": [
+              {
+                "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+                "git_blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+                "bytes": 8795
+              },
+              {
+                "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+                "git_blob": "8297210f00959735e8d586dbca183d36842a3df9",
+                "bytes": 12607
+              }
+            ],
+            "note": "Preparar exclusivamente B2-06 e finalizar verificação dos três pacotes; preservar B2-04/05 já desenvolvidos."
           },
-          "delivery": null,
+          "delivery": {
+            "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+            "record_git_blob": "4ad9773fbff787c143242261daeb9dcbb7607bbf",
+            "products": [
+              {
+                "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+                "git_blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+                "bytes": 8795
+              },
+              {
+                "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+                "git_blob": "8297210f00959735e8d586dbca183d36842a3df9",
+                "bytes": 12607
+              }
+            ],
+            "accepted_for_integration": true,
+            "partial": true,
+            "summary": "Preparar exclusivamente B2-06 e finalizar verificação dos três pacotes; preservar B2-04/05 já desenvolvidos. R01 encerrada, somente recorte restante em R02."
+          },
           "integrated_revision": null,
           "delivery_criteria": "Concepção aprovada, fontes, geografia, NPCs e mapas pertinentes liberados; satisfazer 04/05 e contraprovas, não total por cota de encontros; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
           "source_revision": {
             "campaign": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
             "regional_publication": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2"
           },
-          "next_step": "Mesma conversa original: recuperar e publicar material efetivo e concluir recorte pendente conforme governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md"
+          "next_step": "Nova Chat R02 exclusivamente para lacuna; preservar produtos, R01 encerrada.",
+          "reservation_history": [
+            {
+              "id": "IV-16-B2.2-R01",
+              "owner": "Produtor IV-16-B2.2-R01",
+              "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
+              "date": "2026-12-06",
+              "scope": "Preparação integral de 3 secundárias B2-04–06",
+              "exclusive_path": "preparacao/producao/unidades/IV-16-B2/02/",
+              "authorization": "governanca/direcao/PROMPT-16-B2-2.md",
+              "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
+              "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
+              "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+              "state": "encerrada",
+              "date_closed": "2026-12-06",
+              "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+              "result": "Recuperação R01 produziu material substantivo, mas registro termina em checkpoint sem devolução. Preservar produtos; R01 não volta a escrever."
+            }
+          ]
         }
       ]
     },
@@ -4671,7 +4946,7 @@
         "IV-09-ROTAS"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-16-B3/",
-      "state": "pendente",
+      "state": "entregue",
       "reservation": null,
       "checkpoint": null,
       "delivery_criteria": "Concepção aprovada, fontes, geografia, NPCs e mapas pertinentes liberados; satisfazer 04/05 e contraprovas, não total por cota de encontros; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
@@ -4684,7 +4959,7 @@
       ],
       "parallelism": "paralelo por obra/recorte, somente após aprovação da concepção e dependências específicas",
       "delivery": {
-        "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
         "products": [
           {
             "path": "preparacao/producao/unidades/IV-16-B3/01/01-B3-01.md",
@@ -4700,14 +4975,29 @@
             "path": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
             "git_blob": "610f8c234e5b33fcf728910f340b79a576464262",
             "bytes": 14701
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-16-B3/02/01-B3-03.md",
+            "git_blob": "4d33722db3aeb6a280373c2bf491dda417d9034a",
+            "bytes": 24422
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-16-B3/02/02-B3-04.md",
+            "git_blob": "74e06eac036869ca845947f75f4a833fdf8b38d2",
+            "bytes": 24200
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+            "git_blob": "4426a6000b4af75931832c1a5af063fc1c98e138",
+            "bytes": 15349
           }
         ],
         "accepted_for_integration": true,
         "partial": true,
-        "summary": "Primeira subunidade entregue, segunda ainda sem produto localizado. Unidade-mãe sem escritor."
+        "summary": "4/4 pacotes B3 desenvolvidos, duas subreservas encerradas. Prontidão e oferta global pendentes de conciliação."
       },
       "integrated_revision": null,
-      "next_step": "Recuperar e concluir somente a segunda subunidade, sem duplicar a primeira.",
+      "next_step": "Integrar os quatro pacotes, sem repetir produção.",
       "subunits": [
         {
           "id": "IV-16-B3.1",
@@ -4787,35 +5077,65 @@
             "IV-09-ROTAS"
           ],
           "exclusive_path": "preparacao/producao/unidades/IV-16-B3/02/",
-          "state": "reservado",
+          "state": "entregue",
           "owner": "Produtor IV-16-B3.2-R01",
-          "reservation": {
-            "id": "IV-16-B3.2-R01",
-            "owner": "Produtor IV-16-B3.2-R01",
-            "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
-            "date": "2026-12-06",
-            "scope": "Preparação integral de 2 secundárias B3-03–04",
-            "exclusive_path": "preparacao/producao/unidades/IV-16-B3/02/",
-            "authorization": "governanca/direcao/PROMPT-16-B3-2.md",
-            "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
-            "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
-            "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb"
-          },
+          "reservation": null,
           "checkpoint": {
-            "state": "reservado",
+            "state": "entregue",
             "path": "preparacao/producao/unidades/IV-16-B3/02/REGISTRO.md",
-            "review_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
-            "record_git_blob": "754ef88b9ec84bf9c4183c3c1cf06a1e7e8d8402",
-            "note": "Sem produto localizado no corte; não equivale a entrega perdida. Recuperar trabalho efetivo e executar recorte faltante na conversa original."
+            "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+            "record_git_blob": "568a5460ecd01730646889d2494d6d12a98e8d44"
           },
-          "delivery": null,
+          "delivery": {
+            "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+            "record_git_blob": "568a5460ecd01730646889d2494d6d12a98e8d44",
+            "products": [
+              {
+                "path": "preparacao/producao/unidades/IV-16-B3/02/01-B3-03.md",
+                "git_blob": "4d33722db3aeb6a280373c2bf491dda417d9034a",
+                "bytes": 24422
+              },
+              {
+                "path": "preparacao/producao/unidades/IV-16-B3/02/02-B3-04.md",
+                "git_blob": "74e06eac036869ca845947f75f4a833fdf8b38d2",
+                "bytes": 24200
+              },
+              {
+                "path": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+                "git_blob": "4426a6000b4af75931832c1a5af063fc1c98e138",
+                "bytes": 15349
+              }
+            ],
+            "new_products": 3,
+            "accepted_for_integration": true,
+            "partial": true,
+            "summary": "2/2 pacotes e prova local, retificações verificadas; via fluvial de B3-04 depende de acesso/retorno e meios; nenhuma lacuna interna impeditiva identificada pelo produtor, sem certificar prontidão/T10."
+          },
           "integrated_revision": null,
           "delivery_criteria": "Concepção aprovada, fontes, geografia, NPCs e mapas pertinentes liberados; satisfazer 04/05 e contraprovas, não total por cota de encontros; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
           "source_revision": {
             "campaign": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
             "regional_publication": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2"
           },
-          "next_step": "Mesma conversa original: recuperar e publicar material efetivo e concluir recorte pendente conforme governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md"
+          "next_step": "2/2 pacotes e prova local, retificações verificadas; via fluvial de B3-04 depende de acesso/retorno e meios; nenhuma lacuna interna impeditiva identificada pelo produtor, sem certificar prontidão/T10. Conciliação localizada, sem repetir produção.",
+          "reservation_history": [
+            {
+              "id": "IV-16-B3.2-R01",
+              "owner": "Produtor IV-16-B3.2-R01",
+              "base_revision": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
+              "date": "2026-12-06",
+              "scope": "Preparação integral de 2 secundárias B3-03–04",
+              "exclusive_path": "preparacao/producao/unidades/IV-16-B3/02/",
+              "authorization": "governanca/direcao/PROMPT-16-B3-2.md",
+              "dependency_gate": "Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final.",
+              "continuation_authorization": "governanca/direcao/PROMPT-IV-RECUPERAR-ENTREGAS-05.md",
+              "continuation_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
+              "state": "encerrada",
+              "date_closed": "2026-12-06",
+              "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+              "result": "2/2 pacotes e prova local, retificações verificadas; via fluvial de B3-04 depende de acesso/retorno e meios; nenhuma lacuna interna impeditiva identificada pelo produtor, sem certificar prontidão/T10."
+            }
+          ]
         }
       ]
     },
@@ -5697,12 +6017,27 @@
     {
       "id": "IV-MIDIA-VERIF-R01",
       "owner": "Operador técnico IV-MIDIA-VERIF-R01",
-      "state": "reservado",
+      "state": "encerrada",
       "date": "2026-12-06",
       "base_revision": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
       "exclusive_path": "preparacao/producao/integracoes/IV-MIDIA-VERIF-R01/",
       "authorization": "governanca/direcao/PROMPT-IV-MIDIA-VERIF.md",
-      "scope": "Teste real de escrita/recuperação e limpeza de mídia na pasta própria, config-update apenas após prova. Apoio técnico fora das 50; sem gerar arte, alterar destino ou permissões."
+      "scope": "Teste real de escrita/recuperação e limpeza de mídia na pasta própria, config-update apenas após prova. Apoio técnico fora das 50; sem gerar arte, alterar destino ou permissões.",
+      "date_closed": "2026-12-06",
+      "returned_to": "central de direção",
+      "delivery": {
+        "review_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
+        "record_git_blob": "b42dc00c4b09876527658c094373ae3b8f173848",
+        "record_path": "preparacao/producao/integracoes/IV-MIDIA-VERIF-R01/REGISTRO.md",
+        "products": [],
+        "partial": false,
+        "accepted_for_integration": true,
+        "publication_revision": "c5beb1eef09cda1c20f696c019aef4f50ddab202",
+        "receipt": "controle/operacoes/recibos/66c5e24a0c120353ab2e671e22e18d76880bb9247e380b4119102af37cab8712.json",
+        "receipt_git_blob": "5a51531306eeed75aa48619138caf1b406bdb710",
+        "summary": "Escrita e recuperação efetivas no destino oficial, 291 bytes, SHA256 ffad03a8c6554e4d31946119108f372317a479d1eaa80857845b5bdefa533859 igual, cmp idêntico. Arquivo descartável excluído e subpasta criada _Temporários vazia movida à lixeira; pasta voltou à estrutura anterior, originais preservados, permissões inalteradas, temporários locais limpos conforme registro. Config-update exclusivo owners.midias.verified false→true no commit c5beb1eef09cda1c20f696c019aef4f50ddab202, recibo conferido, base/pai/UUID/hash/blob/tamanho, effect_execution false, perfil/owners.fichas/location preservados. Acesso anyone:writer observado na pasta oficial e Mapas; verificação de capacidade não certifica controle de acesso, integridade futura ou sigilo. Não alterar permissões sem autorização expressa; avisar proprietário, recomendar retirar escrita por link e confirmar local efetivamente restrito para ativos reservados. Não produzir imagens ou publicar mídia definitiva nesta ordem."
+      },
+      "result": "Escrita e recuperação efetivas no destino oficial, 291 bytes, SHA256 ffad03a8c6554e4d31946119108f372317a479d1eaa80857845b5bdefa533859 igual, cmp idêntico. Arquivo descartável excluído e subpasta criada _Temporários vazia movida à lixeira; pasta voltou à estrutura anterior, originais preservados, permissões inalteradas, temporários locais limpos conforme registro. Config-update exclusivo owners.midias.verified false→true no commit c5beb1eef09cda1c20f696c019aef4f50ddab202, recibo conferido, base/pai/UUID/hash/blob/tamanho, effect_execution false, perfil/owners.fichas/location preservados. Acesso anyone:writer observado na pasta oficial e Mapas; verificação de capacidade não certifica controle de acesso, integridade futura ou sigilo. Não alterar permissões sem autorização expressa; avisar proprietário, recomendar retirar escrita por link e confirmar local efetivamente restrito para ativos reservados. Não produzir imagens ou publicar mídia definitiva nesta ordem."
     }
   ]
 }
