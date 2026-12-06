@@ -57,12 +57,16 @@ Meta total de avanço L15→20: 85.000 XP, dependente da trajetória real. 08/04
 
 | Dimensão | 01 | 02 | 03 | Parecer |
 |---|---|---|---|---|
-| D1–D3: identidade, função, situação | §§1–3 | §§1–4 | §§1–3 | material particular declarado; sem apropriação de fatos canônicos |
-| D4–D6: agentes, saber, temporalidade e causas | §§1,3–4 | §§1–2,4–5 | §§1–3,4 | uma causa material dominante; prova suficiente em até 3 elos e até 3 passos; testemunhos alternativos não exigem coletar todos |
-| D7: espaços e condução | §§2–3 | §§3–4 | §§2–3 | planta textual com cotas, acessos, saída, cobertura; não planta canônica |
-| D8: conflitos e regras | §§3–4 e 04 | §§4–5 e 04 | §§3–4 e 04 | fichas ND individual de 14 opositores + Salla e Olmir; civis proporcionais; 2 golems retirados, não importados de edição diferente |
-| D9: consequências, recursos e retorno | §5 | §6 | §4 | estados condicionais, patrimônios e custos separados, sem recompensa indevida; retirada real, tratamento não garantido |
-| D10: prova de prontidão | 05 tabela | idem | idem | produção substantiva completa no recorte textual, aceitação/pronta não declaradas por dependências territoriais e oferta XP |
+| D1: identidade e posição | §1 | §1 | §1 | recortes independentes, não ocorrência |
+| D2: situação inicial | §§1–3 | §§1–4 | §§1–3 | relógio relativo e pressupostos |
+| D3: agentes | §§3–4 e 04 | §§4–5 e 04 | §§3–4 e 04 | fins, limites, saber, fichas propostas |
+| D4: problema próprio | §§1,3 | §§1,4 | §§1,3 | causa material dominante; terminais em até três etapas |
+| D5: função na campanha | §§1,5 | §§1,6 | §§1,4 | ampliação autônoma de experiência e mundo, não condição da trama central |
+| D6: entrada e iniciativa | §§2–3 | §§2–4 | §§2–3 | acesso e recusa possíveis; sem sequência compulsória |
+| D7: desfechos e efeitos | §5 | §6 | §4 | êxito, parcial, derrota, interrupção, consequências condicionais |
+| D8: continuidade | §5 | §6 | §4 | persistência ou perda de oportunidade; sem nova missão forçada |
+| D9: preparação e pressupostos | 01/04/05 | 02/04/05 | 03/04/05 | geometria AP, regras 3.5, recursos, risco, retorno, sigilo, nível hipotético |
+| D10: trabalho e prontidão | 05 tabela | idem | idem | três pacotes desenvolvidos; não prontas por pressupostos e prova de integração |
 
 Checks: 3/3 módulos, 18/18 chaves, fichas de oposição de classe acessíveis no anexo; oposição local baixa e alta não artificialmente elevadas; resultados não predeterminados; locais e relógios propostos, não verdade canônica; nenhuma necessidade do caminho D. Correções de revisão: retirar falsos vínculos transversais, corrigir pré-requisitos de Acuidade, distribuição de atributos civis/rangers, repertório aprendido dos magos, carga do ranger e ritmo de alagamento. Ver 04 para custos, CD, espaços, ataques e exceções. Recursos materiais e oposição calculados em recorte; nenhum teste de execução/simulação garante sobrevivência ou resultado de grupo solo. Revisão textual e aritmética, não teste de jogo. Não afirmar equivalência de 6 chaves com seis XP garantidos. Não introduzir missão para justificar tabela.
 
@@ -71,3 +75,7 @@ Checks: 3/3 módulos, 18/18 chaves, fichas de oposição de classe acessíveis n
 - Integração/aceite 09-ROTAS e IV-15-B5 ainda sujeitos à Central; particularizações de lugar e cronologia, autoridade e serviços a validar com Atlas (não inventar). Se controle e implantação de golem não forem demonstrados, preservar alternativa H/C e zero crédito ND11. Fornecedor, financiamento, itinerário e carga de S03e exigem confirmação; reter da base.
 - Não promover as três a “prontas”, nem oferecer a Aelar. Revisão final de regra e preparação operacional junto à integração, particularmente presença, deslocamento e estados reais. O uso é condicional ao contexto, não garantia de êxito. Prova T10 global não fechada; integrar com demais unidades sem reabrir concepção.
 - Todas as fontes são particulares/FR em 1372 CV: Livro do Jogador e Livro do Mestre 3.5 (tabelas de classe, atributos, combate, carga e XP), MM3.5 pp151–152, Cenário de Campanha FR (geografia de época, não importar regra 3.0); 15-B5/01 e /04, P3 08/04–05, 06C/03, 11-COSTA/01, 11-SUL/01 e /04, 09-ROTAS/02–03, Atlas base e índice central. Referências e limitações em REGISTRO. Sem arquivos temporários, nem escrita fora da reserva.
+
+## Conciliação concorrente IV-INT-R02 antes de devolver
+
+Comparados 42 blobs pertinentes do corte autorizado 3132a673238417f5cab04ca9a81e10eceb271608 com HEAD a7674dacbab04210c8f9e9a771a7b53ae63ceec3: somente BASE-REGIONAL alterada (d80747f1053fe3527ad5031935f667481338dea7 → 42fb1f45449709af2d35694f6e04c25198f14222), adendo oficial sem eliminação de conteúdo. Lidos os trechos pertinentes da nova integração: Atlas/ROTAS-REGIONAIS 3ea84878ec5cf670d97b46a67949e58f788b8b96, regioes/COSTA 326dcc09cf21638a0a223ee3d9b1918c7afdca6e, SUL fa7ca981181404add3f345975d5052f09cc94270, DELIMBIYR 6d655bb9c72c82a1092d23ea3047aab1f3220f3d e INTEGRACAO-REGIONAL 44339c218927a5c42bd52d996bb61442c54e69c6. Não há contradição material: 09-ROTAS/01–04 prevalece (vetor híbrido Q8 1469,03 km, 153 dias condicionais); 378,27 km/22 dias úteis/31 corridos no corredor usado como contraprova. Adendo publica referências, não garante serviços, margem, travessia, autoridade, data, carga, deslocamento ou retorno. As três propostas preservam os limites. Verificar em integração: S01 acesso à margem sul e instalações AP sem atribuir poder privado ao duque/conselho; S02 acesso e circulação do porto, licitude da custódia, sem interdição geral anacrônica; S03 acesso armazéns e mercado, autoridade mercantil não jurisdicional presumida, fornecedor e carroça efetivos antes do ramo opcional. Central recebe a documentação, decide implantação e agrega prova em 17; não abrir outro lote. Correção da matriz acima conforme Matrizes V7.2 D1–D10, correção CA surpresa civil com Des negativa no anexo. Limite: revisão do material pelo produtor, não auditoria independente exaustiva das regras nem teste de mesa; preservar revisão na integração.
