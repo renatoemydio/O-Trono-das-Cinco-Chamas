@@ -7,3 +7,6 @@ Ponta observada 940f009eda7da3288b021dd78d2a8e8f5d7ee77f; reserva e exclusividad
 
 ## Checkpoint 2 — em produção
 S10 publicado e relido em 3d252575c2cfde9d04bc60d91b7992dc8b95c43b, blob 0243359f72d136a78827453ff3530b4bd6e8c687. HEAD a6f009dcc5093d1906887464e1f5dd7b0c6046ce. S11.md desenvolvido com variante retida e dependências; fichas e prova transversal pendentes. Próximo: S12, apêndice de fichas e prova.
+
+## Checkpoint 3 — em produção
+S11 publicado e relido em f30225d3c4f894f6b244b5104e07d22bbf217de8, blob 47c9e138309dd5a29b5a669e6d6e7747f855e0f9. HEAD a784893a3b10d0999b61273757698ebd88f75334. S12.md desenvolvido, variante retida e implantação marítima condicionada. Próximo: FICHAS.md, quadro calculado, revisão e parecer.
