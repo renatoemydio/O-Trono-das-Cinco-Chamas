@@ -9,7 +9,7 @@ Preparação, 05/12/2026; não homologação. Reserva, prefixo, revisão-base e 
 | A5 | Supervisor, escolta, catálogo de agentes e mercadoria; 05 | Posse, autoridade, prova, identidade e capacidade de atores II. |
 | A6 | Chefes, porta-voz, duas identidades dracônicas não confundidas; 05–06 | Duas fichas dracônicas individualizadas e historicidade, raça divergente, atualização Bullywug, condição do rival e devoção; região e acesso. |
 | A7 | Liderança/interlocução, guarda local, perfis de servos/cativos; 05 | Item particular, ficha de guardas e troll peculiar, condição e capacidades dos cativos; não criar mecanismos. |
-| A8 | Dois gigantes/espírito conforme função, dragão, vampira, guarda e tripulação; 05–06 | Provar mecanismo e natureza do espírito, carga do gigante e ND, perfis II incluindo dois gigantes e consortes; condição da fortaleza, recursos e autoridades locais. |
+| A8 | Gigante, espírito, dragão, vampira, guarda e tripulação; 05–06 | Provar mecanismo e natureza do espírito, carga do gigante e ND, perfis II incluindo dois gigantes e consortes; condição da fortaleza, recursos e autoridades locais. |
 
 ## Aliases, precedência e estado
 | Entrada | Chave de referência de trabalho (não ID) | Regra de integração |
