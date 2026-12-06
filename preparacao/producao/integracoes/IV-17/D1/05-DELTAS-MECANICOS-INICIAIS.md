@@ -10,7 +10,7 @@ Arbitragem publicada: Miúdo, 1d10 (5 PV), CA16/toque16/surpresa12, deslocamento
 
 ## N2: variantes e condições de saída
 
-2H: o cubo gelatinoso do LMo p185, edição portuguesa do acervo, é Enorme, espaço 4,5 m/alcance 3 m, 4d10+32 (54 PV), CA3, velocidade 4,5 m, ataque +1 (1d6 + 1d6 ácido), engolfar ação padrão, Ref CD13, paralisia Fort CD20 por 3d6 rodadas, transparência Observar CD15, ND3. Não diminuir o bloco porque o poço tem largura menor: se houver desajuste espacial do espécime, a aplicação requer identificação da variante; não inventar ND. Sino e três stirges são componentes separados se acionados. O dano da queda não é ataque do cubo e não gera XP adicional automático.
+2H: retificação [09](09-COMPLEMENTO-DE-CONCILIACAO.md): original SRD Grande, espaço 3m/alcance 1,5m; divergência LMo185 não é variante demonstrada. ND3 condicional; sino/stirges, queda e contato separados.
 
 48D: se adotada a adaptação particular de armadilha de inverter gravidade, o modelo LM p73 é ND8, gatilho proximidade (alarme), reativação automática, NC13, Ref20 para agarrar-se ao objeto fixo, Procurar/Operar Mecanismo32, construção 45.550 PO/3.640 XP na publicação. Usar a altura efetiva para dano de queda, 1d6 por 3 m, máximo 20d6; modelo usa 18 m = 6d6 a cada impacto. Em câmara de altura 35 m e patamar z20, **se** o teto sobre o patamar for de fato z35 e ambos dentro do efeito, diferença 15 m → 5d6 por impacto, não 6d6. Duração 13 rodadas segundo magia 3.5; o acesso seguro na escada extrema permanece. Modelo não define qual escada da fonte tem qual efeito; não deslocar a ameaça. Alteração de altura/área/gatilho não permite herdar ND8 automaticamente: reter XP até cotejo específico. Evitar, descobrir, atravessar pelo ramo seguro ou retirar-se são opções. Construção é custo de referência, não novo gasto de agente ou PJ.
 
@@ -25,3 +25,5 @@ Arbitragem publicada: Miúdo, 1d10 (5 PV), CA16/toque16/surpresa12, deslocamento
 ## Controle
 
 Ajuste Stirge é correção textual demonstrada; demais AP explicitamente candidatas, sem nova regra da casa. Nenhuma ficha canônica modificada. Não reabrir decisões não conflitantes. Lacunas de variante individual, mapa fino e oferta completa permanecem e não são homologadas.
+
+[09](09-COMPLEMENTO-DE-CONCILIACAO.md) prevalece em perícias, tipos N2 e AP de poços N3.
