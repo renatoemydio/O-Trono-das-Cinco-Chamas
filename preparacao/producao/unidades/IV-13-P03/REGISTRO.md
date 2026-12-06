@@ -6,3 +6,9 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Unidade IV-13-P03; re
 - HEAD lido: dd6221986af889f6d8c1db476f0b2fc3b0a4999f. Reserva ativa confirmada; prefixo exclusivo preservado.
 - [01-FEIRA-E-CIDADE.md](01-FEIRA-E-CIDADE.md): origem 1–10; implantação, acessos, feira, ataques, investigação, comércio, perseguição, saída e contraprovas. P4 provisório, sem publicação canônica, sem jogo.
 - Base de concepção e Atlas publicados recuperados; cotejo textual direto da edição 3.0 em Drive, com OCR irregular e verificação visual anterior documentada em 06C/01, não repetida. Dependência 12-C-R02 e verificações cartográficas/me mecânicas permanecem.
+
+## Checkpoint 02 — desenvolvimento dos recortes restantes
+- HEAD de partida bc61d835163c02c7430e3195464662b8b1c197a7; preservado o checkpoint 01 publicado em 6d1519305bdd06e0659ca1032c27cc886a014aa2.
+- [02-INVESTIGACAO-E-INSTITUICOES.md](02-INVESTIGACAO-E-INSTITUICOES.md): origem 11–16, áreas 12a–g e 15a–h, alternativas e limites mecânicos.
+- [03-COERCAO-PORTAL-E-FORTE.md](03-COERCAO-PORTAL-E-FORTE.md): origem 17–25, 24a–i, conclusão, estados independentes, rito e contraprovas.
+- Material original textual relido; identificadas divergências 3.0/3.5, de efeito singular, rito e identidade/estoque; não utilizadas como regras confirmadas. A cobertura precisa de quadro de verificação, prova de XP, causalidade e interface final.
