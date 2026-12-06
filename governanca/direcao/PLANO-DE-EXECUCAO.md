@@ -125,3 +125,8 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Deliberação adaptativa — 06/12/2026
 
 [Recepção IV-11](LOTE-IV-11-RECEBIMENTO.md) e [deliberação](DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md). Seis IV-CAP encerradas; T09/T10: viabilidade contextual e capacidade de ajuste durante/entre sessões, sem prova integral de XP, níveis, itinerário ou logística antecipada do PJ. Meta nível20+ na culminação, composição e preparação integral preservadas. Central concilia matéria útil, sem nova revisão geral de XP; sem homologação ou jogo.
+
+
+## Integração material efetiva — 06/12/2026
+
+[Autorização IV-12](LOTE-IV-12-AUTORIZACAO.md) reserva [IV-INT-R05](PROMPT-IV-INT-R05.md), único integrador para conciliação e publicação documental de Atlas/Núcleos/Aventuras/Preparação por contrato e recibos reais. Deliberação adaptativa prevalece; não repetir prova matemática de progressão ou logística do PJ. Chat padrão; Work somente operação técnica bloqueada. Central recebe resultado antes de liberar mídia e 19–21, sem homologação ou jogo.

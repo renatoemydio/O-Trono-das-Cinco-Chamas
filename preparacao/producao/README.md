@@ -50,3 +50,8 @@ A fila administrativa vigente da produção P4 é [FILA-CICLO-IV.json](FILA-CICL
 ## Recortes propositivos IV-17 — 06/12/2026
 
 [LOTE-IV-07-RECEBIMENTO](../../governanca/direcao/LOTE-IV-07-RECEBIMENTO.md) autoriza preparação paralela de integração, não escrita canônica concorrente. A fila de 50 unidades conserva seus estados; `integration.reconciliation_reservations` registra os dez recortes exclusivos de conciliação (fora da contagem), [coordenação](integracoes/IV-17/README.md). `integration.active_owner` permanece central de direção. Só integrador único posterior publica proprietários com recibo e altera estados, após conciliar deltas e prova global. IV-18 reservada inicialmente só para referências/briefs, sem geração/adoção. Nenhuma preparação homologada ou jogo.
+
+
+## Integração material sob condução adaptativa — IV-12
+
+[Autorização IV-12](../../governanca/direcao/LOTE-IV-12-AUTORIZACAO.md) e [deliberação adaptativa](../../governanca/direcao/DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md) prevalecem sobre prova global matemática das instruções históricas. Todas reservas IV-17/18/IV-CAP encerradas por devolução. [IV-INT-R05](integracoes/IV-INT-R05/REGISTRO.md) é único integrador autorizado para conciliação e publicação nos proprietários conforme contrato V2, sem repetir cálculo/itinerário, com retenções reais localizadas. Sem mídia definitiva, 19–21, homologação ou jogo.

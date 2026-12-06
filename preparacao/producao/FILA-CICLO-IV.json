@@ -35,14 +35,25 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "integracao-material-conducao-adaptativa",
-    "condition": "IV-11: 52 produtos e seis devoluções recebidos administrativamente. Meta nível20+ na culminação como objetivo de projeto, não roteiro/garantia. Base preparatória: biografia, elfo do sol ranger1, orçamento inicial de equipamento 340 PO. Ficha/logística somente quando efetivamente pertinentes. Sem prova obrigatória de XP encadeado; integração material, preparação continuada e dependências reais pendentes. Nenhuma nova reserva ativa; sem publicação canônica, mídia definitiva, 19–21, homologação ou jogo."
+    "state": "integracao-material-publicacao",
+    "condition": "IV-12: IV-INT-R05 única reserva, conciliação e publicação documental efetiva de Atlas/Núcleos/Aventuras/Preparação. Critério de condução adaptativa vigente, 16 primárias, 30 secundárias, Submontanha facultativa. Sem prova aritmética integral, sem simular ficha. Retenções localizadas, produção visual definitiva e etapas 19–21 aguardam autorização, sem homologação/jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "central de direção",
+    "active_owner": "Integrador IV-INT-R05 — integração material e publicação oficial",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": null,
+    "reservation": {
+      "id": "IV-INT-R05",
+      "owner": "Integrador IV-INT-R05 — integração material e publicação oficial",
+      "base_revision": "0f2facd72c0de97e42cb36613e12e65b4d46250e",
+      "date": "2026-12-06",
+      "scope": "Conciliação final de matéria recebida IV-17, IV-INT-R03/R04 e IV-CAP e publicação documental efetiva nos proprietários Atlas, Núcleos, Aventuras e Preparação, com índices, identidades e registros estritamente necessários pelos contratos; avaliação contextual de prontidão e preparação continuada segundo deliberação adaptativa; sem arte definitiva, configuração protegida, ficha, efeitos ou jogo.",
+      "authorization": "governanca/direcao/PROMPT-IV-INT-R05.md",
+      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R05/",
+      "state": "reservado",
+      "dependency_gate": "IV-CAP e IV-17/18 encerradas por devolução, R03/R04 recebidas. Deliberação adaptativa substitui prova integral de XP/itinerário; material útil deve ser integrado. Publicação via contratos V2 com recibos reais; somente retenções materialmente indispensáveis. Sem liberação de 18 definitiva, 19–21, homologação ou jogo.",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R05/REGISTRO.md"
+    },
     "last_reservation": {
       "id": "IV-INT-R04",
       "owner": "Integrador IV-INT-R04 — fechamento situado T09/T10",
@@ -454,7 +465,7 @@
         }
       }
     ],
-    "preparation_rule": "IV-CAP encerrada; central única integradora. Deliberação adaptativa de 06/12 prevalece: T09/T10 aferem viabilidade contextual, oferta e equilíbrio aproximado, com ajuste durante/entre sessões; não exigir percurso fechado, XP/nível em marcos ou simulação de ficha futura. Cálculos anteriores preservados como diagnóstico histórico. Não abrir nova prova quantitativa; conciliar material útil e publicar por contrato quando autorizado.",
+    "preparation_rule": "IV-CAP e IV-17/18 encerradas. IV-INT-R05 integrador único autorizado a conciliar e publicar matéria documental nos proprietários expressamente delimitados, por contratos V2 e recibos reais. Deliberação adaptativa prevalece sobre exigências de XP/itinerário/carga antecipada. Sem novo lote de prova, sem publicação visual, configuração protegida ou jogo.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
