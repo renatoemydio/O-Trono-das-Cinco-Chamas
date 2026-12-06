@@ -20,3 +20,17 @@ Todos os nomes são referentes de trabalho já existentes nos módulos citados e
 
 ## Processos e proprietários propostos
 A página de cada aventura deve reter suas chaves a–f e seus gatilhos, a tabela acima é índice causal e não calendário global. Núcleos: apenas propostas de relógios locais e dependências; avanço por fatos observados, parada/expiração, não por rodadas de preparação. Atlas: localizar e vincular os agentes e os bens conforme o módulo (origem, alias, relações e presença); a custódia é relação temporal, não propriedade definitiva. Aventuras: situações, saídas, custos e alternativas. Regras: usar anexos pinados e deltas, sem editar fonte. Oportunidades: normalização separada do estado de sessão; o proprietário de progresso não recebe XP a partir de preparação. Uma via mais curta de prova ou acordo pode extinguir diversos ramos; não reiniciar o relógio para recuperar uma recompensa.
+
+## Interface de integração
+Índice oficial de quinze centrais 0e7d9e8bf0aa244b384b587779461d42a15e1685 conferido: nenhum homônimo localizado entre referentes próprios nomeados, sem alegar pesquisa exaustiva do banco. Índice de secundárias 3aee940682ff83a43fcc3a44a5b94de3e3b7d411 é modelo vazio: localizar/emitir identidade pela central, não supor página ou ID. Agentes vivos: identidade documental por nome/função/local dos módulos; mortos são antecedentes; figurantes/coletivos sem individuação inventada; espécie definida remete ao MM e AP local; variantes retidas não são entidades emitidas.
+
+| Processo proposto | Agentes, meios, recursos | Parada e estados distintos |
+|---|---|---|
+| S01 vazão | Irvan/Ostel; contrato, válvula, 400 PO saldo | cessação/expiração/perda; água, custódia e dívida |
+| S02 restituição | Belkor/Odran; chaves, livros, venda3.600 PO | consentimento/alienação/expiração; corpo, título, prova |
+| S03 crédito | Kevar/Dala; certificados, 90 PO próprias e financiamento eventual | acordo/insolvência/perda; título, mercadoria, custódia |
+| S04 prova | famílias/Doria/Halven; originais, fiança e detenção | entrega/renúncia/expiração/retirada; consentimento e cargo distintos |
+| S05 fluxo | Daven/Irrel; contrato, 160 PO investidores, ferramentas | suspensão executável/retirada; ordem e mudança da água distintas |
+| S06 manejo | Talern/Jarek/Serith; ordem, sementes, ferramentas comunitárias | adiamento/retirada/trabalho/perda; sem fogo ou tributo imposto |
+
+Sem marco processado ou estado ativo. Central decide se processo exige núcleo próprio; cotejar campos com módulos pinados e deltas, não replicar fichas.

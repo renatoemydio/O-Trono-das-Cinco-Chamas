@@ -29,3 +29,34 @@ C: preservadas identidades, referentes, cidades e escopo B5 S01–S06; sem canon
 
 ## Retorno
 A central recebe propostas, reconcilia identidade e proprietários, verifica os campos mecânicos restantes e decide promoção das páginas. A reserva não autoriza publicar diretamente no Atlas/Aventuras/Núcleos, modificar fila, iniciar próxima reserva, sessão ou progressão. Sem novo segredo, imagem ou mídia; sem arquivo temporário externo.
+
+## Segunda conferência — normalização e ensaios locais
+Tabela 2–6 LM p.38/f.42 lida diretamente: todas as células ND8–18/L15–20 coincidem em valor; corrigidos vetores S03c, S04a, S04c com null final excedente. Null não é prêmio zero. ND de classe humana conforme LM p.37, ND de espécie pelo MM. O ND situado exige resistência e contribuição reais, podendo ser menor; vitória trivial não é ND integral. Todas as linhas têm condição, janela, meio, risco, exclusão, fonte, participação, acesso/retirada, custo/duração de módulo e chave de desduplicação. Não somar custo/duração por chave.
+
+| Unidade | Chaves | ND condicionais | ND≥11 | H/C | Retidas ND | Teto estático L15 |
+|---|---:|---:|---:|---:|---:|---:|
+| S01 | 6 | 5 | 2 | 1 | 0 | 8251 |
+| S02 | 6 | 4 | 2 | 2 | 0 | 11438 |
+| S03 | 6 | 4 | 1 | 1 | 1 | 6188 |
+| S04 | 6 | 6 | 3 | 0 | 0 | 25875 |
+| S05 | 6 | 3 | 2 | 2 | 1 | 7875 |
+| S06 | 6 | 4 | 2 | 1 | 1 | 8625 |
+| Total | 36 | 26 | 12 | 7 | 3 | 68252 |
+
+Duas variantes excluídas dentro das H/C. Filtros P=L−4, I=L−2 permissivos:
+| L | P ND mínimo / contagem | I ND mínimo / contagem |
+|---:|---|---|
+| 15 | 11 / 12 | 13 / 9 |
+| 16 | 12 / 11 | 14 / 8 |
+| 17 | 13 / 9 | 15 / 7 |
+| 18 | 14 / 8 | 16 / 4 |
+| 19 | 15 / 7 | 17 / 3 |
+| 20 | 16 / 4 | 18 / 1 |
+Teto 68.252 a L15 inferior a 85.000 em 16.748, sem exclusões, mudança de nível ou divisão. Partindo de 105.000, máximo aritmético estático 173.252, falta 16.748 para 190.000; não déficit global. A diferença anterior de 121.748 era entre meta absoluta e soma local sem saldo inicial, não déficit a partir de L15. Nenhum XP concedido.
+
+### Percurso condicional e contraprovas
+Água Ruidosa→Secomber, 156,12km, 9 úteis/17 corridos no precedente, sem D, B9 ou forma divina. PJ no corredor e crises ainda perceptíveis são condições, não fatos. 8–15 ativos, 2–6 recuperação, 17 trânsito =27–38 corridos, saída terrestre local. Serviços padrão 8–16,8 PO em 10–21 dias locais se disponíveis; 17 dias de ração a 5PP=8,5 PO e 8,5kg (0,5kg/dia) se levar todas; subtotal 16,5–25,3 PO mais pouso/água/transportes reais, sem prêmio descontado. Ida/volta 44–55 dias excede janela40; somar Vau da Adaga exige 46 dias de trânsito, acima de43 antes de atividades. Não encadear demais por rota não demonstrada.
+
+A: de 105.000, solo hipotético, S06d ND16 6.750→111.750; S05c ND15 4.500→116.250; diferença73.750 até190.000. Exige oposição própria realmente vencida por meios adequados, sem ramo retido. Com carry hipotético118.500 L15: S06d 6.750→125.250 L16; S05c recalculada3.200→128.450; diferença61.550. Se dois participantes elegíveis L15 em ambas no primeiro exemplo: 3.375+2.250=5.625, total110.625, diferença79.375. Níveis diferentes usam suas próprias linhas e divisor real. B: S06b ND11 e S05e ND14, se independentes: 1.125+3.000=4.125, total109.125, diferença80.875; mesma janela/saída, não rota prescrita. S04 e/f alternativas locais: ND17=9.000 ou ND18=13.500 a L15; não somar sem oposição independente persistente. Prova/renúncia antecipada pode extinguir ambas, valer menos ou nada. Demais módulos preservam vias terrestres independentes; itinerário combinado não comprovado.
+
+C: referências regionais e identidades separadas. D: seis páginas recuperáveis com remissões, condições, meios, custos, deltas e processos; vias independentes dos retidos. F: 36 chaves verificadas, 26 ND condicionais, 12 altas, 3 retidas, 7 H/C, duas variantes antigas excluídas. Decisões propositivas: conservar custo ração/pouso e alternativa padrão; corrigir campos delimitados, manter retenções sem fabricar premissas. Falha inicial de leitura indexada superada pela abertura dos PDFs. Revisão exaustiva de todos os antecedentes, verbetes, mapas e fichas não realizada; itinerário inter-regional completo, competência específica e T10 global por demonstrar. Não declarar homologação ou prontidão integral. Central integradora única agrega T10/Q8 e deltas cruzados; nenhum resultado, XP, sessão ou nova reserva.
