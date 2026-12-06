@@ -24,7 +24,7 @@ Origem dos tipos humanos: IV-12-B/10 e auditoria /11 (2bcdb2c105cc20a8cb1f4a47ce
 | Garra, Combatente2, ND1 | 11; 16/11/15; 2/4; 4/1/0; +1 | Espada longa +5, 1d8+2 (BBA2+For2+Foco1); não +4 se Foco mantido. Ataque Poderoso conforme limite BBA. 9m; armadura de couro batido e escudo de madeira pesado, penalidade total −3; perícias de classe Intimidar5, Escalar5, Saltar5 (15pts), respectivamente +5/+4/+4. Carga 42lb; nenhum novo item. |
 | Asa, Guerreiro3, ND3 | 19; 15/12/13; 3/5; 4/3/1; +6 | Arco longo +6 ou rápido +4/+4; Tiro Certeiro +1 ataque/dano até 9m quando aplicável; espada +5 1d8+2. 9m; 24 pts, talentos conforme /10. Não usar ataque total em movimento ordinário. |
 | Presa, Guerreiro5, ND5 | 37; 18/11/17; 5/8; 6/2/3; +5 | Vontade de Ferro eleva Von1→3; espada +1 +10, 1d8+6 (For3 + melhoria1 + Especialização2); cota/escudo, penalidade −7, movimento6m, peso67lb. Não tratar armadura média como leve por peso. Escalar +4, Saltar −2, Cavalgar +9. |
-| Alma, Adepto6, ND5 | 27; 11/11/10; 3/3; 3/3/10; +1 | Von5 base+Sab3+Vontade de Ferro2. CL6, slots 3/3/2, domínio e classe de NPC não clérigo. Preparação AP: 0 Detectar Magia, Luz, Purificar Alimentos; 1 Curar Ferimentos Leves, Bênção e Comando; 2 Curar Ferimentos Moderados, Resistência a Energia. Talentos/perícias do /10. CDs Sab3, 13+nível; não acrescentar Foco em magia inexistente. A cura depende de alcance, componentes e vontade. |
+| Alma, Adepto6, ND5 | 27; 11/11/10; 3/3; 3/3/10; +1 | Von5 base+Sab3+Vontade de Ferro2. CL6, slots 3/3/2 (base 3/2/1, Sab16 +1 nos dois níveis disponíveis), classe de NPC sem domínio clerical nem conversão espontânea. Preparação AP: 0 Detectar Magia, Luz, Purificar Alimentos; 1 Curar Ferimentos Leves, Bênção e Comando; 2 Curar Ferimentos Moderados, Resistência a Energia. Talentos/perícias do /10. CDs Sab3, 13+nível, +1 Conjuração pelo talento Foco em Magia (Conjuração) de /10 quando houver resistência aplicável; cura não cria CD se não houver resistência. A cura depende de alcance, componentes e vontade. |
 | Mago Vermelho MV1, Mag5/MV1, ND6-base | IV-12-B/05 e /10 | Conjurador; CL6; slots 5/5/5/4 com especialista, Fort2 Ref2 Von7, iniciativa +5. Proibidas Encantamento/Necromancia e Ilusão após ingresso. Só admite magia efetivamente aprendida antes da nova proibição. Manter o grimório e as aquisições comprováveis do /10; falta de acesso deixa vaga, não magia gratuita. |
 | Mago Vermelho MV5, Mag5/MV5, ND10-base | IV-12-B/05 e /10 | CL12 para variáveis com Poder Mágico +2; Fort3 Ref3 Von9; não conceder Portal 9º, círculo, grimório ou slots além do bloco. Qualquer círculo exige 1h, magias reais sacrificadas e participantes aptos. |
 | Dragontete de guarda (função, não espécie) | IV-12-A/11 (d503a1d836d2837f0e22fe8b1510af6797b934a6) | Substituição funcional AP já admitida: cão de montaria/guarda, MM p271 e SRD Dog, Riding, não se descrever como dracônico. Animal Médio ND1, For15 Des15 Con15 Int2 Sab12 Car6, 2d8+4=13PV, 12m, iniciativa2, CA16/12/14, BBA1 agarrar3, mordida+3 1d6+3, Fort5 Ref5 Von1; visão penumbra/faro; Saltar+8, Ouvir/Observar+5, Natação+3, Sobrevivência+1 (+5 faro); Prontidão, Rastrear bônus. Derrubar apenas treinado para guerra; ordem manejar CD10, forçar CD25, treinamento de guarda CD20/4 semanas, não presume obediência. Se aparência e espécie dracônica forem essenciais à direção, o equivalente específico não está demonstrado; manter função animal e não conceder sopro, resistência ou modelo novo. |
@@ -81,7 +81,7 @@ Conservar as cinco chaves estabelecidas em P3/04 (064bba023b0687c9b93278ed1303c8
 
 Oposição complementar genuína possível (não quinta rota inventada): acesso 3 com pudim ND7, depósito6 com construtos ND7 e Presa5, áreas4 e 12–15 e força externa; só contar componente dentro de objetivo realmente distinto ou vinculado à chave a que pertence, uma vez, sem impor exploração integral. Se a criatura não bloqueou objetivo ou foi evitada sem superar oposição, excluí-la. Cinco cromáticos ND10/11/13/14/15 são componentes eventuais, não cinco conquistas garantidas nem cinco chaves. 
 
-Tabela de exemplos de XP-base por componente, para **um único participante elegível** do nível indicado; asterisco não é XP automático (tabela: valor fora da faixa, arbitragem excepcional para muito fácil/difícil). Não arredondar antes de dividir; conferir p38 para os outros níveis na sessão. Exclui artefato e divindade.
+Tabela de exemplos de XP-base por componente, para **um único participante elegível** do nível indicado; * indica oito ou mais ND abaixo; ** indica oito ou mais ND acima, ambos fora da faixa tabelada, arbitragem excepcional, não XP automático. Não arredondar antes de dividir; conferir p38 para os outros níveis na sessão. Exclui artefato e divindade.
 
 | ND | L5 | L10 | L15 | L16 | L19 | L20 |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -92,11 +92,11 @@ Tabela de exemplos de XP-base por componente, para **um único participante eleg
 |7|3000|1000|*|*|*|*|
 |10|9000|3000|750|600|*|*|
 |11|12000|4500|1125|800|*|*|
-|13|*|9000|2250|1600|713|500|
-|14|*|12000|3000|2400|950|750|
-|15|*|18000|4500|3200|1425|1000|
-|17|*|36000|9000|7200|2850|2000|
-|18|*|*|13500|9600|3800|3000|
+|13|**|9000|2250|1600|713|500|
+|14|**|12000|3000|2400|950|750|
+|15|**|18000|4500|3200|1425|1000|
+|17|**|36000|9000|7200|2850|2000|
+|18|**|**|13500|9600|3800|3000|
 
 Exemplos reproduzíveis:
 1. B9-01, em L5, se um Asa, dois Garras e um cão treinado forem de fato superados em um desafio de libertação: 750+2×300+300=1.650 XP-base, não prêmio por cativo, nem mais 1.650 pela saída; se dois participantes elegíveis, 825 para cada participante L5, outros níveis consultam a própria linha. L10: apenas Asa 250 tabelado, três ND1 fora da faixa, não presumir 250+900. 
