@@ -16,3 +16,7 @@ Checkpoint 3 confirmado pelo commit 1877fe06b2ce94fd8a363359284141f49e201c42, do
 
 ## Conferência e retificação pontual
 Commit de devolução eabbb6816d480439018bf8688a94cdfcd8f64211 confirmado, com três caminhos exclusivamente da reserva; oito arquivos relidos na main de revisão de120ec82f059c5cf5c11b6dc4be84415728704b. Retificação de carga leve teórica e explicitação inequívoca de ND publicado e alocação de atributo no recorte 06, sem mudar escopo/contagem. Pai real desta retificação: 0f9afe3ec3e0801dce5f1e9b16f6711def8a3a69. A validação transversal e demais lacunas de 07 permanecem. Não se reivindica auditoria integral sem erros.
+
+
+## IV-12-A-R02 — checkpoint 1, 06/12/2026
+Reserva ativa conferida em d5df5232ae4336316132dfb644c0cc904224b9c6; base autorizada 5f9bfbbaf1129fa7702196cc01abd8671e66eb83; Gerador 5.6.0 / ID V7.2. Produto [08](08-ADENDO-DRAGOES-R02.md): duas fichas individuais fundamentadas na fonte histórica específica, cálculos e precedência sobre os perfis condicionais de 06; itens especializados não certificados como posse. 23 propostas anteriores intactas. Não homologado; próximo recorte: A4/6/7/8, tipologias, itens e revisão localizada. Nenhum ID ou alteração canônica. Pai real d5df5232ae4336316132dfb644c0cc904224b9c6; atualização sem força e expected_sha.
