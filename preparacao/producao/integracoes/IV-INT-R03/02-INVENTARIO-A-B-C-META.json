@@ -1,0 +1,72 @@
+{
+  "base": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+  "sources": [
+    {
+      "id": "A",
+      "path": "preparacao/producao/integracoes/IV-17/A/INVENTARIO-T10.json",
+      "blob": "3ee5abd6a9566f1ff7fc6e831424f26ca379b0c4",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "array": "componentes",
+      "count": 317
+    },
+    {
+      "id": "B1",
+      "path": "preparacao/producao/integracoes/IV-17/B1/OPORTUNIDADES.json",
+      "blob": "c772044367aabdf8b97fc924ed7fb1efe9877833",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "array": "registros",
+      "count": 267
+    },
+    {
+      "id": "B2",
+      "path": "preparacao/producao/integracoes/IV-17/B2/07-OPORTUNIDADES.json",
+      "blob": "4cfeebccc0dff7edeb8744c900b56acd5daecedd",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "array": "linhas",
+      "count": 163
+    },
+    {
+      "id": "C",
+      "path": "preparacao/producao/integracoes/IV-17/C/OPORTUNIDADES.json",
+      "blob": "1e0d86881c7f2a6c1514578b36ed6fd855891e7b",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "array": "linhas",
+      "count": 281
+    }
+  ],
+  "counts": {
+    "A": {
+      "E": 269,
+      "R": 33,
+      "X": 6,
+      "N": 9
+    },
+    "B1": {
+      "E": 237,
+      "R": 19,
+      "X": 0,
+      "N": 11
+    },
+    "B2": {
+      "E": 144,
+      "R": 11,
+      "X": 4,
+      "N": 4
+    },
+    "C": {
+      "E": 225,
+      "R": 45,
+      "X": 4,
+      "N": 7
+    }
+  },
+  "n": 1028,
+  "divergencias": [],
+  "limite_relaxado_pre": {
+    "rows": 793,
+    "all": 1225000,
+    "high": 117941
+  },
+  "schema": "s fonte, r ordinal 1-based do array, u unidade, k chave original, d desduplicação original, f referente, n ND, e E condicional/R retido/X excluído/N não prêmio, pre não P16, alt variante exclusiva, h teto história. Toda linha original e vetor recuperáveis pelo blob; vetor normalizado em 01. Não certifica independência nem oferta.",
+  "actual_xp": 0
+}
