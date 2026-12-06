@@ -4,11 +4,11 @@
 ```json
 {
   "Classe": "Aventuras",
-  "Conferência": "IV-INT-R07:aventuras-primarias; emissão documental conjunta, sem efeitos mecânicos.",
+  "Conferência": "IV-INT-R07:aventuras-secundarias-iniciais; emissão documental conjunta, sem efeitos mecânicos.",
   "Prefixo": "AVT",
-  "Próximo disponível": "17",
+  "Próximo disponível": "35",
   "Situação": "Livre",
-  "Último emitido": "16"
+  "Último emitido": "34"
 }
 ```
 <!-- /estado-operacional-atual -->
