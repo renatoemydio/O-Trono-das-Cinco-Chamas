@@ -1,0 +1,28 @@
+# IV-18-AGENTES-R01 — Centrais e protagonista
+Base: atlas/INDICE-PERSONAGENS-CENTRAIS.md (0e7d9e8bf0aa244b384b587779461d42a15e1685), páginas ATL-000001–000015; IV-12-CENTRAIS/01-INDICE-OPERACIONAL.md (256319f08336385664cd3d8d242b2c7af2c13a9a), 02-DOSSIES-E-IDENTIDADES e 03-CUSTODIAS-E-ESTADOS; P2/05,06,08. Corte 1 Eleasis 1372 CV. IDs existentes, nenhum emitido.
+
+## Brief comum
+FGE 1–23 de PES-II-J/01, conforme pertinência: identificação/intenção, modo, fundo, contorno, volume, técnica, paleta, materiais, luz, morfologia, perspectiva, composição, foco, texto, limites, referências estéticas/individuais, qualidade, variações, continuidade, acesso, validação e autonomia. Reconhecimento/continuidade, fundo neutro, luz motivada difusa, materiais plausíveis em 1372, estética C, sem ator real, texto ou ação inventada. SER-01 Q1: 1024×1024 nativo, face ≥512 px; SER-02 Q2: corpo ≥900 px úteis; SER-09 Q7: corpo íntegro e apêndices visíveis, Q7 nativo (alvo prático 1536 px maior eixo); SER-10/11 Q3/Q6/Q8 para morfologia/escala comprovada; SER-07 Q2/Q5 estados, SER-08 Q6 detalhe; Q12 símbolo comprovado. Altura, idade aparente, compleição, cor, lateralidade, traje e equipamento faltantes não preenchidos por estereótipo. Porte físico ≠ alcance de combate. Priorizar original autorizado suficiente; referência 01 e descrição textual se ausente. Público Mestre até revelação lícita; futuro proprietário Atlas.
+
+| Referente | Brief e referência | Invariantes/estado e aceite particular |
+|---|---|---|
+| ATL-000001 Severin Silrajin | SER-01/02, humano calishita clérigo | Custódia vermelha não implica uso visível; traje e máscara só conforme estado; mesma face, sem insígnia inventada. |
+| ATL-000002 Rath Modar | SER-01/02, humano de Thay, Mago Vermelho ilusionista | Mordar é alias; tatuagens/cabelo/traje a verificar; nenhum efeito arcano permanente inventado. |
+| ATL-000003 Rezmir | SER-09/02, meio-dragão negro de origem humana; MM p82 comparação parcial e modelo textual | Cabeça e membros segundo modelo efetivo, sem asas/cauda presumidas; Hazirawn e peça negra, custódia ≠ uso. Não quadrúpede; SER-07 se máscara comprovada. |
+| ATL-000004 Varram | SER-01/02, anão do escudo clérigo; CC p11 | Proporção/face constantes, traje e peça branca separados; não inferir barba ou clã. |
+| ATL-000005 Neronvain | SER-01/02, elfo da lua ranger; CC p14 | Não sinalizar parentesco por brasão; verde só no estado documentado; separar face e identidade revelada. |
+| ATL-000006 Galvan | SER-01/02, humano mulano de Thay evocador | Título azul e custódia não equivalem a exibição; não copiar rosto de Rath. |
+| ATL-000007 Ulfe | SER-09/02, ogro; MM p210 | Anatomia/equipamento da ficha; não merrow nem cicatriz arbitrária; figura íntegra, Q8 se porte documentado. |
+| ATL-000008 Escamas da Noite | SER-09, dragonesa negra jovem; MM p82 | Espécie e idade, não adulto; distinguir das outras negras; SER-10/11 se necessário. |
+| ATL-000009 Ghaerleth Axom | SER-09/02, ilítide; MM p62 | Tentáculos/morfologia, vestes/disfarce pela fonte; não revelar natureza sob disfarce. |
+| ATL-000010 Dyson | SER-01/02, tiefling feiticeiro; MM p240, CC p19 | Não presumir chifre, cauda, cor ou marcas; não mesclar aasimar. |
+| ATL-000011 Henwen | SER-01/02, humana druida/clériga de Talos | Traje/equipamento da fonte, emblema/fenômeno só se visível no estado. |
+| ATL-000012 Storamere | SER-09/07, dragão negro adulto fantasma; MM p82, modelo textual p124–125 | Estados etéreo/material da mesma identidade; proporções constantes, transparência não comprova estado. |
+| ATL-000013 Urgreth | SER-01/02, orc; MM p212 | Filiação/armas/traje pela fonte, sem brasão por parentesco; face singular. |
+| ATL-000014 Jadylyn Darvea | SER-01/02, humana sacerdotisa de Shar | Vestes e sinais somente se documentados; sem revelar devoção por símbolo não observado. |
+| ATL-000015 Tiamat | SER-09/10, P2/06, CP textual; SER-11 se cotas verificadas | Cinco cabeças cromáticas; forma natural Colossal e Grande condicional, uma identidade; não antecipar evento, usar emblema como corpo ou ND como medida. |
+
+Necessidades propostas, referência de espécie conferida quando consta em 01, original individual não certificado. P3 inicial (P4 remoto), elevar P1/P2 apenas por horizonte demonstrado; IV-17 afeta somente derivados dependentes. Desbloqueio por entidade: fonte individual suficiente, estado, público, destino e acesso, não produção automática.
+
+## Aelar Valethor
+BIOGRAFIA-AELAR-VALETHOR.md (eebcb003b5c1f29cc3cf4603810533ff0ad93a21), PES-II-F/PROJECAO-MECANICA-AELAR.md (9644aefa4c735dee0d9ddb32d98413c6343478cc, rev.2), parecer de carga preservado. Elfo do sol, 126 anos, ranger 1, origem modesta, formação erudita em ambiente de bosque. Isso não define rosto, altura, compleição, pele, cabelo, olhos, marcas ou roupa. CC p14 somente comparação racial/cultural. SER-01 Q1: rosto/ombros, expressão neutra; pendente da definição pessoal pelo jogador. SER-02 Q2: postura natural, couro batido, espada longa/curta segundo estado, arco longo composto e flechas conforme ficha; 40 flechas inventariadas não são automaticamente visíveis, arpéu não necessariamente exterior, mão principal/secundária não determina lado. Livros/material de escrita não definem acabamento. Sem companheiro animal, montaria, armadura pesada, adereço mágico ou insígnias inventadas. SER-07 somente mudança efetiva, SER-08 detalhe útil; mesma matriz facial e proporções entre vistas, revisão vinculada sem modificar ficha. Público jogador após consentimento, Mestre para conferência. P1 proposto por protagonismo, não autorização de produção; lacunas pessoais bloqueiam somente seu retrato.
