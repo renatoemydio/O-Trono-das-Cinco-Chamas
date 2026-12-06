@@ -1,0 +1,580 @@
+{
+ "reserva": "IV-17-D1-R01",
+ "revisao": "46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc",
+ "estado": "proposta exclusiva; não escrita canônica",
+ "alvos": [
+  {
+   "destino": "aventuras/ (página D-N1 proposta, não publicada)",
+   "operacao": "integrar conteúdo com remissões e correções",
+   "produto": "01-CONDUCAO-N1.md"
+  },
+  {
+   "destino": "aventuras/ (página D-N2 proposta)",
+   "produto": "02-CONDUCAO-N2.md"
+  },
+  {
+   "destino": "aventuras/ (página D-N3 proposta)",
+   "produto": "03-CONDUCAO-N3.md"
+  },
+  {
+   "destino": "atlas/AGUAS-PROFUNDAS.md, atlas/ROTAS-REGIONAIS.md, atlas/entidades/",
+   "produto": "04-GRAFO-E-INTERFACES.md; 06-ELENCO-E-DELTAS.md; 07-ATLAS-E-NUCLEOS.md",
+   "operacao": "reusar entidades existentes, reconciliar alias/estado, publicar só pela central"
+  },
+  {
+   "destino": "nucleos/ (propostas conforme MODELO-PROCESSO, sem marco)",
+   "produto": "07-ATLAS-E-NUCLEOS.md"
+  },
+  {
+   "destino": "preparacao/ (cobertura e prova)",
+   "produto": "05-DELTAS-MECANICOS-INICIAIS.md; OPORTUNIDADES-*.tsv; CONTEXTOS-*.tsv; OPORTUNIDADES-METODO.json; 08-PROVA-LOCAL-E-DEVOLUCAO.md"
+  }
+ ],
+ "fontes": [
+  {
+   "caminho": "preparacao/producao/unidades/IV-12-D/01-ELENCO-E-DEPENDENCIAS.md",
+   "revisao": "46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc",
+   "blob": "5852cba5569923a6e1bf6a40a19fa186ae222f6d"
+  },
+  {
+   "caminho": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "revisao": "46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52"
+  },
+  {
+   "caminho": "preparacao/producao/unidades/IV-12-D/03-CONVERSOES-E-FICHAS-CANDIDATAS.md",
+   "revisao": "46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc",
+   "blob": "db45373bd878c3920d642e5a538c401ba81a451f"
+  },
+  {
+   "caminho": "preparacao/producao/unidades/IV-12-D/04-ADENDO-PRIORIDADES-R02.md",
+   "revisao": "46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc",
+   "blob": "d22bde3e92284a4d11f5544e8bf001d092154ae2"
+  },
+  {
+   "caminho": "preparacao/producao/unidades/IV-12-D/05-ADENDO-GUARDIOES-E-PRECEDENCIA-R02.md",
+   "revisao": "46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc",
+   "blob": "e5a61b3569b63d5dbeb144374f2ae36aabd009c1"
+  },
+  {
+   "caminho": "preparacao/producao/unidades/IV-12-D/06-RETIFICACOES-E-GUARDIOES-R02.md",
+   "revisao": "46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc",
+   "blob": "a1370a60fb36a2bd1b25ddcdafaf43bd32cf451d"
+  }
+ ],
+ "referentes": [
+  {
+   "referente": "Halaster",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Criador e controlador de grandes partes da rede; interesses e intervenções não uniformes. Conjurador poderoso, experimentador, mecanismos, agentes e projeções. FRCS 3.0 pp.180–181 confirma figura, história e estatísticas daquela edição. GUA f106–109.",
+   "limites_e_prova": "Não converter domínio de portal em onisciência, transporte gratuito, acesso irrestrito ou salvação do PJ. Distinguir corpo, projeção, clone e presença atual. Magias, mecanismos singulares e nível épico requerem fonte específica 3.5.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Arcturia",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Experimentos de transmutação, alterações de corpo, regeneração, proteção elétrica e anel; atividade guiada por pesquisa própria, GUA f106–109.",
+   "limites_e_prova": "Corpo e poderes não são modelo pronto; não inferir espécie, DV ou posição cartográfica dos laboratórios.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Muiral",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Guerreiro-mago, transformação corporal após acidente; experiências e ligação com mortos-vivos; arma e proteção contra fogo. GUA f106–109.",
+   "limites_e_prova": "Independência motivacional; sem estatística nova até cotejo de classe/modelo. Não inferir localização de laboratório ou obediência automática.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Trobriand",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Artífice de construtos, comerciante eventual, criador de scaladares e horrores. Preferência por escapar e possibilidade de vingança. GUA f106–109; MON.",
+   "limites_e_prova": "Ordens, estoque, preços e acesso não se presumem. Não fundir construtos individuais. 34C e 68K são ocorrências distintas; scaladar não nada nem flutua (D/18).",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Olho",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Esfera anciã, explicitamente associada a Xanathar no retrato GUA f108; complexo 68I GUA f99–104. Busca capturar vivos para comércio; dirige subordinados e tiranos mortos. Perdeu desintegração e petrificação; manipulação e pegador.",
+   "limites_e_prova": "Alias literário registrado, identidade histórica em 1372 a conciliar com I/07 e fontes datadas. Não criar dois indivíduos nem consolidar sucessões conjecturais. Pegador tem divergência 4/5 m. Não repor raios perdidos nem conceder todos os raios simultaneamente.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Nester",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "GUA f63–67, 48G, lich reduzido a crânio e um braço; filactério destruído anos antes; antigo nível A20 na escala AD&D, anéis e grimório, lealdade a Alauneth Orrane. Não persegue além de 48A.",
+   "limites_e_prova": "Distinguir capacidade arcana, corpo remanescente e estado atual. Sem filactério funcional, sem retorno automático. Não usar demilich por aparência. Acesso, alcance, componentes e manipulação são matéria de prova.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Thearyn Shalahd",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "GUA f93,95–96, N3/62. Vampiro, antigo arcano M18 de Lantan, deseja dominar portais e viajar a outros mundos; busca grimórios, prefere recursos e isolamento de adversários por paredes; refugia-se em forma gasosa. Caixão e cópia de grimório em caverna na encosta do Monte.",
+   "limites_e_prova": "Antigo limiar 20 PV não vira regra 3.5. Refúgio não é ligação cartográfica ou caminho conhecido. Restrições de convocação de Halaster precisam de prova de aplicação; não estender a todas as magias.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Spadreera Omarkhont",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "GUA f98, N3/66, antiga mercadora; vampira de toque ígneo e imunidade a fogo, teme Thearyn. Pode oferecer trégua, amizade, guarda e notícias antigas da cidade; não deixa Submontanha. Cinzas com moedas fundidas e anel de transporte amaldiçoado.",
+   "limites_e_prova": "Trégua não automática, informação pode ser antiga; bens nas cinzas não são inventário equipado. Vampiro comum não dá imunidade ígnea. Comparar vampyro AV f29–30 sem equiparar espécies por aparência.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Aragauthos",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "GUA f104–105, N3/70. Dragonesa azul velha aprisionada, quer liberdade; engano a respeito dos 76 crânios, dos quais 42 depositados no retrato. Tesouro e capacidade arcana significativos.",
+   "limites_e_prova": "Tamanho histórico não determina categoria 3.5. Espaço disponível não permite presumir voo; prisão e meios efetivos devem ser resolvidos pelo setor. Informação sobre os crânios não é condição verdadeira de saída.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Hund Hiilgauntlet",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "GUA f67–71, 49F. Nobre, antigo guerreiro, transformado em múmia por mago calishita; negocia livros. Guardiões, resistência a fogo e regeneração associada ao recinto.",
+   "limites_e_prova": "Não usar vulnerabilidade ígnea genérica sem resolver a exceção; regeneração não é atributo pessoal demonstrado. Acesso Eltorchul destruído: não utilizar como rota.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Bereg",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "GUA f35–41, 27E. Espectro anão; defesa do túmulo, perseguição seletiva, poderes vinculados a local e proteção contra expulsão/luz na descrição.",
+   "limites_e_prova": "Não estender proteção local a outro setor; conhecimento adquirido de mortos subjugados não está garantido.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Araeia",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "GUA f75–76, 54. Antiga aprendiz, guardiã incorpórea; diferencia clérigos, causa efeitos de raio/dreno/lentidão.",
+   "limites_e_prova": "Não substituir por fantasma comum nem conceder todos os seus poderes.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Muragh Brilstagg",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "GUA f30–33, 17. Crânio amaldiçoado consciente, não morto-vivo; vulnerável a sua condição física, possibilidade de companhia e cura elétrica particular.",
+   "limites_e_prova": "Identidade distinta de Nester, não adotar imunidades de morto-vivo, não impor companheiro a Aelar.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Hlaavin",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "AV f31–33. Doppelganger gigante nas Colinas dos Ratos, interesse em tesouro e sobrevivência; dissimulação, fosso e alianças circunstanciais com leucrottas.",
+   "limites_e_prova": "Tamanho, ilusão e controle do lugar não são poderes padrão. Aliança não garante encontro simultâneo; 65 saída unilateral, não acesso de ida.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Durnan e Casa do Portal Bocejante",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Antigo explorador, taverna, entrada por poço, experiência e segurança; Cintas Vermelhas; Mhaere Dryndilstann, sacerdotisa de Lathander, e Tamsil.",
+   "limites_e_prova": "O papel público do estalajadeiro não revela automaticamente sua identidade secreta. Oferta de descida e volta precisa de condições; não confundir 31 com portal bidirecional.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Mirt",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Financiador, comerciante e antigo aventureiro; vínculo histórico com Durnan (1302 CV, FRCS).",
+   "limites_e_prova": "Não pressupor crédito gratuito ou mandato. Mirt, Durnan, Khelben e Laeral não são serviços mecânicos disponíveis; conferir agentes de I.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Lordes, Força Cinzenta e Guarda",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Piergeiron, Khelben, Nymara Scheiron, Mirt, Durnan, Laeral, Maliantor, Harshnag em funções diferentes na fonte.",
+   "limites_e_prova": "Segredos de identidade e jurisdição não são saber comum. Separar Guarda militar/Vigília policial, Cintas Vermelhas e agentes especiais. Prova de atuação no local e momento é necessária.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Hlethvagi",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Mercador e devoto de Loviatar, violência e comércio de mantimentos, rede de orcs, posto fortificado, depósitos e tenente Laurog Harr.",
+   "limites_e_prova": "25,36B,42B são pontos distintos. D/18: cinco marcas de 25, não uma sala; a passagem de mercadorias e autorização de acesso não se deduzem. Instrumentos de absorção/envelhecimento exigem conversão.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Avaereene / Mão",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Recrutamento e captura, amuleto e varinha paralisante; Bardel e Duthsteen, quatorze Mãos e quatro Costas na situação de AV f7–9.",
+   "limites_e_prova": "Relação com Olho comprovada na fonte, não subordinação de qualquer traficante. Sem iniciar captura.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Colstan Rhuul",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Sacerdote associado à Mão; passado de Bane e posterior adesão a Cyric conforme edição antiga.",
+   "limites_e_prova": "A mudança de 1372 é relevante: não transferir automaticamente patrono, domínios ou concessão de magia.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Randulaith",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Arcano diplomata/espião de Mirabar, ambição política urbana conhecida pelo Olho; grifo, varinha, interesse em fauna aquática, recurso de retirada do cadáver.",
+   "limites_e_prova": "Grifo é criatura autônoma, não equipamento nem aliado automático. Nenhuma ressurreição efetiva decretada.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Maskaddyr e Chuul",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Guerreiro e sacerdote de Bhaelros/Talos, comerciantes de Calimshan; Stormkraken e conexões de Porto.",
+   "limites_e_prova": "Chuul é nome de pessoa, não a espécie de aberração. Barcaça e navio são bens distintos; não assumir rota aberta.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Zabbas Thuul",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Elfo arcano/ladrão e mercador de pergaminhos, mensageria/tráfico entre cidade e Porto dos Crânios.",
+   "limites_e_prova": "Não equiparar mercador de pergaminhos a vendedor de toda magia; disfarce comercial e informação reservada.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Kappiyan Flunnastyr / Maaril",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Informações sobre armadilhas e Trobriand, respectivamente.",
+   "limites_e_prova": "Conhecimento especializado, não mapa completo; depende de encontro, vontade e negociação.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Olophin / Shalar Simgulphin",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "O primeiro calishita busca Mulgor e justiça; a segunda Harpista, disfarce masculino, contatos e resgate.",
+   "limites_e_prova": "Identidade, verdade e aparência mantidas separadas; taxa, disponibilidade, eventual aliança e informação exigem prova.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Arguld Alonseir / Blasker / Onagh",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Comerciante aventureiro e escudeiro evadido, 2O; menção de Onagh no bilhete 2U.",
+   "limites_e_prova": "Indício de relação ou atividade não é presença atual. Não preencher identidade de homônimo nem inventar oficina.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Porto dos Crânios",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Entreposto, neutralidade pragmática, tráfico, provisões, prisões insulares e crânios falantes; AV f31–33. Mirt, Zabbas e Elaith aparecem como visitantes.",
+   "limites_e_prova": "Sem polícia formal da fonte não significa ausência de autoridade ou imunidade. Separar jurisdição da superfície e controle de facto. Não fazer população dos visitantes.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "Fonte/chave",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Relação causal que deve permanecer no setor",
+   "limites_e_prova": "Critério de estado e decisão",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "6, GUA f22–25",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Saurogh endividado, expulso; facções rivais de Gulkulath. Agulhão reconhece sinais de fiéis na fonte.",
+   "limites_e_prova": "Gulkulath é nome de culto inventado, não entidade divina existente. Barganha, fuga e defesa dependem de informação e circunstância.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "12–13, f27–30",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Essra, Eraun Milfal e Maith Slenderbow cativo; Trestyna Ulthilor (Adaneth), ligada a Talona, rivalidade e relação com Brithiir/Briithir.",
+   "limites_e_prova": "Trestyna quer recursos e influência, pode trair ou negociar, mas não predeterminar. Faixa de Negação e algemas limitam ações; não declarar libertação ou adesão.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "20A, f33–35",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Arthen, Bahordil, Dammath, Elengi, Goruth, Khaltarr: seis pessoas adormecidas, não seis cadáveres ou mortos-vivos.",
+   "limites_e_prova": "Tempo da estase, condição de cura/despertar, presença e efeitos: confirmar fonte do setor.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "25/36/42",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Rede material Hlethvagi/Laurog Harr.",
+   "limites_e_prova": "Laurog defende, recua e pode atrair perigo; cinco depósitos não multiplicam automaticamente todo contingente.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "N1 A/J/S",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Nnesk, Ulagh/Mhaerg/Illish/Vuhrund e mímico associado, Urrhae/Thurrogh.",
+   "limites_e_prova": "Oportunismo, deserção e negociação distintos de lealdade. Não generalizar comportamento a espécies.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "48, f63–67 / AV f18",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Alauneth, Víbora Negra, ladra com controle de refúgio, recursos de defesa, guardião leal e criaturas alimentadas/condicionadas.",
+   "limites_e_prova": "Alias de uma só pessoa; não instanciar simultaneamente em perseguição urbana e refúgio. Tesouro e acesso dependem de circunstâncias.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "50, f71–72",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Riyelikki, rakshasa, disfarce Kondevers da Flor da Neve; pretende isolar conjuradores.",
+   "limites_e_prova": "Identidade alegada não verdadeira; isolamento é objetivo, não resultado.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "58–59, f80–83",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Abolete experimental sem ilusão/escravização; seis sahuagin obedecem por medo. Huorgh e Uluth são dois ettins, cada um com seus recursos; Elegul Outro cativo, clérigo de Tymora, despojado.",
+   "limites_e_prova": "Sahuagin podem negociar fuga se o dominador cair; dois ettins não duas cabeças de um só. Elegul valoriza hospitalidade/cura e não é contratado obrigatório.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "2A/2F/2G",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Fengharl oportunista; naga aquática quer ser libertada e negocia; Brelyn é eco temporal, Nildur ausente.",
+   "limites_e_prova": "Espécie comum quando não há delta mecânico; não instanciar Nildur nem tratar Brelyn como morto-vivo.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "60A/B, f90–92",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Espada Furtiva: Thindrar e Dellozs, Morltarr (Talos), Gulth, Phaeren, Findol, Rhandaun. Coesão, invasão oportunista, fuga coordenada, bote no Sargauth.",
+   "limites_e_prova": "Sete indivíduos; classes AD&D não transpostas. 60A/B adjacentes, D/18; posição do bote não estabelecida. Pergaminho e poção são recursos finitos, não poderes permanentes.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  },
+  {
+   "referente": "64, f97",
+   "tipo": "conforme classe I/II/III e tipo em 12-D/01–02; não criar identidade",
+   "origem_meios_e_estado": "Três medusas comerciantes de cornalina; vigiam saída, atraem pelo engano; comércio no Porto.",
+   "limites_e_prova": "Três agentes distintos sem inventar nomes. Acesso textual ao Sargauth não implica via fluvial livre; avaliação monetária de AD&D não converte diretamente.",
+   "periodo": "1372 apenas se conciliado; fonte anterior não prova presença",
+   "fonte": "preparacao/producao/unidades/IV-12-D/02-DOSSIES-E-INTERFACES.md",
+   "blob": "a73843f66cbd3b6fc24824cf412c8e3125b5bd52",
+   "alvo": "Atlas, reusar; ficha D1 ou tipo, D2 delta"
+  }
+ ],
+ "entidades_relacoes": [
+  [
+   "Durnan / Casa do Portal Bocejante",
+   "indivíduo / local",
+   "GUA f9–14; 12-D/02 §2",
+   "serviço e poço; notícia de retorno não direito adquirido; segredo por prova",
+   "atlas/AGUAS-PROFUNDAS.md"
+  ],
+  [
+   "Hlethvagi / Laurog Harr",
+   "mercador / tenente",
+   "GUA f39,48–52; 12-D/02 §2",
+   "25 cinco instâncias; 36B/42B distintos; estoque condicionado, não qualquer orc subordinado",
+   "atlas/entidades/"
+  ],
+  [
+   "Nester / Alauneth Orrane (Víbora Negra)",
+   "indivíduos/vínculo",
+   "GUA f63–67; 12-D/02,04,06",
+   "48G/complexo, proteção e lealdade de fonte; perseguição limitada a 48A; segredo não sabido; mesma ladra em AV",
+   "atlas/entidades/"
+  ],
+  [
+   "Thearyn / Spadreera",
+   "dois indivíduos",
+   "GUA f93–98; 12-D/02,04,06",
+   "62/66, interesses conflitantes; refúgio e bens não conhecidos sem prova; não afirmar conflito ativo",
+   "atlas/entidades/"
+  ],
+  [
+   "Olho / Xanathar / Avaereene / Mão",
+   "alias documental e organização",
+   "GUA f99–108; AV f7–9; 12-D/02,04,06",
+   "captura→custódia→transação; identidade histórica 1372 não homologada; intermediários não têm onisciência; D2 mesma referência",
+   "atlas/entidades/"
+  ],
+  [
+   "Trobriand / scaladares",
+   "criador e tipo",
+   "GUA f106–109, MON; 12-D/02,06",
+   "34C e 68K indivíduos distintos; ordens não presumidas; não nadam",
+   "atlas/entidades/"
+  ],
+  [
+   "Hlaavin",
+   "indivíduo",
+   "AV f31–33; 12-D/02",
+   "Colinas dos Ratos; 65→destino não inverso; dissimulação e alianças contingentes",
+   "atlas/entidades/"
+  ],
+  [
+   "Aragauthos",
+   "indivíduo",
+   "GUA f104–105; 12-D/02",
+   "70, condição de prisão distinta da alegação; crânios de retrato, não saldo",
+   "atlas/entidades/"
+  ],
+  [
+   "Submontanha / Sargauth / Porto dos Crânios",
+   "locais/relações",
+   "D/06–18; N3/02",
+   "três níveis em quatro folhas; corrente, calado, segredo, portal e margem distintos",
+   "atlas/ROTAS-REGIONAIS.md; atlas/AGUAS-PROFUNDAS.md"
+  ]
+ ],
+ "processos": [
+  [
+   "Serviço de ingresso e retorno",
+   "Durnan/serviço, explorador, poço, equipamento",
+   "pedido, acordo, estado e retorno material; 31 não inverso presumido",
+   "duração pela descida/medida; espera incerta",
+   "luz, carga, pagamento; conflito segurança; recusa, perda ou ida/volta efetiva"
+  ],
+  [
+   "Abastecimento 25/36B/42B",
+   "Hlethvagi, Laurog, estoques, patrulha",
+   "demanda, ordens e transporte comprovados; cinco depósitos",
+   "incerto; não inventar reposição",
+   "suprimento finito, vigilância; falta limita operação, não vingança automática"
+  ],
+  [
+   "Proteção do complexo 48",
+   "Alauneth, Nester, fortaleza e guardiões",
+   "notícia real por meio de percepção, limite 48A",
+   "movimento/ação, não relógio fixo",
+   "componentes, anéis, retirada; pressão externa; vigilância/negociação/retirada"
+  ],
+  [
+   "Busca de meios arcanos",
+   "Thearyn, grimórios, refúgio e guardiões",
+   "oportunidade e informação efetivas, meios de conjuração",
+   "incerta; tempo real",
+   "slots, componentes, focos, interesses terceiros; troca, aquisição, fuga ou fracasso"
+  ],
+  [
+   "Trégua/guarda eventual",
+   "Spadreera, comunicação e custódia",
+   "consentimento e bens reais; não saída exterior automática",
+   "conversa/guarda sem prazo inventado",
+   "bens e espaço finitos, medo de Thearyn; confiança, recusa ou perda"
+  ],
+  [
+   "Captura, custódia, transação",
+   "Olho/Mão e postos 68A–K, intermediários",
+   "ordem, informação, presença, meios, comprador; não simular captura",
+   "viagem e ações reais; sem evento T0",
+   "celas, guardas, transporte e pagamento; concorrência com fuga, libertação, vigilância"
+  ],
+  [
+   "Tentativa de libertação",
+   "Aragauthos, informação e meios da prisão",
+   "reconhecer condição real e meios, crânios não prova",
+   "incerta",
+   "espaço e capacidades; engano e interesses; permanecer, negociar, falhar ou libertar só se resolvido"
+  ]
+ ],
+ "limites": [
+  "sem IDs/recibos",
+  "sem nova secundária/AV",
+  "sem fato de jogo",
+  "sem alteração de ficha ou central",
+  "sem publicar proprietários"
+ ]
+}
