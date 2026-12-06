@@ -1,0 +1,713 @@
+{
+  "reserva": "IV-17-B1-R01",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "base": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+  "proprietario_integrador": "central de direção",
+  "operation": "proposta, sem escrita de destino, sem emissão de IDs ou recibos",
+  "alvos": [
+    {
+      "proposta": "P08.md",
+      "proprietario": "aventuras/",
+      "localizador": "P08",
+      "operacao": "conciliar página e referências; caminho final pelo contrato, não ID inventado"
+    },
+    {
+      "proposta": "P10.md",
+      "proprietario": "aventuras/",
+      "localizador": "P10",
+      "operacao": "conciliar página e referências; caminho final pelo contrato, não ID inventado"
+    },
+    {
+      "proposta": "P12.md",
+      "proprietario": "aventuras/",
+      "localizador": "P12",
+      "operacao": "conciliar página e referências; caminho final pelo contrato, não ID inventado"
+    },
+    {
+      "proposta": "P13.md",
+      "proprietario": "aventuras/",
+      "localizador": "P13",
+      "operacao": "conciliar página e referências; caminho final pelo contrato, não ID inventado"
+    },
+    {
+      "proposta": "AGENTES.md",
+      "proprietario": "atlas/",
+      "operacao": "conciliar referentes, alias e fichas por indivíduo; remeter aos 15 existentes"
+    },
+    {
+      "proposta": "PROCESSOS.md",
+      "proprietario": "nucleos/",
+      "operacao": "processos condicionais únicos, B5 não duplicar"
+    },
+    {
+      "proposta": "DELTAS.md",
+      "proprietario": "preparacao/",
+      "operacao": "precedência e correções, sem alterar fontes"
+    },
+    {
+      "proposta": "OPORTUNIDADES.json",
+      "proprietario": "preparacao/",
+      "operacao": "agregar e desduplicar T10 só na central"
+    },
+    {
+      "proposta": "VERIFICACAO.md",
+      "proprietario": "preparacao/",
+      "operacao": "prova local C/D/F e condições"
+    }
+  ],
+  "identidades_existentes": [
+    {
+      "path": "controle/identidades/ATL-000001.md",
+      "sha": "6632552c22944f3c4d7e4ec8dddf86322bdbe1a9",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000002.md",
+      "sha": "61450c69b107e3a2284721ce6f4f2a9f2aa22d5d",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000003.md",
+      "sha": "d05f4c156cfb1f9da4ce0c93e87639d1b4e1926d",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000004.md",
+      "sha": "8f38dcfcdcd5520960ffc7ffcae9772a2edd7526",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000005.md",
+      "sha": "35d9037b84c6e7886a96fdf550c772d9c71438d2",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000006.md",
+      "sha": "43e1d8ef35258bfd48e6449cfe5ee6052cf5f555",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000007.md",
+      "sha": "8f71f8fd1898d540b99cc07ed0f3b7e07f1c240b",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000008.md",
+      "sha": "01e4b963e247f172a4ef6b638eb89e9c12bc4840",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000009.md",
+      "sha": "468c735f5493c7c64406c26149eafcbd95804759",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000010.md",
+      "sha": "a723fc696b8cecb10c09bb27654dbb335b212684",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000011.md",
+      "sha": "36dd5e4c2f0446024c88f1fa36834a7e643d0de2",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000012.md",
+      "sha": "f7141b98789cf9c486c2eca7f534f2027c17e5e1",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000013.md",
+      "sha": "6ce2284b0742a146bbbbd4b1f96b657241e175b0",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000014.md",
+      "sha": "07b2a63c32bdda4c021a58cb0d79d3d9175d4f13",
+      "operacao": "preservar"
+    },
+    {
+      "path": "controle/identidades/ATL-000015.md",
+      "sha": "16254390e50f25fdf1b069a82de4f50530e30d8f",
+      "operacao": "preservar"
+    }
+  ],
+  "fontes_produtores": [
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/01-ELENCO-E-COBERTURA.md",
+      "sha": "207c670f76e60ca78577fb62711b5fbfdaa061a7",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/02-DOSSIER-DRACONICO.md",
+      "sha": "d8687d907281b47708710ab521f4e1e1987197bd",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/03-FICHAS-AGENTES-LOCAIS.md",
+      "sha": "8a8e3dd1c8dcb75e14f849cff59cecee0c3753c6",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/04-AUTORIDADES-E-COMANDO.md",
+      "sha": "8dbcff111330afc058ca7e99cd512dbb2259f305",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/05-ELENCO-COMPLEMENTAR-E-TIPOS.md",
+      "sha": "bfc744e448bea1831ab4f9065ef8e0f2f25270ce",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/06-INTERFACES-E-AUDITORIA.md",
+      "sha": "33d22439443eac5284d6d57b93681bfa377c13dc",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/07-ADENDO-PRIORITARIO-P12-E-FICHAS.md",
+      "sha": "543d4431d38ced434fe5717f68930285edebf75a",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/08-ADENDO-DRACONICO.md",
+      "sha": "ae1ebfd44b171ad8d50118f33342e0681bad7194",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/09-ADENDO-AUTORIDADES-E-DELEGADOS.md",
+      "sha": "c3a607ffc6afd807a58f730b562b21e08ed5df7a",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/10-ADENDO-II-E-TIPOS.md",
+      "sha": "950beb3406d51b0e2fbbfaecd06c65b6f0d4ee9d",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/11-AUDITORIA-E-RETIFICACOES.md",
+      "sha": "2bcdb2c105cc20a8cb1f4a47cebc8ba6ea1c588e",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/REGISTRO.md",
+      "sha": "510534c13955531ec27a10b3f45fb10d1adff02b",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P08/01-CONSELHO-B1.md",
+      "sha": "e61fb28ba67233eabf3c966ef7b1c26493693ab4",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P08/02-RESPOSTAS-B5.md",
+      "sha": "729d034a46bfc69cf3c9b5cb7b07a61121821036",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P08/03-MECANICA-XP-E-PARECER.md",
+      "sha": "356bf5b6368ea3e2b37d812f9153f507cec2e5e7",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P08/04-COMPLEMENTO-DE-VERIFICACAO.md",
+      "sha": "29c0af3fb4f19f883494be3cc6653e034ad69ce7",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P08/REGISTRO.md",
+      "sha": "731e6aefb61a75966ebb8f158ac771b44eccbd78",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P10/01-EXPEDICAO-E-ALDEIA.md",
+      "sha": "33ffbf7dd8b6f7426941d8175c21a6678cca37d3",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P10/02-CAVERNAS-E-COVIL.md",
+      "sha": "b281613748a3b8e641d77c36364611b4fc4dc475",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P10/03-APLICACAO-3.5-E-RECURSOS.md",
+      "sha": "f7b78c5c844bc78a7209f42ed2a62d14ba9a0176",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P10/04-CONTABILIDADE-VERIFICACOES-E-PARECER.md",
+      "sha": "e5d275c9ea87a321fb6c2baa4e4a2edb4ae4d3d7",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P10/REGISTRO.md",
+      "sha": "966ea4728e82b7e2e1b84897e16dad10c61d2033",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P12/01-ACESSOS-E-CUSTODIA.md",
+      "sha": "df1c95fa4b6db8f8e96a9ddabd80cfff5ec98c6e",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P12/02-TUMBA-E-CONDUCAO.md",
+      "sha": "8a128c07156fb830241fad1062726875b28e3af2",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P12/03-ENCLAVE-E-DESFECHOS.md",
+      "sha": "d279dbc3351e40b37edd98052c4eec46859bb362",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P12/04-REGRAS-MAPAS-E-VALIDACAO.md",
+      "sha": "16f343c48f6ecb0de21bdafe53a1299c03803911",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P12/REGISTRO.md",
+      "sha": "286b809859a9c7ab854f8999381046f21fd1d16a",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P13/01-ALTAND-E-INVESTIGACAO.md",
+      "sha": "4a2486c9095658d3acccb1ce2185f0c9396a9e9f",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P13/02-FORTALEZA-E-CATIVOS.md",
+      "sha": "f087072b0b7767b067f83ae506708c4cedf569e5",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P13/03-REGRAS-E-ELENCO-LOCAL.md",
+      "sha": "0e4d161e0e5acc132a733e623bc61d20e0543191",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P13/04-PROVA-E-PARECER.md",
+      "sha": "6c8cdee9973a4e889fec6df810fbd2cf9aaf761b",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P13/REGISTRO.md",
+      "sha": "2771634e6f9c9d232d3ca643b57715253843a4ae",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+    }
+  ],
+  "referencias_de_contexto_localizadas": [
+    {
+      "path": "atlas/AGUAS-PROFUNDAS.md",
+      "sha": "7bc8a73d87f006982a2a62c7a894a8b604ec382b",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "atlas/BASE-REGIONAL.md",
+      "sha": "42fb1f45449709af2d35694f6e04c25198f14222",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "atlas/MODELO-ENTIDADE.md",
+      "sha": "997b9145b7acfbedb5c861f16dad7e671d454464",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "atlas/ROTAS-REGIONAIS.md",
+      "sha": "3ea84878ec5cf670d97b46a67949e58f788b8b96",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "atlas/regioes/COSTA.md",
+      "sha": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "atlas/regioes/DELIMBIYR.md",
+      "sha": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "atlas/regioes/EXTERIOR.md",
+      "sha": "f9ef79aa12574017d511bb6ed1f043db052b8b1a",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "atlas/regioes/INTERIOR.md",
+      "sha": "1423c387469bbb72eb6f7373e93341466ea9928a",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "atlas/regioes/MAR.md",
+      "sha": "c697c5a763bb3fbab4acf6423a3785e6a7120917",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "atlas/regioes/NORTE.md",
+      "sha": "0efb6c840165a8fa9592a4a181f21c62211e7a51",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "atlas/regioes/SUL.md",
+      "sha": "fa7ca981181404add3f345975d5052f09cc94270",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "aventuras/MODELO-AVENTURA.md",
+      "sha": "1ae37038be23d926514088963ea79d6caa173ba2",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "instrumentos/documentacao/Arquitetura-Integrada-Gerador-V2.2.md",
+      "sha": "f34aed0f0d51466bdd53925e66c8a2b47499e487",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "instrumentos/documentacao/Aventuras-Secundarias-V7.2.md",
+      "sha": "3976b9f9dbef4b17ce7a6d004a9364f2b4f0920d",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "instrumentos/documentacao/Contratos-Operacionais-Gerador-V2.md",
+      "sha": "404c6d96b0063d07ca1686cbd698a3d43dcf8b77",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "instrumentos/documentacao/Fluxo-Preparacao-e-Recuperacao-V7.2.md",
+      "sha": "a680a256011252a321dfbdf56502a3f97f0fb04d",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "instrumentos/documentacao/Matrizes-Inteligencia-Dramatica-V7.2.md",
+      "sha": "eb32f230dc84e29d5a94aafcc32a62aca9f4ecc3",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "instrumentos/documentacao/Metodo-Inteligencia-Dramatica-V7.2.md",
+      "sha": "8d5e3fc8b25ecade2b712387f434f57e78519079",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "instrumentos/documentacao/Preparacao-de-Aventuras-V7.2.md",
+      "sha": "d53f2e06be7b5f18d2b1d543d23d127c128c56f4",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "livro/ORIGEM.md",
+      "sha": "7b0d97d1828c78a42674753ee4dea9f7388af410",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "nucleos/MODELO-PROCESSO.md",
+      "sha": "71f9dc348ea021c5d2496f591765bd3d798902e9",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/06C/01-QUALIFICACAO-DA-SUBSTITUTA.md",
+      "sha": "eef85b752425836f64081f00c269fe2320a07bf8",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/06C/02-COMPATIBILIDADE-E-DECISAO.md",
+      "sha": "a08a5104dd84d6f0bbd3e78df7ef7c8589132cac",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/06C/03-VIABILIDADE-SOLO-E-PROGRESSAO.md",
+      "sha": "cb084e6098ea6c9e21e9047f7d2da70229d64b60",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/06C/REGISTRO.md",
+      "sha": "026fd18ed679dc08eb137099a2d0952242823f9a",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/01-NUCLEO-DRAMATICO-CONSOLIDADO.md",
+      "sha": "56b67ff82d30c52b2ec1a9f1df2d0f94b8cb61bf",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/02-TRAMA-E-ESTADO-INICIAL-CONSOLIDADOS.md",
+      "sha": "ad3fb939b9f844439fd6ebe6103ebc03dd1f4c7e",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/03-VIABILIDADE-MATERIAL-E-INTERVENCAO.md",
+      "sha": "7d71d6d84065862a867e13f120b90511e75ddd64",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/04-MATRIZ-CAUSAL-E-INVESTIGATIVA-CONSOLIDADA.md",
+      "sha": "aeab5cc6fca7301b1ed7284a6c0b3b6d101ba928",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/05-INDICE-E-FICHAS-ANTAGONISTAS-CONSOLIDADAS.md",
+      "sha": "f09a3ede688f4786a8dcd7ccf07d066e8bad6adb",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/06-REVISAO-FORMA-DIVINA.md",
+      "sha": "3634caa1600a27cca8693cf02ddbbba944720d45",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/07-AUDITORIA-V7.2.md",
+      "sha": "c493ef5eef710cd19f2cb826de1ee373de0c942c",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/08-INVENTARIO-E-PRECEDENCIA.md",
+      "sha": "439aff88fa6357f8a6eaa27e7082389df849b273",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/01-PROGRESSAO-INTEGRAL.md",
+      "sha": "2d5b625acb63373eb8de199f8a5d1cc372acd909",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/02-MATRIZ-COBERTURA-E-CONTINUIDADE.md",
+      "sha": "68fac67c01d438909b9ca334e5737f3d3f9f7213",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/03-MATRIZ-C-E-JANELAS.md",
+      "sha": "2c3827d32db1da8eff35180d1f55c1208f981710",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/04-TESTE-T09-T10-E-PORTFOLIO.md",
+      "sha": "064bba023b0687c9b93278ed1303c84df03945a7",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/05-HORIZONTE-E-PORTFOLIO-SECUNDARIO.md",
+      "sha": "44b3794da1376032f97ee0ff076733e975fce101",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/06-ARQUITETURA-DE-PRODUCAO-PARALELA.md",
+      "sha": "99c71ee0e26a42813069415b8e5e60ff05bcd990",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/07-PROPOSTA-FILA-CICLO-IV.json",
+      "sha": "1d3f36ed5be273634a4c1e05d4a7611ba72f09a9",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/08-VERIFICACAO-E-PARECER.md",
+      "sha": "a2e803fed543441f7204d635ab57254d2d89e10e",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/fundamentos/BASE-MECANICA.md",
+      "sha": "3ff1ab436f5835bba93b0202ea3aaa1613af2a47",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/fundamentos/CORPUS-E-INTERFACES.md",
+      "sha": "862d98d50e6e6c0aed391aa4f2b8c2c311bcd348",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/fundamentos/GEOGRAFIA-CARTOGRAFIA-VISUAL.md",
+      "sha": "0e4c109bbfeb3aef3fc29bf5e7535eb797f84089",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/fundamentos/INDICE-FONTES-E-REVISOES.md",
+      "sha": "5f9199d0d48e03ffef7cb9bc3890f87038703a68",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/fundamentos/MATRIZ-CONFLITOS.md",
+      "sha": "2420ce18ee8f8ed02c0b153e1035e8ab38c4c6d8",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/fundamentos/MUNDO-E-TEMPO.md",
+      "sha": "f9ed0c5023b07df1db8f5eeeedff35719dd208c6",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/fundamentos/PASSAGEM-CICLO-III.md",
+      "sha": "f0325619888ff1e9c9055f47a285776c546a2bcc",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/fundamentos/PROTAGONISTA.md",
+      "sha": "13a529bb67ae719e11b38cb78a282040df213957",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/fundamentos/README.md",
+      "sha": "d6050b6cda5caee672d35942f6f599a395a7b92a",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R02/INTEGRACAO-REGIONAL.md",
+      "sha": "44339c218927a5c42bd52d996bb61442c54e69c6",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R02/MANIFESTO-INSUMOS.json",
+      "sha": "8c1b03d838d6a4fb1949eb2a878b54bf63f3ab93",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md",
+      "sha": "ad871b125c55dbe4930ae04f092d74a4ca01f347",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/01-ELENCO-E-PRECEDENCIA.md",
+      "sha": "bd42f7d251567e0bd62bdaca999dceaf038f5064",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/02-FICHAS-NUCLEO-LOCAL-E-Q8.md",
+      "sha": "33d39587754ac3f4930411465d6c89cacef7a30d",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/03-FICHAS-INTERMEDIARIOS-E-MERCADORES.md",
+      "sha": "c15f30ba29ec61dcd98e5edb52f66bbdaa4a2bef",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/04-ELENCO-DA-ESTRADA-E-CATALOGO.md",
+      "sha": "cadbcddcdad817e74ce9882569445208e8b2bb2d",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/05-ENTREPOSTO-CASTELO-E-INTERLOCUTORES.md",
+      "sha": "89ecca4e871d8b0637437aa27385ee10658e16e7",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/06-DRAGOES-FORTALEZA-E-AGENTES-FINAIS.md",
+      "sha": "627dfcf8b483b3c8c8caedd88bde95e4311350ed",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/07-VALIDACAO-E-DEVOLUCAO.md",
+      "sha": "bc5d93892d687d75618a61d42ee348b32c0c481e",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/08-ADENDO-DRAGOES-R02.md",
+      "sha": "cc75d3d79666639fbd646d67f8c28822b610190f",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/09-ADENDOS-ESPECIFICOS-R02.md",
+      "sha": "b2ee2221b4322e00b108935f172909a6066869b8",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/10-ELENCO-E-TIPOS-R02.md",
+      "sha": "7a392507cf2a21836b2c20595f64a9a48d18dd19",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/11-VALIDACAO-E-DEVOLUCAO-R02.md",
+      "sha": "d503a1d836d2837f0e22fe8b1510af6797b934a6",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/REGISTRO.md",
+      "sha": "284197e6be983991a242543edd8f103fcc912190",
+      "rev": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "nota": "localizado na árvore; não alegação de leitura integral"
+    }
+  ],
+  "interfaces": [
+    "B2: deltas IV-12-B, não copiar fichas",
+    "A/12-A: Jamna/Leosin/Ontharr",
+    "centrais: 15 identidades preservadas",
+    "D2: Q8/Q13 sem obrigação de Submontanha",
+    "central: T10 global, ratificação de AP, publicação única",
+    "F: seq2 somente leitura",
+    "Atlas: rota, jurisdição, serviços condicionais"
+  ],
+  "estado": "devolução parcial; sem homologação",
+  "contagens": {
+    "componentes": 267,
+    "por_unidade": {
+      "P08": 21,
+      "P10": 112,
+      "P12": 99,
+      "P13": 35
+    },
+    "por_estado": {
+      "não prêmio": 11,
+      "elegível condicional": 237,
+      "retido por lacuna material": 19
+    }
+  }
+}
