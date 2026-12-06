@@ -9,5 +9,6 @@ Catálogo e estados de entidades, lugares, recursos e conhecimento. Cada registr
 | [Índice de personagens centrais](INDICE-PERSONAGENS-CENTRAIS.md) | Páginas individuais, remissões a dossiês e acesso às identidades que o Controle comprovar. |
 | [Rotas regionais](ROTAS-REGIONAIS.md) | Traçados, meios, escala, abastecimento, ida, retorno e contraprovas. |
 | [Sete recortes regionais](BASE-REGIONAL.md#adendo-de-precedência-iv-int-r02) | Dossiês de território, vida local, autoridade, acesso e fontes. |
+| [Elencos e implantações](ELENCOS-E-IMPLANTACOES.md) | Perfis remissivos para o Mestre, com custódia, implantações e condições por unidade. |
 
 A [integração IV-INT-R02](../preparacao/producao/integracoes/IV-INT-R02/INTEGRACAO-REGIONAL.md) recupera as decisões, a precedência e as condições de uso por unidade.
