@@ -1,0 +1,93 @@
+{
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "reservation": "IV-INT-R05",
+  "stage": "consolidacao-material-parcial-nao-publicacao-protegida",
+  "base": "62d98ed28cd1197dd5016c20e557d4285972a2aa",
+  "sources": [
+    {
+      "path": "preparacao/producao/integracoes/IV-17/A/ATLAS-ELENCO-PROPOSTA.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "5390b7e38bcf778c53e4c33db0983679940f9b74"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/A/NUCLEOS-PROPOSTA.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "8012f6c08fd54907ff7e573db5921b36a55cb79d"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/B1/AGENTES.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "765a714b00c4eea80d945fa0db75998c870b81e9"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/B1/PROCESSOS.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "e9907ec2e49ec8797561625ec1ff14cb0f9760b9"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/B2/05-ATLAS-E-NUCLEOS.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "bfbbb758e0869a0835d79c9781b5879c100fc93b"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/C/ATLAS-ELENCO.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "58cdf49a8e6517efdb651100d65e3d23c38e8ed1"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/C/NUCLEOS.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "2add432f61221958134b5570b569774326f21c51"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/D1/06-ELENCO-E-DELTAS.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "ddac814c0553a015be3b930b72bea4ce67c9d38f"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/D1/07-ATLAS-E-NUCLEOS.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "2937a5ad91d7a7f0162012f190fa30f0048ebb5f"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/D2/MANIFESTO-ALVOS.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "3d6935dae74b9553d6bbd57f03744680ab6dc5e4"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/S1/MANIFESTO-ALVOS.json",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "fffb0b686f6db0b3e42161fe786505930208e2dc"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/S2/MANIFESTO.json",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "bc7373f717e32646dd1f7651ea57f8e7d0456fb7"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/S3/ELENCO-E-PROCESSOS.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "a109b13b60833b0a36fecdf5d46847d8bee099cf"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-17/S4/08-MANIFESTO-PROPRIETARIOS.md",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blob": "74c7122ea4c6d90bfdd350f11bc3527881a31010"
+    }
+  ],
+  "targets": [
+    {
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/01-ATLAS-ELENCOS.md",
+      "target": "atlas/ELENCOS-E-IMPLANTACOES.md",
+      "kind": "document",
+      "expected_sha256": null
+    },
+    {
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/02-NUCLEOS-PROCESSOS.md",
+      "target": "nucleos/PROCESSOS-DA-CAMPANHA.md",
+      "kind": "document",
+      "expected_sha256": null
+    }
+  ],
+  "limitations": "Dossiês remissivos materiais e decisões comuns; conciliação de identidade formal por entidade/processo necessária antes de emissão; não atesta revisão de todos os blocos ou publicação. Operação oficial bloqueada em Chat por falta de checkout íntegro."
+}
