@@ -1,3 +1,6 @@
 # IV-16-B5.2-R01 — Registro de produção P4
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Subunidade IV-16-B5.2, reserva IV-16-B5.2-R01, responsável Produtor IV-16-B5.2-R01, base 3132a673238417f5cab04ca9a81e10eceb271608; prefixo preparacao/producao/unidades/IV-16-B5/02/. [Ordem](../../../../../governanca/direcao/PROMPT-16-B5-2.md); [fila](../../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo: três secundárias S04–S06 já concebidas; produção integral, prova local de oportunidades e ressalvas. Gate IV-09-ROTAS e 15-B5 de integração/aceite, recorte independente autorizado. Nenhum produtor no prefixo pai. Sem jogo ou edição canônica.
+
+## Checkpoint material 1
+Estado em produção. Publicado pacote narrativo S04 em 01-S04-PREPARACAO.md; fichas, quadro quantitativo e dois pacotes restantes em produção. Base de publicação 4c8addf9610d11c26fb6c6d4be8d130d2955c0b5. Nenhum fato jogado; não pronto. Próximo: S05 e S06, fichas e prova.
