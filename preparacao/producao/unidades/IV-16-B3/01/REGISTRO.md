@@ -1,3 +1,6 @@
 # IV-16-B3.1-R01 — Registro de produção P4
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-16-B3.1-R01, responsável Produtor IV-16-B3.1-R01, base d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0; prefixo preparacao/producao/unidades/IV-16-B3/01/. [Ordem](../../../../../governanca/direcao/PROMPT-16-B3-1.md), [fila](../../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo Preparação integral de 2 secundárias B3-01–02. Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final. Registrar início real, produtos, fontes, cobertura, cálculos, provas e lacunas. Sem jogo ou edição canônica.
+
+## Checkpoint 01 — produto material B3-01
+Pai real fb0a5f95809754a9eb0571332a0f0b206d35a157, árvore b0cadb259fd1f0bc90a39fed3fc8d3b79039c5ee; reserva e exclusividade conferidas. [01-B3-01.md](01-B3-01.md) contém desenvolvimento, mapa AP, fichas próprias, vias, logística, efeitos e prova local, com fontes e revisão; 1/2 pacote em produção. Próximo recorte: B3-02 e auditoria cruzada, inclusive retificações de valores/detalhes do primeiro pacote. Nenhum estado de jogo ou documento canônico modificado.
