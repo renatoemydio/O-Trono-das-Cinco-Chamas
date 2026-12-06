@@ -1,0 +1,21 @@
+# IV-INT-R03 — Horizonte propositivo, interfaces visuais e publicação posterior
+
+Base 5c2779dee2239507e33585aa9d8d7e105e06cd6f, quatro IV-18 recebidas (19 produtos). O 07 aponta cada produto com revisão e blob. Esta instrução não altera HORIZONTE.md, não gera imagens, não grava mídia. Estética C e SV-2.0 vigentes. 
+
+## Horizonte condicional
+16 primárias +30 secundárias fixadas, 13 unidades D (três níveis principais, sete AV e três setores adicionais documentados). Propostas materiais recuperáveis em 07 + 06, 06A. Primeiro validar precedência e disponibilidade de cada ramo, confirmar identidades e condição material. Não exigir 30 secundárias, D, B9 ou forma divina. P4 recebido não é P5 final; horizonte global retido para T10, Q8/Q13 condicionais, direitos e segregação ainda por verificar. Não abrir 19–21. 
+   
+## Interfaces e gates visuais
+Atlas IV-18: manter sete recortes regionais e urbanos como matrizes da cobertura, corredores e pontos conhecidos; 06A substitui interpretação incorreta de retorno/abastecimento. Não inverter ramo SE, presumir ponte operacional, corrigir azimute não demonstrado ou tornar microimplantação AP coordenada histórica. Mapas oficiais são referências internas, não ativos licenciados para redistribuição; produzir derivação independente quando legal, sem decalque não autorizado.
+   
+Agentes IV-18: 15 identidades oficiais, Aelar, referências de tipos e correspondências individuais IV-12/16; complemento 06 de proveniência prevalece. Usar ID existente só se identidade demonstrada. Correções 05C/06 para homônimos, formas, exemplares e disfarces: um retrato não declara presença nem fato de 1372; preservar recortes distintos. Aelar: aparência pessoal depende de escolha do jogador, sem retrato por inferência nem divulgação de ficha. Tipos não recebem identificação fictícia.
+   
+Cenários IV-18: 46/46 briefs (16+30); não significam 46 imagens indispensáveis. Reuso autorizado e derivações quando geometria e condição independentes coincidirem, sem substituir prova. Para cada ramo dependente de planta/escala, reter visual que possa induzir erro de movimento/saída; perspectiva atmosférica separada de mapa tático. D IV-18: quatro matrizes, sete AV, ambientes e somente setores documentados; profundezas não ganham planta total. Gates D1/D2 de geometria, retorno e água preservados. D facultativa não bloqueia oferta independente.
+
+## Publicação posterior por autoridade central
+1. Verificar a revisão e os blobs de 07 e os documentos-base dos proprietários. O manifesto 07 tem uma unidade por chave; a página integral e os adendos formam o produto, não uma nova sinopse. O suplemento 07A indica localização candidata, não destino oficial já existente.
+2. Resolver retenções de uso efetivo e precedência 06/06A antes de aceitar cada página, verificar o que contém informação reservada. No Atlas usar dossiê único, aliases verificados, vínculo de dados e 15 identidades existentes; novas identidades somente pelo procedimento oficial, nunca a partir de chaves de trabalho. Núcleos recebem processos causais comuns sem duplicá-los; Preparação recebe inventário, prova negativa e horizonte condicional. Índices oficiais atualizados apenas no ato autorizado.
+3. A central designa lote/contrato V2 e escritor oficial Gerador 5.6.0 ou revisão vigente autorizada, com recibo real por operação (document/identity/bank quando aplicável), confere antes/depois, versão, escopo, vínculo, hash/commit, proprietário e revisão. Não executar/simular recibos, não fixar versão evolutiva do app. Não publicar material narrativo sensível em superfície do jogador.
+4. Visual: registrar fonte/proveniência, autor/licença ou base de derivação AP, condições de uso, ID/revisão, escala/saída/estado, finalidade, destinatário, segregação GM/jogador e aceite. verified:true de mídia significa capacidade técnica, não proteção de acesso nem licença. A ressalva anyone:writer requer decisão/verificação central antes de material reservado, não alterar permissões aqui. Reuso só quando licenciado e apropriado ao estado, não gerar imagem definitiva até condições satisfeitas. A central decide indispensabilidade e autoriza produção posterior. 
+   
+Resultado: documentação recuperada e planejada; sem ativos aprovados, sem publicação canônica, sem prontidão ou jogo.
