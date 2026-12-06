@@ -1,15 +1,25 @@
-# Horizonte de preparação
+# Horizonte de preparação — IV-INT-R07
 
-- Ciclo, mandato, modalidade, corte e fontes: pendentes.
-- Núcleo e trama vigentes, progressão, ameaça e culminação condicional: pendentes.
-- Unidades planejadas, estágio, disponibilidade e participação: pendentes.
-- Estoque de secundárias e gatilhos acessíveis: consultar o índice da campanha; meta e revisão segundo o perfil adotado.
-- Situações, agentes, conhecimentos, acessos, regras e riscos cobertos: pendentes.
-- Preferência de ritmo e configuração de frentes, situações e avisos: pendentes. Perfil de referência proposto: três frentes e quatro situações substanciais prontas ou encadeáveis por frente; avisar ao restarem duas ou antes de ultrapassar a cobertura. Adaptar ou dispensar na configuração da instância quando o caso exigir; não inventar conteúdo para completar contagem.
-- Dados mecânicos relevantes e revisão da ficha: consultar proprietário, sem saldo paralelo.
-- Pendências impeditivas, trabalho independente e próximo passo: pendentes.
-- Última continuidade temporal adotada, corte, pressupostos alterados e encaminhamento de preparação quando necessário: pendentes ou não aplicáveis conforme a campanha.
+[Matéria consolidada R05](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/370e90b20d35e2fd9ae5007ad00bf39fb66463b7/preparacao/producao/integracoes/IV-INT-R05/material/preparacao/HORIZONTE.md).
 
-O horizonte não equivale a uma lista de aventuras prontas. Uma fonte indisponível não prova estoque zero. Preservar o acervo não usado e revalidar os pressupostos afetados por fatos reais.
+Publicação documental protegida a partir do corte de preparação 40fd5a3df8274c1575bb7ea13545cd0ccc330bb5; campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Ciclo IV P4; preparação documental inicial, não P5, homologação, sessão ou estado real. V7.2, 1372, D&D 3.5; deliberação adaptativa de 06/12 prevalente. Núcleo/trama e composição aprovados no Livro/Origem, preservados. Meta 20+ na culminação como orientação; culminação, participação e êxito são condicionais.
 
-Uma frente é eixo ativo e uma situação é matéria jogável dentro de uma aventura ou processo; não converter quatro situações em quatro aventuras. Distinguir trabalho de preparação pendente de unidades prontas. A definição e a adoção efetiva do perfil devem constar na Configuração.
+## Cobertura e estados
+| Conjunto | Matéria materializada | Publicação documental R07 | Uso |
+|---|---:|---:|---|
+| Primárias | 16 (cinco obras adicionais internas) | 16 | Percursos e efeitos condicionais; alternativas de intervenção |
+| Secundárias | 30 (28 adendos CAP, S07/S08 anteriores) | 30 | Estoque inicial pretendido; disponibilidade não certificada |
+| D | 13 recortes documentais | 13 | Facultativa e independente; sem contagem falsa de aventuras |
+
+O alcance publicado está em [Atlas](../atlas/ELENCOS-E-IMPLANTACOES.md), [Núcleos](../nucleos/PROCESSOS-DA-CAMPANHA.md) e nos índices de [Primárias e Submontanha](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/370e90b20d35e2fd9ae5007ad00bf39fb66463b7/preparacao/producao/integracoes/IV-INT-R05/material/aventuras/INDICE-PRIMARIAS-E-D.md) e [secundárias](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/370e90b20d35e2fd9ae5007ad00bf39fb66463b7/preparacao/producao/integracoes/IV-INT-R05/material/aventuras/INDICE-SECUNDARIAS.md). Foram conferidos 8 recibos anteriores a este pacote e 59 vínculos documentais novos. A cobertura mantém as retenções locais e fica sujeita à prontidão, disponibilidade e oferta no contexto. O estoque jogável e a homologação seguem por demonstrar. Os 15 registros históricos do Atlas, os recortes regionais e Água Profunda parcial são preservados. Nenhum fato de jogo ou efeito mecânico resulta da publicação.
+
+## Uso contextual (T09/T10)
+Verificar adequação das escalas próximas, riscos superiores sinalizáveis, variedade e oportunidade legítima, acesso e meios materialmente relevantes, alternativa e retirada quando plausível, informação e consequência. Acervo de faixas iniciais, médias e altas e alternativas de intervenção mantém matéria útil. Sem certificar viabilidade integral de todos os ramos nem suficiência global demonstrada. Provas negativas e hipóteses aritméticas R03/R04 ficam preservadas como diagnóstico histórico; não reexecutá-las, não convertê-las em prova positiva ou condição geral de início. Condições de Q8/Q13 e implantação só operam se seus fatos e meios se verificarem. Ver [R03/06A](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/40fd5a3df8274c1575bb7ea13545cd0ccc330bb5/preparacao/producao/integracoes/IV-INT-R03/06A-Q8-Q13-IMPLANTACAO.md) para nexos, autenticação, custódia e capacidade dos agentes, não orçamento ou viagem antecipada do PJ.
+
+C/D/F: conservar fatos e limites recebidos; sem nova prova global nem ficha antecipada. Aelar: base biográfica, elfo do sol ranger1, 340 PO orçamento inicial, sem saldo recreditado. A ficha real é fonte quando a ação exigir. Carga, água, tempo e dinheiro só onde importarem efetivamente. D retém aplicações sem implantação/retorno/geométricas indispensáveis, não condiciona primárias. Fonte especializada ausente retém apenas uso singular. A recusa, perda de acesso, oposição ausente ou causa autônoma não ocorrida não é defeito documental a corrigir por invenção.
+
+## Preparação continuada
+Aplicar CONDUCAO-ADAPTATIVA.md. Selecionar/atualizar situações próximas ao fim de sessão ou mudança significativa, não escolher rota. Distinguir prontidão documental, disponibilidade, oferta, conhecimento, participação e estado efetivo. Quando necessária, ampliar matéria por oportunidade legítima sem adulterar o já estabelecido. Perfil de referência do HORIZONTE anterior (três frentes, quatro situações, aviso a duas) permanece proposta configurável, não adotado por esta reserva. Não simular avanço de relógio ou trabalho assíncrono.
+
+## Impedimentos e encaminhamento
+A publicação IV-INT-R07 foi processada pelo escritor V2 em Work. Aplicam-se as condições singulares descritas nas páginas proprietárias e a prevalência da deliberação adaptativa. Mídia definitiva, permissões, 19–21, homologação e narração não autorizadas. Aparência de Aelar depende do jogador. Ver [manifesto de origem](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/370e90b20d35e2fd9ae5007ad00bf39fb66463b7/preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-FINAL.json) e [registro de execução](producao/integracoes/IV-INT-R07/REGISTRO.md). O horizonte não constitui autorização para jogar.

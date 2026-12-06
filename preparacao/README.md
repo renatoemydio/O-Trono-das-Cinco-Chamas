@@ -1,6 +1,6 @@
 # Preparação
 
-Estado, horizonte e material necessário para jogar sob determinado corte. [Horizonte](HORIZONTE.md) distingue unidades prontas, situações cobertas, disponibilidade, participação, condições e lacunas. Não há preparação concluída.
+Estado, horizonte e material necessário para jogar sob determinado corte. [Horizonte](HORIZONTE.md) distingue unidades prontas, situações cobertas, disponibilidade, participação, condições e lacunas. O Ciclo IV tem publicação documental condicional; o horizonte indica a cobertura, as condições de uso e as retenções.
 
 A Inteligência Dramática organiza núcleo, trama, progressão e criação; a preparação operacional detalha e revalida o material. Uma não duplica ou substitui a autoridade dos outros componentes.
 
@@ -78,3 +78,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## Ciclo IV — nona recepção, 06/12/2026
 
 [LOTE-IV-09-RECEBIMENTO](../governanca/direcao/LOTE-IV-09-RECEBIMENTO.md). IV-INT-R03 devolvida e recebida parcialmente, 16 produtos e 2.038 linhas normalizadas; 59 unidades propostas, T10 não demonstrado. [IV-INT-R04](producao/integracoes/IV-INT-R04/REGISTRO.md) reservada para fechamento situado e gargalos materiais determinantes, sem repetir integração geral. Central confere antes de publicar ou liberar visual definitiva; nenhuma prontidão, 19–21 ou jogo.
+
+## Publicação documental IV-INT-R07
+
+[Condução adaptativa](CONDUCAO-ADAPTATIVA.md) e [interfaces visuais](INTERFACES-VISUAIS.md) complementam o horizonte. [Registro da reserva](producao/integracoes/IV-INT-R07/REGISTRO.md).
