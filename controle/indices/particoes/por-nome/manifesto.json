@@ -8,11 +8,11 @@
   "pages": [
     {
       "path": "controle/indices/particoes/por-nome/0/manifesto.json",
-      "size_bytes": 355,
-      "sha256": "97b4d30559051b3bbe8122bb0a7eb8c2f2138520c2397413ac80a16f94fc6306",
+      "size_bytes": 356,
+      "sha256": "871c0b0abbed84543eebcfa99ac1e627ebc8b36f2d6144cb5094a19e4fe7e120",
       "bucket": "0",
       "min_key": "atl-000004",
-      "max_key": "atl-000010"
+      "max_key": "nuc-000003"
     },
     {
       "path": "controle/indices/particoes/por-nome/1/manifesto.json",
@@ -71,12 +71,20 @@
       "max_key": "atl-000011"
     },
     {
+      "path": "controle/indices/particoes/por-nome/b/manifesto.json",
+      "size_bytes": 355,
+      "sha256": "3924b0c02c4d3e924e8854db28b018fc811835fe030a5c4b75b6fe870c037571",
+      "bucket": "b",
+      "min_key": "nuc-000002",
+      "max_key": "nuc-000004"
+    },
+    {
       "path": "controle/indices/particoes/por-nome/c/manifesto.json",
       "size_bytes": 355,
-      "sha256": "9774dceb60ec26825fb26585059c9c084fded435fbf54be12db27fd0625cf8f4",
+      "sha256": "6bdf8ffd88d1d7d28a8a94568dcc9b3d45c7caabfcbc2eb7650dcdd6e4a0ba8c",
       "bucket": "c",
       "min_key": "atl-000013",
-      "max_key": "atl-000013"
+      "max_key": "nuc-000001"
     },
     {
       "path": "controle/indices/particoes/por-nome/d/manifesto.json",
@@ -87,5 +95,5 @@
       "max_key": "atl-000016"
     }
   ],
-  "key_count": 17
+  "key_count": 21
 }
