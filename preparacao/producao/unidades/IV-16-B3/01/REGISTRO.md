@@ -4,3 +4,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-16-B3.1-R0
 
 ## Checkpoint 01 — produto material B3-01
 Pai real fb0a5f95809754a9eb0571332a0f0b206d35a157, árvore b0cadb259fd1f0bc90a39fed3fc8d3b79039c5ee; reserva e exclusividade conferidas. [01-B3-01.md](01-B3-01.md) contém desenvolvimento, mapa AP, fichas próprias, vias, logística, efeitos e prova local, com fontes e revisão; 1/2 pacote em produção. Próximo recorte: B3-02 e auditoria cruzada, inclusive retificações de valores/detalhes do primeiro pacote. Nenhum estado de jogo ou documento canônico modificado.
+
+## Checkpoint 02 — segundo pacote material e correções locais
+Pai real ff691274bf47a7f1b0a154717b4eebea39ac3476, árvore 7ec33ee7fee55c2682c72606780a9b62f7d0a42d; checkpoint anterior 13605e52941f0c11a756dbb485f55674bd7a3297, primeiro produto relido (blob a4ed917763240bcecfc3c2318683ee474e478e71). Reserva/prefixo reconferidos. [02-B3-02.md](02-B3-02.md) traz segundo desenvolvimento substancial, mapa, fichas próprias, mecânica, tempo/custos, alternativas e prova. Primeiro produto retificado no mapa, For de animal e bônus de ferramentas. 2/2 pacotes desenvolvidos; próximos recorte: verificar C/D/F e T09/T10 conjunto, corrigir contradições detectadas e emitir parecer com condições explícitas. Nenhum ato de jogo, ID ou escrita externa ao prefixo.
