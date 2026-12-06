@@ -13,3 +13,6 @@ Ordem PROMPT-14-N1-FECHAMENTO.md, corte d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0
 
 ## Checkpoint 04a — regras e perigos
 `05-REGRAS-E-CONVERSOES.md`: adjudicação ambiental, portais, retificações e armadilhas AP com cálculos e limites. Ponta 82da060af596dc836da3e090109877a87305c7db; reserva e 04 verificados. Não se presume aceite das diferenças de efeito; próximo anexo deltas/tipos/itens e XP, contraprovas e parecer.
+
+## Checkpoint 04b — deltas e objetos
+`06-TIPOS-DELTAS-E-OBJETOS.md`: referências integrais por ocorrência, avanço AP próprio calculado, deltas de 12-D sem nova ficha, armamento/objetos e limites singulares. 12-D/06 precedência confirmada. Ponta 8f25171c6bfaa598e1038f409ee5178af82df988; próximo: 07 XP/contraprovas/parecer e devolução.
