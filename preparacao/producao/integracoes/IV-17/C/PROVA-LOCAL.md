@@ -1,17 +1,17 @@
 # IV-17-C-R01 — prova local, T09/T10 e contraprovas
 
-Base 2af3e8fd952a10dc5ccee77f82a3a9b312c83a52. Inventário normalizado em OPORTUNIDADES.json, LM3.5 pp36–41 T2–6 p38. Uma linha por componente distinto de cardinalidade documentada; linhas de grupo indeterminado são lacunas não contáveis. null não é zero nem ND. Atribuir XP ao nível efetivo e dividir por participantes elegíveis reais; nunca por ouvir, ignorar, convocar ou ato de terceiro. Sufixos analíticos não IDs.
+Base 2af3e8fd952a10dc5ccee77f82a3a9b312c83a52. OPORTUNIDADES.json, LM3.5 pp36–41 T2–6 p38. Uma linha por componente documentado; grupo indeterminado é lacuna não contável. null não é zero. Dividir XP individual tabelado por participantes elegíveis reais. Sufixos analíticos não são IDs.
 
 | Unidade | Linhas | Condicionais | Retidas | Não prêmio | Duplicidade excluída | Máximo relaxado total | Máximo relaxado alto |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | P01 | 41 | 21 | 17 | 3 | 0 | 36000.00 | 1125.00 |
-| P03 | 65 | 46 | 14 | 1 | 4 | 65850.00 | 2626.00 |
-| P05 | 25 | 9 | 15 | 1 | 0 | 47700.00 | 2250.00 |
+| P03 | 67 | 49 | 13 | 1 | 4 | 76650.00 | 3001.00 |
+| P05 | 30 | 14 | 15 | 1 | 0 | 61200.00 | 2250.00 |
 | P09 | 89 | 89 | 0 | 0 | 0 | 64350.00 | 1500.00 |
 | P11 | 54 | 52 | 0 | 2 | 0 | 52100.00 | 938.00 |
-| Total | 274 | 217 | 46 | 7 | 4 | 266000.00 | 8439.00 |
+| Total | 281 | 225 | 45 | 7 | 4 | 290300.00 | 8814.00 |
 
-Os máximos escolhem a maior recompensa de uma única coluna por componente, inclusive possíveis sobreposições e candidatos AP, sem limites de calendário, nível, acesso, risco ou recursos. Não são uma trajetória, não se somam colunas, não são limite superior do corpus que contém retidos. Em L15 fixo a parte quantificada somaria até 8439.00 sob hipótese relaxada, não realizável por demonstração. Meta 190k e 85k (L15–19 para chegar20), déficit da parte quantificada no teste relaxado 0.00 e 76561.00; sem XP ou rota certificada, faltam demonstrar os 190k/85k no agregado, +20k para21 se autorizado. Não inflar ND, criar encontros, obrigar D/B9 ou adiar agentes. O acervo retido e demais unidades selecionadas são a fonte orgânica, a central agrega uma única vez.
+Máximos relaxados escolhem uma coluna de maior recompensa por componente, incluem possíveis sobreposições, AP e reforços, sem restrições de calendário/acesso/nível/risco; não trajetória nem oferta certificada. L15 fixo 8814.00 na hipótese relaxada, não prova. Na parte quantificada, restariam ao menos 76186.00 XP na faixa alta nesse teste; total 0.00 na hipótese relaxada, sem afirmar suficiência se zero. Sem XP concedido ou percurso certificado ainda faltam demonstrar 190k/85k no agregado, +20k para21 facultativo. Candidatos retidos não entram; não somar colunas, repetir inimigos ou atrasar relógio. Sem D/B9 obrigatórios. Adendo checkpoint3: oito vermes em duas áreas, Felga e dois clérigos individualizados; duas barreiras com ND indefinido. Demais limites mantidos.
 
 ## A — informação, intervenção não letal e retirada
 Seq2, 23,4–24,9kg leve, CA16/toque13/sem Des13, 9m, 10PV, saldo285,5PO conforme 06C/03. Em P01, testemunho/exame Q4–6 e saída do povoado sem sepulcro ou combate compulsório; C09-01/03 não prêmio. Identificação de marca não cria posse. P03 feira: pode proteger civil sob oposição efetiva e recuar por rua/porta; um grimlock ND1 realmente superado a L1–3=300 solo, 150 se dois elegíveis do mesmo nível, não os cinco por proteger uma pessoa. Testemunho/contrato Q3 não prêmio automático. P05 ponte: informação por observação, retorno à margem, não exigir atravessar ou confrontar fantasma. P09, trilha e acesso/resgate, um orc ND1/2 realmente superado a L1–3=150, não companhia inteira; evacuar pela via legítima ainda disponível. P11 Q7 por estoque, demanda, fornecedor substituto, sem mina; história apenas se contribuição substancial arbitrada. São alternativas de método, não itinerário, garantia ou acumulação de níveis. Perda, negativa, recuo e notícia parcial preservados.

@@ -1,0 +1,162 @@
+{
+  "reserva": "IV-17-C-R01",
+  "base": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+  "estado": "entrega_propositiva_condicionada",
+  "destinos_proibidos_escrita": "proprietários, fila, direção, Livro, Atlas, Aventuras, Núcleos, Histórico, ficha; apenas central publica",
+  "propostas": [
+    {
+      "unidade": "P01",
+      "proprietario": "aventuras/",
+      "operacao": "integrar página por decisão central, não criar destino real por esta reserva",
+      "fonte": "P01.md",
+      "estado": "condicional",
+      "remissoes": [
+        "DELTAS.md",
+        "ATLAS-ELENCO.md",
+        "NUCLEOS.md",
+        "OPORTUNIDADES.json",
+        "PROVA-LOCAL.md"
+      ]
+    },
+    {
+      "unidade": "P03",
+      "proprietario": "aventuras/",
+      "operacao": "integrar página por decisão central, não criar destino real por esta reserva",
+      "fonte": "P03.md",
+      "estado": "condicional",
+      "remissoes": [
+        "DELTAS.md",
+        "ATLAS-ELENCO.md",
+        "NUCLEOS.md",
+        "OPORTUNIDADES.json",
+        "PROVA-LOCAL.md"
+      ]
+    },
+    {
+      "unidade": "P05",
+      "proprietario": "aventuras/",
+      "operacao": "integrar página por decisão central, não criar destino real por esta reserva",
+      "fonte": "P05.md",
+      "estado": "condicional",
+      "remissoes": [
+        "DELTAS.md",
+        "ATLAS-ELENCO.md",
+        "NUCLEOS.md",
+        "OPORTUNIDADES.json",
+        "PROVA-LOCAL.md"
+      ]
+    },
+    {
+      "unidade": "P09",
+      "proprietario": "aventuras/",
+      "operacao": "integrar página por decisão central, não criar destino real por esta reserva",
+      "fonte": "P09.md",
+      "estado": "condicional",
+      "remissoes": [
+        "DELTAS.md",
+        "ATLAS-ELENCO.md",
+        "NUCLEOS.md",
+        "OPORTUNIDADES.json",
+        "PROVA-LOCAL.md"
+      ]
+    },
+    {
+      "unidade": "P11",
+      "proprietario": "aventuras/",
+      "operacao": "integrar página por decisão central, não criar destino real por esta reserva",
+      "fonte": "P11.md",
+      "estado": "condicional",
+      "remissoes": [
+        "DELTAS.md",
+        "ATLAS-ELENCO.md",
+        "NUCLEOS.md",
+        "OPORTUNIDADES.json",
+        "PROVA-LOCAL.md"
+      ]
+    },
+    {
+      "proprietario": "atlas/entidades e atlas/regioes",
+      "fonte": "ATLAS-ELENCO.md",
+      "operacao": "conciliar entidades existentes e fichas únicas, sem IDs",
+      "estado": "proposta"
+    },
+    {
+      "proprietario": "nucleos/",
+      "fonte": "NUCLEOS.md",
+      "operacao": "processos não processados",
+      "estado": "proposta"
+    },
+    {
+      "proprietario": "preparacao/",
+      "fonte": "OPORTUNIDADES.json + PROVA-LOCAL.md + DELTAS.md",
+      "operacao": "agregar uma vez após validação da central",
+      "estado": "condicional"
+    }
+  ],
+  "centrais_existentes": [
+    "ATL-000007",
+    "ATL-000008",
+    "ATL-000009",
+    "ATL-000010",
+    "ATL-000011",
+    "ATL-000012",
+    "ATL-000013",
+    "ATL-000014"
+  ],
+  "elenco": [
+    {
+      "n": "01-C08-AGENTES",
+      "path": "preparacao/producao/unidades/IV-12-C/01-C08-AGENTES.md",
+      "sha": "dc75336468fb9407023f6c9f3147a0b845acb9b9"
+    },
+    {
+      "n": "02-C09-C14-AGENTES",
+      "path": "preparacao/producao/unidades/IV-12-C/02-C09-C14-AGENTES.md",
+      "sha": "b80ebc837d5ba4636088b2027fa5f7f1183b8279"
+    },
+    {
+      "n": "03-C07-C27-E-FRETES",
+      "path": "preparacao/producao/unidades/IV-12-C/03-C07-C27-E-FRETES.md",
+      "sha": "028f5619aada5aaf91bd042204e1101928dfc96c"
+    },
+    {
+      "n": "04-R02-C09-ADENDO",
+      "path": "preparacao/producao/unidades/IV-12-C/04-R02-C09-ADENDO.md",
+      "sha": "0bbf184f20efb7a2d642f3bffb992477229a8ba9"
+    },
+    {
+      "n": "05-R02-C08-ADENDO",
+      "path": "preparacao/producao/unidades/IV-12-C/05-R02-C08-ADENDO.md",
+      "sha": "02cf07435ecdebb99a1d5296d235ae3346819085"
+    },
+    {
+      "n": "06-R02-C14-ADENDO",
+      "path": "preparacao/producao/unidades/IV-12-C/06-R02-C14-ADENDO.md",
+      "sha": "9376f45291f7338a0cb9693572cb7bf4ac3bd940"
+    },
+    {
+      "n": "07-R02-C07-C27-ADENDO",
+      "path": "preparacao/producao/unidades/IV-12-C/07-R02-C07-C27-ADENDO.md",
+      "sha": "acacc58734d588ed79a493004ade5de006091c97"
+    }
+  ],
+  "quantitativo": {
+    "linhas": 281,
+    "elegiveis": 225,
+    "retidas": 45,
+    "nao_premio": 7,
+    "excluidas": 4,
+    "teto_relaxado_total": 290300,
+    "teto_relaxado_alto": 8814,
+    "L15": 8814
+  },
+  "sem_acao_jogo": true,
+  "retidos": [
+    "P01 aplicação métrica A/I/IS, armadilhas, disfarce/meio singular, ND de modelos próprios",
+    "P03 individuação de patrulhas e certos meios e dispositivos, AP associação Felga",
+    "P05 modelos/fichas particulares ainda faltantes, ND e posição de barreiras e mecanismos; Q11 preservada",
+    "P09 escala/orientação relativa sem azimute absoluto; condições físicas de uso",
+    "P11 posição fina B/poço/serviço e aprovação AP; controle depende de recursos",
+    "T10 global e homologação a cargo da central"
+  ]
+}
