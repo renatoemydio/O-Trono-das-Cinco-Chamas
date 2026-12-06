@@ -35,4 +35,6 @@ Aplicação proposta apenas no material integrado; não editar fichas originais.
 | Q8 | Tratar janela ou ausência como vitória | D1 leitura direta, D2 custódia lícita, D3 exame real e recusa causal definitiva; sem novo elo; recusa/ausência são condições possíveis. P07/P12/P16. | Núcleos |
 | T10 | Usar B9/forma divina para atingir nível antes do clímax | Excluir integralmente B9 do cálculo pré-culminação; L20 190k, faixa15–20 85k, L21 só mais20k. | Preparação |
 
+| Hezass — domínio de Fogo | 12-B/09 propôs bola de fogo no 3º | 12-B/11 retifica: Resistência a Energia (somente frio ou fogo), 3º de domínio; não conceder dois espaços, nem alterar ficha ou autoridade. | B1 |
+
 Não há conversão de idade AP em fato histórico, nem ficha individual nova. As remissões são suficientes para recuperação documental; a aplicação mecânica final das fichas compartilhadas depende da conciliação B1, sem que isto invalide as escolhas já fechadas acima.

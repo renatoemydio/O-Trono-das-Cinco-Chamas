@@ -260,6 +260,76 @@
       "path": "preparacao/producao/unidades/PES-II-F/complementos/CARGA/PARECER-CARGA-AELAR.md",
       "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
       "blob": "64d5b4adc9bbcdf344618bbd1f16192cf419bc14"
+    },
+    {
+      "path": "preparacao/producao/unidades/PES-II-B/06-EPISODIO-6.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "eb7765a7270efe878f2e59b0b2a849d0c63f3943"
+    },
+    {
+      "path": "preparacao/producao/unidades/PES-II-B/07-EPISODIO-7.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "6462390fbba728ed63a282301a1d9cc298855ac0"
+    },
+    {
+      "path": "preparacao/producao/unidades/PES-II-B/08-EPISODIO-8.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "fa8d3699199f24671e7d41334c87c19c4243bde3"
+    },
+    {
+      "path": "preparacao/producao/unidades/PES-II-B/09-EPISODIO-9.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "3f6d95cbfd84708e18c695aeb106328112685797"
+    },
+    {
+      "path": "preparacao/concepcao/06C/03-VIABILIDADE-SOLO-E-PROGRESSAO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "cb084e6098ea6c9e21e9047f7d2da70229d64b60"
+    },
+    {
+      "path": "preparacao/concepcao/07/complementos/D/02/01-IMPLANTACAO-MATERIAL.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "c951aac2f134507f11b3b93b414a2def00fb7434"
+    },
+    {
+      "path": "preparacao/concepcao/07/complementos/D/02/02-PROVA-DE-INTERVENCAO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "404a4c2d93e70b6cbb6a4355aa9d9259080293bb"
+    },
+    {
+      "path": "preparacao/concepcao/07/complementos/D/02/03-CRONOLOGIA-CUSTODIA-E-INTERFACES.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "4ebc6f839cf4782b42574274025bf8155a20345c"
+    },
+    {
+      "path": "preparacao/concepcao/07/complementos/INTEGRACAO-MECANICA/04-AUDITORIA-E-RETORNO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "7fad3f2576d472cf77daccfd12074a5aa79a09fd"
+    },
+    {
+      "path": "atlas/BASE-REGIONAL.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+    },
+    {
+      "path": "atlas/ROTAS-REGIONAIS.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "3ea84878ec5cf670d97b46a67949e58f788b8b96"
+    },
+    {
+      "path": "aventuras/MODELO-AVENTURA.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "1ae37038be23d926514088963ea79d6caa173ba2"
+    },
+    {
+      "path": "atlas/MODELO-ENTIDADE.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "997b9145b7acfbedb5c861f16dad7e671d454464"
+    },
+    {
+      "path": "nucleos/MODELO-PROCESSO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "71f9dc348ea021c5d2496f591765bd3d798902e9"
     }
   ],
   "restricoes": [
@@ -270,5 +340,88 @@
     "não declarar prontidão global",
     "não duplicar fichas/ocorrências",
     "repositório público não protege segredos inéditos"
+  ],
+  "alvos_propostos": [
+    {
+      "proprietario": "Aventuras",
+      "destino": "aventuras/primarias/P14.md",
+      "operacao": "criar página se ainda inexistente; convenção de nome sujeita à autoridade única",
+      "fonte": "01-AVENTURA-P14.md",
+      "unidade": "P14"
+    },
+    {
+      "proprietario": "Aventuras",
+      "destino": "aventuras/primarias/P15.md",
+      "operacao": "criar página se ainda inexistente, duas frentes independentes",
+      "fonte": "02-AVENTURA-P15.md",
+      "unidade": "P15"
+    },
+    {
+      "proprietario": "Aventuras",
+      "destino": "aventuras/primarias/P16.md",
+      "operacao": "criar página se ainda inexistente",
+      "fonte": "03-AVENTURA-P16.md",
+      "unidade": "P16"
+    },
+    {
+      "proprietario": "Atlas",
+      "destino": "atlas/regioes/INTERIOR.md",
+      "operacao": "delta de território/estado, sem coordenada não provada",
+      "fonte": "05-ATLAS-E-NUCLEOS.md"
+    },
+    {
+      "proprietario": "Atlas",
+      "destino": "atlas/regioes/EXTERIOR.md",
+      "operacao": "delta de contato/autoridade e bloqueio localizado de viagem",
+      "fonte": "05-ATLAS-E-NUCLEOS.md"
+    },
+    {
+      "proprietario": "Atlas",
+      "destino": "atlas/entidades/GALVAN.md",
+      "operacao": "delta de estado condicional, preservar ID e ficha",
+      "fonte": "04-DELTAS.md; 05-ATLAS-E-NUCLEOS.md"
+    },
+    {
+      "proprietario": "Atlas",
+      "destino": "atlas/entidades/RATH-MODAR.md",
+      "operacao": "delta de estado condicional, preservar ID e ficha",
+      "fonte": "04-DELTAS.md; 05-ATLAS-E-NUCLEOS.md"
+    },
+    {
+      "proprietario": "Atlas",
+      "destino": "atlas/entidades/SEVERIN-SILRAJIN.md",
+      "operacao": "delta de estado condicional, preservar ID e ficha",
+      "fonte": "04-DELTAS.md; 05-ATLAS-E-NUCLEOS.md"
+    },
+    {
+      "proprietario": "Atlas",
+      "destino": "atlas/entidades/TIAMAT.md",
+      "operacao": "delta de estado condicional, preservar ID e ficha",
+      "fonte": "04-DELTAS.md; 05-ATLAS-E-NUCLEOS.md"
+    },
+    {
+      "proprietario": "Atlas",
+      "destino": "atlas/entidades/ (referentes não centrais de 05)",
+      "operacao": "conciliar com cadastro existente; não criar nome/código de identidade nesta reserva",
+      "fonte": "05-ATLAS-E-NUCLEOS.md"
+    },
+    {
+      "proprietario": "Núcleos",
+      "destino": "nucleos/ (processos autônomos de 05)",
+      "operacao": "propor páginas por processo, não avançar marco",
+      "fonte": "05-ATLAS-E-NUCLEOS.md"
+    },
+    {
+      "proprietario": "Preparação",
+      "destino": "preparacao/ (agregador IV-17 a definir pela central)",
+      "operacao": "integrar inventário normalizado e prova, sem recontar B9",
+      "fonte": "07-OPORTUNIDADES.json; 08-PROVA-E-DEVOLUCAO.md"
+    },
+    {
+      "proprietario": "B1",
+      "destino": "proposta de elenco compartilhado IV-17/B1, sem escrita",
+      "operacao": "conferir deltas de 04 e retificações de 12-B/11, sem ficha concorrente",
+      "fonte": "04-DELTAS.md"
+    }
   ]
 }

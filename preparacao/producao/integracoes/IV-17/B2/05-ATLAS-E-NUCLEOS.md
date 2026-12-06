@@ -21,7 +21,7 @@ Cada referente recupera a íntegra da matéria pela remissão abaixo e pelas tr�
 | Iskander; Jorgen; Taraz | pessoas/entidade compartilhadas; mesmos de B1 | P14, custódia, comunicação, prisão, retirada condicionais; fichas/deltas 03–04; não contar repetição. |
 | Lennithon | indivíduo de IV-12-A | Presença eventual e distinta de tipo adulto azul; não declarar comparecimento; P14/04. |
 | Máscara azul genuína; réplica | dois objetos distintos | Genuína relacionada a Galvan conforme MEC; réplica ligada à prova P14, sem efeito; cor/aura não prova; custódia por ato. |
-| Protanther, Ileuthra, Elia, Nymmurh, Tazmikella | cinco indivíduos, não forma/espécie como segundo cadastro | IV-12-B/08 e P15/03; diplomacia, consentimento, idade AP onde indicado; local e presença futuros. |
+| Protanther, Ileuthra (latão segundo 12-B/08; cabeçalho divergente no P1), Otaaryliakkarnos/Elia (um referente), Nymmurh, Tazmikella | cinco indivíduos, não forma/espécie como segundo cadastro | IV-12-B/08 e P15/03; diplomacia, consentimento, idade AP onde indicado; local e presença futuros. |
 | Hezass Nymar; Nyh Ilmichh | autoridade local e delegado AP distinto | P15/02–03 e IV-12-B/09; mandato e consentimento a verificar. Eseldra Yeth somente referência documental posterior, não ocorrência em 1372. |
 | Nethwatch | site-thay/site-neth, um candidato | Exterior, sítio/rota fina não estabelecidos; manter aliases unidos, sem inventar coordenadas. |
 | Poço dos Dragões / Fonte dos Dragões | sítio geográfico, mesmo referente | Atlas INTERIOR; Montanhas do Crepúsculo/Poente; não confundir cemitério, templo em obra, frente de extração, Batalha dos Ossos. |

@@ -40,3 +40,10 @@ D1, D2, D3 são vias de prova e causalidade, não itinerário obrigatório. D1: 
 
 ## Desfecho
 Conservar as consequências e alternativas de 03/05. A oferta de B9 não integra a prova de progressão anterior ao clímax. A deusa nunca constitui linha de XP estimada. Nenhum grupo, aliado ou gasto é obrigatório. Ações da central deverão preservar o Livro, a versão dos atores e a implantação por fases.
+
+### Fontes materiais de precedência explicitadas
+- [01-IMPLANTACAO-MATERIAL.md](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/2af3e8fd952a10dc5ccee77f82a3a9b312c83a52/preparacao/concepcao/07/complementos/D/02/01-IMPLANTACAO-MATERIAL.md) (blob `c951aac2f134507f11b3b93b414a2def00fb7434`)
+- [02-PROVA-DE-INTERVENCAO.md](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/2af3e8fd952a10dc5ccee77f82a3a9b312c83a52/preparacao/concepcao/07/complementos/D/02/02-PROVA-DE-INTERVENCAO.md) (blob `404a4c2d93e70b6cbb6a4355aa9d9259080293bb`)
+- [03-CRONOLOGIA-CUSTODIA-E-INTERFACES.md](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/2af3e8fd952a10dc5ccee77f82a3a9b312c83a52/preparacao/concepcao/07/complementos/D/02/03-CRONOLOGIA-CUSTODIA-E-INTERFACES.md) (blob `4ebc6f839cf4782b42574274025bf8155a20345c`)
+- [04-AUDITORIA-E-RETORNO.md](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/2af3e8fd952a10dc5ccee77f82a3a9b312c83a52/preparacao/concepcao/07/complementos/INTEGRACAO-MECANICA/04-AUDITORIA-E-RETORNO.md) (blob `7fad3f2576d472cf77daccfd12074a5aa79a09fd`)
+MEC/04 e P2 consolidado prevalecem sobre hipóteses iniciais de D/02 onde expressamente retificados; a proposta de P16 já preserva o orçamento de 872.000 (não somar a estimativa anterior de 750.000).

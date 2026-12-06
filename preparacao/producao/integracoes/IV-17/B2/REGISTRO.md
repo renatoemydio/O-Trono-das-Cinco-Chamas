@@ -16,3 +16,7 @@ Estado: **devolvida com ressalvas, parcial quanto às verificações remanescent
 - [08-PROVA-E-DEVOLUCAO.md](08-PROVA-E-DEVOLUCAO.md)
 
 Três minutas de aventura, deltas de campos, minutas Atlas/Núcleos, manifesto, inventário de 163 linhas e prova local C/D/F. Retificações operacionais e aritméticas registradas, sem novos fatos de jogo. Validação dirigida, não releitura integral de todo o conjunto P1/P2/instrumentos, sem nova inspeção de mapas, motor ou fontes externas. Cadeia de viagem externa não demonstrada, fichas compartilhadas sujeitas à conciliação B1, T10 global ainda não provado. Sem XP, IDs, recibos, imagens ou mudança de fila. Central recebe e decide integração exclusiva; demais recortes preservados. Publicação sem força, com expected_sha igual ao pai.
+
+### Complemento de conferência
+
+Checkpoint anterior 2218ab29e385160213c44a4589dc19e9f6286a20, pai real deste complemento fe51b782828a38456e403c93ea787e1349eebea4. Recuperados P1 B6–9, 06C/03, 08/04 §§8–9 e 08/05, recortes D/02/01–03, MEC/04 e 12-B/07–11; remissões, páginas por ocorrência, alvos propostos, prova solo e contraprovas ampliados. Registro de 163 linhas mantido sem novo prêmio; correção pontual de domínio e aliases. Caminhos de destino propostos, não criados. Nenhuma mudança de status de prontidão ou de autoridade. Devolução com ressalvas localizadas mantida. Nenhum arquivo temporário criado; nenhuma pasta remota nova. 
