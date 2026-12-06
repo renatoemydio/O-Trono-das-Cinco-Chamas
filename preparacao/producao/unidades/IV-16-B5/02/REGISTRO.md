@@ -10,3 +10,6 @@ S05 publicado em 02-S05-PREPARACAO.md; retenção localizada de ingresso e condi
 
 ## Checkpoint material 3
 S06 publicado em 03-S06-PREPARACAO.md; distinção territorial preservada. Pai f30225d3c4f894f6b244b5104e07d22bbf217de8; checkpoint anterior a6f009dcc5093d1906887464e1f5dd7b0c6046ce. Próximo: 04 fichas e 05 prova, parecer final e retorno.
+
+## Checkpoint 4 — complemento mecânico
+04-FICHAS.md publicado no prefixo exclusivo, com 13 fichas principais humanas, interlocutores e remissões completas/deltas de criaturas. Pai 6ac42115e3e68248441d6b5401c5a6ab94569fc7. IV-INT-R02 constatada encerrada e integrada (registro ad871b125c55dbe4930ae04f092d74a4ca01f347); concorrência conciliada sem alterar Atlas, fila ou direção. Permanecem condições localizadas de acesso/implantação e dois ramos retidos; próxima publicação prova, correção de custos e parecer, sem jogo.
