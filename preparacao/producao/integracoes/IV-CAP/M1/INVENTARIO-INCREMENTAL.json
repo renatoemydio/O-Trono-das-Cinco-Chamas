@@ -1,0 +1,766 @@
+{
+  "reserva": "IV-CAP-M1-R01",
+  "estado": "PROPOSTA — nenhuma concessão efetuada; não substituir inventário canônico",
+  "base_R03": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+  "chaves_novas": 0,
+  "regra": "LM 3.5 pp36–42, tabela 2–6 p38; p39 circunstâncias, p40 desafios não combativos/objetivos. Valores por resolução e por nível efetivo 4–8, divisor=1 somente se Aelar for único participante elegível; outros participantes reais exigem divisor e níveis próprios. Não conceder por rolagem, trabalho, rumor, compra, presença, fuga sem objetivo ou mesmo desafio repetido. ND proposto não é automático: ausência de dificuldade = 0; 1/2 ou 2/3 quando circunstâncias diminuem dificuldade; ajuste fundamentado antes da concessão, nunca para fechar meta. ND de oposição de ficha preservado; não reajustar criatura.",
+  "níveis": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "linhas": [
+    {
+      "chave": "IV-15-B2:B2-01a",
+      "ordinal_S1": 13,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+        "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-01-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        2,
+        3
+      ],
+      "xp_solo_por_ND": {
+        "2": [
+          600,
+          500,
+          450,
+          350,
+          300
+        ],
+        "3": [
+          800,
+          750,
+          600,
+          525,
+          400
+        ]
+      },
+      "condição": "Perigo concreto da operação e salvamento/proteção decisiva com risco efetivo; ND3 apenas exposição e urgência excepcional demonstradas.",
+      "exclusões": "Não cobrar parar ou avisar em segurança; exclui b/c se a mesma resolução; não criar queda.",
+      "região": "Portal de Baldur, cidade baixa",
+      "janela_custo": "1–3d; 3d/2n=19PP; água confirmada em serviço urbano",
+      "meios": "Ivara: isolamento, parada e custódia; 3PP/d por trabalho real até 2d; restituição 8PP devida aos trabalhadores, não ao PJ",
+      "destino_proposto": "aventuras/secundarias/B2-01.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-01b",
+      "ordinal_S1": 14,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+        "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-01-ADENDO.md"
+      },
+      "estado_anterior": "E",
+      "estado_proposto": "E condicional — critérios e meios corrigidos",
+      "tipo": "recuperado/corrigido; não componente novo",
+      "ND_opções": [
+        4
+      ],
+      "xp_solo_por_ND": {
+        "4": [
+          1200,
+          1000,
+          900,
+          700,
+          600
+        ]
+      },
+      "condição": "Rul Carden realmente coage/impede proteção ou prova; vencer resistência efetiva, ficha preservada.",
+      "exclusões": "Excluir acordo trivial, presença, guarda passivo; ajustar pela dificuldade.",
+      "região": "Portal de Baldur, cidade baixa",
+      "janela_custo": "1–3d; 3d/2n=19PP; água confirmada em serviço urbano",
+      "meios": "Ivara: isolamento, parada e custódia; 3PP/d por trabalho real até 2d; restituição 8PP devida aos trabalhadores, não ao PJ",
+      "destino_proposto": "aventuras/secundarias/B2-01.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-01c",
+      "ordinal_S1": 15,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+        "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-01-ADENDO.md"
+      },
+      "estado_anterior": "E",
+      "estado_proposto": "E condicional — critérios e meios corrigidos",
+      "tipo": "recuperado/corrigido; não componente novo",
+      "ND_opções": [
+        2
+      ],
+      "xp_solo_por_ND": {
+        "2": [
+          600,
+          500,
+          450,
+          350,
+          300
+        ]
+      },
+      "condição": "Darven impõe oposição real própria, não simples posição no pátio.",
+      "exclusões": "Com b em resolução conjunta, uma concessão agregada, não antecipar mudança de nível.",
+      "região": "Portal de Baldur, cidade baixa",
+      "janela_custo": "1–3d; 3d/2n=19PP; água confirmada em serviço urbano",
+      "meios": "Ivara: isolamento, parada e custódia; 3PP/d por trabalho real até 2d; restituição 8PP devida aos trabalhadores, não ao PJ",
+      "destino_proposto": "aventuras/secundarias/B2-01.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-01d",
+      "ordinal_S1": 16,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+        "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-01-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        1
+      ],
+      "xp_solo_por_ND": {
+        "1": [
+          300,
+          300,
+          300,
+          263,
+          200
+        ]
+      },
+      "condição": "Controvérsia autônoma de quatro restituições após proteção; prova difícil e necessária à entrega efetiva.",
+      "exclusões": "Excluir mera soma de recibos, trabalho e dinheiro de terceiros; se b/c resolve tudo não somar.",
+      "região": "Portal de Baldur, cidade baixa",
+      "janela_custo": "1–3d; 3d/2n=19PP; água confirmada em serviço urbano",
+      "meios": "Ivara: isolamento, parada e custódia; 3PP/d por trabalho real até 2d; restituição 8PP devida aos trabalhadores, não ao PJ",
+      "destino_proposto": "aventuras/secundarias/B2-01.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-02a",
+      "ordinal_S1": 17,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+        "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-02-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        1
+      ],
+      "xp_solo_por_ND": {
+        "1": [
+          300,
+          300,
+          300,
+          263,
+          200
+        ]
+      },
+      "condição": "Evacuação decisiva distinta de salvamento posterior com dificuldade efetiva.",
+      "exclusões": "G seco e mero aviso=0; não cumular com b pelo mesmo salvamento.",
+      "região": "Elturel, H/G/P/F",
+      "janela_custo": "1–3d; 3d/2n=19PP; perigo 0–30min dependente da cheia",
+      "meios": "Irna, Vessa e corda/ancoragem local; 3PP/d por trabalho efetivo se contratado; triagem depois da cheia",
+      "destino_proposto": "aventuras/secundarias/B2-02.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-02b",
+      "ordinal_S1": 18,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+        "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-02-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        3,
+        4
+      ],
+      "xp_solo_por_ND": {
+        "3": [
+          800,
+          750,
+          600,
+          525,
+          400
+        ],
+        "4": [
+          1200,
+          1000,
+          900,
+          700,
+          600
+        ]
+      },
+      "condição": "Isolado real em P após corte de G; ação de retirada com risco real; ND4 só em situação excepcional de corrente perigosa realmente demonstrada e meios de retorno.",
+      "exclusões": "Não inventar corrente/queda; mesma vítima e mesma operação não repetem XP; c absorvido.",
+      "região": "Elturel, H/G/P/F",
+      "janela_custo": "1–3d; 3d/2n=19PP; perigo 0–30min dependente da cheia",
+      "meios": "Irna, Vessa e corda/ancoragem local; 3PP/d por trabalho efetivo se contratado; triagem depois da cheia",
+      "destino_proposto": "aventuras/secundarias/B2-02.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-02c",
+      "ordinal_S1": 19,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+        "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-02-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "N — sem valor numérico",
+      "tipo": "condições AP de arbitragem sem nova valoração",
+      "ND_opções": [],
+      "xp_solo_por_ND": {},
+      "condição": "Impedimento de mobilidade e ancoragem tratado dentro de b salvo obstáculo autônomo futuro realmente distinto.",
+      "exclusões": "Sem ND certificado, não pagar por corda, nós ou rolagens.",
+      "região": "Elturel, H/G/P/F",
+      "janela_custo": "1–3d; 3d/2n=19PP; perigo 0–30min dependente da cheia",
+      "meios": "Irna, Vessa e corda/ancoragem local; 3PP/d por trabalho efetivo se contratado; triagem depois da cheia",
+      "destino_proposto": "aventuras/secundarias/B2-02.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-02d",
+      "ordinal_S1": 20,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+        "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-02-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        1
+      ],
+      "xp_solo_por_ND": {
+        "1": [
+          300,
+          300,
+          300,
+          263,
+          200
+        ]
+      },
+      "condição": "Impedir retorno realmente perigoso de Edrin após evacuação de outros, com proteção autônoma decisiva.",
+      "exclusões": "Aviso, discussão, coleta de bens e triagem=0; não repetir resgate b.",
+      "região": "Elturel, H/G/P/F",
+      "janela_custo": "1–3d; 3d/2n=19PP; perigo 0–30min dependente da cheia",
+      "meios": "Irna, Vessa e corda/ancoragem local; 3PP/d por trabalho efetivo se contratado; triagem depois da cheia",
+      "destino_proposto": "aventuras/secundarias/B2-02.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-03a",
+      "ordinal_S1": 21,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+        "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-03-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        2
+      ],
+      "xp_solo_por_ND": {
+        "2": [
+          600,
+          500,
+          450,
+          350,
+          300
+        ]
+      },
+      "condição": "Proteção de circulação realmente ameaçada e desvio seguro sob risco próprio.",
+      "exclusões": "Se a proteção é a própria superação do javali b, não duplicar; caminho fácil=0.",
+      "região": "Vau da Adaga, margem e C",
+      "janela_custo": "2–4d; 12km ida/volta na hipótese6km; água/ração; 4d/3n=27PP se pouso",
+      "meios": "Hedd, Sira, Vann; tração e desvio consentidos; 3PP/d de trabalho AP conforme caixa; não confundir serviço com prêmio",
+      "destino_proposto": "aventuras/secundarias/B2-03.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-03b",
+      "ordinal_S1": 22,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+        "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-03-ADENDO.md"
+      },
+      "estado_anterior": "E",
+      "estado_proposto": "E condicional — critérios e meios corrigidos",
+      "tipo": "recuperado/corrigido; não componente novo",
+      "ND_opções": [
+        4
+      ],
+      "xp_solo_por_ND": {
+        "4": [
+          1200,
+          1000,
+          900,
+          700,
+          600
+        ]
+      },
+      "condição": "Javali atroz de ficha original em oposição efetiva; contornar ou afastar somente se problema real resolvido com dificuldade.",
+      "exclusões": "Ver animal, evitar passagem, fuga ou terceiros abaterem=0; ajuste circunstancial se necessário.",
+      "região": "Vau da Adaga, margem e C",
+      "janela_custo": "2–4d; 12km ida/volta na hipótese6km; água/ração; 4d/3n=27PP se pouso",
+      "meios": "Hedd, Sira, Vann; tração e desvio consentidos; 3PP/d de trabalho AP conforme caixa; não confundir serviço com prêmio",
+      "destino_proposto": "aventuras/secundarias/B2-03.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-03c",
+      "ordinal_S1": 23,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+        "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-03-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "N — sem valor numérico",
+      "tipo": "condições AP de arbitragem sem nova valoração",
+      "ND_opções": [],
+      "xp_solo_por_ND": {},
+      "condição": "Acordo Hedd/Sira/Vann para tratamento e circulação, sem oposição independente comprovada.",
+      "exclusões": "Não atribuir ND a mero consentimento.",
+      "região": "Vau da Adaga, margem e C",
+      "janela_custo": "2–4d; 12km ida/volta na hipótese6km; água/ração; 4d/3n=27PP se pouso",
+      "meios": "Hedd, Sira, Vann; tração e desvio consentidos; 3PP/d de trabalho AP conforme caixa; não confundir serviço com prêmio",
+      "destino_proposto": "aventuras/secundarias/B2-03.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-03d",
+      "ordinal_S1": 24,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+        "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-03-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        1
+      ],
+      "xp_solo_por_ND": {
+        "1": [
+          300,
+          300,
+          300,
+          263,
+          200
+        ]
+      },
+      "condição": "Retirada efetiva de massa/obstrução com dificuldade e risco próprio, posterior e independente de b.",
+      "exclusões": "Trabalho comum, contratação e manuseio ordinário=0; tração segura não é automaticamente ND1.",
+      "região": "Vau da Adaga, margem e C",
+      "janela_custo": "2–4d; 12km ida/volta na hipótese6km; água/ração; 4d/3n=27PP se pouso",
+      "meios": "Hedd, Sira, Vann; tração e desvio consentidos; 3PP/d de trabalho AP conforme caixa; não confundir serviço com prêmio",
+      "destino_proposto": "aventuras/secundarias/B2-03.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-04a",
+      "ordinal_S1": 25,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+        "blob": "c1a5632a5c2d811ae8bce20459282e46a7900",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-04-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "N — sem valor numérico",
+      "tipo": "condições AP de arbitragem sem nova valoração",
+      "ND_opções": [],
+      "xp_solo_por_ND": {},
+      "condição": "Interposição em ameaça real, somente se independente de b; sem oposição autônoma certificada.",
+      "exclusões": "Não duplicar confronto de Odran.",
+      "região": "Secomber, margem norte, pátio de reparos",
+      "janela_custo": "2–5d; 12km ida/volta na hipótese6km; 5d/4n=35PP",
+      "meios": "Dina, Kel, Arven e titular; prova, acesso e retirada; Odran até5PO para reparação, não do PJ; 3PP/d de serviço contratado",
+      "destino_proposto": "aventuras/secundarias/B2-04.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-04b",
+      "ordinal_S1": 26,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+        "blob": "c1a5632a5c2d811ae8bce20459282e46a7900",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-04-ADENDO.md"
+      },
+      "estado_anterior": "E",
+      "estado_proposto": "E condicional — critérios e meios corrigidos",
+      "tipo": "recuperado/corrigido; não componente novo",
+      "ND_opções": [
+        5
+      ],
+      "xp_solo_por_ND": {
+        "5": [
+          1600,
+          1500,
+          1200,
+          1050,
+          800
+        ]
+      },
+      "condição": "Odran: superação real da oposição equivalente à ficha, com risco e resistência efetivos.",
+      "exclusões": "Conversa=0; se condições tornam enfrentamento mais fácil usar ajuste p39 ou avaliar c, nunca ambos pelo mesmo fato.",
+      "região": "Secomber, margem norte, pátio de reparos",
+      "janela_custo": "2–5d; 12km ida/volta na hipótese6km; 5d/4n=35PP",
+      "meios": "Dina, Kel, Arven e titular; prova, acesso e retirada; Odran até5PO para reparação, não do PJ; 3PP/d de serviço contratado",
+      "destino_proposto": "aventuras/secundarias/B2-04.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-04c",
+      "ordinal_S1": 27,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+        "blob": "c1a5632a5c2d811ae8bce20459282e46a7900",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-04-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        1,
+        2
+      ],
+      "xp_solo_por_ND": {
+        "1": [
+          300,
+          300,
+          300,
+          263,
+          200
+        ],
+        "2": [
+          600,
+          500,
+          450,
+          350,
+          300
+        ]
+      },
+      "condição": "Controvérsia probatória verdadeiramente difícil e decisiva, com oposição independente; ND2 só se resistência e risco correspondentes.",
+      "exclusões": "Não remunerar cada testemunho ou a mesma resolução b.",
+      "região": "Secomber, margem norte, pátio de reparos",
+      "janela_custo": "2–5d; 12km ida/volta na hipótese6km; 5d/4n=35PP",
+      "meios": "Dina, Kel, Arven e titular; prova, acesso e retirada; Odran até5PO para reparação, não do PJ; 3PP/d de serviço contratado",
+      "destino_proposto": "aventuras/secundarias/B2-04.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-04d",
+      "ordinal_S1": 28,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+        "blob": "c1a5632a5c2d811ae8bce20459282e46a7900",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-04-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "N — sem valor numérico",
+      "tipo": "condições AP de arbitragem sem nova valoração",
+      "ND_opções": [],
+      "xp_solo_por_ND": {},
+      "condição": "Retirada e segurança como desfecho; sem obstáculo distinto provado.",
+      "exclusões": "Não atribuir ND próprio à saída ordinária ou mesma oposição.",
+      "região": "Secomber, margem norte, pátio de reparos",
+      "janela_custo": "2–5d; 12km ida/volta na hipótese6km; 5d/4n=35PP",
+      "meios": "Dina, Kel, Arven e titular; prova, acesso e retirada; Odran até5PO para reparação, não do PJ; 3PP/d de serviço contratado",
+      "destino_proposto": "aventuras/secundarias/B2-04.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-05a",
+      "ordinal_S1": 29,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+        "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-05-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        1
+      ],
+      "xp_solo_por_ND": {
+        "1": [
+          300,
+          300,
+          300,
+          263,
+          200
+        ]
+      },
+      "condição": "Retirada material independente de b com dificuldade/risco real ainda existente.",
+      "exclusões": "Sem ameaça ou impedimento próprio=0; não premiar carregar caixas.",
+      "região": "Sundabar extramuros",
+      "janela_custo": "1–3d; 3d/2n=19PP; 480m no exemplo das caixas",
+      "meios": "Dorrim, Nara e Arven; depósito autorizado a 60m; pagamento até3PO se contratado; materiais e perda de sucata não são tesouro",
+      "destino_proposto": "aventuras/secundarias/B2-05.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-05b",
+      "ordinal_S1": 30,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+        "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-05-ADENDO.md"
+      },
+      "estado_anterior": "E",
+      "estado_proposto": "E condicional — critérios e meios corrigidos",
+      "tipo": "recuperado/corrigido; não componente novo",
+      "ND_opções": [
+        3
+      ],
+      "xp_solo_por_ND": {
+        "3": [
+          800,
+          750,
+          600,
+          525,
+          400
+        ]
+      },
+      "condição": "Monstro da ferrugem; proteção efetiva contra oposição real, inclusive resolução não combativa equivalente.",
+      "exclusões": "Desviar criatura facilmente ou vê-la=0; ajuste de dificuldade se aplicável.",
+      "região": "Sundabar extramuros",
+      "janela_custo": "1–3d; 3d/2n=19PP; 480m no exemplo das caixas",
+      "meios": "Dorrim, Nara e Arven; depósito autorizado a 60m; pagamento até3PO se contratado; materiais e perda de sucata não são tesouro",
+      "destino_proposto": "aventuras/secundarias/B2-05.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-05c",
+      "ordinal_S1": 31,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+        "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-05-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "N — sem valor numérico",
+      "tipo": "condições AP de arbitragem sem nova valoração",
+      "ND_opções": [],
+      "xp_solo_por_ND": {},
+      "condição": "Prevenção física depois de b, sem novo obstáculo independente demonstrado.",
+      "exclusões": "Manutenção, armazenamento e compra=0.",
+      "região": "Sundabar extramuros",
+      "janela_custo": "1–3d; 3d/2n=19PP; 480m no exemplo das caixas",
+      "meios": "Dorrim, Nara e Arven; depósito autorizado a 60m; pagamento até3PO se contratado; materiais e perda de sucata não são tesouro",
+      "destino_proposto": "aventuras/secundarias/B2-05.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-05d",
+      "ordinal_S1": 32,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+        "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-05-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        1
+      ],
+      "xp_solo_por_ND": {
+        "1": [
+          300,
+          300,
+          300,
+          263,
+          200
+        ]
+      },
+      "condição": "Custódia/controvérsia patrimonial autônoma realmente difícil após b, efetivamente resolvida.",
+      "exclusões": "Não pagar entrega/inventário simples; se resolvido junto com b, excluir.",
+      "região": "Sundabar extramuros",
+      "janela_custo": "1–3d; 3d/2n=19PP; 480m no exemplo das caixas",
+      "meios": "Dorrim, Nara e Arven; depósito autorizado a 60m; pagamento até3PO se contratado; materiais e perda de sucata não são tesouro",
+      "destino_proposto": "aventuras/secundarias/B2-05.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-06a",
+      "ordinal_S1": 33,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+        "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-06-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        1,
+        2
+      ],
+      "xp_solo_por_ND": {
+        "1": [
+          300,
+          300,
+          300,
+          263,
+          200
+        ],
+        "2": [
+          600,
+          500,
+          450,
+          350,
+          300
+        ]
+      },
+      "condição": "Custódia e negociação efetivamente difíceis, autônomas e decisivas.",
+      "exclusões": "Acordo trivial=0; não duplicar b/c/d se um único desfecho.",
+      "região": "Maranheterna, propriedade rural",
+      "janela_custo": "2–5d; ramal12km ida/volta na hipótese6km; 5d/4n=35PP, ingresso2PO se devido",
+      "meios": "Neris/Seln/Leris/Tavar; guarda financiável 40PO de Neris, saldo25+carne4+serviço5+contingência6; não é caixa do PJ",
+      "destino_proposto": "aventuras/secundarias/B2-06.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-06b",
+      "ordinal_S1": 34,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+        "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-06-ADENDO.md"
+      },
+      "estado_anterior": "E",
+      "estado_proposto": "E condicional — critérios e meios corrigidos",
+      "tipo": "recuperado/corrigido; não componente novo",
+      "ND_opções": [
+        5
+      ],
+      "xp_solo_por_ND": {
+        "5": [
+          1600,
+          1500,
+          1200,
+          1050,
+          800
+        ]
+      },
+      "condição": "Seln Arvath: oposição efetiva equivalente a ficha, objetivo legítimo realizado.",
+      "exclusões": "Não premiar desentendimento, presença ou desistência espontânea; ajustar dificuldade.",
+      "região": "Maranheterna, propriedade rural",
+      "janela_custo": "2–5d; ramal12km ida/volta na hipótese6km; 5d/4n=35PP, ingresso2PO se devido",
+      "meios": "Neris/Seln/Leris/Tavar; guarda financiável 40PO de Neris, saldo25+carne4+serviço5+contingência6; não é caixa do PJ",
+      "destino_proposto": "aventuras/secundarias/B2-06.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-06c",
+      "ordinal_S1": 35,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+        "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-06-ADENDO.md"
+      },
+      "estado_anterior": "E",
+      "estado_proposto": "E condicional — critérios e meios corrigidos",
+      "tipo": "recuperado/corrigido; não componente novo",
+      "ND_opções": [
+        4
+      ],
+      "xp_solo_por_ND": {
+        "4": [
+          1200,
+          1000,
+          900,
+          700,
+          600
+        ]
+      },
+      "condição": "Grifo: oposição efetiva e superação genuína, não presume hostilidade.",
+      "exclusões": "Não premiar ataque ao animal pacífico, abertura ordinária, voo ou retirada sem objetivo.",
+      "região": "Maranheterna, propriedade rural",
+      "janela_custo": "2–5d; ramal12km ida/volta na hipótese6km; 5d/4n=35PP, ingresso2PO se devido",
+      "meios": "Neris/Seln/Leris/Tavar; guarda financiável 40PO de Neris, saldo25+carne4+serviço5+contingência6; não é caixa do PJ",
+      "destino_proposto": "aventuras/secundarias/B2-06.md; somente central valida e integra"
+    },
+    {
+      "chave": "IV-15-B2:B2-06d",
+      "ordinal_S1": 36,
+      "origem": "IV-INT-R03/04-INVENTARIO-D2-S.jsonl; IV-17/S1/OPORTUNIDADES.json",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+        "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+        "revisão": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "adendo": "B2-06-ADENDO.md"
+      },
+      "estado_anterior": "N",
+      "estado_proposto": "C condicional propositivo — exige independência e dificuldade real, não E certificado",
+      "tipo": "matéria AP ampliada no componente anterior",
+      "ND_opções": [
+        2
+      ],
+      "xp_solo_por_ND": {
+        "2": [
+          600,
+          500,
+          450,
+          350,
+          300
+        ]
+      },
+      "condição": "Transferência/saída material efetiva e risco próprio, independente de a/b/c.",
+      "exclusões": "Abrir portão e consentimento ordinários=0; não inventar colapso/ataque.",
+      "região": "Maranheterna, propriedade rural",
+      "janela_custo": "2–5d; ramal12km ida/volta na hipótese6km; 5d/4n=35PP, ingresso2PO se devido",
+      "meios": "Neris/Seln/Leris/Tavar; guarda financiável 40PO de Neris, saldo25+carne4+serviço5+contingência6; não é caixa do PJ",
+      "destino_proposto": "aventuras/secundarias/B2-06.md; somente central valida e integra"
+    }
+  ]
+}
