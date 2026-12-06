@@ -1,3 +1,7 @@
 # IV-13-P04-R01 — Registro de produção P4
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-13-P04-R01, responsável Produtor IV-13-P04-R01, base d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0; prefixo preparacao/producao/unidades/IV-13-P04/. [Ordem](../../../../governanca/direcao/PROMPT-13-P04.md), [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo A4, caravana/12 incidentes/estruturais. Produção independente autorizada; Atlas regional publicado no recorte comprovado, elencos R02 recebidos com ressalvas. Dependências originais preservadas para integração e aceite final. Registrar início real, produtos, fontes, cobertura, cálculos, provas e lacunas. Sem jogo ou edição canônica.
+
+
+## Checkpoint 01 — 06/12/2026
+HEAD ff6e3ca7783a50fb6ca59791f6e44f8cfcdc0ac6; prefixo existente e sem produtos. Estado em produção. 01-A-LEVA-E-CONTRATO.md contém condução, Q2/3/5/9, transbordo, contratação, viagem e contraprovas. Fontes A4 texto recuperado, P2/P3/Atlas e 12-A; mapa A não conferido visualmente nesta execução. Próximo: incidentes 1–12, estruturais, apêndices, XP e parecer. Gerador 5.6.0/V7.2. Nenhum estado de jogo.
