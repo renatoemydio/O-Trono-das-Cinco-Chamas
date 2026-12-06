@@ -11,3 +11,8 @@ Conciliação: commit candidato c6b04a6524075bdc25e520cbc510a0625766c297 não al
 
 ## Checkpoint material 3 — A8
 Pai real 115723a7c9e3a8e9b1f854854ed4b3ad5aeee698; checkpoint anterior 2b0d3a5970cb72f5cba05615e03b5f9051465e00 confirmado. [03](03-FORTALEZA-E-CONTINUIDADE.md): áreas 6A/6B e 7–25, mapa de origem, geometria textual, situações condicionais, controle, retirada, recepção 12-A-R02/09–10 e centrais. Carga editorial reconferida (PP, não PO). Mecanismo 19 permanece bloqueado; recortes independentes preservados. Próximo: contabilidade e parecer. Não declarar pronto ou alterar fila.
+
+
+## IV-13-P07-R02 — complemento residual
+
+Reserva conferida na fila; R01 encerrada e preservada. Base de autorização `72c0909dbb54b659b0839e2aee3fe18d267191fb`. Anexo 04 material: regras e deltas localizados; não repetido o desenvolvimento narrativo. Propostas particulares explicitadas, condicionadas à conciliação e à validação pela direção. A primeira tentativa de publicação não alterou a árvore (falha na leitura do diretório); conteúdo recuperado por blob e publicado por atualização não forçada sobre o pai efetivo. Próximo passo da própria reserva: anexo de verificação, contabilidade e parecer; sem homologação, XP ou jogo.
