@@ -108,3 +108,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Quarta recepção — produção restante, 06/12/2026
 
 [LOTE-IV-04-RECEBIMENTO](LOTE-IV-04-RECEBIMENTO.md). 66 novos produtos preservados. Liberadas dez primárias restantes, AV em dois recortes, profundezas e dez secundárias restantes em quatro recortes; P07/N1 fecham anexos nas reservas originais. Apoio de carga somente leitura. Sem terceira revisão geral de elenco, conciliar material e lacunas localizadas em integração após entrega. 50 unidades e 30 secundárias preservadas, sem P5/jogo.
+
+## Quinta recepção — recuperação e preparação visual, 06/12/2026
+
+[LOTE-IV-05-RECEBIMENTO](LOTE-IV-05-RECEBIMENTO.md). Recebidos 48 produtos de produção e parecer técnico de carga; 11 devoluções, seis sem produtos e dois fechamentos. Recuperar seis nas conversas originais e concluir P09; P07-R02 exclusiva porque fechamento anterior não publicado. Verificação técnica de mídia antecede reservas visuais. Integrar após receber material restante; sem P5/jogo ou repetição de revisão geral.

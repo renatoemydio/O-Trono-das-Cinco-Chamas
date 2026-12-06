@@ -1,0 +1,3 @@
+# IV-MIDIA-VERIF-R01 — Registro de apoio técnico
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-MIDIA-VERIF-R01, responsável Operador técnico IV-MIDIA-VERIF-R01, base 72c0909dbb54b659b0839e2aee3fe18d267191fb, prefixo preparacao/producao/integracoes/IV-MIDIA-VERIF-R01/. [Ordem](../../../../governanca/direcao/PROMPT-IV-MIDIA-VERIF.md), [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo: comprovar escrita, recuperação e limpeza de mídia no destino existente; somente se comprovado, publicar config-update de verified pelo contrato. Não gerar arte, mudar destino, permissão ou ficha. Apoio fora das 50.
