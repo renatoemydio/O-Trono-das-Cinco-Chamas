@@ -4,3 +4,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-13-P10-R01
 
 ## Recuperação — checkpoint 1 (06/12/2026)
 Ordem de continuação PROMPT-IV-RECUPERAR-ENTREGAS-05; reserva original mantida. Ponta real antes do produto: c5341f9f659672f8332eff59e231eafd42e54180; original REGISTRO blob b6faf6857ccb249e6f61481caf2b6a28220660cc preservado acima. [01](01-EXPEDICAO-E-ALDEIA.md) contém condução efetiva pp.24–29, logística, alternativas, arbitragem e limites. Fonte primária integral recuperada e hash conferido; mapa p.31 renderizado e examinado (escala 15 pés, dois pavimentos e cotas). Parecer de carga recuperado, sem alteração da ficha. Estado: em produção. Próximo recorte exato: pp.30–37, áreas 1–20 incl.18a/b, deltas, tesouros e T09/T10. Nenhuma escrita fora do prefixo.
+
+### Checkpoint 2 — condução interna
+[02](02-CAVERNAS-E-COVIL.md) publicado após o produto 01 (commit b22f2bd37a1f90982cd10ff0e8d3ab2c64f6f603; ponta observada c5beb1eef09cda1c20f696c019aef4f50ddab202). Cobertura de todas as chaves 1–20 incluindo 18a/b, rota de retorno, geometria/legenda da p31, perigos, alternativas e consequências. Sem resultado, jogo ou premiação. Próximo recorte: 03, retificações, remissões/deltas de tipos e agentes, itens, T09/T10 e matrizes. As propostas de armadilhas estão explicitamente condicionadas à prova de implantação; não contam como prontidão.
