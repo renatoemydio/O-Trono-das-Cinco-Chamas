@@ -1,0 +1,383 @@
+{
+  "base": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+  "total": 2038,
+  "counts": {
+    "A": {
+      "E": 269,
+      "R": 33,
+      "X": 6,
+      "N": 9
+    },
+    "B1": {
+      "E": 237,
+      "R": 19,
+      "X": 0,
+      "N": 11
+    },
+    "B2": {
+      "E": 144,
+      "R": 11,
+      "X": 4,
+      "N": 4
+    },
+    "C": {
+      "E": 225,
+      "R": 45,
+      "X": 4,
+      "N": 7
+    },
+    "D1-N1": {
+      "E": 24,
+      "R": 162,
+      "X": 0,
+      "N": 2
+    },
+    "D1-N2": {
+      "E": 25,
+      "R": 33,
+      "X": 0,
+      "N": 0
+    },
+    "D1-N3": {
+      "E": 106,
+      "R": 418,
+      "X": 0,
+      "N": 5
+    },
+    "D2": {
+      "E": 9,
+      "R": 59,
+      "X": 26,
+      "N": 10
+    },
+    "S1": {
+      "E": 12,
+      "R": 0,
+      "X": 0,
+      "N": 24
+    },
+    "S2": {
+      "E": 13,
+      "R": 1,
+      "X": 0,
+      "N": 9
+    },
+    "S3": {
+      "E": 26,
+      "R": 3,
+      "X": 0,
+      "N": 7
+    },
+    "S4": {
+      "E": 23,
+      "R": 5,
+      "X": 2,
+      "N": 6
+    }
+  },
+  "pre_count": 867,
+  "exact_duplicate_keys": [],
+  "semantic_groups": [
+    {
+      "name": "Lennithon",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "A",
+          "r": 29,
+          "k": "P02:A1-07:Lennithon",
+          "u": "P02",
+          "e": "E",
+          "n": 14
+        },
+        {
+          "s": "B2",
+          "r": 66,
+          "k": "B7-05.EXT:Lennithon",
+          "u": "P14",
+          "e": "E",
+          "n": 14
+        }
+      ]
+    },
+    {
+      "name": "Rezmir",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "A",
+          "r": 196,
+          "k": "P06:A6-03.PROVA:Rezmir",
+          "u": "P06",
+          "e": "E",
+          "n": 12
+        },
+        {
+          "s": "A",
+          "r": 280,
+          "k": "P07:A8-03.REZMIR:Rezmir",
+          "u": "P07",
+          "e": "X",
+          "n": null
+        },
+        {
+          "s": "A",
+          "r": 281,
+          "k": "P07:A8-03.REZMIR:guardião dracônico:1",
+          "u": "P07",
+          "e": "E",
+          "n": 2
+        },
+        {
+          "s": "A",
+          "r": 282,
+          "k": "P07:A8-03.REZMIR:guardião dracônico:2",
+          "u": "P07",
+          "e": "E",
+          "n": 2
+        },
+        {
+          "s": "A",
+          "r": 283,
+          "k": "P07:A8-03.REZMIR:tapete animado",
+          "u": "P07",
+          "e": "E",
+          "n": 3
+        },
+        {
+          "s": "A",
+          "r": 284,
+          "k": "P07:A8-03.REZMIR:agulha",
+          "u": "P07",
+          "e": "E",
+          "n": 6
+        }
+      ]
+    },
+    {
+      "name": "Rath",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "A",
+          "r": 286,
+          "k": "P07:A8-02.MAGOS:Rath",
+          "u": "P07",
+          "e": "R",
+          "n": null
+        },
+        {
+          "s": "B2",
+          "r": 141,
+          "k": "B9-03.20:Rath",
+          "u": "P16",
+          "e": "R",
+          "n": 17
+        }
+      ]
+    },
+    {
+      "name": "Severin",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "B2",
+          "r": 160,
+          "k": "B9-04:Severin",
+          "u": "P16",
+          "e": "R",
+          "n": 15
+        }
+      ]
+    },
+    {
+      "name": "Naergoth",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "B2",
+          "r": 101,
+          "k": "B9-01.04:Naergoth",
+          "u": "P16",
+          "e": "R",
+          "n": 18
+        }
+      ]
+    },
+    {
+      "name": "Iskander",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "B2",
+          "r": 65,
+          "k": "B7-03.23:Iskander",
+          "u": "P14",
+          "e": "E",
+          "n": 7
+        }
+      ]
+    },
+    {
+      "name": "Jorgen",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "B2",
+          "r": 49,
+          "k": "B7-02.12:Jorgen",
+          "u": "P14",
+          "e": "E",
+          "n": 9
+        },
+        {
+          "s": "C",
+          "r": 224,
+          "k": "C27-03.b/c/d:Jorgen",
+          "u": "P11",
+          "e": "E",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "name": "Taraz",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "B2",
+          "r": 64,
+          "k": "B7-04.22:Taraz",
+          "u": "P14",
+          "e": "E",
+          "n": 8
+        }
+      ]
+    },
+    {
+      "name": "Hlaavin",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "D2",
+          "r": 92,
+          "k": "CR/Hlaavin",
+          "u": "PC/CR",
+          "e": "R",
+          "n": null
+        }
+      ]
+    },
+    {
+      "name": "Scaladar",
+      "rule": "tipo não prova exemplar; exclusão de origem física duplicada, não fundir todos os exemplares",
+      "rows": [
+        {
+          "s": "D1-N3",
+          "r": 513,
+          "k": "N3/68K/scaladar",
+          "u": "N3",
+          "e": "E",
+          "n": 8
+        }
+      ]
+    },
+    {
+      "name": "Cyanwrath",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "A",
+          "r": 28,
+          "k": "P02:A1-06:Cyanwrath",
+          "u": "P02",
+          "e": "E",
+          "n": 6
+        },
+        {
+          "s": "A",
+          "r": 89,
+          "k": "P02:A3-03:Cyanwrath",
+          "u": "P02",
+          "e": "X",
+          "n": null
+        }
+      ]
+    },
+    {
+      "name": "Tiamat",
+      "rule": "um referente nomeado, não nova identidade por ocorrência; não acumular soluções para o mesmo impedimento; novo prêmio apenas por oposição material distinta comprovada",
+      "rows": [
+        {
+          "s": "B2",
+          "r": 163,
+          "k": "B9-05:divindade",
+          "u": "P16",
+          "e": "N",
+          "n": null
+        }
+      ]
+    }
+  ],
+  "policy": "E condicional; R retido; X excluído; N não prêmio. Chave originária e ordinal recuperam linha integral e exclusões. Mesmo referente não basta para afirmar segunda oposição. Tipos comuns: não fundir por nome; quando cardinalidade/identidade de grupo sobrepõe, usar união verificada ou maior subconjunto já provado, não somar. Variante substitui, nunca soma; H/C sem ND não quantificado. Nenhuma linha vira fato. Excluir D, P16 e prêmios não tabulados da prova pré-culminação.",
+  "bounds": [
+    {
+      "lo": 1,
+      "hi": 3,
+      "start": 0,
+      "end": 6000,
+      "need": 6000,
+      "relaxed": 1086100,
+      "solo_cap_Lm2": 65050,
+      "two_cap_L": 112175
+    },
+    {
+      "lo": 4,
+      "hi": 7,
+      "start": 6000,
+      "end": 28000,
+      "need": 22000,
+      "relaxed": 1443650,
+      "solo_cap_Lm2": 360100,
+      "two_cap_L": 281425
+    },
+    {
+      "lo": 8,
+      "hi": 11,
+      "start": 28000,
+      "end": 66000,
+      "need": 38000,
+      "relaxed": 1190666.666666667,
+      "solo_cap_Lm2": 378416.66666666674,
+      "two_cap_L": 249883.33333333358
+    },
+    {
+      "lo": 12,
+      "hi": 14,
+      "start": 66000,
+      "end": 105000,
+      "need": 39000,
+      "relaxed": 571050,
+      "solo_cap_Lm2": 159450,
+      "two_cap_L": 107625
+    },
+    {
+      "lo": 15,
+      "hi": 19,
+      "start": 105000,
+      "end": 190000,
+      "need": 85000,
+      "relaxed": 240195,
+      "solo_cap_Lm2": 101445,
+      "two_cap_L": 65797.5
+    }
+  ],
+  "bound_all": 2085300,
+  "bound_high": 240195,
+  "warning": "Limites de linhas-base, sem variantes, sem restrições de estado nem solução semântica completa. Cada faixa reutiliza o mesmo acervo, não somar faixas. Não são máximo global do mundo ou prova de impossibilidade. Teto de cenário com cap/divisor não é regra.",
+  "coverage": {
+    "D-facultativa": 13,
+    "primaria": 16,
+    "secundaria": 30
+  }
+}
