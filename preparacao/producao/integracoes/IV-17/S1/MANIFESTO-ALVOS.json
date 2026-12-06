@@ -1,0 +1,1382 @@
+{
+  "reserva": "IV-17-S1-R01",
+  "base": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+  "autorizacao": "somente preparar no prefixo S1; central define destinos reais, emite IDs e aplica contratos; não alterar proprietário",
+  "propostas": [
+    {
+      "unidade": "B01",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B01.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/01-PACOTE.md",
+        "blob": "41667b0cc06eb29f30374cd94b32dca990b4c88f",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+        "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+        "local_ap": "margem Ardeep / via de serviço da clareira de partida",
+        "regra": "Ressa/voz/rastros; E→P 600m, P→C 120m; matriz 16×12, cota -3m, rampa oeste. AP: ponto de coleta e cava de trabalho a partir do ramal habitado de Ardeep, não o bosque canônico nem local da biografia. Não usar setor privado sem anuência; rota pedestre de retorno pela mesma trilha.",
+        "bens": "Posto/cava AP separados de B02/B03; madeira, machado, carvão sob posse de Berun; corda Torven; sem bens automaticamente entregues."
+      },
+      "referentes": [
+        {
+          "referente": "Berun",
+          "tipo": "especialista1",
+          "funcao": "carvoeiro, vítima, testemunha da queda",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/01-PACOTE.md",
+          "blob": "41667b0cc06eb29f30374cd94b32dca990b4c88f",
+          "localizacao_condicional": "margem Ardeep / via de serviço da clareira de partida",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B01.md"
+        },
+        {
+          "referente": "Ressa",
+          "tipo": "plebeia1",
+          "funcao": "filha e busca, não conhece cava até descoberta",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/01-PACOTE.md",
+          "blob": "41667b0cc06eb29f30374cd94b32dca990b4c88f",
+          "localizacao_condicional": "margem Ardeep / via de serviço da clareira de partida",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B01.md"
+        },
+        {
+          "referente": "Torven",
+          "tipo": "especialista1",
+          "funcao": "comprador, corda no posto, não autoridade",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/01-PACOTE.md",
+          "blob": "41667b0cc06eb29f30374cd94b32dca990b4c88f",
+          "localizacao_condicional": "margem Ardeep / via de serviço da clareira de partida",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B01.md"
+        },
+        {
+          "referente": "lobo",
+          "tipo": "tipo/exemplar condicional",
+          "funcao": "MM p279/f283, não agente nomeado",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/01-PACOTE.md",
+          "blob": "41667b0cc06eb29f30374cd94b32dca990b4c88f",
+          "localizacao_condicional": "margem Ardeep / via de serviço da clareira de partida",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B01.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B1/01/01-PACOTE.md",
+        "finalidade": "Chuva e trabalho cessado → acidente e busca; Berun quer sair vivo; Ressa busca, Torven procura carvão ou outro fornecedor; lobo procura abrigo e alimento independentemente.",
+        "agentes": [
+          "Berun|especialista1|carvoeiro, vítima, testemunha da queda",
+          "Ressa|plebeia1|filha e busca, não conhece cava até descoberta",
+          "Torven|especialista1|comprador, corda no posto, não autoridade",
+          "lobo|tipo/exemplar condicional|MM p279/f283, não agente nomeado"
+        ],
+        "meios_limites": "Localizar por voz/prova direta ou rastrear +6; descida difícil, verificar margem; rolar madeira 45kg em direção à área livre (não puxar vítima), sem teste se capacidade/geometria bastam. Se não há apoio, sinalizar/solicitar ajuda; evitar animal se não opõe. Testar condição real, não exigir combate para concluir socorro.",
+        "condicoes": "Ressa/voz/rastros; E→P 600m, P→C 120m; matriz 16×12, cota -3m, rampa oeste. AP: ponto de coleta e cava de trabalho a partir do ramal habitado de Ardeep, não o bosque canônico nem local da biografia. Não usar setor privado sem anuência; rota pedestre de retorno pela mesma trilha.",
+        "duracao_incerteza": "A=acidente, A+1h ausência; A+2h busca; A+3h comprador se compromisso vigente; 0,5–1,5d, não morte cronometrada.",
+        "recursos": "Volta C→P→E, 1,44 km total a 4,5 km/h ≈19,2min, a 3km/h 28,8min; em terreno 1/2 dobrar trecho afetado. Apoio real além de E não inventado. Corda 1 PO/5kg se comprada; 5PP/d ração; abrigo, água e comprador não garantidos. Se removido por outros, encerrar.",
+        "conflitos": "Lobo +3 vs CA16 acerta40%; 2–7PV, derrubar +1 contra For+3, 15m>9m; não tentar corrida como fuga garantida. Cura CD15 não regenera PV. 10 PV seq2; se não há margem/apoio, só reconhecimento/aviso, não declarar resgate. Uma vitória antecipada encerra.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "§3 madeira integral 23,4–24,9+45=68,4–69,9 kg (média garantida, margem ao teto76,5: 6,6kg); simples empurrar não é carregar: limite normal 5×115=575kg sujeito à aderência e geometria, não aplica bônus de alavanca. §3 Berun 70kg sem acessórios →93,4–94,9 pesada, margem mínima20,1 ao teto115; sem mãos livres não escalar carregando, apoiar locomoção só se apto. §5 corda5+água1=29,4–30,9 leve, margem≥7,1. Eliminar Q aljava, não contar duas vezes. Descida com Escalar+2, corda/parede úmida CD10 se justificada, sucesso13/20; CD20 3/20; escolha10 só sem ameaça/pressa. Carga média CA16 (Des máx+3), mov6m, ACP−3; pesada CA14/toque11 mov6m ACP−6, sem Des13, se sem outros fatores. Escolher não transportar quando retorno estreito.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B02",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B02.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/02-PACOTE.md",
+        "blob": "f00acc5d4d13ea461a18d891cc0be5f4df021ed6",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+        "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+        "local_ap": "margem Ardeep / núcleo de ofícios e trocas",
+        "regra": "T→O90m e T→D60m, consentimento do titular; duas entradas independentes via troca/testemunho; não acionar autoridade urbana por mero dano contratual.",
+        "bens": "Oficina, depósito e área de troca como AP locais distintos; preservar bens e caderno, não publicar verdade reservada ao jogador."
+      },
+      "referentes": [
+        {
+          "referente": "Olveran",
+          "tipo": "especialista2",
+          "funcao": "tanoeiro, caixa e lote",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/02-PACOTE.md",
+          "blob": "f00acc5d4d13ea461a18d891cc0be5f4df021ed6",
+          "localizacao_condicional": "margem Ardeep / núcleo de ofícios e trocas",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B02.md"
+        },
+        {
+          "referente": "Ilyna",
+          "tipo": "especialista1",
+          "funcao": "aprendiz, conhece gabarito e ocultação",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/02-PACOTE.md",
+          "blob": "f00acc5d4d13ea461a18d891cc0be5f4df021ed6",
+          "localizacao_condicional": "margem Ardeep / núcleo de ofícios e trocas",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B02.md"
+        },
+        {
+          "referente": "Darrel",
+          "tipo": "especialista1",
+          "funcao": "fornecedor, saldo e amostras",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/02-PACOTE.md",
+          "blob": "f00acc5d4d13ea461a18d891cc0be5f4df021ed6",
+          "localizacao_condicional": "margem Ardeep / núcleo de ofícios e trocas",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B02.md"
+        },
+        {
+          "referente": "Elwena",
+          "tipo": "plebeia1",
+          "funcao": "compradora, uso e reclamação",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/02-PACOTE.md",
+          "blob": "f00acc5d4d13ea461a18d891cc0be5f4df021ed6",
+          "localizacao_condicional": "margem Ardeep / núcleo de ofícios e trocas",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B02.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B1/01/02-PACOTE.md",
+        "finalidade": "Umidade deforma gabarito → quatro peças defeituosas → encobrimento; Olveran suspeita de Darrel, Ilyna pode confessar, compradora reclama e fornecedor protege renda.",
+        "agentes": [
+          "Olveran|especialista2|tanoeiro, caixa e lote",
+          "Ilyna|especialista1|aprendiz, conhece gabarito e ocultação",
+          "Darrel|especialista1|fornecedor, saldo e amostras",
+          "Elwena|plebeia1|compradora, uso e reclamação"
+        ],
+        "meios_limites": "Conferir fuga/medidas, comparar gabarito, amostra e caderno, composição quando necessária (até três elos). Evidência direta basta; acusação de madeira verde isolada não prova culpa. Não transformar conversa ou rolagem em XP.",
+        "condicoes": "T→O90m e T→D60m, consentimento do titular; duas entradas independentes via troca/testemunho; não acionar autoridade urbana por mero dano contratual.",
+        "duracao_incerteza": "R=reclamação; 0–2h queixa, 2–6h procura testemunho, 1d inspeção, 1–3d alternativas; sem resgate obrigatório.",
+        "recursos": "300m se ida e volta pelos dois ramais, 4min a4,5km/h ou 6min a3km/h; se só uma via, não dobrar. 1–3d; 5PP/d ração ou refeição comum quando ofertada, pouso 2/5PP ou2PO conforme disponibilidade. Sem obrigação de PJ pagar 1PO de saldo ou reparar lote.",
+        "conflitos": "Recusa, confissão, reembolso ou novo fornecedor podem extinguir questão; ferramenta, peças e prova sob custódia consentida. Sem combate esperado; evitar ameaça de agente como ND meramente pela ficha.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "§§1,4,5 reconciliar estoque: Elwena possui 2 comprados, um funcional e um defeituoso; pátio 1 defeituoso; depósito 2 defeituosos+1 funcional, total6, 4 defeituosos. Caixa 6PO inclui 4PO recebidos; dívida 1PO não saldo extra do PJ. Procurar+7, Diplomacia+1, Blefar+3, sem competência pericial técnica inventada; especialista presente pode fazer teste apropriado, sem transferir resultado ao PJ. Não inserir prêmio ou oposição armada para fechar conta.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B03",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B03.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/03-PACOTE.md",
+        "blob": "78618101c5d295ceacdd16296bc8fb90c4cd6070",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+        "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+        "local_ap": "margem Ardeep / olaria e banco de argila de uso contemporâneo",
+        "regra": "O→S150m→P900m, 18×12 células 1,5m, rampa, cota−1,5; AP cavidade natural protegida em 15–16,8–9, boca 1,5×1,5m, extensão3m, umidade/sombra/presas; não é masmorra nem nova ligação. Aceitar microhabitat subterrâneo como AP particular do pacote, não afirmar ocupação antes de ocorrência.",
+        "bens": "Olaria e banco separados de B01; insumo/recipientes da oleira, ferramenta do coletor; AP cavidade não se conecta a D."
+      },
+      "referentes": [
+        {
+          "referente": "Maerithra",
+          "tipo": "especialista2",
+          "funcao": "oleira, avalia qualidade e caixa",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/03-PACOTE.md",
+          "blob": "78618101c5d295ceacdd16296bc8fb90c4cd6070",
+          "localizacao_condicional": "margem Ardeep / olaria e banco de argila de uso contemporâneo",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B03.md"
+        },
+        {
+          "referente": "Edrivon",
+          "tipo": "especialista1",
+          "funcao": "coletor, acesso e meios",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/03-PACOTE.md",
+          "blob": "78618101c5d295ceacdd16296bc8fb90c4cd6070",
+          "localizacao_condicional": "margem Ardeep / olaria e banco de argila de uso contemporâneo",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B03.md"
+        },
+        {
+          "referente": "Nelra",
+          "tipo": "plebeia1",
+          "funcao": "trabalhadora, observou margem",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/03-PACOTE.md",
+          "blob": "78618101c5d295ceacdd16296bc8fb90c4cd6070",
+          "localizacao_condicional": "margem Ardeep / olaria e banco de argila de uso contemporâneo",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B03.md"
+        },
+        {
+          "referente": "centopeia monstruosa Média",
+          "tipo": "tipo/exemplar condicional",
+          "funcao": "MM p287/f291, inseto",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/01/03-PACOTE.md",
+          "blob": "78618101c5d295ceacdd16296bc8fb90c4cd6070",
+          "localizacao_condicional": "margem Ardeep / olaria e banco de argila de uso contemporâneo",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B03.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B1/01/03-PACOTE.md",
+        "finalidade": "Coleta muda → impureza → perda de seis peças. Oleira suspende insumo; coletor busca trecho lícito, Nelra pode recusar; inseto reage a presas em refúgio independente.",
+        "agentes": [
+          "Maerithra|especialista2|oleira, avalia qualidade e caixa",
+          "Edrivon|especialista1|coletor, acesso e meios",
+          "Nelra|plebeia1|trabalhadora, observou margem",
+          "centopeia monstruosa Média|tipo/exemplar condicional|MM p287/f291, inseto"
+        ],
+        "meios_limites": "Comparar fragmento e amostra; se já basta, encerrar. Coletar até2kg na superfície ou faixa estável sem entrar no refúgio. Identificar natureza +7 quando aplicável, não prova técnica. Evitar criatura se amostra alternativa; não usar empatia (inseto sem Int). Se ameaça impede objetivo real, isolar com geometria efetiva ou recuar, combate opcional.",
+        "condicoes": "O→S150m→P900m, 18×12 células 1,5m, rampa, cota−1,5; AP cavidade natural protegida em 15–16,8–9, boca 1,5×1,5m, extensão3m, umidade/sombra/presas; não é masmorra nem nova ligação. Aceitar microhabitat subterrâneo como AP particular do pacote, não afirmar ocupação antes de ocorrência.",
+        "duracao_incerteza": "R=fornada perdida; 0–4h amostra; 4–12h possível retorno; dia seguinte troca/alternativa, 1–2d ativos.",
+        "recursos": "2,10km ida/volta, 28min a4,5 ou42min a3km/h, dobro se todo trecho 1/2. 1–2d ativos; água 4kg/d hipótese, ração 5PP/d; pagamento 5PP apenas acordado e realizado. Saída rampa antes de ficar bloqueada.",
+        "conflitos": "12m e escalada12m >9m, não garantir recuo se já na boca. 4PV, CA14, espada longa isolada +4 55%, mínimo4 dano em acerto normal, retaliação possível. Repouso dano atributo 1/d ou2 integral; se −6,6d/3 integrais. AP habitat basta para preparar ocorrência condicional; se não houver cavidade apta ou exemplar, a chave M fica indisponível, alternativa artesanal permanece.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "§3 amostra 2kg+recipiente M: 25,4–26,9+M, leve garantida M+demais incrementos≤11,1; uma ração+água 4,5kg adicional deixa margem≥6,6 menos recipiente; não somar água já presente. §3–4 base CA16, toque13, mov9m, Esconder-se/Furtividade/Saltar+6; centopeia +2 vs16 35%, dano1–5. Fort+4 CD10 sucesso75%; dois testes uma exposição 43,75% ao menos uma falha, se independentes e bônus constante. Des17→11 pior caso, recalcular CA/Ref/perícias e ataque. Cura+4 CD10 se ação e alcance legais, segundo teste a 1min; não impor autotratamento em ameaça.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B04",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B04.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/01-PACOTE.md",
+        "blob": "c9186459fd912d0dfccda14b40aa1b2cb2236107",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/04-PROVA-E-REGRAS.md",
+        "blob": "c6dec3892189f41b10462dada7c6bc897afef9a0"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+        "local_ap": "corredor a oeste de Secomber, margem norte do Delimbiyr",
+        "regra": "J→P→C→D→H ~195m por sentido; pastagem 12×9m, duas ovelhas na baixada, construção 3×3m com porta oeste e saída real; ramal AP não é ponte, Derideth ou C09.",
+        "bens": "Animais de criadores e cordeiro sob posse condicional de Gresk; não atribuir proprietário de toda região; os três animais não são três prêmios."
+      },
+      "referentes": [
+        {
+          "referente": "Sarela",
+          "tipo": "especialista1 conforme anexo",
+          "funcao": "criadora",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/01-PACOTE.md",
+          "blob": "c9186459fd912d0dfccda14b40aa1b2cb2236107",
+          "localizacao_condicional": "corredor a oeste de Secomber, margem norte do Delimbiyr",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B04.md"
+        },
+        {
+          "referente": "Vehr",
+          "tipo": "especialista1 conforme anexo",
+          "funcao": "condutor",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/01-PACOTE.md",
+          "blob": "c9186459fd912d0dfccda14b40aa1b2cb2236107",
+          "localizacao_condicional": "corredor a oeste de Secomber, margem norte do Delimbiyr",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B04.md"
+        },
+        {
+          "referente": "Toman",
+          "tipo": "especialista1 conforme anexo",
+          "funcao": "criador vizinho",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/01-PACOTE.md",
+          "blob": "c9186459fd912d0dfccda14b40aa1b2cb2236107",
+          "localizacao_condicional": "corredor a oeste de Secomber, margem norte do Delimbiyr",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B04.md"
+        },
+        {
+          "referente": "Gresk",
+          "tipo": "goblin combatente1",
+          "funcao": "indivíduo próprio, posse do cordeiro, MM p148/f152",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/01-PACOTE.md",
+          "blob": "c9186459fd912d0dfccda14b40aa1b2cb2236107",
+          "localizacao_condicional": "corredor a oeste de Secomber, margem norte do Delimbiyr",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B04.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B1/02/01-PACOTE.md",
+        "finalidade": "Trovoada → dispersão de três animais → Gresk retém um vivo por necessidade; criadores procuram lote; Gresk busca alimento e pode ir embora ou abater, sem facção.",
+        "agentes": [
+          "Sarela|especialista1 conforme anexo|criadora",
+          "Vehr|especialista1 conforme anexo|condutor",
+          "Toman|especialista1 conforme anexo|criador vizinho",
+          "Gresk|goblin combatente1|indivíduo próprio, posse do cordeiro, MM p148/f152"
+        ],
+        "meios_limites": "Rastrear+6 e verificar marcas/propriedade; restituição por conversa se idioma/gesto viável e compromisso real; alimento lícito ou alternativa voluntária não concede controle. Duas ovelhas podem ser conduzidas sem Gresk; Adestrar treinado não consta de seq2, empatia+2 não é ordem; não presumir rebanho obediente.",
+        "condicoes": "J→P→C→D→H ~195m por sentido; pastagem 12×9m, duas ovelhas na baixada, construção 3×3m com porta oeste e saída real; ramal AP não é ponte, Derideth ou C09.",
+        "duracao_incerteza": "t0 dispersão; 1–2h contagem e busca, tarde/noite nova busca, 0,5–2d ativos; não congelar posse.",
+        "recursos": "390m ida/volta, 5,2min a4,5km/h ou7,8min a3, barro dobra porção difícil; 0,5–2d; não existe pouso no ramal. Corda emprestada só se Vehr/Toman consentem, carga e retorno abaixo.",
+        "conflitos": "Não transformar fome em licença de extermínio; Gresk pode ceder, fugir sem opor ou já perder posse. Sem língua comum, usar gestos inequívocos ou mediador realmente presente; recusar ingresso no abrigo se risco alto; saída H→J, não perseguição obrigatória.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "§5/anexo 04 CA16 base, goblin +2 acerta35%, +3 acerta40%; espada isolada+4 vs CA15 50%; duas armas +0/−4 30%/10% somente ataque total legal. 2d ração+água 9kg →32,4–33,9 leve, margem≥4,1; corda5 extra →37,4–38,9 cruza limite, manter carga leve retirando pelo menos0,9kg do incremento garantidamente, sem atribuir estoque transferido. Nunca deduzir autoria de marca/pegada.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B05",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B05.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/02-PACOTE.md",
+        "blob": "0aa4102f2fd6e0fdfb59cb6f3dcf6852fb1b39ea",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/04-PROVA-E-REGRAS.md",
+        "blob": "c6dec3892189f41b10462dada7c6bc897afef9a0"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+        "local_ap": "corredor oriental de Secomber / propriedade de beneficiamento",
+        "regra": "J→Y45m→anexo A9m, saída W externa; porta oeste, fresta norte0,75×0,45m, sul0,3m não saída presumida. AP depressão quente/úmida 20×30m a~60m, talude1m, juncos, presas pequenas; escolher no corredor oriental sítio distinto de C14, não declarar pântano canônico. Aceitar desenho ecológico como AP, ocorrência de um disperso só com período/habitat e evidência; sem colônia.",
+        "bens": "Propriedade, anexo, pátio e depressão AP; comprador é figurante, não novo indivíduo importante; sem vincular Meron/Nab ou outras unidades."
+      },
+      "referentes": [
+        {
+          "referente": "Nelis",
+          "tipo": "especialista1 conforme anexo",
+          "funcao": "titular do anexo, ferida condicional",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/02-PACOTE.md",
+          "blob": "0aa4102f2fd6e0fdfb59cb6f3dcf6852fb1b39ea",
+          "localizacao_condicional": "corredor oriental de Secomber / propriedade de beneficiamento",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B05.md"
+        },
+        {
+          "referente": "Arin",
+          "tipo": "especialista1 conforme anexo",
+          "funcao": "trabalhador, ferido condicional",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/02-PACOTE.md",
+          "blob": "0aa4102f2fd6e0fdfb59cb6f3dcf6852fb1b39ea",
+          "localizacao_condicional": "corredor oriental de Secomber / propriedade de beneficiamento",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B05.md"
+        },
+        {
+          "referente": "stirge",
+          "tipo": "tipo/exemplar condicional",
+          "funcao": "MM p235/f239, besta mágica Miúda",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/02-PACOTE.md",
+          "blob": "0aa4102f2fd6e0fdfb59cb6f3dcf6852fb1b39ea",
+          "localizacao_condicional": "corredor oriental de Secomber / propriedade de beneficiamento",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B05.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B1/02/02-PACOTE.md",
+        "finalidade": "Transferência de trabalho → resíduos/abrigo → ataques e abandono; Nelis protege atividade, Arin recupera se repousar; comprador pode desistir, exemplar busca sangue e pode partir.",
+        "agentes": [
+          "Nelis|especialista1 conforme anexo|titular do anexo, ferida condicional",
+          "Arin|especialista1 conforme anexo|trabalhador, ferido condicional",
+          "stirge|tipo/exemplar condicional|MM p235/f239, besta mágica Miúda"
+        ],
+        "meios_limites": "Observar externamente, isolar pessoas, transferir trabalho; fechar frestas somente após saída comprovada e pessoas fora. Não prometer vedação ou atacar no beiral sem alcance. Stirge toque+7, adesão e dreno conforme §3; empatia−2 (Int1) não controle instantâneo. Tratar feridos por regras, não inventar doença ou cura.",
+        "condicoes": "J→Y45m→anexo A9m, saída W externa; porta oeste, fresta norte0,75×0,45m, sul0,3m não saída presumida. AP depressão quente/úmida 20×30m a~60m, talude1m, juncos, presas pequenas; escolher no corredor oriental sítio distinto de C14, não declarar pântano canônico. Aceitar desenho ecológico como AP, ocorrência de um disperso só com período/habitat e evidência; sem colônia.",
+        "duracao_incerteza": "dois antecedentes separados, um no dia anterior, outro recente; 1–3d ativos; dano Con só se antecedentes AP validamente instanciados.",
+        "recursos": "108m ida/volta, 1,44min a4,5 ou2,16 a3; aguardar apenas em posição segura; sem cama no toldo. 1–3d, ração/água; placa/escada de Nelis, não transferir propriedade; retornar J ao apoio comprovado. Se exemplar já saiu, fechar com autorização, não repetir.",
+        "conflitos": "Voo12m supera 9m e alcance vertical; não indicar luta solo. Se frio/seco ou depressão incompatível, excluir ameaça dependente, não inventar inseto novo. Preservar possibilidade de atividade externa já resolvida sem XP.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "§5 toque+7 vs13 75%; espada+4 vs CA16 45%, vs aderido CA12 65%; se acerto normal, 7/8 de dano≥5. Agarrar PJ+4 vs aderido+1, 264/400=66% com empate pelo maior modificador, conforme contexto. Dreno Con14→10 (4) PV10→8; até Con7 (7) PV6, sem Fort; após dreno até desprender, revalidar dano acumulado, não aplicar limite fixo de4 quando dado ultrapassa. Con12→8 dos trabalhadores PV3→1; Con9 ainda mod−1. 4 pontos recuperação4d ou2 integrais; sem cama garantida. Carga base leve; escada exige duas mãos/alcance, não pressupor kit.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B06",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B06.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/03-PACOTE.md",
+        "blob": "87642ba3b2a7baa240c2932908921bf56c69e481",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/04-PROVA-E-REGRAS.md",
+        "blob": "c6dec3892189f41b10462dada7c6bc897afef9a0"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+        "local_ap": "núcleo de Secomber / imóvel de trabalho comum",
+        "regra": "Pátio P→depósito D→divisão S, ≤20m um sentido; porta comum madeira dureza5/PV15/CD18, janela sem passagem; AP imóvel corrente em setor habitado, não templo/C09/C14. Proprietário autoriza inspeção ou fechamento; não criar autoridade local.",
+        "bens": "Depósito e pátio AP separados de B2-04 rural, bens de administração/trabalho; ordem residual não autoriza inventar criador."
+      },
+      "referentes": [
+        {
+          "referente": "Senn",
+          "tipo": "especialista1 conforme anexo",
+          "funcao": "administradora, chaves e material",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/03-PACOTE.md",
+          "blob": "87642ba3b2a7baa240c2932908921bf56c69e481",
+          "localizacao_condicional": "núcleo de Secomber / imóvel de trabalho comum",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B06.md"
+        },
+        {
+          "referente": "Tav",
+          "tipo": "especialista1 conforme anexo",
+          "funcao": "pedreiro, ferimento condicional",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/03-PACOTE.md",
+          "blob": "87642ba3b2a7baa240c2932908921bf56c69e481",
+          "localizacao_condicional": "núcleo de Secomber / imóvel de trabalho comum",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B06.md"
+        },
+        {
+          "referente": "Miren",
+          "tipo": "especialista1 conforme anexo",
+          "funcao": "vendedora vizinha",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/03-PACOTE.md",
+          "blob": "87642ba3b2a7baa240c2932908921bf56c69e481",
+          "localizacao_condicional": "núcleo de Secomber / imóvel de trabalho comum",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B06.md"
+        },
+        {
+          "referente": "esqueleto de combatente humano",
+          "tipo": "tipo/exemplar condicional",
+          "funcao": "MM p117/f121, ordem residual",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B1/02/03-PACOTE.md",
+          "blob": "87642ba3b2a7baa240c2932908921bf56c69e481",
+          "localizacao_condicional": "núcleo de Secomber / imóvel de trabalho comum",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B06.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B1/02/03-PACOTE.md",
+        "finalidade": "Abertura de divisão antiga → ferimento e interdição; Senn pondera vedar ou abandonar; Tav avisa e Miren protege vizinhos; guarda residual permanece sob ordem limitada.",
+        "agentes": [
+          "Senn|especialista1 conforme anexo|administradora, chaves e material",
+          "Tav|especialista1 conforme anexo|pedreiro, ferimento condicional",
+          "Miren|especialista1 conforme anexo|vendedora vizinha",
+          "esqueleto de combatente humano|tipo/exemplar condicional|MM p117/f121, ordem residual"
+        ],
+        "meios_limites": "Observar de fora, retirar pessoas e estabelecer barreira real com material consentido; se isso basta, não enfrentar. Guarda não persegue fora da ordem; não lhe atribuir inteligência, diálogo ou resposta à luz solar. Usar RD5/contundente, crítico imune. Não declarar barreira por placa/porta apenas encostada.",
+        "condicoes": "Pátio P→depósito D→divisão S, ≤20m um sentido; porta comum madeira dureza5/PV15/CD18, janela sem passagem; AP imóvel corrente em setor habitado, não templo/C09/C14. Proprietário autoriza inspeção ou fechamento; não criar autoridade local.",
+        "duracao_incerteza": "t0 abertura/ferimento, horas aviso, dia seguinte decisão de vedar ou buscar auxílio, 1–3d; não repor guarda se destruída.",
+        "recursos": "≤40m dentro do imóvel; 300m ida/volta é ensaio AP, 4min a4,5 ou6min a3km/h se 300m total (texto anterior 12min corresponde a 600m a3). Medir trajeto real. Trabalho2–4h se material e mão de obra, 1–3d ativos. Alojamento e cura condicionais, recuo pelo pátio.",
+        "conflitos": "Sem meios de fechamento, desistir e informar. Não inventar fonte de ordem/necromante, não destruir por luz, não premiar mero fechamento que evita guarda. Estabelecer saída aberta antes de aproximação.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "§5 corrigir cálculo dimensional 300m ida/volta=0,3km/3=0,1h=6min; se 300m por sentido,12min. CA16 vs esqueleto+1=30%. Espada isolada+4 vs15=50%, 1d8+3–5 truncado0,0,1,2,3,4,5,6, média2,625 por acerto, só d8=8 mata 6PV em 1 golpe. Bordão não consta garantido: se adquirido/emprestado, 2kg, duas mãos 1d6+4 passa RD, 5/6 de dano≥6 por acerto; não usar 2 golpes. Tav1/3 PV se antecedente válido, Cura não regenera.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B2-01",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B2-01.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+        "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/SUL.md",
+        "blob": "fa7ca981181404add3f345975d5052f09cc94270",
+        "local_ap": "Portal de Baldur / cidade baixa, pátio de transbordo",
+        "regra": "Pátio AP na cidade baixa, A/B saídas para rua, projeção 1,5×1,5m e faixa de exclusão distintas; 200kg a3m, aparelho singular sem multiplicador. Não confundir guarda urbana, duques e Punho Flamejante; sem licença de entrar em área privada.",
+        "bens": "Pátio, dispositivo, recibos e bens condicionais; autoridade regional já Atlas, não emitir agente público local."
+      },
+      "referentes": [
+        {
+          "referente": "Ivara Nent",
+          "tipo": "especialista2",
+          "funcao": "contratante e ordem de interdição",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+          "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+          "localizacao_condicional": "Portal de Baldur / cidade baixa, pátio de transbordo",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-01.md"
+        },
+        {
+          "referente": "Rul Carden",
+          "tipo": "ladino4 ND4",
+          "funcao": "oposição própria e recibos",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+          "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+          "localizacao_condicional": "Portal de Baldur / cidade baixa, pátio de transbordo",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-01.md"
+        },
+        {
+          "referente": "Darven",
+          "tipo": "combatente3 ND2",
+          "funcao": "oposição própria condicional",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+          "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+          "localizacao_condicional": "Portal de Baldur / cidade baixa, pátio de transbordo",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-01.md"
+        },
+        {
+          "referente": "Teren",
+          "tipo": "plebeu1",
+          "funcao": "trabalhador e advertência",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+          "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+          "localizacao_condicional": "Portal de Baldur / cidade baixa, pátio de transbordo",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-01.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+        "finalidade": "Manutenção atrasada e retenção de pagamento → ordem/interdição contrariada → operação perigosa; Ivara pode parar, Rul manipula registro e turno, Darven decide se coage, Teren informa.",
+        "agentes": [
+          "Ivara Nent|especialista2|contratante e ordem de interdição",
+          "Rul Carden|ladino4 ND4|oposição própria e recibos",
+          "Darven|combatente3 ND2|oposição própria condicional",
+          "Teren|plebeu1|trabalhador e advertência"
+        ],
+        "meios_limites": "Reconhecer fenda, alertar e interdição pelo titular; mover pessoas para fora da projeção sem entrar sob caixote; preservar recibo por consentimento e testemunho. Se coação cessa, não fabricar combate. Rul e Darven só dois componentes se ambos opõem efetivamente; se encontro conjunto, NE não é ND de cada.",
+        "condicoes": "Pátio AP na cidade baixa, A/B saídas para rua, projeção 1,5×1,5m e faixa de exclusão distintas; 200kg a3m, aparelho singular sem multiplicador. Não confundir guarda urbana, duques e Punho Flamejante; sem licença de entrar em área privada.",
+        "duracao_incerteza": "1–3d, risco do içamento só enquanto ordem, carga e operação realmente existem; cessar se paralisação resolve.",
+        "recursos": "Saídas A/B; 1–3d; refeição3PP/d, cama5PP/noite,3d/2n19PP se oferta; restituição8PP às vítimas não prêmio; inspeção 3PP/d só se contrato/meios. Sem demanda de carga nem cidade garantida na janela.",
+        "conflitos": "Mesmo dano médio de furtivo excede PV10, 2d6 queda pode incapacitar; evitar expor PJ inicial a dois oponentes. Níveis 4–7 indicativos; seq2 só contraprova, revalidar ficha futura; saída antecipada e denúncia legítima sem combate.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "Prova 04 §3 prevalece: projeção limitada 1,5×1,5, 200kg a3m 2d6 conforme cenário, não espalhar dano a todos; sem CD inventada. Arremesso das clavas corrigido conforme anexo. Seq2: 200kg não é carga portátil (teto115), não operar içamento nem assumir controle de carga suspensa com For16; embora arrasto nominal 575kg em solo ideal, não se aplica a içamento. Rul+6 vs16=55%, furtivo médio10,5 antes crítico; Darven+5=50%, médio4,5. Inimigo predileto humano +2 dano e perícias específicas, não ataque; não usar furtivo do inimigo sem condições.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B2-02",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B2-02.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+        "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/SUL.md",
+        "blob": "fa7ca981181404add3f345975d5052f09cc94270",
+        "local_ap": "Elturel / margem de trabalho do Chionthar",
+        "regra": "AP seção marginal z0,3 depressão D, G passagem, P refúgio e E escarpa3m; H alto, F árvore. Mesma margem, não entrar no rio principal; distinguir autoridade de Dhelt/Cavaleiros do Inverno de trabalhador.",
+        "bens": "Margem, cestos, fardos, corda e árvore AP; cinco pessoas, duas fichas tipo não IDs; notícia só por observação/aviso."
+      },
+      "referentes": [
+        {
+          "referente": "Vessa Lor",
+          "tipo": "especialista2",
+          "funcao": "lavadeira, evacuação",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+          "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+          "localizacao_condicional": "Elturel / margem de trabalho do Chionthar",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-02.md"
+        },
+        {
+          "referente": "Edrin Avas",
+          "tipo": "plebeu2",
+          "funcao": "carregador e fardos",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+          "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+          "localizacao_condicional": "Elturel / margem de trabalho do Chionthar",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-02.md"
+        },
+        {
+          "referente": "Irna",
+          "tipo": "especialista1",
+          "funcao": "pessoa em terra alta, corda",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+          "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+          "localizacao_condicional": "Elturel / margem de trabalho do Chionthar",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-02.md"
+        },
+        {
+          "referente": "Trabalhadora A",
+          "tipo": "tipo plebeu1",
+          "funcao": "pessoa independente",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+          "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+          "localizacao_condicional": "Elturel / margem de trabalho do Chionthar",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-02.md"
+        },
+        {
+          "referente": "Trabalhadora B",
+          "tipo": "tipo plebeu1",
+          "funcao": "pessoa independente",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+          "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+          "localizacao_condicional": "Elturel / margem de trabalho do Chionthar",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-02.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+        "finalidade": "Elevação de água → via baixa ameaçada → saída ou isolamento; Irna alerta, Vessa conduz, Edrin decide deixar bens; corrente não espera PJ.",
+        "agentes": [
+          "Vessa Lor|especialista2|lavadeira, evacuação",
+          "Edrin Avas|plebeu2|carregador e fardos",
+          "Irna|especialista1|pessoa em terra alta, corda",
+          "Trabalhadora A|tipo plebeu1|pessoa independente",
+          "Trabalhadora B|tipo plebeu1|pessoa independente"
+        ],
+        "meios_limites": "Alerta/retirada precoce antes de G fechar; 33m×2/6=11 movimentos=6 rodadas duplas (~36s), abaixo de 5min se aviso no início; deixar cestos. Se via fecha, P/E, corda de Irna se firme e disponível; 3+3+3=9m, sobra6m. CD15 escarpa seca ou20 molhada, nó CD10, apoio real. Não exigir descida do PJ ou nadar para salvar fardos.",
+        "condicoes": "AP seção marginal z0,3 depressão D, G passagem, P refúgio e E escarpa3m; H alto, F árvore. Mesma margem, não entrar no rio principal; distinguir autoridade de Dhelt/Cavaleiros do Inverno de trabalhador.",
+        "duracao_incerteza": "0–30min conforme tabela §3: minuto2 lâmina0,45m, minuto5 0,75 cobre G, minuto10 1,2; 1–3d recuperação/trabalho; não reiniciar cheia.",
+        "recursos": "F→H ~27m, não distância regional; refeição3PP/d, pouso5PP/noite, 3d/2n19PP; corda 1PO/5kg se aquisição necessária. Saída pela cota alta enquanto segura, se isolado solicitar ajuda sem assegurar prestador.",
+        "conflitos": "Saída seca antecipada é via preferencial, não prova de prêmio. Corrente rápida ou nova cota encerra via, não inventar salvamento. Edrin pode deixar fardos (3kg restante), trabalhadora B larga cesto, cada pessoa age por si; evitar resgate forçado.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "Seq2 Escalar+2: CD15 40% e CD20 15%, com corda+parede CD5 (ou CD0 com nós/apoio; molhado +5 se condição), escolher10 só quando permitido. 9m/4=2,25m por ação, em grade 1,5m → duas ações para 3m; falta mão livre impede transportar adulto escalando. Natação+1: CD10 60%, CD15 35%, CD20 10%; movimento máximo4,5m/rodada completa < corrente6m, impossível progredir contra ela na linha de fluxo sem outro meio. Fôlego Con14 até28 rodadas antes de consumo adicional por ações; não confundir estabilizar e respirar. Corda extra5kg deixa≥8,1 de margem leve; corpo de adulto é carga distinta. Vessa Escalar+7 com corda conforme anexo; F–H ~27m; Arin de B05 não é Irna.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B2-03",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B2-03.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+        "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/COSTA.md",
+        "blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e",
+        "local_ap": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+        "regra": "Trecho AP junto ao Caminho do Comércio e vegetação temperada, mesma margem/retorno validado ao Vau, não Floresta das Brumas ou C09. Desvio/saídas A/B, posição C apenas quando segura; verificar tração e solo, distância de investida24m não alcança A a29m no corte.",
+        "bens": "Carcaça distinta de mula de trabalho, carroça e carga sob proprietário; sem novo animal ou prêmio pela mula."
+      },
+      "referentes": [
+        {
+          "referente": "Hedd Marr",
+          "tipo": "plebeu2",
+          "funcao": "proprietário, carga e tração",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+          "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+          "localizacao_condicional": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-03.md"
+        },
+        {
+          "referente": "Sira",
+          "tipo": "especialista1",
+          "funcao": "lavradora, aviso e pessoas",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+          "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+          "localizacao_condicional": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-03.md"
+        },
+        {
+          "referente": "Vann",
+          "tipo": "especialista2",
+          "funcao": "caçador, rastros e decisão",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+          "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+          "localizacao_condicional": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-03.md"
+        },
+        {
+          "referente": "javali atroz",
+          "tipo": "tipo/exemplar condicional",
+          "funcao": "MM p15/f19 ND4",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+          "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+          "localizacao_condicional": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-03.md"
+        },
+        {
+          "referente": "mula de trabalho",
+          "tipo": "tipo/exemplar vivo",
+          "funcao": "MM p280/f284; não oponente",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+          "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+          "localizacao_condicional": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-03.md"
+        },
+        {
+          "referente": "mula morta",
+          "tipo": "bem/corpo distinto",
+          "funcao": "carcaça AP 400kg, não mula viva",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+          "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+          "localizacao_condicional": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-03.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+        "finalidade": "Morte ordinária da mula → carcaça junto ao caminho → animal atraído e carroça tombada; Hedd quer recuperar circulação, Sira avisa, Vann pode aceitar/recusar, javali age por alimento.",
+        "agentes": [
+          "Hedd Marr|plebeu2|proprietário, carga e tração",
+          "Sira|especialista1|lavradora, aviso e pessoas",
+          "Vann|especialista2|caçador, rastros e decisão",
+          "javali atroz|tipo/exemplar condicional|MM p15/f19 ND4",
+          "mula de trabalho|tipo/exemplar vivo|MM p280/f284; não oponente",
+          "mula morta|bem/corpo distinto|carcaça AP 400kg, não mula viva"
+        ],
+        "meios_limites": "Manter cães/crianças fora, sinalizar e desviar somente em caminho apto que resolve circulação, sem premiar guarda evitado. Remover carcaça/carroça somente se animal ausente e titular aceita, destino/tração real. Não obrigar caça; se ameaça persiste, retirar-se.",
+        "condicoes": "Trecho AP junto ao Caminho do Comércio e vegetação temperada, mesma margem/retorno validado ao Vau, não Floresta das Brumas ou C09. Desvio/saídas A/B, posição C apenas quando segura; verificar tração e solo, distância de investida24m não alcança A a29m no corte.",
+        "duracao_incerteza": "2–4d janela de referência, ameaça muda em minutos/horas; se resolvido antes, não repor. Trânsito contabilizado uma vez.",
+        "recursos": "4–9km por sentido AP, ida/volta 8–18km; a18km/d 0,44–1d, a9km/d0,89–2d; 2–4d de ração1–2PO se ofertadas, pouso comum5PP, refeição3PP alternativa à ração. Não somar trajeto se janela já inclui; não prometer Hedd4PP/d.",
+        "conflitos": "Voo não pertinente; animal 12m>9m e ferocidade, retiro por saída antes de aproximação, não sprint garantido. Desvio efetivo pode ser resolução sem morte só se superar impedimento material, não mera mudança de rota sem objetivo.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "§4 52PV CA15 e ferocidade; +12 vs16 85%, dano13–20, com 10PV seq2 deixa −3..−10 num único acerto normal, morte possível; investida+14 95%, não alcança além24m. Não indicar luta L1. Carcaça400kg >115 portátil; arrasto ideal 575kg mas condição ruim metade287,5<400, não garantir remoção. Mula padrão com capacidade publicada e carroça vazia200kg; não extrapolar peso/carroça/declive; se meio insuficiente retirar pessoas e pedir ação legítima. Correções 04 §3 (alcance, carga de mula, sinergia e idioma Vann/arremesso Hedd) prevalecem; não presumir companheiro.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B2-04",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B2-04.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+        "blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+        "local_ap": "Secomber rural / parada de reparos na via norte",
+        "regra": "AP 16×12, pátio, oficina, biombo, ramal e portinhola; não colidir com B06 urbano ou C09/C14; testemunho condicionado a linha de visão. Nenhuma jurisdição coercitiva extramuros presumida.",
+        "bens": "Parada e poste AP distintos do pátio B06; Arven Tahl ≠ Arven Hol por nome completo, ocupação, ficha, território e função; não fundir aliases."
+      },
+      "referentes": [
+        {
+          "referente": "Odran Pell",
+          "tipo": "guerreiro5 ND5",
+          "funcao": "veterano e oposição",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+          "blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+          "localizacao_condicional": "Secomber rural / parada de reparos na via norte",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-04.md"
+        },
+        {
+          "referente": "Kel Norn",
+          "tipo": "plebeu1",
+          "funcao": "suspeito, arco sem proficiência",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+          "blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+          "localizacao_condicional": "Secomber rural / parada de reparos na via norte",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-04.md"
+        },
+        {
+          "referente": "Arven Tahl",
+          "tipo": "plebeu1",
+          "funcao": "ferido, testemunho limitado",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+          "blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+          "localizacao_condicional": "Secomber rural / parada de reparos na via norte",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-04.md"
+        },
+        {
+          "referente": "Dina",
+          "tipo": "especialista1",
+          "funcao": "testemunha da retirada da flecha",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+          "blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+          "localizacao_condicional": "Secomber rural / parada de reparos na via norte",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-04.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+        "finalidade": "Disputa de passagem → tiro de Odran → atribuição errada a Kel; Odran teme crédito, pode reparar ou negar; Dina conhece parte, Arven quer segurança, Kel sair.",
+        "agentes": [
+          "Odran Pell|guerreiro5 ND5|veterano e oposição",
+          "Kel Norn|plebeu1|suspeito, arco sem proficiência",
+          "Arven Tahl|plebeu1|ferido, testemunho limitado",
+          "Dina|especialista1|testemunha da retirada da flecha"
+        ],
+        "meios_limites": "Afastar ferido/cessar agressão, obter testemunho de Dina e confrontar relato/posição. Marca não é autoria; prova suficiente encerra. Acesso privado consentido, denúncia a autoridade efetiva se identificada. Retirada por ramal ou portinhola sem duelo imposto.",
+        "condicoes": "AP 16×12, pátio, oficina, biombo, ramal e portinhola; não colidir com B06 urbano ou C09/C14; testemunho condicionado a linha de visão. Nenhuma jurisdição coercitiva extramuros presumida.",
+        "duracao_incerteza": "2–5d, discussão pode acabar em minutos; consentimento e testemunho não congelados.",
+        "recursos": "4–10km por sentido, 8–20km a18km/d0,44–1,11d ou9km/d0,89–2,22d; 5d/4n35PP se oferta; Odran até5PO reparação se aceita, não recompensa garantida.",
+        "conflitos": "Sem agressão nem oposição efetiva, resolução social comum não XP. Odran pode reconhecer dívida sem confronto; proteger saída antes de investigação, evitar duelo solo e assumir que retaliação cessou só após fato.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "Prevalece 04 §3: distâncias 4,5m vítima,6m poste,3m lateral suspeito; broquel não penaliza arco, perde bônus no turno de uso descrito; Tiro Certeiro alias de Tiro à Queima-Roupa, +1 ataque/dano até9m. Arven Tahl 2/4PV antecedente, não Arven Hol de B2-05; Cura só estabiliza. Odran+8 vs16=65%, dano médio6,5; arco +8=65%, perto+9=70%. Inimigo predileto humano de PJ não altera ataque. Não pressupor PV futuros.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B2-05",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B2-05.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+        "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/NORTE.md",
+        "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51",
+        "local_ap": "Sundabar / depósito extramuros",
+        "regra": "AP grade24×18, portão sul e portinhola, nicho natural 4,5×3m com vão1,8×1,5m, inflexão sem linha, não mina/Cidade de Baixo. Aceitar AP só se relevo firme e abertura apta, rota exterior independente. Fareja metal27m, portão–fenda~21m, porta não segurança.",
+        "bens": "Quatro caixas 8kg cada, dois lotes15kg, seis sucatas2kg; não duplicar bens/custo, nomes distintos de B2-04."
+      },
+      "referentes": [
+        {
+          "referente": "Dorrim",
+          "tipo": "anão do escudo especialista2",
+          "funcao": "titular, sucata própria",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+          "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+          "localizacao_condicional": "Sundabar / depósito extramuros",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-05.md"
+        },
+        {
+          "referente": "Arven Hol",
+          "tipo": "especialista1",
+          "funcao": "coletor e responsabilidade de peças",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+          "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+          "localizacao_condicional": "Sundabar / depósito extramuros",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-05.md"
+        },
+        {
+          "referente": "Nara",
+          "tipo": "plebeia1",
+          "funcao": "ajudante e avistamento",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+          "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+          "localizacao_condicional": "Sundabar / depósito extramuros",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-05.md"
+        },
+        {
+          "referente": "monstro da ferrugem",
+          "tipo": "tipo/exemplar condicional",
+          "funcao": "MM pp203–204/f207–208 ND3",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+          "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+          "localizacao_condicional": "Sundabar / depósito extramuros",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-05.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+        "finalidade": "Ferramentas corroídas → atração por metal → abrigo acessível; Dorrim negocia sucata, Arven protege bens de clientes, Nara avisa; criatura busca metal e pode sair.",
+        "agentes": [
+          "Dorrim|anão do escudo especialista2|titular, sucata própria",
+          "Arven Hol|especialista1|coletor e responsabilidade de peças",
+          "Nara|plebeia1|ajudante e avistamento",
+          "monstro da ferrugem|tipo/exemplar condicional|MM pp203–204/f207–208 ND3"
+        ],
+        "meios_limites": "Remover pessoas e caixas uma por vez por via desimpedida; sucata 12kg autorizada só por Dorrim e não peças de terceiros; separar caminho e criatura, deixar equipamento se risco. Não entrar no nicho, não atrair automaticamente, verificar autoridade de bens.",
+        "condicoes": "AP grade24×18, portão sul e portinhola, nicho natural 4,5×3m com vão1,8×1,5m, inflexão sem linha, não mina/Cidade de Baixo. Aceitar AP só se relevo firme e abertura apta, rota exterior independente. Fareja metal27m, portão–fenda~21m, porta não segurança.",
+        "duracao_incerteza": "1–3d, horas/rodadas conforme presença, estoque e saída; não repor exemplar.",
+        "recursos": "3d/2n19PP; sucata12kg/6PP acordados, não mercado universal; caixa/cesto e corda existentes de titular só se anuência; saída sul ou portinhola, sem exploração subterrânea.",
+        "conflitos": "12m>9m; metal do PJ também atrai, não garantir fuga em linha reta. Se não há fenda/saída material, restringir instância dependente, sem transferir para mina. Isolar pessoas/estoque pode encerrar sem combate e sem reentrada.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "04 §3 prevalece: Dorrim martelo leve marcial sem proficiência, ataque−2 (=1+1−4), arremesso−3, 1d4+1, incremento6m; desarmado+2. Monstro toque+3 vs13=55%, mordida−2 vs16=15% quando legal, corroer metal conforme MM e Reflexos CD17 de item mágico quando aplicável; não perde todo inventário nem couro. Caixa8+cesto1=9kg →32,4–33,9 leve, margem≥4,1; duas caixas+cesto17 →40,4–41,9 média, mov6m/ACP−3. Sucata12 + cesto1=13kg deixa≥0,1 leve antes de outras adições; não carregar junto com caixas.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    },
+    {
+      "unidade": "B2-06",
+      "proposta_pagina": "preparacao/producao/integracoes/IV-17/S1/B2-06.md",
+      "proprietario_alvo": "Aventuras",
+      "operacao": "propor página secundária distinta; central determina caminho e emissão oficial",
+      "origem": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+        "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "territorio": {
+        "proprietario": "Atlas",
+        "ref_existente": "atlas/regioes/NORTE.md",
+        "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51",
+        "local_ap": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+        "regra": "AP colinas temperadas compatíveis MM, recinto, duas entradas e saídas sul/norte, propriedade e ramal distintos da cidade; saída do exemplar para terreno apto, não autoridade universal da Liga; não pressupor comprador ou ingresso na cidade.",
+        "bens": "Recinto, dispositivo, grifo, contrato e custódia AP; dois tipos de auxiliares sem duplicação; indivíduo único, estados ferido/recuperado não novos seres."
+      },
+      "referentes": [
+        {
+          "referente": "Seln Arvath",
+          "tipo": "ranger5 ND5",
+          "funcao": "guia, custódia e oposição condicional",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+          "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+          "localizacao_condicional": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-06.md"
+        },
+        {
+          "referente": "Neris",
+          "tipo": "especialista2",
+          "funcao": "titular/gestão do recinto conforme §1",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+          "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+          "localizacao_condicional": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-06.md"
+        },
+        {
+          "referente": "Leris",
+          "tipo": "especialista1 meio-elfa",
+          "funcao": "agente próprio, não aliado compulsório",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+          "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+          "localizacao_condicional": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-06.md"
+        },
+        {
+          "referente": "Tavar Morn",
+          "tipo": "especialista2",
+          "funcao": "negociação e comprador condicionado",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+          "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+          "localizacao_condicional": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-06.md"
+        },
+        {
+          "referente": "auxiliares",
+          "tipo": "tipo plebeu1",
+          "funcao": "dois rurais/dois de transporte, não duplicar efetivo",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+          "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+          "localizacao_condicional": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-06.md"
+        },
+        {
+          "referente": "grifo",
+          "tipo": "tipo/exemplar condicional",
+          "funcao": "MM pp153–154/f157–158 ND4, Int5",
+          "existencia": "AP de preparação no período 1372; presença/estado/posse não ocorridos",
+          "origem": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+          "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+          "localizacao_condicional": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+          "prova": "documental: nome, papel, ficha/bloco ou descrição da fonte no pacote; sem comprovação física em jogo; não fundir mero homônimo",
+          "identidade": "sem código emitido; espécie/tipo não constitui indivíduo adicional; ficha única por indivíduo no pacote/anexo",
+          "conhecimento": "apenas os limites e canais do dossiê §agentes e situações; não comunicar segredo ao jogador",
+          "proprietario": "Atlas (proposta; ficha remissiva única)",
+          "remissao": "B2-06.md"
+        }
+      ],
+      "processo": {
+        "proprietario": "Núcleos (proposta; processo local, não criar núcleo desnecessário)",
+        "origem": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+        "finalidade": "Achado ferido e recuperação antecedente condicionais → custódia financiada → conflito de destino/consentimento; Seln quer solução, Neris mantém recinto, Leris/Tavar decidem conforme meios, grifo tem autonomia.",
+        "agentes": [
+          "Seln Arvath|ranger5 ND5|guia, custódia e oposição condicional",
+          "Neris|especialista2|titular/gestão do recinto conforme §1",
+          "Leris|especialista1 meio-elfa|agente próprio, não aliado compulsório",
+          "Tavar Morn|especialista2|negociação e comprador condicionado",
+          "auxiliares|tipo plebeu1|dois rurais/dois de transporte, não duplicar efetivo",
+          "grifo|tipo/exemplar condicional|MM pp153–154/f157–158 ND4, Int5"
+        ],
+        "meios_limites": "Recuperar antecedente §1 só se estabilização, transporte e repouso plausíveis; não iniciar estado impossível. Negociar guarda/consentimento; se disputa cessa por financiamento ou desistência, encerrar, sem obrigar treino/libertação. Separar pessoas de alcance, saída pedestre independente; animal não é companheiro nem responde Empatia (Int5), treino só atitude amigável +6 semanas +CD25.",
+        "condicoes": "AP colinas temperadas compatíveis MM, recinto, duas entradas e saídas sul/norte, propriedade e ramal distintos da cidade; saída do exemplar para terreno apto, não autoridade universal da Liga; não pressupor comprador ou ingresso na cidade.",
+        "duracao_incerteza": "2–5d locais, reservas alimentação2d e 8PP/d se contratadas, comprador só após notícia; não seis semanas de treino ou captura retroativa como fato.",
+        "recursos": "4–12km por sentido, 8–24km a18km/d0,44–1,33d ou9km/d0,89–2,67d; 5d/4n35PP +2PO se ingresso devido=5,5PO, não cobrar duas vezes; alimentação 8PP/d do titular se contratada. Não levar a carga viva com Aelar.",
+        "conflitos": "Grifo não oponente por natureza; não iniciar se transferência/custódia não demonstrável, não inventar captura ou magia. PJ 10PV não prova resistência ao grifo; se risco, recusar sem impor duelo. Oposição de Seln e grifo só se ambas reais e distintas; guarda/pagamento não multiplicam.",
+        "ultimo_marco": null,
+        "estado": "preparado condicional, não processado",
+        "efeitos": "somente terminais e consequências efetivamente ocorridos; recusa, ação de terceiros, retirada e perda possíveis"
+      },
+      "preparacao": {
+        "proprietario": "Preparação",
+        "pressupostos": "04 §3 precedência: recuperação −3→4 em noite e +14/d×4=60 limitado59, somente sob condições e sem danos; primeiro socorro estabiliza, não PV. Arrasto ideal For16 575kg, ruim287,5 para 280 margem7,5, não rampa; plataforma440<650 e bruto790<862,5 nominal meia tração, não prova equipamento/solo. Porta reforçada CD23 vs For+4 10% tentativa, não contenção garantida; alvenaria30cm se escolhida dureza8/PV90 por seção. Rasgar 1d6+2 (bloco MM e SRD prevalecem sobre prosa 3d6+2), bote exige investida legal. Seln+8 vs16 65%, grifo mordida+11 80%, total médio esperado14,65 antes crítico; bote legal 24,9, suficiente para mostrar risco inicial. Voo24m; regra 3.5 voo com carga leve. Tiro Certeiro/Tiro Rápido e Passos Longos (NC2,2h) conforme anexo.",
+        "interfaces": "Atlas/Rotas, F-R02/CARGA, T09/T10, condições reais, sem D obrigatório"
+      },
+      "ids_emitidos": []
+    }
+  ],
+  "aliases": [
+    {
+      "a": "Arven Tahl",
+      "b": "Arven Hol",
+      "decisao": "distintos: nomes completos, papéis, fichas e territórios diferentes; B2-04 vs B2-05"
+    },
+    {
+      "a": "Arin",
+      "b": "Irna",
+      "decisao": "distintos: B05 vs B2-02; profissões, nomes e papéis diferentes"
+    },
+    {
+      "a": "Maranheterna",
+      "b": "Everlund",
+      "decisao": "mesmo lugar, Atlas NORTE; não Evereska"
+    },
+    {
+      "a": "Delimbiyr",
+      "b": "Rio Brilhante / Shining River",
+      "decisao": "mesmo rio, Atlas DELIMBIYR; estrada e rio arestas distintas"
+    },
+    {
+      "a": "Secomber",
+      "b": "Secombêr",
+      "decisao": "mesmo núcleo Atlas; B06 imóvel urbano e B2-04 parada rural não mesmo imóvel"
+    },
+    {
+      "a": "mula de trabalho",
+      "b": "mula morta",
+      "decisao": "referentes distintos B2-03; espécie comum não identidade"
+    },
+    {
+      "a": "Tiro à Queima-Roupa",
+      "b": "Tiro Certeiro",
+      "decisao": "alias de talento Point Blank Shot; Tiro Rápido distinto; não entidade"
+    },
+    {
+      "a": "Passos Largos",
+      "b": "Passos Longos",
+      "decisao": "alias de magia Longstrider; não novo poder"
+    }
+  ],
+  "centrais": "15 conferidos no índice Atlas blob 0e7d9e8bf0aa244b384b587779461d42a15e1685; nenhuma identidade central recriada, nenhum campo comum indispensável identificado no recorte. Intervenção de agente compartilhado fora das propostas exige recuperar proprietário. Aelar seq2 apenas remissão F; sem escrita de ficha."
+}

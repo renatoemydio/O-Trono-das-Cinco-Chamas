@@ -1,0 +1,1975 @@
+{
+  "reserva": "IV-17-S1-R01",
+  "base": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+  "regra": "Uma linha por componente, não por nível/variante/recompensa; 36 chaves (12 B1 + 24 B2), 12 M/R (5 B1 +7 B2), 24 H/C não valorados. XP base é aritmética da tabela, não oferta certificada nem atribuição. Para H/C null ≠ valor zero adjudicado. ND1/3: manter fração exata para divisão. XP candidato só nos níveis indicativos, referência seq2 de risco não é recomendação de acesso. Ausência de estado presente não vira impedimento de preparação se meio/condição definidos.",
+  "rows": [
+    {
+      "chave_origem": "IV-15-B1:B01a",
+      "unidade": "B01",
+      "ocorrencia": "B01a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/01-PACOTE.md",
+        "blob": "41667b0cc06eb29f30374cd94b32dca990b4c88f",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM pp36–42, p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+        "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+      },
+      "objetivo_oposicao": "resgate material independente",
+      "referente": "Berun",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B01a",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": null,
+        "2": null,
+        "3": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "efeito de b; simples aviso, terceiro, movimento",
+      "relacao_outros_desafios": [
+        "B01b"
+      ],
+      "superacoes": "rolar/libertar, apoiar marcha, sinalizar para auxílio real",
+      "condicao": "aprisionamento real e auxílio decisivo",
+      "acesso_retirada": "Ressa/voz/rastros; E→P 600m, P→C 120m; matriz 16×12, cota -3m, rampa oeste. AP: ponto de coleta e cava de trabalho a partir do ramal habitado de Ardeep, não o bosque canônico nem local da biografia. Não usar setor privado sem anuência; rota pedestre de retorno pela mesma trilha. Volta C→P→E, 1,44 km total a 4,5 km/h ≈19,2min, a 3km/h 28,8min; em terreno 1/2 dobrar trecho afetado. Apoio real além de E não inventado. Corda 1 PO/5kg se comprada; 5PP/d ração; abrigo, água e comprador não garantidos. Se removido por outros, encerrar.",
+      "territorio": "margem Ardeep / via de serviço da clareira de partida",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "A=acidente, A+1h ausência; A+2h busca; A+3h comprador se compromisso vigente; 0,5–1,5d, não morte cronometrada.",
+      "duracao_custos_recursos": "Volta C→P→E, 1,44 km total a 4,5 km/h ≈19,2min, a 3km/h 28,8min; em terreno 1/2 dobrar trecho afetado. Apoio real além de E não inventado. Corda 1 PO/5kg se comprada; 5PP/d ração; abrigo, água e comprador não garantidos. Se removido por outros, encerrar.",
+      "risco": "Lobo +3 vs CA16 acerta40%; 2–7PV, derrubar +1 contra For+3, 15m>9m; não tentar corrida como fuga garantida. Cura CD15 não regenera PV. 10 PV seq2; se não há margem/apoio, só reconhecimento/aviso, não declarar resgate. Uma vitória antecipada encerra.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "aprisionamento real e auxílio decisivo; confirmar estado efetivo, ficha, acesso/saída e meios; excluir efeito de b; simples aviso, terceiro, movimento. Não adjudicado.",
+      "evidencia_pagina": "B01.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B01b",
+      "unidade": "B01",
+      "ocorrencia": "B01b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/01-PACOTE.md",
+        "blob": "41667b0cc06eb29f30374cd94b32dca990b4c88f",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "MM p279/f283"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+        "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+      },
+      "objetivo_oposicao": "oposição real do lobo ao resgate",
+      "referente": "lobo",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B01b",
+      "nd": 1,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": 300,
+        "2": 300,
+        "3": 300
+      },
+      "xp_referencia_seq2_aritmetico": 300,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "avistamento, guarda evitado, animal sai, terceiro",
+      "relacao_outros_desafios": [
+        "B01a"
+      ],
+      "superacoes": "dissuasão efetiva, posição/afastamento que resolve oposição, combate legal",
+      "condicao": "habitat e oposição real superada",
+      "acesso_retirada": "Ressa/voz/rastros; E→P 600m, P→C 120m; matriz 16×12, cota -3m, rampa oeste. AP: ponto de coleta e cava de trabalho a partir do ramal habitado de Ardeep, não o bosque canônico nem local da biografia. Não usar setor privado sem anuência; rota pedestre de retorno pela mesma trilha. Volta C→P→E, 1,44 km total a 4,5 km/h ≈19,2min, a 3km/h 28,8min; em terreno 1/2 dobrar trecho afetado. Apoio real além de E não inventado. Corda 1 PO/5kg se comprada; 5PP/d ração; abrigo, água e comprador não garantidos. Se removido por outros, encerrar.",
+      "territorio": "margem Ardeep / via de serviço da clareira de partida",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "A=acidente, A+1h ausência; A+2h busca; A+3h comprador se compromisso vigente; 0,5–1,5d, não morte cronometrada.",
+      "duracao_custos_recursos": "Volta C→P→E, 1,44 km total a 4,5 km/h ≈19,2min, a 3km/h 28,8min; em terreno 1/2 dobrar trecho afetado. Apoio real além de E não inventado. Corda 1 PO/5kg se comprada; 5PP/d ração; abrigo, água e comprador não garantidos. Se removido por outros, encerrar.",
+      "risco": "Lobo +3 vs CA16 acerta40%; 2–7PV, derrubar +1 contra For+3, 15m>9m; não tentar corrida como fuga garantida. Cura CD15 não regenera PV. 10 PV seq2; se não há margem/apoio, só reconhecimento/aviso, não declarar resgate. Uma vitória antecipada encerra.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "habitat e oposição real superada; confirmar estado efetivo, ficha, acesso/saída e meios; excluir avistamento, guarda evitado, animal sai, terceiro. Não adjudicado.",
+      "evidencia_pagina": "B01.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B02a",
+      "unidade": "B02",
+      "ocorrencia": "B02a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/02-PACOTE.md",
+        "blob": "f00acc5d4d13ea461a18d891cc0be5f4df021ed6",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM pp36–42, p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+        "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+      },
+      "objetivo_oposicao": "superar encobrimento com prova efetiva",
+      "referente": "Ilyna/Olveran",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B02a",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": null,
+        "2": null,
+        "3": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "simples teste, notícia, confissão sem oposição",
+      "relacao_outros_desafios": [
+        "B02b"
+      ],
+      "superacoes": "inspeção lícita, testemunho, comparação",
+      "condicao": "contradição real e contribuição decisiva",
+      "acesso_retirada": "T→O90m e T→D60m, consentimento do titular; duas entradas independentes via troca/testemunho; não acionar autoridade urbana por mero dano contratual. 300m se ida e volta pelos dois ramais, 4min a4,5km/h ou 6min a3km/h; se só uma via, não dobrar. 1–3d; 5PP/d ração ou refeição comum quando ofertada, pouso 2/5PP ou2PO conforme disponibilidade. Sem obrigação de PJ pagar 1PO de saldo ou reparar lote.",
+      "territorio": "margem Ardeep / núcleo de ofícios e trocas",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "R=reclamação; 0–2h queixa, 2–6h procura testemunho, 1d inspeção, 1–3d alternativas; sem resgate obrigatório.",
+      "duracao_custos_recursos": "300m se ida e volta pelos dois ramais, 4min a4,5km/h ou 6min a3km/h; se só uma via, não dobrar. 1–3d; 5PP/d ração ou refeição comum quando ofertada, pouso 2/5PP ou2PO conforme disponibilidade. Sem obrigação de PJ pagar 1PO de saldo ou reparar lote.",
+      "risco": "Recusa, confissão, reembolso ou novo fornecedor podem extinguir questão; ferramenta, peças e prova sob custódia consentida. Sem combate esperado; evitar ameaça de agente como ND meramente pela ficha.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "contradição real e contribuição decisiva; confirmar estado efetivo, ficha, acesso/saída e meios; excluir simples teste, notícia, confissão sem oposição. Não adjudicado.",
+      "evidencia_pagina": "B02.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B02b",
+      "unidade": "B02",
+      "ocorrencia": "B02b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/02-PACOTE.md",
+        "blob": "f00acc5d4d13ea461a18d891cc0be5f4df021ed6",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+        "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+      },
+      "objetivo_oposicao": "resolver prejuízo material independente",
+      "referente": "Elwena/Olveran/Darrel",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B02b",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": null,
+        "2": null,
+        "3": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "efeito de a, compra ou acordo trivial",
+      "relacao_outros_desafios": [
+        "B02a"
+      ],
+      "superacoes": "reparo, composição, restituição voluntária",
+      "condicao": "oposição distinta e meios",
+      "acesso_retirada": "T→O90m e T→D60m, consentimento do titular; duas entradas independentes via troca/testemunho; não acionar autoridade urbana por mero dano contratual. 300m se ida e volta pelos dois ramais, 4min a4,5km/h ou 6min a3km/h; se só uma via, não dobrar. 1–3d; 5PP/d ração ou refeição comum quando ofertada, pouso 2/5PP ou2PO conforme disponibilidade. Sem obrigação de PJ pagar 1PO de saldo ou reparar lote.",
+      "territorio": "margem Ardeep / núcleo de ofícios e trocas",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "R=reclamação; 0–2h queixa, 2–6h procura testemunho, 1d inspeção, 1–3d alternativas; sem resgate obrigatório.",
+      "duracao_custos_recursos": "300m se ida e volta pelos dois ramais, 4min a4,5km/h ou 6min a3km/h; se só uma via, não dobrar. 1–3d; 5PP/d ração ou refeição comum quando ofertada, pouso 2/5PP ou2PO conforme disponibilidade. Sem obrigação de PJ pagar 1PO de saldo ou reparar lote.",
+      "risco": "Recusa, confissão, reembolso ou novo fornecedor podem extinguir questão; ferramenta, peças e prova sob custódia consentida. Sem combate esperado; evitar ameaça de agente como ND meramente pela ficha.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "oposição distinta e meios; confirmar estado efetivo, ficha, acesso/saída e meios; excluir efeito de a, compra ou acordo trivial. Não adjudicado.",
+      "evidencia_pagina": "B02.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B03a",
+      "unidade": "B03",
+      "ocorrencia": "B03a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/03-PACOTE.md",
+        "blob": "78618101c5d295ceacdd16296bc8fb90c4cd6070",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "MM p287/f291"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+        "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+      },
+      "objetivo_oposicao": "oposição efetiva do inseto à coleta",
+      "referente": "centopeia monstruosa Média",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B03a",
+      "nd": "1/2",
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": 150,
+        "2": 150,
+        "3": 150
+      },
+      "xp_referencia_seq2_aritmetico": 150,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "mera passagem, evitação, colônia criada, terceiro",
+      "relacao_outros_desafios": [
+        "B03b"
+      ],
+      "superacoes": "barreira eficaz ou enfrentamento, sem criar outro predador",
+      "condicao": "cavidade compatível, exemplar e impedimento superado",
+      "acesso_retirada": "O→S150m→P900m, 18×12 células 1,5m, rampa, cota−1,5; AP cavidade natural protegida em 15–16,8–9, boca 1,5×1,5m, extensão3m, umidade/sombra/presas; não é masmorra nem nova ligação. Aceitar microhabitat subterrâneo como AP particular do pacote, não afirmar ocupação antes de ocorrência. 2,10km ida/volta, 28min a4,5 ou42min a3km/h, dobro se todo trecho 1/2. 1–2d ativos; água 4kg/d hipótese, ração 5PP/d; pagamento 5PP apenas acordado e realizado. Saída rampa antes de ficar bloqueada.",
+      "territorio": "margem Ardeep / olaria e banco de argila de uso contemporâneo",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "R=fornada perdida; 0–4h amostra; 4–12h possível retorno; dia seguinte troca/alternativa, 1–2d ativos.",
+      "duracao_custos_recursos": "2,10km ida/volta, 28min a4,5 ou42min a3km/h, dobro se todo trecho 1/2. 1–2d ativos; água 4kg/d hipótese, ração 5PP/d; pagamento 5PP apenas acordado e realizado. Saída rampa antes de ficar bloqueada.",
+      "risco": "12m e escalada12m >9m, não garantir recuo se já na boca. 4PV, CA14, espada longa isolada +4 55%, mínimo4 dano em acerto normal, retaliação possível. Repouso dano atributo 1/d ou2 integral; se −6,6d/3 integrais. AP habitat basta para preparar ocorrência condicional; se não houver cavidade apta ou exemplar, a chave M fica indisponível, alternativa artesanal permanece.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "cavidade compatível, exemplar e impedimento superado; confirmar estado efetivo, ficha, acesso/saída e meios; excluir mera passagem, evitação, colônia criada, terceiro. Não adjudicado.",
+      "evidencia_pagina": "B03.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B03b",
+      "unidade": "B03",
+      "ocorrencia": "B03b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/03-PACOTE.md",
+        "blob": "78618101c5d295ceacdd16296bc8fb90c4cd6070",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+        "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+      },
+      "objetivo_oposicao": "alternativa material sob dificuldade independente",
+      "referente": "Maerithra/Edrivon/Nelra",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B03b",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": null,
+        "2": null,
+        "3": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "efeito de a, amostra trivial",
+      "relacao_outros_desafios": [
+        "B03a"
+      ],
+      "superacoes": "reconhecimento, coleta lícita, isolamento",
+      "condicao": "alternativa distinta sob risco real",
+      "acesso_retirada": "O→S150m→P900m, 18×12 células 1,5m, rampa, cota−1,5; AP cavidade natural protegida em 15–16,8–9, boca 1,5×1,5m, extensão3m, umidade/sombra/presas; não é masmorra nem nova ligação. Aceitar microhabitat subterrâneo como AP particular do pacote, não afirmar ocupação antes de ocorrência. 2,10km ida/volta, 28min a4,5 ou42min a3km/h, dobro se todo trecho 1/2. 1–2d ativos; água 4kg/d hipótese, ração 5PP/d; pagamento 5PP apenas acordado e realizado. Saída rampa antes de ficar bloqueada.",
+      "territorio": "margem Ardeep / olaria e banco de argila de uso contemporâneo",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "R=fornada perdida; 0–4h amostra; 4–12h possível retorno; dia seguinte troca/alternativa, 1–2d ativos.",
+      "duracao_custos_recursos": "2,10km ida/volta, 28min a4,5 ou42min a3km/h, dobro se todo trecho 1/2. 1–2d ativos; água 4kg/d hipótese, ração 5PP/d; pagamento 5PP apenas acordado e realizado. Saída rampa antes de ficar bloqueada.",
+      "risco": "12m e escalada12m >9m, não garantir recuo se já na boca. 4PV, CA14, espada longa isolada +4 55%, mínimo4 dano em acerto normal, retaliação possível. Repouso dano atributo 1/d ou2 integral; se −6,6d/3 integrais. AP habitat basta para preparar ocorrência condicional; se não houver cavidade apta ou exemplar, a chave M fica indisponível, alternativa artesanal permanece.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "alternativa distinta sob risco real; confirmar estado efetivo, ficha, acesso/saída e meios; excluir efeito de a, amostra trivial. Não adjudicado.",
+      "evidencia_pagina": "B03.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B04a",
+      "unidade": "B04",
+      "ocorrencia": "B04a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/01-PACOTE.md",
+        "blob": "c9186459fd912d0dfccda14b40aa1b2cb2236107",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "MM p148/f152; ficha Gresk §4"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/04-PROVA-E-REGRAS.md",
+        "blob": "c6dec3892189f41b10462dada7c6bc897afef9a0"
+      },
+      "objetivo_oposicao": "restituir cordeiro contra retenção ativa",
+      "referente": "Gresk",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B04a",
+      "nd": "1/3",
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": 100,
+        "2": 100,
+        "3": 100
+      },
+      "xp_referencia_seq2_aritmetico": 100,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "abandono prévio, conversa trivial, terceiro",
+      "relacao_outros_desafios": [
+        "B04b"
+      ],
+      "superacoes": "negociar restituição diante de oposição ou recuperar por ação lícita",
+      "condicao": "posse ativa e oposição efetivamente superada",
+      "acesso_retirada": "J→P→C→D→H ~195m por sentido; pastagem 12×9m, duas ovelhas na baixada, construção 3×3m com porta oeste e saída real; ramal AP não é ponte, Derideth ou C09. 390m ida/volta, 5,2min a4,5km/h ou7,8min a3, barro dobra porção difícil; 0,5–2d; não existe pouso no ramal. Corda emprestada só se Vehr/Toman consentem, carga e retorno abaixo.",
+      "territorio": "corredor a oeste de Secomber, margem norte do Delimbiyr",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "t0 dispersão; 1–2h contagem e busca, tarde/noite nova busca, 0,5–2d ativos; não congelar posse.",
+      "duracao_custos_recursos": "390m ida/volta, 5,2min a4,5km/h ou7,8min a3, barro dobra porção difícil; 0,5–2d; não existe pouso no ramal. Corda emprestada só se Vehr/Toman consentem, carga e retorno abaixo.",
+      "risco": "Não transformar fome em licença de extermínio; Gresk pode ceder, fugir sem opor ou já perder posse. Sem língua comum, usar gestos inequívocos ou mediador realmente presente; recusar ingresso no abrigo se risco alto; saída H→J, não perseguição obrigatória.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "posse ativa e oposição efetivamente superada; confirmar estado efetivo, ficha, acesso/saída e meios; excluir abandono prévio, conversa trivial, terceiro. Não adjudicado.",
+      "evidencia_pagina": "B04.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B04b",
+      "unidade": "B04",
+      "ocorrencia": "B04b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/01-PACOTE.md",
+        "blob": "c9186459fd912d0dfccda14b40aa1b2cb2236107",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/04-PROVA-E-REGRAS.md",
+        "blob": "c6dec3892189f41b10462dada7c6bc897afef9a0"
+      },
+      "objetivo_oposicao": "proteger/reunir rebanho sob dificuldade autônoma",
+      "referente": "Sarela/Vehr/Toman",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B04b",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": null,
+        "2": null,
+        "3": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "efeito de a, ato rotineiro, prêmio por animal",
+      "relacao_outros_desafios": [
+        "B04a"
+      ],
+      "superacoes": "rastrear, conduzir/proteger com meios e anuência",
+      "condicao": "impedimento independente",
+      "acesso_retirada": "J→P→C→D→H ~195m por sentido; pastagem 12×9m, duas ovelhas na baixada, construção 3×3m com porta oeste e saída real; ramal AP não é ponte, Derideth ou C09. 390m ida/volta, 5,2min a4,5km/h ou7,8min a3, barro dobra porção difícil; 0,5–2d; não existe pouso no ramal. Corda emprestada só se Vehr/Toman consentem, carga e retorno abaixo.",
+      "territorio": "corredor a oeste de Secomber, margem norte do Delimbiyr",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "t0 dispersão; 1–2h contagem e busca, tarde/noite nova busca, 0,5–2d ativos; não congelar posse.",
+      "duracao_custos_recursos": "390m ida/volta, 5,2min a4,5km/h ou7,8min a3, barro dobra porção difícil; 0,5–2d; não existe pouso no ramal. Corda emprestada só se Vehr/Toman consentem, carga e retorno abaixo.",
+      "risco": "Não transformar fome em licença de extermínio; Gresk pode ceder, fugir sem opor ou já perder posse. Sem língua comum, usar gestos inequívocos ou mediador realmente presente; recusar ingresso no abrigo se risco alto; saída H→J, não perseguição obrigatória.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "impedimento independente; confirmar estado efetivo, ficha, acesso/saída e meios; excluir efeito de a, ato rotineiro, prêmio por animal. Não adjudicado.",
+      "evidencia_pagina": "B04.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B05a",
+      "unidade": "B05",
+      "ocorrencia": "B05a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/02-PACOTE.md",
+        "blob": "0aa4102f2fd6e0fdfb59cb6f3dcf6852fb1b39ea",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "MM p235/f239"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/04-PROVA-E-REGRAS.md",
+        "blob": "c6dec3892189f41b10462dada7c6bc897afef9a0"
+      },
+      "objetivo_oposicao": "cessar ameaça real do stirge",
+      "referente": "stirge",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B05a",
+      "nd": "1/2",
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": 150,
+        "2": 150,
+        "3": 150
+      },
+      "xp_referencia_seq2_aritmetico": 150,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "anexo vazio, espera sem ação, fuga simples, terceiro",
+      "relacao_outros_desafios": [
+        "B05b"
+      ],
+      "superacoes": "isolamento efetivo diante de ameaça, separação, defesa legal",
+      "condicao": "habitat quente/úmido, um exemplar e oposição efetiva",
+      "acesso_retirada": "J→Y45m→anexo A9m, saída W externa; porta oeste, fresta norte0,75×0,45m, sul0,3m não saída presumida. AP depressão quente/úmida 20×30m a~60m, talude1m, juncos, presas pequenas; escolher no corredor oriental sítio distinto de C14, não declarar pântano canônico. Aceitar desenho ecológico como AP, ocorrência de um disperso só com período/habitat e evidência; sem colônia. 108m ida/volta, 1,44min a4,5 ou2,16 a3; aguardar apenas em posição segura; sem cama no toldo. 1–3d, ração/água; placa/escada de Nelis, não transferir propriedade; retornar J ao apoio comprovado. Se exemplar já saiu, fechar com autorização, não repetir.",
+      "territorio": "corredor oriental de Secomber / propriedade de beneficiamento",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "dois antecedentes separados, um no dia anterior, outro recente; 1–3d ativos; dano Con só se antecedentes AP validamente instanciados.",
+      "duracao_custos_recursos": "108m ida/volta, 1,44min a4,5 ou2,16 a3; aguardar apenas em posição segura; sem cama no toldo. 1–3d, ração/água; placa/escada de Nelis, não transferir propriedade; retornar J ao apoio comprovado. Se exemplar já saiu, fechar com autorização, não repetir.",
+      "risco": "Voo12m supera 9m e alcance vertical; não indicar luta solo. Se frio/seco ou depressão incompatível, excluir ameaça dependente, não inventar inseto novo. Preservar possibilidade de atividade externa já resolvida sem XP.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "habitat quente/úmido, um exemplar e oposição efetiva; confirmar estado efetivo, ficha, acesso/saída e meios; excluir anexo vazio, espera sem ação, fuga simples, terceiro. Não adjudicado.",
+      "evidencia_pagina": "B05.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B05b",
+      "unidade": "B05",
+      "ocorrencia": "B05b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/02-PACOTE.md",
+        "blob": "0aa4102f2fd6e0fdfb59cb6f3dcf6852fb1b39ea",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/04-PROVA-E-REGRAS.md",
+        "blob": "c6dec3892189f41b10462dada7c6bc897afef9a0"
+      },
+      "objetivo_oposicao": "proteção de atacado sob risco independente",
+      "referente": "Nelis/Arin",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B05b",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": null,
+        "2": null,
+        "3": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "cuidado comum, efeito de a, cada vítima",
+      "relacao_outros_desafios": [
+        "B05a"
+      ],
+      "superacoes": "retirada e auxílio efetivo com meios",
+      "condicao": "necessidade e dificuldade distintas",
+      "acesso_retirada": "J→Y45m→anexo A9m, saída W externa; porta oeste, fresta norte0,75×0,45m, sul0,3m não saída presumida. AP depressão quente/úmida 20×30m a~60m, talude1m, juncos, presas pequenas; escolher no corredor oriental sítio distinto de C14, não declarar pântano canônico. Aceitar desenho ecológico como AP, ocorrência de um disperso só com período/habitat e evidência; sem colônia. 108m ida/volta, 1,44min a4,5 ou2,16 a3; aguardar apenas em posição segura; sem cama no toldo. 1–3d, ração/água; placa/escada de Nelis, não transferir propriedade; retornar J ao apoio comprovado. Se exemplar já saiu, fechar com autorização, não repetir.",
+      "territorio": "corredor oriental de Secomber / propriedade de beneficiamento",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "dois antecedentes separados, um no dia anterior, outro recente; 1–3d ativos; dano Con só se antecedentes AP validamente instanciados.",
+      "duracao_custos_recursos": "108m ida/volta, 1,44min a4,5 ou2,16 a3; aguardar apenas em posição segura; sem cama no toldo. 1–3d, ração/água; placa/escada de Nelis, não transferir propriedade; retornar J ao apoio comprovado. Se exemplar já saiu, fechar com autorização, não repetir.",
+      "risco": "Voo12m supera 9m e alcance vertical; não indicar luta solo. Se frio/seco ou depressão incompatível, excluir ameaça dependente, não inventar inseto novo. Preservar possibilidade de atividade externa já resolvida sem XP.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "necessidade e dificuldade distintas; confirmar estado efetivo, ficha, acesso/saída e meios; excluir cuidado comum, efeito de a, cada vítima. Não adjudicado.",
+      "evidencia_pagina": "B05.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B06a",
+      "unidade": "B06",
+      "ocorrencia": "B06a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/03-PACOTE.md",
+        "blob": "87642ba3b2a7baa240c2932908921bf56c69e481",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "MM p117/f121"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/04-PROVA-E-REGRAS.md",
+        "blob": "c6dec3892189f41b10462dada7c6bc897afef9a0"
+      },
+      "objetivo_oposicao": "superar guarda residual oposta ao uso legítimo",
+      "referente": "esqueleto de combatente humano",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B06a",
+      "nd": "1/3",
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": 100,
+        "2": 100,
+        "3": 100
+      },
+      "xp_referencia_seq2_aritmetico": 100,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "abandono prévio, guarda ignorada, aviso, terceiro",
+      "relacao_outros_desafios": [
+        "B06b"
+      ],
+      "superacoes": "contenção efetiva ou neutralização legal",
+      "condicao": "guarda efetivamente impede objetivo e superada",
+      "acesso_retirada": "Pátio P→depósito D→divisão S, ≤20m um sentido; porta comum madeira dureza5/PV15/CD18, janela sem passagem; AP imóvel corrente em setor habitado, não templo/C09/C14. Proprietário autoriza inspeção ou fechamento; não criar autoridade local. ≤40m dentro do imóvel; 300m ida/volta é ensaio AP, 4min a4,5 ou6min a3km/h se 300m total (texto anterior 12min corresponde a 600m a3). Medir trajeto real. Trabalho2–4h se material e mão de obra, 1–3d ativos. Alojamento e cura condicionais, recuo pelo pátio.",
+      "territorio": "núcleo de Secomber / imóvel de trabalho comum",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "t0 abertura/ferimento, horas aviso, dia seguinte decisão de vedar ou buscar auxílio, 1–3d; não repor guarda se destruída.",
+      "duracao_custos_recursos": "≤40m dentro do imóvel; 300m ida/volta é ensaio AP, 4min a4,5 ou6min a3km/h se 300m total (texto anterior 12min corresponde a 600m a3). Medir trajeto real. Trabalho2–4h se material e mão de obra, 1–3d ativos. Alojamento e cura condicionais, recuo pelo pátio.",
+      "risco": "Sem meios de fechamento, desistir e informar. Não inventar fonte de ordem/necromante, não destruir por luz, não premiar mero fechamento que evita guarda. Estabelecer saída aberta antes de aproximação.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "guarda efetivamente impede objetivo e superada; confirmar estado efetivo, ficha, acesso/saída e meios; excluir abandono prévio, guarda ignorada, aviso, terceiro. Não adjudicado.",
+      "evidencia_pagina": "B06.md"
+    },
+    {
+      "chave_origem": "IV-15-B1:B06b",
+      "unidade": "B06",
+      "ocorrencia": "B06b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/03-PACOTE.md",
+        "blob": "87642ba3b2a7baa240c2932908921bf56c69e481",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B1/02/04-PROVA-E-REGRAS.md",
+        "blob": "c6dec3892189f41b10462dada7c6bc897afef9a0"
+      },
+      "objetivo_oposicao": "segurança autônoma de vizinhos",
+      "referente": "Senn/Tav/Miren",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B1:B06b",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "1": null,
+        "2": null,
+        "3": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        1,
+        2,
+        3
+      ],
+      "estados_excludentes": "efeito de a, fechar porta trivial",
+      "relacao_outros_desafios": [
+        "B06a"
+      ],
+      "superacoes": "retirada, vedação com meios reais",
+      "condicao": "questão distinta real",
+      "acesso_retirada": "Pátio P→depósito D→divisão S, ≤20m um sentido; porta comum madeira dureza5/PV15/CD18, janela sem passagem; AP imóvel corrente em setor habitado, não templo/C09/C14. Proprietário autoriza inspeção ou fechamento; não criar autoridade local. ≤40m dentro do imóvel; 300m ida/volta é ensaio AP, 4min a4,5 ou6min a3km/h se 300m total (texto anterior 12min corresponde a 600m a3). Medir trajeto real. Trabalho2–4h se material e mão de obra, 1–3d ativos. Alojamento e cura condicionais, recuo pelo pátio.",
+      "territorio": "núcleo de Secomber / imóvel de trabalho comum",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "t0 abertura/ferimento, horas aviso, dia seguinte decisão de vedar ou buscar auxílio, 1–3d; não repor guarda se destruída.",
+      "duracao_custos_recursos": "≤40m dentro do imóvel; 300m ida/volta é ensaio AP, 4min a4,5 ou6min a3km/h se 300m total (texto anterior 12min corresponde a 600m a3). Medir trajeto real. Trabalho2–4h se material e mão de obra, 1–3d ativos. Alojamento e cura condicionais, recuo pelo pátio.",
+      "risco": "Sem meios de fechamento, desistir e informar. Não inventar fonte de ordem/necromante, não destruir por luz, não premiar mero fechamento que evita guarda. Estabelecer saída aberta antes de aproximação.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "questão distinta real; confirmar estado efetivo, ficha, acesso/saída e meios; excluir efeito de a, fechar porta trivial. Não adjudicado.",
+      "evidencia_pagina": "B06.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-01a",
+      "unidade": "B2-01",
+      "ocorrencia": "B2-01a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+        "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40, p303/f307"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "parar operação perigosa ou salvar exposto",
+      "referente": "operação do pátio",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-01a",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "prevenção/resgate do mesmo evento, efeito de b/c",
+      "relacao_outros_desafios": [
+        "B2-01b",
+        "B2-01c",
+        "B2-01d"
+      ],
+      "superacoes": "alertar, evacuar, interdição",
+      "condicao": "perigo material e intervenção decisiva",
+      "acesso_retirada": "Pátio AP na cidade baixa, A/B saídas para rua, projeção 1,5×1,5m e faixa de exclusão distintas; 200kg a3m, aparelho singular sem multiplicador. Não confundir guarda urbana, duques e Punho Flamejante; sem licença de entrar em área privada. Saídas A/B; 1–3d; refeição3PP/d, cama5PP/noite,3d/2n19PP se oferta; restituição8PP às vítimas não prêmio; inspeção 3PP/d só se contrato/meios. Sem demanda de carga nem cidade garantida na janela.",
+      "territorio": "Portal de Baldur / cidade baixa, pátio de transbordo",
+      "atlas": {
+        "path": "atlas/regioes/SUL.md",
+        "blob": "fa7ca981181404add3f345975d5052f09cc94270"
+      },
+      "janela": "1–3d, risco do içamento só enquanto ordem, carga e operação realmente existem; cessar se paralisação resolve.",
+      "duracao_custos_recursos": "Saídas A/B; 1–3d; refeição3PP/d, cama5PP/noite,3d/2n19PP se oferta; restituição8PP às vítimas não prêmio; inspeção 3PP/d só se contrato/meios. Sem demanda de carga nem cidade garantida na janela.",
+      "risco": "Mesmo dano médio de furtivo excede PV10, 2d6 queda pode incapacitar; evitar expor PJ inicial a dois oponentes. Níveis 4–7 indicativos; seq2 só contraprova, revalidar ficha futura; saída antecipada e denúncia legítima sem combate.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "perigo material e intervenção decisiva; confirmar estado efetivo, ficha, acesso/saída e meios; excluir prevenção/resgate do mesmo evento, efeito de b/c. Não adjudicado.",
+      "evidencia_pagina": "B2-01.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-01b",
+      "unidade": "B2-01",
+      "ocorrencia": "B2-01b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+        "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM pp37–38; ficha ladino4 §4"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "superar coação/destruição de prova por Rul",
+      "referente": "Rul Carden",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-01b",
+      "nd": 4,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": 1200,
+        "5": 1000,
+        "6": 900,
+        "7": 700
+      },
+      "xp_referencia_seq2_aritmetico": 1350,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "conversa trivial, fuga, prova já segura",
+      "relacao_outros_desafios": [
+        "B2-01a",
+        "B2-01c",
+        "B2-01d"
+      ],
+      "superacoes": "cessar coação por prova/acordo efetivo ou defesa",
+      "condicao": "oposição real e prova/objetivo não resolvido",
+      "acesso_retirada": "Pátio AP na cidade baixa, A/B saídas para rua, projeção 1,5×1,5m e faixa de exclusão distintas; 200kg a3m, aparelho singular sem multiplicador. Não confundir guarda urbana, duques e Punho Flamejante; sem licença de entrar em área privada. Saídas A/B; 1–3d; refeição3PP/d, cama5PP/noite,3d/2n19PP se oferta; restituição8PP às vítimas não prêmio; inspeção 3PP/d só se contrato/meios. Sem demanda de carga nem cidade garantida na janela.",
+      "territorio": "Portal de Baldur / cidade baixa, pátio de transbordo",
+      "atlas": {
+        "path": "atlas/regioes/SUL.md",
+        "blob": "fa7ca981181404add3f345975d5052f09cc94270"
+      },
+      "janela": "1–3d, risco do içamento só enquanto ordem, carga e operação realmente existem; cessar se paralisação resolve.",
+      "duracao_custos_recursos": "Saídas A/B; 1–3d; refeição3PP/d, cama5PP/noite,3d/2n19PP se oferta; restituição8PP às vítimas não prêmio; inspeção 3PP/d só se contrato/meios. Sem demanda de carga nem cidade garantida na janela.",
+      "risco": "Mesmo dano médio de furtivo excede PV10, 2d6 queda pode incapacitar; evitar expor PJ inicial a dois oponentes. Níveis 4–7 indicativos; seq2 só contraprova, revalidar ficha futura; saída antecipada e denúncia legítima sem combate.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "oposição real e prova/objetivo não resolvido; confirmar estado efetivo, ficha, acesso/saída e meios; excluir conversa trivial, fuga, prova já segura. Não adjudicado.",
+      "evidencia_pagina": "B2-01.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-01c",
+      "unidade": "B2-01",
+      "ocorrencia": "B2-01c",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+        "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM pp37–38 NPC classe−1; ficha combatente3 §4"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "ameaça autônoma de Darven",
+      "referente": "Darven",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-01c",
+      "nd": 2,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": 600,
+        "5": 500,
+        "6": 450,
+        "7": 350
+      },
+      "xp_referencia_seq2_aritmetico": 600,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "mera presença, mesma ação de terceiro; b+c encontro conjunto sem prêmio extra",
+      "relacao_outros_desafios": [
+        "B2-01a",
+        "B2-01b",
+        "B2-01d"
+      ],
+      "superacoes": "retirada protegida que supera oposição, dissuasão/defesa",
+      "condicao": "oposição efetiva própria",
+      "acesso_retirada": "Pátio AP na cidade baixa, A/B saídas para rua, projeção 1,5×1,5m e faixa de exclusão distintas; 200kg a3m, aparelho singular sem multiplicador. Não confundir guarda urbana, duques e Punho Flamejante; sem licença de entrar em área privada. Saídas A/B; 1–3d; refeição3PP/d, cama5PP/noite,3d/2n19PP se oferta; restituição8PP às vítimas não prêmio; inspeção 3PP/d só se contrato/meios. Sem demanda de carga nem cidade garantida na janela.",
+      "territorio": "Portal de Baldur / cidade baixa, pátio de transbordo",
+      "atlas": {
+        "path": "atlas/regioes/SUL.md",
+        "blob": "fa7ca981181404add3f345975d5052f09cc94270"
+      },
+      "janela": "1–3d, risco do içamento só enquanto ordem, carga e operação realmente existem; cessar se paralisação resolve.",
+      "duracao_custos_recursos": "Saídas A/B; 1–3d; refeição3PP/d, cama5PP/noite,3d/2n19PP se oferta; restituição8PP às vítimas não prêmio; inspeção 3PP/d só se contrato/meios. Sem demanda de carga nem cidade garantida na janela.",
+      "risco": "Mesmo dano médio de furtivo excede PV10, 2d6 queda pode incapacitar; evitar expor PJ inicial a dois oponentes. Níveis 4–7 indicativos; seq2 só contraprova, revalidar ficha futura; saída antecipada e denúncia legítima sem combate.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "oposição efetiva própria; confirmar estado efetivo, ficha, acesso/saída e meios; excluir mera presença, mesma ação de terceiro; b+c encontro conjunto sem prêmio extra. Não adjudicado.",
+      "evidencia_pagina": "B2-01.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-01d",
+      "unidade": "B2-01",
+      "ocorrencia": "B2-01d",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/01-B2-01.md",
+        "blob": "fae53e8a74f6be4205967cc002911ccf8254e7fa",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "restituição sob oposição distinta",
+      "referente": "Ivara/Rul",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-01d",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "acordo que resolve b/c",
+      "relacao_outros_desafios": [
+        "B2-01a",
+        "B2-01b",
+        "B2-01c"
+      ],
+      "superacoes": "restituição/denúncia legítima",
+      "condicao": "questão patrimonial distinta",
+      "acesso_retirada": "Pátio AP na cidade baixa, A/B saídas para rua, projeção 1,5×1,5m e faixa de exclusão distintas; 200kg a3m, aparelho singular sem multiplicador. Não confundir guarda urbana, duques e Punho Flamejante; sem licença de entrar em área privada. Saídas A/B; 1–3d; refeição3PP/d, cama5PP/noite,3d/2n19PP se oferta; restituição8PP às vítimas não prêmio; inspeção 3PP/d só se contrato/meios. Sem demanda de carga nem cidade garantida na janela.",
+      "territorio": "Portal de Baldur / cidade baixa, pátio de transbordo",
+      "atlas": {
+        "path": "atlas/regioes/SUL.md",
+        "blob": "fa7ca981181404add3f345975d5052f09cc94270"
+      },
+      "janela": "1–3d, risco do içamento só enquanto ordem, carga e operação realmente existem; cessar se paralisação resolve.",
+      "duracao_custos_recursos": "Saídas A/B; 1–3d; refeição3PP/d, cama5PP/noite,3d/2n19PP se oferta; restituição8PP às vítimas não prêmio; inspeção 3PP/d só se contrato/meios. Sem demanda de carga nem cidade garantida na janela.",
+      "risco": "Mesmo dano médio de furtivo excede PV10, 2d6 queda pode incapacitar; evitar expor PJ inicial a dois oponentes. Níveis 4–7 indicativos; seq2 só contraprova, revalidar ficha futura; saída antecipada e denúncia legítima sem combate.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "questão patrimonial distinta; confirmar estado efetivo, ficha, acesso/saída e meios; excluir acordo que resolve b/c. Não adjudicado.",
+      "evidencia_pagina": "B2-01.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-02a",
+      "unidade": "B2-02",
+      "ocorrencia": "B2-02a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+        "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "alerta/evacuação em perigo real",
+      "referente": "cheia",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-02a",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "se resolve todos b–d extintos; aviso trivial",
+      "relacao_outros_desafios": [
+        "B2-02b",
+        "B2-02c",
+        "B2-02d"
+      ],
+      "superacoes": "alerta e rota de terra alta",
+      "condicao": "perigo e intervenção significativa",
+      "acesso_retirada": "AP seção marginal z0,3 depressão D, G passagem, P refúgio e E escarpa3m; H alto, F árvore. Mesma margem, não entrar no rio principal; distinguir autoridade de Dhelt/Cavaleiros do Inverno de trabalhador. F→H ~27m, não distância regional; refeição3PP/d, pouso5PP/noite, 3d/2n19PP; corda 1PO/5kg se aquisição necessária. Saída pela cota alta enquanto segura, se isolado solicitar ajuda sem assegurar prestador.",
+      "territorio": "Elturel / margem de trabalho do Chionthar",
+      "atlas": {
+        "path": "atlas/regioes/SUL.md",
+        "blob": "fa7ca981181404add3f345975d5052f09cc94270"
+      },
+      "janela": "0–30min conforme tabela §3: minuto2 lâmina0,45m, minuto5 0,75 cobre G, minuto10 1,2; 1–3d recuperação/trabalho; não reiniciar cheia.",
+      "duracao_custos_recursos": "F→H ~27m, não distância regional; refeição3PP/d, pouso5PP/noite, 3d/2n19PP; corda 1PO/5kg se aquisição necessária. Saída pela cota alta enquanto segura, se isolado solicitar ajuda sem assegurar prestador.",
+      "risco": "Saída seca antecipada é via preferencial, não prova de prêmio. Corrente rápida ou nova cota encerra via, não inventar salvamento. Edrin pode deixar fardos (3kg restante), trabalhadora B larga cesto, cada pessoa age por si; evitar resgate forçado.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "perigo e intervenção significativa; confirmar estado efetivo, ficha, acesso/saída e meios; excluir se resolve todos b–d extintos; aviso trivial. Não adjudicado.",
+      "evidencia_pagina": "B2-02.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-02b",
+      "unidade": "B2-02",
+      "ocorrencia": "B2-02b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+        "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40, p93"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "retirar isolados efetivos",
+      "referente": "isolados",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-02b",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "não por pessoa; se a resolve, excluir",
+      "relacao_outros_desafios": [
+        "B2-02a",
+        "B2-02c",
+        "B2-02d"
+      ],
+      "superacoes": "corda, escarpa ou auxílio real",
+      "condicao": "perigo e dificuldade efetivos",
+      "acesso_retirada": "AP seção marginal z0,3 depressão D, G passagem, P refúgio e E escarpa3m; H alto, F árvore. Mesma margem, não entrar no rio principal; distinguir autoridade de Dhelt/Cavaleiros do Inverno de trabalhador. F→H ~27m, não distância regional; refeição3PP/d, pouso5PP/noite, 3d/2n19PP; corda 1PO/5kg se aquisição necessária. Saída pela cota alta enquanto segura, se isolado solicitar ajuda sem assegurar prestador.",
+      "territorio": "Elturel / margem de trabalho do Chionthar",
+      "atlas": {
+        "path": "atlas/regioes/SUL.md",
+        "blob": "fa7ca981181404add3f345975d5052f09cc94270"
+      },
+      "janela": "0–30min conforme tabela §3: minuto2 lâmina0,45m, minuto5 0,75 cobre G, minuto10 1,2; 1–3d recuperação/trabalho; não reiniciar cheia.",
+      "duracao_custos_recursos": "F→H ~27m, não distância regional; refeição3PP/d, pouso5PP/noite, 3d/2n19PP; corda 1PO/5kg se aquisição necessária. Saída pela cota alta enquanto segura, se isolado solicitar ajuda sem assegurar prestador.",
+      "risco": "Saída seca antecipada é via preferencial, não prova de prêmio. Corrente rápida ou nova cota encerra via, não inventar salvamento. Edrin pode deixar fardos (3kg restante), trabalhadora B larga cesto, cada pessoa age por si; evitar resgate forçado.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "perigo e dificuldade efetivos; confirmar estado efetivo, ficha, acesso/saída e meios; excluir não por pessoa; se a resolve, excluir. Não adjudicado.",
+      "evidencia_pagina": "B2-02.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-02c",
+      "unidade": "B2-02",
+      "ocorrencia": "B2-02c",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+        "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40, LJ pp64–66"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "superar impedimento de mobilidade",
+      "referente": "escarpa/água",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-02c",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "componente de b se mesma resolução",
+      "relacao_outros_desafios": [
+        "B2-02a",
+        "B2-02b",
+        "B2-02d"
+      ],
+      "superacoes": "escalada ou via segura",
+      "condicao": "impedimento distinto",
+      "acesso_retirada": "AP seção marginal z0,3 depressão D, G passagem, P refúgio e E escarpa3m; H alto, F árvore. Mesma margem, não entrar no rio principal; distinguir autoridade de Dhelt/Cavaleiros do Inverno de trabalhador. F→H ~27m, não distância regional; refeição3PP/d, pouso5PP/noite, 3d/2n19PP; corda 1PO/5kg se aquisição necessária. Saída pela cota alta enquanto segura, se isolado solicitar ajuda sem assegurar prestador.",
+      "territorio": "Elturel / margem de trabalho do Chionthar",
+      "atlas": {
+        "path": "atlas/regioes/SUL.md",
+        "blob": "fa7ca981181404add3f345975d5052f09cc94270"
+      },
+      "janela": "0–30min conforme tabela §3: minuto2 lâmina0,45m, minuto5 0,75 cobre G, minuto10 1,2; 1–3d recuperação/trabalho; não reiniciar cheia.",
+      "duracao_custos_recursos": "F→H ~27m, não distância regional; refeição3PP/d, pouso5PP/noite, 3d/2n19PP; corda 1PO/5kg se aquisição necessária. Saída pela cota alta enquanto segura, se isolado solicitar ajuda sem assegurar prestador.",
+      "risco": "Saída seca antecipada é via preferencial, não prova de prêmio. Corrente rápida ou nova cota encerra via, não inventar salvamento. Edrin pode deixar fardos (3kg restante), trabalhadora B larga cesto, cada pessoa age por si; evitar resgate forçado.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "impedimento distinto; confirmar estado efetivo, ficha, acesso/saída e meios; excluir componente de b se mesma resolução. Não adjudicado.",
+      "evidencia_pagina": "B2-02.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-02d",
+      "unidade": "B2-02",
+      "ocorrencia": "B2-02d",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/02-B2-02.md",
+        "blob": "c39237879098c0d68b0f9b70b066c5b4b1d5cc27",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "impedir retorno perigoso por bens",
+      "referente": "Edrin",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-02d",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "conversa trivial ou efeito de a–c",
+      "relacao_outros_desafios": [
+        "B2-02a",
+        "B2-02b",
+        "B2-02c"
+      ],
+      "superacoes": "persuasão/retirada legítima",
+      "condicao": "oposição substancial distinta",
+      "acesso_retirada": "AP seção marginal z0,3 depressão D, G passagem, P refúgio e E escarpa3m; H alto, F árvore. Mesma margem, não entrar no rio principal; distinguir autoridade de Dhelt/Cavaleiros do Inverno de trabalhador. F→H ~27m, não distância regional; refeição3PP/d, pouso5PP/noite, 3d/2n19PP; corda 1PO/5kg se aquisição necessária. Saída pela cota alta enquanto segura, se isolado solicitar ajuda sem assegurar prestador.",
+      "territorio": "Elturel / margem de trabalho do Chionthar",
+      "atlas": {
+        "path": "atlas/regioes/SUL.md",
+        "blob": "fa7ca981181404add3f345975d5052f09cc94270"
+      },
+      "janela": "0–30min conforme tabela §3: minuto2 lâmina0,45m, minuto5 0,75 cobre G, minuto10 1,2; 1–3d recuperação/trabalho; não reiniciar cheia.",
+      "duracao_custos_recursos": "F→H ~27m, não distância regional; refeição3PP/d, pouso5PP/noite, 3d/2n19PP; corda 1PO/5kg se aquisição necessária. Saída pela cota alta enquanto segura, se isolado solicitar ajuda sem assegurar prestador.",
+      "risco": "Saída seca antecipada é via preferencial, não prova de prêmio. Corrente rápida ou nova cota encerra via, não inventar salvamento. Edrin pode deixar fardos (3kg restante), trabalhadora B larga cesto, cada pessoa age por si; evitar resgate forçado.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "oposição substancial distinta; confirmar estado efetivo, ficha, acesso/saída e meios; excluir conversa trivial ou efeito de a–c. Não adjudicado.",
+      "evidencia_pagina": "B2-02.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-03a",
+      "unidade": "B2-03",
+      "ocorrencia": "B2-03a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+        "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "reduzir risco de nova interrupção",
+      "referente": "circulação",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-03a",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "aviso trivial, b resolve",
+      "relacao_outros_desafios": [
+        "B2-03b",
+        "B2-03c",
+        "B2-03d"
+      ],
+      "superacoes": "sinalização/isolamento legítimo",
+      "condicao": "risco distinto e real",
+      "acesso_retirada": "Trecho AP junto ao Caminho do Comércio e vegetação temperada, mesma margem/retorno validado ao Vau, não Floresta das Brumas ou C09. Desvio/saídas A/B, posição C apenas quando segura; verificar tração e solo, distância de investida24m não alcança A a29m no corte. 4–9km por sentido AP, ida/volta 8–18km; a18km/d 0,44–1d, a9km/d0,89–2d; 2–4d de ração1–2PO se ofertadas, pouso comum5PP, refeição3PP alternativa à ração. Não somar trajeto se janela já inclui; não prometer Hedd4PP/d.",
+      "territorio": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+      "atlas": {
+        "path": "atlas/regioes/COSTA.md",
+        "blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e"
+      },
+      "janela": "2–4d janela de referência, ameaça muda em minutos/horas; se resolvido antes, não repor. Trânsito contabilizado uma vez.",
+      "duracao_custos_recursos": "4–9km por sentido AP, ida/volta 8–18km; a18km/d 0,44–1d, a9km/d0,89–2d; 2–4d de ração1–2PO se ofertadas, pouso comum5PP, refeição3PP alternativa à ração. Não somar trajeto se janela já inclui; não prometer Hedd4PP/d.",
+      "risco": "Voo não pertinente; animal 12m>9m e ferocidade, retiro por saída antes de aproximação, não sprint garantido. Desvio efetivo pode ser resolução sem morte só se superar impedimento material, não mera mudança de rota sem objetivo.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "risco distinto e real; confirmar estado efetivo, ficha, acesso/saída e meios; excluir aviso trivial, b resolve. Não adjudicado.",
+      "evidencia_pagina": "B2-03.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-03b",
+      "unidade": "B2-03",
+      "ocorrencia": "B2-03b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+        "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "MM p15/f19"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "superar oposição efetiva do javali",
+      "referente": "javali atroz",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-03b",
+      "nd": 4,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": 1200,
+        "5": 1000,
+        "6": 900,
+        "7": 700
+      },
+      "xp_referencia_seq2_aritmetico": 1350,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "presença, pista, fuga, terceiro; guarda evitado",
+      "relacao_outros_desafios": [
+        "B2-03a",
+        "B2-03c",
+        "B2-03d"
+      ],
+      "superacoes": "desvio que resolve objetivo sob oposição, afastamento/defesa legal",
+      "condicao": "habitat e bloqueio real, solução efetiva",
+      "acesso_retirada": "Trecho AP junto ao Caminho do Comércio e vegetação temperada, mesma margem/retorno validado ao Vau, não Floresta das Brumas ou C09. Desvio/saídas A/B, posição C apenas quando segura; verificar tração e solo, distância de investida24m não alcança A a29m no corte. 4–9km por sentido AP, ida/volta 8–18km; a18km/d 0,44–1d, a9km/d0,89–2d; 2–4d de ração1–2PO se ofertadas, pouso comum5PP, refeição3PP alternativa à ração. Não somar trajeto se janela já inclui; não prometer Hedd4PP/d.",
+      "territorio": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+      "atlas": {
+        "path": "atlas/regioes/COSTA.md",
+        "blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e"
+      },
+      "janela": "2–4d janela de referência, ameaça muda em minutos/horas; se resolvido antes, não repor. Trânsito contabilizado uma vez.",
+      "duracao_custos_recursos": "4–9km por sentido AP, ida/volta 8–18km; a18km/d 0,44–1d, a9km/d0,89–2d; 2–4d de ração1–2PO se ofertadas, pouso comum5PP, refeição3PP alternativa à ração. Não somar trajeto se janela já inclui; não prometer Hedd4PP/d.",
+      "risco": "Voo não pertinente; animal 12m>9m e ferocidade, retiro por saída antes de aproximação, não sprint garantido. Desvio efetivo pode ser resolução sem morte só se superar impedimento material, não mera mudança de rota sem objetivo.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "habitat e bloqueio real, solução efetiva; confirmar estado efetivo, ficha, acesso/saída e meios; excluir presença, pista, fuga, terceiro; guarda evitado. Não adjudicado.",
+      "evidencia_pagina": "B2-03.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-03c",
+      "unidade": "B2-03",
+      "ocorrencia": "B2-03c",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+        "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "propriedade/custo/circulação em conflito distinto",
+      "referente": "Hedd/Sira/Vann",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-03c",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "efeito de b ou acordo trivial",
+      "relacao_outros_desafios": [
+        "B2-03a",
+        "B2-03b",
+        "B2-03d"
+      ],
+      "superacoes": "acordo, restituição material",
+      "condicao": "oposição independente",
+      "acesso_retirada": "Trecho AP junto ao Caminho do Comércio e vegetação temperada, mesma margem/retorno validado ao Vau, não Floresta das Brumas ou C09. Desvio/saídas A/B, posição C apenas quando segura; verificar tração e solo, distância de investida24m não alcança A a29m no corte. 4–9km por sentido AP, ida/volta 8–18km; a18km/d 0,44–1d, a9km/d0,89–2d; 2–4d de ração1–2PO se ofertadas, pouso comum5PP, refeição3PP alternativa à ração. Não somar trajeto se janela já inclui; não prometer Hedd4PP/d.",
+      "territorio": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+      "atlas": {
+        "path": "atlas/regioes/COSTA.md",
+        "blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e"
+      },
+      "janela": "2–4d janela de referência, ameaça muda em minutos/horas; se resolvido antes, não repor. Trânsito contabilizado uma vez.",
+      "duracao_custos_recursos": "4–9km por sentido AP, ida/volta 8–18km; a18km/d 0,44–1d, a9km/d0,89–2d; 2–4d de ração1–2PO se ofertadas, pouso comum5PP, refeição3PP alternativa à ração. Não somar trajeto se janela já inclui; não prometer Hedd4PP/d.",
+      "risco": "Voo não pertinente; animal 12m>9m e ferocidade, retiro por saída antes de aproximação, não sprint garantido. Desvio efetivo pode ser resolução sem morte só se superar impedimento material, não mera mudança de rota sem objetivo.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "oposição independente; confirmar estado efetivo, ficha, acesso/saída e meios; excluir efeito de b ou acordo trivial. Não adjudicado.",
+      "evidencia_pagina": "B2-03.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-03d",
+      "unidade": "B2-03",
+      "ocorrencia": "B2-03d",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/03-B2-03.md",
+        "blob": "d1e9103ea9bdf0733040241ef9f23e4cc8fb14bd",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+        "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+      },
+      "objetivo_oposicao": "estabilizar/recuperar vítima ou carga",
+      "referente": "carga/vítima",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-03d",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "componente de a/c ou lesão fabricada",
+      "relacao_outros_desafios": [
+        "B2-03a",
+        "B2-03b",
+        "B2-03c"
+      ],
+      "superacoes": "proteção/remoção com meios",
+      "condicao": "acidente real e dificuldade distinta",
+      "acesso_retirada": "Trecho AP junto ao Caminho do Comércio e vegetação temperada, mesma margem/retorno validado ao Vau, não Floresta das Brumas ou C09. Desvio/saídas A/B, posição C apenas quando segura; verificar tração e solo, distância de investida24m não alcança A a29m no corte. 4–9km por sentido AP, ida/volta 8–18km; a18km/d 0,44–1d, a9km/d0,89–2d; 2–4d de ração1–2PO se ofertadas, pouso comum5PP, refeição3PP alternativa à ração. Não somar trajeto se janela já inclui; não prometer Hedd4PP/d.",
+      "territorio": "Caminho do Comércio, entorno do Vau da Adaga / lavouras e bosquete",
+      "atlas": {
+        "path": "atlas/regioes/COSTA.md",
+        "blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e"
+      },
+      "janela": "2–4d janela de referência, ameaça muda em minutos/horas; se resolvido antes, não repor. Trânsito contabilizado uma vez.",
+      "duracao_custos_recursos": "4–9km por sentido AP, ida/volta 8–18km; a18km/d 0,44–1d, a9km/d0,89–2d; 2–4d de ração1–2PO se ofertadas, pouso comum5PP, refeição3PP alternativa à ração. Não somar trajeto se janela já inclui; não prometer Hedd4PP/d.",
+      "risco": "Voo não pertinente; animal 12m>9m e ferocidade, retiro por saída antes de aproximação, não sprint garantido. Desvio efetivo pode ser resolução sem morte só se superar impedimento material, não mera mudança de rota sem objetivo.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "acidente real e dificuldade distinta; confirmar estado efetivo, ficha, acesso/saída e meios; excluir componente de a/c ou lesão fabricada. Não adjudicado.",
+      "evidencia_pagina": "B2-03.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-04a",
+      "unidade": "B2-04",
+      "ocorrencia": "B2-04a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+        "blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "cessar agressão concreta",
+      "referente": "Odran/Kel",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-04a",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "se componente b, excluir",
+      "relacao_outros_desafios": [
+        "B2-04b",
+        "B2-04c",
+        "B2-04d"
+      ],
+      "superacoes": "afastamento/proteção",
+      "condicao": "ameaça e contribuição real distinta",
+      "acesso_retirada": "AP 16×12, pátio, oficina, biombo, ramal e portinhola; não colidir com B06 urbano ou C09/C14; testemunho condicionado a linha de visão. Nenhuma jurisdição coercitiva extramuros presumida. 4–10km por sentido, 8–20km a18km/d0,44–1,11d ou9km/d0,89–2,22d; 5d/4n35PP se oferta; Odran até5PO reparação se aceita, não recompensa garantida.",
+      "territorio": "Secomber rural / parada de reparos na via norte",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "2–5d, discussão pode acabar em minutos; consentimento e testemunho não congelados.",
+      "duracao_custos_recursos": "4–10km por sentido, 8–20km a18km/d0,44–1,11d ou9km/d0,89–2,22d; 5d/4n35PP se oferta; Odran até5PO reparação se aceita, não recompensa garantida.",
+      "risco": "Sem agressão nem oposição efetiva, resolução social comum não XP. Odran pode reconhecer dívida sem confronto; proteger saída antes de investigação, evitar duelo solo e assumir que retaliação cessou só após fato.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "ameaça e contribuição real distinta; confirmar estado efetivo, ficha, acesso/saída e meios; excluir se componente b, excluir. Não adjudicado.",
+      "evidencia_pagina": "B2-04.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-04b",
+      "unidade": "B2-04",
+      "ocorrencia": "B2-04b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+        "blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM pp37–38; ficha guerreiro5"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "superar oposição de Odran",
+      "referente": "Odran Pell",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-04b",
+      "nd": 5,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": 1600,
+        "5": 1500,
+        "6": 1200,
+        "7": 1050
+      },
+      "xp_referencia_seq2_aritmetico": 1800,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "presença, conversa trivial, recuo sem objetivo",
+      "relacao_outros_desafios": [
+        "B2-04a",
+        "B2-04c",
+        "B2-04d"
+      ],
+      "superacoes": "prova/acordo sob oposição, defesa legítima",
+      "condicao": "oposição real e objetivo legítimo",
+      "acesso_retirada": "AP 16×12, pátio, oficina, biombo, ramal e portinhola; não colidir com B06 urbano ou C09/C14; testemunho condicionado a linha de visão. Nenhuma jurisdição coercitiva extramuros presumida. 4–10km por sentido, 8–20km a18km/d0,44–1,11d ou9km/d0,89–2,22d; 5d/4n35PP se oferta; Odran até5PO reparação se aceita, não recompensa garantida.",
+      "territorio": "Secomber rural / parada de reparos na via norte",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "2–5d, discussão pode acabar em minutos; consentimento e testemunho não congelados.",
+      "duracao_custos_recursos": "4–10km por sentido, 8–20km a18km/d0,44–1,11d ou9km/d0,89–2,22d; 5d/4n35PP se oferta; Odran até5PO reparação se aceita, não recompensa garantida.",
+      "risco": "Sem agressão nem oposição efetiva, resolução social comum não XP. Odran pode reconhecer dívida sem confronto; proteger saída antes de investigação, evitar duelo solo e assumir que retaliação cessou só após fato.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "oposição real e objetivo legítimo; confirmar estado efetivo, ficha, acesso/saída e meios; excluir presença, conversa trivial, recuo sem objetivo. Não adjudicado.",
+      "evidencia_pagina": "B2-04.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-04c",
+      "unidade": "B2-04",
+      "ocorrencia": "B2-04c",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+        "blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "resolver contradição por prova independente",
+      "referente": "Dina/Arven Tahl",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-04c",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "simples marca, rolagem ou dúvida",
+      "relacao_outros_desafios": [
+        "B2-04a",
+        "B2-04b",
+        "B2-04d"
+      ],
+      "superacoes": "comparar testemunho e geometria",
+      "condicao": "dificuldade independente",
+      "acesso_retirada": "AP 16×12, pátio, oficina, biombo, ramal e portinhola; não colidir com B06 urbano ou C09/C14; testemunho condicionado a linha de visão. Nenhuma jurisdição coercitiva extramuros presumida. 4–10km por sentido, 8–20km a18km/d0,44–1,11d ou9km/d0,89–2,22d; 5d/4n35PP se oferta; Odran até5PO reparação se aceita, não recompensa garantida.",
+      "territorio": "Secomber rural / parada de reparos na via norte",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "2–5d, discussão pode acabar em minutos; consentimento e testemunho não congelados.",
+      "duracao_custos_recursos": "4–10km por sentido, 8–20km a18km/d0,44–1,11d ou9km/d0,89–2,22d; 5d/4n35PP se oferta; Odran até5PO reparação se aceita, não recompensa garantida.",
+      "risco": "Sem agressão nem oposição efetiva, resolução social comum não XP. Odran pode reconhecer dívida sem confronto; proteger saída antes de investigação, evitar duelo solo e assumir que retaliação cessou só após fato.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "dificuldade independente; confirmar estado efetivo, ficha, acesso/saída e meios; excluir simples marca, rolagem ou dúvida. Não adjudicado.",
+      "evidencia_pagina": "B2-04.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-04d",
+      "unidade": "B2-04",
+      "ocorrencia": "B2-04d",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/01-B2-04.md",
+        "blob": "c1a5632a5c2d811ae8bce20459282e46c46a7900",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "saída impedida autônoma",
+      "referente": "ramal/portinhola",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-04d",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "se mesma oposição b",
+      "relacao_outros_desafios": [
+        "B2-04a",
+        "B2-04b",
+        "B2-04c"
+      ],
+      "superacoes": "saída segura por acesso real",
+      "condicao": "impedimento próprio",
+      "acesso_retirada": "AP 16×12, pátio, oficina, biombo, ramal e portinhola; não colidir com B06 urbano ou C09/C14; testemunho condicionado a linha de visão. Nenhuma jurisdição coercitiva extramuros presumida. 4–10km por sentido, 8–20km a18km/d0,44–1,11d ou9km/d0,89–2,22d; 5d/4n35PP se oferta; Odran até5PO reparação se aceita, não recompensa garantida.",
+      "territorio": "Secomber rural / parada de reparos na via norte",
+      "atlas": {
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+      },
+      "janela": "2–5d, discussão pode acabar em minutos; consentimento e testemunho não congelados.",
+      "duracao_custos_recursos": "4–10km por sentido, 8–20km a18km/d0,44–1,11d ou9km/d0,89–2,22d; 5d/4n35PP se oferta; Odran até5PO reparação se aceita, não recompensa garantida.",
+      "risco": "Sem agressão nem oposição efetiva, resolução social comum não XP. Odran pode reconhecer dívida sem confronto; proteger saída antes de investigação, evitar duelo solo e assumir que retaliação cessou só após fato.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "impedimento próprio; confirmar estado efetivo, ficha, acesso/saída e meios; excluir se mesma oposição b. Não adjudicado.",
+      "evidencia_pagina": "B2-04.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-05a",
+      "unidade": "B2-05",
+      "ocorrencia": "B2-05a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+        "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "preservar bens sob risco independente",
+      "referente": "estoque",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-05a",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "simples transporte; efeito de b",
+      "relacao_outros_desafios": [
+        "B2-05b",
+        "B2-05c",
+        "B2-05d"
+      ],
+      "superacoes": "separar caixas e pessoas",
+      "condicao": "risco distinto e ação decisiva",
+      "acesso_retirada": "AP grade24×18, portão sul e portinhola, nicho natural 4,5×3m com vão1,8×1,5m, inflexão sem linha, não mina/Cidade de Baixo. Aceitar AP só se relevo firme e abertura apta, rota exterior independente. Fareja metal27m, portão–fenda~21m, porta não segurança. 3d/2n19PP; sucata12kg/6PP acordados, não mercado universal; caixa/cesto e corda existentes de titular só se anuência; saída sul ou portinhola, sem exploração subterrânea.",
+      "territorio": "Sundabar / depósito extramuros",
+      "atlas": {
+        "path": "atlas/regioes/NORTE.md",
+        "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+      },
+      "janela": "1–3d, horas/rodadas conforme presença, estoque e saída; não repor exemplar.",
+      "duracao_custos_recursos": "3d/2n19PP; sucata12kg/6PP acordados, não mercado universal; caixa/cesto e corda existentes de titular só se anuência; saída sul ou portinhola, sem exploração subterrânea.",
+      "risco": "12m>9m; metal do PJ também atrai, não garantir fuga em linha reta. Se não há fenda/saída material, restringir instância dependente, sem transferir para mina. Isolar pessoas/estoque pode encerrar sem combate e sem reentrada.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "risco distinto e ação decisiva; confirmar estado efetivo, ficha, acesso/saída e meios; excluir simples transporte; efeito de b. Não adjudicado.",
+      "evidencia_pagina": "B2-05.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-05b",
+      "unidade": "B2-05",
+      "ocorrencia": "B2-05b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+        "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "MM pp203–204/f207–208"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "impedir dano por monstro da ferrugem",
+      "referente": "monstro da ferrugem",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-05b",
+      "nd": 3,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": 800,
+        "5": 750,
+        "6": 600,
+        "7": 525
+      },
+      "xp_referencia_seq2_aritmetico": 900,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "avistamento, ausência, terceiro",
+      "relacao_outros_desafios": [
+        "B2-05a",
+        "B2-05c",
+        "B2-05d"
+      ],
+      "superacoes": "separação/atração consentida ou defesa legal",
+      "condicao": "impedimento efetivo e superado",
+      "acesso_retirada": "AP grade24×18, portão sul e portinhola, nicho natural 4,5×3m com vão1,8×1,5m, inflexão sem linha, não mina/Cidade de Baixo. Aceitar AP só se relevo firme e abertura apta, rota exterior independente. Fareja metal27m, portão–fenda~21m, porta não segurança. 3d/2n19PP; sucata12kg/6PP acordados, não mercado universal; caixa/cesto e corda existentes de titular só se anuência; saída sul ou portinhola, sem exploração subterrânea.",
+      "territorio": "Sundabar / depósito extramuros",
+      "atlas": {
+        "path": "atlas/regioes/NORTE.md",
+        "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+      },
+      "janela": "1–3d, horas/rodadas conforme presença, estoque e saída; não repor exemplar.",
+      "duracao_custos_recursos": "3d/2n19PP; sucata12kg/6PP acordados, não mercado universal; caixa/cesto e corda existentes de titular só se anuência; saída sul ou portinhola, sem exploração subterrânea.",
+      "risco": "12m>9m; metal do PJ também atrai, não garantir fuga em linha reta. Se não há fenda/saída material, restringir instância dependente, sem transferir para mina. Isolar pessoas/estoque pode encerrar sem combate e sem reentrada.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "impedimento efetivo e superado; confirmar estado efetivo, ficha, acesso/saída e meios; excluir avistamento, ausência, terceiro. Não adjudicado.",
+      "evidencia_pagina": "B2-05.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-05c",
+      "unidade": "B2-05",
+      "ocorrencia": "B2-05c",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+        "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "impedir retorno/dano material distinto",
+      "referente": "estoque/nicho",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-05c",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "efeito de a/b",
+      "relacao_outros_desafios": [
+        "B2-05a",
+        "B2-05b",
+        "B2-05d"
+      ],
+      "superacoes": "retirar estoque e isolar área",
+      "condicao": "risco independente após b",
+      "acesso_retirada": "AP grade24×18, portão sul e portinhola, nicho natural 4,5×3m com vão1,8×1,5m, inflexão sem linha, não mina/Cidade de Baixo. Aceitar AP só se relevo firme e abertura apta, rota exterior independente. Fareja metal27m, portão–fenda~21m, porta não segurança. 3d/2n19PP; sucata12kg/6PP acordados, não mercado universal; caixa/cesto e corda existentes de titular só se anuência; saída sul ou portinhola, sem exploração subterrânea.",
+      "territorio": "Sundabar / depósito extramuros",
+      "atlas": {
+        "path": "atlas/regioes/NORTE.md",
+        "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+      },
+      "janela": "1–3d, horas/rodadas conforme presença, estoque e saída; não repor exemplar.",
+      "duracao_custos_recursos": "3d/2n19PP; sucata12kg/6PP acordados, não mercado universal; caixa/cesto e corda existentes de titular só se anuência; saída sul ou portinhola, sem exploração subterrânea.",
+      "risco": "12m>9m; metal do PJ também atrai, não garantir fuga em linha reta. Se não há fenda/saída material, restringir instância dependente, sem transferir para mina. Isolar pessoas/estoque pode encerrar sem combate e sem reentrada.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "risco independente após b; confirmar estado efetivo, ficha, acesso/saída e meios; excluir efeito de a/b. Não adjudicado.",
+      "evidencia_pagina": "B2-05.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-05d",
+      "unidade": "B2-05",
+      "ocorrencia": "B2-05d",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/02-B2-05.md",
+        "blob": "8297210f00959735e8d586dbca183d36842a3df9",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "responsabilidade em conflito autônomo",
+      "referente": "Dorrim/Arven Hol",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-05d",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "pagamento simples ou mesma questão",
+      "relacao_outros_desafios": [
+        "B2-05a",
+        "B2-05b",
+        "B2-05c"
+      ],
+      "superacoes": "reparação/acordo",
+      "condicao": "titularidade/oposição distinta",
+      "acesso_retirada": "AP grade24×18, portão sul e portinhola, nicho natural 4,5×3m com vão1,8×1,5m, inflexão sem linha, não mina/Cidade de Baixo. Aceitar AP só se relevo firme e abertura apta, rota exterior independente. Fareja metal27m, portão–fenda~21m, porta não segurança. 3d/2n19PP; sucata12kg/6PP acordados, não mercado universal; caixa/cesto e corda existentes de titular só se anuência; saída sul ou portinhola, sem exploração subterrânea.",
+      "territorio": "Sundabar / depósito extramuros",
+      "atlas": {
+        "path": "atlas/regioes/NORTE.md",
+        "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+      },
+      "janela": "1–3d, horas/rodadas conforme presença, estoque e saída; não repor exemplar.",
+      "duracao_custos_recursos": "3d/2n19PP; sucata12kg/6PP acordados, não mercado universal; caixa/cesto e corda existentes de titular só se anuência; saída sul ou portinhola, sem exploração subterrânea.",
+      "risco": "12m>9m; metal do PJ também atrai, não garantir fuga em linha reta. Se não há fenda/saída material, restringir instância dependente, sem transferir para mina. Isolar pessoas/estoque pode encerrar sem combate e sem reentrada.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "titularidade/oposição distinta; confirmar estado efetivo, ficha, acesso/saída e meios; excluir pagamento simples ou mesma questão. Não adjudicado.",
+      "evidencia_pagina": "B2-05.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-06a",
+      "unidade": "B2-06",
+      "ocorrencia": "B2-06a",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+        "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "resolver guarda/consentimento sob oposição distinta",
+      "referente": "custódia",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-06a",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "parecer aceito, efeito de b/c",
+      "relacao_outros_desafios": [
+        "B2-06b",
+        "B2-06c",
+        "B2-06d"
+      ],
+      "superacoes": "negociar guarda/consentimento",
+      "condicao": "contrato e oposição autônoma",
+      "acesso_retirada": "AP colinas temperadas compatíveis MM, recinto, duas entradas e saídas sul/norte, propriedade e ramal distintos da cidade; saída do exemplar para terreno apto, não autoridade universal da Liga; não pressupor comprador ou ingresso na cidade. 4–12km por sentido, 8–24km a18km/d0,44–1,33d ou9km/d0,89–2,67d; 5d/4n35PP +2PO se ingresso devido=5,5PO, não cobrar duas vezes; alimentação 8PP/d do titular se contratada. Não levar a carga viva com Aelar.",
+      "territorio": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+      "atlas": {
+        "path": "atlas/regioes/NORTE.md",
+        "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+      },
+      "janela": "2–5d locais, reservas alimentação2d e 8PP/d se contratadas, comprador só após notícia; não seis semanas de treino ou captura retroativa como fato.",
+      "duracao_custos_recursos": "4–12km por sentido, 8–24km a18km/d0,44–1,33d ou9km/d0,89–2,67d; 5d/4n35PP +2PO se ingresso devido=5,5PO, não cobrar duas vezes; alimentação 8PP/d do titular se contratada. Não levar a carga viva com Aelar.",
+      "risco": "Grifo não oponente por natureza; não iniciar se transferência/custódia não demonstrável, não inventar captura ou magia. PJ 10PV não prova resistência ao grifo; se risco, recusar sem impor duelo. Oposição de Seln e grifo só se ambas reais e distintas; guarda/pagamento não multiplicam.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "contrato e oposição autônoma; confirmar estado efetivo, ficha, acesso/saída e meios; excluir parecer aceito, efeito de b/c. Não adjudicado.",
+      "evidencia_pagina": "B2-06.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-06b",
+      "unidade": "B2-06",
+      "ocorrencia": "B2-06b",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+        "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM pp37–38; ficha ranger5 §4"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "superar oposição efetiva de Seln",
+      "referente": "Seln Arvath",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-06b",
+      "nd": 5,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": 1600,
+        "5": 1500,
+        "6": 1200,
+        "7": 1050
+      },
+      "xp_referencia_seq2_aritmetico": 1800,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "presença, mera conversa",
+      "relacao_outros_desafios": [
+        "B2-06a",
+        "B2-06c",
+        "B2-06d"
+      ],
+      "superacoes": "acordo sob oposição/defesa ou proteção real",
+      "condicao": "oposição legítima e realmente superada",
+      "acesso_retirada": "AP colinas temperadas compatíveis MM, recinto, duas entradas e saídas sul/norte, propriedade e ramal distintos da cidade; saída do exemplar para terreno apto, não autoridade universal da Liga; não pressupor comprador ou ingresso na cidade. 4–12km por sentido, 8–24km a18km/d0,44–1,33d ou9km/d0,89–2,67d; 5d/4n35PP +2PO se ingresso devido=5,5PO, não cobrar duas vezes; alimentação 8PP/d do titular se contratada. Não levar a carga viva com Aelar.",
+      "territorio": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+      "atlas": {
+        "path": "atlas/regioes/NORTE.md",
+        "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+      },
+      "janela": "2–5d locais, reservas alimentação2d e 8PP/d se contratadas, comprador só após notícia; não seis semanas de treino ou captura retroativa como fato.",
+      "duracao_custos_recursos": "4–12km por sentido, 8–24km a18km/d0,44–1,33d ou9km/d0,89–2,67d; 5d/4n35PP +2PO se ingresso devido=5,5PO, não cobrar duas vezes; alimentação 8PP/d do titular se contratada. Não levar a carga viva com Aelar.",
+      "risco": "Grifo não oponente por natureza; não iniciar se transferência/custódia não demonstrável, não inventar captura ou magia. PJ 10PV não prova resistência ao grifo; se risco, recusar sem impor duelo. Oposição de Seln e grifo só se ambas reais e distintas; guarda/pagamento não multiplicam.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "oposição legítima e realmente superada; confirmar estado efetivo, ficha, acesso/saída e meios; excluir presença, mera conversa. Não adjudicado.",
+      "evidencia_pagina": "B2-06.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-06c",
+      "unidade": "B2-06",
+      "ocorrencia": "B2-06c",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+        "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "MM pp153–154/f157–158"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "superar oposição efetiva do grifo",
+      "referente": "grifo",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-06c",
+      "nd": 4,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": 1200,
+        "5": 1000,
+        "6": 900,
+        "7": 700
+      },
+      "xp_referencia_seq2_aritmetico": 1350,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "cuidado, treino, ato de terceiro, mera passagem",
+      "relacao_outros_desafios": [
+        "B2-06a",
+        "B2-06b",
+        "B2-06d"
+      ],
+      "superacoes": "separação/saída que supera oposição, defesa legítima",
+      "condicao": "exemplar, acesso, oposição efetiva, saída e recursos",
+      "acesso_retirada": "AP colinas temperadas compatíveis MM, recinto, duas entradas e saídas sul/norte, propriedade e ramal distintos da cidade; saída do exemplar para terreno apto, não autoridade universal da Liga; não pressupor comprador ou ingresso na cidade. 4–12km por sentido, 8–24km a18km/d0,44–1,33d ou9km/d0,89–2,67d; 5d/4n35PP +2PO se ingresso devido=5,5PO, não cobrar duas vezes; alimentação 8PP/d do titular se contratada. Não levar a carga viva com Aelar.",
+      "territorio": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+      "atlas": {
+        "path": "atlas/regioes/NORTE.md",
+        "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+      },
+      "janela": "2–5d locais, reservas alimentação2d e 8PP/d se contratadas, comprador só após notícia; não seis semanas de treino ou captura retroativa como fato.",
+      "duracao_custos_recursos": "4–12km por sentido, 8–24km a18km/d0,44–1,33d ou9km/d0,89–2,67d; 5d/4n35PP +2PO se ingresso devido=5,5PO, não cobrar duas vezes; alimentação 8PP/d do titular se contratada. Não levar a carga viva com Aelar.",
+      "risco": "Grifo não oponente por natureza; não iniciar se transferência/custódia não demonstrável, não inventar captura ou magia. PJ 10PV não prova resistência ao grifo; se risco, recusar sem impor duelo. Oposição de Seln e grifo só se ambas reais e distintas; guarda/pagamento não multiplicam.",
+      "estado": "elegível condicional",
+      "condicao_uso_precisa": "exemplar, acesso, oposição efetiva, saída e recursos; confirmar estado efetivo, ficha, acesso/saída e meios; excluir cuidado, treino, ato de terceiro, mera passagem. Não adjudicado.",
+      "evidencia_pagina": "B2-06.md"
+    },
+    {
+      "chave_origem": "IV-15-B2:B2-06d",
+      "unidade": "B2-06",
+      "ocorrencia": "B2-06d",
+      "fonte": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/03-B2-06.md",
+        "blob": "8d0f1539e66397807fe2e90494a9b8f740c26efb",
+        "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+        "secao": "prova de oportunidades e ficha/bloco aplicável",
+        "regra": "LM p40"
+      },
+      "parecer": {
+        "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+        "blob": "4589efbb925854e08777a2296d641953d4faa057"
+      },
+      "objetivo_oposicao": "transferência/saída material independente",
+      "referente": "recinto/guarda",
+      "compartilhado_com_outro_recorte": false,
+      "chave_desduplicacao": "IV-15-B2:B2-06d",
+      "nd": null,
+      "regra_xp": "LM 3.5 pp36–42, tabela 2–6 p38/f42; ND fracionário = valor ND1 × fração, cada personagem pelo nível efetivo e divisão pelo número real de participantes computáveis; NE composto não prêmio extra; H/C sem ND não valorado, LM p40 só prêmio de história fundamentado pela autoridade.",
+      "xp_base_por_nivel": {
+        "4": null,
+        "5": null,
+        "6": null,
+        "7": null
+      },
+      "xp_referencia_seq2_aritmetico": null,
+      "divisor": "n participantes computáveis efetivos; não presumir acompanhante; arredondamento só na adjudicação oficial",
+      "nivel_indicativo": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "estados_excludentes": "se b/c resolve, excluir",
+      "relacao_outros_desafios": [
+        "B2-06a",
+        "B2-06b",
+        "B2-06c"
+      ],
+      "superacoes": "transferência legítima, saída com recursos",
+      "condicao": "meios e obstáculo distinto",
+      "acesso_retirada": "AP colinas temperadas compatíveis MM, recinto, duas entradas e saídas sul/norte, propriedade e ramal distintos da cidade; saída do exemplar para terreno apto, não autoridade universal da Liga; não pressupor comprador ou ingresso na cidade. 4–12km por sentido, 8–24km a18km/d0,44–1,33d ou9km/d0,89–2,67d; 5d/4n35PP +2PO se ingresso devido=5,5PO, não cobrar duas vezes; alimentação 8PP/d do titular se contratada. Não levar a carga viva com Aelar.",
+      "territorio": "Maranheterna (Everlund) / propriedade rural e colinas temperadas",
+      "atlas": {
+        "path": "atlas/regioes/NORTE.md",
+        "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+      },
+      "janela": "2–5d locais, reservas alimentação2d e 8PP/d se contratadas, comprador só após notícia; não seis semanas de treino ou captura retroativa como fato.",
+      "duracao_custos_recursos": "4–12km por sentido, 8–24km a18km/d0,44–1,33d ou9km/d0,89–2,67d; 5d/4n35PP +2PO se ingresso devido=5,5PO, não cobrar duas vezes; alimentação 8PP/d do titular se contratada. Não levar a carga viva com Aelar.",
+      "risco": "Grifo não oponente por natureza; não iniciar se transferência/custódia não demonstrável, não inventar captura ou magia. PJ 10PV não prova resistência ao grifo; se risco, recusar sem impor duelo. Oposição de Seln e grifo só se ambas reais e distintas; guarda/pagamento não multiplicam.",
+      "estado": "não prêmio quantificado; H/C apenas sob adjudicação fundamentada",
+      "condicao_uso_precisa": "meios e obstáculo distinto; confirmar estado efetivo, ficha, acesso/saída e meios; excluir se b/c resolve, excluir. Não adjudicado.",
+      "evidencia_pagina": "B2-06.md"
+    }
+  ]
+}
