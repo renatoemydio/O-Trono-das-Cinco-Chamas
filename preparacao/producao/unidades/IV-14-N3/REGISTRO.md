@@ -1,3 +1,6 @@
 # IV-14-N3-R01 — Registro de produção P4
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Unidade IV-14-N3; reserva IV-14-N3-R01; responsável Produtor IV-14-N3-R01; base 5f9bfbbaf1129fa7702196cc01abd8671e66eb83; prefixo preparacao/producao/unidades/IV-14-N3/. [Ordem](../../../../governanca/direcao/PROMPT-14-N3.md), [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo: GUA nível3, chaves60–70 e letras, Thearyn/Olho/Spadreera. Autorização expressa do recorte independente, com Atlas/IV-INT-R02 publicado; elencos 12-R02 em conclusão, 10/09-ROTAS/11 têm condições localizadas. Dependências originais preservadas para integração e aceite final. Registrar início real, produtos, fontes, cobertura, cálculos, verificação e lacunas. Não editar proprietários ou jogar.
+
+## Checkpoint 01 — recorte material
+Reserva conferida na ponta cbbed34306cdfd8beaaf6a1ede264f5d61319954, árvore 0f5b09190fe328f17eb9389aecc42579f0d00a3e. Tentativa anterior de gravação retornou erro do GitHub; releitura confirmou prefixo sem novo produto, concorrência de outras unidades e nenhuma sobrescrita. Estado em produção. Produto 01-CARTOGRAFIA-E-CONDUCAO-60-67.md, prosa de condução das chaves 60–67 e 60A/B, grafo corrigido, fontes e riscos. Próximo recorte 68A–K,69,70 e hidrografia, regras e XP, parecer. Sem prontidão certificada.
