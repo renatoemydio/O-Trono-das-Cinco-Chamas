@@ -36,36 +36,30 @@
   },
   "release": {
     "state": "producao-paralela",
-    "condition": "IV-INT-R01 confirmado; 09-BASE e 12-CENTRAIS integradas, 10 parcial. Nove entregas recebidas; 09-ROTAS e sete 11 condicionadas à integração IV-INT-R02, 15-B5 aceito para produção. Oito novas reservas (12 A/B/C/D, 15 B1–B4) e quatro subreservas 16-B5; gates de integração e prontidão preservados, T10/Q8/carga pendentes. Sem P5/jogo."
+    "condition": "IV-INT-R01 confirmado. IV-INT-R02 encerrada e devolvida à central após publicação verificada dos sete dossiês regionais e rotas no Atlas. 09-BASE e 12-CENTRAIS integradas; 10 parcial. 09-ROTAS e 11 têm referência regional publicada, com condições localizadas de aceite e prontidão. 15-B5 aceito em concepção. Reservas de 12/15 e 16-B5 continuam regidas pelas deliberações vigentes. Q8, carga/aljava, implantação material e T10 conservam suas exigências. Sem liberação de P5/jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Integrador IV-INT-R02 — consolidação regional e rotas",
+    "active_owner": "central de direção",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "IV-INT-R02",
       "owner": "Integrador IV-INT-R02 — consolidação regional e rotas",
       "base_revision": "3132a673238417f5cab04ca9a81e10eceb271608",
       "date": "2026-12-05",
       "scope": "Conciliar os oito recortes regionais e de rotas, definir soluções particulares limitadas e publicar base Atlas regional e rotas conforme contrato oficial; conciliar proposta das 12 secundárias apenas interfaces territoriais; sem jogo ou liberação de unidades.",
       "authorization": "governanca/direcao/PROMPT-IV-INT-R02.md",
-      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R02/"
-    },
-    "last_reservation": {
-      "id": "IV-INT-R01",
-      "owner": "Integrador IV-INT-R01 — publicação Atlas e identidades",
-      "base_revision": "08e4c097ea376a9ba6e135af4c0ab9bff30788ce",
-      "date": "2026-12-05",
-      "scope": "Integração documental das entregas 09/10/12 no Atlas, registro de identidades centrais comprovadas e recibos oficiais; sem jogo, nova produção ou liberação de unidades.",
-      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R01/",
-      "authorization": "governanca/direcao/PROMPT-IV-INT-R01.md",
+      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R02/",
       "state": "encerrada",
       "date_closed": "2026-12-05",
-      "source_cut": "92da419893f2a62a0ab275e896ba529dda5a92b1",
+      "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
+      "publication_base": "4a9e0775fa89536fe855234e67cb3269425992bc",
       "returned_to": "central de direção",
-      "publication_revision": "3acdfcadf1a4c176789514b30597c58d345947f4",
-      "result": "Atlas, registro oficial de 15 identidades e índice publicados e verificados. 10-WATERDEEP mantém bloqueio parcial por fontes.",
-      "record_path": "preparacao/producao/integracoes/IV-INT-R01/REGISTRO.md"
+      "publication_revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
+      "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
+      "result": "Sete dossiês e tabela de rotas publicados e conferidos no Atlas. Os oito recortes têm publicação parcial, com condições de uso específicas em Q8, carga, implantação e prova regional. T10 permanece pendente.",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
     }
   },
   "isolation": {
@@ -247,7 +241,7 @@
         "summary": "Entregue parcial/condicional. Traçado recomposto ~1469,03 km; 153 dias no cenário de neve com margem17; serviços, água, abrigo, autoridade e trecho meridional não certificados; contraprova 174 dias. Aceitar método e resultados condicionais, não certificar Q8."
       },
       "integrated_revision": null,
-      "next_step": "Entregue parcial/condicional. Traçado recomposto ~1469,03 km; 153 dias no cenário de neve com margem17; serviços, água, abrigo, autoridade e trecho meridional não certificados; contraprova 174 dias. Aceitar método e resultados condicionais, não certificar Q8.",
+      "next_step": "P07 confirma inverno, água, abrigo, acesso e retirada; P12 confirma bifurcação, travessia, meios e licitude; F confirma carga/aljava.",
       "reservation_history": [
         {
           "id": "IV-09-ROTAS-R01",
@@ -263,7 +257,15 @@
           "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
           "result": "Entregue parcial/condicional. Traçado recomposto ~1469,03 km; 153 dias no cenário de neve com margem17; serviços, água, abrigo, autoridade e trecho meridional não certificados; contraprova 174 dias. Aceitar método e resultados condicionais, não certificar Q8."
         }
-      ]
+      ],
+      "partial_publication": {
+        "state": "parcial",
+        "revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
+        "path": "atlas/ROTAS-REGIONAIS.md",
+        "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
+        "scope": "Vetor, métodos, cenários e contraprovas consolidados; Q8 condicional.",
+        "integration_record": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
+      }
     },
     {
       "id": "IV-10-WATERDEEP",
@@ -454,7 +456,7 @@
         "summary": "Entregue parcial; vida local, origem, Secomber e implantações; conciliar Água Ruidosa 1372, serviços e microtopografia, medidas e identidade Henwen já corrigida na publicação 12."
       },
       "integrated_revision": null,
-      "next_step": "Entregue parcial; vida local, origem, Secomber e implantações; conciliar Água Ruidosa 1372, serviços e microtopografia, medidas e identidade Henwen já corrigida na publicação 12.",
+      "next_step": "Confirmar titularidade/lei de Água Ruidosa apenas no uso dependente, com fonte primária temporal. P01/P05 verificam ramais, acesso e retorno.",
       "reservation_history": [
         {
           "id": "IV-11-DELIMBIYR-R01",
@@ -470,7 +472,15 @@
           "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
           "result": "Entregue parcial; vida local, origem, Secomber e implantações; conciliar Água Ruidosa 1372, serviços e microtopografia, medidas e identidade Henwen já corrigida na publicação 12."
         }
-      ]
+      ],
+      "partial_publication": {
+        "state": "parcial",
+        "revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
+        "path": "atlas/regioes/DELIMBIYR.md",
+        "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
+        "scope": "Bacia, vida local, ramais particulares e remissão de identidade publicados.",
+        "integration_record": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
+      }
     },
     {
       "id": "IV-11-SUL",
@@ -553,7 +563,7 @@
         "summary": "Entregue parcial; cidades, feira e travessia, fontes regionais e mapa qualificado; faltam recortes Volo/autoridade/ruas e serviços no corte; conciliar Boareskyr e 09."
       },
       "integrated_revision": null,
-      "next_step": "Entregue parcial; cidades, feira e travessia, fontes regionais e mapa qualificado; faltam recortes Volo/autoridade/ruas e serviços no corte; conciliar Boareskyr e 09.",
+      "next_step": "P04 prova transbordo, abastecimento e contrato. P12 prova margem, via, água, passagem, retirada e custódia no caso efetivo; fonte dirigida para serviço ou lei nominal.",
       "reservation_history": [
         {
           "id": "IV-11-SUL-R01",
@@ -569,7 +579,15 @@
           "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
           "result": "Entregue parcial; cidades, feira e travessia, fontes regionais e mapa qualificado; faltam recortes Volo/autoridade/ruas e serviços no corte; conciliar Boareskyr e 09."
         }
-      ]
+      ],
+      "partial_publication": {
+        "state": "parcial",
+        "revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
+        "path": "atlas/regioes/SUL.md",
+        "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
+        "scope": "Centros, bacia, comércio, feira, implantação e ponte publicados.",
+        "integration_record": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
+      }
     },
     {
       "id": "IV-11-COSTA",
@@ -654,7 +672,7 @@
         "summary": "Entregue parcial; sítios e núcleos, nova evidência de Parnast em 1368 e retrospectiva oficial; conciliar autoridade/trânsito históricos com operação particular de P2; não retroprojetar domínio posterior ou identificar pessoas distintas."
       },
       "integrated_revision": null,
-      "next_step": "Entregue parcial; sítios e núcleos, nova evidência de Parnast em 1368 e retrospectiva oficial; conciliar autoridade/trânsito históricos com operação particular de P2; não retroprojetar domínio posterior ou identificar pessoas distintas.",
+      "next_step": "P06/P07 comprovam acesso, meios e retorno no pântano e na serra. Titularidade, taxas e serviços finos dependem de comprovação situada.",
       "reservation_history": [
         {
           "id": "IV-11-COSTA-R01",
@@ -670,7 +688,15 @@
           "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
           "result": "Entregue parcial; sítios e núcleos, nova evidência de Parnast em 1368 e retrospectiva oficial; conciliar autoridade/trânsito históricos com operação particular de P2; não retroprojetar domínio posterior ou identificar pessoas distintas."
         }
-      ]
+      ],
+      "partial_publication": {
+        "state": "parcial",
+        "revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
+        "path": "atlas/regioes/COSTA.md",
+        "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
+        "scope": "Corredor costeiro, sítios e conciliação de autoridade e fluxo publicados.",
+        "integration_record": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
+      }
     },
     {
       "id": "IV-11-NORTE",
@@ -759,7 +785,7 @@
         "summary": "Entregue parcial; Silver Marches recuperado e páginas/plantas examinadas, sete dossiês, instituições e capacidade; mapa-pôster e fontes de núcleos menores faltantes, não confundir confederação e domínio."
       },
       "integrated_revision": null,
-      "next_step": "Entregue parcial; Silver Marches recuperado e páginas/plantas examinadas, sete dossiês, instituições e capacidade; mapa-pôster e fontes de núcleos menores faltantes, não confundir confederação e domínio.",
+      "next_step": "P09/P11 verificam passo, tempo e meios. Plantas-pôster e primárias dos núcleos menores ficam condicionadas a uso dependente; ensaio de 40 dias insuficiente.",
       "reservation_history": [
         {
           "id": "IV-11-NORTE-R01",
@@ -775,7 +801,15 @@
           "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
           "result": "Entregue parcial; Silver Marches recuperado e páginas/plantas examinadas, sete dossiês, instituições e capacidade; mapa-pôster e fontes de núcleos menores faltantes, não confundir confederação e domínio."
         }
-      ]
+      ],
+      "partial_publication": {
+        "state": "parcial",
+        "revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
+        "path": "atlas/regioes/NORTE.md",
+        "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
+        "scope": "Liga, cidades, núcleos de estrada e precedência de medidas publicados.",
+        "integration_record": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
+      }
     },
     {
       "id": "IV-11-MAR",
@@ -841,7 +875,7 @@
         "summary": "Entregue parcial; portos e logística comparativa, preços e provisões, sítio móvel; fontes locais/ambientais e mapas adicionais, divergência de tradução de fôlego a verificar pelo original 3.5 antes de uso dependente."
       },
       "integrated_revision": null,
-      "next_step": "Entregue parcial; portos e logística comparativa, preços e provisões, sítio móvel; fontes locais/ambientais e mapas adicionais, divergência de tradução de fôlego a verificar pelo original 3.5 antes de uso dependente.",
+      "next_step": "P10 confirma casco, carta, estação, contrato, água, equipe, busca, desembarque e volta para a operação efetiva.",
       "reservation_history": [
         {
           "id": "IV-11-MAR-R01",
@@ -857,7 +891,15 @@
           "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
           "result": "Entregue parcial; portos e logística comparativa, preços e provisões, sítio móvel; fontes locais/ambientais e mapas adicionais, divergência de tradução de fôlego a verificar pelo original 3.5 antes de uso dependente."
         }
-      ]
+      ],
+      "partial_publication": {
+        "state": "parcial",
+        "revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
+        "path": "atlas/regioes/MAR.md",
+        "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
+        "scope": "Portos, sítio móvel, custos, limites cartográficos e fôlego 3.5 publicados.",
+        "integration_record": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
+      }
     },
     {
       "id": "IV-11-INTERIOR",
@@ -934,7 +976,7 @@
         "summary": "Entregue parcial; sítios, autoridades, Najara, floresta e caldeira; prospecção/pedra/água/rota/capacidade permanecem condições indispensáveis da implantação, não nova incompatibilidade demonstrada com P2."
       },
       "integrated_revision": null,
-      "next_step": "Entregue parcial; sítios, autoridades, Najara, floresta e caldeira; prospecção/pedra/água/rota/capacidade permanecem condições indispensáveis da implantação, não nova incompatibilidade demonstrada com P2.",
+      "next_step": "P12/P13/P14 comprovam acessos e fonte de época quando indispensável. P16/D02 valida pedreira, fundação, água, capacidade, rota e direito em condição verificável.",
       "reservation_history": [
         {
           "id": "IV-11-INTERIOR-R01",
@@ -950,7 +992,15 @@
           "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
           "result": "Entregue parcial; sítios, autoridades, Najara, floresta e caldeira; prospecção/pedra/água/rota/capacidade permanecem condições indispensáveis da implantação, não nova incompatibilidade demonstrada com P2."
         }
-      ]
+      ],
+      "partial_publication": {
+        "state": "parcial",
+        "revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
+        "path": "atlas/regioes/INTERIOR.md",
+        "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
+        "scope": "Territórios, fontes, sítios e prova física da implantação publicados.",
+        "integration_record": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
+      }
     },
     {
       "id": "IV-11-EXTERIOR",
@@ -1016,7 +1066,7 @@
         "summary": "Entregue parcial; Thay e contatos, fontes e sítios condicionados; não certificar localização/delegação/retorno sem prova; criação exclusiva de 02/03 sem CAS explícito foi registrada e escopo/pais relidos, sem sobrescrita identificada."
       },
       "integrated_revision": null,
-      "next_step": "Entregue parcial; Thay e contatos, fontes e sítios condicionados; não certificar localização/delegação/retorno sem prova; criação exclusiva de 02/03 sem CAS explícito foi registrada e escopo/pais relidos, sem sobrescrita identificada.",
+      "next_step": "P15 confirma localização e ocupação, delegação, meio, custo e retorno para cada contato usado; manter alternativas condicionais.",
       "reservation_history": [
         {
           "id": "IV-11-EXTERIOR-R01",
@@ -1032,7 +1082,15 @@
           "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
           "result": "Entregue parcial; Thay e contatos, fontes e sítios condicionados; não certificar localização/delegação/retorno sem prova; criação exclusiva de 02/03 sem CAS explícito foi registrada e escopo/pais relidos, sem sobrescrita identificada."
         }
-      ]
+      ],
+      "partial_publication": {
+        "state": "parcial",
+        "revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
+        "path": "atlas/regioes/EXTERIOR.md",
+        "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
+        "scope": "Instituições, contatos, referencial de época e limites de acesso publicados.",
+        "integration_record": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
+      }
     },
     {
       "id": "IV-12-CENTRAIS",
