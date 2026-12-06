@@ -7,3 +7,6 @@ Estado em produção. Publicado pacote narrativo S04 em 01-S04-PREPARACAO.md; fi
 
 ## Checkpoint material 2
 S05 publicado em 02-S05-PREPARACAO.md; retenção localizada de ingresso e condições do meio. Núcleo local independente. Pai c25aaf8d91f09e1fc8bd3af7623d1c8325ae3463; checkpoint anterior a68014829fbef045bde2c004d7feacc178d33480. Próximo S06 e complemento mecânico/quantitativo.
+
+## Checkpoint material 3
+S06 publicado em 03-S06-PREPARACAO.md; distinção territorial preservada. Pai f30225d3c4f894f6b244b5104e07d22bbf217de8; checkpoint anterior a6f009dcc5093d1906887464e1f5dd7b0c6046ce. Próximo: 04 fichas e 05 prova, parecer final e retorno.
