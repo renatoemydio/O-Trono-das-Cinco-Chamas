@@ -1,0 +1,274 @@
+{
+  "reserva": "IV-17-B2-R01",
+  "base": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+  "estado": "proposta-de-integracao; sem escrita canonica",
+  "proprietarios": [
+    {
+      "alvo": "Aventuras",
+      "operacao": "integrar páginas primárias existentes, sem duplicar",
+      "minutas": [
+        "01-AVENTURA-P14.md",
+        "02-AVENTURA-P15.md",
+        "03-AVENTURA-P16.md"
+      ],
+      "unidades": [
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "materia": [
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+      ]
+    },
+    {
+      "alvo": "Atlas",
+      "operacao": "conciliar referentes com identidades existentes; não emitir ID",
+      "minutas": [
+        "05-ATLAS-E-NUCLEOS.md",
+        "04-DELTAS.md"
+      ]
+    },
+    {
+      "alvo": "Núcleos",
+      "operacao": "integrar processos por estado e evidência, sem lançar acontecimentos",
+      "minutas": [
+        "05-ATLAS-E-NUCLEOS.md",
+        "03-AVENTURA-P16.md"
+      ]
+    },
+    {
+      "alvo": "Preparação",
+      "operacao": "integrar prova C/D/F e T10 sem somar B9",
+      "minutas": [
+        "07-OPORTUNIDADES.json",
+        "08-PROVA-E-DEVOLUCAO.md"
+      ]
+    },
+    {
+      "alvo": "IV-17 B1",
+      "operacao": "receber somente deltas de uso das fichas compartilhadas, não nova autoridade",
+      "minutas": [
+        "04-DELTAS.md"
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "path": "preparacao/producao/unidades/IV-13-P14/01-ACESSO-E-LABIRINTO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "fe7bf80a0125640c264ba9b9b63817e1e3e9ab52"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P14/02-TORRE-E-SUBSOLO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "0a9cf24482973b3a1541ffec74825fbf142db1d7"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P14/03-ANEXO-MECANICO-E-DELTAS.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "6dc1b672c3fa9c68055862232f53cdecd81830e9"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P14/04-COBERTURA-T09-T10-E-PARECER.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "fd888fa3bf6dd0bdcc26c21173cb474617acbb0a"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P15/01-B6-CONDUCAO-E-PROVA.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "5968ca1fbc55f5c113e1004ca562de503a125650"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P15/02-B8-CONDUCAO-E-PROVA.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "335458a100e01a6066dedd4578f09cc105612e38"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P15/03-VERIFICACAO-E-RETIFICACOES.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "b6faabfc2017c66ed77eaef938292d9c80e50a09"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P16/01-IMPLANTACAO-E-CIRCULACAO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "9101252b17f3732e262e13d7a33651a94c7a690c"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P16/02-POCO-E-CONDUCAO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "c5c13780b085d8ee1fc77ab7113cbfe3974fbbd0"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P16/03-OPERACAO-SANTUARIO-E-INTERVENCAO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "d797f6fa59d4f3de1d840dd7dc937ce13302f7e4"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P16/04-FICHAS-E-PROVA-T09-T10.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "f5f77d6589abec6b12e838e47b7ad913603709f2"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P16/05-AUDITORIA-E-DEVOLUCAO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "44294f41ee7fbfedab5a899928a2eb70dac7aa1b"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/01-NUCLEO-DRAMATICO-CONSOLIDADO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "56b67ff82d30c52b2ec1a9f1df2d0f94b8cb61bf"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/02-TRAMA-E-ESTADO-INICIAL-CONSOLIDADOS.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "ad3fb939b9f844439fd6ebe6103ebc03dd1f4c7e"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/03-VIABILIDADE-MATERIAL-E-INTERVENCAO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "7d71d6d84065862a867e13f120b90511e75ddd64"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/04-MATRIZ-CAUSAL-E-INVESTIGATIVA-CONSOLIDADA.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "aeab5cc6fca7301b1ed7284a6c0b3b6d101ba928"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/05-INDICE-E-FICHAS-ANTAGONISTAS-CONSOLIDADAS.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "f09a3ede688f4786a8dcd7ccf07d066e8bad6adb"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/06-REVISAO-FORMA-DIVINA.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "3634caa1600a27cca8693cf02ddbbba944720d45"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/07-AUDITORIA-V7.2.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "c493ef5eef710cd19f2cb826de1ee373de0c942c"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/08-INVENTARIO-E-PRECEDENCIA.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "439aff88fa6357f8a6eaa27e7082389df849b273"
+    },
+    {
+      "path": "preparacao/concepcao/07/complementos/INTEGRACAO-MECANICA/01-RELIQUIAS-E-INTERFACE-B.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "6cc0f8bd17a9b7e88ecd3e4da6a7925e418a6c9a"
+    },
+    {
+      "path": "preparacao/concepcao/07/complementos/INTEGRACAO-MECANICA/02-FICHAS-LOCAIS-E-MECANISMOS-C.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "e2799724dc38843ccc0afd50dccdcc2e875c61c9"
+    },
+    {
+      "path": "preparacao/concepcao/07/complementos/INTEGRACAO-MECANICA/03-CULMINACAO-FORMA-E-OPERACAO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "e519eea7299336ef771873f6fbd423a2537cb3d8"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/03-FICHAS-AGENTES-LOCAIS.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "8a8e3dd1c8dcb75e14f849cff59cecee0c3753c6"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/04-AUTORIDADES-E-COMANDO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "8dbcff111330afc058ca7e99cd512dbb2259f305"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/07-ADENDO-PRIORITARIO-P12-E-FICHAS.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "543d4431d38ced434fe5717f68930285edebf75a"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/08-ADENDO-DRACONICO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "ae1ebfd44b171ad8d50118f33342e0681bad7194"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/09-ADENDO-AUTORIDADES-E-DELEGADOS.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "c3a607ffc6afd807a58f730b562b21e08ed5df7a"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/10-ADENDO-II-E-TIPOS.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "950beb3406d51b0e2fbbfaecd06c65b6f0d4ee9d"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-B/11-AUDITORIA-E-RETIFICACOES.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "2bcdb2c105cc20a8cb1f4a47cebc8ba6ea1c588e"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P07/02-PARNAST-Q8-E-RETIRADA.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "6d057ca5d48f6491c796c2aded6b86cdb0e317e5"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P12/01-ACESSOS-E-CUSTODIA.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "df1c95fa4b6db8f8e96a9ddabd80cfff5ec98c6e"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P12/02-TUMBA-E-CONDUCAO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "8a128c07156fb830241fad1062726875b28e3af2"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P12/03-ENCLAVE-E-DESFECHOS.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "d279dbc3351e40b37edd98052c4eec46859bb362"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P12/04-REGRAS-MAPAS-E-VALIDACAO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "16f343c48f6ecb0de21bdafe53a1299c03803911"
+    },
+    {
+      "path": "atlas/regioes/INTERIOR.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "1423c387469bbb72eb6f7373e93341466ea9928a"
+    },
+    {
+      "path": "atlas/regioes/EXTERIOR.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "f9ef79aa12574017d511bb6ed1f043db052b8b1a"
+    },
+    {
+      "path": "atlas/INDICE-PERSONAGENS-CENTRAIS.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "0e7d9e8bf0aa244b384b587779461d42a15e1685"
+    },
+    {
+      "path": "preparacao/concepcao/08/04-TESTE-T09-T10-E-PORTFOLIO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "064bba023b0687c9b93278ed1303c84df03945a7"
+    },
+    {
+      "path": "preparacao/concepcao/08/05-HORIZONTE-E-PORTFOLIO-SECUNDARIO.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "44b3794da1376032f97ee0ff076733e975fce101"
+    },
+    {
+      "path": "preparacao/producao/unidades/PES-II-F/complementos/CARGA/PARECER-CARGA-AELAR.md",
+      "revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+      "blob": "64d5b4adc9bbcdf344618bbd1f16192cf419bc14"
+    }
+  ],
+  "restricoes": [
+    "não criar ID",
+    "não editar proprietários",
+    "não realizar sessão",
+    "não publicar imagens",
+    "não declarar prontidão global",
+    "não duplicar fichas/ocorrências",
+    "repositório público não protege segredos inéditos"
+  ]
+}
