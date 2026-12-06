@@ -8,7 +8,7 @@ Modelos atlas/MODELO-ENTIDADE.md e nucleos/MODELO-PROCESSO.md. Propostas sem esc
 | Thearyn / Spadreera | dois indivíduos | GUA f93–98; 12-D/02,04,06 | 62/66, interesses conflitantes; refúgio e bens não conhecidos sem prova; não afirmar conflito ativo | atlas/entidades/ |
 | Olho / Xanathar / Avaereene / Mão | alias documental e organização | GUA f99–108; AV f7–9; 12-D/02,04,06 | captura→custódia→transação; identidade histórica 1372 não homologada; intermediários não têm onisciência; D2 mesma referência | atlas/entidades/ |
 | Trobriand / scaladares | criador e tipo | GUA f106–109, MON; 12-D/02,06 | 34C e 68K indivíduos distintos; ordens não presumidas; não nadam | atlas/entidades/ |
-| Hlaavin | indivíduo | AV f31–33; 12-D/02 | Colinas dos Ratos; 65→destino não inverso; dissimulação e alianças contingentes | atlas/entidades/ |
+| Hlaavin | indivíduo | AV f31–33; 12-D/02; City pp57–58 e WE pp12–13; 09 | deslocamento histórico 1367 CV; estado em 1372 não presumido; 65 unilateral; composição 3.5 posterior como referência | atlas/entidades/ |
 | Aragauthos | indivíduo | GUA f104–105; 12-D/02 | 70, condição de prisão distinta da alegação; crânios de retrato, não saldo | atlas/entidades/ |
 | Submontanha / Sargauth / Porto dos Crânios | locais/relações | D/06–18; N3/02 | três níveis em quatro folhas; corrente, calado, segredo, portal e margem distintos | atlas/ROTAS-REGIONAIS.md; atlas/AGUAS-PROFUNDAS.md |
 
@@ -26,3 +26,5 @@ Modelos atlas/MODELO-ENTIDADE.md e nucleos/MODELO-PROCESSO.md. Propostas sem esc
  
 ## Prova e conhecimento
 Testemunha só informa meio que conhece; segredo, ordem, propriedade e identidade exigem fonte efetiva. Observar custódia não prova mandante. Notícia de margem não prova transporte. Alegação sobre libertação não prova condição material. Até três elos explicativos e três dependências indispensáveis, sem roteiro. A central verifica identidade, remissões e estado antes de publicar.
+
+[09](09-COMPLEMENTO-DE-CONCILIACAO.md): delta de interface, não novo processo ou marco.
