@@ -25,3 +25,21 @@ O catálogo conserva as qualificações P (publicado no corte ou antecedente), A
 ## Medida dirigida de Q8
 
 A medição recebida para Parnast–Boareskyr é de aproximadamente **1.471 km pelo traçado de referência**. A ordem de grandeza tem uso de planejamento e Q8 segue sem certificação de itinerário. A frente IV-09-ROTAS recebe os seis testes documentados, que abrangem ancoragem histórica de Parnast, trajetória Llorkh–Água Ruidosa–Secombêr, ramal Secombêr–Vau da Adaga, bifurcação Dragonspear–Boareskyr, condições de deslocamento e alternativas na mesma janela. Alterações de janela e de condição dependem da autoridade e da prova indicadas. A cartografia por si sustenta apenas as relações e medidas demonstradas.
+
+## Adendo de precedência IV-INT-R02
+
+O [segundo recebimento](../governanca/direcao/LOTE-IV-02-RECEBIMENTO.md) integra as referências dos sete recortes regionais e [Rotas Regionais](ROTAS-REGIONAIS.md) no alcance documentado. A medida dirigida acima preserva a leitura original. Para uso corrente da rota Q8 prevalece o método de IV-09-ROTAS/01–04, com vetor híbrido de aproximadamente 1.469,03 km, revisão dos três segmentos de CC p. 174 e cálculo condicionado de 153 dias. A margem de 17 dias e a contraprova de 174 expressam cenários com pressupostos diferentes. Obter comprovação de inverno, água, abrigo, serviços, autoridade, carga, travessia meridional e retorno conforme a aresta.
+
+| Referência | Escopo integrado |
+| --- | --- |
+| [Delimbiyr](regioes/DELIMBIYR.md) | Ardeep, origem, bacia, Secomber, Água Ruidosa e ramais particulares. |
+| [Sul](regioes/SUL.md) | Centros mercantis, feira de Vau Brindin, Chionthar, acampamentos e Boareskyr. |
+| [Costa](regioes/COSTA.md) | Vau da Adaga, estrada litorânea, sítios do Mere, Parnast e relações de trânsito. |
+| [Norte](regioes/NORTE.md) | Longa Estrada, cidades, Liga, recortes C07/C27 e condições do itinerário. |
+| [Mar](regioes/MAR.md) | Portos, gelo móvel, logística, meios, retorno e precedência 3.5. |
+| [Interior](regioes/INTERIOR.md) | Soberanias localizadas, Colinas, Brumas, Xonthal e condições territoriais da caldeira. |
+| [Exterior](regioes/EXTERIOR.md) | Thay, apoios externos, instituições e pré-condições de contato e retorno. |
+
+P vale para dados publicados no alcance temporal da fonte. AP vale para a matéria adotada e os arranjos locais explicitamente admitidos pela direção. M, H, X, PR e L mantêm o sentido de cada documento original, pois as letras podem designar classes diferentes. As referências integradas especificam se a matéria é histórica, cartográfica, posterior, indexada, hipotética, proposta ou lacunar. CC rege geografia e instituições de época. P2 rege a implantação expressa e os deltas consolidados. As edições de origem sustentam escala e topologia na extensão comprovada. O uso mecânico segue D&D 3.5.
+
+Henwen remete a [C09 e ao cadastro publicado](entidades/HENWEN.md), prevalecendo sobre a ocorrência C14 no catálogo de trabalho. Água Ruidosa e Águas Profundas são lugares distintos, e Água Ruidosa conserva sucessão política indeterminada no corte. Em Parnast, a autoridade de via e a operação de carga têm competências distintas. A aproximação meridional usa a relação AP especificada nas rotas, com bifurcação, margem, acesso e água ainda dependentes de prova. A [matriz de conciliação](../preparacao/producao/integracoes/IV-INT-R02/INTEGRACAO-REGIONAL.md) localiza decisões, fontes e condições para cada unidade. O [recorte de Águas Profundas](AGUAS-PROFUNDAS.md) conserva a referência, a extensão da publicação e suas quatro dependências próprias.

@@ -7,3 +7,7 @@ Catálogo e estados de entidades, lugares, recursos e conhecimento. Cada registr
 | [Base regional](BASE-REGIONAL.md) | Catálogo, cartografia, protocolo de identidade e interfaces de rotas. As chaves de trabalho são localizadores de fonte. |
 | [Águas Profundas](AGUAS-PROFUNDAS.md) | Recorte urbano parcial com fontes, graus de prova e lacunas delimitadas. |
 | [Índice de personagens centrais](INDICE-PERSONAGENS-CENTRAIS.md) | Páginas individuais, remissões a dossiês e acesso às identidades que o Controle comprovar. |
+| [Rotas regionais](ROTAS-REGIONAIS.md) | Traçados, meios, escala, abastecimento, ida, retorno e contraprovas. |
+| [Sete recortes regionais](BASE-REGIONAL.md#adendo-de-precedência-iv-int-r02) | Dossiês de território, vida local, autoridade, acesso e fontes. |
+
+A [integração IV-INT-R02](../preparacao/producao/integracoes/IV-INT-R02/INTEGRACAO-REGIONAL.md) recupera as decisões, a precedência e as condições de uso por unidade.
