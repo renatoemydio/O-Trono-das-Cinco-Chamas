@@ -1,0 +1,507 @@
+{
+  "reserva": "IV-17-A-R01",
+  "base_autorizada": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+  "revisao_leitura": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+  "estado": "proposta; não canônica",
+  "destinos": [
+    {
+      "arquivo": "P02-PROPOSTA.md",
+      "proprietario": "P02",
+      "acao": "integrar página por referência e deltas; preservar original; somente central"
+    },
+    {
+      "arquivo": "P04-PROPOSTA.md",
+      "proprietario": "P04",
+      "acao": "integrar página por referência e deltas; preservar original; somente central"
+    },
+    {
+      "arquivo": "P06-PROPOSTA.md",
+      "proprietario": "P06",
+      "acao": "integrar página por referência e deltas; preservar original; somente central"
+    },
+    {
+      "arquivo": "P07-PROPOSTA.md",
+      "proprietario": "P07",
+      "acao": "integrar página por referência e deltas; preservar original; somente central"
+    },
+    {
+      "arquivo": "ATLAS-ELENCO-PROPOSTA.md",
+      "proprietario": "Atlas/elenco",
+      "acao": "conciliar vínculos e ficha de origem; não criar ID"
+    },
+    {
+      "arquivo": "NUCLEOS-PROPOSTA.md",
+      "proprietario": "Núcleos",
+      "acao": "conciliar processos sem gravar estado"
+    },
+    {
+      "arquivo": "PROVA-LOCAL.md",
+      "proprietario": "Preparação/T09-T10",
+      "acao": "agregar somente após verificação"
+    },
+    {
+      "arquivo": "MANIFESTO.json",
+      "proprietario": "Central",
+      "acao": "rastrear revisões"
+    }
+  ],
+  "fontes": [
+    {
+      "path": "atlas/AGUAS-PROFUNDAS.md",
+      "blob": "7bc8a73d87f006982a2a62c7a894a8b604ec382b",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "atlas/INDICE-PERSONAGENS-CENTRAIS.md",
+      "blob": "0e7d9e8bf0aa244b384b587779461d42a15e1685",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "atlas/ROTAS-REGIONAIS.md",
+      "blob": "3ea84878ec5cf670d97b46a67949e58f788b8b96",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "atlas/regioes/COSTA.md",
+      "blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "atlas/regioes/DELIMBIYR.md",
+      "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "atlas/regioes/EXTERIOR.md",
+      "blob": "f9ef79aa12574017d511bb6ed1f043db052b8b1a",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "atlas/regioes/INTERIOR.md",
+      "blob": "1423c387469bbb72eb6f7373e93341466ea9928a",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "atlas/regioes/MAR.md",
+      "blob": "c697c5a763bb3fbab4acf6423a3785e6a7120917",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "atlas/regioes/NORTE.md",
+      "blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "atlas/regioes/SUL.md",
+      "blob": "fa7ca981181404add3f345975d5052f09cc94270",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/06C/01-QUALIFICACAO-DA-SUBSTITUTA.md",
+      "blob": "eef85b752425836f64081f00c269fe2320a07bf8",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/06C/02-COMPATIBILIDADE-E-DECISAO.md",
+      "blob": "a08a5104dd84d6f0bbd3e78df7ef7c8589132cac",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/06C/03-VIABILIDADE-SOLO-E-PROGRESSAO.md",
+      "blob": "cb084e6098ea6c9e21e9047f7d2da70229d64b60",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/06C/REGISTRO.md",
+      "blob": "026fd18ed679dc08eb137099a2d0952242823f9a",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/01-NUCLEO-DRAMATICO-CONSOLIDADO.md",
+      "blob": "56b67ff82d30c52b2ec1a9f1df2d0f94b8cb61bf",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/02-TRAMA-E-ESTADO-INICIAL-CONSOLIDADOS.md",
+      "blob": "ad3fb939b9f844439fd6ebe6103ebc03dd1f4c7e",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/03-VIABILIDADE-MATERIAL-E-INTERVENCAO.md",
+      "blob": "7d71d6d84065862a867e13f120b90511e75ddd64",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/04-MATRIZ-CAUSAL-E-INVESTIGATIVA-CONSOLIDADA.md",
+      "blob": "aeab5cc6fca7301b1ed7284a6c0b3b6d101ba928",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/05-INDICE-E-FICHAS-ANTAGONISTAS-CONSOLIDADAS.md",
+      "blob": "f09a3ede688f4786a8dcd7ccf07d066e8bad6adb",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/06-REVISAO-FORMA-DIVINA.md",
+      "blob": "3634caa1600a27cca8693cf02ddbbba944720d45",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/07-AUDITORIA-V7.2.md",
+      "blob": "c493ef5eef710cd19f2cb826de1ee373de0c942c",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/07/consolidacao/08-INVENTARIO-E-PRECEDENCIA.md",
+      "blob": "439aff88fa6357f8a6eaa27e7082389df849b273",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/01-PROGRESSAO-INTEGRAL.md",
+      "blob": "2d5b625acb63373eb8de199f8a5d1cc372acd909",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/02-MATRIZ-COBERTURA-E-CONTINUIDADE.md",
+      "blob": "68fac67c01d438909b9ca334e5737f3d3f9f7213",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/03-MATRIZ-C-E-JANELAS.md",
+      "blob": "2c3827d32db1da8eff35180d1f55c1208f981710",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/04-TESTE-T09-T10-E-PORTFOLIO.md",
+      "blob": "064bba023b0687c9b93278ed1303c84df03945a7",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/05-HORIZONTE-E-PORTFOLIO-SECUNDARIO.md",
+      "blob": "44b3794da1376032f97ee0ff076733e975fce101",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/06-ARQUITETURA-DE-PRODUCAO-PARALELA.md",
+      "blob": "99c71ee0e26a42813069415b8e5e60ff05bcd990",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/07-PROPOSTA-FILA-CICLO-IV.json",
+      "blob": "1d3f36ed5be273634a4c1e05d4a7611ba72f09a9",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/concepcao/08/08-VERIFICACAO-E-PARECER.md",
+      "blob": "a2e803fed543441f7204d635ab57254d2d89e10e",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R02/INTEGRACAO-REGIONAL.md",
+      "blob": "44339c218927a5c42bd52d996bb61442c54e69c6",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R02/MANIFESTO-INSUMOS.json",
+      "blob": "8c1b03d838d6a4fb1949eb2a878b54bf63f3ab93",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md",
+      "blob": "ad871b125c55dbe4930ae04f092d74a4ca01f347",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/01-ELENCO-E-PRECEDENCIA.md",
+      "blob": "bd42f7d251567e0bd62bdaca999dceaf038f5064",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/02-FICHAS-NUCLEO-LOCAL-E-Q8.md",
+      "blob": "33d39587754ac3f4930411465d6c89cacef7a30d",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/03-FICHAS-INTERMEDIARIOS-E-MERCADORES.md",
+      "blob": "c15f30ba29ec61dcd98e5edb52f66bbdaa4a2bef",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/04-ELENCO-DA-ESTRADA-E-CATALOGO.md",
+      "blob": "cadbcddcdad817e74ce9882569445208e8b2bb2d",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/05-ENTREPOSTO-CASTELO-E-INTERLOCUTORES.md",
+      "blob": "89ecca4e871d8b0637437aa27385ee10658e16e7",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/06-DRAGOES-FORTALEZA-E-AGENTES-FINAIS.md",
+      "blob": "627dfcf8b483b3c8c8caedd88bde95e4311350ed",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/07-VALIDACAO-E-DEVOLUCAO.md",
+      "blob": "bc5d93892d687d75618a61d42ee348b32c0c481e",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/08-ADENDO-DRAGOES-R02.md",
+      "blob": "cc75d3d79666639fbd646d67f8c28822b610190f",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/09-ADENDOS-ESPECIFICOS-R02.md",
+      "blob": "b2ee2221b4322e00b108935f172909a6066869b8",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/10-ELENCO-E-TIPOS-R02.md",
+      "blob": "7a392507cf2a21836b2c20595f64a9a48d18dd19",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/11-VALIDACAO-E-DEVOLUCAO-R02.md",
+      "blob": "d503a1d836d2837f0e22fe8b1510af6797b934a6",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-A/REGISTRO.md",
+      "blob": "284197e6be983991a242543edd8f103fcc912190",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-CENTRAIS/01-INDICE-OPERACIONAL.md",
+      "blob": "256319f08336385664cd3d8d242b2c7af2c13a9a",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-CENTRAIS/02-DOSSIES-E-IDENTIDADES.md",
+      "blob": "b584cdccfbbcbd4e99f68a7cd0b9eacecc62b483",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-CENTRAIS/03-CUSTODIAS-E-ESTADOS.md",
+      "blob": "df3e938737e7ab5a44ed4d65a084c7577bec0018",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-CENTRAIS/04-INTEGRACAO-E-VERIFICACAO.md",
+      "blob": "5acc7000724acfa11165dac21997caa7b35e82a4",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-CENTRAIS/05-PROPOSTA-IDENTIDADES.json",
+      "blob": "b15018c91c99c3859b41bb629446890d549d7e8c",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-12-CENTRAIS/REGISTRO.md",
+      "blob": "0c764b95d1e5bb904a7d65ef5e754cc1f8c3b021",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "interface/precedência; localização não equivale a revisão integral"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P02/01-CRISE-CIVIL.md",
+      "blob": "a9546fab38ed20dc5f10fcdd63bb64f010ea5fae",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P02/02-ACAMPAMENTO.md",
+      "blob": "102c1b97dc717f4be273465202cf86026f88bfee",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P02/03-INCUBADORA.md",
+      "blob": "24220f05211ca0b2c132868bf4e231bc9719505f",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P02/04-ANEXO-MECANICO.md",
+      "blob": "7bf48304a9c2446a30ae4051f793da7dbe0947fd",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P02/05-T09-T10-VERIFICACAO.md",
+      "blob": "34f39701219fc8b1355fbd5ab8a3cef3a2ea06c1",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P02/REGISTRO.md",
+      "blob": "37cf70869882a3760aeb462aa53dba95e29af112",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P04/01-A-LEVA-E-CONTRATO.md",
+      "blob": "5185921c6b35cfba39f57b24b6e0f8b034b07ba1",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P04/02-INCIDENTES.md",
+      "blob": "098265909e84209049118f9671ca263d2b03cb63",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P04/03-ESTRUTURAIS-E-CONTINUIDADE.md",
+      "blob": "bdff556a04917ffa6963b7faaeaa7c843183df39",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P04/04-REGRAS-FICHAS-E-DELTAS.md",
+      "blob": "52a2f20218473f43563b75ad293ccb1c7e506bd6",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P04/05-PROVA-E-PARECER.md",
+      "blob": "9e395216898985fd0167f5be4b5a44b2873bbce2",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P04/REGISTRO.md",
+      "blob": "a98e3863e993e77a7312f5491b5c2d9c3cf50042",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P06/01-ESTRADA-CARNATH-MERE.md",
+      "blob": "b423d6298ef46255c27e6a8cfcccda7a3fd501e2",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P06/02-NAERYTAR-SUPERFICIE.md",
+      "blob": "6f2db56cd83d976cf00b154fb475da364e2b1336",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P06/03-CAVERNAS-PORTAL-RETORNO.md",
+      "blob": "cd649289b0314eac3780e7fccb6c5cc6d6815a98",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P06/04-ANEXO-MECANICO-CARTOGRAFIA-BENS.md",
+      "blob": "7c78815789a64f026b058973e8012ad211414417",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P06/05-T09-T10-COBERTURA-E-PARECER.md",
+      "blob": "de41176b605619aabf65a9ad208556c819b2afe5",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P06/REGISTRO.md",
+      "blob": "3ae2aaf80ada346cbae318727be37ab3bf1b6a9c",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P07/01-CABANA-E-ACESSOS.md",
+      "blob": "f1123318dbe873cbad445a9d8ec6e090494e9998",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P07/02-PARNAST-Q8-E-RETIRADA.md",
+      "blob": "6d057ca5d48f6491c796c2aded6b86cdb0e317e5",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P07/03-FORTALEZA-E-CONTINUIDADE.md",
+      "blob": "09623aa038b0503e14d8ccb7bedb8d6c5c26e9d0",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P07/04-ANEXO-MECANICO-E-DELTAS-R02.md",
+      "blob": "a8037f0652647cdfd65ea3d4a3881d210af18380",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P07/05-VERIFICACOES-T09-T10-E-PARECER-R02.md",
+      "blob": "9caf48e132439ef2e1939a2464f88577e52758bf",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-13-P07/REGISTRO.md",
+      "blob": "1bab5d119c00dc0f9a4fc9890649ee0e46ac3c8c",
+      "revision": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "role": "fonte proprietária imutável"
+    }
+  ],
+  "restricoes": [
+    "sem alteração canônica",
+    "sem ficha/XP/estado",
+    "sem duplicação de NPC",
+    "sem mídia nova",
+    "sem publicação de outras reservas"
+  ]
+}

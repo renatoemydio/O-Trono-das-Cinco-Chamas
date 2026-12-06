@@ -1,3 +1,7 @@
 # IV-17-A-R01 — Registro de conciliação IV-17
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva real IV-17-A-R01, responsável Conciliador IV-17-A-R01, base 2af3e8fd952a10dc5ccee77f82a3a9b312c83a52; prefixo preparacao/producao/integracoes/IV-17/A/. [Ordem](../../../../../governanca/direcao/PROMPT-17-A.md); [coordenação](../README.md). Escopo P02/P04/P06/P07 e elenco IV-12-A; integração de A1–8 e apêndices pertinentes.. Estado reservado, sem execução. Produzir conteúdo integrado propositivo, correções/deltas, manifesto de proprietários e prova local. Registrar início, revisões, produtos, cálculos, condições e devolução. Não editar proprietários, emitir ID, atualizar fila ou jogar.
+
+
+## Execução — 2026-12-06 — checkpoint de produtos materiais
+Reserva conferida na ordem oficial. Leitura de referência `acb3db56daa516fd6d4aff0695160d34414a7d8e`; base autorizada preservada. Produzidas quatro páginas proprietárias propostas com cobertura A1–A8 por remissão integral e deltas, Atlas/elenco, Núcleos, prova local e manifesto. As fontes e revisões constam de MANIFESTO.json. Nenhuma escrita nos proprietários, fila, estado, ficha ou outras reservas. Não foi feita nova inspeção visual das plantas nem releitura integral independente de todos os documentos transversais. A prova normalizada de componentes ainda não está concluída neste checkpoint; não declarar a reserva encerrada. Retenções de uso discriminadas em cada página. Diretório exclusivo preexistente, sem temporários.
