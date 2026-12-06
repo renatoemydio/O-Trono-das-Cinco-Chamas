@@ -1,0 +1,354 @@
+{
+  "base": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+  "kind": "integracao-de-exclusoes-e-vinculos",
+  "rule": "Ordinal e nome não são identidade. Aplicar antes de qualquer prova ou adjudicação. Nenhum componente se torna disponível por este índice.",
+  "A_groups": {
+    "A1-kobolds": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "contexts": {
+        "P02:A1-01": 8,
+        "P02:A1-02": 6
+      }
+    },
+    "A1-guardas": {
+      "members": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "contexts": {
+        "P02:A1-02": 7
+      }
+    },
+    "A1-drakes": {
+      "members": [
+        22
+      ],
+      "contexts": {
+        "P02:A1-02": 1
+      }
+    },
+    "A2-guardas": {
+      "members": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "contexts": {
+        "P02:A2-01": 20,
+        "P02:A2-02": 4
+      }
+    },
+    "A3-guardas": {
+      "members": [
+        55,
+        56,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "contexts": {
+        "P02:A3-01": 2,
+        "P02:A3-05": 11
+      }
+    },
+    "A3-kobolds": {
+      "members": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        93,
+        94,
+        95,
+        96
+      ],
+      "contexts": {
+        "P02:A3-02": 6,
+        "P02:A3-04": 4
+      }
+    },
+    "perytons-A4-A7": {
+      "members": [
+        114,
+        115,
+        249,
+        250
+      ],
+      "contexts": {
+        "P04:I03": 2,
+        "P07:A7-01.NINHO": 2
+      }
+    },
+    "A4-ladinos": {
+      "members": [
+        117,
+        121,
+        122,
+        123,
+        124
+      ],
+      "contexts": {
+        "P04:I05": 1,
+        "P04:I09": 4
+      }
+    },
+    "A6-crocodilos": {
+      "members": [
+        169,
+        170,
+        171,
+        172,
+        173,
+        174
+      ],
+      "contexts": {
+        "P06:A6-02.FOSSO-INTERIOR": 6
+      }
+    },
+    "A6-bullywugs": {
+      "members": [
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+      ],
+      "contexts": {
+        "P06:A6-03.SUBSOLO": 7
+      }
+    },
+    "A7-drakes": {
+      "members": [
+        229,
+        230,
+        231,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238
+      ],
+      "contexts": {
+        "P07:A7-01.PATR": 3,
+        "P07:A7-01.CANIL": 6
+      }
+    },
+    "A8-wyverns": {
+      "members": [
+        254,
+        255,
+        265,
+        266
+      ],
+      "contexts": {
+        "P07:A8-01.VILA": 2,
+        "P07:A8-02.CARGA": 2
+      }
+    },
+    "A8-ogros": {
+      "members": [
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310
+      ],
+      "contexts": {
+        "P07:A8-01.PORTAO": 6,
+        "P07:A8-02.TORRES": 23
+      }
+    },
+    "A8-asas": {
+      "members": [
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276
+      ],
+      "contexts": {
+        "P07:A8-02.CARGA": 10
+      }
+    }
+  },
+  "inter_group": [
+    {
+      "refs": [
+        "P02 A1-07 Lennithon",
+        "P14 B7-05.EXT Lennithon"
+      ],
+      "decision": "mesmo referente; não somar na prova conservadora sem novo desafio efetivamente distinto"
+    },
+    {
+      "refs": [
+        "P06 A6-03.PROVA Rezmir",
+        "P07 A8-03.REZMIR Rezmir"
+      ],
+      "decision": "segunda linha X; guardiões, tapete e agulha são referentes distintos, não aliases de Rezmir"
+    },
+    {
+      "refs": [
+        "P02 A1-06 Cyanwrath",
+        "P02 A3-03 Cyanwrath"
+      ],
+      "decision": "segunda linha X"
+    },
+    {
+      "refs": [
+        "P07 Rath",
+        "P16 Rath"
+      ],
+      "decision": "mesmo agente; retenção e exclusão pré-culminação não são duas oportunidades"
+    },
+    {
+      "refs": [
+        "P11 C27 Jorgen",
+        "P14 B7 Jorgen"
+      ],
+      "decision": "homonímia não demonstra identidade; P11 guarda ND1 e P14 guerreiro9 ND9, preservar separados até evidência positiva; não usar a chave por nome de 05 como união"
+    },
+    {
+      "refs": [
+        "S05 c",
+        "S05 e",
+        "S05 d",
+        "S05 f"
+      ],
+      "decision": "mesma cessação não duplica oposição; c/e só distintos com atos e oposição autônomos realmente superados; efeitos resolvidos pela cessação excluídos"
+    },
+    {
+      "refs": [
+        "S06 b",
+        "S06 c"
+      ],
+      "decision": "restituição/retirada pela mesma ação exclui segundo prêmio"
+    },
+    {
+      "refs": [
+        "S06 d",
+        "S06 f"
+      ],
+      "decision": "impedir fogo pode eliminar condição de f; não simular fogo para contar"
+    },
+    {
+      "refs": [
+        "B4-A Halven Vald mago11",
+        "S07 Halven",
+        "S10 Halven",
+        "B4-A Oren",
+        "S08 Oren",
+        "S12 Oren"
+      ],
+      "decision": "homônimos não fundidos; fichas, funções e locais distintos; prova por dossiê e não grafia"
+    },
+    {
+      "refs": [
+        "S1 Arven Tahl",
+        "S1 Arven Hol",
+        "S1 Arin",
+        "S1 Irna",
+        "S3 Daven Ors",
+        "S3 Daven Rusk"
+      ],
+      "decision": "nomes e funções distintos conforme produtos, preservar separação"
+    },
+    {
+      "refs": [
+        "D1 Hlaavin",
+        "D2 CR/Hlaavin"
+      ],
+      "decision": "remissão comum; retenção de forma/estado 1372, sem nova identidade"
+    },
+    {
+      "refs": [
+        "D1 N3 Scaladar",
+        "D2 CR Scaladar"
+      ],
+      "decision": "modelo comum não cria nem funde espécimes; contar só originários distintos, estado e acesso"
+    }
+  ],
+  "use": "Cada grupo A: membros indicam linhas originais 1-based; agrupar por contexto; não somar travessias, patrulhas, canil, redistribuição ou ocorrência anterior sem evidência de distinção. Nem o máximo numérico de um contexto é oferta efetiva. Para inventários restantes usar as exclusões das linhas-fonte pinadas, inclusive grupos abertos, variantes e formas. Este índice é parcial quanto a todo o universo de aliases; 05 é limite relaxado e não prova de deduplicação."
+}
