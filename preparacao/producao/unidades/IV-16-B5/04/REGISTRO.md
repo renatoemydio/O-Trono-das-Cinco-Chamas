@@ -4,3 +4,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Subunidade IV-16-B5.4
 
 ## Checkpoint 1 — em produção
 Ponta observada 940f009eda7da3288b021dd78d2a8e8f5d7ee77f; reserva e exclusividade verificadas. S10.md: desenvolvimento material, situações e prova local; fichas e prova transversal ainda pendentes. Próximo recorte S11/S12 e apêndice de fichas. Sem efeito de jogo.
+
+## Checkpoint 2 — em produção
+S10 publicado e relido em 3d252575c2cfde9d04bc60d91b7992dc8b95c43b, blob 0243359f72d136a78827453ff3530b4bd6e8c687. HEAD a6f009dcc5093d1906887464e1f5dd7b0c6046ce. S11.md desenvolvido com variante retida e dependências; fichas e prova transversal pendentes. Próximo: S12, apêndice de fichas e prova.
