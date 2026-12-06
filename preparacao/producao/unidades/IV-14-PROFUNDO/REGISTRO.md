@@ -7,3 +7,6 @@ Reserva original confirmada na fila, autorização PROMPT-IV-RECUPERAR-ENTREGAS-
 
 ## R02 — checkpoint substantivo 02, 06/12/2026
 Reserva IV-14-PROFUNDO-R02, proprietário Produtor IV-14-PROFUNDO-R02, base e914311d4bd1b28e652fe0ce4528017b361b5eb3; pai real 5bbcf9de394701a77e24f37d88df4a0bdfeea65b; [ordem](../../../../governanca/direcao/PROMPT-14-PROFUNDO-R02.md), fila conferida. Gerador 5.6.0, Método V7.2. R01 preservada. [02](02-PORTO-E-COLINAS.md) — dossiê e condução substantiva Porto/Colinas, AV f31–33 e GUA f127–129 recuperados diretamente no recorte textual, D/06/12/13/16/17/18 e I/03/07, Atlas; distinção editorial/1372, acesso e retirada. Estado em produção; faltam aprofundamento inferior, grafo, anexo 3.5 e parecer; sem prontidão ou efeito. Nenhum arquivo fora do prefixo.
+
+## R02 — checkpoint substantivo 03
+[03](03-SETORES-INFERIORES-E-INTERFACES.md): desenvolvimento de setores documentados, processos autônomos, situações condicionais, limites e grafo graduado. Pai real 993da6822bf304647133f146566b0e0667c637e2; fontes GUA f127–129 cotejadas diretamente no recorte, D/12/13/16/17/18 prevalentes, 12-D e Atlas. Não há nova planta, número de nível, identidade ou passagem recíproca presumida. R01 e 02 preservados. Estado em produção; anexo 3.5 e parecer a seguir.
