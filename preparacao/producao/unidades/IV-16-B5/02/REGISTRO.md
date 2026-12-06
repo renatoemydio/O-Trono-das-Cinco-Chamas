@@ -4,3 +4,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Subunidade IV-16-B5.2
 
 ## Checkpoint material 1
 Estado em produção. Publicado pacote narrativo S04 em 01-S04-PREPARACAO.md; fichas, quadro quantitativo e dois pacotes restantes em produção. Base de publicação 4c8addf9610d11c26fb6c6d4be8d130d2955c0b5. Nenhum fato jogado; não pronto. Próximo: S05 e S06, fichas e prova.
+
+## Checkpoint material 2
+S05 publicado em 02-S05-PREPARACAO.md; retenção localizada de ingresso e condições do meio. Núcleo local independente. Pai c25aaf8d91f09e1fc8bd3af7623d1c8325ae3463; checkpoint anterior a68014829fbef045bde2c004d7feacc178d33480. Próximo S06 e complemento mecânico/quantitativo.
