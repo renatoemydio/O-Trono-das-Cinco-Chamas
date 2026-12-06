@@ -10,3 +10,6 @@ HEAD 201691afec4c72541bfd628bb07ddf2c7dd6759c; antecedente 98ae1ab6e82659bfbb997
 
 ## Checkpoint 03 — terceiro pacote
 HEAD da8d9c9b27454f5c3ed5d20075b1ee86aaece720; antecedente b1c8101ea1d422538c5a1f5f3ee299194070ceb9. AV f10–13/f35, MON, GUA, 12-D; 03-SERPENTES-NA-ESCURIDAO.md, percurso, deltas, tipos e prova, divergências e efeitos singulares contidos. Próximo AV f14–17 e auditoria.
+
+## Checkpoint 04 — quarto pacote
+HEAD 02391778cd8f1db05b043d28f403c7e48bcff24a; antecedente 8cb52b40ae14e2cc067f54a671fbd2483b7ebc7d. AV f14–17 e corte f2, MON, GUA, Atlas/D; 04-ARVORE-ASSASSINA.md, condução, deltas, tipos, inventário e prova; lacunas singulares contidas. Quatro pacotes escritos, falta auditoria e devolução.
