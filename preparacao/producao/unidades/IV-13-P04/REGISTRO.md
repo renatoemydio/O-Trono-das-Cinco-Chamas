@@ -8,3 +8,6 @@ HEAD ff6e3ca7783a50fb6ca59791f6e44f8cfcdc0ac6; prefixo existente e sem produtos.
 
 ## Checkpoint 02 — 06/12/2026
 Pai real 2ef2ba8e7524f87dd8c96891cb0cac4782f79135. Doze incidentes e três variantes excludentes, condução, agência, geometria AP, tempo/custos, consequências e alternativas. 02-INCIDENTES.md. A4 texto e recortes MM/MF; confronto peryton ainda dependente de conversão. Próximo: estruturais, fichas, XP e verificação. Nenhuma escrita canônica.
+
+## Checkpoint 03 — 06/12/2026
+Pai real 3d2b1c65e7b5f1991c9503136f4865ba8d1533c2. 03-ESTRUTURAIS-E-CONTINUIDADE.md: 4 estruturais, elenco da estrada por remissões vigentes, chegada/saídas e interface. Recuperado A4 pp31–38/A5 p39 texto e fichas 12-A/03,04,10,11; nenhum novo estado. Atualização oficial do peryton localizada e cotejada visualmente, pendente incorporar em 04. Próximo: estatísticas/AP, deltas e XP/C/D/F.
