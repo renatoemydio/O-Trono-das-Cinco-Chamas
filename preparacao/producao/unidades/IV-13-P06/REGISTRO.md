@@ -8,3 +8,6 @@ HEAD efetivo anterior à gravação: 98ae1ab6e82659bfbb997712ec08f31b4ac1def2. E
 
 ## Checkpoint 02
 Pai efetivo 567fb5fde81a0e686dca48160ded4c8813d4b353. [02-NAERYTAR-SUPERFICIE.md](02-NAERYTAR-SUPERFICIE.md) desenvolvido: exterior 1–6, pisos 1A–V, 2A/E–N/P/R/T/U–W e 3E/G–J/L–P/R–U, agentes, acessos, reações, tesouros e alternativas. Cartografia de jogador cotejada e limitações de chaves identificadas. Próximo: cavernas 1–13, regras, inventário e prova local. Estado em produção, sem homologação.
+
+## Checkpoint 03
+Pai efetivo 24356918a074b20b67662ce405cd56ffbea6fd83. [03-CAVERNAS-PORTAL-RETORNO.md](03-CAVERNAS-PORTAL-RETORNO.md) contém C1–C13 (13/13), funcionamento do portal, transferência e ensaios de retorno. Fonte FR pp59–61/66 e LM 3.5 consultadas no acervo. Próximo ponto: mecânica 3.5, itens, T09/T10, auditoria e releitura dos produtos. Estado em produção.
