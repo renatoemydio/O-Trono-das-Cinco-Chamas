@@ -1,0 +1,471 @@
+{
+  "reserva": "IV-CAP-ALTA-B-R01",
+  "base": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+  "fonte_original_sha": "554adc98e86cef17f034d3974ae3dd8c3883695d",
+  "tabela_R03_sha": "afc4f5b02342fb11df810099ac1548d573bf9474",
+  "criterio": "LM3.5 pp.36–42: equivalência de dificuldade efetiva; usar nível no momento de resolução, divisor real e tabela; null = não fixado/fora da tabela, jamais zero interpolado; não premiar automaticamente narrativa, compra, cooperação ou repetição. ND de H/C é hipótese superior para contraprova, não homologação.",
+  "registros": [
+    {
+      "chave": "S01a",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S01a; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 8,
+      "xp_bruto_divisor1": {
+        "15": 375,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "J1",
+      "condicao": "apuração e proteção efetiva da entrega contestada; não mera entrevista",
+      "meios": "testemunho, documentos, confronto efetivo ou solução proporcional",
+      "exclusoes": "não acumular mesma resistência em b/f",
+      "fonte_adendo": "01-S01-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S01b",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S01b; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 13,
+      "xp_bruto_divisor1": {
+        "15": 2250,
+        "16": 1600,
+        "17": 1275,
+        "18": 900,
+        "19": 713,
+        "20": 500
+      },
+      "janela": "J2",
+      "condicao": "oposição efetiva própria do agente sobre o curso da água",
+      "meios": "inspeção autorizada, mecanismo e negociação ou superação efetiva",
+      "exclusoes": "não acumular cessação já obtida em f",
+      "fonte_adendo": "01-S01-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S01c",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S01c; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "N",
+      "estado": "recuperação condicional H/C; ND-teto propositivo",
+      "nd_hipotetico": 8,
+      "xp_bruto_divisor1": {
+        "15": 375,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "J3",
+      "condicao": "resgate grave em perda efetiva da rota, exposição real e prazo material; ND8 somente hipótese de dificuldade equivalente",
+      "meios": "corda, ancoragem e pessoal conforme adendo; retirada por rota segura",
+      "exclusoes": "golem ND11 continua retido; resgate rotineiro ou já resolvido por b/f não pontua",
+      "fonte_adendo": "01-S01-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S01d",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S01d; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 9,
+      "xp_bruto_divisor1": {
+        "15": 563,
+        "16": 400,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "J4",
+      "condicao": "oposição distinta na restituição sob responsabilidade do agente",
+      "meios": "prova de propriedade, transporte e proteção",
+      "exclusoes": "d/e mutuamente alternativos na família; sem novo XP pela entrega material",
+      "fonte_adendo": "01-S01-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S01e",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S01e; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 9,
+      "xp_bruto_divisor1": {
+        "15": 563,
+        "16": 400,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "J4",
+      "condicao": "oposição alternativa já prevista",
+      "meios": "solução efetiva segundo posição e autoridade",
+      "exclusoes": "não somar d/e na mesma resolução",
+      "fonte_adendo": "01-S01-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S01f",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S01f; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 15,
+      "xp_bruto_divisor1": {
+        "15": 4500,
+        "16": 3200,
+        "17": 2550,
+        "18": 1800,
+        "19": 1425,
+        "20": 1000
+      },
+      "janela": "J5",
+      "condicao": "resistência própria persistente ao fechamento ou resolução legítima",
+      "meios": "válvula, 2 pessoas 3 rodadas ou alavanca 6; decisão do responsável",
+      "exclusoes": "não recontar b nem cessação antecipada; sem ND se mera cooperação",
+      "fonte_adendo": "01-S01-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S10a",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S10a; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 7,
+      "xp_bruto_divisor1": {
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "H+1–8",
+      "condicao": "oposição efetiva prevista na origem",
+      "meios": "meios legais e proteção de civis",
+      "exclusoes": "fora da tabela L15–20; não interpolar",
+      "fonte_adendo": "02-S10-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S10b",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S10b; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 10,
+      "xp_bruto_divisor1": {
+        "15": 750,
+        "16": 600,
+        "17": 425,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "H+1–8",
+      "condicao": "oposição efetiva prevista na origem",
+      "meios": "testemunho e intervenção independente",
+      "exclusoes": "não repetir d/e",
+      "fonte_adendo": "02-S10-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S10c",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S10c; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 9,
+      "xp_bruto_divisor1": {
+        "15": 563,
+        "16": 400,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "H+1–8",
+      "condicao": "oposição própria relativa ao incidente original",
+      "meios": "proteção e solução conforme conduta real",
+      "exclusoes": "não repetir d/e",
+      "fonte_adendo": "02-S10-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S10d",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S10d; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 15,
+      "xp_bruto_divisor1": {
+        "15": 4500,
+        "16": 3200,
+        "17": 2550,
+        "18": 1800,
+        "19": 1425,
+        "20": 1000
+      },
+      "janela": "H+3 ou estado realmente correspondente",
+      "condicao": "oposição efetiva do cobrador sobre a passagem",
+      "meios": "negociação, cessação efetiva ou enfrentamento legítimo",
+      "exclusoes": "se cessar todo bloqueio, e não ocorre",
+      "fonte_adendo": "02-S10-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S10e",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S10e; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 16,
+      "xp_bruto_divisor1": {
+        "15": 6750,
+        "16": 4800,
+        "17": 3400,
+        "18": 2700,
+        "19": 1900,
+        "20": 1500
+      },
+      "janela": "H+4 ou estado realmente correspondente",
+      "condicao": "oposição efetiva e ainda independente do bloqueio",
+      "meios": "salvo-conduto, verificação e resolução efetiva",
+      "exclusoes": "não criar segundo antagonismo após solução d; não contar f se já removido perigo",
+      "fonte_adendo": "02-S10-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S10f",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S10f; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "N",
+      "estado": "recuperação condicional H/C; ND-teto propositivo",
+      "nd_hipotetico": 9,
+      "xp_bruto_divisor1": {
+        "15": 563,
+        "16": 400,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "H+1–8",
+      "condicao": "evacuação grave com risco atual, 18 civis e água insuficiente; ND9 somente se operação equivalente e independente",
+      "meios": "carroça, duas mulas, abrigo, água, consentimento, priorização; 17,18 PO teto demonstrativo",
+      "exclusoes": "não pontuar transporte rotineiro, passageiros já seguros ou evacuação resolvida em e",
+      "fonte_adendo": "02-S10-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S11a",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S11a; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 9,
+      "xp_bruto_divisor1": {
+        "15": 563,
+        "16": 400,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "H+1–7",
+      "condicao": "oposição prevista na origem em custódia",
+      "meios": "proteção e entrega conforme autoridade real",
+      "exclusoes": "não resetar custódia com c/e",
+      "fonte_adendo": "03-S11-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S11b",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S11b; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "N",
+      "estado": "H/C sem ND fixado",
+      "nd_hipotetico": null,
+      "xp_bruto_divisor1": {
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "H+1–7",
+      "condicao": "perigo ou deterioração conforme o original; sem valor fixado",
+      "meios": "tratar como estado e aplicar regras pertinentes",
+      "exclusoes": "sem conversão em encontro",
+      "fonte_adendo": "03-S11-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S11c",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S11c; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 11,
+      "xp_bruto_divisor1": {
+        "15": 1125,
+        "16": 800,
+        "17": 638,
+        "18": 450,
+        "19": null,
+        "20": null
+      },
+      "janela": "H+3 ou estado correspondente",
+      "condicao": "oposição efetiva própria sob custódia",
+      "meios": "proteção legítima, acordo ou superação",
+      "exclusoes": "não recontar a/e",
+      "fonte_adendo": "03-S11-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S11d",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S11d; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "N",
+      "estado": "recuperação condicional H/C; ND-teto propositivo",
+      "nd_hipotetico": 9,
+      "xp_bruto_divisor1": {
+        "15": 563,
+        "16": 400,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "H+1–7",
+      "condicao": "risco vital atual e traslado material independente; ND9 apenas hipótese de dificuldade equivalente",
+      "meios": "maca, água, tratamento, veículo, galpão consentido; 10,54 PO primeiro dia",
+      "exclusoes": "sem prêmio por cuidado ordinário, por b/e já resolvido ou mesmo perigo contado duas vezes",
+      "fonte_adendo": "03-S11-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S11e",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S11e; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "E",
+      "estado": "E preexistente, condicionado à oposição efetiva",
+      "nd_hipotetico": 17,
+      "xp_bruto_divisor1": {
+        "15": 9000,
+        "16": 7200,
+        "17": 5100,
+        "18": 3600,
+        "19": 2850,
+        "20": 2000
+      },
+      "janela": "H+4–7 ou estado correspondente",
+      "condicao": "oposição real do agente e seu efeito específico, não reputação",
+      "meios": "proteção, evasão, retirada legítima, acordo eficaz, resistência real",
+      "exclusoes": "não exigir duelo, novo ataque, filactério ou restauração de custódia",
+      "fonte_adendo": "03-S11-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S11f",
+      "referencia": "R03/04-INVENTARIO-D2-S.jsonl — S11f; R04/01-MATRIZ-SITUADA",
+      "classe_anterior": "R",
+      "estado": "retido",
+      "nd_hipotetico": null,
+      "xp_bruto_divisor1": {
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "nenhuma nova janela",
+      "condicao": "marut: permanece retido",
+      "meios": "não apresentar como desafio",
+      "exclusoes": "sem XP, não reabrir",
+      "fonte_adendo": "03-S11-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S01/conservação-bacia",
+      "referencia": "localizador propositivo não canônico",
+      "classe_anterior": "AP",
+      "estado": "AP independente, sem ND fixado",
+      "nd_hipotetico": null,
+      "xp_bruto_divisor1": {
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "após cessação real; somente se há dano",
+      "condicao": "estabilização material remanescente após cessação, sem fabricar colapso",
+      "meios": "materiais já pagos, 2 trabalhadores 0,6 PO/dia, autoridade",
+      "exclusoes": "não repetir resgate ou cessação; trabalho ordinário não tem XP",
+      "fonte_adendo": "01-S01-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S01/entrega-reserva",
+      "referencia": "localizador propositivo não canônico",
+      "classe_anterior": "AP",
+      "estado": "AP independente, sem ND fixado",
+      "nd_hipotetico": null,
+      "xp_bruto_divisor1": {
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "após prova e consentimento; não janela forçada",
+      "condicao": "restituição executada de bens reconhecidos",
+      "meios": "2 barris/viagem, 2 PO circuito, Nessa até 5 PO por dois, veículo de titular",
+      "exclusoes": "nenhum novo ND; não repetir d/e",
+      "fonte_adendo": "01-S01-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S10/baixa-companhia",
+      "referencia": "localizador propositivo não canônico",
+      "classe_anterior": "AP",
+      "estado": "AP independente, sem ND fixado",
+      "nd_hipotetico": null,
+      "xp_bruto_divisor1": {
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "após cessação efetiva, se pendências subsistem",
+      "condicao": "desmobilização real, recibos e responsabilidade pelos bens",
+      "meios": "Isha e responsáveis reais; escrituração e consentimento",
+      "exclusoes": "não criar resistência posterior nem contar d/e",
+      "fonte_adendo": "02-S10-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    },
+    {
+      "chave": "S11/remessas",
+      "referencia": "localizador propositivo não canônico",
+      "classe_anterior": "AP",
+      "estado": "AP independente, sem ND fixado",
+      "nd_hipotetico": null,
+      "xp_bruto_divisor1": {
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": null
+      },
+      "janela": "antes da partida real; se já saiu, indisponível",
+      "condicao": "interrupção legítima de remessa ainda existente e anterior à crise",
+      "meios": "dois caixões, registro e recibo; custódia por consentimento",
+      "exclusoes": "não gerar nova vítima, novo agente ou repetição de e",
+      "fonte_adendo": "03-S11-ADENDO.md",
+      "tempo_custo": "Ver operação, janela, recursos e desembolsos especificados no adendo; não tratar como novos eventos, gastos ou XP realizados."
+    }
+  ]
+}

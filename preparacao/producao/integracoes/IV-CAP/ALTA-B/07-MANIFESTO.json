@@ -1,0 +1,158 @@
+{
+  "reserva": "IV-CAP-ALTA-B-R01",
+  "campanha": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "base_da_ordem": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+  "ordem": {
+    "path": "governanca/direcao/PROMPT-IV-CAPACIDADE.md",
+    "blob": "3e9a93aa7e531e1e76e7f79fbb44b89b82413e82"
+  },
+  "fila": {
+    "blob": "a37940945918742c640c49deb11c7580ff3002f0",
+    "estado_verificado": "reservado"
+  },
+  "prefixo": "preparacao/producao/integracoes/IV-CAP/ALTA-B/",
+  "escopo": [
+    "S01",
+    "S10",
+    "S11"
+  ],
+  "produtos": [
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/01-S01-ADENDO.md",
+      "blob": "99468d523f7995fec0e0fb25991ab1fa6fd5ad7a"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/02-S10-ADENDO.md",
+      "blob": "89bb36731a98b61885c1322a3ebf189972d24024"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/03-S11-ADENDO.md",
+      "blob": "60b8c5364ab6b416f92ed2a669f370b2921dc130"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/04-MATRIZ-DELTAS.md",
+      "blob": "7b3d7c253538dad25393983960163cbdc9ab2ce8"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/05-INVENTARIO-INCREMENTAL.json",
+      "blob": "729f7000a36215946f38c0f5c005421c45ce6477"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/06-PROVA-LOCAL-SITUADA.md",
+      "blob": "1e109a017d3ad509b4d94fb1988cda77b45dfd11"
+    }
+  ],
+  "fontes": [
+    {
+      "grupo": "IV15-B5",
+      "blobs": [
+        "61a1c024198c22ddd0df95a505d08257f04e5bb5",
+        "6e04c487c51a8a79c9423c63e5244b5c73b00274",
+        "ff36ffcb4639fcac19e0ad56e2850da5fbe7df83"
+      ]
+    },
+    {
+      "grupo": "IV16-B5/01",
+      "revisao": "acb3db56daa516fd6d4aff0695160d34414a7d8e",
+      "blobs": [
+        "32eb59df67dad2580bce938ef866016436ca2c11",
+        "450729b4e16b76d600e860a73a01ee8ef42fd80c",
+        "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+      ]
+    },
+    {
+      "grupo": "IV16-B5/04",
+      "revisao": "5f9bfbbaf1129fa7702196cc01abd8671e66eb83",
+      "blobs": [
+        "0243359f72d136a78827453ff3530b4bd6e8c687",
+        "47c9e138309dd5a29b5a669e6d6e7747f855e0f9",
+        "96e112970018b53e4fa69bd6579dbf813032cb17",
+        "4b83c91980be475081465034f92bc9045e57a4f3"
+      ]
+    },
+    {
+      "grupo": "IV17",
+      "revisao": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "blobs": [
+        "7fe4295ea97d0ad37719fbac0b8a0a00553b558f",
+        "6b80e62a346ccc83651450cfb5714ed879dfbdfa",
+        "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "1a3060982ea6d9aabce3aad372507f0b89ee23a6",
+        "4f5b0e753e49df7c5fb3115e5edab3812c0455fb",
+        "79258b9e3b59bcff15558aa426bda388dbc4e53d",
+        "f7fba6ee80eea02cc6523b0629fb0738fb5de84d",
+        "fa9b078aca1cece845db43cb5e2b7f7f58136808"
+      ]
+    },
+    {
+      "grupo": "R03",
+      "blobs": [
+        "afc4f5b02342fb11df810099ac1548d573bf9474",
+        "554adc98e86cef17f034d3974ae3dd8c3883695d",
+        "05515dada3e8a7110b6654e6a7db91fbb71600f6",
+        "908b5cede97c0653c20f2ed77b60091c8497b2e9",
+        "71d7c0cfa7ea95ce8c26f4af52c257184a55dd32",
+        "709ef140c19c8d5ddd417b25a1ab100752043a64",
+        "470f2df1bf73bcf93e13d40f62a8bb38b8293606",
+        "68c68c4a18199980f8f5312f7c0a3b4a114f977d",
+        "24624e33881581630f0aea472beb82436e887369"
+      ]
+    },
+    {
+      "grupo": "R04",
+      "blobs": [
+        "21dda395eeb761421736e320eed041e568e36625",
+        "3e7358d3cbb99f5d4e103f12321e38a24cf354c7",
+        "b0f80afa52dcf290d82f466fbb84d1abc8e752c6",
+        "3adc32a0f4990daf9b90c877f12d5016cc10f2b7",
+        "54977c34f6b7536649a9f215fe82213eb5f98ce1"
+      ]
+    },
+    {
+      "grupo": "Atlas/IV09/IV11",
+      "blobs": [
+        "3ea84878ec5cf670d97b46a67949e58f788b8b96",
+        "326dcc09cf21638a0a223ee3d9b1918c7afdca6e",
+        "fa7ca981181404add3f345975d5052f09cc94270",
+        "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+        "398d2bba4079cbb0437eb5028e3858cb8ebd199f",
+        "a3491c6e77d5ba3738d8855df20d37aa56c84716",
+        "6ae5ce60fdbe6b49b7817770ecb21695e3ff073e"
+      ]
+    }
+  ],
+  "parecer": {
+    "C": "preservada causalidade, identidade e escolhas",
+    "D": "meios materializados; equivalências H/C condicionais, nenhuma homologação",
+    "F": "prova situada condicional; verificar abastecimento, caixa, presença e continuidade",
+    "T09": "condicionado",
+    "T10": "global não demonstrado; manter 190.000 pré-culminação"
+  },
+  "inventario": {
+    "chaves_originais": 18,
+    "E": 13,
+    "HC_recuperacoes": 3,
+    "HC_sem_ND": 1,
+    "R": 1,
+    "localizadores_AP_sem_ND": 4,
+    "registros": 22
+  },
+  "retencoes": [
+    "S01c variante golem ND11",
+    "S11f marut",
+    "S11b sem ND fixado",
+    "não duplicar oposição, cessação ou custódia"
+  ],
+  "prova": {
+    "entrada_hipotetica": 105150,
+    "R04": 132088,
+    "ensaio_solo": 133263,
+    "delta_condicional": 1175,
+    "insuficiencia": 56737,
+    "sensibilidade_divisor2": 120429,
+    "cooperacao_sem_desafio": "0 XP",
+    "nenhum_valor_real": "sem emissão de XP, fato ou relógio"
+  },
+  "decisao_central": "Receber e avaliar integração dos adendos; verificar as condições de ocorrência, independência e execução material no estado efetivo; manter lacuna global, sem inflar ND/XP, ampliar elenco por cota ou alterar meta. Não reabrir P12/Q8/Q13; interfaces facultativas.",
+  "limites": "Leitura dirigida dos documentos pertinentes e regras aplicáveis, sem auditoria integral de toda a campanha; preços, tara, fornecedor e caixa propositivos, não fatos ou ofertas garantidas; não executado em jogo."
+}
