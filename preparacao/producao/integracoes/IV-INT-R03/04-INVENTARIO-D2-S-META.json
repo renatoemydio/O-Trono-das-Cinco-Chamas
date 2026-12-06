@@ -1,0 +1,86 @@
+{
+  "base": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+  "sources": [
+    {
+      "id": "D2",
+      "path": "preparacao/producao/integracoes/IV-17/D2/INVENTARIO-NORMALIZADO.json",
+      "blob": "f563874756340a133e73010bf0dfc6d0dfcc8e43",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "array": "linhas",
+      "count": 104
+    },
+    {
+      "id": "S1",
+      "path": "preparacao/producao/integracoes/IV-17/S1/OPORTUNIDADES.json",
+      "blob": "df27d4ce7b403a7d21ee08f841615b501d6fc03d",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "array": "rows",
+      "count": 36
+    },
+    {
+      "id": "S2",
+      "path": "preparacao/producao/integracoes/IV-17/S2/INVENTARIO.json",
+      "blob": "22f5cdcb6d8d883e9000bed52f25adde7fc2f618",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "array": "linhas",
+      "count": 23
+    },
+    {
+      "id": "S3",
+      "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+      "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "array": "componentes",
+      "count": 36
+    },
+    {
+      "id": "S4",
+      "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+      "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+      "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "array": "linhas",
+      "count": 36
+    }
+  ],
+  "counts": {
+    "D2": {
+      "E": 9,
+      "R": 59,
+      "X": 26,
+      "N": 10
+    },
+    "S1": {
+      "E": 12,
+      "R": 0,
+      "X": 0,
+      "N": 24
+    },
+    "S2": {
+      "E": 13,
+      "R": 1,
+      "X": 0,
+      "N": 9
+    },
+    "S3": {
+      "E": 26,
+      "R": 3,
+      "X": 0,
+      "N": 7
+    },
+    "S4": {
+      "E": 23,
+      "R": 5,
+      "X": 2,
+      "N": 6
+    }
+  },
+  "n": 235,
+  "divergencias": [],
+  "limite_relaxado_pre": {
+    "rows": 74,
+    "all": 860300,
+    "high": 122254
+  },
+  "schema": "mesmo de 02; original e campos de condição, risco, meio, acesso, janela, exclusão e vetor recuperáveis pelo blob e ordinal; não soma alternativas. pre=false para D; ND retido não recebe XP. Vetor recalculado em 01.",
+  "actual_xp": 0
+}
