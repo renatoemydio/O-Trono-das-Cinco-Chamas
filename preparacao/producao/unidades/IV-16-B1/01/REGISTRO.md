@@ -1,3 +1,6 @@
 # IV-16-B1.1-R01 — Registro de produção P4
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-16-B1.1-R01, responsável Produtor IV-16-B1.1-R01, base 5f9bfbbaf1129fa7702196cc01abd8671e66eb83; prefixo preparacao/producao/unidades/IV-16-B1/01/. [Ordem](../../../../../governanca/direcao/PROMPT-16-B1-1.md), [fila](../../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo B01–B03; Concepções recebidas e aceitas para preparação; 09-ROTAS publicado condicionalmente, gate de aceite final preservado. Registrar início, produtos, fontes, cobertura, prova e lacunas. Sem edição canônica ou jogo.
+
+## Checkpoint 01 — em produção
+06/12/2026. Reserva e corte 5f9bfbbaf1129fa7702196cc01abd8671e66eb83 confirmados; pai real ba0d3d5d20c84dbd1871267e405e75522f076d95. [Produto 01](01-PACOTE.md) desenvolvido: prosa, situações, mapa AP métrico, agentes e blocos, regras e riscos, custos, informações e terminais, inventário de desafios e contraprovas. Fonte de concepção 01 blob 4429f66c0b218492bc0a2387fc20f1ba35efa81c; MM 3.5 p279/f283, LM tabela 2–6 p38/f42 e classes f112–113, LJ cura f128 consultados. Condições de implantação e F-R02 preservadas. Próximo: dois pacotes restantes e prova conjunta. Sem escrita canônica ou jogo.
