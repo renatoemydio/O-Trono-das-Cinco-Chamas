@@ -1,0 +1,18 @@
+# Prova local T09/T10 e devolução C/D/F
+
+Recorte propositivo D2, 1372 CV, T0=1 Eleasis apenas parâmetro. Não é aventura criada, publicada ou ocorrida. D opcional; não entra nas 30. Preservar fonte e cinco ideias f21–22. D1 é proprietário das fichas/topologia comuns. Referentes documentais não são IDs. Não criar cenas, segredos, portais, mapas, encontros ou patrimônio. Condições gerais: seq2, carga leve 23,4–24,9 kg, CA16/toque13/surpresa13, deslocamento9 m; verificar carga, recurso, tempo, equipamento, consentimento, existência de oposição e saída antes de declarar viável. Não avançar relógio, conceder XP ou acionar ficha.
+
+## Prova quantitativa
+Consulta à tabela 2–6 LM p38 (PDF p42). Inventário JSON preserva valores brutos por nível, alternativas exclusivas, estados e referência. Divisor é o número real de participantes elegíveis; nenhum XP é atribuído ao personagem, e o valor bruto não prova disponibilidade. Exposição a doença, pesquisa, negociação sem oposição e passagem não recebem prêmio automático. Superar oposição por via não letal pode contar conforme LM, sem duplicar derrota.
+
+- AV6, L1–3: um cão 300 XP, dois 600 XP brutos se cada qual oposição distinta vencida. Via urbana pode resolver sem esse crédito; doze mãos AP dariam 1.800 apenas aritmeticamente, retidas.
+- CR, L5: alçapão ND1 300 + rato ND1/3 100 =400, ou alçapão 300 + mímico ND4 1.000 =1.300; somente se duas origens genuínas. Não somar as alternativas nem inferir que as rotas ligam os pontos.
+- L8: kuo-toa ND2 300 + esqueleto ND1/3 200/3 + aranha ND2 300 + gosma ND5 800 =1.466⅔ brutos antes de divisor; conjunto hipotético, não sequência instalada. Cada um requer prova independente de acesso, oposição e retorno.
+- L15: scaladar ND8 375 + naga ND9 563 =938 aritméticos, ambos retidos. Jhaniloth ND14 3.000 retido; não contar Thalandar remoto ou população. ND≤7 não dá quota normal nesse nível. Sem B9/forma divina, sem crédito de nível superior antes de prova.
+- T10: D é facultativo, garantido por este recorte =0. Déficit local não demonstrado coberto: 190.000 XP acumulados e 85.000 no intervalo 15→20; 20.000 adicionais para 21. Não inferir déficit global nem exigir D para progressão. O teste integral permanece aberto: faltam disponibilidade, instalação, sequência admissível, oposição, retorno e recepção central.
+
+## Parecer
+C: conciliação textual propositiva material, sete aventuras e três setores; preservadas alternativas, referentes e precedências. D: parcial, acesso e mecanismos singulares ainda retidos; não certificar planta ou percurso. F: inventário e cálculos locais apresentados, não prova integral T09/T10 nem liberação. Não operar ficha, Gerador, tempo, XP, IDs ou recibos.
+
+## Limitação probatória e retorno
+Consulta aos produtos já recebidos, registros finais, dossiês P1 D/12–18 e deltas IV-12-D, ao mandato/plano/modelos de integração e aos livros básicos fornecidos. O exame visual original de GUA/AV/MON e mapas é evidência registrada pelos produtores anteriores, não inspeção visual nova neste recorte. Não alegar revisão direta integral das demais normas/volumes, nem fechar variante singular, geometria, posição, acesso/retorno ou recepção D1 sem prova. Preservar todas as retenções. Central deve conciliar apenas campos abertos, não reabrir trabalho anterior nem criar nova reserva sem ordem. Estado: DEVOLVIDO PARCIAL, com produção material e prova local; integralidade não certificada.
