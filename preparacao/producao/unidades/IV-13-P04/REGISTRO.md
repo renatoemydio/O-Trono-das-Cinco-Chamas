@@ -5,3 +5,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-13-P04-R01
 
 ## Checkpoint 01 — 06/12/2026
 HEAD ff6e3ca7783a50fb6ca59791f6e44f8cfcdc0ac6; prefixo existente e sem produtos. Estado em produção. 01-A-LEVA-E-CONTRATO.md contém condução, Q2/3/5/9, transbordo, contratação, viagem e contraprovas. Fontes A4 texto recuperado, P2/P3/Atlas e 12-A; mapa A não conferido visualmente nesta execução. Próximo: incidentes 1–12, estruturais, apêndices, XP e parecer. Gerador 5.6.0/V7.2. Nenhum estado de jogo.
+
+## Checkpoint 02 — 06/12/2026
+Pai real 2ef2ba8e7524f87dd8c96891cb0cac4782f79135. Doze incidentes e três variantes excludentes, condução, agência, geometria AP, tempo/custos, consequências e alternativas. 02-INCIDENTES.md. A4 texto e recortes MM/MF; confronto peryton ainda dependente de conversão. Próximo: estruturais, fichas, XP e verificação. Nenhuma escrita canônica.
