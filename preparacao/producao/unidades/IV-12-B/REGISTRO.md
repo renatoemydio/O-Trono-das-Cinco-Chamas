@@ -4,3 +4,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 05/12/2026. Unidade IV-12-B, rese
 
 ## Início e checkpoint 1
 Estado em-producao; fila e reserva confirmadas na ponta e5df474e8445f3e32cac4da05308381b5bbb0596. Produto 01-ELENCO-E-COBERTURA.md: inventário B1–B9, remissões, classificação e fronteiras. Próximo: fichas 3.5 dos agentes prioritários, biografia e contraprovas. Fontes: B/01–12, P2/07/05–06 e consolidação, P3/08/01–04, Atlas/BASE-REGIONAL e índice, IV-12-CENTRAIS, recebimentos e recortes regionais no corte de reserva. Fichas e conciliação ainda não completas; nenhuma prontidão.
+
+## Checkpoint 2 — dossiês e fichas prioritárias
+Base de publicação 8a3b37672d39e4bd9527edf51d8c5fce77b89107; checkpoint 1 0786cc22f30a079f6c9712641e570237a0011781. Alterações concorrentes em prefixos irmãos conferidas, sem sobrescrita. 02-DOSSIER-DRACONICO.md: Chuth, Arauthator, Nelvik, Hoondarrh, conselho metálico, Arveiaturace, confrontação 3.0/3.5/5e e lacunas. 03-FICHAS-AGENTES-LOCAIS.md: Galin, Diderius, Iskander, Jorgen, Maccath, Taraz, Ilda, cálculos e condições. Todos AP/condicionais, nenhuma ficha integrada. Próximo recorte: agentes e autoridades B1/B8, Naergoth, B2 tribal, B5/B9 conjuradores e catálogo, matriz de interfaces e proposta Atlas; fechar auditoria e distinguir fichas completas das lacunas.
