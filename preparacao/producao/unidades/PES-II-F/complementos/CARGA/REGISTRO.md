@@ -1,0 +1,3 @@
+# IV-F-CARGA-R01 — Apoio técnico
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-F-CARGA-R01, responsável Operador técnico IV-F-CARGA-R01, base d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0, prefixo preparacao/producao/unidades/PES-II-F/complementos/CARGA/. [Ordem](../../../../../governanca/direcao/PROMPT-IV-F-CARGA.md); [fila](../../../FILA-CICLO-IV.json). Estado reservado, sem execução. Prova localizada de carga/aljava e campos dependentes, leitura/inspect somente; sem alteração de ficha/software/vínculo. Apoio fora das 50 unidades. Registrar fontes, cálculos, resultado e ação mínima.

@@ -104,3 +104,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Terceira recepção e início da preparação primária/D — 06/12/2026
 
 [LOTE-IV-03-RECEBIMENTO](LOTE-IV-03-RECEBIMENTO.md). Integração regional oficial conferida; etapa15 concepção 30/30 recebida, 16-B5 doze pacotes recebidos. Complementos 12 dirigidos e produção independente de 13/14/16 em paralelo por reservas e prefixos. 50 chaves originais mantidas; duas subreservas B1 não aumentam contagem. Gates originais de aceite preservados; não esperar fechamento global de elencos para partes independentes nem duplicar fichas. Sem P5/jogo.
+
+## Quarta recepção — produção restante, 06/12/2026
+
+[LOTE-IV-04-RECEBIMENTO](LOTE-IV-04-RECEBIMENTO.md). 66 novos produtos preservados. Liberadas dez primárias restantes, AV em dois recortes, profundezas e dez secundárias restantes em quatro recortes; P07/N1 fecham anexos nas reservas originais. Apoio de carga somente leitura. Sem terceira revisão geral de elenco, conciliar material e lacunas localizadas em integração após entrega. 50 unidades e 30 secundárias preservadas, sem P5/jogo.

@@ -57,3 +57,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## Ciclo IV — terceira recepção, 06/12/2026
 
 [LOTE-IV-03-RECEBIMENTO](../governanca/direcao/LOTE-IV-03-RECEBIMENTO.md): recibo regional conferido, 51 produtos recebidos, 30 concepções e 12 secundárias altas materialmente desenvolvidas, sem prontidão. [Fila](producao/FILA-CICLO-IV.json): 16 reservas Chat, quatro complementos de elenco, seis primárias, três níveis D, oito secundárias B1/B4. Preservar condições localizadas, T10/Q8/carga, integração e homologação posteriores.
+
+## Ciclo IV — quarta recepção, 06/12/2026
+
+[LOTE-IV-04-RECEBIMENTO](../governanca/direcao/LOTE-IV-04-RECEBIMENTO.md). 66 produtos, 14 devoluções e dois checkpoints ativos; 20 secundárias desenvolvidas, seis primárias com matéria, três níveis D com chaves. [Fila](producao/FILA-CICLO-IV.json): 17 novas reservas, dois fechamentos e apoio técnico somente leitura. Integrar elencos e lacunas localizadas depois, T09/T10 e Q8 preservados. Nenhuma aventura homologada.
