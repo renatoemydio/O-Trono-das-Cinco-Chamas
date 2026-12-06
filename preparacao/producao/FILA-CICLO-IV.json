@@ -35,8 +35,8 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "publicacao-protegida-r07-devolvida-central",
-    "condition": "66/66 alvos publicados com condições locais, 0 alvos pendentes, 59 identidades documentais novas, 10 recibos materiais e 9 históricos preservados. Publicação documental conferida; prontidão e homologação por verificar. Exclusividade devolvida à central. Mídia definitiva, 19–21, homologação e jogo aguardam decisão da direção."
+    "state": "publicacao-recebida-preparacao-operacional",
+    "condition": "IV-15: 66/66 alvos publicados, 10 recibos materiais e 1 devolução conferidos, 74 identidades (59 novas). Recepção documental com condições locais, não homologação. V-19-DOC-R01 único recorte independente ativo; fechamento visual depende de destino restrito e direitos; pasta RPG/campanha/Mapas mantêm anyone:writer. Sem nova pesquisa, cálculo, ficha, mídia reservada, geração/publicação de plugins, 20–21 ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
@@ -435,7 +435,7 @@
         }
       }
     ],
-    "preparation_rule": "IV-INT-R06 encerrada sem publicação, execução ocorreu em Chat apesar da ordem Work. IV-INT-R07 única reserva condicional, somente ambiente Work efetivamente aberto e aptidão técnica demonstrada. Mesmo escopo de 66 alvos R06, contratos V2 e recibos reais. Sem nova tentativa em Chat; sem pesquisa, cálculo, ficha ou narração.",
+    "preparation_rule": "R07 encerrada e recebida com 66 alvos publicados e recibos oficiais conferidos. Central única integradora; sem reabrir pesquisa, XP, ficha ou publicar novamente. V-19-DOC-R01 apoio independente autorizado para textos operacionais finais, sem publicação protegida concorrente; stage 18 definitiva aguarda destino de mídia com acesso comprovado. Stage 19 global, 20/21 ainda não liberadas.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
@@ -3206,7 +3206,7 @@
         "summary": "14/14 cenas, 18 chaves e três apêndices; 08 delimita modelos, cotejo gráfico, armadilhas e oferta."
       },
       "integrated_revision": null,
-      "next_step": "14/14 cenas, 18 chaves e três apêndices; 08 delimita modelos, cotejo gráfico, armadilhas e oferta. Conciliação localizada posterior, não repetir produto válido.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P01-R01",
@@ -3222,7 +3222,20 @@
           "source_cut": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
           "result": "14/14 cenas, 18 chaves e três apêndices; 08 delimita modelos, cotejo gráfico, armadilhas e oferta."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P01.md",
+            "identity": "AVT-000001",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P02",
@@ -3309,7 +3322,7 @@
         "summary": "A1–3, anexo mecânico e 15 chaves/parecer 05, prontidão condicional."
       },
       "integrated_revision": null,
-      "next_step": "A1–3, anexo mecânico e 15 chaves/parecer 05, prontidão condicional. Conciliação localizada posterior, não repetir produto válido.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P02-R01",
@@ -3325,7 +3338,20 @@
           "source_cut": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
           "result": "A1–3, anexo mecânico e 15 chaves/parecer 05, prontidão condicional."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P02.md",
+            "identity": "AVT-000002",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P03",
@@ -3412,7 +3438,7 @@
         "summary": "Cinco produtos, mecanismo/rito, prova local; conversões, cotejo visual, campos de elenco e oferta condicionais."
       },
       "integrated_revision": null,
-      "next_step": "Cinco produtos, mecanismo/rito, prova local; conversões, cotejo visual, campos de elenco e oferta condicionais. Conciliação localizada posterior, não repetir produto válido.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P03-R01",
@@ -3428,7 +3454,20 @@
           "source_cut": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
           "result": "Cinco produtos, mecanismo/rito, prova local; conversões, cotejo visual, campos de elenco e oferta condicionais."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P03.md",
+            "identity": "AVT-000003",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P04",
@@ -3517,7 +3556,7 @@
         "summary": "A4, 12 incidentes e quatro estruturais, deltas e parecer. Cotejo visual e AP singulares/condições de oferta localizados."
       },
       "integrated_revision": null,
-      "next_step": "A4, 12 incidentes e quatro estruturais, deltas e parecer. Cotejo visual e AP singulares/condições de oferta localizados. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P04-R01",
@@ -3533,7 +3572,20 @@
           "source_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
           "result": "A4, 12 incidentes e quatro estruturais, deltas e parecer. Cotejo visual e AP singulares/condições de oferta localizados."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P04.md",
+            "identity": "AVT-000004",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P05",
@@ -3610,7 +3662,7 @@
         "summary": "Narrativa integral do recorte e regras/deltas; cartografia, efeitos e elenco conforme parecer 03. Q11 preservada."
       },
       "integrated_revision": null,
-      "next_step": "Narrativa integral do recorte e regras/deltas; cartografia, efeitos e elenco conforme parecer 03. Q11 preservada. Conciliação localizada posterior, não repetir produto válido.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P05-R01",
@@ -3626,7 +3678,20 @@
           "source_cut": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
           "result": "Narrativa integral do recorte e regras/deltas; cartografia, efeitos e elenco conforme parecer 03. Q11 preservada."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P05.md",
+            "identity": "AVT-000005",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P06",
@@ -3714,7 +3779,7 @@
         "summary": "A5–6, condução integral, cartografia/bens, anexos e prova. Transferência/água/retorno fino, observação remota e deltas condicionais."
       },
       "integrated_revision": null,
-      "next_step": "A5–6, condução integral, cartografia/bens, anexos e prova. Transferência/água/retorno fino, observação remota e deltas condicionais. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P06-R01",
@@ -3730,7 +3795,20 @@
           "source_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
           "result": "A5–6, condução integral, cartografia/bens, anexos e prova. Transferência/água/retorno fino, observação remota e deltas condicionais."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P06.md",
+            "identity": "AVT-000006",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P07",
@@ -3817,7 +3895,7 @@
         "summary": "Fechamento residual 04–05 publicado; 01–03 preservados, mecanismo particular 19 proposto com operação/custo/recusa/transferência, retificações e prova local. AP e capacidade/lotação, saídas, inverno/água/abrigo e jurisdição dependem de conciliação; não repetir A7–8 ou o anexo."
       },
       "integrated_revision": null,
-      "next_step": "Fechamento residual 04–05 publicado; 01–03 preservados, mecanismo particular 19 proposto com operação/custo/recusa/transferência, retificações e prova local. AP e capacidade/lotação, saídas, inverno/água/abrigo e jurisdição dependem de conciliação; não repetir A7–8 ou o anexo. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P07-R01",
@@ -3875,7 +3953,20 @@
           "partial": true,
           "summary": "Três produtos A7–8 preservados; anexo final ainda faltante."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P07.md",
+            "identity": "AVT-000007",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P08",
@@ -3957,7 +4048,7 @@
         "summary": "B1/B5 desenvolvidos, resposta, conselhos, tipos e regras; complemento MMIII/errata, Ap.C e implantação/fichas/efetivo dependentes. Não repetir recortes."
       },
       "integrated_revision": null,
-      "next_step": "B1/B5 desenvolvidos, resposta, conselhos, tipos e regras; complemento MMIII/errata, Ap.C e implantação/fichas/efetivo dependentes. Não repetir recortes. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P08-R01",
@@ -3973,7 +4064,20 @@
           "source_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
           "result": "B1/B5 desenvolvidos, resposta, conselhos, tipos e regras; complemento MMIII/errata, Ap.C e implantação/fichas/efetivo dependentes. Não repetir recortes."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P08.md",
+            "identity": "AVT-000008",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P09",
@@ -4065,7 +4169,7 @@
         "summary": "Fechamento 04–06, 54/54 chaves, 35 chaves de prova e 89 componentes potenciais; fontes e mapas cotejados, correção CD13 e 30% falha por5+ final. Deltas/efeitos e escala AP, condições de acesso, oferta situada e T10 a conciliar; não repetir."
       },
       "integrated_revision": null,
-      "next_step": "Fechamento 04–06, 54/54 chaves, 35 chaves de prova e 89 componentes potenciais; fontes e mapas cotejados, correção CD13 e 30% falha por5+ final. Deltas/efeitos e escala AP, condições de acesso, oferta situada e T10 a conciliar; não repetir. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P09-R01",
@@ -4083,7 +4187,20 @@
           "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
           "result": "Fechamento 04–06, 54/54 chaves, 35 chaves de prova e 89 componentes potenciais; fontes e mapas cotejados, correção CD13 e 30% falha por5+ final. Deltas/efeitos e escala AP, condições de acesso, oferta situada e T10 a conciliar; não repetir."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P09.md",
+            "identity": "AVT-000009",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P10",
@@ -4165,7 +4282,7 @@
         "summary": "Fechamento 04 publicado; 21/21 chaves, B2 pp24–37 e apêndices, prova local e contraprovas, alternativa naval de capacidade nominal. Limites do casco/colisão/variante fria, acesso/retorno e meios efetivos, efeitos/itens singulares, ficha e propriedade/extração localizados; não reabrir narrativa."
       },
       "integrated_revision": null,
-      "next_step": "Fechamento 04 publicado; 21/21 chaves, B2 pp24–37 e apêndices, prova local e contraprovas, alternativa naval de capacidade nominal. Limites do casco/colisão/variante fria, acesso/retorno e meios efetivos, efeitos/itens singulares, ficha e propriedade/extração localizados; não reabrir narrativa. Integrar em IV-17, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P10-R01",
@@ -4223,7 +4340,20 @@
           "partial": true,
           "summary": "Fechamento exclusivo do anexo de contabilidade, contraprovas, cobertura e parecer de P10; três produtos preservados. R01 encerrada, somente recorte restante em R02."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P10.md",
+            "identity": "AVT-000010",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P11",
@@ -4310,7 +4440,7 @@
         "summary": "Cinco produtos, todos recortes C27, mapa e deltas, Q7, 48 componentes base e exclusões, sete chaves-mãe. Divergências texto/planta B, serviço10, rótulos 1/2 mina, glifo, custódia/controle de mortos-vivos e varinha, campos de uso de fichas e oferta situada. Receber sem reabrir C27."
       },
       "integrated_revision": null,
-      "next_step": "Cinco produtos, todos recortes C27, mapa e deltas, Q7, 48 componentes base e exclusões, sete chaves-mãe. Divergências texto/planta B, serviço10, rótulos 1/2 mina, glifo, custódia/controle de mortos-vivos e varinha, campos de uso de fichas e oferta situada. Receber sem reabrir C27. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P11-R01",
@@ -4328,7 +4458,20 @@
           "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
           "result": "Cinco produtos, todos recortes C27, mapa e deltas, Q7, 48 componentes base e exclusões, sete chaves-mãe. Divergências texto/planta B, serviço10, rótulos 1/2 mina, glifo, custódia/controle de mortos-vivos e varinha, campos de uso de fichas e oferta situada. Receber sem reabrir C27."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P11.md",
+            "identity": "AVT-000011",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P12",
@@ -4411,7 +4554,7 @@
         "summary": "22/22 áreas, hash cartográfico, regras/ND e prova de custódia condicionais; 04 enumera propriedades singulares e Q8, carga e T10."
       },
       "integrated_revision": null,
-      "next_step": "22/22 áreas, hash cartográfico, regras/ND e prova de custódia condicionais; 04 enumera propriedades singulares e Q8, carga e T10. Conciliação localizada posterior, não repetir produto válido.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P12-R01",
@@ -4427,7 +4570,20 @@
           "source_cut": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
           "result": "22/22 áreas, hash cartográfico, regras/ND e prova de custódia condicionais; 04 enumera propriedades singulares e Q8, carga e T10."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P12.md",
+            "identity": "AVT-000012",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P13",
@@ -4509,7 +4665,7 @@
         "summary": "10/10 áreas, mapa mestre hash confirmado, condução, regras/efeitos/deltas e prova; revisão posterior retifica magia preparada e remissões. AP, ND de situação com árvores/cinto e instalação/aquisição condicionados. Nenhum impedimento de produção independente; não repetir narrativa."
       },
       "integrated_revision": null,
-      "next_step": "10/10 áreas, mapa mestre hash confirmado, condução, regras/efeitos/deltas e prova; revisão posterior retifica magia preparada e remissões. AP, ND de situação com árvores/cinto e instalação/aquisição condicionados. Nenhum impedimento de produção independente; não repetir narrativa. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P13-R01",
@@ -4527,7 +4683,20 @@
           "source_cut": "e914311d4bd1b28e652fe0ce4528017b361b5eb3",
           "result": "10/10 áreas, mapa mestre hash confirmado, condução, regras/efeitos/deltas e prova; revisão posterior retifica magia preparada e remissões. AP, ND de situação com árvores/cinto e instalação/aquisição condicionados. Nenhum impedimento de produção independente; não repetir narrativa."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P13.md",
+            "identity": "AVT-000013",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P14",
@@ -4609,7 +4778,7 @@
         "summary": "B7, labirinto, torre/subsolo, anexo e prova; folha inspecionada, instalação extradimensional/retorno, item e deltas localizados."
       },
       "integrated_revision": null,
-      "next_step": "B7, labirinto, torre/subsolo, anexo e prova; folha inspecionada, instalação extradimensional/retorno, item e deltas localizados. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P14-R01",
@@ -4625,7 +4794,20 @@
           "source_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
           "result": "B7, labirinto, torre/subsolo, anexo e prova; folha inspecionada, instalação extradimensional/retorno, item e deltas localizados."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P14.md",
+            "identity": "AVT-000014",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P15",
@@ -4702,7 +4884,7 @@
         "summary": "B6 e B8 independentes, retificações vinculantes 03, autoridade, delegação, acesso/retorno e meios condicionais."
       },
       "integrated_revision": null,
-      "next_step": "B6 e B8 independentes, retificações vinculantes 03, autoridade, delegação, acesso/retorno e meios condicionais. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P15-R01",
@@ -4718,7 +4900,20 @@
           "source_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
           "result": "B6 e B8 independentes, retificações vinculantes 03, autoridade, delegação, acesso/retorno e meios condicionais."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P15.md",
+            "identity": "AVT-000015",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-13-P16",
@@ -4805,7 +5000,7 @@
         "summary": "Implantação AP finita, 1A–C/2A–C/3–24, 13 chaves de santuário, operação e via Q8/Q13, fichas/deltas e auditoria. Conciliação das condições materiais, substituição funcional singular, prova Q8 e T10; não reabrir concepção."
       },
       "integrated_revision": null,
-      "next_step": "Implantação AP finita, 1A–C/2A–C/3–24, 13 chaves de santuário, operação e via Q8/Q13, fichas/deltas e auditoria. Conciliação das condições materiais, substituição funcional singular, prova Q8 e T10; não reabrir concepção. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-13-P16-R01",
@@ -4821,7 +5016,20 @@
           "source_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
           "result": "Implantação AP finita, 1A–C/2A–C/3–24, 13 chaves de santuário, operação e via Q8/Q13, fichas/deltas e auditoria. Conciliação das condições materiais, substituição funcional singular, prova Q8 e T10; não reabrir concepção."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/primarias/P16.md",
+            "identity": "AVT-000016",
+            "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+            "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-14-N1",
@@ -4914,7 +5122,7 @@
         "summary": "Fechamento 04–07, 42 chaves e letras, grafo e cinco instâncias, tipos, regras e XP; 01–03 preservados. Lacunas localizadas 05 §2/06 §§2,4/07 §6, não repetir."
       },
       "integrated_revision": null,
-      "next_step": "Fechamento 04–07, 42 chaves e letras, grafo e cinco instâncias, tipos, regras e XP; 01–03 preservados. Lacunas localizadas 05 §2/06 §§2,4/07 §6, não repetir. Conciliação localizada, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-14-N1-R01",
@@ -4932,7 +5140,20 @@
           "source_cut": "72c0909dbb54b659b0839e2aee3fe18d267191fb",
           "result": "Fechamento 04–07, 42 chaves e letras, grafo e cinco instâncias, tipos, regras e XP; 01–03 preservados. Lacunas localizadas 05 §2/06 §§2,4/07 §6, não repetir."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/submontanha/N1.md",
+            "identity": null,
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-14-N2",
@@ -5015,7 +5236,7 @@
         "summary": "17 chaves, 26 famílias de letras e subchaves, cartografia/prova; fichas e parâmetros singulares, geometria fina e oferta condicionais."
       },
       "integrated_revision": null,
-      "next_step": "17 chaves, 26 famílias de letras e subchaves, cartografia/prova; fichas e parâmetros singulares, geometria fina e oferta condicionais. Conciliação localizada posterior, não repetir produto válido.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-14-N2-R01",
@@ -5031,7 +5252,20 @@
           "source_cut": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
           "result": "17 chaves, 26 famílias de letras e subchaves, cartografia/prova; fichas e parâmetros singulares, geometria fina e oferta condicionais."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/submontanha/N2.md",
+            "identity": null,
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-14-N3",
@@ -5104,7 +5338,7 @@
         "summary": "11 chaves e letras, condução, água e prova; deltas individuais, efeitos, geografia e acesso/retorno condicionais."
       },
       "integrated_revision": null,
-      "next_step": "11 chaves e letras, condução, água e prova; deltas individuais, efeitos, geografia e acesso/retorno condicionais. Conciliação localizada posterior, não repetir produto válido.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-14-N3-R01",
@@ -5120,7 +5354,20 @@
           "source_cut": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
           "result": "11 chaves e letras, condução, água e prova; deltas individuais, efeitos, geografia e acesso/retorno condicionais."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/submontanha/N3.md",
+            "identity": null,
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-14-AV",
@@ -5210,7 +5457,7 @@
         "summary": "7/7 aventuras próprias materialmente desenvolvidas; subreservas encerradas. Integração/deltas singulares e prova local condicionadas, nenhuma pronta certificada."
       },
       "integrated_revision": null,
-      "next_step": "Preservar os sete recortes e conciliar D/níveis, sem dupla contagem.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "subunits": [
         {
           "id": "IV-14-AV.1",
@@ -5360,7 +5607,56 @@
             }
           ]
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/submontanha/AV1.md",
+            "identity": "AVT-000047",
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          },
+          {
+            "path": "aventuras/submontanha/AV2.md",
+            "identity": "AVT-000048",
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          },
+          {
+            "path": "aventuras/submontanha/AV3.md",
+            "identity": "AVT-000049",
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          },
+          {
+            "path": "aventuras/submontanha/AV4.md",
+            "identity": "AVT-000050",
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          },
+          {
+            "path": "aventuras/submontanha/AV5.md",
+            "identity": "AVT-000051",
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          },
+          {
+            "path": "aventuras/submontanha/AV6.md",
+            "identity": "AVT-000052",
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          },
+          {
+            "path": "aventuras/submontanha/AV7.md",
+            "identity": "AVT-000053",
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-14-PROFUNDO",
@@ -5438,7 +5734,7 @@
         "summary": "01 preservado, 02–04 Porto/Colinas, setores documentados, grafo graduado, regras/deltas e prova local. Sem inventar planta N4–N9, limites Hlaavin, crânios/wizshade e outros mecanismos, trânsito, direção/retorno. Receber no recorte documentado, sem declarar masmorra toda mapeada."
       },
       "integrated_revision": null,
-      "next_step": "01 preservado, 02–04 Porto/Colinas, setores documentados, grafo graduado, regras/deltas e prova local. Sem inventar planta N4–N9, limites Hlaavin, crânios/wizshade e outros mecanismos, trânsito, direção/retorno. Receber no recorte documentado, sem declarar masmorra toda mapeada. Integrar em IV-17, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-14-PROFUNDO-R01",
@@ -5486,7 +5782,32 @@
           "partial": true,
           "summary": "Completar setores inferiores documentados e complementos de Porto/Colinas, interfaces e regras, sem repetir N4 já desenvolvido ou N1–3/AV. R01 encerrada, somente recorte restante em R02."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/submontanha/N4.md",
+            "identity": null,
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          },
+          {
+            "path": "aventuras/submontanha/PORTO-COLINAS.md",
+            "identity": null,
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          },
+          {
+            "path": "aventuras/submontanha/SETORES-INFERIORES.md",
+            "identity": null,
+            "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+            "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-15-B1",
@@ -5553,7 +5874,7 @@
         "summary": "Seis conceitos 1–3, 12 chaves brutas (5 M,7 H/C), 800 XP aritméticos condicionais. Recebido para preparação, sem prontidão."
       },
       "integrated_revision": null,
-      "next_step": "Seis conceitos 1–3, 12 chaves brutas (5 M,7 H/C), 800 XP aritméticos condicionais. Recebido para preparação, sem prontidão.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-15-B1-R01",
@@ -5569,7 +5890,50 @@
           "source_cut": "5f9bfbbaf1129fa7702196cc01abd8671e66eb83",
           "result": "Seis conceitos 1–3, 12 chaves brutas (5 M,7 H/C), 800 XP aritméticos condicionais. Recebido para preparação, sem prontidão."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/secundarias/B01.md",
+            "identity": "AVT-000017",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B02.md",
+            "identity": "AVT-000018",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B03.md",
+            "identity": "AVT-000019",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B04.md",
+            "identity": "AVT-000020",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B05.md",
+            "identity": "AVT-000021",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B06.md",
+            "identity": "AVT-000022",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-16-B1",
@@ -5656,7 +6020,7 @@
         "summary": "6/6 secundárias iniciais desenvolvidas; duas subreservas encerradas, prontidão não certificada."
       },
       "integrated_revision": null,
-      "next_step": "Preservar e integrar seis pacotes com as demais secundárias; carga/contexto/T09/T10 pendentes.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "subunits": [
         {
           "id": "IV-16-B1.1",
@@ -5804,7 +6168,50 @@
             }
           ]
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/secundarias/B01.md",
+            "identity": "AVT-000017",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B02.md",
+            "identity": "AVT-000018",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B03.md",
+            "identity": "AVT-000019",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B04.md",
+            "identity": "AVT-000020",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B05.md",
+            "identity": "AVT-000021",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B06.md",
+            "identity": "AVT-000022",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-15-B2",
@@ -5876,7 +6283,7 @@
         "summary": "Seis conceitos 4–7, 24 chaves brutas (7 M/R,17 H/C), colisões corrigidas; recebido para preparação."
       },
       "integrated_revision": null,
-      "next_step": "Seis conceitos 4–7, 24 chaves brutas (7 M/R,17 H/C), colisões corrigidas; recebido para preparação.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-15-B2-R01",
@@ -5892,7 +6299,50 @@
           "source_cut": "5f9bfbbaf1129fa7702196cc01abd8671e66eb83",
           "result": "Seis conceitos 4–7, 24 chaves brutas (7 M/R,17 H/C), colisões corrigidas; recebido para preparação."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/secundarias/B2-01.md",
+            "identity": "AVT-000023",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B2-02.md",
+            "identity": "AVT-000024",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B2-03.md",
+            "identity": "AVT-000025",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B2-04.md",
+            "identity": "AVT-000026",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B2-05.md",
+            "identity": "AVT-000027",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B2-06.md",
+            "identity": "AVT-000028",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-16-B2",
@@ -5979,7 +6429,7 @@
         "summary": "6/6 secundárias B2 materialmente desenvolvidas, duas subunidades encerradas, última R02 recebida. Conciliação e prova de prontidão/T10 pendentes."
       },
       "integrated_revision": null,
-      "next_step": "Integrar seis pacotes B2 sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "subunits": [
         {
           "id": "IV-16-B2.1",
@@ -6164,7 +6614,50 @@
             }
           ]
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/secundarias/B2-01.md",
+            "identity": "AVT-000023",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B2-02.md",
+            "identity": "AVT-000024",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B2-03.md",
+            "identity": "AVT-000025",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B2-04.md",
+            "identity": "AVT-000026",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B2-05.md",
+            "identity": "AVT-000027",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B2-06.md",
+            "identity": "AVT-000028",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-15-B3",
@@ -6231,7 +6724,7 @@
         "summary": "Quatro conceitos 8–11, dois urbanos e dois rurais/remotos, matriz/prova e adendo regional. Recebido para preparação."
       },
       "integrated_revision": null,
-      "next_step": "Quatro conceitos 8–11, dois urbanos e dois rurais/remotos, matriz/prova e adendo regional. Recebido para preparação.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-15-B3-R01",
@@ -6247,7 +6740,38 @@
           "source_cut": "5f9bfbbaf1129fa7702196cc01abd8671e66eb83",
           "result": "Quatro conceitos 8–11, dois urbanos e dois rurais/remotos, matriz/prova e adendo regional. Recebido para preparação."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/secundarias/B3-01.md",
+            "identity": "AVT-000029",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B3-02.md",
+            "identity": "AVT-000030",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B3-03.md",
+            "identity": "AVT-000031",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B3-04.md",
+            "identity": "AVT-000032",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-16-B3",
@@ -6324,7 +6848,7 @@
         "summary": "4/4 pacotes B3 desenvolvidos, duas subreservas encerradas. Prontidão e oferta global pendentes de conciliação."
       },
       "integrated_revision": null,
-      "next_step": "Integrar os quatro pacotes, sem repetir produção.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "subunits": [
         {
           "id": "IV-16-B3.1",
@@ -6464,7 +6988,38 @@
             }
           ]
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/secundarias/B3-01.md",
+            "identity": "AVT-000029",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B3-02.md",
+            "identity": "AVT-000030",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B3-03.md",
+            "identity": "AVT-000031",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B3-04.md",
+            "identity": "AVT-000032",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-15-B4",
@@ -6531,7 +7086,7 @@
         "summary": "Dois conceitos 12–14, comparação e inventário, correções de diversidade; recebido para preparação."
       },
       "integrated_revision": null,
-      "next_step": "Dois conceitos 12–14, comparação e inventário, correções de diversidade; recebido para preparação.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-15-B4-R01",
@@ -6547,7 +7102,26 @@
           "source_cut": "5f9bfbbaf1129fa7702196cc01abd8671e66eb83",
           "result": "Dois conceitos 12–14, comparação e inventário, correções de diversidade; recebido para preparação."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/secundarias/B4-A.md",
+            "identity": "AVT-000033",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B4-B.md",
+            "identity": "AVT-000034",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-16-B4",
@@ -6617,7 +7191,7 @@
         "summary": "2/2 pacotes, seis chaves (quatro ND condicionadas), prova e logística/acesso ainda condicionais."
       },
       "integrated_revision": null,
-      "next_step": "2/2 pacotes, seis chaves (quatro ND condicionadas), prova e logística/acesso ainda condicionais. Conciliação localizada posterior, não repetir produto válido.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-16-B4-R01",
@@ -6633,7 +7207,26 @@
           "source_cut": "d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0",
           "result": "2/2 pacotes, seis chaves (quatro ND condicionadas), prova e logística/acesso ainda condicionais."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/secundarias/B4-A.md",
+            "identity": "AVT-000033",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          },
+          {
+            "path": "aventuras/secundarias/B4-B.md",
+            "identity": "AVT-000034",
+            "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+            "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-15-B5",
@@ -6705,7 +7298,7 @@
         "summary": "Doze conceitos aceitos para preparação, com ressalva T10: 72 chaves brutas, 25 M/R >=11 não retidas, q ilustrativo 2/3 produz 16, déficit de filtro 43/28 candidatos brutos A/B. Não são XP nem oferta comprovada. 16-B5 subdividida em quatro recortes para produção substantiva e prova."
       },
       "integrated_revision": null,
-      "next_step": "Doze conceitos aceitos para preparação, com ressalva T10: 72 chaves brutas, 25 M/R >=11 não retidas, q ilustrativo 2/3 produz 16, déficit de filtro 43/28 candidatos brutos A/B. Não são XP nem oferta comprovada. 16-B5 subdividida em quatro recortes para produção substantiva e prova.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "reservation_history": [
         {
           "id": "IV-15-B5-R01",
@@ -6721,7 +7314,86 @@
           "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
           "result": "Doze conceitos aceitos para preparação, com ressalva T10: 72 chaves brutas, 25 M/R >=11 não retidas, q ilustrativo 2/3 produz 16, déficit de filtro 43/28 candidatos brutos A/B. Não são XP nem oferta comprovada. 16-B5 subdividida em quatro recortes para produção substantiva e prova."
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/secundarias/S01.md",
+            "identity": "AVT-000035",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S02.md",
+            "identity": "AVT-000036",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S03.md",
+            "identity": "AVT-000037",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S04.md",
+            "identity": "AVT-000038",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S05.md",
+            "identity": "AVT-000039",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S06.md",
+            "identity": "AVT-000040",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S07.md",
+            "identity": "AVT-000041",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S08.md",
+            "identity": "AVT-000042",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S09.md",
+            "identity": "AVT-000043",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S10.md",
+            "identity": "AVT-000044",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S11.md",
+            "identity": "AVT-000045",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S12.md",
+            "identity": "AVT-000046",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-16-B5",
@@ -6863,7 +7535,7 @@
         "summary": "12/12 pacotes altos materialmente desenvolvidos; quatro subreservas encerradas. Nenhuma aventura homologada. Conciliação territorial/mecânica, variantes retidas e prova agregada T10 pendentes; não refazer produção."
       },
       "integrated_revision": null,
-      "next_step": "Preservar doze pacotes; conciliar e publicar em integração futura. T10 global não demonstrado; agregar ofertas qualificadas de outras unidades e validar em 17.",
+      "next_step": "Publicação documental R07 conferida. Preservar retenções singulares e verificar prontidão contextual na etapa competente, sem republicar ou reabrir produção.",
       "subunits": [
         {
           "id": "IV-16-B5.1",
@@ -7136,7 +7808,86 @@
             }
           ]
         }
-      ]
+      ],
+      "official_publication": {
+        "state": "publicado_documental_condicional",
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "receipt_manifest": "preparacao/producao/integracoes/V-19-DOC-R01/RECEPCAO-IV-15.json",
+        "targets": [
+          {
+            "path": "aventuras/secundarias/S01.md",
+            "identity": "AVT-000035",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S02.md",
+            "identity": "AVT-000036",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S03.md",
+            "identity": "AVT-000037",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S04.md",
+            "identity": "AVT-000038",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S05.md",
+            "identity": "AVT-000039",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S06.md",
+            "identity": "AVT-000040",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S07.md",
+            "identity": "AVT-000041",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S08.md",
+            "identity": "AVT-000042",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S09.md",
+            "identity": "AVT-000043",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S10.md",
+            "identity": "AVT-000044",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S11.md",
+            "identity": "AVT-000045",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          },
+          {
+            "path": "aventuras/secundarias/S12.md",
+            "identity": "AVT-000046",
+            "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+            "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+          }
+        ]
+      }
     },
     {
       "id": "IV-18-ATLAS",
@@ -7210,7 +7961,7 @@
         "summary": "Preparação documental recebida, produção definitiva não liberada. Quatro matrizes, sete recortes, briefs territoriais/urbanos, derivação; direitos e geometria dependentes."
       },
       "integrated_revision": null,
-      "next_step": "Aguardar IV-INT-R03 e decisão da central sobre ativos/destino, direitos e acesso; não gerar/adotar mídia.",
+      "next_step": "R07 publicada. Aguardar autorização central do destino com acesso restrito comprovado, direitos e produção definitiva; nenhuma arte reservada em pasta compartilhada por link. Preservar planos.",
       "reservation_history": [
         {
           "id": "IV-18-ATLAS-R01",
@@ -7309,7 +8060,7 @@
         "summary": "Preparação documental recebida, produção definitiva não liberada. 15 identidades oficiais e Aelar, correspondências IV-12/16, vinte referências de tipo e complemento individual; aparência de Aelar pendente."
       },
       "integrated_revision": null,
-      "next_step": "Aguardar IV-INT-R03 e decisão da central sobre ativos/destino, direitos e acesso; não gerar/adotar mídia.",
+      "next_step": "R07 publicada. Aguardar autorização central do destino com acesso restrito comprovado, direitos e produção definitiva; nenhuma arte reservada em pasta compartilhada por link. Preservar planos.",
       "reservation_history": [
         {
           "id": "IV-18-AGENTES-R01",
@@ -7403,7 +8154,7 @@
         "summary": "Preparação documental recebida, produção definitiva não liberada. 46/46 briefs, matrizes e derivação, condições de geometria/direitos/estado."
       },
       "integrated_revision": null,
-      "next_step": "Aguardar IV-INT-R03 e decisão da central sobre ativos/destino, direitos e acesso; não gerar/adotar mídia.",
+      "next_step": "R07 publicada. Aguardar autorização central do destino com acesso restrito comprovado, direitos e produção definitiva; nenhuma arte reservada em pasta compartilhada por link. Preservar planos.",
       "reservation_history": [
         {
           "id": "IV-18-CENARIOS-R01",
@@ -7496,7 +8247,7 @@
         "summary": "Preparação documental recebida, produção definitiva não liberada. Quatro matrizes, sete AV, ambientes e profundezas documentadas; gates D1/D2."
       },
       "integrated_revision": null,
-      "next_step": "Aguardar IV-INT-R03 e decisão da central sobre ativos/destino, direitos e acesso; não gerar/adotar mídia.",
+      "next_step": "R07 publicada. Aguardar autorização central do destino com acesso restrito comprovado, direitos e produção definitiva; nenhuma arte reservada em pasta compartilhada por link. Preservar planos.",
       "reservation_history": [
         {
           "id": "IV-18-D-R01",
@@ -7580,6 +8331,20 @@
         "summary": "Escrita e recuperação efetivas no destino oficial, 291 bytes, SHA256 ffad03a8c6554e4d31946119108f372317a479d1eaa80857845b5bdefa533859 igual, cmp idêntico. Arquivo descartável excluído e subpasta criada _Temporários vazia movida à lixeira; pasta voltou à estrutura anterior, originais preservados, permissões inalteradas, temporários locais limpos conforme registro. Config-update exclusivo owners.midias.verified false→true no commit c5beb1eef09cda1c20f696c019aef4f50ddab202, recibo conferido, base/pai/UUID/hash/blob/tamanho, effect_execution false, perfil/owners.fichas/location preservados. Acesso anyone:writer observado na pasta oficial e Mapas; verificação de capacidade não certifica controle de acesso, integridade futura ou sigilo. Não alterar permissões sem autorização expressa; avisar proprietário, recomendar retirar escrita por link e confirmar local efetivamente restrito para ativos reservados. Não produzir imagens ou publicar mídia definitiva nesta ordem."
       },
       "result": "Escrita e recuperação efetivas no destino oficial, 291 bytes, SHA256 ffad03a8c6554e4d31946119108f372317a479d1eaa80857845b5bdefa533859 igual, cmp idêntico. Arquivo descartável excluído e subpasta criada _Temporários vazia movida à lixeira; pasta voltou à estrutura anterior, originais preservados, permissões inalteradas, temporários locais limpos conforme registro. Config-update exclusivo owners.midias.verified false→true no commit c5beb1eef09cda1c20f696c019aef4f50ddab202, recibo conferido, base/pai/UUID/hash/blob/tamanho, effect_execution false, perfil/owners.fichas/location preservados. Acesso anyone:writer observado na pasta oficial e Mapas; verificação de capacidade não certifica controle de acesso, integridade futura ou sigilo. Não alterar permissões sem autorização expressa; avisar proprietário, recomendar retirar escrita por link e confirmar local efetivamente restrito para ativos reservados. Não produzir imagens ou publicar mídia definitiva nesta ordem."
+    },
+    {
+      "id": "V-19-DOC-R01",
+      "owner": "Produtor V-19-DOC-R01 — documentos operacionais e instruções do Projeto",
+      "state": "reservado",
+      "date": "2026-12-06",
+      "base_revision": "d69e14a758f8887e70f2624adce42cfa796d3684",
+      "exclusive_path": "preparacao/producao/integracoes/V-19-DOC-R01/",
+      "authorization": "governanca/direcao/PROMPT-V-19-DOC-R01.md",
+      "scope": "Recorte independente da etapa 19: finalizar textos reais das instruções do Projeto, guia do jogador, procedimentos e vínculos, de acordo com Gerador/V7.2 e deliberação adaptativa; preparar arquivos exatos para publicação protegida e inserção no Projeto, sem gerar/publicar/instalar plugins ou liberar jogo.",
+      "checkpoint": {
+        "state": "reservado",
+        "path": "preparacao/producao/integracoes/V-19-DOC-R01/REGISTRO.md"
+      }
     }
   ]
 }

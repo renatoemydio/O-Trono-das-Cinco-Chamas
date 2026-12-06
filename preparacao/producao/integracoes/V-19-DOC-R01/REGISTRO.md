@@ -1,0 +1,3 @@
+# V-19-DOC-R01 — Reserva documental da etapa 19
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; base d69e14a758f8887e70f2624adce42cfa796d3684; 06/12/2026; responsável Produtor V-19-DOC-R01 — documentos operacionais e instruções do Projeto; prefixo preparacao/producao/integracoes/V-19-DOC-R01/. [Ordem](../../../../governanca/direcao/PROMPT-V-19-DOC-R01.md), [recepção](../../../../governanca/direcao/LOTE-IV-15-RECEBIMENTO.md), [manifesto](RECEPCAO-IV-15.json), [fila](../../FILA-CICLO-IV.json). Estado reservado. Entregar textos integrais operacionais e instruções prontas para aplicação, referências e manifesto técnico, sem nova pesquisa, XP, ficha, edição de proprietários, plugins, mídia ou jogo. Central recebe antes de autorizar publicação e geração técnica.

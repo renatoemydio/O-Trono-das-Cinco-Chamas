@@ -1,0 +1,732 @@
+{
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "kind": "recepcao-de-publicacao-R07",
+  "source_cut": "d69e14a758f8887e70f2624adce42cfa796d3684",
+  "source_tree": "a55042d28b105725cb8deedbd1d5346a6e112a04",
+  "material_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+  "material_tree": "fb6060c7c617e220428feb42fb3557d2b341949c",
+  "authorization": "governanca/direcao/LOTE-IV-14-AUTORIZACAO.md",
+  "source_manifest": {
+    "path": "preparacao/producao/integracoes/IV-INT-R07/MANIFESTO-DEVOLUCAO.json",
+    "git_blob": "870b129b2ba57a65c4e8da93ab07b15f5c60febd"
+  },
+  "record": {
+    "path": "preparacao/producao/integracoes/IV-INT-R07/REGISTRO.md",
+    "git_blob": "142efa4e8380fe5d2f96335d4571291dbffdbbe9"
+  },
+  "scope": {
+    "path": "preparacao/producao/integracoes/IV-INT-R06/ESCOPO-PUBLICACAO.json",
+    "git_blob": "c68e981c5eab352f975e393edcbe6265053d8535"
+  },
+  "counts": {
+    "targets": 66,
+    "pending": 0,
+    "identities_new": 59,
+    "identities_total": 74,
+    "material_receipts": 10,
+    "return_receipts": 1,
+    "historical_receipts": 9,
+    "source_products_preserved": 77
+  },
+  "targets": [
+    {
+      "target": "aventuras/primarias/P01.md",
+      "key": "P01",
+      "identity": "AVT-000001",
+      "git_blob": "7b2beb3ce9c285d8474e3302ac905bdf0c21f9da",
+      "bytes": 9246,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P02.md",
+      "key": "P02",
+      "identity": "AVT-000002",
+      "git_blob": "cc5d4e47e5fefda5ff51e875a66664c0fd55e29a",
+      "bytes": 9372,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P03.md",
+      "key": "P03",
+      "identity": "AVT-000003",
+      "git_blob": "33be79bdd458804be86c72f1c70b9c559fceaf32",
+      "bytes": 8606,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P04.md",
+      "key": "P04",
+      "identity": "AVT-000004",
+      "git_blob": "a05c8acf37d4849f407d601f2e5bbb36e6da4fd3",
+      "bytes": 8270,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P05.md",
+      "key": "P05",
+      "identity": "AVT-000005",
+      "git_blob": "f5f9c80d42bd5ab93130b9e24aba49a0c831d02c",
+      "bytes": 7814,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P06.md",
+      "key": "P06",
+      "identity": "AVT-000006",
+      "git_blob": "b207c78b2bdce9424e2bb9b0552426f112ae2ace",
+      "bytes": 8801,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P07.md",
+      "key": "P07",
+      "identity": "AVT-000007",
+      "git_blob": "45500e5c3c99537a5851bdb5261cec648672c62f",
+      "bytes": 8550,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P08.md",
+      "key": "P08",
+      "identity": "AVT-000008",
+      "git_blob": "b10e023d007417ec0d47f756e6fc4064279a31d7",
+      "bytes": 9264,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P09.md",
+      "key": "P09",
+      "identity": "AVT-000009",
+      "git_blob": "24e7ff580d056d71d798086d9bc8a886ecbfa1d2",
+      "bytes": 8362,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P10.md",
+      "key": "P10",
+      "identity": "AVT-000010",
+      "git_blob": "d64126060f8c43f82f8ec5f72551f70e43988bfd",
+      "bytes": 9785,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P11.md",
+      "key": "P11",
+      "identity": "AVT-000011",
+      "git_blob": "ac676316091ac4450fca1d6e30f59d294ca91399",
+      "bytes": 8616,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P12.md",
+      "key": "P12",
+      "identity": "AVT-000012",
+      "git_blob": "368dd8a9bed5faae5c1e9c66a6e45ae5ff50fce6",
+      "bytes": 10809,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P13.md",
+      "key": "P13",
+      "identity": "AVT-000013",
+      "git_blob": "6353c8142cc91582c8067af6a2f7ca38202cff4f",
+      "bytes": 9097,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P14.md",
+      "key": "P14",
+      "identity": "AVT-000014",
+      "git_blob": "9f06ec714731a23e807d4de005b2049b368a4705",
+      "bytes": 9120,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P15.md",
+      "key": "P15",
+      "identity": "AVT-000015",
+      "git_blob": "f74da499b6a543f91c02c0fa1156134bc63b7fcd",
+      "bytes": 8031,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/primarias/P16.md",
+      "key": "P16",
+      "identity": "AVT-000016",
+      "git_blob": "5cc0803e9ccb4941c18794360d404507167266e5",
+      "bytes": 15764,
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "receipt": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json"
+    },
+    {
+      "target": "aventuras/submontanha/AV1.md",
+      "key": "AV1",
+      "identity": "AVT-000047",
+      "git_blob": "a43d6fe573b13783cd5d96e152fab55d4a422b08",
+      "bytes": 5902,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/AV2.md",
+      "key": "AV2",
+      "identity": "AVT-000048",
+      "git_blob": "bcd9b073bb3e79d63192dc0c1b812aa25a0c90d5",
+      "bytes": 5596,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/AV3.md",
+      "key": "AV3",
+      "identity": "AVT-000049",
+      "git_blob": "26aa5336c307fda913f95c4fd6059faa246707d9",
+      "bytes": 5557,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/AV4.md",
+      "key": "AV4",
+      "identity": "AVT-000050",
+      "git_blob": "e3c45854ba13079fb67947f4ebc366a552a90a5c",
+      "bytes": 5563,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/AV5.md",
+      "key": "AV5",
+      "identity": "AVT-000051",
+      "git_blob": "6ca3f575eac911bf78133c9d954d43f016250546",
+      "bytes": 5590,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/AV6.md",
+      "key": "AV6",
+      "identity": "AVT-000052",
+      "git_blob": "45340fd744e07e41154b5d500a06a4f5f0ba1924",
+      "bytes": 5595,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/AV7.md",
+      "key": "AV7",
+      "identity": "AVT-000053",
+      "git_blob": "7716995081d577bf2365aafa37a08fdc4d0ab9c5",
+      "bytes": 5752,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/N1.md",
+      "key": "N1",
+      "identity": null,
+      "git_blob": "65e60e2d8540bf2b1b15b497006fffb0ea5ff5fb",
+      "bytes": 8446,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/N2.md",
+      "key": "N2",
+      "identity": null,
+      "git_blob": "f92ca824816a7931150d5973ad2cd20ad165db1c",
+      "bytes": 7165,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/N3.md",
+      "key": "N3",
+      "identity": null,
+      "git_blob": "51bd820690bb421a72788268b31c29cc54a0f871",
+      "bytes": 6959,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/N4.md",
+      "key": "N4",
+      "identity": null,
+      "git_blob": "d9dd6f879172aae15531ca6d9228d9e22245fcbd",
+      "bytes": 5648,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/PORTO-COLINAS.md",
+      "key": "PORTO-COLINAS",
+      "identity": null,
+      "git_blob": "cd6d2314ad99ed06e2b18aeceb6df5846e6e7731",
+      "bytes": 5856,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/submontanha/SETORES-INFERIORES.md",
+      "key": "SETORES-INFERIORES",
+      "identity": null,
+      "git_blob": "f226b66cedbfc43588ae63ef92dde7ab3b84ed8b",
+      "bytes": 6053,
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "receipt": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json"
+    },
+    {
+      "target": "aventuras/secundarias/B01.md",
+      "key": "B01",
+      "identity": "AVT-000017",
+      "git_blob": "ea559056ae55d610ee7480f042942c9b689e6acc",
+      "bytes": 19131,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B02.md",
+      "key": "B02",
+      "identity": "AVT-000018",
+      "git_blob": "9279bf756d4704e76f5f7e8b2e7dd7a14df5f503",
+      "bytes": 20628,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B03.md",
+      "key": "B03",
+      "identity": "AVT-000019",
+      "git_blob": "cc6f9ea59c97dfa095baca291df4fc1c69c5175f",
+      "bytes": 19020,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B04.md",
+      "key": "B04",
+      "identity": "AVT-000020",
+      "git_blob": "8fb78bcdbf1eaab8fd33e6c397ee7485681c3d3b",
+      "bytes": 18181,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B05.md",
+      "key": "B05",
+      "identity": "AVT-000021",
+      "git_blob": "f2e59f9ea7226c9a688d079545d1ac1cc257ea47",
+      "bytes": 19182,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B06.md",
+      "key": "B06",
+      "identity": "AVT-000022",
+      "git_blob": "591dd735261f31548a53f0e955a0285999fbd0ce",
+      "bytes": 18208,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B2-01.md",
+      "key": "B2-01",
+      "identity": "AVT-000023",
+      "git_blob": "3dbe882c2c3281388ba58138f3e2d87a987c731a",
+      "bytes": 19604,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B2-02.md",
+      "key": "B2-02",
+      "identity": "AVT-000024",
+      "git_blob": "922b25b631febc0f1d4960e0feba5aaa59b47f22",
+      "bytes": 18706,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B2-03.md",
+      "key": "B2-03",
+      "identity": "AVT-000025",
+      "git_blob": "f3e92df591b551dd75f10815a64c2a03df0cd9a5",
+      "bytes": 18399,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B2-04.md",
+      "key": "B2-04",
+      "identity": "AVT-000026",
+      "git_blob": "13a948ba8047d1f8ce07dce7a0a11f7bcdb2783d",
+      "bytes": 17681,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B2-05.md",
+      "key": "B2-05",
+      "identity": "AVT-000027",
+      "git_blob": "4e789840d0ce94a6f431b49fd0ff4ab3c8fc28a6",
+      "bytes": 18224,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B2-06.md",
+      "key": "B2-06",
+      "identity": "AVT-000028",
+      "git_blob": "edb38d4f3c903a46e1bf3dea7eba76576a38de8d",
+      "bytes": 20118,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B3-01.md",
+      "key": "B3-01",
+      "identity": "AVT-000029",
+      "git_blob": "2e0826bd21c0f143b186bac8834ca30d97843509",
+      "bytes": 16658,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B3-02.md",
+      "key": "B3-02",
+      "identity": "AVT-000030",
+      "git_blob": "4c05cfadabf23bee56bedfb9fb1d89b8eb92e2a4",
+      "bytes": 15658,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B3-03.md",
+      "key": "B3-03",
+      "identity": "AVT-000031",
+      "git_blob": "6d404583620700c68943f4abe510f838fd9e4d79",
+      "bytes": 15166,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B3-04.md",
+      "key": "B3-04",
+      "identity": "AVT-000032",
+      "git_blob": "39409593601d65c88820a8a7a7949039c50c7a20",
+      "bytes": 16032,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B4-A.md",
+      "key": "B4-A",
+      "identity": "AVT-000033",
+      "git_blob": "6319ef32a5410605f1c63be365773f2c2175b62a",
+      "bytes": 15603,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/B4-B.md",
+      "key": "B4-B",
+      "identity": "AVT-000034",
+      "git_blob": "62ed7d9ebd6d83bdf04eb0ce1e624f62f56b81c2",
+      "bytes": 20020,
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "receipt": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json"
+    },
+    {
+      "target": "aventuras/secundarias/S01.md",
+      "key": "S01",
+      "identity": "AVT-000035",
+      "git_blob": "f5e7ae673f2b392029427a50135da6c273d92a8c",
+      "bytes": 25221,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S02.md",
+      "key": "S02",
+      "identity": "AVT-000036",
+      "git_blob": "92f37b8e09b81bd5343cb5e879207d5f9d473a96",
+      "bytes": 19738,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S03.md",
+      "key": "S03",
+      "identity": "AVT-000037",
+      "git_blob": "91dbe660675b4e4bc6d4fc15d801290ea4572578",
+      "bytes": 20010,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S04.md",
+      "key": "S04",
+      "identity": "AVT-000038",
+      "git_blob": "8f794f94d92df367831f9334e51f4a058abce4cb",
+      "bytes": 18459,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S05.md",
+      "key": "S05",
+      "identity": "AVT-000039",
+      "git_blob": "f8c8d41b0d16a2267ec6a2233a4d5114e1a2d5a6",
+      "bytes": 22699,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S06.md",
+      "key": "S06",
+      "identity": "AVT-000040",
+      "git_blob": "7082b1323326e54f6cad20ab36f2bfc5c7793e49",
+      "bytes": 22483,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S07.md",
+      "key": "S07",
+      "identity": "AVT-000041",
+      "git_blob": "34ffd5965befc384afab95cb8c3cd6b98a2361f4",
+      "bytes": 6587,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S08.md",
+      "key": "S08",
+      "identity": "AVT-000042",
+      "git_blob": "6057f0015e00048cccd529aa550884958245054d",
+      "bytes": 6858,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S09.md",
+      "key": "S09",
+      "identity": "AVT-000043",
+      "git_blob": "005c382ffa5ca256200921f4ddd1d41b67b6b2b6",
+      "bytes": 20316,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S10.md",
+      "key": "S10",
+      "identity": "AVT-000044",
+      "git_blob": "12c1c9e67cf9305d92662a8c7282ecbd1b0f56a6",
+      "bytes": 22639,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S11.md",
+      "key": "S11",
+      "identity": "AVT-000045",
+      "git_blob": "e37fcae690da8122409f645eb127c2120b1fcf79",
+      "bytes": 25346,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "aventuras/secundarias/S12.md",
+      "key": "S12",
+      "identity": "AVT-000046",
+      "git_blob": "dc058c6825b822964837b095fea4e3aed6c4747d",
+      "bytes": 21526,
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "receipt": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json"
+    },
+    {
+      "target": "atlas/ELENCOS-E-IMPLANTACOES.md",
+      "key": null,
+      "identity": null,
+      "git_blob": "9d8db3bf32c58c7f4681d510f6f0a47ff42cf6a8",
+      "bytes": 70593,
+      "commit": "be47ed4667360de7ce44b3b8c2436ca79a463162",
+      "receipt": "controle/operacoes/recibos/4cc96917421e7d0cf614e82a60d657b8c4396d415f1bdfd6ba47899fa7a97956.json"
+    },
+    {
+      "target": "nucleos/PROCESSOS-DA-CAMPANHA.md",
+      "key": null,
+      "identity": null,
+      "git_blob": "f56dbcd8063327039fccd7083bb49df775cdceaa",
+      "bytes": 38748,
+      "commit": "925b2c2485593fb1f031d200296abd3a212c5b27",
+      "receipt": "controle/operacoes/recibos/bc512600c0a7bdda98c0ce06b564869989bed83cbcd5a7736b0db6f56a6307b5.json"
+    },
+    {
+      "target": "aventuras/INDICE-SECUNDARIAS.md",
+      "key": null,
+      "identity": null,
+      "git_blob": "1304e750339da7fc6fd49736e528f8edb596f960",
+      "bytes": 11841,
+      "commit": "b7178732c49b5011ba0c1a175c8fca5f8ea96f2a",
+      "receipt": "controle/operacoes/recibos/7fc291d0e61ca421bb2047e13be6bb30ff128e7620cfca15b4646a542fca0448.json"
+    },
+    {
+      "target": "aventuras/INDICE-PRIMARIAS-E-D.md",
+      "key": null,
+      "identity": null,
+      "git_blob": "102f2115fdf7b17c66b88d25e80794588db1dc99",
+      "bytes": 11108,
+      "commit": "b7178732c49b5011ba0c1a175c8fca5f8ea96f2a",
+      "receipt": "controle/operacoes/recibos/7fc291d0e61ca421bb2047e13be6bb30ff128e7620cfca15b4646a542fca0448.json"
+    },
+    {
+      "target": "preparacao/HORIZONTE.md",
+      "key": null,
+      "identity": null,
+      "git_blob": "e130268c2bfcd25b031113c22d747e1779a2e4e1",
+      "bytes": 5090,
+      "commit": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+      "receipt": "controle/operacoes/recibos/ad2f797163748c25e99591012275d06ff7b452c405887daea2db296e344f0376.json"
+    },
+    {
+      "target": "preparacao/CONDUCAO-ADAPTATIVA.md",
+      "key": null,
+      "identity": null,
+      "git_blob": "2fb24fdf0a7b010fa37b546a50080aa4fef2d072",
+      "bytes": 6666,
+      "commit": "b825b4edc988cba80b3c0091eeffbaa02d592ef9",
+      "receipt": "controle/operacoes/recibos/a125825c41ae66f9bf6076c4ce998bb81a822f489e62254de51f01c9e23bd58b.json"
+    },
+    {
+      "target": "preparacao/INTERFACES-VISUAIS.md",
+      "key": null,
+      "identity": null,
+      "git_blob": "57379d90ecc6958cfb218d8e795e31e3b0533983",
+      "bytes": 6477,
+      "commit": "b825b4edc988cba80b3c0091eeffbaa02d592ef9",
+      "receipt": "controle/operacoes/recibos/a125825c41ae66f9bf6076c4ce998bb81a822f489e62254de51f01c9e23bd58b.json"
+    }
+  ],
+  "receipts": [
+    {
+      "phase": "atlas-01",
+      "commit": "a2e5c13b69120634cf09ab08c73905ea3f1f6589",
+      "base": "8b361702e0fd299d3e2327492a59f5c3a36bc61f",
+      "tree": "6c5f80c7d5bb9d47f02505549d3d5a4821e29288",
+      "path": "controle/operacoes/recibos/e8c7749935367d517a061009035dc1df457661998e09862a7a95371bfd110ddb.json",
+      "git_blob": "dc5e71e730d9853bf55ab57d62f88595960eb2a7",
+      "files": 3
+    },
+    {
+      "phase": "atlas-02",
+      "commit": "be47ed4667360de7ce44b3b8c2436ca79a463162",
+      "base": "a2e5c13b69120634cf09ab08c73905ea3f1f6589",
+      "tree": "ccf75d578aa76fb96799945764e1d0a4b7ac0e50",
+      "path": "controle/operacoes/recibos/4cc96917421e7d0cf614e82a60d657b8c4396d415f1bdfd6ba47899fa7a97956.json",
+      "git_blob": "b5dc9e5ecf5d8d39234bb5cbbb0f53444287bc56",
+      "files": 53
+    },
+    {
+      "phase": "nucleos-01",
+      "commit": "925b2c2485593fb1f031d200296abd3a212c5b27",
+      "base": "be47ed4667360de7ce44b3b8c2436ca79a463162",
+      "tree": "e7a90bf0bb95463d13c76d86023866a5d2432e9c",
+      "path": "controle/operacoes/recibos/bc512600c0a7bdda98c0ce06b564869989bed83cbcd5a7736b0db6f56a6307b5.json",
+      "git_blob": "ce7d7c669acc9867441e2e724f0a55a697cb0033",
+      "files": 72
+    },
+    {
+      "phase": "aventuras-primarias",
+      "commit": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "base": "925b2c2485593fb1f031d200296abd3a212c5b27",
+      "tree": "7d02c1f16415d22fcbe2c8855c46aa610f78e19d",
+      "path": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "git_blob": "d563693a3dd56fc466e26255aa589f0b5532d06c",
+      "files": 158
+    },
+    {
+      "phase": "aventuras-secundarias-iniciais",
+      "commit": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "base": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "tree": "8cb9ad00dcb73de5577c7ce9b2ef510a97491eb8",
+      "path": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "git_blob": "110f275f8cf895b24616f15e21ec0ba8a7159321",
+      "files": 202
+    },
+    {
+      "phase": "aventuras-secundarias-altas",
+      "commit": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "base": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "tree": "f1e1b59e8fcf6f6d040d5c49bfb625078707dc52",
+      "path": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "git_blob": "00b978f2adbbf78c679197934cc9651a71bf7edd",
+      "files": 176
+    },
+    {
+      "phase": "aventuras-submontanha",
+      "commit": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "base": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "tree": "bd562e9f883d7c9b42a364f20d4cf3f9a4b46ad5",
+      "path": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "git_blob": "3a8087e877019f8acd1677554b8b14fcd18a4360",
+      "files": 117
+    },
+    {
+      "phase": "aventuras-indices",
+      "commit": "b7178732c49b5011ba0c1a175c8fca5f8ea96f2a",
+      "base": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "tree": "7ba2578cac0a4efd4a7acc2c29f0b09889c5d534",
+      "path": "controle/operacoes/recibos/7fc291d0e61ca421bb2047e13be6bb30ff128e7620cfca15b4646a542fca0448.json",
+      "git_blob": "ec2f214fa78f8f08b1a5809b39b921c74428d439",
+      "files": 4
+    },
+    {
+      "phase": "preparacao-01",
+      "commit": "b825b4edc988cba80b3c0091eeffbaa02d592ef9",
+      "base": "b7178732c49b5011ba0c1a175c8fca5f8ea96f2a",
+      "tree": "b27a383e83b35ef72163b99fe96018637564b39f",
+      "path": "controle/operacoes/recibos/a125825c41ae66f9bf6076c4ce998bb81a822f489e62254de51f01c9e23bd58b.json",
+      "git_blob": "0560cbcca3966add663ca1f76121c984366822a5",
+      "files": 5
+    },
+    {
+      "phase": "preparacao-02",
+      "commit": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+      "base": "b825b4edc988cba80b3c0091eeffbaa02d592ef9",
+      "tree": "fb6060c7c617e220428feb42fb3557d2b341949c",
+      "path": "controle/operacoes/recibos/ad2f797163748c25e99591012275d06ff7b452c405887daea2db296e344f0376.json",
+      "git_blob": "40ecc599f5e481a048b3bf481f20dac5750c5250",
+      "files": 2
+    }
+  ],
+  "return_receipt": {
+    "path": "controle/operacoes/recibos/67ff4ce095c6579a876a29cdf83738a2212578d4694446663b4224d3febb8d75.json",
+    "git_blob": "c7b8b1346b37b51c5a3f2eaa97edae5fd64355b3",
+    "commit": "d69e14a758f8887e70f2624adce42cfa796d3684"
+  },
+  "review_scope": "Conferência da árvore integral, escopo R06, correspondência de 66 blobs e tamanhos, presença dos recibos e leitura dos 11 recibos nas respectivas revisões (causa, base, UUID, effect_execution false), 74 identidades na manifestação do Controle; produtos e recibos anteriores preservados. Não auditoria semântica exaustiva ou homologação.",
+  "media_access": {
+    "date": "2026-12-06",
+    "project_folder": "1EwQ3FBgvl81hUdtEhVRO11UmAd0sjv4I",
+    "maps_folder": "1EAGGB8YltsXsWMVbgvqnY15s5VDX4Yl4",
+    "parent_RPG": "1wWJc3RIH-XqtQ_GIkhc6HHmZvd-Y_D5n",
+    "observed": "As três pastas têm anyone:writer, conforme metadados Drive. Não alterar compartilhamento sem autorização; verificar acesso restrito dentro da campanha, não modificar RPG inteiro."
+  }
+}
