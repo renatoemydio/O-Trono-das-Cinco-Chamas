@@ -11,3 +11,6 @@ Pai efetivo 567fb5fde81a0e686dca48160ded4c8813d4b353. [02-NAERYTAR-SUPERFICIE.md
 
 ## Checkpoint 03
 Pai efetivo 24356918a074b20b67662ce405cd56ffbea6fd83. [03-CAVERNAS-PORTAL-RETORNO.md](03-CAVERNAS-PORTAL-RETORNO.md) contém C1–C13 (13/13), funcionamento do portal, transferência e ensaios de retorno. Fonte FR pp59–61/66 e LM 3.5 consultadas no acervo. Próximo ponto: mecânica 3.5, itens, T09/T10, auditoria e releitura dos produtos. Estado em produção.
+
+## Checkpoint 04
+Pai efetivo 4097625555ec506acf8612d8b77be48557775fd5. [04-ANEXO-MECANICO-CARTOGRAFIA-BENS.md](04-ANEXO-MECANICO-CARTOGRAFIA-BENS.md) inclui cotejo visual DM 5/5 com hashes, escalas, chaves e correções; remissões/deltas e blocos AP, armadilhas, portal, bens, provisões, carga e custos. AP de conversão de efeitos/espécies e limites de uso explicitados. Ainda falta parecer C/D/F, T09/T10 e releitura. Sem estado canônico alterado.
