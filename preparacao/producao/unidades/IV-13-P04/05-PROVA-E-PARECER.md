@@ -1,0 +1,43 @@
+# 05 — T09/T10, verificação interna e devolução (IV-13-P04-R01)
+Mestre; preparação condicional. 01–04, A4 pp28–38, P2 consolidado e P3, 12-A R02, Atlas publicado com ressalvas. LM3.5 p38 tabela2–6 (PDF42 conferida), pp36–40. Não atribuir XP, encontro, recursos, nível ou companheiro.
+## Chaves e prova por componente
+A4-I01–12 e A4-S01–04 são chaves estáveis internas de origem, não IDs. Para cada resolução efetiva registrar chave, objetivo superado, opositor componente/ND, nível efetivo de cada participante, divisor de participantes que efetivamente contribuíram, XP individual conforme tabela, exclusões, tempo/custo e evidência. Não somar NE como ND, aliados não presentes, guardas ignorados, atos de terceiros, mera viagem, compra, teste, indício, escolha de variante, conclusão presumida ou duplicatas. Dividir o valor de cada componente na linha do nível individual pelo número efetivo de participantes elegíveis, conforme LM. Quando se trata de desafio não combatente sem ND legal comprovado, prêmio de história específico pelo mestre conforme LM p40, não arbitrariamente ND de monstro; sem certificação quantitativa e sem crédito nesta prova.
+ 
+| Chave | Objetivo/ND possível somente se oposição real superada | Exclusão, risco e saída |
+|---|---|---|
+| I01 | Desmascarar fraude/defender contrato; prêmio de história eventual. Cinco plebeus ND1/2 não são cinco desafios por mentira. | Negociar ou recusar; perigo de outro incidente não duplicar. |
+| I02 | Proteger animal; social sem ND certificado; nobre ND1 e dois guardas ND3 cada somente se realmente vencida oposição independente. | Retirada, trato, compra, autoridade, custo e saúde; não contar defensores ignorados. |
+| I03 | Dois perytons ND5 individuais, atualização oficial 04. | Alto risco, RD10/magia; aviso/abrigo/recuo, nenhum XP só por avistar/fugir. |
+| I04 | Provar circunstância/evitar silenciamento; oposição de agentes existentes conforme ficha real; não ND de caixa. | Q2 parcial, reparo/custo, retirada; sobreposição S01/S04, não contar mero recibo. |
+| I05 | Recuperação de bem por oposição de furtador AP ND3 se real; alternativa social. | Custódia e oportunidade, não atribuir furto; se mesmo agente I09, mesma oposição não duplica. |
+| I06 | Desobstrução e proteção; AP ambiental sem ND validado. | Seis horas-pessoa, desvio, espera, proteção; zero XP tabelado. |
+| I07 a/b/c | Uma única variante; proteção, negociação ou cura se aceitas. ND da corça/príncipe não prova desafio, ND AP estimado excluído. | 1,35 km ida e volta, custo/consentimento; matar pacífico não é vitória. Não somar 3 variantes. |
+| I08 | Resgate real, prêmio de história condicional. | 4 horas-pessoa + eventual recomposição, água/ferimentos, sem XP por terceiros. |
+| I09 | Até 4 Ladinos3 ND3 individuais se oposição realmente superada. | Negociar abrigo ou retirar-se; recusa de quarto não vitória. |
+| I10 | Até 2 doppelgangers ND3 individuais. | Impedir isolamento/retirada; formas não novos indivíduos. |
+| I11 | Até 3 ettercaps ND3 + 2 aranhas Grandes ND2, por componente. | Veneno, teia, resgate/custo de tração; alerta e saída, ataque/covil não duplicar. |
+| I12 | Até 6 robgoblins ND1/2 + capitão ND2. | Cerco e libertação mesma oposição; proteger, negociar, desviar; guardas/mercador não crédito automático. |
+| S01 | Se perseguição/ameaça, agentes de 12-A pelo ND individual; nenhuma cifra sem agente e estado. | Disfarce, prova, retirada, contrato; deduplicar I04/S04. |
+| S02/S03 | Informação/relação, sem ND próprio; apenas desafio efetivo se ação posterior contra oposição. | Não XP por conhecer, conversar, identificar pista ou aceitar parceria. |
+| S04 | Proteger acusado/obter prova; desafio não combativo conforme resolução, agente real se oposição. | Não XP por morte de terceiro ou inspeção, nem Jos/Jamna como adversários por presença. |
+| 01 | Contratação, transbordo, fretes Q2/Q3/Q5/Q9, circulação: zero XP por serviço/compra/marcha. | Custo, tempo e renda reais; oposição se comprovada pela chave correspondente. |
+ 
+## Cálculo verificável
+LM p38: níveis 1–3 ND1/2 150 (metade ND1=300), ND2 600, ND3 900, ND5 1800; L4 150/600/800/1600; L5 150/500/750/1500. Valores individuais brutos (D=1, não presunção de vitória):
+| Conjunto hipotético, apenas se todos os componentes vencidos | L1–3 | L4 | L5 |
+|---|---:|---:|---:|
+| I03 2×ND5 | 3600 | 3200 | 3000 |
+| I05 1×ND3 | 900 | 800 | 750 |
+| I09 4×ND3 | 3600 | 3200 | 3000 |
+| I10 2×ND3 | 1800 | 1600 | 1500 |
+| I11 3×ND3+2×ND2 | 3900 | 3600 | 3250 |
+| I12 6×ND1/2+1×ND2 | 1500 | 1500 | 1400 |
+Por exemplo I11 L4, três ND3 2400 mais dois ND2 1200 =3600; se dois participantes elegíveis de L4, 1800 cada; se um L4 e um L5, 1800 e 1625 respectivamente. Não somar colunas, não somar conjuntos como oferta garantida, não aplicar se fuga ou oposição ignorada. Em L15 ND≤7 a tabela ordinária assinala asterisco, não inventar XP alto; nenhum ND deste inventário demonstra contribuição L15→20. Metas globais 190000 XP L20 e 85000 L15→20 permanecem não certificadas. Não inflar ND nem contar prêmio de história estimado como prova. A4 contribui oportunidades distintas de nível baixo/médio sob condições, não T10 global. 
+T09: Aelar solo e ficha F-R02 preservada; nível/recursos/HP/CA atuais não presumidos. I03 RD10/magia pode anular dano comum; I09 4 ações contra 1, I10 leitura de pensamentos/isolamento; I11 veneno de atributo e imobilização; I12 cerco numeroso, perigo grave. Não recomendar confronto direto pela cifra; avaliar iniciativa, distância, cobertura, resistência, caminho de saída, apoio voluntário e equipamento real. Há alternativas não violentas em 01–03 e recuo sem custo narrativo inventado; preço de serviço, horas e risco dependem do estado. Prêmio de história não certifica capacidade de avançar do nível 1 ao 20. 
+## Verificação C/D/F interna (não parecer da central)
+C — Coerência: conservar biografia, 1372 CV, autonomia, consequência, relógio, identidade, registro de origem/edição. Conferidos por recortes: A4 pp28–38, chegada A5 apenas interface, todas 12 + 3 variantes excludentes + quatro estruturais; 01 prova aritmética 1200/24=50 dias úteis +8 repousos=58 corridos; 40 corridos comportam 35 dias úteis, 840km a24, ou 34,29km/d útil para1200, não conciliar por decreto. Receitas350/custos330/margem20; com oito repousos pagos custo366, saldo−16; condições de reposição e transbordo; 04 retifica tara. Não importadas regras 5e. Mapa A não cotejado visualmente; distâncias textuais não medidas.
+D — Desenvolvimento: prosa condicional e operacional 01–03, geometria relativa AP, emprego, meios, entrada/saída, retorno, efeitos, quatro estruturais, inventário de pessoas e conflitos; 04 remissões e estatísticas próprias de uso; Q2/Q3/Q5/Q9 preservam P2: Q2 prova parcial da mesma carga, não novo destino; Q3 consignação/reserva/falta, Q5/Q9 entrega/estoque/substituição sem novo elo. Não adicionar via conclusiva obrigatória, nem confundir custos com ações realizadas. Q2 terminal por documento/oficial competente em Ponta Celeste preservado. Nenhum dado de ficha, recursos, tempo ou custódia operado.
+F — Factibilidade: conversão peryton resolvida por atualização oficial, p5 visual; 04 propõe AP para fungos e variantes da corça (ND estimado excluído, maldição singular requer conciliação), sem regra geral. Os efeitos particulares não aprovados não devem ser executados antes de aceite; alternativas independentes continuam. Revalidar acesso do navio, carroça, rota e serviço quando exigido. R02 mercadores com fichas/raças/perícias ainda condicionais não foram reinventados; aplicar apenas remissão/delta de 04, completar capacidade localizada se indispensável. Revisão de mecânica interna por cálculo e recortes, não auditoria integral dos proprietários. Limite: não foi possível cotejar visualmente mapas da matéria A; A4 texto recuperado, atualização e tabela XP visualmente conferidas. A leitura dos documentos mandatados ocorreu por recortes pertinentes, não certifico releitura independente integral 07/01–08 e 08/01–08. Não afirmar homologação nem auditoria sem erros.
+ 
+## Parecer
+Produção substancial entregue para recepção da central, com lacunas localizadas de prova/aceite. Próximo ponto indispensável: cotejar mapas/escala-chave do recorte e validar apenas AP singulares, deltas e condicionantes de capacidade antes de uso dependente; conciliar recortes mandatados não relidos e recepção, sem repetir núcleo, pesquisa geral ou fichas. Nenhum P5, jogo ou registro canônico. Preservados todos os outros trabalhos; somente prefixo reservado. Sem temporários locais.

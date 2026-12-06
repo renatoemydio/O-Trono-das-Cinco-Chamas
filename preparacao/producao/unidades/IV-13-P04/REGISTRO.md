@@ -11,3 +11,6 @@ Pai real 2ef2ba8e7524f87dd8c96891cb0cac4782f79135. Doze incidentes e três varia
 
 ## Checkpoint 03 — 06/12/2026
 Pai real 3d2b1c65e7b5f1991c9503136f4865ba8d1533c2. 03-ESTRUTURAIS-E-CONTINUIDADE.md: 4 estruturais, elenco da estrada por remissões vigentes, chegada/saídas e interface. Recuperado A4 pp31–38/A5 p39 texto e fichas 12-A/03,04,10,11; nenhum novo estado. Atualização oficial do peryton localizada e cotejada visualmente, pendente incorporar em 04. Próximo: estatísticas/AP, deltas e XP/C/D/F.
+
+## Checkpoint 04/05 — devolução 06/12/2026
+Pai efetivo 400d0cb96f405038632d23def8ac4f6d40a1a6f0. Commit candidato anterior 8560e983df12fd121c06bd3525e332c68ece6b04 não avançou main por falha de conexão/concorrência; recuperado blob de 04 52a2f20218473f43563b75ad293ccb1c7e506bd6 sem alterar 01–03. 04-REGRAS-FICHAS-E-DELTAS.md, 05-PROVA-E-PARECER.md entregues. Escopo narrativo completo; prova e verificação condicionadas às ressalvas de 05. Estado: produção devolvida com ressalvas localizadas, não homologada. Cotejo visual mapas A pendente, AP singulares e deltas condicionais a conciliar; XP global não certificado. Próximo ponto na central: recepção e validação localizada; nenhuma alteração da fila ou do estado de jogo.
