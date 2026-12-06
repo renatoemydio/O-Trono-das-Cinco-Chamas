@@ -7,3 +7,6 @@ HEAD de entrada ae263239a1494a60145c9a8cac9822642b4d1110; reserva conferida na f
 
 ## Checkpoint 02 — segundo pacote
 HEAD 201691afec4c72541bfd628bb07ddf2c7dd6759c; antecedente 98ae1ab6e82659bfbb997712ec08f31b4ac1def2. AV f7–9; GUA 68, dossiês 12-D e N3; raiz D3-02. 02-OLHO-E-MAO.md: condução, deltas, captura/retirada, inventário e prova ND. Conversões singulares candidatas. Próximos AV f10–13 e f14–17, auditoria final.
+
+## Checkpoint 03 — terceiro pacote
+HEAD da8d9c9b27454f5c3ed5d20075b1ee86aaece720; antecedente b1c8101ea1d422538c5a1f5f3ee299194070ceb9. AV f10–13/f35, MON, GUA, 12-D; 03-SERPENTES-NA-ESCURIDAO.md, percurso, deltas, tipos e prova, divergências e efeitos singulares contidos. Próximo AV f14–17 e auditoria.
