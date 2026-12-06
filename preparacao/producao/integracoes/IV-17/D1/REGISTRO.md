@@ -8,3 +8,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva real IV-17-D1
 
 ## Checkpoint 2 — páginas propostas por nível
 Pai real cea13b79f47eccda23c7a512dee754094db2faeb; revisão de leitura 46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc. 01–03 recuperam matéria de 70 chaves e letras por referência exata, com precedência e deltas por setor. A tentativa de incorporar cópias extensas num commit único não foi aceita pela interface; solução sem duplicar conteúdo, com revisões e blobs fixados. Não alegar homologação ou novo mapa. Estado parcial. 
+
+## Checkpoint 3 — inventário relacional e cálculo
+Pai real 41674ac513d7bb694be02297ebdac13f0f71a907. Publicação de OPORTUNIDADES-N1/N2/N3.tsv, CONTEXTOS-N1/N2/N3.tsv e OPORTUNIDADES-METODO.json. 770 linhas com chave de componente única, estados {"N1":{"E":24,"R":162,"N":2},"N2":{"E":19,"R":34},"N3":{"R":418,"E":106,"N":5}}; join por chave de contexto e ND; XP candidato por nível 1–20 e divisor real. Lacunas não enumeradas explicitadas, não inflar contagem. Contribuição de percurso certificada 0, não saldo nem julgamento global. 
