@@ -60,7 +60,7 @@ Aplicadas Preparacao-de-Aventuras-V7.2 (blob d53f2e06be7b5f18d2b1d543d23d127c128
 | cobertura, prosa e material de mesa | 1–25, subáreas 12/15/24, conclusão, apêndice inventariado, mapa referencial e descrições; condições de uso e próximo trabalho identificados |
 | Matriz C e D | comunidade, conflito, autonomia, alternativas, começo e desfechos condicionais, famílias A/B e sem D obrigatório; não introduzir elo de Q3/Q12; 3 etapas no máximo; sem sequência obrigatória |
 | Matriz F / contraprovas | recusa, falha, êxito antecipado, atraso, perda de pista, resolução sem combate, ausência de aliados, efeitos independentes, custo, conhecimento; ver abaixo |
-| regras e estatísticas | MM 3.5 relido para comuns, modelos e ND; divergências registradas e deltas conservados. Lacunas Wyste/lula, armadilha, efeito singular, rito e fichas restantes; não atestar execução de encontros dependentes |
+| regras e estatísticas | MM 3.5 relido para comuns, modelos e ND; divergências registradas e deltas conservados. Adendo R02 recebido parcialmente, ver 04 §7. Lacunas Wyste/lula, armadilha, efeito singular, rito e fichas restantes; não atestar execução de encontros dependentes |
 | geometria/mapas | orientação espacial e referências, cotas confirmáveis, planta original f2/f35; falta inspeção visual/cotas de recortes táticos indispensáveis. Não declarar material métrico integral |
 | T09/T10 | inventário por chave P3/área, tabela LM, hipóteses calculadas, exclusões, déficit global não reduzido. Falta compatibilidade de percurso real com recursos e janela/nível/XP |
 | interface do Mestre | pacote perceptível condicional, conhecimento, relógio e consequências; não alimentar estado/recibo de jogo |
@@ -72,8 +72,11 @@ Aplicadas Preparacao-de-Aventuras-V7.2 (blob d53f2e06be7b5f18d2b1d543d23d127c128
 
 ## 6. Próximo recorte exato e parecer à central
 **Entrega substantiva por checkpoints, produção condicionada; não pronta, não homologada, não integrada.** A preparação textual da extensão reservada, alternativas, consequências, cobertura, oportunidades e cálculo foi gravada. Para o aceite:
-1. receber IV-12-C-R02 completo no recorte C08 com campos exatos de 04 §2, cotejar identidades/ocupação e aplicar deltas; em particular conciliar domínios e bônus do rito MEC/02 vs proposta do elenco, autoridade integradora decide;
+1. receber aceite do IV-12-C-R02 e preencher lacunas remanescentes no recorte C08 com campos de 04 §§2,7, cotejar identidades/ocupação e aplicar deltas; em particular conciliar domínios e bônus do rito MEC/02 vs proposta do elenco, autoridade integradora decide;
 2. recuperar visualmente f2/f25/f29–35 do original, inclusive mapas e blocos de Lula/Wyste e pertences; preparar recortes métricos próprios de torre/armazém/loja/santuário/becos/templo/forte (sem publicar mapa integral); concluir conversão 3.5 do dispositivo, efeito de ambiente e criaturas singulares, revisar peças e itens;
 3. conferir materiais e cálculos com ficha F-R02/carga/aljava, chegada, condições localizadas 09-ROTAS/11 e rotas oficiais; individualizar os componentes realmente disponíveis, atualizar oferta T09/T10 por percurso e auditoria de uso, sem duplicar chaves, agentes e saldos. Não iniciar outra unidade nem editar proprietários.
 4. releitura comparativa e aceite pela central, não pelo produtor. Nenhuma integração ou publicação canônica foi executada. 
 O estado de prontidão contextual depende desses gates, não de aprovação estética, e não há promessa de que sejam suficientes para chegar ao nível20 ou de que Aelar vença.
+
+### Conciliação concorrente
+A central recebeu material R02 durante a execução: [adendo C08](../IV-12-C/05-R02-C08-ADENDO.md), blob 02cf07435ecdebb99a1d5296d235ae3346819085, commit a6c4aa65520c24ecf71fbe86528d2dda30317a72. A referência e as contribuições condicionais foram acrescentadas a 04 §7; não há nova duplicação de ficha. O próximo recorte fica restrito a campos ainda ausentes e validações, sem repetir a elaboração entregue. Q3 e Q12 foram cotejadas literalmente com a matriz consolidada 04 blob aeab5cc6fca7301b1ed7284a6c0b3b6d101ba928: Q3 E3/D até3; Q12 E0/D até2. Não substituir pagamento adiantado que cobre o frete por perda inventada. Estado de prontidão permanece condicionado.
