@@ -1,0 +1,1900 @@
+{
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "reservation": "IV-INT-R05",
+  "review_cut": "370e90b20d35e2fd9ae5007ad00bf39fb66463b7",
+  "source_revisions": {
+    "IV17": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+    "IVCAP": "e55de909d544ced3153132487865d9ee306bf0fc",
+    "R04": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+    "authorization": "62d98ed28cd1197dd5016c20e557d4285972a2aa"
+  },
+  "counts": {
+    "primary": 16,
+    "secondary": 30,
+    "cap": 28,
+    "D_documentary": 13,
+    "official_R05": 0,
+    "new_ids": 0,
+    "official_receipts": 0
+  },
+  "checkpoints": [
+    "2563db1188195cdc1b0be36e47b320bdca657605",
+    "6f678c245f026f2af248083aa15ef9a242d85e2d",
+    "7f0a6d2bd7d097f1c971637d3a58fbcb7f21538a",
+    "b54d3df986efd4493ce092a1d32f3c4f6379d535",
+    "5e1b6e6925d64dc98786dce9f9127bf4cc409d0c",
+    "0cda6bd1c2b427e65640383065af33b5aa73e4e2",
+    "b59d482b82b066e2b1ce7cb942ecdadfaabcf630",
+    "e58e8de70f8d8367e3b3a70bd98be74f67e384b5",
+    "40fd5a3df8274c1575bb7ea13545cd0ccc330bb5",
+    "370e90b20d35e2fd9ae5007ad00bf39fb66463b7"
+  ],
+  "units": [
+    {
+      "key": "P01",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/C/P01.md",
+        "git_blob": "040f62f617adb670c42da773b7bf72d239567888",
+        "bytes": 5830,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P01.md",
+      "target": "aventuras/primarias/P01.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/C/DELTAS.md",
+          "git_blob": "6617eaa03320987e92642472845ea27bfcf0902b",
+          "bytes": 17803,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "cb3b5eeed2f48fb62f75fa97c944fb1be7ffafa3",
+      "staged_bytes": 8897,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P02",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/A/P02-PROPOSTA.md",
+        "git_blob": "97dc775e79bb5e087e30bbd55b8688c54db1b48a",
+        "bytes": 6101,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P02.md",
+      "target": "aventuras/primarias/P02.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/A/DELTAS-E-CORRECOES.md",
+          "git_blob": "8c21fbe6b1f6d94cf3903f5b0d921a2ffd0636b4",
+          "bytes": 7106,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "bd9b9308852120f39edc991d35218f50c7e0c24c",
+      "staged_bytes": 9002,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P03",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/C/P03.md",
+        "git_blob": "e6034af772b4235e5ec9482df811e60fe1b4aa82",
+        "bytes": 5227,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P03.md",
+      "target": "aventuras/primarias/P03.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/C/DELTAS.md",
+          "git_blob": "6617eaa03320987e92642472845ea27bfcf0902b",
+          "bytes": 17803,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "110bbfae5301d634cb65261473fcd27bd6d12875",
+      "staged_bytes": 8256,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P04",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/A/P04-PROPOSTA.md",
+        "git_blob": "3865f113c0999da3701e0ff3b375bcff84024731",
+        "bytes": 5330,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P04.md",
+      "target": "aventuras/primarias/P04.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/A/DELTAS-E-CORRECOES.md",
+          "git_blob": "8c21fbe6b1f6d94cf3903f5b0d921a2ffd0636b4",
+          "bytes": 7106,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "324dd056a2411510205259edda0b4461a8574ea6",
+      "staged_bytes": 7909,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P05",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/C/P05.md",
+        "git_blob": "c547b24e918cc0ec6e23b6b0182b19211060e69c",
+        "bytes": 4493,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P05.md",
+      "target": "aventuras/primarias/P05.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/C/DELTAS.md",
+          "git_blob": "6617eaa03320987e92642472845ea27bfcf0902b",
+          "bytes": 17803,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "fff5fa937d3a4a1796792a5043bb895a962866d0",
+      "staged_bytes": 7468,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P06",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/A/P06-PROPOSTA.md",
+        "git_blob": "84a63f341793044339f60189a870f844da0f2911",
+        "bytes": 5903,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P06.md",
+      "target": "aventuras/primarias/P06.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/A/DELTAS-E-CORRECOES.md",
+          "git_blob": "8c21fbe6b1f6d94cf3903f5b0d921a2ffd0636b4",
+          "bytes": 7106,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "a96065347e7fde18bd210d91846436808586e9b7",
+      "staged_bytes": 8449,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P07",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/A/P07-PROPOSTA.md",
+        "git_blob": "9921aaf92c9ace312babcefd79247356fa576109",
+        "bytes": 5763,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P07.md",
+      "target": "aventuras/primarias/P07.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/A/DELTAS-E-CORRECOES.md",
+          "git_blob": "8c21fbe6b1f6d94cf3903f5b0d921a2ffd0636b4",
+          "bytes": 7106,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "0eddb7cc10cfe39e011d7281c226309ba1b851b9",
+      "staged_bytes": 8198,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P08",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/B1/P08.md",
+        "git_blob": "361c41f26776eca5b0a940839eaf0ed162e9921c",
+        "bytes": 6625,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P08.md",
+      "target": "aventuras/primarias/P08.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/B1/DELTAS.md",
+          "git_blob": "d7a08fb3b3cde44751cdb32328adf13f7686bcf5",
+          "bytes": 7032,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "2a5fcc2eed0a8ff32a44d5cca0ebc2d1e3195650",
+      "staged_bytes": 8894,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P09",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/C/P09.md",
+        "git_blob": "b133679eb16505df4a3326167110c50290f6f396",
+        "bytes": 5090,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P09.md",
+      "target": "aventuras/primarias/P09.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/C/DELTAS.md",
+          "git_blob": "6617eaa03320987e92642472845ea27bfcf0902b",
+          "bytes": 17803,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "d9e49231faf28281948e6ab3799469173d09be93",
+      "staged_bytes": 8011,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P10",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/B1/P10.md",
+        "git_blob": "0b20b8e69bfe9645d003912e6bf19b0895c9d86a",
+        "bytes": 7145,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P10.md",
+      "target": "aventuras/primarias/P10.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/B1/DELTAS.md",
+          "git_blob": "d7a08fb3b3cde44751cdb32328adf13f7686bcf5",
+          "bytes": 7032,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "352a8fe70ba98450969a0f4a831d9cf96a863126",
+      "staged_bytes": 9427,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P11",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/C/P11.md",
+        "git_blob": "9164d1a35a4d324c3c73d12ce020e50ff90b712b",
+        "bytes": 5317,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P11.md",
+      "target": "aventuras/primarias/P11.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/C/DELTAS.md",
+          "git_blob": "6617eaa03320987e92642472845ea27bfcf0902b",
+          "bytes": 17803,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "56bfbffbf58ac27073246587c0854c32551319ba",
+      "staged_bytes": 8272,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P12",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/B1/P12.md",
+        "git_blob": "e21a343162cf4ddc788b9c226ba7b9d7b43a6c45",
+        "bytes": 7645,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P12.md",
+      "target": "aventuras/primarias/P12.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/B1/DELTAS.md",
+          "git_blob": "d7a08fb3b3cde44751cdb32328adf13f7686bcf5",
+          "bytes": 7032,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "610517733df2f41b8452e76dc187e5d06f01a6d3",
+      "staged_bytes": 10442,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P13",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/B1/P13.md",
+        "git_blob": "e518ba2ad71fffece3e63e3ade9fe93ced09227e",
+        "bytes": 6455,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P13.md",
+      "target": "aventuras/primarias/P13.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/B1/DELTAS.md",
+          "git_blob": "d7a08fb3b3cde44751cdb32328adf13f7686bcf5",
+          "bytes": 7032,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "9d24decab00c27006ef3a529909e997919f27f33",
+      "staged_bytes": 8735,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P14",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/B2/01-AVENTURA-P14.md",
+        "git_blob": "9c6e0efc369e0612eadbbbcf941206ed2fcb96b3",
+        "bytes": 5866,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P14.md",
+      "target": "aventuras/primarias/P14.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/B2/04-DELTAS.md",
+          "git_blob": "192a5d6c49b43441afa6cfb062d61a6650d007b1",
+          "bytes": 8679,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "9107d4f078ddf7e02033fafbb272bb05a1138cd3",
+      "staged_bytes": 8768,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P15",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/B2/02-AVENTURA-P15.md",
+        "git_blob": "040b12100646ea6319c9a383c5e1d870acd80d64",
+        "bytes": 4978,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P15.md",
+      "target": "aventuras/primarias/P15.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/B2/04-DELTAS.md",
+          "git_blob": "192a5d6c49b43441afa6cfb062d61a6650d007b1",
+          "bytes": 8679,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "dbca2e6c78c545f6f9f422423421e0361bdb9a5f",
+      "staged_bytes": 7672,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "P16",
+      "type": "primaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/B2/03-AVENTURA-P16.md",
+        "git_blob": "dd43bc7942d3ad14c2362e26d2f582a7be5da1a4",
+        "bytes": 12515,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P16.md",
+      "target": "aventuras/primarias/P16.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/B2/04-DELTAS.md",
+          "git_blob": "192a5d6c49b43441afa6cfb062d61a6650d007b1",
+          "bytes": 8679,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "e201b3b825204ec640ab77e19b413b7d6b835330",
+      "staged_bytes": 15414,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "AV1",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D2/01-AV1.md",
+        "git_blob": "19cd006fca8d0b8f2b8bd4bea3a7a29cfa76c62e",
+        "bytes": 3356,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV1.md",
+      "target": "aventuras/submontanha/AV1.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D2/DELTAS.md",
+          "git_blob": "d608afb88e7defb53e214898e4a2c4be9a6536b8",
+          "bytes": 2784,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "6acbae8afcba047950dc560c2f27af5eb7868f90",
+      "staged_bytes": 5599,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "AV2",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D2/02-AV2.md",
+        "git_blob": "1e76a8a71820edec74a26dddc82900d713d53746",
+        "bytes": 3047,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV2.md",
+      "target": "aventuras/submontanha/AV2.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D2/DELTAS.md",
+          "git_blob": "d608afb88e7defb53e214898e4a2c4be9a6536b8",
+          "bytes": 2784,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "1f5355e0385d0711544d65fca747876fa41db73b",
+      "staged_bytes": 5298,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "AV3",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D2/03-AV3.md",
+        "git_blob": "7a2e0cd310deeb75630eaa90f08702f405918afe",
+        "bytes": 3013,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV3.md",
+      "target": "aventuras/submontanha/AV3.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D2/DELTAS.md",
+          "git_blob": "d608afb88e7defb53e214898e4a2c4be9a6536b8",
+          "bytes": 2784,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "f1bdaa95f991316e69047efcc80343ad8913cfa9",
+      "staged_bytes": 5251,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "AV4",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D2/04-AV4.md",
+        "git_blob": "edeb29be220af80f42ad4c6f11f234254f93c94d",
+        "bytes": 3032,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV4.md",
+      "target": "aventuras/submontanha/AV4.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D2/DELTAS.md",
+          "git_blob": "d608afb88e7defb53e214898e4a2c4be9a6536b8",
+          "bytes": 2784,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "d93ec385acd542a032015fef1763de4e08333415",
+      "staged_bytes": 5261,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "AV5",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D2/05-AV5.md",
+        "git_blob": "76ca558555caff784f6a62c271341862bc414ed8",
+        "bytes": 3043,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV5.md",
+      "target": "aventuras/submontanha/AV5.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D2/DELTAS.md",
+          "git_blob": "d608afb88e7defb53e214898e4a2c4be9a6536b8",
+          "bytes": 2784,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "9000b702b882e5b5acd4d0650bf2e5baa7d9a753",
+      "staged_bytes": 5286,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "AV6",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D2/06-AV6.md",
+        "git_blob": "08100f81f532b84f82b83df37f80f743b3d453ef",
+        "bytes": 3074,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV6.md",
+      "target": "aventuras/submontanha/AV6.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D2/DELTAS.md",
+          "git_blob": "d608afb88e7defb53e214898e4a2c4be9a6536b8",
+          "bytes": 2784,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "88db02f1050f436c68e947c2753824251e27a377",
+      "staged_bytes": 5297,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "AV7",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D2/07-AV7.md",
+        "git_blob": "85a97b029d6b4f2eeba0abae2e08ccbb4626a324",
+        "bytes": 3177,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV7.md",
+      "target": "aventuras/submontanha/AV7.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D2/DELTAS.md",
+          "git_blob": "d608afb88e7defb53e214898e4a2c4be9a6536b8",
+          "bytes": 2784,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "d654745cae6ff8704e46ff64d38f22264840d977",
+      "staged_bytes": 5441,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "N1",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D1/01-CONDUCAO-N1.md",
+        "git_blob": "3a6412d4607a01c7aa6d228991d2465cb6ee7fc5",
+        "bytes": 5118,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N1.md",
+      "target": "aventuras/submontanha/N1.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D1/05-DELTAS-MECANICOS-INICIAIS.md",
+          "git_blob": "cf368e6a6c7be1d4674fcd1d9dbacd1fe63cd263",
+          "bytes": 6469,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        },
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D1/06-ELENCO-E-DELTAS.md",
+          "git_blob": "ddac814c0553a015be3b930b72bea4ce67c9d38f",
+          "bytes": 5964,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        },
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D1/09-COMPLEMENTO-DE-CONCILIACAO.md",
+          "git_blob": "3fc78f863ef2abe54f05fb024f13018e5ff605f6",
+          "bytes": 7844,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "efa01d15a9cc0fb68e2fa74ae82e33c5af70f29b",
+      "staged_bytes": 8162,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "N2",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D1/02-CONDUCAO-N2.md",
+        "git_blob": "19182e096c49a7af098ead1ed22124f0eebf7e0f",
+        "bytes": 3880,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N2.md",
+      "target": "aventuras/submontanha/N2.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D1/05-DELTAS-MECANICOS-INICIAIS.md",
+          "git_blob": "cf368e6a6c7be1d4674fcd1d9dbacd1fe63cd263",
+          "bytes": 6469,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        },
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D1/06-ELENCO-E-DELTAS.md",
+          "git_blob": "ddac814c0553a015be3b930b72bea4ce67c9d38f",
+          "bytes": 5964,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        },
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D1/09-COMPLEMENTO-DE-CONCILIACAO.md",
+          "git_blob": "3fc78f863ef2abe54f05fb024f13018e5ff605f6",
+          "bytes": 7844,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "741952a899835a758bc355c328f370620582ba38",
+      "staged_bytes": 6881,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "N3",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D1/03-CONDUCAO-N3.md",
+        "git_blob": "88f3c2b8e4ea398d63bdbc27b122df65669cb2a5",
+        "bytes": 3698,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N3.md",
+      "target": "aventuras/submontanha/N3.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D1/05-DELTAS-MECANICOS-INICIAIS.md",
+          "git_blob": "cf368e6a6c7be1d4674fcd1d9dbacd1fe63cd263",
+          "bytes": 6469,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        },
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D1/06-ELENCO-E-DELTAS.md",
+          "git_blob": "ddac814c0553a015be3b930b72bea4ce67c9d38f",
+          "bytes": 5964,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        },
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D1/09-COMPLEMENTO-DE-CONCILIACAO.md",
+          "git_blob": "3fc78f863ef2abe54f05fb024f13018e5ff605f6",
+          "bytes": 7844,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "fa6964cc61f65d6adbceb4b248c4a7c3a5c8f83b",
+      "staged_bytes": 6675,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "N4",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D2/08-N4.md",
+        "git_blob": "6e3afcc0a467ef68ef25361b4f06ba12bfed8ff6",
+        "bytes": 3084,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N4.md",
+      "target": "aventuras/submontanha/N4.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D2/DELTAS.md",
+          "git_blob": "d608afb88e7defb53e214898e4a2c4be9a6536b8",
+          "bytes": 2784,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "0f02d40ec464b2f23cdedf98fb3b21a39c883812",
+      "staged_bytes": 5364,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "PORTO-COLINAS",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D2/09-PORTO-COLINAS.md",
+        "git_blob": "0e2ac237e6d0cdbec99470cd2e62e556c910424c",
+        "bytes": 3277,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/PORTO-COLINAS.md",
+      "target": "aventuras/submontanha/PORTO-COLINAS.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D2/DELTAS.md",
+          "git_blob": "d608afb88e7defb53e214898e4a2c4be9a6536b8",
+          "bytes": 2784,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "1d8952e715966f005d9dbb5bb5acabd85a380ac5",
+      "staged_bytes": 5572,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "SETORES-INFERIORES",
+      "type": "D-facultativa",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/D2/10-SETORES-INFERIORES.md",
+        "git_blob": "ba2f2b54182cc9661d166ce3c5a74ceb8cda54ef",
+        "bytes": 3428,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/SETORES-INFERIORES.md",
+      "target": "aventuras/submontanha/SETORES-INFERIORES.md",
+      "expected_target_sha256": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/D2/DELTAS.md",
+          "git_blob": "d608afb88e7defb53e214898e4a2c4be9a6536b8",
+          "bytes": 2784,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "227fd86c6660f242f256f39cb1d2707629920831",
+      "staged_bytes": 5769,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B01",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B01.md",
+        "git_blob": "3bbbdf4bb744666dbcae3433ed4326ae2807ad63",
+        "bytes": 8773,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B01.md",
+      "target": "aventuras/secundarias/B01.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/INI/01-ARDEEP-B01-B02-B03.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "ceb3ebd8cdd24901d63634552d9df738051925ae",
+        "section": "B01"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "990b2b4cd9e0f45de04f258ee3e75cf07238b9e7",
+      "staged_bytes": 18778,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B02",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B02.md",
+        "git_blob": "5c33d489b3591c075efd182a1b002a9662012cd8",
+        "bytes": 8097,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B02.md",
+      "target": "aventuras/secundarias/B02.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/INI/01-ARDEEP-B01-B02-B03.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "ceb3ebd8cdd24901d63634552d9df738051925ae",
+        "section": "B02"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "2d901b731bf11180c9666d84a616e4f4857c9c66",
+      "staged_bytes": 20287,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B03",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B03.md",
+        "git_blob": "c932c834c2fa8c76b878c3635aa8d1667c94c42a",
+        "bytes": 8639,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B03.md",
+      "target": "aventuras/secundarias/B03.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/INI/01-ARDEEP-B01-B02-B03.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "ceb3ebd8cdd24901d63634552d9df738051925ae",
+        "section": "B03"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "660e5fc5305fa98375c6c43352e3e1d74aebe193",
+      "staged_bytes": 18678,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B04",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B04.md",
+        "git_blob": "91b3a81e6a9b2f3453bb2d308e45c191cfff5ea4",
+        "bytes": 8216,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B04.md",
+      "target": "aventuras/secundarias/B04.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/INI/02-SECOMBER-B04-B05-B06.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "cdb54a1fec8ab7a4dc6bfefb0117cf04fa8b203b",
+        "section": "B04"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "86e93af65b257113b22aae2bcbb7853680336777",
+      "staged_bytes": 17830,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B05",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B05.md",
+        "git_blob": "82af77b741a90df20d63f0e07db24f0a85e109ab",
+        "bytes": 8590,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B05.md",
+      "target": "aventuras/secundarias/B05.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/INI/02-SECOMBER-B04-B05-B06.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "cdb54a1fec8ab7a4dc6bfefb0117cf04fa8b203b",
+        "section": "B05"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "41d5d62a4a9fd145523ba4f7ecbd70869d43b856",
+      "staged_bytes": 18841,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B06",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B06.md",
+        "git_blob": "d0a6381677fdd5bb53e34d2e2a38c970ea4730c9",
+        "bytes": 8376,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B06.md",
+      "target": "aventuras/secundarias/B06.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/INI/02-SECOMBER-B04-B05-B06.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "cdb54a1fec8ab7a4dc6bfefb0117cf04fa8b203b",
+        "section": "B06"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "d3620d2eb64f371e38c3be771ae29b40604dca81",
+      "staged_bytes": 17867,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B2-01",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B2-01.md",
+        "git_blob": "971d63d16281ad26b1c18871390b8917a8d81b90",
+        "bytes": 8723,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-01.md",
+      "target": "aventuras/secundarias/B2-01.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M1/B2-01-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "2ba257208513e8b30f483b7b5674783979566756"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "aabe5faadc06117f339da74f1ef0d8cf836b67fd",
+      "staged_bytes": 19267,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B2-02",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B2-02.md",
+        "git_blob": "e3ebaf802814f284a01d5f3e901997ae1e3f378d",
+        "bytes": 8807,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-02.md",
+      "target": "aventuras/secundarias/B2-02.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M1/B2-02-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "13d6206be4ce2e4a778aae3157913ef8d388948b"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "88c2cd82cb6f227bf55d645407e4130a21cfd2f0",
+      "staged_bytes": 18356,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B2-03",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B2-03.md",
+        "git_blob": "804b1f45a10e8fba5436f672e3cdc77d0253f3bb",
+        "bytes": 9030,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-03.md",
+      "target": "aventuras/secundarias/B2-03.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M1/B2-03-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "5652240aebdaae00a273f3df5e5ad321ec0f1094"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "f80f9dd13dc566ec9c5be2097b2dc41644c01c3c",
+      "staged_bytes": 18056,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B2-04",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B2-04.md",
+        "git_blob": "405002b25148d791446aca55e501077a0714a081",
+        "bytes": 8275,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-04.md",
+      "target": "aventuras/secundarias/B2-04.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M1/B2-04-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "9c38fac075e5622b2ee145047ac93cbae7f7e468"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "e16c76a47dff97c0d1fe52a8e38a4c7f5f9e0dfa",
+      "staged_bytes": 17343,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B2-05",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B2-05.md",
+        "git_blob": "6159ea022eec3ee823dc64cf1cc512e85fe03491",
+        "bytes": 8490,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-05.md",
+      "target": "aventuras/secundarias/B2-05.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M1/B2-05-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "1fda531c47aa7526613e6ba90485ee8f5bce289d"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "fac36c1523d36556f016b27c00feb267cb0738ff",
+      "staged_bytes": 17880,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B2-06",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S1/B2-06.md",
+        "git_blob": "ac0a2b812ce897bc5ae0436807a47a1ea66194cb",
+        "bytes": 9603,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-06.md",
+      "target": "aventuras/secundarias/B2-06.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M1/B2-06-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "a9f4307ae88fb89123d860c00a7d09d5c082bf46"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S1/DELTAS-E-PRECEDENCIA.md",
+          "git_blob": "6f13ecbbf71901784945754232f579fa6632f1b7",
+          "bytes": 24081,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "b209bc72af4f3f3139ec8e092ee659132d5315c1",
+      "staged_bytes": 19772,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B3-01",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S2/B3-01.md",
+        "git_blob": "45925e9bc3f41d27c76fc12d2e17db8c2759b415",
+        "bytes": 5379,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-01.md",
+      "target": "aventuras/secundarias/B3-01.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M2/B3-01-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "10bd7c5cda940b15cdbeb635c76230a342e6d817"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S2/DELTAS.md",
+          "git_blob": "fd983958c0fb8f40036e988cb2b98cb593c6da48",
+          "bytes": 3171,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "5d001346ba6622caa4bb0e25f91c0f7125b907a5",
+      "staged_bytes": 16309,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B3-02",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S2/B3-02.md",
+        "git_blob": "5760ab937e7435d33c4e1ca21c8914ef9ab3952d",
+        "bytes": 5296,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-02.md",
+      "target": "aventuras/secundarias/B3-02.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M2/B3-02-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "766af469edb1350a26857ebe0d09b8fb11a2e8cd"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S2/DELTAS.md",
+          "git_blob": "fd983958c0fb8f40036e988cb2b98cb593c6da48",
+          "bytes": 3171,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "72faab06265ebce311680c1630187b56b213bb7a",
+      "staged_bytes": 15316,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B3-03",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S2/B3-03.md",
+        "git_blob": "c488e8b22518d1e4c0350bdccb981cd1090cdfc9",
+        "bytes": 4966,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-03.md",
+      "target": "aventuras/secundarias/B3-03.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M2/B3-03-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "aa1afef5f115b7e9170b60dbb97d3dacd86c01b8"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S2/DELTAS.md",
+          "git_blob": "fd983958c0fb8f40036e988cb2b98cb593c6da48",
+          "bytes": 3171,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "b33bc355a60a116313a141cad378209d56354a56",
+      "staged_bytes": 14824,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B3-04",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S2/B3-04.md",
+        "git_blob": "1496add00c4b1e067e433ad9c3aa54553d550235",
+        "bytes": 5106,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-04.md",
+      "target": "aventuras/secundarias/B3-04.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M2/B3-04-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "1933a6f1e2b39a07b26f3d993e097da456d73d8e"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S2/DELTAS.md",
+          "git_blob": "fd983958c0fb8f40036e988cb2b98cb593c6da48",
+          "bytes": 3171,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "7933c90de5ed176671a95dfd9e39171311ddf7ec",
+      "staged_bytes": 15691,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B4-A",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S2/B4-A.md",
+        "git_blob": "8e645f6e89833f227f06cee0848e4482aa68688a",
+        "bytes": 4963,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B4-A.md",
+      "target": "aventuras/secundarias/B4-A.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M2/B4-A-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "e1dbb229a0f775c892eb17e065d7ffb27e693d0f"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S2/DELTAS.md",
+          "git_blob": "fd983958c0fb8f40036e988cb2b98cb593c6da48",
+          "bytes": 3171,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "e7d1a3663366fbf5cda484eec3be09a570d406fd",
+      "staged_bytes": 15253,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "B4-B",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S2/B4-B.md",
+        "git_blob": "3b4115791be8a090af0a0c99c6dc24bf5ce82d38",
+        "bytes": 6077,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B4-B.md",
+      "target": "aventuras/secundarias/B4-B.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/M2/B4-B-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "b32b5fd5e136e8e6950ed091449f82a7e0b8e40c"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S2/DELTAS.md",
+          "git_blob": "fd983958c0fb8f40036e988cb2b98cb593c6da48",
+          "bytes": 3171,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "8e40d46cbcd8ba8c2b69f67a9591567c06d46290",
+      "staged_bytes": 19679,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S01",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/S01.md",
+        "git_blob": "7fe4295ea97d0ad37719fbac0b8a0a00553b558f",
+        "bytes": 5603,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S01.md",
+      "target": "aventuras/secundarias/S01.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/01-S01-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "99468d523f7995fec0e0fb25991ab1fa6fd5ad7a"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S3/DELTAS.md",
+          "git_blob": "6b80e62a346ccc83651450cfb5714ed879dfbdfa",
+          "bytes": 12161,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "cdcae9ec10ae8dc5ed4176fdc8a0b668de4341e4",
+      "staged_bytes": 24864,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S02",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/S02.md",
+        "git_blob": "9487a982001235898c4e4d4705d831e5a1e96ee0",
+        "bytes": 5241,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S02.md",
+      "target": "aventuras/secundarias/S02.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/ALTA-SUL/01-S02-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "e8745975c4109c79b7bab1b76265af08590bb272"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S3/DELTAS.md",
+          "git_blob": "6b80e62a346ccc83651450cfb5714ed879dfbdfa",
+          "bytes": 12161,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "4f5e42bb43adebcdd7b0fd08072f4058d413e0d3",
+      "staged_bytes": 19394,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S03",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/S03.md",
+        "git_blob": "b70588872ec69e4c746e2bf9067291396b1f9c46",
+        "bytes": 5325,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S03.md",
+      "target": "aventuras/secundarias/S03.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/ALTA-SUL/02-S03-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "0339636485827c33fd3425caf462c9b80d59ace1"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S3/DELTAS.md",
+          "git_blob": "6b80e62a346ccc83651450cfb5714ed879dfbdfa",
+          "bytes": 12161,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "d67d0e244c636fe1edd6761eab1560d68c556f84",
+      "staged_bytes": 19670,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S04",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/S04.md",
+        "git_blob": "72c7da4f47efe1c4c43c9da87d9bfc3a8b82842d",
+        "bytes": 5254,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S04.md",
+      "target": "aventuras/secundarias/S04.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/ALTA-SUL/03-S04-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "2c32865f2c328e259576423f53afed5a71e29a1c"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S3/DELTAS.md",
+          "git_blob": "6b80e62a346ccc83651450cfb5714ed879dfbdfa",
+          "bytes": 12161,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "b473f4631516010aea1ddcf947d83a62932294f3",
+      "staged_bytes": 18115,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S05",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/S05.md",
+        "git_blob": "057fca8737fb630f4e49ba53a65014d3e206645e",
+        "bytes": 5561,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S05.md",
+      "target": "aventuras/secundarias/S05.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/ALTA-A/S05-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "6aa436100753ee79cad2f99969a411d26746d18d"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S3/DELTAS.md",
+          "git_blob": "6b80e62a346ccc83651450cfb5714ed879dfbdfa",
+          "bytes": 12161,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "193e9aa5f5ff7b3d08da532a61833197e253e725",
+      "staged_bytes": 22357,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S06",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/S06.md",
+        "git_blob": "dd52e8614323843dbc3d0bf852bde47b8cdd6ecf",
+        "bytes": 5449,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S06.md",
+      "target": "aventuras/secundarias/S06.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/ALTA-A/S06-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "ac91e1ac36b170b5bacecf8263b8aee3263ec546"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S3/DELTAS.md",
+          "git_blob": "6b80e62a346ccc83651450cfb5714ed879dfbdfa",
+          "bytes": 12161,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "72b2a5b09aa76fd60a4a7d31693f82aae8447d67",
+      "staged_bytes": 22132,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S07",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/01-S07.md",
+        "git_blob": "f40973ef73d4222a55cc6245ad5f34bf4bd1ba1c",
+        "bytes": 3701,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S07.md",
+      "target": "aventuras/secundarias/S07.md",
+      "expected_target_sha256": null,
+      "cap": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S4/07-CORRECOES-E-DELTAS.md",
+          "git_blob": "f7fba6ee80eea02cc6523b0629fb0738fb5de84d",
+          "bytes": 3438,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "62b1de1c5f633652d0e5221bd1df2e69675161d0",
+      "staged_bytes": 6242,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S08",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/02-S08.md",
+        "git_blob": "b1759645b5fc273ce41539efea749029a30c64f6",
+        "bytes": 3960,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S08.md",
+      "target": "aventuras/secundarias/S08.md",
+      "expected_target_sha256": null,
+      "cap": null,
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S4/07-CORRECOES-E-DELTAS.md",
+          "git_blob": "f7fba6ee80eea02cc6523b0629fb0738fb5de84d",
+          "bytes": 3438,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "1ed184eea32b6b98d961f85a7b2855efed3b5d32",
+      "staged_bytes": 6509,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S09",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/03-S09.md",
+        "git_blob": "49400ccbde85a3189a383a758d380480f463b8e9",
+        "bytes": 3621,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S09.md",
+      "target": "aventuras/secundarias/S09.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/ALTA-A/S09-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "9063e5b66e7ea3ec1d2a3ab48a04a976eac8827a"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S4/07-CORRECOES-E-DELTAS.md",
+          "git_blob": "f7fba6ee80eea02cc6523b0629fb0738fb5de84d",
+          "bytes": 3438,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "166bcd187c8acf1786db964160c41bc0bcbeb6e1",
+      "staged_bytes": 19969,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S10",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/04-S10.md",
+        "git_blob": "4f5b0e753e49df7c5fb3115e5edab3812c0455fb",
+        "bytes": 3807,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S10.md",
+      "target": "aventuras/secundarias/S10.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/02-S10-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "89bb36731a98b61885c1322a3ebf189972d24024"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S4/07-CORRECOES-E-DELTAS.md",
+          "git_blob": "f7fba6ee80eea02cc6523b0629fb0738fb5de84d",
+          "bytes": 3438,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "db950e18d7afa5e8406a3a1eddb5755a286e8b98",
+      "staged_bytes": 22298,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S11",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/05-S11.md",
+        "git_blob": "79258b9e3b59bcff15558aa426bda388dbc4e53d",
+        "bytes": 3857,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S11.md",
+      "target": "aventuras/secundarias/S11.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/ALTA-B/03-S11-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "60b8c5364ab6b416f92ed2a669f370b2921dc130"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S4/07-CORRECOES-E-DELTAS.md",
+          "git_blob": "f7fba6ee80eea02cc6523b0629fb0738fb5de84d",
+          "bytes": 3438,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "a78331a648cfd22674d5b84a75ebb3c6af77f413",
+      "staged_bytes": 24993,
+      "target_git_blob_at_review": null
+    },
+    {
+      "key": "S12",
+      "type": "secundaria",
+      "source": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/06-S12.md",
+        "git_blob": "9fb3902edfc7dbb2f2736bc6741ba242f0a9630e",
+        "bytes": 4598,
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+      },
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S12.md",
+      "target": "aventuras/secundarias/S12.md",
+      "expected_target_sha256": null,
+      "cap": {
+        "path": "preparacao/producao/integracoes/IV-CAP/ALTA-SUL/04-S12-ADENDO.md",
+        "ref": "e55de909d544ced3153132487865d9ee306bf0fc",
+        "blob": "d788069d45149d2d33a487004460fcdbac08576d"
+      },
+      "delta_refs": [
+        {
+          "path": "preparacao/producao/integracoes/IV-17/S4/07-CORRECOES-E-DELTAS.md",
+          "git_blob": "f7fba6ee80eea02cc6523b0629fb0738fb5de84d",
+          "bytes": 3438,
+          "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f"
+        }
+      ],
+      "status": "materializado no prefixo; conciliação semântica localizada e publicação oficial pendentes",
+      "canonical_id": null,
+      "receipt": null,
+      "staged_blob": "7227b5acb3f705006c6455af819181bba67aab76",
+      "staged_bytes": 21180,
+      "target_git_blob_at_review": null
+    }
+  ],
+  "other_targets": [
+    {
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/01-ATLAS-ELENCOS.md",
+      "staged_blob": "e8ade6fd188391187ffdfeabf854434cff77a503",
+      "staged_bytes": 70183,
+      "target": "atlas/ELENCOS-E-IMPLANTACOES.md",
+      "target_git_blob_at_review": null,
+      "expected_sha256": "calcular bytes atuais no clone; null apenas se ausente",
+      "status": "pendente publicação e validação necessária",
+      "receipt": null
+    },
+    {
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/02-NUCLEOS-PROCESSOS.md",
+      "staged_blob": "789043d947bfd93244be7dea6629fb8208bbc9e6",
+      "staged_bytes": 38255,
+      "target": "nucleos/PROCESSOS-DA-CAMPANHA.md",
+      "target_git_blob_at_review": null,
+      "expected_sha256": "calcular bytes atuais no clone; null apenas se ausente",
+      "status": "pendente publicação e validação necessária",
+      "receipt": null
+    },
+    {
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/INDICE-SECUNDARIAS.md",
+      "staged_blob": "422ebc564cd5fbcca2a03911378f74d02532a6c5",
+      "staged_bytes": 11404,
+      "target": "aventuras/INDICE-SECUNDARIAS.md",
+      "target_git_blob_at_review": "3aee940682ff83a43fcc3a44a5b94de3e3b7d411",
+      "expected_sha256": "calcular bytes atuais no clone; null apenas se ausente",
+      "status": "pendente publicação e validação necessária",
+      "receipt": null
+    },
+    {
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/INDICE-PRIMARIAS-E-D.md",
+      "staged_blob": "7d44ca4b2afaf179c5f5d63dedad806d84e72748",
+      "staged_bytes": 10858,
+      "target": "aventuras/INDICE-PRIMARIAS-E-D.md",
+      "target_git_blob_at_review": null,
+      "expected_sha256": "calcular bytes atuais no clone; null apenas se ausente",
+      "status": "pendente publicação e validação necessária",
+      "receipt": null
+    },
+    {
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/preparacao/HORIZONTE.md",
+      "staged_blob": "fe125dd51ce2b73d0ea8747c5979fc96440038cf",
+      "staged_bytes": 4330,
+      "target": "preparacao/HORIZONTE.md",
+      "target_git_blob_at_review": "7a21725d90a11fcc1a2b533703f7595f3f8af32f",
+      "expected_sha256": "calcular bytes atuais no clone; null apenas se ausente",
+      "status": "pendente publicação e validação necessária",
+      "receipt": null
+    },
+    {
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/preparacao/CONDUCAO-ADAPTATIVA.md",
+      "staged_blob": "a5cf5323e05e1090ecf73db2355fac0132bd91b7",
+      "staged_bytes": 6423,
+      "target": "preparacao/CONDUCAO-ADAPTATIVA.md",
+      "target_git_blob_at_review": null,
+      "expected_sha256": "calcular bytes atuais no clone; null apenas se ausente",
+      "status": "pendente publicação e validação necessária",
+      "receipt": null
+    },
+    {
+      "staged": "preparacao/producao/integracoes/IV-INT-R05/material/preparacao/INTERFACES-VISUAIS.md",
+      "staged_blob": "f6ff74378eecc312d956f5d47b8033eca749b950",
+      "staged_bytes": 6252,
+      "target": "preparacao/INTERFACES-VISUAIS.md",
+      "target_git_blob_at_review": null,
+      "expected_sha256": "calcular bytes atuais no clone; null apenas se ausente",
+      "status": "pendente publicação e validação necessária",
+      "receipt": null
+    }
+  ],
+  "source_manifests": [
+    "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02A.json",
+    "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02B.json",
+    "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02D.json",
+    "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S1.json",
+    "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S2.json",
+    "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S3.json",
+    "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S4.json",
+    "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S5.json",
+    "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-01.json"
+  ],
+  "status": "devolução parcial; material preservado, não integrado/homologado",
+  "blockers": [
+    "checkout Git íntegro indisponível em Chat: DNS github.com/api.github.com; sem execução do escritor oficial",
+    "conciliação semântica final dos campos divergentes e correspondências individuais de entidades/processos/aventuras ainda não certificada; não autorizar emissão indiscriminada nem publicar minutas como prontas"
+  ],
+  "rules": "Sem repetir provas de XP/itinerário, sem ficha antecipada, sem visual definitiva, sem alteração protegida, sem jogo."
+}
