@@ -36,13 +36,14 @@
   },
   "release": {
     "state": "integracao-material-publicacao",
-    "condition": "IV-12: IV-INT-R05 única reserva, conciliação e publicação documental efetiva de Atlas/Núcleos/Aventuras/Preparação. Critério de condução adaptativa vigente, 16 primárias, 30 secundárias, Submontanha facultativa. Sem prova aritmética integral, sem simular ficha. Retenções localizadas, produção visual definitiva e etapas 19–21 aguardam autorização, sem homologação/jogo."
+    "condition": "IV-12: IV-INT-R05 devolvida parcialmente à central, matéria de trabalho preservada e publicação oficial bloqueada. Nenhuma nova reserva liberada. Central decide fechamento material localizado e retomada técnica do escritor oficial; deliberação adaptativa vigente, composição preservada. Mídia definitiva, 19–21, homologação e jogo não liberados."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Integrador IV-INT-R05 — integração material e publicação oficial",
+    "active_owner": "central de direção",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "IV-INT-R05",
       "owner": "Integrador IV-INT-R05 — integração material e publicação oficial",
       "base_revision": "0f2facd72c0de97e42cb36613e12e65b4d46250e",
@@ -50,59 +51,410 @@
       "scope": "Conciliação final de matéria recebida IV-17, IV-INT-R03/R04 e IV-CAP e publicação documental efetiva nos proprietários Atlas, Núcleos, Aventuras e Preparação, com índices, identidades e registros estritamente necessários pelos contratos; avaliação contextual de prontidão e preparação continuada segundo deliberação adaptativa; sem arte definitiva, configuração protegida, ficha, efeitos ou jogo.",
       "authorization": "governanca/direcao/PROMPT-IV-INT-R05.md",
       "exclusive_path": "preparacao/producao/integracoes/IV-INT-R05/",
-      "state": "reservado",
-      "dependency_gate": "IV-CAP e IV-17/18 encerradas por devolução, R03/R04 recebidas. Deliberação adaptativa substitui prova integral de XP/itinerário; material útil deve ser integrado. Publicação via contratos V2 com recibos reais; somente retenções materialmente indispensáveis. Sem liberação de 18 definitiva, 19–21, homologação ou jogo.",
-      "record_path": "preparacao/producao/integracoes/IV-INT-R05/REGISTRO.md"
-    },
-    "last_reservation": {
-      "id": "IV-INT-R04",
-      "owner": "Integrador IV-INT-R04 — fechamento situado T09/T10",
-      "base_revision": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
-      "date": "2026-12-06",
-      "scope": "Fechamento dirigido da prova global situada T09/T10, concatenação de itinerários, oferta alta, meios e condições Q8/Q13/implantação determinantes; correções materiais localizadas e decisão específica se necessário, sem repetir integração geral nem publicar proprietários.",
-      "authorization": "governanca/direcao/PROMPT-IV-INT-R04.md",
-      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R04/",
       "state": "encerrada",
-      "dependency_gate": "IV-INT-R03 recebido parcialmente. Preservar 16+30 e D facultativa, meta 20+, decisões e fontes. Prova global e central precedem publicação canônica, visual definitiva, 19–21, homologação.",
-      "record_path": "preparacao/producao/integracoes/IV-INT-R04/REGISTRO.md",
+      "dependency_gate": "IV-CAP e IV-17/18 encerradas por devolução, R03/R04 recebidas. Deliberação adaptativa substitui prova integral de XP/itinerário; material útil deve ser integrado. Publicação via contratos V2 com recibos reais; somente retenções materialmente indispensáveis. Sem liberação de 18 definitiva, 19–21, homologação ou jogo.",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R05/REGISTRO.md",
       "date_closed": "2026-12-06",
-      "source_cut": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+      "source_cut": "7772111034a05091a443129bc4efbdf7ea88da1e",
       "returned_to": "central de direção",
-      "record_git_blob": "9f9e657ac9b699ef267a358a49d45778fc8b088e",
+      "record_git_blob": "ac2faf74edcc63e0175e43393f4b1063eee16a3f",
       "delivery": {
-        "review_cut": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+        "review_cut": "7772111034a05091a443129bc4efbdf7ea88da1e",
+        "record_git_blob": "ac2faf74edcc63e0175e43393f4b1063eee16a3f",
+        "manifest": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-FINAL.json",
+        "manifest_git_blob": "219865ba4348e79034a645e5519e8640a471c792",
         "products": [
           {
-            "path": "preparacao/producao/integracoes/IV-INT-R04/01-MATRIZ-SITUADA.json",
-            "git_blob": "21dda395eeb761421736e320eed041e568e36625",
-            "bytes": 593909
+            "path": "preparacao/producao/integracoes/IV-INT-R05/01-ATLAS-ELENCOS.md",
+            "git_blob": "e8ade6fd188391187ffdfeabf854434cff77a503",
+            "bytes": 70183
           },
           {
-            "path": "preparacao/producao/integracoes/IV-INT-R04/02-BUSCA-E-RESULTADOS.json",
-            "git_blob": "3e7358d3cbb99f5d4e103f12321e38a24cf354c7",
-            "bytes": 227061
+            "path": "preparacao/producao/integracoes/IV-INT-R05/02-NUCLEOS-PROCESSOS.md",
+            "git_blob": "789043d947bfd93244be7dea6629fb8208bbc9e6",
+            "bytes": 38255
           },
           {
-            "path": "preparacao/producao/integracoes/IV-INT-R04/03-SUPLEMENTO-BUSCA.json",
-            "git_blob": "b0f80afa52dcf290d82f466fbb84d1abc8e752c6",
-            "bytes": 27069
+            "path": "preparacao/producao/integracoes/IV-INT-R05/ENCAMINHAMENTO-TECNICO.md",
+            "git_blob": "6f152e401132ac4ba619e2f5b1c11895c15cbdfc",
+            "bytes": 5869
           },
           {
-            "path": "preparacao/producao/integracoes/IV-INT-R04/04-ITINERARIOS-E-CONTRAPROVAS.md",
-            "git_blob": "3adc32a0f4990daf9b90c877f12d5016cc10f2b7",
-            "bytes": 22701
+            "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-01.json",
+            "git_blob": "e7842819fec00a6255f2f236ed4dd6bca4805fe1",
+            "bytes": 3800
           },
           {
-            "path": "preparacao/producao/integracoes/IV-INT-R04/05-DELTAS-E-PARECER.md",
-            "git_blob": "54977c34f6b7536649a9f215fe82213eb5f98ce1",
-            "bytes": 13311
+            "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02A.json",
+            "git_blob": "da295ed469bf227fb9448121638dd6abb1543681",
+            "bytes": 7299
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02B.json",
+            "git_blob": "c26d65b5ab6c4ef288ade1caa9f4e596b13769c1",
+            "bytes": 7270
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02D.json",
+            "git_blob": "c8c529710b158f9aa295c86b17f6743997b455c4",
+            "bytes": 13598
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S1.json",
+            "git_blob": "90f18a20f16a5944b55c70094d4aec72bfccc1fd",
+            "bytes": 7100
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S2.json",
+            "git_blob": "2ea0c684ff0468d4348d63783022e1dd62423c27",
+            "bytes": 6926
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S3.json",
+            "git_blob": "c61134fd9ba69a2125c7b5a5f7995a996df2d085",
+            "bytes": 6826
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S4.json",
+            "git_blob": "24764509a59a6d1513b1e71a60cf4a1c9b7d9bf3",
+            "bytes": 6824
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S5.json",
+            "git_blob": "476fe5fefae35d703510b566239a8b345fe336d1",
+            "bytes": 6515
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-FINAL.json",
+            "git_blob": "219865ba4348e79034a645e5519e8640a471c792",
+            "bytes": 76821
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/INDICE-PRIMARIAS-E-D.md",
+            "git_blob": "7d44ca4b2afaf179c5f5d63dedad806d84e72748",
+            "bytes": 10858
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/INDICE-SECUNDARIAS.md",
+            "git_blob": "422ebc564cd5fbcca2a03911378f74d02532a6c5",
+            "bytes": 11404
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P01.md",
+            "git_blob": "cb3b5eeed2f48fb62f75fa97c944fb1be7ffafa3",
+            "bytes": 8897
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P02.md",
+            "git_blob": "bd9b9308852120f39edc991d35218f50c7e0c24c",
+            "bytes": 9002
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P03.md",
+            "git_blob": "110bbfae5301d634cb65261473fcd27bd6d12875",
+            "bytes": 8256
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P04.md",
+            "git_blob": "324dd056a2411510205259edda0b4461a8574ea6",
+            "bytes": 7909
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P05.md",
+            "git_blob": "fff5fa937d3a4a1796792a5043bb895a962866d0",
+            "bytes": 7468
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P06.md",
+            "git_blob": "a96065347e7fde18bd210d91846436808586e9b7",
+            "bytes": 8449
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P07.md",
+            "git_blob": "0eddb7cc10cfe39e011d7281c226309ba1b851b9",
+            "bytes": 8198
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P08.md",
+            "git_blob": "2a5fcc2eed0a8ff32a44d5cca0ebc2d1e3195650",
+            "bytes": 8894
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P09.md",
+            "git_blob": "d9e49231faf28281948e6ab3799469173d09be93",
+            "bytes": 8011
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P10.md",
+            "git_blob": "352a8fe70ba98450969a0f4a831d9cf96a863126",
+            "bytes": 9427
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P11.md",
+            "git_blob": "56bfbffbf58ac27073246587c0854c32551319ba",
+            "bytes": 8272
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P12.md",
+            "git_blob": "610517733df2f41b8452e76dc187e5d06f01a6d3",
+            "bytes": 10442
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P13.md",
+            "git_blob": "9d24decab00c27006ef3a529909e997919f27f33",
+            "bytes": 8735
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P14.md",
+            "git_blob": "9107d4f078ddf7e02033fafbb272bb05a1138cd3",
+            "bytes": 8768
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P15.md",
+            "git_blob": "dbca2e6c78c545f6f9f422423421e0361bdb9a5f",
+            "bytes": 7672
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P16.md",
+            "git_blob": "e201b3b825204ec640ab77e19b413b7d6b835330",
+            "bytes": 15414
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B01.md",
+            "git_blob": "990b2b4cd9e0f45de04f258ee3e75cf07238b9e7",
+            "bytes": 18778
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B02.md",
+            "git_blob": "2d901b731bf11180c9666d84a616e4f4857c9c66",
+            "bytes": 20287
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B03.md",
+            "git_blob": "660e5fc5305fa98375c6c43352e3e1d74aebe193",
+            "bytes": 18678
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B04.md",
+            "git_blob": "86e93af65b257113b22aae2bcbb7853680336777",
+            "bytes": 17830
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B05.md",
+            "git_blob": "41d5d62a4a9fd145523ba4f7ecbd70869d43b856",
+            "bytes": 18841
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B06.md",
+            "git_blob": "d3620d2eb64f371e38c3be771ae29b40604dca81",
+            "bytes": 17867
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-01.md",
+            "git_blob": "aabe5faadc06117f339da74f1ef0d8cf836b67fd",
+            "bytes": 19267
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-02.md",
+            "git_blob": "88c2cd82cb6f227bf55d645407e4130a21cfd2f0",
+            "bytes": 18356
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-03.md",
+            "git_blob": "f80f9dd13dc566ec9c5be2097b2dc41644c01c3c",
+            "bytes": 18056
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-04.md",
+            "git_blob": "e16c76a47dff97c0d1fe52a8e38a4c7f5f9e0dfa",
+            "bytes": 17343
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-05.md",
+            "git_blob": "fac36c1523d36556f016b27c00feb267cb0738ff",
+            "bytes": 17880
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-06.md",
+            "git_blob": "b209bc72af4f3f3139ec8e092ee659132d5315c1",
+            "bytes": 19772
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-01.md",
+            "git_blob": "5d001346ba6622caa4bb0e25f91c0f7125b907a5",
+            "bytes": 16309
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-02.md",
+            "git_blob": "72faab06265ebce311680c1630187b56b213bb7a",
+            "bytes": 15316
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-03.md",
+            "git_blob": "b33bc355a60a116313a141cad378209d56354a56",
+            "bytes": 14824
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-04.md",
+            "git_blob": "7933c90de5ed176671a95dfd9e39171311ddf7ec",
+            "bytes": 15691
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B4-A.md",
+            "git_blob": "e7d1a3663366fbf5cda484eec3be09a570d406fd",
+            "bytes": 15253
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B4-B.md",
+            "git_blob": "8e40d46cbcd8ba8c2b69f67a9591567c06d46290",
+            "bytes": 19679
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S01.md",
+            "git_blob": "cdcae9ec10ae8dc5ed4176fdc8a0b668de4341e4",
+            "bytes": 24864
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S02.md",
+            "git_blob": "4f5e42bb43adebcdd7b0fd08072f4058d413e0d3",
+            "bytes": 19394
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S03.md",
+            "git_blob": "d67d0e244c636fe1edd6761eab1560d68c556f84",
+            "bytes": 19670
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S04.md",
+            "git_blob": "b473f4631516010aea1ddcf947d83a62932294f3",
+            "bytes": 18115
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S05.md",
+            "git_blob": "193e9aa5f5ff7b3d08da532a61833197e253e725",
+            "bytes": 22357
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S06.md",
+            "git_blob": "72b2a5b09aa76fd60a4a7d31693f82aae8447d67",
+            "bytes": 22132
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S07.md",
+            "git_blob": "62b1de1c5f633652d0e5221bd1df2e69675161d0",
+            "bytes": 6242
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S08.md",
+            "git_blob": "1ed184eea32b6b98d961f85a7b2855efed3b5d32",
+            "bytes": 6509
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S09.md",
+            "git_blob": "166bcd187c8acf1786db964160c41bc0bcbeb6e1",
+            "bytes": 19969
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S10.md",
+            "git_blob": "db950e18d7afa5e8406a3a1eddb5755a286e8b98",
+            "bytes": 22298
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S11.md",
+            "git_blob": "a78331a648cfd22674d5b84a75ebb3c6af77f413",
+            "bytes": 24993
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S12.md",
+            "git_blob": "7227b5acb3f705006c6455af819181bba67aab76",
+            "bytes": 21180
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV1.md",
+            "git_blob": "6acbae8afcba047950dc560c2f27af5eb7868f90",
+            "bytes": 5599
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV2.md",
+            "git_blob": "1f5355e0385d0711544d65fca747876fa41db73b",
+            "bytes": 5298
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV3.md",
+            "git_blob": "f1bdaa95f991316e69047efcc80343ad8913cfa9",
+            "bytes": 5251
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV4.md",
+            "git_blob": "d93ec385acd542a032015fef1763de4e08333415",
+            "bytes": 5261
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV5.md",
+            "git_blob": "9000b702b882e5b5acd4d0650bf2e5baa7d9a753",
+            "bytes": 5286
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV6.md",
+            "git_blob": "88db02f1050f436c68e947c2753824251e27a377",
+            "bytes": 5297
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV7.md",
+            "git_blob": "d654745cae6ff8704e46ff64d38f22264840d977",
+            "bytes": 5441
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N1.md",
+            "git_blob": "efa01d15a9cc0fb68e2fa74ae82e33c5af70f29b",
+            "bytes": 8162
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N2.md",
+            "git_blob": "741952a899835a758bc355c328f370620582ba38",
+            "bytes": 6881
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N3.md",
+            "git_blob": "fa6964cc61f65d6adbceb4b248c4a7c3a5c8f83b",
+            "bytes": 6675
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N4.md",
+            "git_blob": "0f02d40ec464b2f23cdedf98fb3b21a39c883812",
+            "bytes": 5364
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/PORTO-COLINAS.md",
+            "git_blob": "1d8952e715966f005d9dbb5bb5acabd85a380ac5",
+            "bytes": 5572
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/SETORES-INFERIORES.md",
+            "git_blob": "227fd86c6660f242f256f39cb1d2707629920831",
+            "bytes": 5769
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/preparacao/CONDUCAO-ADAPTATIVA.md",
+            "git_blob": "a5cf5323e05e1090ecf73db2355fac0132bd91b7",
+            "bytes": 6423
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/preparacao/HORIZONTE.md",
+            "git_blob": "fe125dd51ce2b73d0ea8747c5979fc96440038cf",
+            "bytes": 4330
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R05/material/preparacao/INTERFACES-VISUAIS.md",
+            "git_blob": "f6ff74378eecc312d956f5d47b8033eca749b950",
+            "bytes": 6252
           }
         ],
-        "accepted_for_integration": true,
+        "accepted_for_integration": false,
         "partial": true,
-        "summary": "Cinco produtos e 211 linhas situadas, busca finita, vias e contraprovas. T09 condicionado, T10 integral não demonstrado. Não impossibilidade global. Correção material de oferta autorizada por direção."
+        "summary": "59 recortes materializados (16 primárias, 30 secundárias, 13 documentais D), 28 CAP, matéria Atlas/Núcleos, índices, horizonte e condução adaptativa. Nenhuma publicação canônica, identidade nova ou recibo oficial. Conciliação individual necessária e publicação protegida pendentes."
       },
-      "result": "Recebida devolução parcial; preservada meta 20+ na culminação. Não repetir tentativas genéricas de prova; completar material orgânico dentro do estoque existente."
+      "result": "Devolução parcial à central, não integrada. Falha DNS impede checkout íntegro e escritor oficial em Chat; conciliação semântica localizada residual não certificada. Work apenas publicação técnica após central delimitar bytes e autoridade. Sem novo lote, mídia, homologação ou narração."
     },
     "reconciliation_reservations": [
       {
@@ -465,7 +817,7 @@
         }
       }
     ],
-    "preparation_rule": "IV-CAP e IV-17/18 encerradas. IV-INT-R05 integrador único autorizado a conciliar e publicar matéria documental nos proprietários expressamente delimitados, por contratos V2 e recibos reais. Deliberação adaptativa prevalece sobre exigências de XP/itinerário/carga antecipada. Sem novo lote de prova, sem publicação visual, configuração protegida ou jogo.",
+    "preparation_rule": "IV-INT-R05 devolvida parcialmente, exclusividade retorna à central. Matéria preservada no prefixo, sem publicação canônica. Direção valida apenas precedências e identidades necessárias; publicação pelo Gerador V2, Work apenas operação técnica bloqueada em Chat. Deliberação adaptativa prevalece, sem nova prova aritmética, ficha antecipada, configuração, mídia definitiva ou jogo.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
@@ -639,6 +991,419 @@
           "summary": "Cinco produtos e 211 linhas situadas, busca finita, vias e contraprovas. T09 condicionado, T10 integral não demonstrado. Não impossibilidade global. Correção material de oferta autorizada por direção."
         },
         "result": "Recebida devolução parcial; preservada meta 20+ na culminação. Não repetir tentativas genéricas de prova; completar material orgânico dentro do estoque existente."
+      },
+      {
+        "id": "IV-INT-R05",
+        "owner": "Integrador IV-INT-R05 — integração material e publicação oficial",
+        "base_revision": "0f2facd72c0de97e42cb36613e12e65b4d46250e",
+        "date": "2026-12-06",
+        "scope": "Conciliação final de matéria recebida IV-17, IV-INT-R03/R04 e IV-CAP e publicação documental efetiva nos proprietários Atlas, Núcleos, Aventuras e Preparação, com índices, identidades e registros estritamente necessários pelos contratos; avaliação contextual de prontidão e preparação continuada segundo deliberação adaptativa; sem arte definitiva, configuração protegida, ficha, efeitos ou jogo.",
+        "authorization": "governanca/direcao/PROMPT-IV-INT-R05.md",
+        "exclusive_path": "preparacao/producao/integracoes/IV-INT-R05/",
+        "state": "encerrada",
+        "dependency_gate": "IV-CAP e IV-17/18 encerradas por devolução, R03/R04 recebidas. Deliberação adaptativa substitui prova integral de XP/itinerário; material útil deve ser integrado. Publicação via contratos V2 com recibos reais; somente retenções materialmente indispensáveis. Sem liberação de 18 definitiva, 19–21, homologação ou jogo.",
+        "record_path": "preparacao/producao/integracoes/IV-INT-R05/REGISTRO.md",
+        "date_closed": "2026-12-06",
+        "source_cut": "7772111034a05091a443129bc4efbdf7ea88da1e",
+        "returned_to": "central de direção",
+        "record_git_blob": "ac2faf74edcc63e0175e43393f4b1063eee16a3f",
+        "delivery": {
+          "review_cut": "7772111034a05091a443129bc4efbdf7ea88da1e",
+          "record_git_blob": "ac2faf74edcc63e0175e43393f4b1063eee16a3f",
+          "manifest": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-FINAL.json",
+          "manifest_git_blob": "219865ba4348e79034a645e5519e8640a471c792",
+          "products": [
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/01-ATLAS-ELENCOS.md",
+              "git_blob": "e8ade6fd188391187ffdfeabf854434cff77a503",
+              "bytes": 70183
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/02-NUCLEOS-PROCESSOS.md",
+              "git_blob": "789043d947bfd93244be7dea6629fb8208bbc9e6",
+              "bytes": 38255
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/ENCAMINHAMENTO-TECNICO.md",
+              "git_blob": "6f152e401132ac4ba619e2f5b1c11895c15cbdfc",
+              "bytes": 5869
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-01.json",
+              "git_blob": "e7842819fec00a6255f2f236ed4dd6bca4805fe1",
+              "bytes": 3800
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02A.json",
+              "git_blob": "da295ed469bf227fb9448121638dd6abb1543681",
+              "bytes": 7299
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02B.json",
+              "git_blob": "c26d65b5ab6c4ef288ade1caa9f4e596b13769c1",
+              "bytes": 7270
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02D.json",
+              "git_blob": "c8c529710b158f9aa295c86b17f6743997b455c4",
+              "bytes": 13598
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S1.json",
+              "git_blob": "90f18a20f16a5944b55c70094d4aec72bfccc1fd",
+              "bytes": 7100
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S2.json",
+              "git_blob": "2ea0c684ff0468d4348d63783022e1dd62423c27",
+              "bytes": 6926
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S3.json",
+              "git_blob": "c61134fd9ba69a2125c7b5a5f7995a996df2d085",
+              "bytes": 6826
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S4.json",
+              "git_blob": "24764509a59a6d1513b1e71a60cf4a1c9b7d9bf3",
+              "bytes": 6824
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-02S5.json",
+              "git_blob": "476fe5fefae35d703510b566239a8b345fe336d1",
+              "bytes": 6515
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-FINAL.json",
+              "git_blob": "219865ba4348e79034a645e5519e8640a471c792",
+              "bytes": 76821
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/INDICE-PRIMARIAS-E-D.md",
+              "git_blob": "7d44ca4b2afaf179c5f5d63dedad806d84e72748",
+              "bytes": 10858
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/INDICE-SECUNDARIAS.md",
+              "git_blob": "422ebc564cd5fbcca2a03911378f74d02532a6c5",
+              "bytes": 11404
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P01.md",
+              "git_blob": "cb3b5eeed2f48fb62f75fa97c944fb1be7ffafa3",
+              "bytes": 8897
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P02.md",
+              "git_blob": "bd9b9308852120f39edc991d35218f50c7e0c24c",
+              "bytes": 9002
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P03.md",
+              "git_blob": "110bbfae5301d634cb65261473fcd27bd6d12875",
+              "bytes": 8256
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P04.md",
+              "git_blob": "324dd056a2411510205259edda0b4461a8574ea6",
+              "bytes": 7909
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P05.md",
+              "git_blob": "fff5fa937d3a4a1796792a5043bb895a962866d0",
+              "bytes": 7468
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P06.md",
+              "git_blob": "a96065347e7fde18bd210d91846436808586e9b7",
+              "bytes": 8449
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P07.md",
+              "git_blob": "0eddb7cc10cfe39e011d7281c226309ba1b851b9",
+              "bytes": 8198
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P08.md",
+              "git_blob": "2a5fcc2eed0a8ff32a44d5cca0ebc2d1e3195650",
+              "bytes": 8894
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P09.md",
+              "git_blob": "d9e49231faf28281948e6ab3799469173d09be93",
+              "bytes": 8011
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P10.md",
+              "git_blob": "352a8fe70ba98450969a0f4a831d9cf96a863126",
+              "bytes": 9427
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P11.md",
+              "git_blob": "56bfbffbf58ac27073246587c0854c32551319ba",
+              "bytes": 8272
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P12.md",
+              "git_blob": "610517733df2f41b8452e76dc187e5d06f01a6d3",
+              "bytes": 10442
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P13.md",
+              "git_blob": "9d24decab00c27006ef3a529909e997919f27f33",
+              "bytes": 8735
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P14.md",
+              "git_blob": "9107d4f078ddf7e02033fafbb272bb05a1138cd3",
+              "bytes": 8768
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P15.md",
+              "git_blob": "dbca2e6c78c545f6f9f422423421e0361bdb9a5f",
+              "bytes": 7672
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P16.md",
+              "git_blob": "e201b3b825204ec640ab77e19b413b7d6b835330",
+              "bytes": 15414
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B01.md",
+              "git_blob": "990b2b4cd9e0f45de04f258ee3e75cf07238b9e7",
+              "bytes": 18778
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B02.md",
+              "git_blob": "2d901b731bf11180c9666d84a616e4f4857c9c66",
+              "bytes": 20287
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B03.md",
+              "git_blob": "660e5fc5305fa98375c6c43352e3e1d74aebe193",
+              "bytes": 18678
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B04.md",
+              "git_blob": "86e93af65b257113b22aae2bcbb7853680336777",
+              "bytes": 17830
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B05.md",
+              "git_blob": "41d5d62a4a9fd145523ba4f7ecbd70869d43b856",
+              "bytes": 18841
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B06.md",
+              "git_blob": "d3620d2eb64f371e38c3be771ae29b40604dca81",
+              "bytes": 17867
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-01.md",
+              "git_blob": "aabe5faadc06117f339da74f1ef0d8cf836b67fd",
+              "bytes": 19267
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-02.md",
+              "git_blob": "88c2cd82cb6f227bf55d645407e4130a21cfd2f0",
+              "bytes": 18356
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-03.md",
+              "git_blob": "f80f9dd13dc566ec9c5be2097b2dc41644c01c3c",
+              "bytes": 18056
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-04.md",
+              "git_blob": "e16c76a47dff97c0d1fe52a8e38a4c7f5f9e0dfa",
+              "bytes": 17343
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-05.md",
+              "git_blob": "fac36c1523d36556f016b27c00feb267cb0738ff",
+              "bytes": 17880
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-06.md",
+              "git_blob": "b209bc72af4f3f3139ec8e092ee659132d5315c1",
+              "bytes": 19772
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-01.md",
+              "git_blob": "5d001346ba6622caa4bb0e25f91c0f7125b907a5",
+              "bytes": 16309
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-02.md",
+              "git_blob": "72faab06265ebce311680c1630187b56b213bb7a",
+              "bytes": 15316
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-03.md",
+              "git_blob": "b33bc355a60a116313a141cad378209d56354a56",
+              "bytes": 14824
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-04.md",
+              "git_blob": "7933c90de5ed176671a95dfd9e39171311ddf7ec",
+              "bytes": 15691
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B4-A.md",
+              "git_blob": "e7d1a3663366fbf5cda484eec3be09a570d406fd",
+              "bytes": 15253
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B4-B.md",
+              "git_blob": "8e40d46cbcd8ba8c2b69f67a9591567c06d46290",
+              "bytes": 19679
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S01.md",
+              "git_blob": "cdcae9ec10ae8dc5ed4176fdc8a0b668de4341e4",
+              "bytes": 24864
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S02.md",
+              "git_blob": "4f5e42bb43adebcdd7b0fd08072f4058d413e0d3",
+              "bytes": 19394
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S03.md",
+              "git_blob": "d67d0e244c636fe1edd6761eab1560d68c556f84",
+              "bytes": 19670
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S04.md",
+              "git_blob": "b473f4631516010aea1ddcf947d83a62932294f3",
+              "bytes": 18115
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S05.md",
+              "git_blob": "193e9aa5f5ff7b3d08da532a61833197e253e725",
+              "bytes": 22357
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S06.md",
+              "git_blob": "72b2a5b09aa76fd60a4a7d31693f82aae8447d67",
+              "bytes": 22132
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S07.md",
+              "git_blob": "62b1de1c5f633652d0e5221bd1df2e69675161d0",
+              "bytes": 6242
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S08.md",
+              "git_blob": "1ed184eea32b6b98d961f85a7b2855efed3b5d32",
+              "bytes": 6509
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S09.md",
+              "git_blob": "166bcd187c8acf1786db964160c41bc0bcbeb6e1",
+              "bytes": 19969
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S10.md",
+              "git_blob": "db950e18d7afa5e8406a3a1eddb5755a286e8b98",
+              "bytes": 22298
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S11.md",
+              "git_blob": "a78331a648cfd22674d5b84a75ebb3c6af77f413",
+              "bytes": 24993
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S12.md",
+              "git_blob": "7227b5acb3f705006c6455af819181bba67aab76",
+              "bytes": 21180
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV1.md",
+              "git_blob": "6acbae8afcba047950dc560c2f27af5eb7868f90",
+              "bytes": 5599
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV2.md",
+              "git_blob": "1f5355e0385d0711544d65fca747876fa41db73b",
+              "bytes": 5298
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV3.md",
+              "git_blob": "f1bdaa95f991316e69047efcc80343ad8913cfa9",
+              "bytes": 5251
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV4.md",
+              "git_blob": "d93ec385acd542a032015fef1763de4e08333415",
+              "bytes": 5261
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV5.md",
+              "git_blob": "9000b702b882e5b5acd4d0650bf2e5baa7d9a753",
+              "bytes": 5286
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV6.md",
+              "git_blob": "88db02f1050f436c68e947c2753824251e27a377",
+              "bytes": 5297
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV7.md",
+              "git_blob": "d654745cae6ff8704e46ff64d38f22264840d977",
+              "bytes": 5441
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N1.md",
+              "git_blob": "efa01d15a9cc0fb68e2fa74ae82e33c5af70f29b",
+              "bytes": 8162
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N2.md",
+              "git_blob": "741952a899835a758bc355c328f370620582ba38",
+              "bytes": 6881
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N3.md",
+              "git_blob": "fa6964cc61f65d6adbceb4b248c4a7c3a5c8f83b",
+              "bytes": 6675
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N4.md",
+              "git_blob": "0f02d40ec464b2f23cdedf98fb3b21a39c883812",
+              "bytes": 5364
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/PORTO-COLINAS.md",
+              "git_blob": "1d8952e715966f005d9dbb5bb5acabd85a380ac5",
+              "bytes": 5572
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/SETORES-INFERIORES.md",
+              "git_blob": "227fd86c6660f242f256f39cb1d2707629920831",
+              "bytes": 5769
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/preparacao/CONDUCAO-ADAPTATIVA.md",
+              "git_blob": "a5cf5323e05e1090ecf73db2355fac0132bd91b7",
+              "bytes": 6423
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/preparacao/HORIZONTE.md",
+              "git_blob": "fe125dd51ce2b73d0ea8747c5979fc96440038cf",
+              "bytes": 4330
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R05/material/preparacao/INTERFACES-VISUAIS.md",
+              "git_blob": "f6ff74378eecc312d956f5d47b8033eca749b950",
+              "bytes": 6252
+            }
+          ],
+          "accepted_for_integration": false,
+          "partial": true,
+          "summary": "59 recortes materializados (16 primárias, 30 secundárias, 13 documentais D), 28 CAP, matéria Atlas/Núcleos, índices, horizonte e condução adaptativa. Nenhuma publicação canônica, identidade nova ou recibo oficial. Conciliação individual necessária e publicação protegida pendentes."
+        },
+        "result": "Devolução parcial à central, não integrada. Falha DNS impede checkout íntegro e escritor oficial em Chat; conciliação semântica localizada residual não certificada. Work apenas publicação técnica após central delimitar bytes e autoridade. Sem novo lote, mídia, homologação ou narração."
       }
     ],
     "capacity_reservations": [
