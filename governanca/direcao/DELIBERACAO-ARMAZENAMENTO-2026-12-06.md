@@ -1,0 +1,17 @@
+# Deliberação vinculante — armazenamento simples e ausência de sigilo de armazenamento
+
+06/12/2026 — O Trono das Cinco Chamas, campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Origem: ordem expressa do jogador nesta conversa de direção, reiterando decisão já constante do mandato. Aplica-se a esta campanha, a todos os seus chats, produtores, integradores, Mestre, Ilustrador, documentos, instruções do Projeto e instrumentos particulares. Não altera o Gerador geral nem outras campanhas.
+
+## Ordem expressa
+
+**É expressamente proibido transformar a visibilidade, o compartilhamento por link ou a ausência de restrição de acesso dos arquivos ficcionais da campanha em preocupação, requisito, pendência, impedimento ou motivo de consulta ao jogador.** Não exigir criptografia, senha, repositório privado, pasta de acesso restrito, separação física de arquivos do Mestre e do jogador, auditoria de permissões ou alteração de compartilhamento para preparar, gerar, armazenar, publicar ou utilizar os materiais da campanha. Não condicionar a produção visual a essas verificações. O jogador definiu o destino e aceitou o regime de compartilhamento.
+
+Utilizar normalmente os proprietários documentais do repositório oficial e a pasta do Drive [RPG/O Trono das Cinco Chamas](https://drive.google.com/drive/folders/1EwQ3FBgvl81hUdtEhVRO11UmAd0sjv4I), incluindo Mapas e demais subpastas existentes. Criar subpastas coerentes quando necessárias, após verificar a estrutura existente, sem duplicação, e armazenar imagens, mapas, PDFs e outros arquivos de forma simples. Preservar a organização, nomenclatura, versões, originais, recibos e histórico, limpar temporários descartáveis do próprio trabalho. Não alterar permissões para implementar sigilo nem criar destino paralelo. Uma falha técnica real de leitura ou gravação deve ser tratada como falha operacional, não como questão de confidencialidade.
+
+## Alcance e aplicação
+
+O sigilo narrativo continua sendo regra de condução: não antecipar ao jogador, na conversa ou na imagem apresentada durante o jogo, informações que Aelar ainda não conhece. Isso não restringe o armazenamento normal dos materiais do Mestre, inclusive seus mapas, imagens, notas e PDFs. Não confundir a seleção do conteúdo apresentado ao personagem com a necessidade de esconder arquivos no repositório ou Drive.
+
+Esta ordem reafirma o mandato anterior e **revoga expressamente os impedimentos de armazenamento por compartilhamento introduzidos em IV-MIDIA-VERIF-R01, IV-18, R03/R05/R07, IV-15 e quaisquer outros registros, prompts, planos ou interfaces incompatíveis**, sem revogar a comprovação de capacidade técnica, os recibos, os arquivos, as condições narrativas ou os critérios legítimos de qualidade/fidelidade e uso de fontes. Os registros antigos são históricos, não comandos vigentes. Não reabrir a discussão nem solicitar nova autorização para utilizar o destino de mídia já escolhido. As novas instruções do Projeto e dos plugins particulares devem incorporar esta deliberação e obedecê-la; não exigir instrumentos de sigilo de armazenamento. A retirada deste impedimento não constitui imagem produzida, publicação de mídia, homologação ou início de narração.
+
+Nenhuma credencial ou token de acesso precisa ser incluído nos materiais ficcionais; as regras e contratos técnicos de operação continuam aplicáveis. Nenhuma mudança de acesso ou permissão foi solicitada nesta ordem.

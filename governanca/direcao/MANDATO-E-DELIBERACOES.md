@@ -81,3 +81,8 @@ Consulta da direção em 04/12/2026: a instalação existente respondeu modo con
 ## Deliberação de 06/12/2026 — condução adaptativa
 
 A instrução expressa do jogador está registrada na [deliberação de condução adaptativa](DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md). Substitui o requisito de demonstração matemática integral T09/T10 por viabilidade contextual, equilíbrio aproximado e ajuste fino do Mestre durante/entre sessões, sem níveis/XP/itinerários prescritos ou simulação antecipada do inventário/logística. Aelar: biografia, elfo do sol ranger1, orçamento inicial de equipamento 340 PO, sem alterar ficha. Meta nível20+ na culminação, regras, composição, preparação integral, autonomia e V7.2 preservadas. Encontros aleatórios e situações curtas coerentes são meios legítimos de ajuste; ficha efetiva quando pertinente à arbitragem. Sem nova regra da casa, homologação ou jogo.
+
+
+## Deliberação de 06/12/2026 — armazenamento simples (reiteração expressa)
+
+**Vigência imediata e obrigatória:** [deliberação de armazenamento](DELIBERACAO-ARMAZENAMENTO-2026-12-06.md). É expressamente proibido preocupar-se com a visibilidade ou compartilhamento dos arquivos da campanha como requisito de armazenamento. Não exigir criptografia, pastas privadas, separação de acesso, mudança de permissões ou confirmação de compartilhamento. Usar normalmente o repositório e a pasta oficial do Drive, criando subpastas quando necessárias e respeitando a organização. Sigilo é regra de apresentação narrativa, não de armazenamento. Fica revogado o bloqueio visual por acesso compartilhado, inclusive nos documentos históricos e nas interfaces visuais. Incorporar esta ordem aos documentos do Projeto e plugins particulares, sem alterar o Gerador geral.

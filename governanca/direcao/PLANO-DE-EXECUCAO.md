@@ -145,3 +145,8 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Recepção da publicação e documentos operacionais — 06/12/2026
 
 [Recepção IV-15](LOTE-IV-15-RECEBIMENTO.md) confirma R07 (66 alvos, 59 identidades novas, 10 recibos materiais e 1 devolução). Preservar condições locais; não republicar ou reabrir preparação. Controle de acesso de mídia ainda anyone:writer em RPG/campanha/Mapas; aguardar autorização de destino restrito. [V-19-DOC-R01](PROMPT-V-19-DOC-R01.md) liberada para textos operacionais finais independentes, antes da publicação técnica e plugins; Chat padrão. Etapas 20–21, homologação e jogo não liberados.
+
+
+## Reiteração da ordem de armazenamento — 06/12/2026
+
+[Deliberação vinculante](DELIBERACAO-ARMAZENAMENTO-2026-12-06.md) prevalece sobre referências históricas a destino restrito ou bloqueio por compartilhamento. Usar normalmente a pasta oficial e suas subpastas; não exigir criptografia, alteração de acesso ou nova confirmação do jogador. Produção visual depende apenas das necessidades e condições técnicas e materiais legítimas, não do sigilo de armazenamento. Incorporar a ordem às instruções do Projeto e plugins particulares. Nenhuma nova reserva ou produção de mídia é constituída por este registro; preservar a reserva documental vigente.
