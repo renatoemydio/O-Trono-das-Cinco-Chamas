@@ -10,3 +10,6 @@ Início efetivo em 06/12/2026, ponta 5ebb6d7854f531c9e875279c33e8cb00e8744318 (b
 
 ## Checkpoint 03 — fechamento dirigido, 06/12/2026
 Ordem PROMPT-14-N1-FECHAMENTO.md, corte d0c63f3d4b72271c53e6ac94b146a02aa7ee62c0, reserva ativa e HEAD 7cf3b5da3a2214458d87bb61835f8e98883f90da verificados; três produtos anteriores preservados por blobs da fila. `04-AREAS-DE-INTERESSE-E-GRAFO.md`: conclusão textual das letras, subchaves, cinco depósitos, topologia dirigida e correções localizadas; GUA f52–58 e recortes de M1 visualmente conferidos nesta retomada, hashes dos originais coincidentes. N sem marca confirmada; mapa completo não reproduzido. 12-D/06 a1370a60fb36a2bd1b25ddcdafaf43bd32cf451d recuperado e prevalece nas correções. Próximo corte estrito: anexo de regras/deltas, XP, contraprovas e parecer. Sem jogo ou escrita canônica.
+
+## Checkpoint 04a — regras e perigos
+`05-REGRAS-E-CONVERSOES.md`: adjudicação ambiental, portais, retificações e armadilhas AP com cálculos e limites. Ponta 82da060af596dc836da3e090109877a87305c7db; reserva e 04 verificados. Não se presume aceite das diferenças de efeito; próximo anexo deltas/tipos/itens e XP, contraprovas e parecer.
