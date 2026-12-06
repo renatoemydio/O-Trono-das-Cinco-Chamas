@@ -111,11 +111,11 @@
       "ordinal": 5,
       "properties": {
         "Classe": "Aventuras",
-        "Conferência": "fila inicial vazia",
+        "Conferência": "IV-INT-R07:aventuras-primarias; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "AVT",
-        "Próximo disponível": "1",
+        "Próximo disponível": "17",
         "Situação": "Livre",
-        "Último emitido": "0"
+        "Último emitido": "16"
       },
       "raw_values": null,
       "property_values": {},
@@ -123,7 +123,30 @@
         "source_key": "git:controle/numeracao/AVT.md",
         "path": "controle/numeracao/AVT.md"
       },
-      "operational_history": []
+      "operational_history": [
+        {
+          "cause": "IV-INT-R07:aventuras-primarias",
+          "author": "Operador IV-INT-R07 — publicação protegida em Work comprovado",
+          "authorization": "Ato IV-14 e ordem IV-INT-R07, 06/12/2026. https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/8b361702e0fd299d3e2327492a59f5c3a36bc61f/governanca/direcao/LOTE-IV-14-AUTORIZACAO.md",
+          "expected_commit": "925b2c2485593fb1f031d200296abd3a212c5b27",
+          "before": {
+            "Classe": "Aventuras",
+            "Conferência": "fila inicial vazia",
+            "Prefixo": "AVT",
+            "Próximo disponível": "1",
+            "Situação": "Livre",
+            "Último emitido": "0"
+          },
+          "after": {
+            "Classe": "Aventuras",
+            "Conferência": "IV-INT-R07:aventuras-primarias; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "AVT",
+            "Próximo disponível": "17",
+            "Situação": "Livre",
+            "Último emitido": "16"
+          }
+        }
+      ]
     },
     {
       "ordinal": 6,
