@@ -1,0 +1,27 @@
+# LOTE-IV-08-RECEBIMENTO — conciliação transversal e prova global única
+
+06/12/2026. Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Corte 5c2779dee2239507e33585aa9d8d7e105e06cd6f, árvore 0fa21ed071fa18091f42b98bec0835d2297365c7, autorização acb3db56daa516fd6d4aff0695160d34414a7d8e. Conferidos os 14 registros, árvore completa não truncada, dez provas/pareceres locais, quatro pareceres visuais, estrutura e contagem das matrizes JSON/TSV. Comparação de 51 commits: 151 caminhos exclusivamente nos 14 prefixos autorizados, 137 novos produtos e 14 registros modificados, sem exclusão ou mudança de produtos predecessores/proprietários. Não se alega revisão exaustiva de fichas, mapas, fontes, cálculos ou semântica de todas páginas. [Manifesto de recepção](../../preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json).
+
+| Reserva | Produtos | Linhas | Limites e entrega |
+| --- | ---: | ---: | --- |
+| [IV-17-A-R01](../../preparacao/producao/integracoes/IV-17/A/REGISTRO.md) | 11 | 317 | Quatro páginas primárias; efetivos, perfis singulares, geometria/retorno, capacidade e água/abrigo de inverno localizados. |
+| [IV-17-B1-R01](../../preparacao/producao/integracoes/IV-17/B1/REGISTRO.md) | 10 | 267 | Quatro páginas primárias e complemento B2; fichas comuns, mecanismos singulares, casco/colisão, implantação e percurso. |
+| [IV-17-B2-R01](../../preparacao/producao/integracoes/IV-17/B2/REGISTRO.md) | 8 | 163 | Três páginas primárias; Q8/Q13, implantação, fichas compartilhadas, viagens externas e prova global. |
+| [IV-17-C-R01](../../preparacao/producao/integracoes/IV-17/C/REGISTRO.md) | 11 | 281 | Cinco páginas primárias; retenções específicas de fichas, dispositivos, posições/medidas, mecanismos; seleção preservada. |
+| [IV-17-D1-R01](../../preparacao/producao/integracoes/IV-17/D1/REGISTRO.md) | 17 | 775 | Três níveis, grafo, 70 chaves e letras; fichas/variantes, hidráulica, dispositivos, cartografia fina retidos. |
+| [IV-17-D2-R01](../../preparacao/producao/integracoes/IV-17/D2/REGISTRO.md) | 14 | 104 | Sete AV e três páginas de setores; interfaces D1, mecânica, implantação e acesso/retorno; sem planta inventada. |
+| [IV-17-S1-R01](../../preparacao/producao/integracoes/IV-17/S1/REGISTRO.md) | 16 | 36 | Doze secundárias; oferta inicial, implantação transversal, deslocamento/custo e T10. |
+| [IV-17-S2-R01](../../preparacao/producao/integracoes/IV-17/S2/REGISTRO.md) | 10 | 23 | Seis secundárias; habitat/implantação B4-B retido, retornos condicionais. |
+| [IV-17-S3-R01](../../preparacao/producao/integracoes/IV-17/S3/REGISTRO.md) | 11 | 36 | Seis secundárias altas; 26 ND condicionais, prova global não demonstrada. |
+| [IV-17-S4-R01](../../preparacao/producao/integracoes/IV-17/S4/REGISTRO.md) | 10 | 36 | Seis secundárias altas; retenções de implantação, acesso, ecologia e oposição. |
+| [IV-18-ATLAS-R01](../../preparacao/producao/unidades/IV-18-ATLAS/REGISTRO.md) | 4 | — | Quatro matrizes, sete recortes, briefs territoriais/urbanos, derivação; direitos e geometria dependentes. |
+| [IV-18-AGENTES-R01](../../preparacao/producao/unidades/IV-18-AGENTES/REGISTRO.md) | 6 | — | 15 identidades oficiais e Aelar, correspondências IV-12/16, vinte referências de tipo e complemento individual; aparência de Aelar pendente. |
+| [IV-18-CENARIOS-R01](../../preparacao/producao/unidades/IV-18-CENARIOS/REGISTRO.md) | 5 | — | 46/46 briefs, matrizes e derivação, condições de geometria/direitos/estado. |
+| [IV-18-D-R01](../../preparacao/producao/unidades/IV-18-D/REGISTRO.md) | 4 | — | Quatro matrizes, sete AV, ambientes e profundezas documentadas; gates D1/D2. |
+
+118 produtos de conciliação; 2.038 linhas heterogêneas, inclusive retenções, duplicidades, cardinalidade aberta e não-prêmios, não desafios disponíveis nem XP. 19 produtos visuais, preparação documental concluída/devolvida, sem ativos. Encerradas as 14 reservas produtoras com ressalvas; não repetir revisão geral. 16/16 primárias, 30/30 secundárias e D documentadas materialmente desenvolvidas, não prontas. P1 global parcial. 
+
+## Autorização
+Uma única reserva Chat **IV-INT-R03**, integração transversal documental e prova global T09/T10/Q8/Q13 e implantação. Propostas materiais recuperáveis por proprietário, conciliação de fichas/aliases/deltas e inventário único; sem publicação canônica nesta reserva. Preservar seleção, D facultativa, ficha, 15 identidades, 1372, 3.5 e autonomia. Não reabrir pesquisa/concepção/produção geral ou I/10 indisponível por rotina. Prova global conforme 06C/03, 08/04 §§8–9: duas famílias, ao menos uma via concreta de 190.000 antes de culminação possível sem D/B9/forma divina, 85.000 na faixa alta, +20.000 só se épico comprovável; nível/divisor real, chaves distintas, calendário, acesso, recursos/custo, contraprovas. Não decretar vitória, XP ou roteiro. Se insuficiente, corrigir dentro do acervo e das 30, ou devolver déficit demonstrado e decisão específica, sem alterar composição. Central recebe e decide publicação pelos contratos e recibos, depois produção visual conforme dependências. Capacidade de mídia comprovada, ressalva anyone:writer e direitos/destinos preservada; não alterar permissões. Aparência pessoal de Aelar não inventar. Sem P5 final, 19–21, homologação ou jogo. Chat padrão; Work só impedimento concreto delimitado após alternativas em Chat.
+
+[Ordem](PROMPT-IV-INT-R03.md), [registro](../../preparacao/producao/integracoes/IV-INT-R03/REGISTRO.md), [fila](../../preparacao/producao/FILA-CICLO-IV.json).

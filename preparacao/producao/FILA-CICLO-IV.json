@@ -35,14 +35,25 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "conciliacao-preparatoria",
-    "condition": "IV-07: 6 novos produtos, três R02 encerradas; 16 primárias, 30 secundárias, N1–3 e AV7/7 e profundezas documentadas materialmente desenvolvidos, sem prontidão. P4 narrativa recebida, ressalvas localizadas. Dez reservas propositivas IV-17 em prefixos distintos e quatro IV-18 de preparação de referências/briefs, sem geração de mídia. Central integradora única. T09/T10, Q8, publicação proprietária, lacunas concretas e sigilo/controle de acesso são gates; sem homologação/jogo."
+    "state": "conciliacao-transversal",
+    "condition": "IV-08: 137 produtos, 14 devoluções; IV-INT-R03 única reserva. Sem publicação canônica, geração definitiva, P5 final, 19–21, homologação ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "central de direção",
+    "active_owner": "Integrador IV-INT-R03 — conciliação transversal e prova global",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": null,
+    "reservation": {
+      "id": "IV-INT-R03",
+      "owner": "Integrador IV-INT-R03 — conciliação transversal e prova global",
+      "base_revision": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+      "date": "2026-12-06",
+      "scope": "Integração documental única de IV-17, prova T09/T10/Q8/Q13 e implantação, manifesto para futura publicação; sem publicação canônica.",
+      "authorization": "governanca/direcao/PROMPT-IV-INT-R03.md",
+      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R03/",
+      "state": "reservado",
+      "dependency_gate": "14 devoluções recebidas; prova global e decisão da central antes de publicação oficial, produção visual, 19–21, homologação.",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R03/REGISTRO.md"
+    },
     "last_reservation": {
       "id": "IV-INT-R02",
       "owner": "Integrador IV-INT-R02 — consolidação regional e rotas",
@@ -65,7 +76,7 @@
       {
         "id": "IV-17-A-R01",
         "owner": "Conciliador IV-17-A-R01",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
         "scope": "P02/P04/P06/P07 e elenco IV-12-A; integração de A1–8 e apêndices pertinentes.",
@@ -80,14 +91,29 @@
         "authorization": "governanca/direcao/PROMPT-17-A.md",
         "role": "produção de propostas de integração, sem autoridade de integração canônica",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-17/A/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-17/A/REGISTRO.md",
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "fde9bba164c4a39de97aa0ff31a98a72ab760e54"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "result": "Devolução propositiva com ressalvas recebida; Quatro páginas primárias; efetivos, perfis singulares, geometria/retorno, capacidade e água/abrigo de inverno localizados.",
+        "delivery": {
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "fde9bba164c4a39de97aa0ff31a98a72ab760e54",
+          "new_products": 11,
+          "inventory_rows": 317,
+          "accepted_for_integration": true,
+          "partial": true,
+          "manifest": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+          "summary": "Quatro páginas primárias; efetivos, perfis singulares, geometria/retorno, capacidade e água/abrigo de inverno localizados."
         }
       },
       {
         "id": "IV-17-B1-R01",
         "owner": "Conciliador IV-17-B1-R01",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
         "scope": "P08/P10/P12/P13 e elenco IV-12-B compartilhado, B1–5.",
@@ -102,14 +128,29 @@
         "authorization": "governanca/direcao/PROMPT-17-B1.md",
         "role": "produção de propostas de integração, sem autoridade de integração canônica",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-17/B1/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-17/B1/REGISTRO.md",
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "f7ed52a74e997c8615329cce1b9a1ad2a4eae7fc"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "result": "Devolução propositiva com ressalvas recebida; Quatro páginas primárias e complemento B2; fichas comuns, mecanismos singulares, casco/colisão, implantação e percurso.",
+        "delivery": {
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "f7ed52a74e997c8615329cce1b9a1ad2a4eae7fc",
+          "new_products": 10,
+          "inventory_rows": 267,
+          "accepted_for_integration": true,
+          "partial": true,
+          "manifest": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+          "summary": "Quatro páginas primárias e complemento B2; fichas comuns, mecanismos singulares, casco/colisão, implantação e percurso."
         }
       },
       {
         "id": "IV-17-B2-R01",
         "owner": "Conciliador IV-17-B2-R01",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
         "scope": "P14/P15/P16, B6–9, culminação, itens, implantação e interface com IV-12-B.",
@@ -122,14 +163,29 @@
         "authorization": "governanca/direcao/PROMPT-17-B2.md",
         "role": "produção de propostas de integração, sem autoridade de integração canônica",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-17/B2/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-17/B2/REGISTRO.md",
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "be35eed455e450132dd4b63aa07967f3e7956ffc"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "result": "Devolução propositiva com ressalvas recebida; Três páginas primárias; Q8/Q13, implantação, fichas compartilhadas, viagens externas e prova global.",
+        "delivery": {
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "be35eed455e450132dd4b63aa07967f3e7956ffc",
+          "new_products": 8,
+          "inventory_rows": 163,
+          "accepted_for_integration": true,
+          "partial": true,
+          "manifest": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+          "summary": "Três páginas primárias; Q8/Q13, implantação, fichas compartilhadas, viagens externas e prova global."
         }
       },
       {
         "id": "IV-17-C-R01",
         "owner": "Conciliador IV-17-C-R01",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
         "scope": "P01/P03/P05/P09/P11 e elenco IV-12-C, sem revelar seleção ao jogador.",
@@ -145,14 +201,29 @@
         "authorization": "governanca/direcao/PROMPT-17-C.md",
         "role": "produção de propostas de integração, sem autoridade de integração canônica",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-17/C/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-17/C/REGISTRO.md",
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "bb5e3b3d05dde86629ef7857de221fb3f61cffdc"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "result": "Devolução propositiva com ressalvas recebida; Cinco páginas primárias; retenções específicas de fichas, dispositivos, posições/medidas, mecanismos; seleção preservada.",
+        "delivery": {
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "bb5e3b3d05dde86629ef7857de221fb3f61cffdc",
+          "new_products": 11,
+          "inventory_rows": 281,
+          "accepted_for_integration": true,
+          "partial": true,
+          "manifest": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+          "summary": "Cinco páginas primárias; retenções específicas de fichas, dispositivos, posições/medidas, mecanismos; seleção preservada."
         }
       },
       {
         "id": "IV-17-D1-R01",
         "owner": "Conciliador IV-17-D1-R01",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
         "scope": "N1/N2/N3, grafo das folhas e IV-12-D, agentes compartilhados.",
@@ -166,14 +237,29 @@
         "authorization": "governanca/direcao/PROMPT-17-D1.md",
         "role": "produção de propostas de integração, sem autoridade de integração canônica",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-17/D1/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-17/D1/REGISTRO.md",
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "4bee6eef595df6f00470b46a280f995d912560d4"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "result": "Devolução propositiva com ressalvas recebida; Três níveis, grafo, 70 chaves e letras; fichas/variantes, hidráulica, dispositivos, cartografia fina retidos.",
+        "delivery": {
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "4bee6eef595df6f00470b46a280f995d912560d4",
+          "new_products": 17,
+          "inventory_rows": 775,
+          "accepted_for_integration": true,
+          "partial": true,
+          "manifest": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+          "summary": "Três níveis, grafo, 70 chaves e letras; fichas/variantes, hidráulica, dispositivos, cartografia fina retidos."
         }
       },
       {
         "id": "IV-17-D2-R01",
         "owner": "Conciliador IV-17-D2-R01",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
         "scope": "Sete aventuras próprias e PROFUNDO, interfaces com os níveis, sem duplicar D1.",
@@ -185,14 +271,29 @@
         "authorization": "governanca/direcao/PROMPT-17-D2.md",
         "role": "produção de propostas de integração, sem autoridade de integração canônica",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-17/D2/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-17/D2/REGISTRO.md",
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "5883c0e858eb2835d3bc24a02171a6bdd9a29364"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "result": "Devolução propositiva com ressalvas recebida; Sete AV e três páginas de setores; interfaces D1, mecânica, implantação e acesso/retorno; sem planta inventada.",
+        "delivery": {
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "5883c0e858eb2835d3bc24a02171a6bdd9a29364",
+          "new_products": 14,
+          "inventory_rows": 104,
+          "accepted_for_integration": true,
+          "partial": true,
+          "manifest": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+          "summary": "Sete AV e três páginas de setores; interfaces D1, mecânica, implantação e acesso/retorno; sem planta inventada."
         }
       },
       {
         "id": "IV-17-S1-R01",
         "owner": "Conciliador IV-17-S1-R01",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
         "scope": "B1/B2, seis + seis pacotes, níveis indicativos 1–7.",
@@ -206,14 +307,29 @@
         "authorization": "governanca/direcao/PROMPT-17-S1.md",
         "role": "produção de propostas de integração, sem autoridade de integração canônica",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-17/S1/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-17/S1/REGISTRO.md",
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "629cff76d392b1ce955a480061fadde3ba327eea"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "result": "Devolução propositiva com ressalvas recebida; Doze secundárias; oferta inicial, implantação transversal, deslocamento/custo e T10.",
+        "delivery": {
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "629cff76d392b1ce955a480061fadde3ba327eea",
+          "new_products": 16,
+          "inventory_rows": 36,
+          "accepted_for_integration": true,
+          "partial": true,
+          "manifest": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+          "summary": "Doze secundárias; oferta inicial, implantação transversal, deslocamento/custo e T10."
         }
       },
       {
         "id": "IV-17-S2-R01",
         "owner": "Conciliador IV-17-S2-R01",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
         "scope": "B3/B4, quatro + duas, níveis indicativos 8–14.",
@@ -227,14 +343,29 @@
         "authorization": "governanca/direcao/PROMPT-17-S2.md",
         "role": "produção de propostas de integração, sem autoridade de integração canônica",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-17/S2/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-17/S2/REGISTRO.md",
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "e62f6be5f6e91cf6856c46b77ab2f3d76e0fda14"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "result": "Devolução propositiva com ressalvas recebida; Seis secundárias; habitat/implantação B4-B retido, retornos condicionais.",
+        "delivery": {
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "e62f6be5f6e91cf6856c46b77ab2f3d76e0fda14",
+          "new_products": 10,
+          "inventory_rows": 23,
+          "accepted_for_integration": true,
+          "partial": true,
+          "manifest": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+          "summary": "Seis secundárias; habitat/implantação B4-B retido, retornos condicionais."
         }
       },
       {
         "id": "IV-17-S3-R01",
         "owner": "Conciliador IV-17-S3-R01",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
         "scope": "B5 S01–S06, subunidades IV-16-B5.1/2.",
@@ -247,14 +378,29 @@
         "authorization": "governanca/direcao/PROMPT-17-S3.md",
         "role": "produção de propostas de integração, sem autoridade de integração canônica",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-17/S3/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-17/S3/REGISTRO.md",
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "00aac61dd241c7577357e94ec192eb504420103e"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "result": "Devolução propositiva com ressalvas recebida; Seis secundárias altas; 26 ND condicionais, prova global não demonstrada.",
+        "delivery": {
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "00aac61dd241c7577357e94ec192eb504420103e",
+          "new_products": 11,
+          "inventory_rows": 36,
+          "accepted_for_integration": true,
+          "partial": true,
+          "manifest": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+          "summary": "Seis secundárias altas; 26 ND condicionais, prova global não demonstrada."
         }
       },
       {
         "id": "IV-17-S4-R01",
         "owner": "Conciliador IV-17-S4-R01",
-        "state": "reservado",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
         "scope": "B5 S07–S12, subunidades IV-16-B5.3/4.",
@@ -267,12 +413,27 @@
         "authorization": "governanca/direcao/PROMPT-17-S4.md",
         "role": "produção de propostas de integração, sem autoridade de integração canônica",
         "checkpoint": {
-          "state": "reservado",
-          "path": "preparacao/producao/integracoes/IV-17/S4/REGISTRO.md"
+          "state": "entregue",
+          "path": "preparacao/producao/integracoes/IV-17/S4/REGISTRO.md",
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "18b9c79414a26409d4538261bc16f5fc0074569a"
+        },
+        "date_closed": "2026-12-06",
+        "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "result": "Devolução propositiva com ressalvas recebida; Seis secundárias altas; retenções de implantação, acesso, ecologia e oposição.",
+        "delivery": {
+          "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "record_git_blob": "18b9c79414a26409d4538261bc16f5fc0074569a",
+          "new_products": 10,
+          "inventory_rows": 36,
+          "accepted_for_integration": true,
+          "partial": true,
+          "manifest": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+          "summary": "Seis secundárias altas; retenções de implantação, acesso, ecologia e oposição."
         }
       }
     ],
-    "preparation_rule": "IV-17: recortes propositivos exclusivos; central mantém active_owner, nenhum produtor é integrador canônico. Depois de recepção, conciliar deltas cruzados e prova global T09/T10/Q8, designar integrador único de publicação por contrato; não liberar etapas seguintes automaticamente."
+    "preparation_rule": "IV-17 e IV-18: 14 reservas encerradas por devolução; IV-INT-R03 único integrador documental, prova global e proposta de publicação, sem escrita canônica. Central decide liberação posterior."
   },
   "isolation": {
     "branch": "main",
@@ -6130,20 +6291,13 @@
         "IV-09-ROTAS"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-18-ATLAS/",
-      "state": "reservado",
-      "reservation": {
-        "id": "IV-18-ATLAS-R01",
-        "owner": "Produtor IV-18-ATLAS-R01",
-        "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
-        "date": "2026-12-06",
-        "scope": "Planejamento material, seleção de referências e especificação dos ativos do recorte; sem geração de imagens ou gravação em mídia.",
-        "exclusive_path": "preparacao/producao/unidades/IV-18-ATLAS/",
-        "authorization": "governanca/direcao/PROMPT-18-ATLAS-PLANO.md",
-        "dependency_gate": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas."
-      },
+      "state": "entregue",
+      "reservation": null,
       "checkpoint": {
-        "state": "reservado",
-        "path": "preparacao/producao/unidades/IV-18-ATLAS/REGISTRO.md"
+        "state": "entregue",
+        "path": "preparacao/producao/unidades/IV-18-ATLAS/REGISTRO.md",
+        "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "record_git_blob": "cfaa2e19700ed3a04aba8763bcee7afe0aa8c3cc"
       },
       "delivery_criteria": "Estética C/SV-2.0, continuidade de identidade, fidelidade a fonte/época, validação escrita e recuperação antes de usar; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não revelar planta secreta, imagem não comprova fato; se faltam direitos/fonte não publicar ativo",
@@ -6153,9 +6307,54 @@
         "separação de acesso"
       ],
       "parallelism": "paralelo por famílias após identidades/situações específicas, sem produzir agora",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "record_git_blob": "cfaa2e19700ed3a04aba8763bcee7afe0aa8c3cc",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-18-ATLAS/01-MATRIZES-E-REFERENCIAS.md",
+            "git_blob": "2f455cba988b4e7a732bfce96049ec9588139cb1",
+            "bytes": 9387
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-ATLAS/02-BRIEFS-TERRITORIAIS.md",
+            "git_blob": "87014f8b733db859fd84ef55b2d0eb0dfd7fba17",
+            "bytes": 8932
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-ATLAS/03-BRIEFS-URBANOS.md",
+            "git_blob": "767faa528cce20a18a04e027c2d27caf3cba1582",
+            "bytes": 6826
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-ATLAS/04-DERIVACAO-ACESSO-E-COBERTURA.md",
+            "git_blob": "d11d864e735ee67f3cdce3503e5d20dd0b37da94",
+            "bytes": 16044
+          }
+        ],
+        "new_products": 4,
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "Preparação documental recebida, produção definitiva não liberada. Quatro matrizes, sete recortes, briefs territoriais/urbanos, derivação; direitos e geometria dependentes."
+      },
       "integrated_revision": null,
-      "next_step": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas."
+      "next_step": "Aguardar IV-INT-R03 e decisão da central sobre ativos/destino, direitos e acesso; não gerar/adotar mídia.",
+      "reservation_history": [
+        {
+          "id": "IV-18-ATLAS-R01",
+          "owner": "Produtor IV-18-ATLAS-R01",
+          "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+          "date": "2026-12-06",
+          "scope": "Planejamento material, seleção de referências e especificação dos ativos do recorte; sem geração de imagens ou gravação em mídia.",
+          "exclusive_path": "preparacao/producao/unidades/IV-18-ATLAS/",
+          "authorization": "governanca/direcao/PROMPT-18-ATLAS-PLANO.md",
+          "dependency_gate": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas.",
+          "state": "encerrada",
+          "date_closed": "2026-12-06",
+          "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "result": "Preparação documental recebida; sem ativos definitivos. Quatro matrizes, sete recortes, briefs territoriais/urbanos, derivação; direitos e geometria dependentes."
+        }
+      ]
     },
     {
       "id": "IV-18-AGENTES",
@@ -6181,20 +6380,13 @@
         "IV-12-CENTRAIS"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-18-AGENTES/",
-      "state": "reservado",
-      "reservation": {
-        "id": "IV-18-AGENTES-R01",
-        "owner": "Produtor IV-18-AGENTES-R01",
-        "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
-        "date": "2026-12-06",
-        "scope": "Planejamento material, seleção de referências e especificação dos ativos do recorte; sem geração de imagens ou gravação em mídia.",
-        "exclusive_path": "preparacao/producao/unidades/IV-18-AGENTES/",
-        "authorization": "governanca/direcao/PROMPT-18-AGENTES-PLANO.md",
-        "dependency_gate": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas."
-      },
+      "state": "entregue",
+      "reservation": null,
       "checkpoint": {
-        "state": "reservado",
-        "path": "preparacao/producao/unidades/IV-18-AGENTES/REGISTRO.md"
+        "state": "entregue",
+        "path": "preparacao/producao/unidades/IV-18-AGENTES/REGISTRO.md",
+        "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "record_git_blob": "ed053fe3332382389956d79537179a62ccd33764"
       },
       "delivery_criteria": "Estética C/SV-2.0, continuidade de identidade, fidelidade a fonte/época, validação escrita e recuperação antes de usar; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não revelar planta secreta, imagem não comprova fato; se faltam direitos/fonte não publicar ativo",
@@ -6204,9 +6396,64 @@
         "separação de acesso"
       ],
       "parallelism": "paralelo por famílias após identidades/situações específicas, sem produzir agora",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "record_git_blob": "ed053fe3332382389956d79537179a62ccd33764",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/01-REFERENCIAS-VISUAIS.md",
+            "git_blob": "a9094db8f9430b2d2f2a9ce0602f001b829f64a6",
+            "bytes": 4950
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/02-CENTRAIS-E-AELAR.md",
+            "git_blob": "5a7cb5c5fa1a648c91cdc5873ed81dbdb25ced88",
+            "bytes": 5797
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/03-CORRESPONDENCIAS-IV-12.md",
+            "git_blob": "5d5ac065af7b0839f1bfe3d620f6470a1799ce33",
+            "bytes": 12193
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/04-CORRESPONDENCIAS-IV-16.md",
+            "git_blob": "ae22650bf3dd4b086c72eff242be07163748e0d1",
+            "bytes": 12060
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/05-REUSO-ACEITE-E-ACESSO.md",
+            "git_blob": "d2bc2c972d23f73d0d9b259e8c82769c0ecfabb7",
+            "bytes": 8494
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/06-COMPLEMENTO-INDIVIDUAL-E-PROVENIENCIA.md",
+            "git_blob": "d8158e9186e6a6683eb4eb8b7adcf43c24c5c366",
+            "bytes": 12158
+          }
+        ],
+        "new_products": 6,
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "Preparação documental recebida, produção definitiva não liberada. 15 identidades oficiais e Aelar, correspondências IV-12/16, vinte referências de tipo e complemento individual; aparência de Aelar pendente."
+      },
       "integrated_revision": null,
-      "next_step": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas."
+      "next_step": "Aguardar IV-INT-R03 e decisão da central sobre ativos/destino, direitos e acesso; não gerar/adotar mídia.",
+      "reservation_history": [
+        {
+          "id": "IV-18-AGENTES-R01",
+          "owner": "Produtor IV-18-AGENTES-R01",
+          "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+          "date": "2026-12-06",
+          "scope": "Planejamento material, seleção de referências e especificação dos ativos do recorte; sem geração de imagens ou gravação em mídia.",
+          "exclusive_path": "preparacao/producao/unidades/IV-18-AGENTES/",
+          "authorization": "governanca/direcao/PROMPT-18-AGENTES-PLANO.md",
+          "dependency_gate": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas.",
+          "state": "encerrada",
+          "date_closed": "2026-12-06",
+          "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "result": "Preparação documental recebida; sem ativos definitivos. 15 identidades oficiais e Aelar, correspondências IV-12/16, vinte referências de tipo e complemento individual; aparência de Aelar pendente."
+        }
+      ]
     },
     {
       "id": "IV-18-CENARIOS",
@@ -6232,20 +6479,13 @@
         "IV-09-BASE"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-18-CENARIOS/",
-      "state": "reservado",
-      "reservation": {
-        "id": "IV-18-CENARIOS-R01",
-        "owner": "Produtor IV-18-CENARIOS-R01",
-        "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
-        "date": "2026-12-06",
-        "scope": "Planejamento material, seleção de referências e especificação dos ativos do recorte; sem geração de imagens ou gravação em mídia.",
-        "exclusive_path": "preparacao/producao/unidades/IV-18-CENARIOS/",
-        "authorization": "governanca/direcao/PROMPT-18-CENARIOS-PLANO.md",
-        "dependency_gate": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas."
-      },
+      "state": "entregue",
+      "reservation": null,
       "checkpoint": {
-        "state": "reservado",
-        "path": "preparacao/producao/unidades/IV-18-CENARIOS/REGISTRO.md"
+        "state": "entregue",
+        "path": "preparacao/producao/unidades/IV-18-CENARIOS/REGISTRO.md",
+        "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "record_git_blob": "2d24b6f18d86039daaf5ce6b93c7a64a41788d00"
       },
       "delivery_criteria": "Estética C/SV-2.0, continuidade de identidade, fidelidade a fonte/época, validação escrita e recuperação antes de usar; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não revelar planta secreta, imagem não comprova fato; se faltam direitos/fonte não publicar ativo",
@@ -6255,9 +6495,59 @@
         "separação de acesso"
       ],
       "parallelism": "paralelo por famílias após identidades/situações específicas, sem produzir agora",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "record_git_blob": "2d24b6f18d86039daaf5ce6b93c7a64a41788d00",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-18-CENARIOS/01-MATRIZES-E-REFERENCIAS.md",
+            "git_blob": "11651643b6cd2b3451ca6cf809633fe9826c948f",
+            "bytes": 14742
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-CENARIOS/02-BRIEFS-PRIMARIAS.md",
+            "git_blob": "8c6360adaec810cffdf905bb88205014cb04d99d",
+            "bytes": 12636
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-CENARIOS/03-BRIEFS-SECUNDARIAS-B1-B4.md",
+            "git_blob": "88a705128a6436313379b0c994ea81bf364d146e",
+            "bytes": 9376
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-CENARIOS/04-BRIEFS-SECUNDARIAS-B5.md",
+            "git_blob": "928f03a9ca67ec92cd7f66cb47a281a9bb5846d1",
+            "bytes": 7901
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-CENARIOS/05-DERIVACAO-ACESSO-E-COBERTURA.md",
+            "git_blob": "1cebeed5f363b5902454262d836c1ea50541ef55",
+            "bytes": 9723
+          }
+        ],
+        "new_products": 5,
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "Preparação documental recebida, produção definitiva não liberada. 46/46 briefs, matrizes e derivação, condições de geometria/direitos/estado."
+      },
       "integrated_revision": null,
-      "next_step": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas."
+      "next_step": "Aguardar IV-INT-R03 e decisão da central sobre ativos/destino, direitos e acesso; não gerar/adotar mídia.",
+      "reservation_history": [
+        {
+          "id": "IV-18-CENARIOS-R01",
+          "owner": "Produtor IV-18-CENARIOS-R01",
+          "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+          "date": "2026-12-06",
+          "scope": "Planejamento material, seleção de referências e especificação dos ativos do recorte; sem geração de imagens ou gravação em mídia.",
+          "exclusive_path": "preparacao/producao/unidades/IV-18-CENARIOS/",
+          "authorization": "governanca/direcao/PROMPT-18-CENARIOS-PLANO.md",
+          "dependency_gate": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas.",
+          "state": "encerrada",
+          "date_closed": "2026-12-06",
+          "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "result": "Preparação documental recebida; sem ativos definitivos. 46/46 briefs, matrizes e derivação, condições de geometria/direitos/estado."
+        }
+      ]
     },
     {
       "id": "IV-18-D",
@@ -6287,20 +6577,13 @@
         "IV-14-PROFUNDO"
       ],
       "exclusive_path": "preparacao/producao/unidades/IV-18-D/",
-      "state": "reservado",
-      "reservation": {
-        "id": "IV-18-D-R01",
-        "owner": "Produtor IV-18-D-R01",
-        "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
-        "date": "2026-12-06",
-        "scope": "Planejamento material, seleção de referências e especificação dos ativos do recorte; sem geração de imagens ou gravação em mídia.",
-        "exclusive_path": "preparacao/producao/unidades/IV-18-D/",
-        "authorization": "governanca/direcao/PROMPT-18-D-PLANO.md",
-        "dependency_gate": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas."
-      },
+      "state": "entregue",
+      "reservation": null,
       "checkpoint": {
-        "state": "reservado",
-        "path": "preparacao/producao/unidades/IV-18-D/REGISTRO.md"
+        "state": "entregue",
+        "path": "preparacao/producao/unidades/IV-18-D/REGISTRO.md",
+        "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "record_git_blob": "ca0736ceec18259e9b70e19d691ec7922ec87702"
       },
       "delivery_criteria": "Estética C/SV-2.0, continuidade de identidade, fidelidade a fonte/época, validação escrita e recuperação antes de usar; provas por fonte/revisão/página, inventário de cobertura, REGISTRO.md, pendências explícitas; revisão central e aceitação por proprietário, não por produtor",
       "risks_and_states": "não revelar planta secreta, imagem não comprova fato; se faltam direitos/fonte não publicar ativo",
@@ -6310,9 +6593,54 @@
         "separação de acesso"
       ],
       "parallelism": "paralelo por famílias após identidades/situações específicas, sem produzir agora",
-      "delivery": null,
+      "delivery": {
+        "review_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "record_git_blob": "ca0736ceec18259e9b70e19d691ec7922ec87702",
+        "products": [
+          {
+            "path": "preparacao/producao/unidades/IV-18-D/01-MATRIZES-E-RECORTES.md",
+            "git_blob": "cba23eb4d043b327e33f3b58bccfe61406b35cc9",
+            "bytes": 13066
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-D/02-AV-E-PLANTAS-INTERNAS.md",
+            "git_blob": "cbcbc8761e4e18862133c9c25f7b7e1f283b706c",
+            "bytes": 10960
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-D/03-AMBIENTES-E-PROFUNDO.md",
+            "git_blob": "ebeba89a629bddee905b5b44482e8eff1927c919",
+            "bytes": 13036
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-D/04-REUSO-QUALIDADE-E-COBERTURA.md",
+            "git_blob": "8e61b58c584e2c8d09472956d9b31849069fec25",
+            "bytes": 12144
+          }
+        ],
+        "new_products": 4,
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "Preparação documental recebida, produção definitiva não liberada. Quatro matrizes, sete AV, ambientes e profundezas documentadas; gates D1/D2."
+      },
       "integrated_revision": null,
-      "next_step": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas."
+      "next_step": "Aguardar IV-INT-R03 e decisão da central sobre ativos/destino, direitos e acesso; não gerar/adotar mídia.",
+      "reservation_history": [
+        {
+          "id": "IV-18-D-R01",
+          "owner": "Produtor IV-18-D-R01",
+          "base_revision": "2af3e8fd952a10dc5ccee77f82a3a9b312c83a52",
+          "date": "2026-12-06",
+          "scope": "Planejamento material, seleção de referências e especificação dos ativos do recorte; sem geração de imagens ou gravação em mídia.",
+          "exclusive_path": "preparacao/producao/unidades/IV-18-D/",
+          "authorization": "governanca/direcao/PROMPT-18-D-PLANO.md",
+          "dependency_gate": "Autorizada apenas preparação documental de necessidades e referências visuais, sem gerar/adotar/gravar mídia; conciliação IV-17 e destino/controle de acesso são gates antes de produção definitiva; dependências originais de aceite preservadas.",
+          "state": "encerrada",
+          "date_closed": "2026-12-06",
+          "source_cut": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+          "result": "Preparação documental recebida; sem ativos definitivos. Quatro matrizes, sete AV, ambientes e profundezas documentadas; gates D1/D2."
+        }
+      ]
     }
   ],
   "totals": {
