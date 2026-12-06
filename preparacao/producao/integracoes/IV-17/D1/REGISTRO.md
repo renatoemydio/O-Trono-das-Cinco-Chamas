@@ -1,3 +1,7 @@
 # IV-17-D1-R01 — Registro de conciliação IV-17
 
 Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva real IV-17-D1-R01, responsável Conciliador IV-17-D1-R01, base 2af3e8fd952a10dc5ccee77f82a3a9b312c83a52; prefixo preparacao/producao/integracoes/IV-17/D1/. [Ordem](../../../../../governanca/direcao/PROMPT-17-D1.md); [coordenação](../README.md). Escopo N1/N2/N3, grafo das folhas e IV-12-D, agentes compartilhados.. Estado reservado, sem execução. Produzir conteúdo integrado propositivo, correções/deltas, manifesto de proprietários e prova local. Registrar início, revisões, produtos, cálculos, condições e devolução. Não editar proprietários, emitir ID, atualizar fila ou jogar.
+
+## Checkpoint 1 — conciliação material iniciada
+
+2026-12-06, revisão de leitura 46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc; pai real f6e3c06eec10b85e9615ac169d56f32b114a17b0. Reserva confirmada em FILA-CICLO-IV e ordem oficial. Produzidos 04-GRAFO-E-INTERFACES.md (grafo anterior recuperado e precedência explícita das retificações) e 05-DELTAS-MECANICOS-INICIAIS.md (correção ND/XP, arbitragem e AP condicionadas). Estado **em execução, não integrado nem homologado**. Escopo e proprietários preservados. Fonte visual anterior utilizada por remissão; não alegada reinspeção atual. Não há atribuição de XP, fato de jogo ou alteração de fila. Próximo checkpoint nesta execução: páginas e inventário normalizado.
