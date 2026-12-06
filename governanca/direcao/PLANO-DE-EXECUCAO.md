@@ -130,3 +130,8 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Integração material efetiva — 06/12/2026
 
 [Autorização IV-12](LOTE-IV-12-AUTORIZACAO.md) reserva [IV-INT-R05](PROMPT-IV-INT-R05.md), único integrador para conciliação e publicação documental de Atlas/Núcleos/Aventuras/Preparação por contrato e recibos reais. Deliberação adaptativa prevalece; não repetir prova matemática de progressão ou logística do PJ. Chat padrão; Work somente operação técnica bloqueada. Central recebe resultado antes de liberar mídia e 19–21, sem homologação ou jogo.
+
+
+## Retomada exclusivamente técnica da publicação — 06/12/2026
+
+[Autorização IV-13](LOTE-IV-13-AUTORIZACAO.md) reserva [IV-INT-R06](PROMPT-IV-INT-R06.md) para publicar os 66 alvos de R05 pelo Gerador V2, em Work apenas por DNS/clone/escritor comprovadamente bloqueados em Chat. Preservar matéria recebida, estados condicionais, retenções e deliberação adaptativa; sem nova pesquisa ou prova de XP. Central recebe publicação/recibos antes das próximas etapas.

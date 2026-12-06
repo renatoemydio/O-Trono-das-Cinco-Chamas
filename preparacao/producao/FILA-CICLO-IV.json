@@ -35,14 +35,26 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "integracao-material-publicacao",
-    "condition": "IV-12: IV-INT-R05 devolvida parcialmente à central, matéria de trabalho preservada e publicação oficial bloqueada. Nenhuma nova reserva liberada. Central decide fechamento material localizado e retomada técnica do escritor oficial; deliberação adaptativa vigente, composição preservada. Mídia definitiva, 19–21, homologação e jogo não liberados."
+    "state": "publicacao-protegida-r06",
+    "condition": "IV-13: 77 produtos R05 preservados; 66 alvos conferidos (59 recortes e 7 auxiliares). IV-INT-R06 única reserva Work para publicação técnica protegida por Gerador V2, sem novo lote de preparação. Integração/retencões localizadas, sem homologação. Ativos definitivos, 19–21 e jogo aguardam autorização."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "central de direção",
+    "active_owner": "Operador IV-INT-R06 — publicação protegida de matéria R05",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": null,
+    "reservation": {
+      "id": "IV-INT-R06",
+      "owner": "Operador IV-INT-R06 — publicação protegida de matéria R05",
+      "base_revision": "e4e481ad4ee5bbdd7217805b66c8bcc6605f7238",
+      "date": "2026-12-06",
+      "scope": "Último recurso Work restrito à finalização documental indispensável à publicação e execução protegida do Gerador V2. Publicar os 66 alvos verificados de IV-INT-R05 por contrato, com índices, remissões e identidades/registro comprovados necessários; preservar estados e retenções. Não refazer pesquisa, narrativa, provas de XP, ficha ou produção.",
+      "authorization": "governanca/direcao/PROMPT-IV-INT-R06.md",
+      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R06/",
+      "state": "reservado",
+      "environment": "Work, somente publicação técnica bloqueada em Chat (DNS/clone/escritor comprovados em R05)",
+      "dependency_gate": "R05 encerrada, 77 produtos preservados; 66 alvos/bytes verificados; publicação oficial condicionada a checkout íntegro, execução do escritor e recibos reais. A autorização documental não certifica prontidão/homologação.",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R06/REGISTRO.md"
+    },
     "last_reservation": {
       "id": "IV-INT-R05",
       "owner": "Integrador IV-INT-R05 — integração material e publicação oficial",
@@ -817,7 +829,7 @@
         }
       }
     ],
-    "preparation_rule": "IV-INT-R05 devolvida parcialmente, exclusividade retorna à central. Matéria preservada no prefixo, sem publicação canônica. Direção valida apenas precedências e identidades necessárias; publicação pelo Gerador V2, Work apenas operação técnica bloqueada em Chat. Deliberação adaptativa prevalece, sem nova prova aritmética, ficha antecipada, configuração, mídia definitiva ou jogo.",
+    "preparation_rule": "R05 recebida parcialmente e encerrada. IV-INT-R06 único operador autorizado, Work exclusivamente pela falha comprovada de clone/escritor em Chat. Escopo fechado 66 alvos de R05, acabamento técnico, identidade/registro necessário por contrato. Não reabrir integração narrativa, pesquisa, cálculos de XP ou preparação de ficha. Publicar matéria condicional e conservar retenções reais; central recebe os recibos antes de próxima autorização.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
