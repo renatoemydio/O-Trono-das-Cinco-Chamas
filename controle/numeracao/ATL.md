@@ -4,11 +4,11 @@
 ```json
 {
   "Classe": "Atlas",
-  "Conferência": "iv-01-identidades-centrais; emissão documental conjunta, sem efeitos mecânicos.",
+  "Conferência": "IV-INT-R07:atlas-02; emissão documental conjunta, sem efeitos mecânicos.",
   "Prefixo": "ATL",
-  "Próximo disponível": "16",
+  "Próximo disponível": "18",
   "Situação": "Livre",
-  "Último emitido": "15"
+  "Último emitido": "17"
 }
 ```
 <!-- /estado-operacional-atual -->

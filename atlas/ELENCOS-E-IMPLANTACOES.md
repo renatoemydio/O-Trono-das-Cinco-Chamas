@@ -230,3 +230,8 @@ Fonte integral [MANIFESTO.json](https://github.com/renatoemydio/O-Trono-das-Cinc
 
 ## Regime de recuperação
 Conservar os blocos de Atlas já oficiais, recuperar as fichas integrais pinadas no dossiê de cada grupo e consultar o recorte de aventura apenas para estado e manifestação situacional. A matéria original permanece imutável. Fonte singular indisponível retém somente a aplicação que a exige. Não publicar ativos nem expandir acesso reservado. As evidências e as correções transversais estão em [R03/06](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/62d98ed28cd1197dd5016c20e557d4285972a2aa/preparacao/producao/integracoes/IV-INT-R03/06-INTEGRACAO-MATERIAL.md), [06A](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/62d98ed28cd1197dd5016c20e557d4285972a2aa/preparacao/producao/integracoes/IV-INT-R03/06A-Q8-Q13-IMPLANTACAO.md), [R04/05](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/62d98ed28cd1197dd5016c20e557d4285972a2aa/preparacao/producao/integracoes/IV-INT-R04/05-DELTAS-E-PARECER.md) e [recepção IV-CAP](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/62d98ed28cd1197dd5016c20e557d4285972a2aa/preparacao/producao/integracoes/IV-CAP/RECEPCAO-IV-11.json). A deliberação adaptativa elimina as antigas exigências de prova integral de XP e carga; conserva as condições materiais reais.
+
+## Páginas de recuperação individual
+
+- [Jamna Gleamsilver](entidades/JAMNA-GLEAMSILVER.md)
+- [Lennithon](entidades/LENNITHON.md)
