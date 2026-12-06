@@ -1,0 +1,1121 @@
+{
+  "kind": "suplemento de busca situada, condicionais e relaxamentos",
+  "parent": "89aefd064537776567c064d9d6f3fa3024f0a8d1",
+  "early": {
+    "simple": {
+      "steps": [
+        {
+          "k": "IV-15-B1:B01b",
+          "level": 1,
+          "nd": 1,
+          "div": 1,
+          "before": 0,
+          "raw": 300,
+          "gain": 300,
+          "after": 300
+        },
+        {
+          "k": "IV-15-B1:B03a",
+          "level": 1,
+          "nd": 0.5,
+          "div": 1,
+          "before": 300,
+          "raw": 150,
+          "gain": 150,
+          "after": 450
+        },
+        {
+          "k": "IV-15-B1:B04a",
+          "level": 1,
+          "nd": 0.3333333333333333,
+          "div": 1,
+          "before": 450,
+          "raw": 100,
+          "gain": 100,
+          "after": 550
+        },
+        {
+          "k": "IV-15-B1:B06a",
+          "level": 1,
+          "nd": 0.3333333333333333,
+          "div": 1,
+          "before": 550,
+          "raw": 100,
+          "gain": 100,
+          "after": 650
+        },
+        {
+          "k": "IV-15-B1:B05a",
+          "level": 1,
+          "nd": 0.5,
+          "div": 1,
+          "before": 650,
+          "raw": 150,
+          "gain": 150,
+          "after": 800
+        }
+      ],
+      "end": 800,
+      "level": 1
+    },
+    "with_B2_04": {
+      "steps": [
+        {
+          "k": "IV-15-B1:B01b",
+          "level": 1,
+          "nd": 1,
+          "div": 1,
+          "before": 0,
+          "raw": 300,
+          "gain": 300,
+          "after": 300
+        },
+        {
+          "k": "IV-15-B1:B03a",
+          "level": 1,
+          "nd": 0.5,
+          "div": 1,
+          "before": 300,
+          "raw": 150,
+          "gain": 150,
+          "after": 450
+        },
+        {
+          "k": "IV-15-B1:B04a",
+          "level": 1,
+          "nd": 0.3333333333333333,
+          "div": 1,
+          "before": 450,
+          "raw": 100,
+          "gain": 100,
+          "after": 550
+        },
+        {
+          "k": "IV-15-B2:B2-04b",
+          "level": 1,
+          "nd": 5,
+          "div": 1,
+          "before": 550,
+          "raw": 1800,
+          "gain": 1800,
+          "after": 2350
+        },
+        {
+          "k": "IV-15-B1:B06a",
+          "level": 2,
+          "nd": 0.3333333333333333,
+          "div": 1,
+          "before": 2350,
+          "raw": 100,
+          "gain": 100,
+          "after": 2450
+        },
+        {
+          "k": "IV-15-B1:B05a",
+          "level": 2,
+          "nd": 0.5,
+          "div": 1,
+          "before": 2450,
+          "raw": 150,
+          "gain": 150,
+          "after": 2600
+        }
+      ],
+      "end": 2600,
+      "level": 2
+    },
+    "coast": {
+      "steps": [
+        {
+          "k": "IV-15-B1:B01b",
+          "level": 1,
+          "nd": 1,
+          "div": 1,
+          "before": 0,
+          "raw": 300,
+          "gain": 300,
+          "after": 300
+        },
+        {
+          "k": "IV-15-B1:B03a",
+          "level": 1,
+          "nd": 0.5,
+          "div": 1,
+          "before": 300,
+          "raw": 150,
+          "gain": 150,
+          "after": 450
+        },
+        {
+          "k": "IV-15-B2:B2-03b",
+          "level": 1,
+          "nd": 4,
+          "div": 1,
+          "before": 450,
+          "raw": 1350,
+          "gain": 1350,
+          "after": 1800
+        }
+      ],
+      "end": 1800,
+      "level": 2
+    }
+  },
+  "measurement": {
+    "source": "Cenário de Campanha Forgotten Realms, Devir 2002, p.174/PDF175, exemplar do projeto",
+    "render": "render 1.6x, rotação 90°; 1305×952; barra 120 km ≈118px",
+    "vertices": [
+      [
+        236,
+        822
+      ],
+      [
+        279,
+        810.5
+      ],
+      [
+        312,
+        806.5
+      ],
+      [
+        342,
+        801
+      ],
+      [
+        381,
+        789.5
+      ],
+      [
+        399,
+        777.5
+      ],
+      [
+        420.5,
+        766
+      ],
+      [
+        440,
+        750.5
+      ],
+      [
+        461.5,
+        732
+      ],
+      [
+        479.5,
+        720
+      ]
+    ],
+    "km": 274.408967,
+    "rule": "Traçado aproximado ao longo da estrada desde a junção do Caminho do Comércio até Secomber; subtrecho de 332,33km do Atlas, não substitui sua medida nem a soma. Sem medição do conector da clareira/AP até a junção. Não certifica pavimento ou água."
+  },
+  "combos": {
+    "delimbiyr_costa": [
+      {
+        "start": 105150,
+        "div": 1,
+        "counts": [
+          10,
+          30,
+          110,
+          203,
+          805
+        ],
+        "best": {
+          "xp": 140463,
+          "steps": [
+            {
+              "k": "S06a",
+              "level": 15,
+              "nd": 8,
+              "div": 1,
+              "before": 105150,
+              "raw": 375,
+              "gain": 375,
+              "after": 105525,
+              "site": "Água Ruidosa/S06"
+            },
+            {
+              "k": "S06d",
+              "level": 15,
+              "nd": 16,
+              "div": 1,
+              "before": 105525,
+              "raw": 6750,
+              "gain": 6750,
+              "after": 112275,
+              "site": "Água Ruidosa/S06"
+            },
+            {
+              "k": "S05c",
+              "level": 15,
+              "nd": 15,
+              "div": 1,
+              "before": 112275,
+              "raw": 4500,
+              "gain": 4500,
+              "after": 116775,
+              "site": "Secomber/S05"
+            },
+            {
+              "k": "S01a",
+              "level": 15,
+              "nd": 8,
+              "div": 1,
+              "before": 116775,
+              "raw": 375,
+              "gain": 375,
+              "after": 117150,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S01b",
+              "level": 15,
+              "nd": 13,
+              "div": 1,
+              "before": 117150,
+              "raw": 2250,
+              "gain": 2250,
+              "after": 119400,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S01d",
+              "level": 15,
+              "nd": 9,
+              "div": 1,
+              "before": 119400,
+              "raw": 563,
+              "gain": 563,
+              "after": 119963,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S01f",
+              "level": 15,
+              "nd": 15,
+              "div": 1,
+              "before": 119963,
+              "raw": 4500,
+              "gain": 4500,
+              "after": 124463,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S10d",
+              "level": 16,
+              "nd": 15,
+              "div": 1,
+              "before": 124463,
+              "raw": 3200,
+              "gain": 3200,
+              "after": 127663,
+              "site": "Dragonspear/S10"
+            },
+            {
+              "k": "S10e",
+              "level": 16,
+              "nd": 16,
+              "div": 1,
+              "before": 127663,
+              "raw": 4800,
+              "gain": 4800,
+              "after": 132463,
+              "site": "Dragonspear/S10"
+            },
+            {
+              "k": "S11c",
+              "level": 16,
+              "nd": 11,
+              "div": 1,
+              "before": 132463,
+              "raw": 800,
+              "gain": 800,
+              "after": 133263,
+              "site": "Boareskyr/S11"
+            },
+            {
+              "k": "S11e",
+              "level": 16,
+              "nd": 17,
+              "div": 1,
+              "before": 133263,
+              "raw": 7200,
+              "gain": 7200,
+              "after": 140463,
+              "site": "Boareskyr/S11"
+            }
+          ],
+          "stages": [
+            {
+              "site": "Água Ruidosa/S06",
+              "before": 105150,
+              "after": 112275,
+              "keys": [
+                "S06a",
+                "S06d"
+              ]
+            },
+            {
+              "site": "Secomber/S05",
+              "before": 112275,
+              "after": 116775,
+              "keys": [
+                "S05c"
+              ]
+            },
+            {
+              "site": "Vau da Adaga/S01",
+              "before": 116775,
+              "after": 124463,
+              "keys": [
+                "S01a",
+                "S01b",
+                "S01d",
+                "S01f"
+              ]
+            },
+            {
+              "site": "Dragonspear/S10",
+              "before": 124463,
+              "after": 132463,
+              "keys": [
+                "S10d",
+                "S10e"
+              ]
+            },
+            {
+              "site": "Boareskyr/S11",
+              "before": 132463,
+              "after": 140463,
+              "keys": [
+                "S11c",
+                "S11e"
+              ]
+            }
+          ]
+        },
+        "deficit": 49537
+      },
+      {
+        "start": 105150,
+        "div": 2,
+        "counts": [
+          10,
+          34,
+          210,
+          340,
+          607
+        ],
+        "best": {
+          "xp": 124992,
+          "steps": [
+            {
+              "k": "S06a",
+              "level": 15,
+              "nd": 8,
+              "div": 2,
+              "before": 105150,
+              "raw": 375,
+              "gain": 187,
+              "after": 105337,
+              "site": "Água Ruidosa/S06"
+            },
+            {
+              "k": "S06b",
+              "level": 15,
+              "nd": 11,
+              "div": 2,
+              "before": 105337,
+              "raw": 1125,
+              "gain": 562,
+              "after": 105899,
+              "site": "Água Ruidosa/S06"
+            },
+            {
+              "k": "S06d",
+              "level": 15,
+              "nd": 16,
+              "div": 2,
+              "before": 105899,
+              "raw": 6750,
+              "gain": 3375,
+              "after": 109274,
+              "site": "Água Ruidosa/S06"
+            },
+            {
+              "k": "S05c",
+              "level": 15,
+              "nd": 15,
+              "div": 2,
+              "before": 109274,
+              "raw": 4500,
+              "gain": 2250,
+              "after": 111524,
+              "site": "Secomber/S05"
+            },
+            {
+              "k": "S01a",
+              "level": 15,
+              "nd": 8,
+              "div": 2,
+              "before": 111524,
+              "raw": 375,
+              "gain": 187,
+              "after": 111711,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S01b",
+              "level": 15,
+              "nd": 13,
+              "div": 2,
+              "before": 111711,
+              "raw": 2250,
+              "gain": 1125,
+              "after": 112836,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S01d",
+              "level": 15,
+              "nd": 9,
+              "div": 2,
+              "before": 112836,
+              "raw": 563,
+              "gain": 281,
+              "after": 113117,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S01f",
+              "level": 15,
+              "nd": 15,
+              "div": 2,
+              "before": 113117,
+              "raw": 4500,
+              "gain": 2250,
+              "after": 115367,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S10d",
+              "level": 15,
+              "nd": 15,
+              "div": 2,
+              "before": 115367,
+              "raw": 4500,
+              "gain": 2250,
+              "after": 117617,
+              "site": "Dragonspear/S10"
+            },
+            {
+              "k": "S10e",
+              "level": 15,
+              "nd": 16,
+              "div": 2,
+              "before": 117617,
+              "raw": 6750,
+              "gain": 3375,
+              "after": 120992,
+              "site": "Dragonspear/S10"
+            },
+            {
+              "k": "S11c",
+              "level": 16,
+              "nd": 11,
+              "div": 2,
+              "before": 120992,
+              "raw": 800,
+              "gain": 400,
+              "after": 121392,
+              "site": "Boareskyr/S11"
+            },
+            {
+              "k": "S11e",
+              "level": 16,
+              "nd": 17,
+              "div": 2,
+              "before": 121392,
+              "raw": 7200,
+              "gain": 3600,
+              "after": 124992,
+              "site": "Boareskyr/S11"
+            }
+          ],
+          "stages": [
+            {
+              "site": "Água Ruidosa/S06",
+              "before": 105150,
+              "after": 109274,
+              "keys": [
+                "S06a",
+                "S06b",
+                "S06d"
+              ]
+            },
+            {
+              "site": "Secomber/S05",
+              "before": 109274,
+              "after": 111524,
+              "keys": [
+                "S05c"
+              ]
+            },
+            {
+              "site": "Vau da Adaga/S01",
+              "before": 111524,
+              "after": 115367,
+              "keys": [
+                "S01a",
+                "S01b",
+                "S01d",
+                "S01f"
+              ]
+            },
+            {
+              "site": "Dragonspear/S10",
+              "before": 115367,
+              "after": 120992,
+              "keys": [
+                "S10d",
+                "S10e"
+              ]
+            },
+            {
+              "site": "Boareskyr/S11",
+              "before": 120992,
+              "after": 124992,
+              "keys": [
+                "S11c",
+                "S11e"
+              ]
+            }
+          ]
+        },
+        "deficit": 65008
+      }
+    ],
+    "costa_sul": [
+      {
+        "start": 105150,
+        "div": 1,
+        "counts": [
+          16,
+          36,
+          150,
+          552,
+          2435
+        ],
+        "best": {
+          "xp": 145550,
+          "steps": [
+            {
+              "k": "S01b",
+              "level": 15,
+              "nd": 13,
+              "div": 1,
+              "before": 105150,
+              "raw": 2250,
+              "gain": 2250,
+              "after": 107400,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S01f",
+              "level": 15,
+              "nd": 15,
+              "div": 1,
+              "before": 107400,
+              "raw": 4500,
+              "gain": 4500,
+              "after": 111900,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S10d",
+              "level": 15,
+              "nd": 15,
+              "div": 1,
+              "before": 111900,
+              "raw": 4500,
+              "gain": 4500,
+              "after": 116400,
+              "site": "Dragonspear/S10"
+            },
+            {
+              "k": "S10e",
+              "level": 15,
+              "nd": 16,
+              "div": 1,
+              "before": 116400,
+              "raw": 6750,
+              "gain": 6750,
+              "after": 123150,
+              "site": "Dragonspear/S10"
+            },
+            {
+              "k": "S11e",
+              "level": 16,
+              "nd": 17,
+              "div": 1,
+              "before": 123150,
+              "raw": 7200,
+              "gain": 7200,
+              "after": 130350,
+              "site": "Boareskyr/S11"
+            },
+            {
+              "k": "S03b",
+              "level": 16,
+              "nd": 15,
+              "div": 1,
+              "before": 130350,
+              "raw": 3200,
+              "gain": 3200,
+              "after": 133550,
+              "site": "Scornubel/S03"
+            },
+            {
+              "k": "S04a",
+              "level": 16,
+              "nd": 10,
+              "div": 1,
+              "before": 133550,
+              "raw": 600,
+              "gain": 600,
+              "after": 134150,
+              "site": "Berdusk/S04"
+            },
+            {
+              "k": "S04b",
+              "level": 16,
+              "nd": 12,
+              "div": 1,
+              "before": 134150,
+              "raw": 1200,
+              "gain": 1200,
+              "after": 135350,
+              "site": "Berdusk/S04"
+            },
+            {
+              "k": "S04c",
+              "level": 16,
+              "nd": 10,
+              "div": 1,
+              "before": 135350,
+              "raw": 600,
+              "gain": 600,
+              "after": 135950,
+              "site": "Berdusk/S04"
+            },
+            {
+              "k": "S04f",
+              "level": 16,
+              "nd": 18,
+              "div": 1,
+              "before": 135950,
+              "raw": 9600,
+              "gain": 9600,
+              "after": 145550,
+              "site": "Berdusk/S04"
+            }
+          ],
+          "stages": [
+            {
+              "site": "Vau da Adaga/S01",
+              "before": 105150,
+              "after": 111900,
+              "keys": [
+                "S01b",
+                "S01f"
+              ]
+            },
+            {
+              "site": "Dragonspear/S10",
+              "before": 111900,
+              "after": 123150,
+              "keys": [
+                "S10d",
+                "S10e"
+              ]
+            },
+            {
+              "site": "Boareskyr/S11",
+              "before": 123150,
+              "after": 130350,
+              "keys": [
+                "S11e"
+              ]
+            },
+            {
+              "site": "Scornubel/S03",
+              "before": 130350,
+              "after": 133550,
+              "keys": [
+                "S03b"
+              ]
+            },
+            {
+              "site": "Berdusk/S04",
+              "before": 133550,
+              "after": 145550,
+              "keys": [
+                "S04a",
+                "S04b",
+                "S04c",
+                "S04f"
+              ]
+            }
+          ]
+        },
+        "deficit": 44450
+      },
+      {
+        "start": 105150,
+        "div": 2,
+        "counts": [
+          16,
+          36,
+          104,
+          319,
+          1239
+        ],
+        "best": {
+          "xp": 128317,
+          "steps": [
+            {
+              "k": "S01a",
+              "level": 15,
+              "nd": 8,
+              "div": 2,
+              "before": 105150,
+              "raw": 375,
+              "gain": 187,
+              "after": 105337,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S01b",
+              "level": 15,
+              "nd": 13,
+              "div": 2,
+              "before": 105337,
+              "raw": 2250,
+              "gain": 1125,
+              "after": 106462,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S01d",
+              "level": 15,
+              "nd": 9,
+              "div": 2,
+              "before": 106462,
+              "raw": 563,
+              "gain": 281,
+              "after": 106743,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S01f",
+              "level": 15,
+              "nd": 15,
+              "div": 2,
+              "before": 106743,
+              "raw": 4500,
+              "gain": 2250,
+              "after": 108993,
+              "site": "Vau da Adaga/S01"
+            },
+            {
+              "k": "S10d",
+              "level": 15,
+              "nd": 15,
+              "div": 2,
+              "before": 108993,
+              "raw": 4500,
+              "gain": 2250,
+              "after": 111243,
+              "site": "Dragonspear/S10"
+            },
+            {
+              "k": "S10e",
+              "level": 15,
+              "nd": 16,
+              "div": 2,
+              "before": 111243,
+              "raw": 6750,
+              "gain": 3375,
+              "after": 114618,
+              "site": "Dragonspear/S10"
+            },
+            {
+              "k": "S11c",
+              "level": 15,
+              "nd": 11,
+              "div": 2,
+              "before": 114618,
+              "raw": 1125,
+              "gain": 562,
+              "after": 115180,
+              "site": "Boareskyr/S11"
+            },
+            {
+              "k": "S11e",
+              "level": 15,
+              "nd": 17,
+              "div": 2,
+              "before": 115180,
+              "raw": 9000,
+              "gain": 4500,
+              "after": 119680,
+              "site": "Boareskyr/S11"
+            },
+            {
+              "k": "S03a",
+              "level": 15,
+              "nd": 8,
+              "div": 2,
+              "before": 119680,
+              "raw": 375,
+              "gain": 187,
+              "after": 119867,
+              "site": "Scornubel/S03"
+            },
+            {
+              "k": "S03b",
+              "level": 15,
+              "nd": 15,
+              "div": 2,
+              "before": 119867,
+              "raw": 4500,
+              "gain": 2250,
+              "after": 122117,
+              "site": "Scornubel/S03"
+            },
+            {
+              "k": "S03d",
+              "level": 16,
+              "nd": 9,
+              "div": 2,
+              "before": 122117,
+              "raw": 400,
+              "gain": 200,
+              "after": 122317,
+              "site": "Scornubel/S03"
+            },
+            {
+              "k": "S04a",
+              "level": 16,
+              "nd": 10,
+              "div": 2,
+              "before": 122317,
+              "raw": 600,
+              "gain": 300,
+              "after": 122617,
+              "site": "Berdusk/S04"
+            },
+            {
+              "k": "S04b",
+              "level": 16,
+              "nd": 12,
+              "div": 2,
+              "before": 122617,
+              "raw": 1200,
+              "gain": 600,
+              "after": 123217,
+              "site": "Berdusk/S04"
+            },
+            {
+              "k": "S04c",
+              "level": 16,
+              "nd": 10,
+              "div": 2,
+              "before": 123217,
+              "raw": 600,
+              "gain": 300,
+              "after": 123517,
+              "site": "Berdusk/S04"
+            },
+            {
+              "k": "S04f",
+              "level": 16,
+              "nd": 18,
+              "div": 2,
+              "before": 123517,
+              "raw": 9600,
+              "gain": 4800,
+              "after": 128317,
+              "site": "Berdusk/S04"
+            }
+          ],
+          "stages": [
+            {
+              "site": "Vau da Adaga/S01",
+              "before": 105150,
+              "after": 108993,
+              "keys": [
+                "S01a",
+                "S01b",
+                "S01d",
+                "S01f"
+              ]
+            },
+            {
+              "site": "Dragonspear/S10",
+              "before": 108993,
+              "after": 114618,
+              "keys": [
+                "S10d",
+                "S10e"
+              ]
+            },
+            {
+              "site": "Boareskyr/S11",
+              "before": 114618,
+              "after": 119680,
+              "keys": [
+                "S11c",
+                "S11e"
+              ]
+            },
+            {
+              "site": "Scornubel/S03",
+              "before": 119680,
+              "after": 122317,
+              "keys": [
+                "S03a",
+                "S03b",
+                "S03d"
+              ]
+            },
+            {
+              "site": "Berdusk/S04",
+              "before": 122317,
+              "after": 128317,
+              "keys": [
+                "S04a",
+                "S04b",
+                "S04c",
+                "S04f"
+              ]
+            }
+          ]
+        },
+        "deficit": 61683
+      }
+    ]
+  },
+  "nd20": {
+    "from105150": {
+      "steps": [
+        {
+          "k": "P06:A6-02.COERCAO:Voaraghamanthar",
+          "level": 15,
+          "nd": 20,
+          "div": 1,
+          "before": 105150,
+          "raw": 27000,
+          "gain": 27000,
+          "after": 132150
+        },
+        {
+          "k": "P06:A6-02.COERCAO:Waervaerendor",
+          "level": 16,
+          "nd": 20,
+          "div": 1,
+          "before": 132150,
+          "raw": 19200,
+          "gain": 19200,
+          "after": 151350
+        },
+        {
+          "k": "B2-01/INF-DRA-19/20",
+          "level": 17,
+          "nd": 20,
+          "div": 1,
+          "before": 151350,
+          "raw": 15300,
+          "gain": 15300,
+          "after": 166650
+        }
+      ],
+      "end": 166650,
+      "level": 18
+    },
+    "afterB": {
+      "steps": [
+        {
+          "k": "P06:A6-02.COERCAO:Voaraghamanthar",
+          "level": 16,
+          "nd": 20,
+          "div": 1,
+          "before": 132088,
+          "raw": 19200,
+          "gain": 19200,
+          "after": 151288
+        },
+        {
+          "k": "P06:A6-02.COERCAO:Waervaerendor",
+          "level": 17,
+          "nd": 20,
+          "div": 1,
+          "before": 151288,
+          "raw": 15300,
+          "gain": 15300,
+          "after": 166588
+        },
+        {
+          "k": "B2-01/INF-DRA-19/20",
+          "level": 18,
+          "nd": 20,
+          "div": 1,
+          "before": 166588,
+          "raw": 10800,
+          "gain": 10800,
+          "after": 177388
+        }
+      ],
+      "end": 177388,
+      "level": 19
+    },
+    "afterC": {
+      "steps": [
+        {
+          "k": "P06:A6-02.COERCAO:Voaraghamanthar",
+          "level": 17,
+          "nd": 20,
+          "div": 1,
+          "before": 136863,
+          "raw": 15300,
+          "gain": 15300,
+          "after": 152163
+        },
+        {
+          "k": "P06:A6-02.COERCAO:Waervaerendor",
+          "level": 17,
+          "nd": 20,
+          "div": 1,
+          "before": 152163,
+          "raw": 15300,
+          "gain": 15300,
+          "after": 167463
+        },
+        {
+          "k": "B2-01/INF-DRA-19/20",
+          "level": 18,
+          "nd": 20,
+          "div": 1,
+          "before": 167463,
+          "raw": 10800,
+          "gain": 10800,
+          "after": 178263
+        }
+      ],
+      "end": 178263,
+      "level": 19
+    }
+  },
+  "algorithm": "apply usa tabela 01 R03 na linha L(XP), ND efetivo, piso por concessão individual e limite a um nível. Para os dois encadeamentos, os subconjuntos de 02 são percorridos na ordem geográfica indicada. Equivalência por XP somente após sair de cada bloco em relaxamento que descarta todos seus estados remanescentes, sem retorno e sem restrições de processos interblocos. Não é poda válida na prova real. Guardar primeira sequência de cada XP para cálculo do saldo; não otimizar tempo/caixa; não alegar validade causal. Os ND20 simulados em três concessões distintas são apenas sensibilidade sem rota; se mesma resolução não serializar."
+}
