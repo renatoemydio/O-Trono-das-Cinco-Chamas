@@ -150,3 +150,8 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Reiteração da ordem de armazenamento — 06/12/2026
 
 [Deliberação vinculante](DELIBERACAO-ARMAZENAMENTO-2026-12-06.md) prevalece sobre referências históricas a destino restrito ou bloqueio por compartilhamento. Usar normalmente a pasta oficial e suas subpastas; não exigir criptografia, alteração de acesso ou nova confirmação do jogador. Produção visual depende apenas das necessidades e condições técnicas e materiais legítimas, não do sigilo de armazenamento. Incorporar a ordem às instruções do Projeto e plugins particulares. Nenhuma nova reserva ou produção de mídia é constituída por este registro; preservar a reserva documental vigente.
+
+
+## Produção visual efetiva — IV-16, 06/12/2026
+
+[Autorização IV-16](LOTE-IV-16-AUTORIZACAO.md) e [ordem IV-18-R02](PROMPT-IV-18-PRODUCAO.md). Quatro reservas independentes de produção/reuso de arquivos reais, destinos Drive organizados, SV-2.0/estética C e deliberações vigentes. V-19-DOC-R01 segue em paralelo; não repetir preparação. Central confere e integra/adota material, depois decide publicação operacional, plugins e auditoria. Nenhuma narração.

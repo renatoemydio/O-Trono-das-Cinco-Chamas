@@ -1,0 +1,5 @@
+# IV-18-D-R02 — Reserva de produção visual efetiva
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 06/12/2026; base 8a0d150fead58afcf623deba27ed82f7e5b4ffbd; responsável Produtor IV-18-D-R02 — Mapas e ambientes de Submontanha. [Ordem comum](../../../../../governanca/direcao/PROMPT-IV-18-PRODUCAO.md), [autorização IV-16](../../../../../governanca/direcao/LOTE-IV-16-AUTORIZACAO.md), [fila](../../../FILA-CICLO-IV.json), [plano R01](../REGISTRO.md). Estado reservado, sem execução. Cartografia, plantas, recortes e ambientes próprios dos três níveis, sete aventuras e setores adicionais de Submontanha, sem retratos concorrentes.
+
+Destinos exclusivos: [RPG/O Trono das Cinco Chamas/Mapas/Submontanha](https://drive.google.com/drive/folders/1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ); [RPG/O Trono das Cinco Chamas/Cenários/Submontanha](https://drive.google.com/drive/folders/1c9O0-C8gLwW_p2lnULdL0iy2zS0bA91V). Deliberação de armazenamento prevalente. Produzir/reutilizar arquivos reais, guardar no Drive, registrar manifesto, cobertura, qualidade e prova; central integra/adota depois. Nenhum ID, efeito, ficha ou jogo.

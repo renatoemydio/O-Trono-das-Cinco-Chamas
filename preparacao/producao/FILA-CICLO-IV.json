@@ -35,8 +35,8 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "publicacao-recebida-preparacao-operacional",
-    "condition": "IV-15: publicação documental R07 recebida, 66/66 alvos, 10 recibos materiais e 1 devolução conferidos, 74 identidades (59 novas). V-19-DOC-R01 recorte documental independente conforme fila. Bloqueio de mídia por armazenamento compartilhado EXPRESSAMENTE REVOGADO; destino oficial Drive autorizado em uso normal, sem criptografia ou pasta restrita. Central libera reservas de produção visual conforme planos; geração/publicação de plugins, 20–21, homologação e jogo seguem dependentes das respectivas autorizações."
+    "state": "producao-visual-definitiva-e-documentos-operacionais",
+    "condition": "IV-16: quatro reservas IV-18-R02 de produção/reuso visual real, com destinos Drive organizados, autorizadas; V-19-DOC-R01 permanece conforme reserva existente. Podem executar em paralelo. Sem nova preparação narrativa, cálculo, ficha, publicação/instalação de plugins, 20–21, homologação ou jogo. Recepção de arquivos e integração/adoção posterior pela central."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
@@ -435,7 +435,7 @@
         }
       }
     ],
-    "preparation_rule": "R07 recebida, 66 alvos publicados e recibos conferidos. Central única integradora. V-19-DOC-R01 recorte documental independente autorizado conforme estado vigente. Deliberação de armazenamento de 06/12/2026 vinculante: nenhum impedimento por visibilidade/compartilhamento de material ficcional; usar pasta oficial e subpastas normalmente. Incorporar às instruções e plugins; nenhuma nova reserva visual por esta deliberação. Preservar deliberação adaptativa, contratos, organização e sigilo de apresentação narrativa; sem nova pesquisa, cálculos ou jogo.",
+    "preparation_rule": "R07 recebida; quatro reservas IV-18-R02 de produção visual real, independentes, prefixos e destinos exclusivos; central única integradora. Preservar V-19-DOC-R01, recorte independente de textos, executável em paralelo. Não reabrir narrativa, prova XP, pesquisa geral ou ficha. Deliberações adaptativa e de armazenamento prevalentes. Produção em Chat; Work só operação concretamente bloqueada. Nenhuma adoção canônica concorrente.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
@@ -1304,6 +1304,210 @@
           "partial": true,
           "summary": "Recepção administrativa; integração material e aceite individual pendentes. Quatro adendos, conexões e complementos finais de S12; condições singulares de transporte/custódia/retorno, sem projetar despesas do protagonista."
         }
+      }
+    ],
+    "visual_reservations": [
+      {
+        "id": "IV-18-ATLAS-R02",
+        "parent_unit": "IV-18-ATLAS",
+        "owner": "Produtor IV-18-ATLAS-R02 — Mapas territoriais e urbanos",
+        "base_revision": "8a0d150fead58afcf623deba27ed82f7e5b4ffbd",
+        "date": "2026-12-06",
+        "scope": "Mapas e recortes territoriais/urbanos: sete recortes regionais, núcleos e cidades do Atlas, mapas gerais e escalas de referência; não plantas locais de aventuras ou Submontanha.",
+        "authorization": "governanca/direcao/PROMPT-IV-18-PRODUCAO.md",
+        "exclusive_path": "preparacao/producao/unidades/IV-18-ATLAS/producao/",
+        "state": "reservado",
+        "environment": "Chat; recorrer a Work apenas se geração, acesso a bytes ou transferência reais forem concretamente inviáveis no Chat; não repetir trabalho.",
+        "media_destinations": [
+          {
+            "path": "RPG/O Trono das Cinco Chamas/Mapas/Forgotten Realms",
+            "id": "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p",
+            "url": "https://drive.google.com/drive/folders/1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p"
+          },
+          {
+            "path": "RPG/O Trono das Cinco Chamas/Mapas/Waterdeep",
+            "id": "1rPWjWFF2ciBHnCvjMUsFEfGH1hIGxLRa",
+            "url": "https://drive.google.com/drive/folders/1rPWjWFF2ciBHnCvjMUsFEfGH1hIGxLRa"
+          },
+          {
+            "path": "RPG/O Trono das Cinco Chamas/Mapas/Baldurs Gate",
+            "id": "1Jjpayg7urb-xfOTsvzpfHOgvS9ZFELRe",
+            "url": "https://drive.google.com/drive/folders/1Jjpayg7urb-xfOTsvzpfHOgvS9ZFELRe"
+          }
+        ],
+        "source_products": [
+          {
+            "path": "preparacao/producao/unidades/IV-18-ATLAS/01-MATRIZES-E-REFERENCIAS.md",
+            "git_blob": "2f455cba988b4e7a732bfce96049ec9588139cb1",
+            "bytes": 9387
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-ATLAS/02-BRIEFS-TERRITORIAIS.md",
+            "git_blob": "87014f8b733db859fd84ef55b2d0eb0dfd7fba17",
+            "bytes": 8932
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-ATLAS/03-BRIEFS-URBANOS.md",
+            "git_blob": "767faa528cce20a18a04e027c2d27caf3cba1582",
+            "bytes": 6826
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-ATLAS/04-DERIVACAO-ACESSO-E-COBERTURA.md",
+            "git_blob": "d11d864e735ee67f3cdce3503e5d20dd0b37da94",
+            "bytes": 16044
+          }
+        ],
+        "dependency_gate": "Planos IV-18 recebidos; publicação R07 e deliberação de armazenamento vigentes; produção/recuperação efetiva de mídia, condições materiais localizadas e conferência dos arquivos; adoção canônica e liberação central posteriores.",
+        "record_path": "preparacao/producao/unidades/IV-18-ATLAS/producao/REGISTRO.md"
+      },
+      {
+        "id": "IV-18-AGENTES-R02",
+        "parent_unit": "IV-18-AGENTES",
+        "owner": "Produtor IV-18-AGENTES-R02 — Retratos de personagens e criaturas",
+        "base_revision": "8a0d150fead58afcf623deba27ed82f7e5b4ffbd",
+        "date": "2026-12-06",
+        "scope": "Retratos e matrizes de identidades, figuras importantes e tipos de criaturas de referência; identidade visual canônica e reuso.",
+        "authorization": "governanca/direcao/PROMPT-IV-18-PRODUCAO.md",
+        "exclusive_path": "preparacao/producao/unidades/IV-18-AGENTES/producao/",
+        "state": "reservado",
+        "environment": "Chat; recorrer a Work apenas se geração, acesso a bytes ou transferência reais forem concretamente inviáveis no Chat; não repetir trabalho.",
+        "media_destinations": [
+          {
+            "path": "RPG/O Trono das Cinco Chamas/Personagens e Criaturas",
+            "id": "18rOFwwB7DKURk6AVDRylH91d1megBdMH",
+            "url": "https://drive.google.com/drive/folders/18rOFwwB7DKURk6AVDRylH91d1megBdMH"
+          }
+        ],
+        "source_products": [
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/01-REFERENCIAS-VISUAIS.md",
+            "git_blob": "a9094db8f9430b2d2f2a9ce0602f001b829f64a6",
+            "bytes": 4950
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/02-CENTRAIS-E-AELAR.md",
+            "git_blob": "5a7cb5c5fa1a648c91cdc5873ed81dbdb25ced88",
+            "bytes": 5797
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/03-CORRESPONDENCIAS-IV-12.md",
+            "git_blob": "5d5ac065af7b0839f1bfe3d620f6470a1799ce33",
+            "bytes": 12193
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/04-CORRESPONDENCIAS-IV-16.md",
+            "git_blob": "ae22650bf3dd4b086c72eff242be07163748e0d1",
+            "bytes": 12060
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/05-REUSO-ACEITE-E-ACESSO.md",
+            "git_blob": "d2bc2c972d23f73d0d9b259e8c82769c0ecfabb7",
+            "bytes": 8494
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-AGENTES/06-COMPLEMENTO-INDIVIDUAL-E-PROVENIENCIA.md",
+            "git_blob": "d8158e9186e6a6683eb4eb8b7adcf43c24c5c366",
+            "bytes": 12158
+          }
+        ],
+        "dependency_gate": "Planos IV-18 recebidos; publicação R07 e deliberação de armazenamento vigentes; produção/recuperação efetiva de mídia, condições materiais localizadas e conferência dos arquivos; adoção canônica e liberação central posteriores.",
+        "record_path": "preparacao/producao/unidades/IV-18-AGENTES/producao/REGISTRO.md"
+      },
+      {
+        "id": "IV-18-CENARIOS-R02",
+        "parent_unit": "IV-18-CENARIOS",
+        "owner": "Produtor IV-18-CENARIOS-R02 — Ambientes e cenários de aventuras",
+        "base_revision": "8a0d150fead58afcf623deba27ed82f7e5b4ffbd",
+        "date": "2026-12-06",
+        "scope": "Cenas, vistas, locais e materiais de apoio das 16 primárias e 30 secundárias, excluindo Submontanha, retratos e mapas gerais do Atlas.",
+        "authorization": "governanca/direcao/PROMPT-IV-18-PRODUCAO.md",
+        "exclusive_path": "preparacao/producao/unidades/IV-18-CENARIOS/producao/",
+        "state": "reservado",
+        "environment": "Chat; recorrer a Work apenas se geração, acesso a bytes ou transferência reais forem concretamente inviáveis no Chat; não repetir trabalho.",
+        "media_destinations": [
+          {
+            "path": "RPG/O Trono das Cinco Chamas/Cenários",
+            "id": "1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc",
+            "url": "https://drive.google.com/drive/folders/1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc"
+          }
+        ],
+        "source_products": [
+          {
+            "path": "preparacao/producao/unidades/IV-18-CENARIOS/01-MATRIZES-E-REFERENCIAS.md",
+            "git_blob": "11651643b6cd2b3451ca6cf809633fe9826c948f",
+            "bytes": 14742
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-CENARIOS/02-BRIEFS-PRIMARIAS.md",
+            "git_blob": "8c6360adaec810cffdf905bb88205014cb04d99d",
+            "bytes": 12636
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-CENARIOS/03-BRIEFS-SECUNDARIAS-B1-B4.md",
+            "git_blob": "88a705128a6436313379b0c994ea81bf364d146e",
+            "bytes": 9376
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-CENARIOS/04-BRIEFS-SECUNDARIAS-B5.md",
+            "git_blob": "928f03a9ca67ec92cd7f66cb47a281a9bb5846d1",
+            "bytes": 7901
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-CENARIOS/05-DERIVACAO-ACESSO-E-COBERTURA.md",
+            "git_blob": "1cebeed5f363b5902454262d836c1ea50541ef55",
+            "bytes": 9723
+          }
+        ],
+        "dependency_gate": "Planos IV-18 recebidos; publicação R07 e deliberação de armazenamento vigentes; produção/recuperação efetiva de mídia, condições materiais localizadas e conferência dos arquivos; adoção canônica e liberação central posteriores.",
+        "record_path": "preparacao/producao/unidades/IV-18-CENARIOS/producao/REGISTRO.md"
+      },
+      {
+        "id": "IV-18-D-R02",
+        "parent_unit": "IV-18-D",
+        "owner": "Produtor IV-18-D-R02 — Mapas e ambientes de Submontanha",
+        "base_revision": "8a0d150fead58afcf623deba27ed82f7e5b4ffbd",
+        "date": "2026-12-06",
+        "scope": "Cartografia, plantas, recortes e ambientes próprios dos três níveis, sete aventuras e setores adicionais de Submontanha, sem retratos concorrentes.",
+        "authorization": "governanca/direcao/PROMPT-IV-18-PRODUCAO.md",
+        "exclusive_path": "preparacao/producao/unidades/IV-18-D/producao/",
+        "state": "reservado",
+        "environment": "Chat; recorrer a Work apenas se geração, acesso a bytes ou transferência reais forem concretamente inviáveis no Chat; não repetir trabalho.",
+        "media_destinations": [
+          {
+            "path": "RPG/O Trono das Cinco Chamas/Mapas/Submontanha",
+            "id": "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ",
+            "url": "https://drive.google.com/drive/folders/1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+          },
+          {
+            "path": "RPG/O Trono das Cinco Chamas/Cenários/Submontanha",
+            "id": "1c9O0-C8gLwW_p2lnULdL0iy2zS0bA91V",
+            "url": "https://drive.google.com/drive/folders/1c9O0-C8gLwW_p2lnULdL0iy2zS0bA91V"
+          }
+        ],
+        "source_products": [
+          {
+            "path": "preparacao/producao/unidades/IV-18-D/01-MATRIZES-E-RECORTES.md",
+            "git_blob": "cba23eb4d043b327e33f3b58bccfe61406b35cc9",
+            "bytes": 13066
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-D/02-AV-E-PLANTAS-INTERNAS.md",
+            "git_blob": "cbcbc8761e4e18862133c9c25f7b7e1f283b706c",
+            "bytes": 10960
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-D/03-AMBIENTES-E-PROFUNDO.md",
+            "git_blob": "ebeba89a629bddee905b5b44482e8eff1927c919",
+            "bytes": 13036
+          },
+          {
+            "path": "preparacao/producao/unidades/IV-18-D/04-REUSO-QUALIDADE-E-COBERTURA.md",
+            "git_blob": "8e61b58c584e2c8d09472956d9b31849069fec25",
+            "bytes": 12144
+          }
+        ],
+        "dependency_gate": "Planos IV-18 recebidos; publicação R07 e deliberação de armazenamento vigentes; produção/recuperação efetiva de mídia, condições materiais localizadas e conferência dos arquivos; adoção canônica e liberação central posteriores.",
+        "record_path": "preparacao/producao/unidades/IV-18-D/producao/REGISTRO.md"
       }
     ]
   },
@@ -7961,7 +8165,7 @@
         "summary": "Preparação documental recebida, produção definitiva não liberada. Quatro matrizes, sete recortes, briefs territoriais/urbanos, derivação; direitos e geometria dependentes."
       },
       "integrated_revision": null,
-      "next_step": "R07 publicada. Deliberação de armazenamento de 06/12/2026 elimina qualquer bloqueio por compartilhamento, sigilo, criptografia ou pasta restrita. Usar o destino oficial normalmente; central autoriza produção definitiva por recorte, conforme planos, fidelidade, condições técnicas reais e organização. Nenhuma nova imagem produzida neste ato.",
+      "next_step": "Produção visual definitiva autorizada por IV-18-ATLAS-R02; preservar preparação documental R01 e produtos, produzir/reutilizar arquivos efetivos e registrar evidências; central integra e adota posteriormente. Aplicar deliberação de armazenamento vigente.",
       "reservation_history": [
         {
           "id": "IV-18-ATLAS-R01",
@@ -7978,7 +8182,13 @@
           "result": "Preparação documental recebida; sem ativos definitivos. Quatro matrizes, sete recortes, briefs territoriais/urbanos, derivação; direitos e geometria dependentes."
         }
       ],
-      "storage_policy": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md"
+      "storage_policy": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md",
+      "visual_production": {
+        "reservation_id": "IV-18-ATLAS-R02",
+        "state": "reservado",
+        "exclusive_path": "preparacao/producao/unidades/IV-18-ATLAS/producao/",
+        "record_path": "preparacao/producao/unidades/IV-18-ATLAS/producao/REGISTRO.md"
+      }
     },
     {
       "id": "IV-18-AGENTES",
@@ -8061,7 +8271,7 @@
         "summary": "Preparação documental recebida, produção definitiva não liberada. 15 identidades oficiais e Aelar, correspondências IV-12/16, vinte referências de tipo e complemento individual; aparência de Aelar pendente."
       },
       "integrated_revision": null,
-      "next_step": "R07 publicada. Deliberação de armazenamento de 06/12/2026 elimina qualquer bloqueio por compartilhamento, sigilo, criptografia ou pasta restrita. Usar o destino oficial normalmente; central autoriza produção definitiva por recorte, conforme planos, fidelidade, condições técnicas reais e organização. Nenhuma nova imagem produzida neste ato.",
+      "next_step": "Produção visual definitiva autorizada por IV-18-AGENTES-R02; preservar preparação documental R01 e produtos, produzir/reutilizar arquivos efetivos e registrar evidências; central integra e adota posteriormente. Aplicar deliberação de armazenamento vigente.",
       "reservation_history": [
         {
           "id": "IV-18-AGENTES-R01",
@@ -8078,7 +8288,13 @@
           "result": "Preparação documental recebida; sem ativos definitivos. 15 identidades oficiais e Aelar, correspondências IV-12/16, vinte referências de tipo e complemento individual; aparência de Aelar pendente."
         }
       ],
-      "storage_policy": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md"
+      "storage_policy": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md",
+      "visual_production": {
+        "reservation_id": "IV-18-AGENTES-R02",
+        "state": "reservado",
+        "exclusive_path": "preparacao/producao/unidades/IV-18-AGENTES/producao/",
+        "record_path": "preparacao/producao/unidades/IV-18-AGENTES/producao/REGISTRO.md"
+      }
     },
     {
       "id": "IV-18-CENARIOS",
@@ -8156,7 +8372,7 @@
         "summary": "Preparação documental recebida, produção definitiva não liberada. 46/46 briefs, matrizes e derivação, condições de geometria/direitos/estado."
       },
       "integrated_revision": null,
-      "next_step": "R07 publicada. Deliberação de armazenamento de 06/12/2026 elimina qualquer bloqueio por compartilhamento, sigilo, criptografia ou pasta restrita. Usar o destino oficial normalmente; central autoriza produção definitiva por recorte, conforme planos, fidelidade, condições técnicas reais e organização. Nenhuma nova imagem produzida neste ato.",
+      "next_step": "Produção visual definitiva autorizada por IV-18-CENARIOS-R02; preservar preparação documental R01 e produtos, produzir/reutilizar arquivos efetivos e registrar evidências; central integra e adota posteriormente. Aplicar deliberação de armazenamento vigente.",
       "reservation_history": [
         {
           "id": "IV-18-CENARIOS-R01",
@@ -8173,7 +8389,13 @@
           "result": "Preparação documental recebida; sem ativos definitivos. 46/46 briefs, matrizes e derivação, condições de geometria/direitos/estado."
         }
       ],
-      "storage_policy": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md"
+      "storage_policy": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md",
+      "visual_production": {
+        "reservation_id": "IV-18-CENARIOS-R02",
+        "state": "reservado",
+        "exclusive_path": "preparacao/producao/unidades/IV-18-CENARIOS/producao/",
+        "record_path": "preparacao/producao/unidades/IV-18-CENARIOS/producao/REGISTRO.md"
+      }
     },
     {
       "id": "IV-18-D",
@@ -8250,7 +8472,7 @@
         "summary": "Preparação documental recebida, produção definitiva não liberada. Quatro matrizes, sete AV, ambientes e profundezas documentadas; gates D1/D2."
       },
       "integrated_revision": null,
-      "next_step": "R07 publicada. Deliberação de armazenamento de 06/12/2026 elimina qualquer bloqueio por compartilhamento, sigilo, criptografia ou pasta restrita. Usar o destino oficial normalmente; central autoriza produção definitiva por recorte, conforme planos, fidelidade, condições técnicas reais e organização. Nenhuma nova imagem produzida neste ato.",
+      "next_step": "Produção visual definitiva autorizada por IV-18-D-R02; preservar preparação documental R01 e produtos, produzir/reutilizar arquivos efetivos e registrar evidências; central integra e adota posteriormente. Aplicar deliberação de armazenamento vigente.",
       "reservation_history": [
         {
           "id": "IV-18-D-R01",
@@ -8267,7 +8489,13 @@
           "result": "Preparação documental recebida; sem ativos definitivos. Quatro matrizes, sete AV, ambientes e profundezas documentadas; gates D1/D2."
         }
       ],
-      "storage_policy": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md"
+      "storage_policy": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md",
+      "visual_production": {
+        "reservation_id": "IV-18-D-R02",
+        "state": "reservado",
+        "exclusive_path": "preparacao/producao/unidades/IV-18-D/producao/",
+        "record_path": "preparacao/producao/unidades/IV-18-D/producao/REGISTRO.md"
+      }
     }
   ],
   "totals": {

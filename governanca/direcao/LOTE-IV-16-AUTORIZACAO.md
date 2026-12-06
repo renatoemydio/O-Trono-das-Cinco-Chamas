@@ -1,0 +1,19 @@
+# LOTE-IV-16-AUTORIZACAO — produção visual efetiva
+
+06/12/2026. Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Corte 8a0d150fead58afcf623deba27ed82f7e5b4ffbd. A publicação R07 foi recebida em IV-15: 66 alvos, 59 novas identidades e recibos oficiais; 19 documentos de planos IV-18 preservados e conferidos por blob. A [deliberação de condução adaptativa](DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md) e a [ordem de armazenamento](DELIBERACAO-ARMAZENAMENTO-2026-12-06.md) são vinculantes. A fase documental de plano visual está entregue; a autorização agora é **produzir/reutilizar e armazenar arquivos visuais reais**, com qualidade/fidelidade e uso na campanha, não refazer planos. Não reabrir pesquisa geral, narrativa ou simulação de XP/ficha.
+
+## Destinos efetivos
+Verificados os conteúdos da pasta RPG/O Trono das Cinco Chamas e Mapas. Preservadas Mapas/Forgotten Realms, Mapas/Waterdeep e Mapas/Baldurs Gate. Criadas e verificadas quatro pastas necessárias na mesma estrutura, sem arquivos de mídia ainda:
+- [RPG/O Trono das Cinco Chamas/Personagens e Criaturas](https://drive.google.com/drive/folders/18rOFwwB7DKURk6AVDRylH91d1megBdMH)
+- [RPG/O Trono das Cinco Chamas/Cenários](https://drive.google.com/drive/folders/1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc)
+- [RPG/O Trono das Cinco Chamas/Mapas/Submontanha](https://drive.google.com/drive/folders/1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ)
+- [RPG/O Trono das Cinco Chamas/Cenários/Submontanha](https://drive.google.com/drive/folders/1c9O0-C8gLwW_p2lnULdL0iy2zS0bA91V)
+[Manifesto de destinos](../../preparacao/producao/integracoes/IV-18/DESTINOS-PRODUCAO-2026-12-06.json). Não armazenar em raiz alheia, duplicar pastas ou originais; subpastas necessárias conforme recorte e protocolo. 
+
+## Reservas simultâneas
+- [IV-18-ATLAS-R02](../../preparacao/producao/unidades/IV-18-ATLAS/producao/REGISTRO.md) — Mapas territoriais e urbanos. Mapas e recortes territoriais/urbanos: sete recortes regionais, núcleos e cidades do Atlas, mapas gerais e escalas de referência; não plantas locais de aventuras ou Submontanha.
+- [IV-18-AGENTES-R02](../../preparacao/producao/unidades/IV-18-AGENTES/producao/REGISTRO.md) — Retratos de personagens e criaturas. Retratos e matrizes de identidades, figuras importantes e tipos de criaturas de referência; identidade visual canônica e reuso.
+- [IV-18-CENARIOS-R02](../../preparacao/producao/unidades/IV-18-CENARIOS/producao/REGISTRO.md) — Ambientes e cenários de aventuras. Cenas, vistas, locais e materiais de apoio das 16 primárias e 30 secundárias, excluindo Submontanha, retratos e mapas gerais do Atlas.
+- [IV-18-D-R02](../../preparacao/producao/unidades/IV-18-D/producao/REGISTRO.md) — Mapas e ambientes de Submontanha. Cartografia, plantas, recortes e ambientes próprios dos três níveis, sete aventuras e setores adicionais de Submontanha, sem retratos concorrentes.
+
+[Ordem comum](PROMPT-IV-18-PRODUCAO.md) delimita cada recorte. Os quatro produtores trabalham em prefixos e destinos independentes e não publicam proprietários protegidos nem emitem IDs. V-19-DOC-R01 continua autorizada se não devolvida, em paralelo; não duplicar conversa iniciada. Os produtores entregam arquivos efetivamente recuperáveis no Drive com hash, dimensão, identidade/fonte e manifesto, não apenas prompts. Provar existência e uso dos originais reaproveitados e de novos bytes; não exigir número artificial de imagens; identificar e conter lacuna técnica ou material real somente no uso dependente. A central confere e integra/autoriza adoção posteriormente. Chat padrão; se e somente se a capacidade de gerar, recuperar, tratar ou transferir bytes necessários não estiver disponível, delimitar a operação e recorrer a Work efetivamente aberto. Não repetir tentativas genéricas de clone para mídia. Sem geração/instalação dos plugins, etapas 20–21, homologação ou narração.
