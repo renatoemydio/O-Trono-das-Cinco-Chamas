@@ -35,14 +35,15 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "publicacao-protegida-r07-condicional",
-    "condition": "IV-14: R06 recebida sem publicação. 66 alvos íntegros e 9 recibos preexistentes. IV-INT-R07 reservada, execução somente após Work efetivo e pré-verificação técnica bem-sucedida. Nenhum lote narrativo, visual definitivo, 19–21, homologação ou jogo liberado."
+    "state": "publicacao-protegida-r07-devolvida-central",
+    "condition": "66/66 alvos publicados com condições locais, 0 alvos pendentes, 59 identidades documentais novas, 10 recibos materiais e 9 históricos preservados. Publicação documental conferida; prontidão e homologação por verificar. Exclusividade devolvida à central. Mídia definitiva, 19–21, homologação e jogo aguardam decisão da direção."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Operador IV-INT-R07 — publicação protegida em Work comprovado",
+    "active_owner": "central de direção",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "IV-INT-R07",
       "owner": "Operador IV-INT-R07 — publicação protegida em Work comprovado",
       "base_revision": "1847d5b1372d264381d78f7665433e7c6baa2e66",
@@ -50,48 +51,28 @@
       "scope": "Retomada única da operação técnica IV-INT-R06, 66 alvos de R05 no mesmo escopo, sem nova preparação. Execução condicionada à abertura efetiva de Work e comprovação de acesso Git, checkout íntegro e escritor oficial. Não executar em Chat.",
       "authorization": "governanca/direcao/PROMPT-IV-INT-R07.md",
       "exclusive_path": "preparacao/producao/integracoes/IV-INT-R07/",
-      "state": "reservado",
+      "state": "encerrada",
       "environment": "Work efetivamente selecionado pelo jogador antes de enviar o prompt; instrução textual não converte Chat em Work.",
       "dependency_gate": "Porta técnica antes de executar: Work efetivo e capacidade real de clone/escritor oficial. R06 foi executada em Chat e encerrou sem publicação; não repetir falha em Chat. Sem prova do ambiente, não iniciar publicação, informar central e preservar estado. 66 alvos íntegros, 9 recibos históricos preservados. Sem ampliação de escopo, pesquisa, cálculo, ficha ou jogo.",
-      "record_path": "preparacao/producao/integracoes/IV-INT-R07/REGISTRO.md"
-    },
-    "last_reservation": {
-      "id": "IV-INT-R06",
-      "owner": "Operador IV-INT-R06 — publicação protegida de matéria R05",
-      "base_revision": "e4e481ad4ee5bbdd7217805b66c8bcc6605f7238",
-      "date": "2026-12-06",
-      "scope": "Último recurso Work restrito à finalização documental indispensável à publicação e execução protegida do Gerador V2. Publicar os 66 alvos verificados de IV-INT-R05 por contrato, com índices, remissões e identidades/registro comprovados necessários; preservar estados e retenções. Não refazer pesquisa, narrativa, provas de XP, ficha ou produção.",
-      "authorization": "governanca/direcao/PROMPT-IV-INT-R06.md",
-      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R06/",
-      "state": "encerrada",
-      "environment": "Work, somente publicação técnica bloqueada em Chat (DNS/clone/escritor comprovados em R05)",
-      "dependency_gate": "R05 encerrada, 77 produtos preservados; 66 alvos/bytes verificados; publicação oficial condicionada a checkout íntegro, execução do escritor e recibos reais. A autorização documental não certifica prontidão/homologação.",
-      "record_path": "preparacao/producao/integracoes/IV-INT-R06/REGISTRO.md",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R07/REGISTRO.md",
       "date_closed": "2026-12-06",
-      "source_cut": "1917bb7247408cd8050d3cf2e3d70a372edbf448",
+      "source_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
       "returned_to": "central de direção",
-      "record_git_blob": "d4f4de26adaa7b4c65fca0c2d1018320235315a8",
+      "record_git_blob": "142efa4e8380fe5d2f96335d4571291dbffdbbe9",
+      "result": "66/66 alvos publicados com condições locais, 0 alvos pendentes, 59 identidades documentais novas, 10 recibos materiais e 9 históricos preservados. Publicação documental conferida; prontidão e homologação por verificar.",
       "delivery": {
-        "review_cut": "1917bb7247408cd8050d3cf2e3d70a372edbf448",
-        "record_git_blob": "d4f4de26adaa7b4c65fca0c2d1018320235315a8",
-        "manifest": "preparacao/producao/integracoes/IV-INT-R06/MANIFESTO-DEVOLUCAO.json",
-        "manifest_git_blob": "59ea4ef2000b80954d82e83a78b5c0bac9bc3027",
-        "products": [
-          {
-            "path": "preparacao/producao/integracoes/IV-INT-R06/MANIFESTO-DEVOLUCAO.json",
-            "git_blob": "59ea4ef2000b80954d82e83a78b5c0bac9bc3027",
-            "bytes": 40377
-          }
-        ],
-        "accepted_for_integration": false,
-        "partial": true,
-        "published": 0,
-        "pending": 66,
-        "new_identities": 0,
-        "new_official_receipts": 0,
-        "summary": "Encerrada sem publicação protegida: 77/77 produtos R05 preservados e 66/66 alvos/destinos conferidos por árvore Git; DNS impede clone íntegro/escritor, Work não acionável nesta conversa. 0 publicações, 0 identidades e 0 recibos novos. Sem integração, homologação ou jogo; exclusividade central."
-      },
-      "result": "Encerrada sem publicação protegida: 77/77 produtos R05 preservados e 66/66 alvos/destinos conferidos por árvore Git; DNS impede clone íntegro/escritor, Work não acionável nesta conversa. 0 publicações, 0 identidades e 0 recibos novos. Sem integração, homologação ou jogo; exclusividade central."
+        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "record_git_blob": "142efa4e8380fe5d2f96335d4571291dbffdbbe9",
+        "manifest": "preparacao/producao/integracoes/IV-INT-R07/MANIFESTO-DEVOLUCAO.json",
+        "manifest_git_blob": "870b129b2ba57a65c4e8da93ab07b15f5c60febd",
+        "partial": false,
+        "accepted_for_integration": true,
+        "published": 66,
+        "pending": 0,
+        "new_identities": 59,
+        "new_official_receipts": 10,
+        "summary": "66/66 alvos publicados com condições locais, 0 alvos pendentes, 59 identidades documentais novas, 10 recibos materiais e 9 históricos preservados. Publicação documental conferida; prontidão e homologação por verificar."
+      }
     },
     "reconciliation_reservations": [
       {
@@ -1079,6 +1060,37 @@
           "summary": "Encerrada sem publicação protegida: 77/77 produtos R05 preservados e 66/66 alvos/destinos conferidos por árvore Git; DNS impede clone íntegro/escritor, Work não acionável nesta conversa. 0 publicações, 0 identidades e 0 recibos novos. Sem integração, homologação ou jogo; exclusividade central."
         },
         "result": "Encerrada sem publicação protegida: 77/77 produtos R05 preservados e 66/66 alvos/destinos conferidos por árvore Git; DNS impede clone íntegro/escritor, Work não acionável nesta conversa. 0 publicações, 0 identidades e 0 recibos novos. Sem integração, homologação ou jogo; exclusividade central."
+      },
+      {
+        "id": "IV-INT-R07",
+        "owner": "Operador IV-INT-R07 — publicação protegida em Work comprovado",
+        "base_revision": "1847d5b1372d264381d78f7665433e7c6baa2e66",
+        "date": "2026-12-06",
+        "scope": "Retomada única da operação técnica IV-INT-R06, 66 alvos de R05 no mesmo escopo, sem nova preparação. Execução condicionada à abertura efetiva de Work e comprovação de acesso Git, checkout íntegro e escritor oficial. Não executar em Chat.",
+        "authorization": "governanca/direcao/PROMPT-IV-INT-R07.md",
+        "exclusive_path": "preparacao/producao/integracoes/IV-INT-R07/",
+        "state": "encerrada",
+        "environment": "Work efetivamente selecionado pelo jogador antes de enviar o prompt; instrução textual não converte Chat em Work.",
+        "dependency_gate": "Porta técnica antes de executar: Work efetivo e capacidade real de clone/escritor oficial. R06 foi executada em Chat e encerrou sem publicação; não repetir falha em Chat. Sem prova do ambiente, não iniciar publicação, informar central e preservar estado. 66 alvos íntegros, 9 recibos históricos preservados. Sem ampliação de escopo, pesquisa, cálculo, ficha ou jogo.",
+        "record_path": "preparacao/producao/integracoes/IV-INT-R07/REGISTRO.md",
+        "date_closed": "2026-12-06",
+        "source_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+        "returned_to": "central de direção",
+        "record_git_blob": "142efa4e8380fe5d2f96335d4571291dbffdbbe9",
+        "result": "66/66 alvos publicados com condições locais, 0 alvos pendentes, 59 identidades documentais novas, 10 recibos materiais e 9 históricos preservados. Publicação documental conferida; prontidão e homologação por verificar.",
+        "delivery": {
+          "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+          "record_git_blob": "142efa4e8380fe5d2f96335d4571291dbffdbbe9",
+          "manifest": "preparacao/producao/integracoes/IV-INT-R07/MANIFESTO-DEVOLUCAO.json",
+          "manifest_git_blob": "870b129b2ba57a65c4e8da93ab07b15f5c60febd",
+          "partial": false,
+          "accepted_for_integration": true,
+          "published": 66,
+          "pending": 0,
+          "new_identities": 59,
+          "new_official_receipts": 10,
+          "summary": "66/66 alvos publicados com condições locais, 0 alvos pendentes, 59 identidades documentais novas, 10 recibos materiais e 9 históricos preservados. Publicação documental conferida; prontidão e homologação por verificar."
+        }
       }
     ],
     "capacity_reservations": [
