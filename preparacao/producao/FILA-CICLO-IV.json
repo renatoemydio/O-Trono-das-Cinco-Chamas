@@ -35,14 +35,26 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "conciliacao-transversal",
-    "condition": "IV-08: 137 produtos, 14 devoluções; IV-INT-R03 única reserva. Sem publicação canônica, geração definitiva, P5 final, 19–21, homologação ou jogo."
+    "state": "prova-global-situada",
+    "condition": "IV-09: 16 novos produtos e registro IV-INT-R03 recebidos; 151 blobs anteriores íntegros. T10 não demonstrado, T09/Q8/Q13 condicionais. IV-INT-R04 única reserva dirigida, sem publicação canônica, visual definitiva, P5 final, 19–21, homologação ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Integrador IV-INT-R03 — conciliação transversal e prova global",
+    "active_owner": "Integrador IV-INT-R04 — fechamento situado T09/T10",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
     "reservation": {
+      "id": "IV-INT-R04",
+      "owner": "Integrador IV-INT-R04 — fechamento situado T09/T10",
+      "base_revision": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
+      "date": "2026-12-06",
+      "scope": "Fechamento dirigido da prova global situada T09/T10, concatenação de itinerários, oferta alta, meios e condições Q8/Q13/implantação determinantes; correções materiais localizadas e decisão específica se necessário, sem repetir integração geral nem publicar proprietários.",
+      "authorization": "governanca/direcao/PROMPT-IV-INT-R04.md",
+      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R04/",
+      "state": "reservado",
+      "dependency_gate": "IV-INT-R03 recebido parcialmente. Preservar 16+30 e D facultativa, meta 20+, decisões e fontes. Prova global e central precedem publicação canônica, visual definitiva, 19–21, homologação.",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R04/REGISTRO.md"
+    },
+    "last_reservation": {
       "id": "IV-INT-R03",
       "owner": "Integrador IV-INT-R03 — conciliação transversal e prova global",
       "base_revision": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
@@ -50,27 +62,102 @@
       "scope": "Integração documental única de IV-17, prova T09/T10/Q8/Q13 e implantação, manifesto para futura publicação; sem publicação canônica.",
       "authorization": "governanca/direcao/PROMPT-IV-INT-R03.md",
       "exclusive_path": "preparacao/producao/integracoes/IV-INT-R03/",
-      "state": "reservado",
-      "dependency_gate": "14 devoluções recebidas; prova global e decisão da central antes de publicação oficial, produção visual, 19–21, homologação.",
-      "record_path": "preparacao/producao/integracoes/IV-INT-R03/REGISTRO.md"
-    },
-    "last_reservation": {
-      "id": "IV-INT-R02",
-      "owner": "Integrador IV-INT-R02 — consolidação regional e rotas",
-      "base_revision": "3132a673238417f5cab04ca9a81e10eceb271608",
-      "date": "2026-12-05",
-      "scope": "Conciliar os oito recortes regionais e de rotas, definir soluções particulares limitadas e publicar base Atlas regional e rotas conforme contrato oficial; conciliar proposta das 12 secundárias apenas interfaces territoriais; sem jogo ou liberação de unidades.",
-      "authorization": "governanca/direcao/PROMPT-IV-INT-R02.md",
-      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R02/",
       "state": "encerrada",
-      "date_closed": "2026-12-05",
-      "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
-      "publication_base": "4a9e0775fa89536fe855234e67cb3269425992bc",
+      "dependency_gate": "14 devoluções recebidas; prova global e decisão da central antes de publicação oficial, produção visual, 19–21, homologação.",
+      "record_path": "preparacao/producao/integracoes/IV-INT-R03/REGISTRO.md",
+      "date_closed": "2026-12-06",
+      "source_cut": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
       "returned_to": "central de direção",
-      "publication_revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
-      "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
-      "result": "Sete dossiês e tabela de rotas publicados e conferidos no Atlas. Os oito recortes têm publicação parcial, com condições de uso específicas em Q8, carga, implantação e prova regional. T10 permanece pendente.",
-      "record_path": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
+      "record_git_blob": "5504303659b34786c9c7508f7a1073d53bc06c29",
+      "delivery": {
+        "review_cut": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
+        "products": [
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/01-TABELA-XP.json",
+            "git_blob": "afc4f5b02342fb11df810099ac1548d573bf9474",
+            "bytes": 5372
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/02-INVENTARIO-A-B-C-META.json",
+            "git_blob": "ac334e7d22e1d54e63208632d1225894a9b99f77",
+            "bytes": 1974
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/02-INVENTARIO-A-B-C.jsonl",
+            "git_blob": "fe9b75be6d3c90f635ad1705e18a277c6636c51b",
+            "bytes": 135618
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/03-INVENTARIO-D1-META.json",
+            "git_blob": "419f3a230a38f6c07df4d30e6bf5bf9f1140d6ca",
+            "bytes": 2618
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/03-INVENTARIO-D1.jsonl",
+            "git_blob": "bccd6d909978dd1bf16ab8d99211754ec2c71323",
+            "bytes": 143055
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/04-INVENTARIO-D2-S-META.json",
+            "git_blob": "afcc1c7c824c482782442abd50049a5f96995073",
+            "bytes": 2188
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/04-INVENTARIO-D2-S.jsonl",
+            "git_blob": "554adc98e86cef17f034d3974ae3dd8c3883695d",
+            "bytes": 26849
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/05-CONSISTENCIA-E-LIMITES.json",
+            "git_blob": "2aed64490247071112fedd716f0ec4147c820374",
+            "bytes": 9336
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/05B-ENSAIOS-ARITMETICOS.json",
+            "git_blob": "d8bdcac974b92e6671623256433d76c0a5680de0",
+            "bytes": 92059
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/05C-VINCULOS-E-EXCLUSOES.json",
+            "git_blob": "05515dada3e8a7110b6654e6a7db91fbb71600f6",
+            "bytes": 6909
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/06-INTEGRACAO-MATERIAL.md",
+            "git_blob": "908b5cede97c0653c20f2ed77b60091c8497b2e9",
+            "bytes": 12557
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/06A-Q8-Q13-IMPLANTACAO.md",
+            "git_blob": "71d7c0cfa7ea95ce8c26f4af52c257184a55dd32",
+            "bytes": 7227
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/07-MANIFESTO-PROPRIETARIOS.json",
+            "git_blob": "709ef140c19c8d5ddd417b25a1ab100752043a64",
+            "bytes": 127529
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/07A-ALVOS-PROPOSITIVOS.json",
+            "git_blob": "470f2df1bf73bcf93e13d40f62a8bb38b8293606",
+            "bytes": 36622
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/08-PROVAS-GLOBAIS.md",
+            "git_blob": "68c68c4a18199980f8f5312f7c0a3b4a114f977d",
+            "bytes": 14763
+          },
+          {
+            "path": "preparacao/producao/integracoes/IV-INT-R03/09-HORIZONTE-E-VISUAIS.md",
+            "git_blob": "24624e33881581630f0aea472beb82436e887369",
+            "bytes": 4434
+          }
+        ],
+        "accepted_for_integration": true,
+        "partial": true,
+        "summary": "16 produtos recebidos e preservados; 2.038 linhas normalizadas, 59 unidades propositivas, conciliação dirigida, T10 global não demonstrado. Nenhuma publicação canônica ou prontidão."
+      },
+      "result": "Devolução parcial substantiva recebida. T09 condicionado, Q8/Q13 e implantação com condições de aplicação, T10 aberto. Não repetir integração geral; fechar prova situada e lacunas determinantes."
     },
     "reconciliation_reservations": [
       {
@@ -433,7 +520,132 @@
         }
       }
     ],
-    "preparation_rule": "IV-17 e IV-18: 14 reservas encerradas por devolução; IV-INT-R03 único integrador documental, prova global e proposta de publicação, sem escrita canônica. Central decide liberação posterior."
+    "preparation_rule": "IV-INT-R03 encerrada por devolução parcial. IV-INT-R04 único integrador documental para fechar prova situada e lacunas determinantes, preservando R03; central decide publicação ou decisão material após retorno. Sem produtores concorrentes.",
+    "reservation_history": [
+      {
+        "id": "IV-INT-R02",
+        "owner": "Integrador IV-INT-R02 — consolidação regional e rotas",
+        "base_revision": "3132a673238417f5cab04ca9a81e10eceb271608",
+        "date": "2026-12-05",
+        "scope": "Conciliar os oito recortes regionais e de rotas, definir soluções particulares limitadas e publicar base Atlas regional e rotas conforme contrato oficial; conciliar proposta das 12 secundárias apenas interfaces territoriais; sem jogo ou liberação de unidades.",
+        "authorization": "governanca/direcao/PROMPT-IV-INT-R02.md",
+        "exclusive_path": "preparacao/producao/integracoes/IV-INT-R02/",
+        "state": "encerrada",
+        "date_closed": "2026-12-05",
+        "source_cut": "3132a673238417f5cab04ca9a81e10eceb271608",
+        "publication_base": "4a9e0775fa89536fe855234e67cb3269425992bc",
+        "returned_to": "central de direção",
+        "publication_revision": "6f35d2114f0b8dae29d4fc89d7693cb58efd7fd2",
+        "receipt": "controle/operacoes/recibos/c8663e44fb3d14fa3bed13f12103b7ea65273d6ac8665c45adb685291d97eb14.json",
+        "result": "Sete dossiês e tabela de rotas publicados e conferidos no Atlas. Os oito recortes têm publicação parcial, com condições de uso específicas em Q8, carga, implantação e prova regional. T10 permanece pendente.",
+        "record_path": "preparacao/producao/integracoes/IV-INT-R02/REGISTRO.md"
+      },
+      {
+        "id": "IV-INT-R03",
+        "owner": "Integrador IV-INT-R03 — conciliação transversal e prova global",
+        "base_revision": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "date": "2026-12-06",
+        "scope": "Integração documental única de IV-17, prova T09/T10/Q8/Q13 e implantação, manifesto para futura publicação; sem publicação canônica.",
+        "authorization": "governanca/direcao/PROMPT-IV-INT-R03.md",
+        "exclusive_path": "preparacao/producao/integracoes/IV-INT-R03/",
+        "state": "encerrada",
+        "dependency_gate": "14 devoluções recebidas; prova global e decisão da central antes de publicação oficial, produção visual, 19–21, homologação.",
+        "record_path": "preparacao/producao/integracoes/IV-INT-R03/REGISTRO.md",
+        "date_closed": "2026-12-06",
+        "source_cut": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
+        "returned_to": "central de direção",
+        "record_git_blob": "5504303659b34786c9c7508f7a1073d53bc06c29",
+        "delivery": {
+          "review_cut": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
+          "products": [
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/01-TABELA-XP.json",
+              "git_blob": "afc4f5b02342fb11df810099ac1548d573bf9474",
+              "bytes": 5372
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/02-INVENTARIO-A-B-C-META.json",
+              "git_blob": "ac334e7d22e1d54e63208632d1225894a9b99f77",
+              "bytes": 1974
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/02-INVENTARIO-A-B-C.jsonl",
+              "git_blob": "fe9b75be6d3c90f635ad1705e18a277c6636c51b",
+              "bytes": 135618
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/03-INVENTARIO-D1-META.json",
+              "git_blob": "419f3a230a38f6c07df4d30e6bf5bf9f1140d6ca",
+              "bytes": 2618
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/03-INVENTARIO-D1.jsonl",
+              "git_blob": "bccd6d909978dd1bf16ab8d99211754ec2c71323",
+              "bytes": 143055
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/04-INVENTARIO-D2-S-META.json",
+              "git_blob": "afcc1c7c824c482782442abd50049a5f96995073",
+              "bytes": 2188
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/04-INVENTARIO-D2-S.jsonl",
+              "git_blob": "554adc98e86cef17f034d3974ae3dd8c3883695d",
+              "bytes": 26849
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/05-CONSISTENCIA-E-LIMITES.json",
+              "git_blob": "2aed64490247071112fedd716f0ec4147c820374",
+              "bytes": 9336
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/05B-ENSAIOS-ARITMETICOS.json",
+              "git_blob": "d8bdcac974b92e6671623256433d76c0a5680de0",
+              "bytes": 92059
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/05C-VINCULOS-E-EXCLUSOES.json",
+              "git_blob": "05515dada3e8a7110b6654e6a7db91fbb71600f6",
+              "bytes": 6909
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/06-INTEGRACAO-MATERIAL.md",
+              "git_blob": "908b5cede97c0653c20f2ed77b60091c8497b2e9",
+              "bytes": 12557
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/06A-Q8-Q13-IMPLANTACAO.md",
+              "git_blob": "71d7c0cfa7ea95ce8c26f4af52c257184a55dd32",
+              "bytes": 7227
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/07-MANIFESTO-PROPRIETARIOS.json",
+              "git_blob": "709ef140c19c8d5ddd417b25a1ab100752043a64",
+              "bytes": 127529
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/07A-ALVOS-PROPOSITIVOS.json",
+              "git_blob": "470f2df1bf73bcf93e13d40f62a8bb38b8293606",
+              "bytes": 36622
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/08-PROVAS-GLOBAIS.md",
+              "git_blob": "68c68c4a18199980f8f5312f7c0a3b4a114f977d",
+              "bytes": 14763
+            },
+            {
+              "path": "preparacao/producao/integracoes/IV-INT-R03/09-HORIZONTE-E-VISUAIS.md",
+              "git_blob": "24624e33881581630f0aea472beb82436e887369",
+              "bytes": 4434
+            }
+          ],
+          "accepted_for_integration": true,
+          "partial": true,
+          "summary": "16 produtos recebidos e preservados; 2.038 linhas normalizadas, 59 unidades propositivas, conciliação dirigida, T10 global não demonstrado. Nenhuma publicação canônica ou prontidão."
+        },
+        "result": "Devolução parcial substantiva recebida. T09 condicionado, Q8/Q13 e implantação com condições de aplicação, T10 aberto. Não repetir integração geral; fechar prova situada e lacunas determinantes."
+      }
+    ]
   },
   "isolation": {
     "branch": "main",

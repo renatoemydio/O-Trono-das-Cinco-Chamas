@@ -1,0 +1,136 @@
+{
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "kind": "recepcao-administrativa-IV-09",
+  "source_cut": "f1f7656808ee2e0cc58c9fa8b090c6982bf39b83",
+  "source_tree": "016274271021a62942282f17844404f36933083d",
+  "authorization_commit": "ac41710785f56961ee0472e3a18f6f117897f4dc",
+  "received_reservation": "IV-INT-R03",
+  "record": {
+    "path": "preparacao/producao/integracoes/IV-INT-R03/REGISTRO.md",
+    "git_blob": "5504303659b34786c9c7508f7a1073d53bc06c29",
+    "bytes": 5207
+  },
+  "previous_manifest_preserved": {
+    "path": "preparacao/producao/integracoes/IV-INT-R03/RECEPCAO-IV-08.json",
+    "git_blob": "f370e13c18f87b657eacd0de3c0ccc13e9b72646",
+    "bytes": 31300
+  },
+  "products": [
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/01-TABELA-XP.json",
+      "git_blob": "afc4f5b02342fb11df810099ac1548d573bf9474",
+      "bytes": 5372
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/02-INVENTARIO-A-B-C-META.json",
+      "git_blob": "ac334e7d22e1d54e63208632d1225894a9b99f77",
+      "bytes": 1974
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/02-INVENTARIO-A-B-C.jsonl",
+      "git_blob": "fe9b75be6d3c90f635ad1705e18a277c6636c51b",
+      "bytes": 135618
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/03-INVENTARIO-D1-META.json",
+      "git_blob": "419f3a230a38f6c07df4d30e6bf5bf9f1140d6ca",
+      "bytes": 2618
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/03-INVENTARIO-D1.jsonl",
+      "git_blob": "bccd6d909978dd1bf16ab8d99211754ec2c71323",
+      "bytes": 143055
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/04-INVENTARIO-D2-S-META.json",
+      "git_blob": "afcc1c7c824c482782442abd50049a5f96995073",
+      "bytes": 2188
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/04-INVENTARIO-D2-S.jsonl",
+      "git_blob": "554adc98e86cef17f034d3974ae3dd8c3883695d",
+      "bytes": 26849
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/05-CONSISTENCIA-E-LIMITES.json",
+      "git_blob": "2aed64490247071112fedd716f0ec4147c820374",
+      "bytes": 9336
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/05B-ENSAIOS-ARITMETICOS.json",
+      "git_blob": "d8bdcac974b92e6671623256433d76c0a5680de0",
+      "bytes": 92059
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/05C-VINCULOS-E-EXCLUSOES.json",
+      "git_blob": "05515dada3e8a7110b6654e6a7db91fbb71600f6",
+      "bytes": 6909
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/06-INTEGRACAO-MATERIAL.md",
+      "git_blob": "908b5cede97c0653c20f2ed77b60091c8497b2e9",
+      "bytes": 12557
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/06A-Q8-Q13-IMPLANTACAO.md",
+      "git_blob": "71d7c0cfa7ea95ce8c26f4af52c257184a55dd32",
+      "bytes": 7227
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/07-MANIFESTO-PROPRIETARIOS.json",
+      "git_blob": "709ef140c19c8d5ddd417b25a1ab100752043a64",
+      "bytes": 127529
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/07A-ALVOS-PROPOSITIVOS.json",
+      "git_blob": "470f2df1bf73bcf93e13d40f62a8bb38b8293606",
+      "bytes": 36622
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/08-PROVAS-GLOBAIS.md",
+      "git_blob": "68c68c4a18199980f8f5312f7c0a3b4a114f977d",
+      "bytes": 14763
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R03/09-HORIZONTE-E-VISUAIS.md",
+      "git_blob": "24624e33881581630f0aea472beb82436e887369",
+      "bytes": 4434
+    }
+  ],
+  "new_products": 16,
+  "previous_products_and_records_verified": 151,
+  "previous_divergences": 0,
+  "inventory": {
+    "total": 2038,
+    "by_file": [
+      1028,
+      775,
+      235
+    ],
+    "E": 1113,
+    "R": 789,
+    "X": 42,
+    "N": 94,
+    "eligible_preculmination_base": 867,
+    "warning": "Linhas de referência condicional, não desafios acessíveis, oferta real, XP ou certidão de viabilidade."
+  },
+  "proposals": {
+    "primarias": 16,
+    "secundarias": 30,
+    "D": 13,
+    "total": 59
+  },
+  "proof": {
+    "state": "nao-demonstrada",
+    "greedy_relaxed_solo": {
+      "xp": 146400,
+      "deficit": 43600
+    },
+    "greedy_relaxed_two": {
+      "xp": 119183,
+      "deficit": 70817
+    },
+    "warning": "Resultados de algoritmo guloso e caps de risco hipotéticos, não máximos globais nem itinerários ou prova de impossibilidade."
+  },
+  "review_scope": "Conferência de seis commits/17 caminhos, 16 produtos, 14 registros e 137 produtos anteriores por blob, contagem estrutural das três JSONL, manifestos 07/07A, provas 08 e adendos. Não revisão integral de todos os ND, fichas, mapas e fontes."
+}

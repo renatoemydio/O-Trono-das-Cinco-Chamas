@@ -73,3 +73,8 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## Ciclo IV — sétima recepção e início da conciliação, 06/12/2026
 
 [LOTE-IV-07-RECEBIMENTO](../governanca/direcao/LOTE-IV-07-RECEBIMENTO.md). Seis novos produtos finais, 16 primárias/30 secundárias e D no recorte documentado desenvolvidos e devolvidos. [Coordenação IV-17](producao/integracoes/IV-17/README.md), [fila](producao/FILA-CICLO-IV.json): dez conciliações propositivas e quatro preparações visuais sem geração definitiva. Central integra e publica depois de prova/deltas; nenhuma homologação ou fato jogado.
+
+
+## Ciclo IV — nona recepção, 06/12/2026
+
+[LOTE-IV-09-RECEBIMENTO](../governanca/direcao/LOTE-IV-09-RECEBIMENTO.md). IV-INT-R03 devolvida e recebida parcialmente, 16 produtos e 2.038 linhas normalizadas; 59 unidades propostas, T10 não demonstrado. [IV-INT-R04](producao/integracoes/IV-INT-R04/REGISTRO.md) reservada para fechamento situado e gargalos materiais determinantes, sem repetir integração geral. Central confere antes de publicar ou liberar visual definitiva; nenhuma prontidão, 19–21 ou jogo.
