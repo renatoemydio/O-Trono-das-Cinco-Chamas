@@ -7,3 +7,6 @@ Início real confirmado na main e64db78ace7ef66e34098362adf7c6c723659189, descen
 
 ## Checkpoint 02 — 06/12/2026
 Produto [02-TORRE-E-SUBSOLO.md](02-TORRE-E-SUBSOLO.md): áreas 8–23, grafo vertical/subsolo, operação de painéis, causas condicionais, custódia/saída, Q13. Cobertura narrativa 23/23 e seis alternativas + via direta, sem decidir estado de jogo. Fonte B7 pp69–74 e mapa equivalente, precedência P2/04 e 12-A/B. Pai real ba7dc46d5fee3567ea97f1706d85d090fb5c0e4d. Restam anexos 3.5: validação de efeitos e deltas localizados, cálculo T09/T10 e auditoria C/D/F. Estado em produção, não aceite final.
+
+## Checkpoint 03 — 06/12/2026
+Produto [03-ANEXO-MECANICO-E-DELTAS.md](03-ANEXO-MECANICO-E-DELTAS.md), complementação substantiva: fontes 3.5 consultadas, dao com atualização/errata, remissões/deltas, tipos próprios, dispositivos e retificações de 01–02. Pai real 2b781982984f4d755d2e76324ca928c29f40d65a; blobs anteriores fe7bf80a0125640c264ba9b9b63817e1e3e9ab52 e 0a9cf24482973b3a1541ffec74825fbf142db1d7 preservados. Tabela LM p.38 inspecionada; próximo produto: inventário de contribuição T09/T10, revisão C/D/F, parecer/devolução. Sem homologação ou jogo.
