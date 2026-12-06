@@ -100,3 +100,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Segunda recepção Ciclo IV — 05/12/2026
 
 [LOTE-IV-02-RECEBIMENTO](LOTE-IV-02-RECEBIMENTO.md). IV-INT-R01 confirmado. 09-ROTAS/11 entregues com ressalvas, 15-B5 concepção aceita. Integração regional única IV-INT-R02 e oito unidades de elenco/concepção + quatro recortes de produção alta autorizados; 50 chaves originais preservadas, subunidades não contam novas aventuras. Prova T10 continua requisito de prontidão. Demais reservas só por decisão da central.
+
+## Terceira recepção e início da preparação primária/D — 06/12/2026
+
+[LOTE-IV-03-RECEBIMENTO](LOTE-IV-03-RECEBIMENTO.md). Integração regional oficial conferida; etapa15 concepção 30/30 recebida, 16-B5 doze pacotes recebidos. Complementos 12 dirigidos e produção independente de 13/14/16 em paralelo por reservas e prefixos. 50 chaves originais mantidas; duas subreservas B1 não aumentam contagem. Gates originais de aceite preservados; não esperar fechamento global de elencos para partes independentes nem duplicar fichas. Sem P5/jogo.

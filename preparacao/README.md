@@ -53,3 +53,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## Ciclo IV — segunda recepção e produção de elencos/secundárias
 
 [LOTE-IV-02-RECEBIMENTO](../governanca/direcao/LOTE-IV-02-RECEBIMENTO.md). Atlas e 15 identidades conferidos, 40 produtos seguintes preservados. 09-ROTAS e sete 11 em conciliação/publicação IV-INT-R02; 12 secundárias altas concebidas, prova T10 insuficiente. Oito reservas 12/15 e quatro recortes de 16-B5, nenhuma aventura pronta. [Fila](producao/FILA-CICLO-IV.json).
+
+## Ciclo IV — terceira recepção, 06/12/2026
+
+[LOTE-IV-03-RECEBIMENTO](../governanca/direcao/LOTE-IV-03-RECEBIMENTO.md): recibo regional conferido, 51 produtos recebidos, 30 concepções e 12 secundárias altas materialmente desenvolvidas, sem prontidão. [Fila](producao/FILA-CICLO-IV.json): 16 reservas Chat, quatro complementos de elenco, seis primárias, três níveis D, oito secundárias B1/B4. Preservar condições localizadas, T10/Q8/carga, integração e homologação posteriores.

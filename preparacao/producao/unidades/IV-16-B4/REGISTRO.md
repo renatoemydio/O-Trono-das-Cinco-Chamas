@@ -1,0 +1,3 @@
+# IV-16-B4-R01 — Registro de produção P4
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva IV-16-B4-R01, responsável Produtor IV-16-B4-R01, base 5f9bfbbaf1129fa7702196cc01abd8671e66eb83; prefixo preparacao/producao/unidades/IV-16-B4/. [Ordem](../../../../governanca/direcao/PROMPT-16-B4.md), [fila](../../FILA-CICLO-IV.json). Estado reservado, sem execução. Escopo os dois conceitos B4; Concepções recebidas e aceitas para preparação; 09-ROTAS publicado condicionalmente, gate de aceite final preservado. Registrar início, produtos, fontes, cobertura, prova e lacunas. Sem edição canônica ou jogo.
