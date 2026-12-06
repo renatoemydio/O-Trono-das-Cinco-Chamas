@@ -4,3 +4,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 06/12/2026; base bb8be90d77d57112
 
 ## Checkpoint — execução substantiva iniciada
 06/12/2026. Reserva confirmada na fila e no registro. Leitura corrente 136a4c3c2193ea5ceb5e0c9060c0006e73a0c733; somente este prefixo. Publicados adendos materiais B01–03 e implantação/meios em 01 e 03; AP, não escrita canônica. Continuidade na mesma reserva: B04–06, deltas, inventário, prova e manifesto. Nenhum jogo/ficha/XP/efeito. Estado em execução, não devolver como encerramento até produto final.
+
+## Checkpoint 2 — complementação das seis unidades
+06/12/2026. Acrescidos 02 (B04–06) e 03A (abastecimento/retorno). Seis unidades materialmente complementadas, nenhuma criada. Faltam formalização de deltas, inventário, prova e manifesto. Pai verificado bd0d7d857581aa475bfb6fbd59e45feb875184b1; sem escrita exterior.
