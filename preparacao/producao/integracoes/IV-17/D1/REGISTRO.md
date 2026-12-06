@@ -5,3 +5,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva real IV-17-D1
 ## Checkpoint 1 — conciliação material iniciada
 
 2026-12-06, revisão de leitura 46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc; pai real f6e3c06eec10b85e9615ac169d56f32b114a17b0. Reserva confirmada em FILA-CICLO-IV e ordem oficial. Produzidos 04-GRAFO-E-INTERFACES.md (grafo anterior recuperado e precedência explícita das retificações) e 05-DELTAS-MECANICOS-INICIAIS.md (correção ND/XP, arbitragem e AP condicionadas). Estado **em execução, não integrado nem homologado**. Escopo e proprietários preservados. Fonte visual anterior utilizada por remissão; não alegada reinspeção atual. Não há atribuição de XP, fato de jogo ou alteração de fila. Próximo checkpoint nesta execução: páginas e inventário normalizado.
+
+## Checkpoint 2 — páginas propostas por nível
+Pai real cea13b79f47eccda23c7a512dee754094db2faeb; revisão de leitura 46cb3bbaad7a7fbb266f3ebe9e3cacfbf1f089cc. 01–03 recuperam matéria de 70 chaves e letras por referência exata, com precedência e deltas por setor. A tentativa de incorporar cópias extensas num commit único não foi aceita pela interface; solução sem duplicar conteúdo, com revisões e blobs fixados. Não alegar homologação ou novo mapa. Estado parcial. 
