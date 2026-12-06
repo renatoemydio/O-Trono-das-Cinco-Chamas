@@ -1,0 +1,1703 @@
+{
+  "reserva": "IV-CAP-ALTA-SUL-R01",
+  "base": "bb8be90d77d571125cf8b88d1ec03bdbc84e3854",
+  "checkpoint": "9f09b047618826e3b7df6755abd80a4e362389d9",
+  "origem": {
+    "R04_blob": "21dda395eeb761421736e320eed041e568e36625",
+    "R03_tabela_blob": "afc4f5b02342fb11df810099ac1548d573bf9474"
+  },
+  "contagens": {
+    "chaves_original": 24,
+    "recuperadas_HC": 3,
+    "recuperada_AP": 1,
+    "retidas_original": 2,
+    "HC_custodia": 1,
+    "novas_materias_AP": 7,
+    "novos_componentes_tabulares": 0
+  },
+  "regra": "Delta sobre R03/R04: substituir apenas os campos materiais indicados, jamais acrescentar novamente chave original. Candidaturas não são ocorrências; AP sujeita à central. Nenhum ND novo de criatura. Valores H/C só exemplo de julgamento em condições difíceis, excluídos da prova base. Divisor1 só se elegível único, outro nível para cada participante, sem criar aliado. Golem S02c retido como variante, não linha extra.",
+  "chaves": [
+    {
+      "chave": "S02a",
+      "desduplicacao": "IV-16-B5:S02a",
+      "origem_R03": {
+        "s": "S3",
+        "r": 7,
+        "u": "S02",
+        "k": "S02a",
+        "d": "IV-16-B5:S02a",
+        "f": "Ylna",
+        "n": 9,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 7,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "01-S02-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "e8745975c4109c79b7bab1b76265af08590bb272",
+        "meios": "A/E/P: proteção reservada e saída consentida; Ylna ficha original",
+        "janela_e_condicao": "J0–1, só oposição de Ylna efetivamente vencida",
+        "exclusao": "ato alheio/partida voluntária; sem repetir AP-B",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 9,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 563
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 400
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S02b",
+      "desduplicacao": "IV-16-B5:S02b",
+      "origem_R03": {
+        "s": "S3",
+        "r": 8,
+        "u": "S02",
+        "k": "S02b",
+        "d": "IV-16-B5:S02b",
+        "f": "Odran",
+        "n": 12,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 8,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "01-S02-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "e8745975c4109c79b7bab1b76265af08590bb272",
+        "meios": "Livro, recibos e custódia; mesa AP-A e cópias",
+        "janela_e_condicao": "J2; retenção real e resistência de Odran",
+        "exclusao": "oito recibos ou outra fonte bastam e extinguem b; sem duplicar mesa",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 12,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 1500
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 1200
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 850
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": 675
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": 475
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S02c",
+      "desduplicacao": "IV-16-B5:S02c",
+      "origem_R03": {
+        "s": "S3",
+        "r": 9,
+        "u": "S02",
+        "k": "S02c",
+        "d": "IV-16-B5:S02c",
+        "f": "custódia de corpo",
+        "n": null,
+        "e": "N",
+        "pre": true,
+        "alt": {
+          "nd": 11,
+          "estado": "retida, não é componente adicional"
+        }
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 9,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido_HC",
+        "arquivo": "01-S02-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "e8745975c4109c79b7bab1b76265af08590bb272",
+        "meios": "Tarel, chave, consentimento, identificação do recebedor",
+        "janela_e_condicao": "J3; prova/custódia e acesso",
+        "exclusao": "sem ND; golem continua variante R, mesma oposição Belkor=e",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "H/C preparado; variante construto retida",
+        "nd_base": null,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": null,
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S02d",
+      "desduplicacao": "IV-16-B5:S02d",
+      "origem_R03": {
+        "s": "S3",
+        "r": 10,
+        "u": "S02",
+        "k": "S02d",
+        "d": "IV-16-B5:S02d",
+        "f": "Harek",
+        "n": 8,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 10,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "01-S02-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "e8745975c4109c79b7bab1b76265af08590bb272",
+        "meios": "Serda/credor, proteção e recebimento por consentimento",
+        "janela_e_condicao": "J4, coação real independente",
+        "exclusao": "quitação simples, cessação conjunta, AP-B",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 8,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 375
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S02e",
+      "desduplicacao": "IV-16-B5:S02e",
+      "origem_R03": {
+        "s": "S3",
+        "r": 11,
+        "u": "S02",
+        "k": "S02e",
+        "d": "IV-16-B5:S02e",
+        "f": "Belkor",
+        "n": 17,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 11,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "01-S02-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "e8745975c4109c79b7bab1b76265af08590bb272",
+        "meios": "Gervan/recibos independentes, janela, proteção/custódia, risco arcano",
+        "janela_e_condicao": "J3–7, Belkor realmente impede e intervenção efetiva supera; ND17 apenas dificuldade correspondente",
+        "exclusao": "e resolve c/b/d quando mesma causa; renúncia espontânea zero",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 17,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 9000
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 7200
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 5100
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": 3600
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": 2850
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": 2000
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S02f",
+      "desduplicacao": "IV-16-B5:S02f",
+      "origem_R03": {
+        "s": "S3",
+        "r": 12,
+        "u": "S02",
+        "k": "S02f",
+        "d": "IV-16-B5:S02f",
+        "f": "risco hidráulico",
+        "n": null,
+        "e": "N",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 12,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "recuperado_HC",
+        "arquivo": "01-S02-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "e8745975c4109c79b7bab1b76265af08590bb272",
+        "meios": "80kg; talha 200kg de Gervan se instalada em tempo; 48m², 0,025m/rodada, saída",
+        "janela_e_condicao": "J5–7, desmonte e perigo efetivos; calibrar LM40 até ND9 no ensaio difícil",
+        "exclusao": "não somar por pessoa; prevenir sem desafio ou desmonte suspenso extingue",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "H/C preparado; não ND fixo; ensaio difícil sem lançamento",
+        "nd_base": null,
+        "nd_ensaio_HC": 9,
+        "xp_tabular_L15_20_divisor1": null,
+        "xp_ensaio_HC_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 563
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 400
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S03a",
+      "desduplicacao": "IV-16-B5:S03a",
+      "origem_R03": {
+        "s": "S3",
+        "r": 13,
+        "u": "S03",
+        "k": "S03a",
+        "d": "IV-16-B5:S03a",
+        "f": "Forlan",
+        "n": 8,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 13,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "02-S03-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "0339636485827c33fd3425caf462c9b80d59ace1",
+        "meios": "20 sacas G de Dala, recibos/custódia; sem carga pessoal",
+        "janela_e_condicao": "J1 Forlan realmente atua",
+        "exclusao": "se mesma restituição c/b ou cessa, não repetir",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 8,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 375
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S03b",
+      "desduplicacao": "IV-16-B5:S03b",
+      "origem_R03": {
+        "s": "S3",
+        "r": 14,
+        "u": "S03",
+        "k": "S03b",
+        "d": "IV-16-B5:S03b",
+        "f": "Kevar",
+        "n": 15,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 14,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "02-S03-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "0339636485827c33fd3425caf462c9b80d59ace1",
+        "meios": "240 certificados/140 livres, mesa, contraprova e meios mentais reais",
+        "janela_e_condicao": "J2–4, Kevar efetivamente mantém fraude; oposição vencida",
+        "exclusao": "mera consulta/cessação alheia; AP-A não duplica b",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 15,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 4500
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 3200
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 2550
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": 1800
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": 1425
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": 1000
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S03c",
+      "desduplicacao": "IV-16-B5:S03c",
+      "origem_R03": {
+        "s": "S3",
+        "r": 15,
+        "u": "S03",
+        "k": "S03c",
+        "d": "IV-16-B5:S03c",
+        "f": "Nerra",
+        "n": 10,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 15,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "02-S03-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "0339636485827c33fd3425caf462c9b80d59ace1",
+        "meios": "40 sacas Dala, título e ordem distinta de emissão",
+        "janela_e_condicao": "retenção independente por Nerra ainda subsiste, prova e entrega",
+        "exclusao": "se a/b resolve, excluir; não cada saca",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 10,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 750
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 600
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 425
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S03d",
+      "desduplicacao": "IV-16-B5:S03d",
+      "origem_R03": {
+        "s": "S3",
+        "r": 16,
+        "u": "S03",
+        "k": "S03d",
+        "d": "IV-16-B5:S03d",
+        "f": "Ravel",
+        "n": 9,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 16,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "02-S03-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "0339636485827c33fd3425caf462c9b80d59ace1",
+        "meios": "80 dívida, caução 30 se aceita, não retirar caixa de compra",
+        "janela_e_condicao": "J3, cobrança coercitiva independente",
+        "exclusao": "quitação, garantia trivial ou b extingue",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 9,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 563
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 400
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S03e",
+      "desduplicacao": "IV-16-B5:S03e",
+      "origem_R03": {
+        "s": "S3",
+        "r": 17,
+        "u": "S03",
+        "k": "S03e",
+        "d": "IV-16-B5:S03e",
+        "f": "Vesk",
+        "n": 11,
+        "e": "R",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 17,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "recuperado_condicional_AP",
+        "arquivo": "02-S03-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "0339636485827c33fd3425caf462c9b80d59ace1",
+        "meios": "Fornecedor Mera Dath 40×50kg, título; Salla 2 carroças/4 cavalos; 1.345kg bruto cada; caixa 90+110=160+40; ramal 1,2km AP",
+        "janela_e_condicao": "J4, 5h circuito 5,6km; oferta/consentimento/posse/carga/piso reais; Vesk informado e opõe",
+        "exclusao": "não contratação, 200 incompletos, sem água/piso/consentimento, renúncia ou oposição já resolvida; um Vesk",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "AP materialmente preparada; candidata E condicional após aceite central",
+        "nd_base": 11,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 1125
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 800
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 638
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": 450
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S03f",
+      "desduplicacao": "IV-16-B5:S03f",
+      "origem_R03": {
+        "s": "S3",
+        "r": 18,
+        "u": "S03",
+        "k": "S03f",
+        "d": "IV-16-B5:S03f",
+        "f": "risco residual",
+        "n": null,
+        "e": "N",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 18,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "recuperado_HC",
+        "arquivo": "02-S03-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "0339636485827c33fd3425caf462c9b80d59ace1",
+        "meios": "40L finitos, 8 baldes, saída, fumaça e inventário real",
+        "janela_e_condicao": "se incêndio ocorre, exposição e resgate efetivo; calibrar LM40 até ND9 em ensaio difícil",
+        "exclusao": "incêndio evitado, terceiros ou mesma restituição c/e; não por vítima",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "H/C preparado; não ND fixo; ensaio difícil sem lançamento",
+        "nd_base": null,
+        "nd_ensaio_HC": 9,
+        "xp_tabular_L15_20_divisor1": null,
+        "xp_ensaio_HC_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 563
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 400
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S04a",
+      "desduplicacao": "IV-16-B5:S04a",
+      "origem_R03": {
+        "s": "S3",
+        "r": 19,
+        "u": "S04",
+        "k": "S04a",
+        "d": "IV-16-B5:S04a",
+        "f": "Maric Darn",
+        "n": 10,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 19,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "03-S04-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "2c32865f2c328e259576423f53afed5a71e29a1c",
+        "meios": "Leth no A, consentimento e proteção separados",
+        "janela_e_condicao": "custódia Maric efetiva e obstáculo real",
+        "exclusao": "entrega livre, ato alheio, f/e extinguem",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 10,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 750
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 600
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 425
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S04b",
+      "desduplicacao": "IV-16-B5:S04b",
+      "origem_R03": {
+        "s": "S3",
+        "r": 20,
+        "u": "S04",
+        "k": "S04b",
+        "d": "IV-16-B5:S04b",
+        "f": "Verren Salk",
+        "n": 12,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 20,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "03-S04-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "2c32865f2c328e259576423f53afed5a71e29a1c",
+        "meios": "Mera e segundo original no M, proteção em F se consentida",
+        "janela_e_condicao": "Verren realmente intercepta; assegurar saída/portador",
+        "exclusao": "sem oposição, prova já entregue, a/b mesma retirada",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 12,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 1500
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 1200
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 850
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": 675
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": 475
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S04c",
+      "desduplicacao": "IV-16-B5:S04c",
+      "origem_R03": {
+        "s": "S3",
+        "r": 21,
+        "u": "S04",
+        "k": "S04c",
+        "d": "IV-16-B5:S04c",
+        "f": "Janos Merth",
+        "n": 10,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 21,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "03-S04-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "2c32865f2c328e259576423f53afed5a71e29a1c",
+        "meios": "Janos guarda original distinto, via E/F/H",
+        "janela_e_condicao": "prova ainda necessária e resistência própria",
+        "exclusao": "outra fonte suficiente/entrega livre; sem duplicar e/f",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 10,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 750
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 600
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 425
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S04d",
+      "desduplicacao": "IV-16-B5:S04d",
+      "origem_R03": {
+        "s": "S3",
+        "r": 22,
+        "u": "S04",
+        "k": "S04d",
+        "d": "IV-16-B5:S04d",
+        "f": "Neral",
+        "n": 8,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 22,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "03-S04-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "2c32865f2c328e259576423f53afed5a71e29a1c",
+        "meios": "60 dívida,20 caixa,40 expectativa; 12 familiares separados; parcelamento voluntário",
+        "janela_e_condicao": "J7 coação independente, não mero contrato",
+        "exclusao": "mero pagamento ou acordo anterior extingue",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 8,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 375
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S04e",
+      "desduplicacao": "IV-16-B5:S04e",
+      "origem_R03": {
+        "s": "S3",
+        "r": 23,
+        "u": "S04",
+        "k": "S04e",
+        "d": "IV-16-B5:S04e",
+        "f": "Sorvan",
+        "n": 17,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 23,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "03-S04-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "2c32865f2c328e259576423f53afed5a71e29a1c",
+        "meios": "prova separada, receptor Iren, magias e comunicação limitadas",
+        "janela_e_condicao": "Sorvan atua realmente, obstáculo próprio, superação correspondente",
+        "exclusao": "se f ou mesmo aviso extingue ambos, não somar; não reaparecer",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 17,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 9000
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 7200
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 5100
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": 3600
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": 2850
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": 2000
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S04f",
+      "desduplicacao": "IV-16-B5:S04f",
+      "origem_R03": {
+        "s": "S3",
+        "r": 24,
+        "u": "S04",
+        "k": "S04f",
+        "d": "IV-16-B5:S04f",
+        "f": "Halven",
+        "n": 18,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S3/OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "02e46e554e6d1517156b1c502276cb3c89fc384f",
+        "ordinal": 24,
+        "array": "componentes"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "03-S04-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "2c32865f2c328e259576423f53afed5a71e29a1c",
+        "meios": "autoridade privada dos fiadores, recepção não sentença; Halven tem comando proposto e ação própria",
+        "janela_e_condicao": "J3, oposição material e consentimento de destinatário; superação significativa",
+        "exclusao": "uma cessação e/f não dois créditos; renúncia anterior, sem proposta ou ato alheio",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 18,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 13500
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 9600
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 7650
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": 5400
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": 3800
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": 3000
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S12a",
+      "desduplicacao": "S12a/Joss",
+      "origem_R03": {
+        "s": "S4",
+        "r": 31,
+        "u": "S12",
+        "k": "S12a",
+        "d": "S12a/Joss",
+        "f": "Joss",
+        "n": 10,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 31,
+        "array": "linhas"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "04-S12-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "f8146a38007e6491b30eec19cbedada049c85867",
+        "meios": "barcaça Teren, piloto, capacidade, H+1–5, saída",
+        "janela_e_condicao": "Joss realmente impede socorro e intervenção impede abandono",
+        "exclusao": "livre cooperação, sem posição, mesma ação c",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 10,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 750
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 600
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 425
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S12b",
+      "desduplicacao": "S12b/Oren contramestre",
+      "origem_R03": {
+        "s": "S4",
+        "r": 32,
+        "u": "S12",
+        "k": "S12b",
+        "d": "S12b/Oren contramestre",
+        "f": "Oren contramestre",
+        "n": 8,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 32,
+        "array": "linhas"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "04-S12-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "f8146a38007e6491b30eec19cbedada049c85867",
+        "meios": "45kg subconjunto do 270; lotes e guarda",
+        "janela_e_condicao": "Oren realmente retém, restituição própria",
+        "exclusao": "mesma disputa d, objeto já entregue",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 8,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 375
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S12c",
+      "desduplicacao": "S12c/casco",
+      "origem_R03": {
+        "s": "S4",
+        "r": 33,
+        "u": "S12",
+        "k": "S12c",
+        "d": "S12c/casco",
+        "f": "casco",
+        "n": null,
+        "e": "N",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 33,
+        "array": "linhas"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "recuperado_HC",
+        "arquivo": "04-S12-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "f8146a38007e6491b30eec19cbedada049c85867",
+        "meios": "145 PO reserva armador, 99 pessoas-dia/396L, cisterna condicional, bote 3 ocupantes",
+        "janela_e_condicao": "H+1–5, vítimas reais, posição e janela; calibrar LM40 até ND10 no ensaio difícil",
+        "exclusao": "terceiros, a/c mesma intervenção; não por vítima, compra ou viagem",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "H/C preparado; não ND fixo; ensaio difícil sem lançamento",
+        "nd_base": null,
+        "nd_ensaio_HC": 10,
+        "xp_tabular_L15_20_divisor1": null,
+        "xp_ensaio_HC_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 750
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 600
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 425
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": null
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": null
+          }
+        ],
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S12d",
+      "desduplicacao": "S12d/Melra",
+      "origem_R03": {
+        "s": "S4",
+        "r": 34,
+        "u": "S12",
+        "k": "S12d",
+        "d": "S12d/Melra",
+        "f": "Melra",
+        "n": 13,
+        "e": "E",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 34,
+        "array": "linhas"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "corrigido",
+        "arquivo": "04-S12-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "f8146a38007e6491b30eec19cbedada049c85867",
+        "meios": "custódia/manifesto/recibo no porto ou local apto; contrato de Melra sobre casco não bens",
+        "janela_e_condicao": "Melra realmente disputa lotes; se porto, sem navegação obrigatória",
+        "exclusao": "mesma disputa b, venda não ocorre ou renúncia livre",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "E condicional, sem prova de ocorrência",
+        "nd_base": 13,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": [
+          {
+            "nivel": 15,
+            "xp_divisor1": 2250
+          },
+          {
+            "nivel": 16,
+            "xp_divisor1": 1600
+          },
+          {
+            "nivel": 17,
+            "xp_divisor1": 1275
+          },
+          {
+            "nivel": 18,
+            "xp_divisor1": 900
+          },
+          {
+            "nivel": 19,
+            "xp_divisor1": 713
+          },
+          {
+            "nivel": 20,
+            "xp_divisor1": 500
+          }
+        ],
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S12e",
+      "desduplicacao": "S12e/Voz Profunda",
+      "origem_R03": {
+        "s": "S4",
+        "r": 35,
+        "u": "S12",
+        "k": "S12e",
+        "d": "S12e/Voz Profunda",
+        "f": "Voz Profunda",
+        "n": null,
+        "e": "R",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 35,
+        "array": "linhas"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "retido",
+        "arquivo": "04-S12-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "f8146a38007e6491b30eec19cbedada049c85867",
+        "meios": "oferta de navio não certifica habitat, águas profundas, posição/retorno ou oposição de kraken",
+        "janela_e_condicao": "somente se prova singular independente; nenhum ND ativo",
+        "exclusao": "não colocar em recife; não somar viagem ou criatura",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "R mantida",
+        "nd_base": null,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": null,
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    },
+    {
+      "chave": "S12f",
+      "desduplicacao": "S12f/Araneth",
+      "origem_R03": {
+        "s": "S4",
+        "r": 36,
+        "u": "S12",
+        "k": "S12f",
+        "d": "S12f/Araneth",
+        "f": "Araneth",
+        "n": null,
+        "e": "R",
+        "pre": true
+      },
+      "fonte_original": {
+        "path": "preparacao/producao/integracoes/IV-17/S4/09-OPORTUNIDADES.json",
+        "ref": "5c2779dee2239507e33585aa9d8d7e105e06cd6f",
+        "blob": "43daeb7515a538de8f15f05b401354d4ea0e493e",
+        "ordinal": 36,
+        "array": "linhas"
+      },
+      "linha_original_conservada_no_R04": true,
+      "proposta": {
+        "tipo": "retido",
+        "arquivo": "04-S12-ADENDO.md",
+        "revisao": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "f8146a38007e6491b30eec19cbedada049c85867",
+        "meios": "mesma limitação territorial, dragão não presumido hostil",
+        "janela_e_condicao": "prova singular de oposição autônoma, acesso e meios",
+        "exclusao": "não provocar para obter XP ou usar transporte gratuito",
+        "dependencias": [
+          "presença e decisão reais",
+          "capacidade e acesso situados",
+          "superação e participação efetivas"
+        ],
+        "estado": "R mantida",
+        "nd_base": null,
+        "nd_ensaio_HC": null,
+        "xp_tabular_L15_20_divisor1": null,
+        "xp_ensaio_HC_L15_20_divisor1": null,
+        "regra": "LM 3.5 pp36–42: nível e ND situado, divisor de participantes efetivos; LM40 desafio não combativo com dificuldade real; null é indeterminado ou excluído, não zero nem valor extrapolável; sem XP real"
+      }
+    }
+  ],
+  "materia_AP": [
+    {
+      "localizador_propositivo": "S02-AP-A",
+      "unidade": "S02",
+      "tipo": "nova matéria autônoma ou meio AP, não ID/novo componente tabular",
+      "objetivo": "restituição de pretensões remanescentes",
+      "fonte_adendo": {
+        "arquivo": "01-S02-ADENDO.md",
+        "ref": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "e8745975c4109c79b7bab1b76265af08590bb272"
+      },
+      "meios": "8 recibos, 16 a verificar, 3.000 condicionais, oferta de mesa/2 sessões",
+      "exclusao": "sem novo XP se a mesma prova/cessação b/e; história só dificuldade independente",
+      "estado": "proposta material; AP-A de S12 é meio, não desafio; demais finalidade distinta sujeita a dificuldade efetiva",
+      "nd": null,
+      "xp": null,
+      "regra": "LM40: não atribuir valor fixo a mera administração; somente dificuldade e contribuição independente em jogo, sem repetir prêmio standard"
+    },
+    {
+      "localizador_propositivo": "S02-AP-B",
+      "unidade": "S02",
+      "tipo": "nova matéria autônoma ou meio AP, não ID/novo componente tabular",
+      "objetivo": "custódia reservada de testemunho e corpo",
+      "fonte_adendo": {
+        "arquivo": "01-S02-ADENDO.md",
+        "ref": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "e8745975c4109c79b7bab1b76265af08590bb272"
+      },
+      "meios": "acessos E/P/C, chave Tarel, duas vias, consentimento e proteção",
+      "exclusao": "não duplicar a/c/d/e; sem prêmio por mera entrega",
+      "estado": "proposta material; AP-A de S12 é meio, não desafio; demais finalidade distinta sujeita a dificuldade efetiva",
+      "nd": null,
+      "xp": null,
+      "regra": "LM40: não atribuir valor fixo a mera administração; somente dificuldade e contribuição independente em jogo, sem repetir prêmio standard"
+    },
+    {
+      "localizador_propositivo": "S03-AP-A",
+      "unidade": "S03",
+      "tipo": "nova matéria autônoma ou meio AP, não ID/novo componente tabular",
+      "objetivo": "conciliação física e distribuição de estoque legítimo após descoberta",
+      "fonte_adendo": {
+        "arquivo": "02-S03-ADENDO.md",
+        "ref": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "0339636485827c33fd3425caf462c9b80d59ace1"
+      },
+      "meios": "140/240, balança, titulares, 60 Dala separados; alternativa compra 40 própria",
+      "exclusao": "se b/c/e resolvem o mesmo objetivo não duplicar, não premiar pagamento",
+      "estado": "proposta material; AP-A de S12 é meio, não desafio; demais finalidade distinta sujeita a dificuldade efetiva",
+      "nd": null,
+      "xp": null,
+      "regra": "LM40: não atribuir valor fixo a mera administração; somente dificuldade e contribuição independente em jogo, sem repetir prêmio standard"
+    },
+    {
+      "localizador_propositivo": "S04-AP-A",
+      "unidade": "S04",
+      "tipo": "nova matéria autônoma ou meio AP, não ID/novo componente tabular",
+      "objetivo": "destinação da prova e preservação de identidade",
+      "fonte_adendo": {
+        "arquivo": "03-S04-ADENDO.md",
+        "ref": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "2c32865f2c328e259576423f53afed5a71e29a1c"
+      },
+      "meios": "E/F/H, envelopes, receptor Iren contrato limitado",
+      "exclusao": "não repetir e/f, a/b/c; mera cópia ou aviso zero",
+      "estado": "proposta material; AP-A de S12 é meio, não desafio; demais finalidade distinta sujeita a dificuldade efetiva",
+      "nd": null,
+      "xp": null,
+      "regra": "LM40: não atribuir valor fixo a mera administração; somente dificuldade e contribuição independente em jogo, sem repetir prêmio standard"
+    },
+    {
+      "localizador_propositivo": "S04-AP-B",
+      "unidade": "S04",
+      "tipo": "nova matéria autônoma ou meio AP, não ID/novo componente tabular",
+      "objetivo": "continuidade institucional e abrigo consentido",
+      "fonte_adendo": {
+        "arquivo": "03-S04-ADENDO.md",
+        "ref": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "2c32865f2c328e259576423f53afed5a71e29a1c"
+      },
+      "meios": "20 caixa/40 expectativas/12 família, parcelamento, dois lugares/duas noites",
+      "exclusao": "não repetir d ou proteção anterior; cessação de coação distinta só se ocorrer",
+      "estado": "proposta material; AP-A de S12 é meio, não desafio; demais finalidade distinta sujeita a dificuldade efetiva",
+      "nd": null,
+      "xp": null,
+      "regra": "LM40: não atribuir valor fixo a mera administração; somente dificuldade e contribuição independente em jogo, sem repetir prêmio standard"
+    },
+    {
+      "localizador_propositivo": "S12-AP-A",
+      "unidade": "S12",
+      "tipo": "nova matéria autônoma ou meio AP, não ID/novo componente tabular",
+      "objetivo": "socorro e retorno em operação única",
+      "fonte_adendo": {
+        "arquivo": "04-S12-ADENDO.md",
+        "ref": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "f8146a38007e6491b30eec19cbedada049c85867"
+      },
+      "meios": "Teren 145, piloto 8 tripulantes, água/rações, 4t, 45/90km cenários",
+      "exclusao": "não contar contrato, compra, viagem ou segunda expedição; usar a/c se realmente distintos",
+      "estado": "proposta material; AP-A de S12 é meio, não desafio; demais finalidade distinta sujeita a dificuldade efetiva",
+      "nd": null,
+      "xp": null,
+      "regra": "LM40: não atribuir valor fixo a mera administração; somente dificuldade e contribuição independente em jogo, sem repetir prêmio standard"
+    },
+    {
+      "localizador_propositivo": "S12-AP-B",
+      "unidade": "S12",
+      "tipo": "nova matéria autônoma ou meio AP, não ID/novo componente tabular",
+      "objetivo": "restituir função comunitária do salvado e sinal",
+      "fonte_adendo": {
+        "arquivo": "04-S12-ADENDO.md",
+        "ref": "9f09b047618826e3b7df6755abd80a4e362389d9",
+        "blob": "f8146a38007e6491b30eec19cbedada049c85867"
+      },
+      "meios": "270kg, 45 subconjunto, armazém, reparo de até 6 PO, envio futuro comercial condicional",
+      "exclusao": "não duplicar b/d; reparo simples zero",
+      "estado": "proposta material; AP-A de S12 é meio, não desafio; demais finalidade distinta sujeita a dificuldade efetiva",
+      "nd": null,
+      "xp": null,
+      "regra": "LM40: não atribuir valor fixo a mera administração; somente dificuldade e contribuição independente em jogo, sem repetir prêmio standard"
+    }
+  ]
+}
