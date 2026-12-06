@@ -5,3 +5,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; 2026-12-06. Reserva real IV-17-A-
 
 ## Execução — 2026-12-06 — checkpoint de produtos materiais
 Reserva conferida na ordem oficial. Leitura de referência `acb3db56daa516fd6d4aff0695160d34414a7d8e`; base autorizada preservada. Produzidas quatro páginas proprietárias propostas com cobertura A1–A8 por remissão integral e deltas, Atlas/elenco, Núcleos, prova local e manifesto. As fontes e revisões constam de MANIFESTO.json. Nenhuma escrita nos proprietários, fila, estado, ficha ou outras reservas. Não foi feita nova inspeção visual das plantas nem releitura integral independente de todos os documentos transversais. A prova normalizada de componentes ainda não está concluída neste checkpoint; não declarar a reserva encerrada. Retenções de uso discriminadas em cada página. Diretório exclusivo preexistente, sem temporários.
+
+## Segundo checkpoint material — 2026-12-06
+DELTAS-E-CORRECOES: efeito 3.5 de observação de lugar e quatro complementos de fichas/tipos de origem A. Atualização das propostas próprias, sem alteração de fontes proprietárias. AP não homologadas. Inventário estruturado ainda por publicar.
