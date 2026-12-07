@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "reservation": "VI-21-PREPARACAO-R01",
+  "date": "2026-12-07",
+  "kind": "devolucao-preparacao-primeira-sessao",
+  "repository": "renatoemydio/O-Trono-das-Cinco-Chamas",
+  "branch": "main",
+  "authorized_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+  "source_cut": "334810028acc8a56e59f0f827aeee5bcc26e8593",
+  "source_tree": "334810028acc8a56e59f0f827aeee5bcc26e8593",
+  "exclusive_prefix": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/",
+  "authorization": {
+    "order": "governanca/direcao/PROMPT-VI-21-PREPARACAO-R01.md",
+    "order_blob": "27666966f9c98d670ba281d1fdf63a3eef418f5b",
+    "act": "governanca/atos/homologacao-tecnica-preparacao-2026-12-07.md",
+    "receipt": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/RECEPCAO-IV-20.json"
+  },
+  "products": [
+    {
+      "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/PREPARACAO-INICIAL.md",
+      "git_blob": "0de504943e260670feff11641daf2a93d9c81409",
+      "kind": "contexto-reservado-mestre"
+    },
+    {
+      "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/VERIFICACAO-OPERACIONAL.md",
+      "git_blob": "5eb1cc2115faf27091700d2273a42f5a229547ec",
+      "kind": "parecer-sem-spoilers"
+    },
+    {
+      "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/MANIFESTO-DEVOLUCAO.json",
+      "kind": "manifesto",
+      "git_blob": null
+    },
+    {
+      "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/REGISTRO.md",
+      "kind": "registro-atualizado",
+      "git_blob": null
+    }
+  ],
+  "hash_note": "Os dois blobs materiais são fixados. Manifesto e registro não contêm hash autorreferente; o registro fixa o blob do manifesto, e a árvore do commit fixa ambos. Releitura e escopo devem ser comprovados após a publicação.",
+  "sources": [
+    {
+      "path": "configuracao/entrada-operacional.json",
+      "git_blob": "93204ebe489c5d20416d39b62fe792f46c29c5f7"
+    },
+    {
+      "path": "configuracao/CONFIGURACAO.md",
+      "git_blob": "598936967d5b8c45fda9380db1be9d511c947b4e"
+    },
+    {
+      "path": "configuracao/operacional/INSTRUCOES-PROJETO.md",
+      "git_blob": "6c928484ec76eaec723b76ee30b279eae1f1cb42"
+    },
+    {
+      "path": "configuracao/operacional/PROCEDIMENTOS.md",
+      "git_blob": "0dadda759cc544811f8eca2ec9bffbd0c9dd03c5"
+    },
+    {
+      "path": "configuracao/operacional/VINCULACAO-E-FONTES.md",
+      "git_blob": "6ea2220157709719d394f4a8d3b252593b174606"
+    },
+    {
+      "path": "governanca/MANIFESTO-ADOTADOS.md",
+      "git_blob": "e333cdbca15988845f9f441b4df64378032af624"
+    },
+    {
+      "path": "governanca/direcao/RETOMADA.md",
+      "git_blob": "9ab4c87aa75623bb8850238b50f4841e2bb09969"
+    },
+    {
+      "path": "governanca/direcao/MANDATO-E-DELIBERACOES.md",
+      "git_blob": "e65be6d6dfdafde5bbc8698190f2bb2e947388ea"
+    },
+    {
+      "path": "governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md",
+      "git_blob": "eebcb003b5c1f29cc3cf4603810533ff0ad93a21"
+    },
+    {
+      "path": "governanca/direcao/PROMPT-VI-21-PREPARACAO-R01.md",
+      "git_blob": "27666966f9c98d670ba281d1fdf63a3eef418f5b"
+    },
+    {
+      "path": "governanca/atos/homologacao-tecnica-preparacao-2026-12-07.md",
+      "git_blob": "5838fd39896efc1204224cd87ab6d57e9790f0ac"
+    },
+    {
+      "path": "governanca/direcao/LOTE-IV-20-RECEBIMENTO.md",
+      "git_blob": "a4da8d4ab5786cebc8c301aa13eaed438d66f6cd"
+    },
+    {
+      "path": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md",
+      "git_blob": "a07b88918d04b773c8afd6221f6ae5babc308753"
+    },
+    {
+      "path": "governanca/direcao/DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md",
+      "git_blob": "44ac3d81521fc693f02ae9382c8d32ba46de0ae4"
+    },
+    {
+      "path": "preparacao/CONDUCAO-ADAPTATIVA.md",
+      "git_blob": "2fb24fdf0a7b010fa37b546a50080aa4fef2d072"
+    },
+    {
+      "path": "preparacao/HORIZONTE.md",
+      "git_blob": "aaec65c9bb1e24762ac350e955f4baf25705e34d"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/PARECER-PRONTIDAO.md",
+      "git_blob": "9afc1284b4d056a558a88ae3331c2711b35b9ff7"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MATRIZ-PRONTIDAO.json",
+      "git_blob": "33a25cd32f90b27f999bd1ce0e69e8cc9be07395"
+    },
+    {
+      "path": "historico/README.md",
+      "git_blob": "6730b579f4fbc533c6dee18bf592cb76c401a6f3"
+    },
+    {
+      "path": "historico/MODELO-SESSAO.md",
+      "git_blob": "044aea8c4bb8e6385b0a3cf0072e434866433580"
+    },
+    {
+      "path": "configuracao/operacional/ENCERRAMENTO-CP1-CP10.md",
+      "git_blob": "baaf12afa95b9136596e1b6cf1ed8925bfca1090"
+    },
+    {
+      "path": "configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md",
+      "git_blob": "101837828f54b7499c25561787d467623bdae2ff"
+    },
+    {
+      "path": "configuracao/operacional/GUIA-JOGADOR.md",
+      "git_blob": "7b66e89d5068ee37866866c7b4ca5c443e0acd86"
+    },
+    {
+      "path": "controle/operacoes/recibos/a998fdf4df6db08e752fd11e2e76b64cde6c0f86c2106a86d77e998ff61e3d36.json",
+      "git_blob": "be7b170356c143f9f01f6655c484b68629630e30"
+    },
+    {
+      "path": "atlas/regioes/DELIMBIYR.md",
+      "git_blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+    },
+    {
+      "path": "atlas/BASE-REGIONAL.md",
+      "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+    },
+    {
+      "path": "atlas/ELENCOS-E-IMPLANTACOES.md",
+      "git_blob": "9d8db3bf32c58c7f4681d510f6f0a47ff42cf6a8"
+    },
+    {
+      "path": "atlas/ACERVO-VISUAL.md",
+      "git_blob": "c56c50aeb9d35c3f4fb459a85abcad4cd7b47983"
+    },
+    {
+      "path": "atlas/ACERVO-VISUAL.json",
+      "git_blob": "acd6e3932b1f2fe6443b74e723b8beae6ff35cd9"
+    },
+    {
+      "path": "nucleos/PROCESSOS-DA-CAMPANHA.md",
+      "git_blob": "f56dbcd8063327039fccd7083bb49df775cdceaa"
+    },
+    {
+      "path": "aventuras/INDICE-SECUNDARIAS.md",
+      "git_blob": "dfeca88f633a119fd891d61e9b59bbdf685b5db7"
+    },
+    {
+      "path": "aventuras/secundarias/B01.md",
+      "git_blob": "ea559056ae55d610ee7480f042942c9b689e6acc"
+    },
+    {
+      "path": "aventuras/secundarias/B02.md",
+      "git_blob": "9279bf756d4704e76f5f7e8b2e7dd7a14df5f503"
+    },
+    {
+      "path": "aventuras/secundarias/B03.md",
+      "git_blob": "cc6f9ea59c97dfa095baca291df4fc1c69c5175f"
+    },
+    {
+      "path": "aventuras/primarias/P01.md",
+      "git_blob": "7b2beb3ce9c285d8474e3302ac905bdf0c21f9da"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-11-DELIMBIYR/01-BOSQUE-ARDEEP.md",
+      "git_blob": "bbd43a4bc8549b61b8171e3117644b1dc8efaa35"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-16-B1/01/01-PACOTE.md",
+      "git_blob": "41667b0cc06eb29f30374cd94b32dca990b4c88f"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-16-B1/01/02-PACOTE.md",
+      "git_blob": "f00acc5d4d13ea461a18d891cc0be5f4df021ed6"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-16-B1/01/03-PACOTE.md",
+      "git_blob": "78618101c5d295ceacdd16296bc8fb90c4cd6070"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+      "git_blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-CAP/INI/01-ARDEEP-B01-B02-B03.md",
+      "git_blob": "ceb3ebd8cdd24901d63634552d9df738051925ae"
+    },
+    {
+      "path": "preparacao/concepcao/07/complementos/D/01/03-IMPLANTACAO-E-CALENDARIO.md",
+      "git_blob": "160b73e7f8b70d30dd2863b31cee10e969f8783e"
+    },
+    {
+      "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/RECEPCAO-IV-20.json",
+      "git_blob": "cbd69fc674202d64a9be3205af09e996361d5fdf"
+    },
+    {
+      "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/REGISTRO.md",
+      "git_blob": "4e75f2c880a03183f1c5caaede256045ae45e2ee"
+    }
+  ],
+  "status": {
+    "preparation": "suficiente_materialmente_entregue",
+    "operational_readiness": "condicionada",
+    "central_reception": "pendente",
+    "game_authorized": false,
+    "session_opened": false,
+    "fictional_time_advanced": false,
+    "sheet_changed": false,
+    "protected_state_changed": false,
+    "work_used": false
+  },
+  "pending": [
+    {
+      "id": "calendario",
+      "decision": "Confirmar data e período; referência 1 Eleasis 1372 CV não fixada."
+    },
+    {
+      "id": "encerramento",
+      "decision": "Ato humano competente sobre regime de fechamento/consolidação/CP11 antes da abertura."
+    },
+    {
+      "id": "ficha",
+      "decision": "Confirmar acesso vigente de Mestre e leitura protegida pertinente quando exigida; vínculo e instalação comprovados."
+    },
+    {
+      "id": "autorizacao",
+      "decision": "Autorização expressa separada do árbitro após prontidão necessária."
+    }
+  ],
+  "publication": {
+    "mode": "git_tree_commit_ref",
+    "expected_sha": "334810028acc8a56e59f0f827aeee5bcc26e8593",
+    "force": false,
+    "scope": "3 adições e atualização de REGISTRO.md; preservar RECEPCAO-IV-20.json e demais caminhos",
+    "readback": "conferir após publicação; não afirmar antecipadamente"
+  }
+}
