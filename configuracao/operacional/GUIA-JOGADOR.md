@@ -8,7 +8,7 @@ Você controla as ações, falas, pensamentos, intenções, escolhas e evoluçã
 
 Use o Projeto O Trono das Cinco Chamas [RPG] já existente. A ficha de Aelar vinculada à coleção Ficha 2.0 é a fonte de suas capacidades e recursos. O orçamento inicial de equipamento foi 340 PO, não um crédito novo nem necessariamente o saldo atual. Decida compras e evolução quando pertinentes, sem planejar toda a jornada antecipadamente. Quando os plugins particulares estiverem efetivamente disponíveis, use o Mestre para jogar e o Ilustrador para pedidos visuais específicos.
 
-Após liberação da direção, fale naturalmente. Não é preciso aprender comandos de programação, repetir biografia, estética ou copiar o método.
+Após a autorização de jogo, use os comandos abaixo no Chat. O Mestre usa a autorização de ficha da sua conta e cuida dos registros e da continuidade.
 
 | O que você quer | O que pode dizer |
 | --- | --- |

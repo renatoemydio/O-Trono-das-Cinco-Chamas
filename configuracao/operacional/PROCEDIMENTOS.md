@@ -40,9 +40,13 @@ Na retomada, recuperar o par personagem e ficha no commit de abertura, conferir 
 
 Nesta instância aplicar normas efetivamente adotadas; mera presença de modelo não comprova adesão. Não congelar a revisão do aplicativo Ficha 2.0: conferir instalação, contrato, revisão viva, escopo e mudanças pertinentes conforme mandato; aceitar atualização ordinária conciliada sem duplicar ficha ou integração. Preservar autorizações e aceites de encerramento. Sem prova/acesso, conservar última base válida e conter ato dependente.
 
+A rotina de abertura, retomada, fechamento e preparação roda no Chat. Use [publicação pelo conector](PUBLICACAO-GITHUB.md), com causa e transação documental únicas por ato lógico. Reuse identidade, homologação, vínculo e provas vigentes. Antes de escrever, confira o corte e a revisão afetada. Leia a ficha apenas para a base de consolidação adotada ou quando a atualização do escopo for materialmente necessária. A autorização da própria conta serve entre conversas. Retome sessão aberta pelo Histórico, concilie escrita incerta antes de repetir e só bloqueie o ato que perder uma precondição indispensável. O Mestre resolve a parte técnica, inclusive coleta, publicação e releitura.
+
 ## Fechar e dar continuidade
 
 Quando adotados CP1–CP10, seguir [modelo integral](ENCERRAMENTO-CP1-CP10.md): “Finalize a sessão” inicia somente CP1, Markdown exportado real, preservação de bytes, metadados e verificação de completude, aceites expressos em mensagens distintas, CP4/CP5 por vínculo de abertura, CP10 proposto, efetivado após aceite final, gravação e releitura. Não presumir captura automática ou duplicar efeitos. CP11, quando adotado e autorizado após recibo, aplica [continuidade temporal](CP11-CONTINUIDADE-TEMPORAL.md) conciliando CP6 até corte ficcional e encaminhando preparo se necessário. Não inferir ratificação/aceite pela V7.2, silêncio ou presença de modelos. A confirmação de adoções requer ato/prova na etapa competente.
+
+Na vigência do ato de 07/12/2026, o Mestre executa e reúne as provas de cada etapa no Histórico, pelo [conector](PUBLICACAO-GITHUB.md). Na retomada do fechamento, recuperar a primeira etapa pendente e os aceites efetivos. Solicitar apenas o original quando sua captura não estiver disponível ou o aceite que o ato reservar ao árbitro. Comunicar falhas por efeito concreto sobre a continuidade.
 
 ## Consultar e responder
 

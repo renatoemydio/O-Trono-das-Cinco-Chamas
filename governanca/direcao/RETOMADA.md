@@ -6,6 +6,8 @@ Estado: **Ciclo I fechado no recorte de infraestrutura; Ciclo II — integraçã
 
 ## Ler primeiro
 
+**Operação ordinária no Chat.** Consultar a [correção operacional de 07/12/2026](CORRECAO-OPERACIONAL-2026-12-07.md) e o [procedimento pelo conector](../../configuracao/operacional/PUBLICACAO-GITHUB.md). A autorização da Ficha 2.0 reaproveita o vínculo vigente. Os registros de impedimento por clone são históricos. Conservar o ato de adoção do encerramento e a condição de autorização de jogo.
+
 **Ordem vinculante de armazenamento:** [deliberação de 06/12/2026](DELIBERACAO-ARMAZENAMENTO-2026-12-06.md). Proibido exigir sigilo de armazenamento, criptografia, pasta restrita ou revisão de compartilhamento dos materiais ficcionais. Usar normalmente a pasta oficial e suas subpastas. Prevalece sobre todos os bloqueios anteriores por compartilhamento. Sigilo permanece apenas na apresentação narrativa.
 
 **Deliberação vigente:** [condução adaptativa e progressão orgânica](DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md). Prevalece sobre critérios numéricos incompatíveis das ordens e recepções históricas.

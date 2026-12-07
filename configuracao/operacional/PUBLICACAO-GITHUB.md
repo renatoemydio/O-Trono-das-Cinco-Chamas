@@ -1,10 +1,22 @@
-# Publicação documental em GitHub — procedimento
+# Publicação documental no GitHub
 
-Usar somente para repositório e operação identificados e autorizados. O prestador deve ter meios efetivos de ler e escrever nesse repositório. Este procedimento descreve como publicar um pacote produzido por `ferramentas/operar-documentos.py`; não instala automação nem prova acesso a serviço.
+O Mestre executa leitura, preparação, publicação e conferência no Chat com a conexão GitHub da campanha. O preparador recebe os arquivos do corte conferido e trabalha localmente sem Git, rede ou credencial. O GitHub permanece o proprietário documental. Use o ramo operacional para jogo e um ramo isolado expressamente autorizado para ensaio.
 
-1. Ler a entrada da campanha e o commit da ponta do ramo operacional; verificar identidade, autoridade e destino. Recuperar integralmente os arquivos e controles necessários daquele mesmo commit, inclusive fragmentos e páginas referenciados. Não misturar revisões ou usar um resumo para validar um registro.
-2. Criar um clone íntegro no mesmo commit, limpo, e preparar o pedido com a mesma campanha, causa e base. Conferir o resultado e seu `pacote-git.json`: caminhos, bytes, hashes, recibo, ausência de efeitos externos e pré-condições. A preparação exige Python e Git locais disponíveis ao executor; não pressupõe que o jogador tenha computador ou precise elaborar o JSON.
-3. Conferir de novo a ponta. Criar blobs com os bytes exatos do pacote, construir uma árvore sobre a árvore-base e um commit cujo pai seja a base verificada. Atualizar o ramo somente se ainda estiver naquela base, sem força. O conector deve oferecer comparação de revisão ou garantia equivalente; se não oferecer, não supor proteção contra concorrência. Não publicar apenas parte do conjunto documental.
-4. Reler a ponta e cada arquivo alterado, comparando conteúdo e hashes ao pacote. Se houver dúvida de retorno ou se a ponta avançar, recuperar o novo corte com histórico e retomar a mesma causa. Usar o `recorded_commit` confirmado pelo preparador para conferir a gravação original. Se o resultado for `reconciliation_pending`, preservar os arquivos existentes e recuperar a evidência antes de reaplicar. A prova documental Git abrange apenas o repositório.
+## Preparar pelo conector
 
-Se não for possível obter um clone íntegro, executar o preparador ou garantir a comparação da ponta, não afirmar conclusão. O trabalho de análise que independe da escrita pode prosseguir e a operação dependente fica pendente. Nenhum serviço ou fluxo remoto automático é disponibilizado pelo simples fato deste documento existir.
+1. Selecionar repositório e ramo pelo vínculo vigente. Ler a referência `git/ref/heads/<ramo>`, o objeto `git/commits/<sha>` e a árvore recursiva pelo **SHA da árvore** desse objeto. Se a árvore vier truncada, recuperar as subárvores e completar a lista antes de considerar qualquer caminho ausente.
+2. Em diretório temporário da operação, guardar `corte.json` com `{"current":{"commit":<objeto do commit>,"tree":<resultado da árvore>}}`. Em `base/`, materializar os bytes dos arquivos pertinentes obtidos no SHA do commit, mantendo os caminhos do repositório. Recuperar os originais em base64 quando os bytes exatos importarem. Para emissão de identidade, incluir a entrada, a fila e sua página, o registro particionado e os índices de navegação referidos pela operação. Rever arquivos com alteração de blob e aproveitar os bytes já verificados quando o blob for o mesmo. O preparador valida árvore, caminho e blob e indica o arquivo faltante.
+3. Ler os módulos do preparador no corte do instrumento vigente. Executar o mesmo pedido V2 num executor Python local ao Chat, com arquivos temporários fora do repositório.
+
+```bash
+python3 ferramentas/operar-documentos.py --repo base --pedido pedido.json \
+  --saida pacote --corte-conector corte.json
+```
+
+## Publicar e reler
+
+4. Conferir os bytes, hashes, caminhos, causa, autor, autorização e pré-condições de `pacote/pacote-git.json`. Conferir a ponta. Criar os blobs com os bytes do pacote, a árvore sobre a árvore-base e um commit com o único pai esperado. Atualizar a referência do ramo com `expected_sha` e `force=false`. Publicar todo o conjunto em uma operação. Um commit concorrente torna a nova escrita pendente de conciliação.
+5. Reler ponta, pai, árvore, alvos e recibo no commit publicado. Conferir os bytes e hashes e registrar o identificador do commit como prova. A gravação Git abrange os documentos daquele repositório. Para ficha e Drive, usar a prova de seus próprios serviços.
+6. Em retorno perdido ou repetição, procurar o recibo pelo mesmo identificador de causa antes de preparar nova escrita. Recuperar `commits?sha=<ponta>&path=<recibo>` e o detalhe do candidato que acrescentou o recibo com pai correspondente à base declarada. Para verificar no preparador, juntar a `receipt_history[<caminho>]` em `corte.json` com `head`, `commits` (lista da consulta) e `details` (detalhes dos candidatos). Se o commit original anteceder a ponta, incluir em `revisions` a dupla `commit` e `tree` desse commit e materializar os alvos do recibo em `revisoes/<sha>/`, ao lado do manifesto. `already_recorded` aponta a gravação já comprovada. Uma causa divergente ou evidência insuficiente requer conciliação antes de nova escrita.
+
+O preparador também aceita checkout Git local para manutenção. Mudanças de adoção de método que exigem comprovação de ancestralidade seguem o procedimento próprio. Na rotina, resolver falhas pelo conector no mesmo Chat. Se uma capacidade essencial estiver indisponível, manter o último marco comprovado, continuar atividades independentes e informar ao jogador apenas a consequência para o ato afetado.
