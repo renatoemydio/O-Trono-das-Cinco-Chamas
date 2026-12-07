@@ -165,3 +165,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Recepção da etapa 19 e retomada visual — 06/12/2026
 
 [Recepção IV-18](LOTE-IV-18-RECEBIMENTO.md): cinco documentos publicados, acervo 25 vigentes e 32 originais, instruções do Projeto aplicadas conforme prova anterior, plugins particulares publicados e confirmados. [V-18-ILUSTRADOR-R01](PROMPT-V-18-ILUSTRADOR-R01.md) única reserva de retomada visual após prova de geração/arquivo de um ativo necessário. Se impedimento persistir, central decidirá prontidão sem repetição ou exigir ilustração ornamental. Sem nova preparação, ficha, plugin, 20–21 ou jogo.
+
+## Recepção da retomada visual e auditoria final — 06/12/2026
+
+[Recepção IV-19](LOTE-IV-19-RECEBIMENTO.md) encerra V-18-ILUSTRADOR-R01 por bloqueio técnico anterior ao render, zero novos ativos. Acervo anterior preservado; não renovar ensaio sem capacidade concreta. [V-20-AUDITORIA-R01](PROMPT-V-20-AUDITORIA-R01.md) é única reserva da etapa 20/P5, para parecer de prontidão por alcance, integralidade e condições locais sob deliberações vigentes. Chat padrão; não reabrir decisões ou exigir arte ornamental/prova matemática antiga. Central recebe e decide; etapa 21, homologação e jogo não liberados.

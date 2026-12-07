@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "kind": "recepcao-retomada-visual-e-reserva-auditoria",
+  "date": "2026-12-06",
+  "source_cut": "8372f8e3508405108c929c6f61a7d5ad1fd3c51e",
+  "source_tree": "78fa60f79bcaefbe1876072505144c7143218336",
+  "previous_authorization": "5bb64798c43e58cb43e802c9a7390f346c533272",
+  "returned_reservation": "V-18-ILUSTRADOR-R01",
+  "products": [
+    {
+      "path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/REGISTRO.md",
+      "git_blob": "123d822aef09390ee680fb7d9401483891614fdc"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/MANIFESTO-ATIVOS.json",
+      "git_blob": "a5a1e1b6d93bc6b6bf215567e3c39bfbdd3d6dd5"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/MATRIZ-RESIDUAL.md",
+      "git_blob": "f4f614128da07c36e74d6bddb9ae25a6e03a5d10"
+    }
+  ],
+  "compare": {
+    "commits": 1,
+    "paths": 3,
+    "added": 2,
+    "modified": 1,
+    "preserved": "todos os demais caminhos, inclusive recepção IV-18 e acervo"
+  },
+  "visual": {
+    "new_generated": 0,
+    "new_inspected": 0,
+    "new_stored": 0,
+    "new_adopted": 0,
+    "prior_current": 25,
+    "prior_originals": 32,
+    "prior_substituted": 1,
+    "catalogue_blob": "acd6e3932b1f2fe6443b74e723b8beae6ff35cd9",
+    "scope": "conferência documental, não nova inspeção de pixels/bytes Drive"
+  },
+  "blocker": "Ferramenta de geração não disponível na conversa produtora, anterior a render. Seleção no compositor não demonstrada; Work apto não demonstrado. Não afirmar impossibilidade geral.",
+  "decision": "Receber devolução sem produção; preservar lacunas locais; não repetir ensaio. Autorizar exclusivamente auditoria final P5/20 pelo mandato de preparação integral, sem homologar ou autorizar jogo.",
+  "next_reservation": "V-20-AUDITORIA-R01"
+}
