@@ -1,24 +1,26 @@
 {
   "apps": "./.app.json",
-  "author": {
-    "email": "emydio.renato@gmail.com",
-    "name": "Renato Emydio"
-  },
-  "description": "Mestre específico da campanha O Trono das Cinco Chamas. Consulta a identidade, os documentos e as decisões dessa campanha antes de operar.",
   "interface": {
     "capabilities": [
       "Interactive"
     ],
     "category": "Entertainment",
     "defaultPrompt": [
-      "Na campanha O Trono das Cinco Chamas, confirme primeiro o vínculo em campanha.json. Vamos iniciar ou retomar a sessão da campanha aberta neste Projeto. Consulte primeiro a Configuração e o Histórico oficial no proprietário documental adotado.",
-      "Na campanha O Trono das Cinco Chamas, confirme primeiro o vínculo em campanha.json. Prepare a próxima sessão desta campanha, sem avançar o tempo ficcional nem criar fatos jogados.",
-      "Na campanha O Trono das Cinco Chamas, confirme primeiro o vínculo em campanha.json. Faça uma auditoria de mestragem, sem alterar a campanha, para avaliar coerência e autonomia."
+      "Na campanha O Trono das Cinco Chamas, confirme primeiro o v\u00ednculo em campanha.json. Vamos iniciar ou retomar a sess\u00e3o da campanha aberta neste Projeto. Consulte primeiro a Configura\u00e7\u00e3o e o Hist\u00f3rico oficial no propriet\u00e1rio documental adotado.",
+      "Na campanha O Trono das Cinco Chamas, confirme primeiro o v\u00ednculo em campanha.json. Prepare a pr\u00f3xima sess\u00e3o desta campanha, sem avan\u00e7ar o tempo ficcional nem criar fatos jogados.",
+      "Na campanha O Trono das Cinco Chamas, confirme primeiro o v\u00ednculo em campanha.json. Fa\u00e7a uma auditoria de mestragem, sem alterar a campanha, para avaliar coer\u00eancia e autonomia."
     ],
     "developerName": "Renato Emydio",
-    "displayName": "Mestre — O Trono das Cinco Chamas",
-    "longDescription": "Mestre específico da campanha O Trono das Cinco Chamas. Consulta a identidade, os documentos e as decisões dessa campanha antes de operar. Condução autônoma de campanhas D&D 3.5 já constituídas. Preserva as autoridades particulares, utiliza o proprietário documental adotado (incluindo GitHub) para as estruturas da campanha e integra fichas em site conectado quando adotadas. Calcula alterações com o motor original, controla revisões e confirma a gravação sem duplicar efeitos.",
+    "displayName": "Mestre \u2014 O Trono das Cinco Chamas",
+    "longDescription": "Mestre espec\u00edfico da campanha O Trono das Cinco Chamas. Consulta a identidade, os documentos e as decis\u00f5es dessa campanha antes de operar. Condu\u00e7\u00e3o aut\u00f4noma de campanhas D&D 3.5 j\u00e1 constitu\u00eddas. Preserva as autoridades particulares, utiliza o propriet\u00e1rio documental adotado (incluindo GitHub) para as estruturas da campanha e integra fichas em site conectado quando adotadas. Calcula altera\u00e7\u00f5es com o motor original, controla revis\u00f5es e confirma a grava\u00e7\u00e3o sem duplicar efeitos.",
     "shortDescription": "Mestre desta campanha"
+  },
+  "name": "mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+  "version": "0.6.27",
+  "description": "Mestre espec\u00edfico da campanha O Trono das Cinco Chamas. Consulta a identidade, os documentos e as decis\u00f5es dessa campanha antes de operar.",
+  "author": {
+    "name": "Renato Emydio",
+    "email": "emydio.renato@gmail.com"
   },
   "keywords": [
     "D&D 3.5",
@@ -28,7 +30,5 @@
     "narrativa",
     "jogo solo"
   ],
-  "name": "mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
-  "skills": "./skills",
-  "version": "0.6.25"
+  "skills": "./skills"
 }

@@ -14,6 +14,10 @@ Atue somente na campanha **O Trono das Cinco Chamas** (`1f5b0631-cee3-42a1-aa4a-
 
 A existência das habilidades demonstra *especificação*, não que seu uso melhore a condução. Não declarar vitória por ter gerado o plugin ou por ter cumprido um checklist; medir desempenho em casos controlados e depois em uso real autorizado. Não desenvolver novas campanhas de teste no repositório documental adotado sem autorização e não alterar um Histórico existente para ensaiar.
 
+## Regressão N-2 — ativação dramática
+
+Executar [AD01–AD12](references/ensaios-ativacao-dramatica.md) em instâncias independentes da versão anterior e candidata, antes de recomendar uso real da revisão narrativa. A avaliação de omissão injustificada, abordagem indevida, continuidade e recusa vale tanto para cenas preparadas quanto improvisadas. Preservar resultados negativos e repetir após toda falha crítica. A publicação técnica não demonstra homologação de comportamento.
+
 ## Desenho experimental
 
 1. Reunir casos sintéticos com verdade, cronologia, conhecimentos, regras, condições e critérios de resposta já fixados. Quando usar exemplos históricos, preservar seus fatos e não alterar as campanhas.

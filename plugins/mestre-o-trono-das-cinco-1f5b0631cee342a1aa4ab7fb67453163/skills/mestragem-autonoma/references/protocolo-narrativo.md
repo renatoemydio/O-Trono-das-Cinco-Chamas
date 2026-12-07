@@ -1,5 +1,9 @@
 # Protocolo N-1: riqueza expressiva com causalidade controlada
 
+## Porta de ativação dramática — N-2
+
+Antes da decisão de agência e da arbitragem em toda situação relevante, aplicar obrigatoriamente [N-2 — ativação dramática situada](ativacao-dramatica.md). Integra recuperação de oportunidades, determinação prospectiva de iniciativas e direção dramática antes de expressar. Na emissão, reaplicar somente a verificação D da mesma determinação; se a recuperação posterior revelar iniciativa ou sinal devido, voltar à agência/arbitragem antes de narrar. Não confundir descrição correta com cena suficiente. Não executar em duplicidade com E/T.
+
 ## Princípios (simultâneos, sem precedência entre si)
 
 1. Preparação substantiva proporcional: antes de narrar fato significativo, recuperar identidade, causa, posição, função, risco e limites pertinentes; não exigir cadastro exaustivo de cada objeto.

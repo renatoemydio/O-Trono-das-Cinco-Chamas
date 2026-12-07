@@ -213,6 +213,48 @@
         "source_commit": "071bf7830af7e02bcf0594a9538a12b6ef6b86b5"
       },
       "proof": "governanca/direcao/CORRECAO-OPERACIONAL-2026-12-07.md"
+    },
+    "2026-12-07-narrativa": {
+      "mestre": {
+        "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
+        "version": "0.6.27",
+        "release_id": "pluginrel_6b17328164f48191baa11a42bf151aa8",
+        "read_back_verified": true,
+        "previous_version": "0.6.26",
+        "previous_release_id": "pluginrel_6b16b923f5d08191b6b9b776c1685ca6",
+        "status": "publicacao_tecnica_privada_confirmada; homologacao_comportamental_pendente"
+      },
+      "proof": "governanca/direcao/CORRECAO-NARRATIVA-2026-12-07.md",
+      "source_sync": {
+        "kind": "releitura_textual_da_release_efetiva",
+        "directory": "plugins/mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+        "changed_files": [
+          ".codex-plugin/plugin.json",
+          "plugin.json",
+          "skills/mestragem-autonoma/references/ativacao-dramatica.md",
+          "skills/mestragem-autonoma/references/expressao-espaco-tempo.md",
+          "skills/mestragem-autonoma/references/protocolo-narrativo.md",
+          "skills/validacao-de-mestragem/SKILL.md",
+          "skills/validacao-de-mestragem/references/ensaios-ativacao-dramatica.md"
+        ],
+        "reconciled_previous_release_files": [
+          "skills/arbitragem-dnd35/references/ficha-site.md",
+          "skills/mestragem-autonoma/SKILL.md",
+          "skills/mestragem-autonoma/references/github-documental.md",
+          "skills/mestragem-autonoma/references/recuperacao-da-ficha.md"
+        ],
+        "historical_zip_and_generation_manifest_preserved": true,
+        "binary_assets": "seis caminhos e tamanhos coincidentes; bytes remotos do pacote não comparados"
+      },
+      "validation": {
+        "documental": true,
+        "independent_mestragem_runs": 0,
+        "planned_case_matrix": 12,
+        "planned_paired_runs": 120,
+        "planned_long_trajectories_per_release": 3,
+        "behavioral_homologation": false
+      },
+      "scope": "somente Mestre particular; nenhuma alteração de ficha, Histórico, sessão, base geral ou outro plugin"
     }
   }
 }

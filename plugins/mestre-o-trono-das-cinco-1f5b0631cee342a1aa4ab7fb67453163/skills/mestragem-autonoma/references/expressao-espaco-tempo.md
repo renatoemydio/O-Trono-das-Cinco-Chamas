@@ -4,6 +4,10 @@
 
 Complementa `mestragem-autonoma` e `expressao-em-cena`, subordinado às fontes, à preparação substantiva, à agência do jogador e às regras 3.5 da campanha. Consultar a referência na abertura/retomada e reutilizá-la enquanto válida, sem reler o arquivo a cada mensagem. **Acionar automaticamente em toda resposta que conduza uma cena**, sem precisar de chamada ao laboratório, palavra-chave do jogador ou cobrança por qualidade. A expressão não cria encontros, pistas, causas, movimentos, resultados mecânicos ou intenções. Uma resposta administrativa ou estritamente sobre regras continua direta, sem ficção artificial. Não alterar rotinas de consulta, proprietários, ficha ou encerramento por este protocolo.
 
+## Porta obrigatória N-2 — antes de emitir
+
+Ao conduzir resposta de jogo relevante, conferir e aplicar [N-2 — ativação dramática situada](ativacao-dramatica.md), inclusive quando a cena não começou por busca do jogador. A expressão exige a decisão integrada de agência, sinal, continuidade e ponto de parada; se não foi tomada antes da arbitragem, retornar à consulta/julgamento/agência, arbitrar o devido e só então redigir. Se a prosa candidata omite iniciativa ou sinal devido, ou fabrica abordagem/conexão, corrigir antes de emitir. Reusar a mesma determinação N-2 de N-1, sem checklist visível ou escrita por turno.
+
 ## 1. Compromisso espacial-temporal prévio à resposta
 
 Manter no contexto da cena duas referências compactas, sem criar uma segunda base de dados nem escrever checkpoints a cada turno:
