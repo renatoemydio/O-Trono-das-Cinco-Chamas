@@ -36,3 +36,5 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · D&D 3.5 · 1372 CV. Publicaçã
 | S12 | [Página publicada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/370e90b20d35e2fd9ae5007ad00bf39fb66463b7/preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S12.md) | [AVT-000046](../controle/identidades/AVT-000046.md) | Publicado com condições locais; prontidão, disponibilidade e oferta por verificar |
 
 30 unidades iniciais preservadas, das quais 28 com CAP incorporado e S07/S08 sem novo adendo. Nenhuma é obrigação de percurso. Episódios, situações, serviços e encontros futuros não aumentam automaticamente o estoque de 30. Faixas indicativas: B01–06 1–3; B2 4–7; B3 8–11; B4 12–14; S01–12 altas, conforme ND real e fontes. O Mestre consulta oportunidade próxima conforme estado, local, informação, riscos, meios e agência. Não declarar 30 ofertas disponíveis ao mesmo tempo.
+
+As plantas AP vigentes e suas condições de uso estão no [catálogo do Atlas](../atlas/ACERVO-VISUAL.json), sob `por_proprietario`.

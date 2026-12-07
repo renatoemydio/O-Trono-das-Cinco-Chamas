@@ -1,0 +1,3347 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "reservation": "V-19-INT-R01",
+  "tipo": "catálogo visual do Atlas",
+  "revisao_base": "d50a1f09b7ed89de9790907f08d78c8c2aca4ff4",
+  "recepcao": {
+    "path": "preparacao/producao/integracoes/V-19-INT-R01/RECEPCAO-IV-17.json",
+    "git_blob": "1e4017d319ce89a5f2dbe6bf833484671b171611"
+  },
+  "politica": {
+    "armazenamento": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md",
+    "conducao": "governanca/direcao/DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md",
+    "aplicacao": "Usar os originais e derivados no Drive oficial, com sigilo na apresentação. Adotar no alcance funcional de cada entrada. Geometria, estado, edição, escala e direitos seguem a fonte e os proprietários da campanha."
+  },
+  "totais": {
+    "vigente_consulta_cartografica": 22,
+    "vigente_planta_AP_condicional": 3,
+    "substituido_nao_usar": 1,
+    "reuso_consulta": 32,
+    "novos_recebidos": 26,
+    "novos_vigentes": 25,
+    "citacoes_de_reuso": 34,
+    "retratos_ou_vistas_c_originais": 0
+  },
+  "manifestos_produtores": {
+    "ATLAS": {
+      "path": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+      "git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+      "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421"
+    },
+    "AGENTES": {
+      "path": "preparacao/producao/unidades/IV-18-AGENTES/producao/MANIFESTO-ATIVOS.json",
+      "git_blob": "6708865927b42a6550b777c0ce5dafaeefcde940",
+      "commit_produtor": "bfe71f7fdbde12b9a193558d082b4aebcbfe93f6"
+    },
+    "CENARIOS": {
+      "path": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+      "git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+      "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4"
+    },
+    "D": {
+      "path": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+      "git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+      "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e"
+    }
+  },
+  "ativos": {
+    "1-LI7vZ7aScaEcjNZiROWcxNJhM2fl-li": {
+      "drive_id": "1-LI7vZ7aScaEcjNZiROWcxNJhM2fl-li",
+      "nome": "Well of Dragons Caldera DM&#039;s Version.jpg",
+      "url": "https://drive.google.com/file/d/1-LI7vZ7aScaEcjNZiROWcxNJhM2fl-li/view?usp=drivesdk",
+      "pasta_ids": [
+        "1CifT9XFpClp87F-yrSiwMXcdtVub6z4d"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 9716684,
+      "sha256": "73c53652e4612dd1749e0155a13462ae5bb44f2021d514460fa276869784a2bf",
+      "resolucao_ou_paginacao": [
+        3300,
+        4750
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P16",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P16.md",
+              "git_blob": "5cc0803e9ccb4941c18794360d404507167266e5"
+            }
+          ],
+          "fonte": "The Rise of Tiamat (2014), matriz B do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "10FzarZs5pAoc3IRZHOCWYYWdk7iQ_bLo": {
+      "drive_id": "10FzarZs5pAoc3IRZHOCWYYWdk7iQ_bLo",
+      "nome": "D&D 3E - O Orador dos Sonhos (Aventura) - Biblioteca Élfica.pdf",
+      "url": "https://drive.google.com/file/d/10FzarZs5pAoc3IRZHOCWYYWdk7iQ_bLo/view?usp=drivesdk",
+      "pasta_ids": [
+        "1F33CsFKzjbu35l8CySknVFtqLMKqpxN1"
+      ],
+      "mime_type": "application/pdf",
+      "bytes": 8660689,
+      "sha256": "899a06871264fb01fc955232de50ec21827ad1e4c4b05902643e3cc924598b66",
+      "resolucao_ou_paginacao": {
+        "paginas": 36,
+        "folios_consultados": [
+          2,
+          35
+        ]
+      },
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P03",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P03.md",
+              "git_blob": "33be79bdd458804be86c72f1c70b9c559fceaf32"
+            }
+          ],
+          "fonte": "01-MATRIZES-E-REFERENCIAS.md / blob 11651643b6cd2b3451ca6cf809633fe9826c948f",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "edição e enquadramento subordinados ao proprietário; não é nova cena nem mapa tático Q11",
+          "prova_produtor": "bytes recuperados, SHA-256 local conferido, folhas renderizadas e inspecionadas em contato"
+        }
+      ]
+    },
+    "111Kznmp_rOCyPsG7SAhF-bXIgHhsFCu-": {
+      "drive_id": "111Kznmp_rOCyPsG7SAhF-bXIgHhsFCu-",
+      "nome": "Greenrest_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/111Kznmp_rOCyPsG7SAhF-bXIgHhsFCu-/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 4710474,
+      "sha256": "736997c7fec2ebf75389866703825484e3f7236dc689ed8969113f8436b2ec32",
+      "resolucao_ou_paginacao": [
+        3375,
+        2500
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-02",
+          "referencia": "G",
+          "fonte": "Tesouro da Rainha Dragão, 2014, 5e, p10/f11, versão Mestre",
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/SUL.md",
+              "git_blob": "fa7ca981181404add3f345975d5052f09cc94270"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "Ninho Verde (superfície)"
+          ],
+          "escala": "Rosa N e barra em pés, até 300 ft; manter no mesmo quadro",
+          "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+          "condicao": "reuso para consulta comparativa do Mestre, não adoção histórica automática. Acervo original suficiente para comparação da superfície; referências numeradas não fatos de 1372; instalações locais competem a CENARIOS.",
+          "prova_produtor": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica"
+        },
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P02",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P02.md",
+              "git_blob": "cc5d4e47e5fefda5ff51e875a66664c0fd55e29a"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "118VE56r0dTFNTlcYZ6yd17od1K4SIWoJ": {
+      "drive_id": "118VE56r0dTFNTlcYZ6yd17od1K4SIWoJ",
+      "nome": "Neve Morta - Entorno - Fronteiras Prateadas p142 - R01.png",
+      "url": "https://drive.google.com/file/d/118VE56r0dTFNTlcYZ6yd17od1K4SIWoJ/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p"
+      ],
+      "mime_type": "image/png",
+      "bytes": 1593267,
+      "sha256": "926148eb45694226f40a0b834055a957df724e340fd74c0160967f18131516ad",
+      "resolucao_ou_paginacao": [
+        1370,
+        918
+      ],
+      "revisao": "IV-18-ATLAS-R02 / Neve Morta - Entorno - Fronteiras Prateadas p142 - R01.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-01",
+          "referencia": "FP-R",
+          "fonte": {
+            "nome": "Forgotten Realms — Fronteiras Prateadas (Silver Marches), exemplar Biblioteca Élfica",
+            "revisao_sha256": "bdf94bff279206c9ba18d5b4c908a43ab0eee729d6331d3f6327cdbfcc103984",
+            "bytes": 68145414,
+            "folhas": 162,
+            "id": "1EdS3OIOUSkmanzhNNPg74CU7A4r921oH",
+            "url": "https://drive.google.com/file/d/1EdS3OIOUSkmanzhNNPg74CU7A4r921oH/view?usp=drivesdk",
+            "pasta_id": "1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp",
+            "pasta": "Acervo preexistente/Livros/Forgotten Realms",
+            "modified_time": "2023-09-11T15:07:43.260Z",
+            "pagina": 142,
+            "folha": 142,
+            "xref": 2082,
+            "raster_px": [
+              1538,
+              2164
+            ]
+          },
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/NORTE.md",
+              "git_blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+            },
+            {
+              "path": "atlas/ROTAS-REGIONAIS.md",
+              "git_blob": "3ea84878ec5cf670d97b46a67949e58f788b8b96"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "NORTE Neve Morta e entorno"
+          ],
+          "escala": "N acima; 0–25 km na barra; controles Estrada da Bifurcação/Trilha de Neve Morta e Rio Lança de Gelo/Neve Morta.",
+          "publico": "Mestre; apresentação não autorizada por esta reserva",
+          "condicao": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central. Mestre: marcadores da fonte não fatos presentes; não extensão para instalação ou garantia de trânsito.",
+          "prova_produtor": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta"
+        }
+      ]
+    },
+    "11j-CLiaxzyzZWu1VpEXtzpb8XOiwMjpa": {
+      "drive_id": "11j-CLiaxzyzZWu1VpEXtzpb8XOiwMjpa",
+      "nome": "Forgotten Realms AD&D - Undermountain - Mapa 3 - Norte - Biblioteca Élfica.jpg",
+      "url": "https://drive.google.com/file/d/11j-CLiaxzyzZWu1VpEXtzpb8XOiwMjpa/view?usp=drivesdk",
+      "pasta_ids": [
+        "1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 2559239,
+      "sha256": "6a4103993456125d18b297f8c1eebc2784ec9aaf00d38e3ab7b9d4ec3bb22925",
+      "resolucao_ou_paginacao": [
+        1869,
+        2844
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "folha cartográfica original de consulta",
+          "referencia": "M3N",
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N3.md",
+              "git_blob": "51bd820690bb421a72788268b31c29cc54a0f871"
+            },
+            {
+              "path": "aventuras/submontanha/AV6.md",
+              "git_blob": "45340fd744e07e41154b5d500a06a4f5f0ba1924"
+            },
+            {
+              "path": "aventuras/submontanha/AV7.md",
+              "git_blob": "7716995081d577bf2365aafa37a08fdc4d0ab9c5"
+            }
+          ],
+          "fonte": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria.",
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "Consultar em conjunto com os proprietários 3.5 e a matriz de cobertura. Conservar as folhas separadas.",
+          "prova_produtor": {
+            "metadados_conciliados": true,
+            "sha256_de_bytes_verificado": true
+          }
+        }
+      ]
+    },
+    "12kYltQKu_HQ7TeDkY3VDNMWT3kQKIhWD": {
+      "drive_id": "12kYltQKu_HQ7TeDkY3VDNMWT3kQKIhWD",
+      "nome": "Baldurs Gate.png",
+      "url": "https://drive.google.com/file/d/12kYltQKu_HQ7TeDkY3VDNMWT3kQKIhWD/view?usp=drivesdk",
+      "pasta_ids": [
+        "1Jjpayg7urb-xfOTsvzpfHOgvS9ZFELRe"
+      ],
+      "mime_type": "image/png",
+      "bytes": 6144689,
+      "sha256": "af7ec2a49b0c72cb8ce54b4b2dc8806ace0f7fd585d394b26ae276f743f79d87",
+      "resolucao_ou_paginacao": [
+        5025,
+        3338
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-02",
+          "referencia": "B",
+          "fonte": "Matriz B original; edição/época incertas",
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/SUL.md",
+              "git_blob": "fa7ca981181404add3f345975d5052f09cc94270"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "Baldur núcleo",
+            "Baldur exterior/travessia"
+          ],
+          "escala": "Rosa N inclinada para a esquerda da vertical; barra 5000 ft/1751 px local de H/01; não reestimar",
+          "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+          "condicao": "reuso para consulta comparativa do Mestre, não adoção histórica automática. JPEG real sob nome e MIME declarados PNG: conservar origem, abrir por assinatura, não renomear. Bairros/expansão externa e travessia não comprovam 1372.",
+          "prova_produtor": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica"
+        }
+      ]
+    },
+    "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl": {
+      "drive_id": "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl",
+      "nome": "Fronteiras Políticas - Ocidente - Cenário de Campanha p100 - R01.png",
+      "url": "https://drive.google.com/file/d/130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p"
+      ],
+      "mime_type": "image/png",
+      "bytes": 4636199,
+      "sha256": "139fe1292ff33dc53acaaf464f7cd84218b3a6ed764565b95977e3409fb10af1",
+      "resolucao_ou_paginacao": [
+        1586,
+        2194
+      ],
+      "revisao": "IV-18-ATLAS-R02 / Fronteiras Políticas - Ocidente - Cenário de Campanha p100 - R01.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-01",
+          "referencia": "CC-PO",
+          "fonte": {
+            "nome": "Forgotten Realms — Cenário de Campanha, Greenwood et al., Wizards 2001/Devir 2002, exemplar do Projeto Biblioteca Élfica",
+            "revisao_sha256": "bab8fd40f0a5694a2ab9fd0f6c1711a03a435595ebd3a58b66290cb67ab6eb5c",
+            "bytes": 205650495,
+            "folhas": 323,
+            "fonte_projeto": "file_000000002124820e80e5c5b53892b7cd",
+            "corte": "Geografia publicada no cenário de 1372 CV; não decreta acontecimentos do dia inicial.",
+            "pagina": 100,
+            "folha": 101,
+            "xref": 4781
+          },
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/COSTA.md",
+              "git_blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e"
+            },
+            {
+              "path": "atlas/regioes/DELIMBIYR.md",
+              "git_blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+            },
+            {
+              "path": "atlas/regioes/NORTE.md",
+              "git_blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+            },
+            {
+              "path": "atlas/regioes/SUL.md",
+              "git_blob": "fa7ca981181404add3f345975d5052f09cc94270"
+            },
+            {
+              "path": "atlas/regioes/INTERIOR.md",
+              "git_blob": "1423c387469bbb72eb6f7373e93341466ea9928a"
+            },
+            {
+              "path": "atlas/regioes/MAR.md",
+              "git_blob": "c697c5a763bb3fbab4acf6423a3785e6a7120917"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "Política geral",
+            "COSTA",
+            "DELIMBIYR",
+            "NORTE",
+            "SUL",
+            "INTERIOR",
+            "MAR"
+          ],
+          "escala": "Orientação norte inferível pela composição; sem escala nem projeção provadas; controles Costa da Espada/Terras Centrais e Floresta Alta/Fronteiras Prateadas.",
+          "publico": "Mestre; apresentação não autorizada por esta reserva",
+          "condicao": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central. Mapa temático; legenda na folha oriental; vincar/dobra e carimbo do exemplar conservados; não fundir nem medir.",
+          "prova_produtor": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta"
+        }
+      ]
+    },
+    "15w1iHJ20HgaM9TLN-Eo0Qbfc-v9txgxO": {
+      "drive_id": "15w1iHJ20HgaM9TLN-Eo0Qbfc-v9txgxO",
+      "nome": "Castle_Naerytar_Ground_level_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/15w1iHJ20HgaM9TLN-Eo0Qbfc-v9txgxO/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 7145861,
+      "sha256": "2156108312396577cc674d3787dbb6ff0fdd9152b7be81186e54b4beb326e7d3",
+      "resolucao_ou_paginacao": [
+        3375,
+        2500
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P06",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P06.md",
+              "git_blob": "b207c78b2bdce9424e2bb9b0552426f112ae2ace"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "16RMU8J2wed11KS2ODiKixRzF3YqluUcs": {
+      "drive_id": "16RMU8J2wed11KS2ODiKixRzF3YqluUcs",
+      "nome": "Carnath_Roadhouse_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/16RMU8J2wed11KS2ODiKixRzF3YqluUcs/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 6994477,
+      "sha256": "6ee3bf57d70f41dd8d5e981d761339a9eca19b69b40658733f992d69c3886978",
+      "resolucao_ou_paginacao": [
+        3375,
+        2500
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P06",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P06.md",
+              "git_blob": "b207c78b2bdce9424e2bb9b0552426f112ae2ace"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "16v7dIQ7ABH-ZOlL_3CyMHze0WJqrUHz_": {
+      "drive_id": "16v7dIQ7ABH-ZOlL_3CyMHze0WJqrUHz_",
+      "nome": "AV3-Corte-Banco-M.png",
+      "url": "https://drive.google.com/file/d/16v7dIQ7ABH-ZOlL_3CyMHze0WJqrUHz_/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 380909,
+      "sha256": "c397c7008aaa1ac777967f386a7d40945ccec5fd2927fc1daba422263995503b",
+      "resolucao_ou_paginacao": [
+        585,
+        386
+      ],
+      "revisao": "IV-18-D-R02 / AV3-Corte-Banco-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "AV3"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/AV3.md",
+              "git_blob": "26aa5336c307fda913f95c4fd6059faa246707d9"
+            }
+          ],
+          "fonte": {
+            "localizador": "AV",
+            "id": "1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ",
+            "url": "https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view",
+            "sha256": "4bbd605d7a2d35f21af9bccbb3d2eb0e8c50f33cc5a3b0e894ee588dccf6cb1a",
+            "folio": 35,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Corte lateral; não transportar escala da planta ao corte.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "17qXWuXJK6psrvYqD1NA2oHq5gAEUbgys": {
+      "drive_id": "17qXWuXJK6psrvYqD1NA2oHq5gAEUbgys",
+      "nome": "Xonthal Tower DM&#039;s Version.jpg",
+      "url": "https://drive.google.com/file/d/17qXWuXJK6psrvYqD1NA2oHq5gAEUbgys/view?usp=drivesdk",
+      "pasta_ids": [
+        "1CifT9XFpClp87F-yrSiwMXcdtVub6z4d"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 9230607,
+      "sha256": "e6d13200ab032171658bb04f1bc56d685636274688382d621fc62faf4d798393",
+      "resolucao_ou_paginacao": [
+        3300,
+        4750
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P14",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P14.md",
+              "git_blob": "9f06ec714731a23e807d4de005b2049b368a4705"
+            }
+          ],
+          "fonte": "The Rise of Tiamat (2014), matriz B do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "188e2hR9MQxSVyb30nxUbznUnt_6VkF9C": {
+      "drive_id": "188e2hR9MQxSVyb30nxUbznUnt_6VkF9C",
+      "nome": "N2-Setor-45-46-M.png",
+      "url": "https://drive.google.com/file/d/188e2hR9MQxSVyb30nxUbznUnt_6VkF9C/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 1674605,
+      "sha256": "0694d2cbac2be76ca1ed6bb0486795c13d191a00ef5eebf400111fa259911ca9",
+      "resolucao_ou_paginacao": [
+        1254,
+        740
+      ],
+      "revisao": "IV-18-D-R02 / N2-Setor-45-46-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "N2",
+            "AV1"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N2.md",
+              "git_blob": "f92ca824816a7931150d5973ad2cd20ad165db1c"
+            },
+            {
+              "path": "aventuras/submontanha/AV1.md",
+              "git_blob": "a43d6fe573b13783cd5d96e152fab55d4a422b08"
+            }
+          ],
+          "fonte": {
+            "localizador": "M2",
+            "id": "1pvrjgrCzMs42fAT-5I5yngpEAYtuw20K",
+            "url": "https://drive.google.com/file/d/1pvrjgrCzMs42fAT-5I5yngpEAYtuw20K/view",
+            "sha256": "091ad8657dd7cd4dbd7c6bc0ae5ae2b50df199eb5276b248d2b116c75130f5ef",
+            "folio": null,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Grade original 3 m; aprox. 25 px/quadrícula nativa; não Q11.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "193vAsSi7LuKXzHWoAd9_rWu0tBbFelEd": {
+      "drive_id": "193vAsSi7LuKXzHWoAd9_rWu0tBbFelEd",
+      "nome": "Dragon_Hatchery_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/193vAsSi7LuKXzHWoAd9_rWu0tBbFelEd/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 7140729,
+      "sha256": "c55853c7ae3de13e4e86a37619b944b2dfd0791222340b92628c1579f1bab0e4",
+      "resolucao_ou_paginacao": [
+        3375,
+        2500
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P02",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P02.md",
+              "git_blob": "cc5d4e47e5fefda5ff51e875a66664c0fd55e29a"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1AU8kX4yF1b1yZSSIxr21CYSp0_lx5DqQ": {
+      "drive_id": "1AU8kX4yF1b1yZSSIxr21CYSp0_lx5DqQ",
+      "nome": "Skyreach_Castle_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/1AU8kX4yF1b1yZSSIxr21CYSp0_lx5DqQ/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 9644837,
+      "sha256": "d4731e711eb8ecda64c2e59a9a4155b678de6c4f0b971f8df19efa6087d9ccaa",
+      "resolucao_ou_paginacao": [
+        3314,
+        4750
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P07",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P07.md",
+              "git_blob": "45500e5c3c99537a5851bdb5261cec648672c62f"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1BCP9L13l5RTwaY8OyA4-3_dacHuMD5Hn": {
+      "drive_id": "1BCP9L13l5RTwaY8OyA4-3_dacHuMD5Hn",
+      "nome": "N3-Setor-68-Continental-M.png",
+      "url": "https://drive.google.com/file/d/1BCP9L13l5RTwaY8OyA4-3_dacHuMD5Hn/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 907184,
+      "sha256": "7f6590f584942b072fe96ecbe3ab8d4442547bac2d7c60cf9f4a5f1b22bddd7d",
+      "resolucao_ou_paginacao": [
+        917,
+        559
+      ],
+      "revisao": "IV-18-D-R02 / N3-Setor-68-Continental-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "N3",
+            "AV2"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N3.md",
+              "git_blob": "51bd820690bb421a72788268b31c29cc54a0f871"
+            },
+            {
+              "path": "aventuras/submontanha/AV2.md",
+              "git_blob": "bcd9b073bb3e79d63192dc0c1b812aa25a0c90d5"
+            }
+          ],
+          "fonte": {
+            "localizador": "M3S",
+            "id": "1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa",
+            "url": "https://drive.google.com/file/d/1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa/view",
+            "sha256": "dd5725c8f63eb4afdd343487654779d4893d67355d4cc50838c3772302cf9d67",
+            "folio": null,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Recorte 68A–J inclui ilha ligada por ponte; nome distingue o conjunto principal de 68K; grade 3 m, aprox. 13 px/quadrícula nativa; não Q11.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1CMYBtA-QvWeJnQnQtpUUSTTNGEHWxnlH": {
+      "drive_id": "1CMYBtA-QvWeJnQnQtpUUSTTNGEHWxnlH",
+      "nome": "N1-Planta-Ingresso-M.png",
+      "url": "https://drive.google.com/file/d/1CMYBtA-QvWeJnQnQtpUUSTTNGEHWxnlH/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 677283,
+      "sha256": "df405e83df9c2cdb5c7e12e1387b6bc2338cfae5fa0e779bd276da42f1dc5757",
+      "resolucao_ou_paginacao": [
+        997,
+        624
+      ],
+      "revisao": "IV-18-D-R02 / N1-Planta-Ingresso-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "N1"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N1.md",
+              "git_blob": "65e60e2d8540bf2b1b15b497006fffb0ea5ff5fb"
+            }
+          ],
+          "fonte": {
+            "localizador": "GUA",
+            "id": "1sa6I6rphp_SIfur6HEurMNrmUwT3uBt_",
+            "url": "https://drive.google.com/file/d/1sa6I6rphp_SIfur6HEurMNrmUwT3uBt_/view",
+            "sha256": "fefbe87ca4acb534ba67db2145822282be67fcef9c28d6bc2e2c150c18b2a576",
+            "folio": 19,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Planta editorial do ingresso; divergência entre GUA f9 e f19 sobre diâmetro/desnível permanece explícita; sem escala tática certificada.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1DpZT1eFQ_pn744P6KO1poajLX7npyPVB": {
+      "drive_id": "1DpZT1eFQ_pn744P6KO1poajLX7npyPVB",
+      "nome": "Castle_Naerytar_Upper_level_3_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/1DpZT1eFQ_pn744P6KO1poajLX7npyPVB/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 3710785,
+      "sha256": "983bc83f925ea542251c282ccc370ae985b18256f5c7b2c37913ea061b917205",
+      "resolucao_ou_paginacao": [
+        2022,
+        2600
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P06",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P06.md",
+              "git_blob": "b207c78b2bdce9424e2bb9b0552426f112ae2ace"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1EdS3OIOUSkmanzhNNPg74CU7A4r921oH": {
+      "drive_id": "1EdS3OIOUSkmanzhNNPg74CU7A4r921oH",
+      "nome": "Forgotten Realms D20 - Fronteiras Prateadas - Biblioteca Élfica.pdf",
+      "url": "https://drive.google.com/file/d/1EdS3OIOUSkmanzhNNPg74CU7A4r921oH/view?usp=drivesdk",
+      "pasta_ids": [
+        "1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp"
+      ],
+      "mime_type": "application/pdf",
+      "bytes": 68145414,
+      "sha256": "bdf94bff279206c9ba18d5b4c908a43ab0eee729d6331d3f6327cdbfcc103984",
+      "resolucao_ou_paginacao": {
+        "paginas": 162,
+        "folios_consultados": [
+          140,
+          142,
+          144,
+          148,
+          153
+        ]
+      },
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P11",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P11.md",
+              "git_blob": "ac676316091ac4450fca1d6e30f59d294ca91399"
+            }
+          ],
+          "fonte": "01-MATRIZES-E-REFERENCIAS.md / blob 11651643b6cd2b3451ca6cf809633fe9826c948f",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "edição e enquadramento subordinados ao proprietário; não é nova cena nem mapa tático Q11",
+          "prova_produtor": "bytes recuperados, SHA-256 local conferido, folhas renderizadas e inspecionadas em contato"
+        }
+      ]
+    },
+    "1G86P7yYPTbRCjB7Vd8dCuSweFXevLvFy": {
+      "drive_id": "1G86P7yYPTbRCjB7Vd8dCuSweFXevLvFy",
+      "nome": "B06-AP-Patio-deposito-M-v02.png",
+      "url": "https://drive.google.com/file/d/1G86P7yYPTbRCjB7Vd8dCuSweFXevLvFy/view?usp=drivesdk",
+      "pasta_ids": [
+        "1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc"
+      ],
+      "mime_type": "image/png",
+      "bytes": 108868,
+      "sha256": "162ae85be16510b4d308e8438b4e212f9f2f149ddfddbb9019c89b2a06dbf84c",
+      "resolucao_ou_paginacao": [
+        1800,
+        2244
+      ],
+      "revisao": "IV-18-CENARIOS-R02 / B06-AP-Patio-deposito-M-v02.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_planta_AP_condicional",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "planta técnica AP; não ilustração C",
+          "referencia": "B06",
+          "proprietarios": [
+            {
+              "path": "aventuras/secundarias/B06.md",
+              "git_blob": "591dd735261f31548a53f0e955a0285999fbd0ce"
+            }
+          ],
+          "fonte": "preparacao/producao/unidades/IV-16-B1/02/03-PACOTE.md",
+          "fonte_git_blob": "87642ba3b2a7baa240c2932908921bf56c69e481",
+          "escala": "1,5 m por célula; 128 px por célula",
+          "finalidade": "pátio, depósito, sala e vãos; sem contorno norte inventado",
+          "publico": "M",
+          "condicao": "sem posicionamento de agentes/estado acontecido; AP condicional; versão J apenas quando necessária; central integra/adota Aplicação conforme a implantação e as condições de jogo. A prova técnica cobre apenas a geometria e a escala declaradas.",
+          "prova_produtor": "arquivo local produzido deterministicamente e inspecionado; upload por destino exato; metadados parent conferidos; download por ID, SHA-256 local idêntico"
+        }
+      ]
+    },
+    "1HvECa0uEFzjKcS2oJtArWsDFAaAqmrQ-": {
+      "drive_id": "1HvECa0uEFzjKcS2oJtArWsDFAaAqmrQ-",
+      "nome": "_Castle_Naerytar_Upper_level_2_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/1HvECa0uEFzjKcS2oJtArWsDFAaAqmrQ-/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 3942819,
+      "sha256": "204bdf4c9b6b96637023bba36254c84bcd4fc1ffe5dc773c0e291205c3b44e52",
+      "resolucao_ou_paginacao": [
+        2022,
+        2600
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P06",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P06.md",
+              "git_blob": "b207c78b2bdce9424e2bb9b0552426f112ae2ace"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1IeMxX_8CXMVHw6uxtaMFc61kS4OoI_Dy": {
+      "drive_id": "1IeMxX_8CXMVHw6uxtaMFc61kS4OoI_Dy",
+      "nome": "Parnast_Village_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/1IeMxX_8CXMVHw6uxtaMFc61kS4OoI_Dy/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 3484182,
+      "sha256": "6f88c1935c758a006f93336136b1e57874c3458a5290f8bada3377ab5594a9f5",
+      "resolucao_ou_paginacao": [
+        2022,
+        2600
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-02",
+          "referencia": "P",
+          "fonte": "Tesouro da Rainha Dragão, 2014, 5e, p73/f74, versão Mestre",
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/COSTA.md",
+              "git_blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "Parnast (superfície)"
+          ],
+          "escala": "Rosa da fonte; 10 ft/quadrícula na própria prancha, não escala regional",
+          "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+          "condicao": "reuso para consulta comparativa do Mestre, não adoção histórica automática. Acervo original suficiente para comparação; não alinhar a versão J nem assumir estado de edifícios ou encontro. Sem adoção de grade tática.",
+          "prova_produtor": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica"
+        },
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P07",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P07.md",
+              "git_blob": "45500e5c3c99537a5851bdb5261cec648672c62f"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1KE6wNZx8we8s5L2GlZ-rjybjK0Pf4Kyw": {
+      "drive_id": "1KE6wNZx8we8s5L2GlZ-rjybjK0Pf4Kyw",
+      "nome": "AV3-Planta-Subterranea-M.png",
+      "url": "https://drive.google.com/file/d/1KE6wNZx8we8s5L2GlZ-rjybjK0Pf4Kyw/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 2573905,
+      "sha256": "b2770717a476fd800cb197edb5a430a0569fc9a63b5a1fa8a23d1da69d6b704e",
+      "resolucao_ou_paginacao": [
+        789,
+        1803
+      ],
+      "revisao": "IV-18-D-R02 / AV3-Planta-Subterranea-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "AV3"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/AV3.md",
+              "git_blob": "26aa5336c307fda913f95c4fd6059faa246707d9"
+            }
+          ],
+          "fonte": {
+            "localizador": "AV",
+            "id": "1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ",
+            "url": "https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view",
+            "sha256": "4bbd605d7a2d35f21af9bccbb3d2eb0e8c50f33cc5a3b0e894ee588dccf6cb1a",
+            "folio": 35,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Planta subterrânea e legenda originais; consulta.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1Kgy9DTs5rSUlOuigk9o6Bd5ZKns9bU3F": {
+      "drive_id": "1Kgy9DTs5rSUlOuigk9o6Bd5ZKns9bU3F",
+      "nome": "Arauthator&#039;s Lair DM&#039;s Version.jpg",
+      "url": "https://drive.google.com/file/d/1Kgy9DTs5rSUlOuigk9o6Bd5ZKns9bU3F/view?usp=drivesdk",
+      "pasta_ids": [
+        "1CifT9XFpClp87F-yrSiwMXcdtVub6z4d"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 12843886,
+      "sha256": "8db11d37dbb34fc1420327ed7cc60dff846ae66432a1196f38831ae2bfa43b3a",
+      "resolucao_ou_paginacao": [
+        3960,
+        5700
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P10",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P10.md",
+              "git_blob": "d64126060f8c43f82f8ec5f72551f70e43988bfd"
+            }
+          ],
+          "fonte": "The Rise of Tiamat (2014), matriz B do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1Lpip9GfMwmA9f1K5u5T9Mu10htmOAgtL": {
+      "drive_id": "1Lpip9GfMwmA9f1K5u5T9Mu10htmOAgtL",
+      "nome": "Fronteiras Políticas - Oriente - Cenário de Campanha p101 - R01.png",
+      "url": "https://drive.google.com/file/d/1Lpip9GfMwmA9f1K5u5T9Mu10htmOAgtL/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p"
+      ],
+      "mime_type": "image/png",
+      "bytes": 5250422,
+      "sha256": "8a91a4de9b3193e489a389ae4fd371a83a34a0d835c0fe6bfb12c6b450e567c4",
+      "resolucao_ou_paginacao": [
+        1616,
+        2190
+      ],
+      "revisao": "IV-18-ATLAS-R02 / Fronteiras Políticas - Oriente - Cenário de Campanha p101 - R01.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-01",
+          "referencia": "CC-PE",
+          "fonte": {
+            "nome": "Forgotten Realms — Cenário de Campanha, Greenwood et al., Wizards 2001/Devir 2002, exemplar do Projeto Biblioteca Élfica",
+            "revisao_sha256": "bab8fd40f0a5694a2ab9fd0f6c1711a03a435595ebd3a58b66290cb67ab6eb5c",
+            "bytes": 205650495,
+            "folhas": 323,
+            "fonte_projeto": "file_000000002124820e80e5c5b53892b7cd",
+            "corte": "Geografia publicada no cenário de 1372 CV; não decreta acontecimentos do dia inicial.",
+            "pagina": 101,
+            "folha": 102,
+            "xref": 4779
+          },
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/EXTERIOR.md",
+              "git_blob": "f9ef79aa12574017d511bb6ed1f043db052b8b1a"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "Política geral",
+            "EXTERIOR"
+          ],
+          "escala": "N inferido; sem escala; conserva legenda de territórios disputados/terras de ninguém; controles Thay/Aglarond e Mar da Lua/Terra dos Vales.",
+          "publico": "Mestre; apresentação não autorizada por esta reserva",
+          "condicao": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central. Temático, não medição; folha complementar de CC-PO; dobra preservada.",
+          "prova_produtor": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta"
+        }
+      ]
+    },
+    "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z": {
+      "drive_id": "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
+      "nome": "O Norte - Cenário de Campanha p174 - R01.png",
+      "url": "https://drive.google.com/file/d/1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p"
+      ],
+      "mime_type": "image/png",
+      "bytes": 6293888,
+      "sha256": "4311204984962905e8b33dc827765e0f8ed5678e048c4e2301699bde87bb4f7d",
+      "resolucao_ou_paginacao": [
+        2208,
+        1611
+      ],
+      "revisao": "IV-18-ATLAS-R02 / O Norte - Cenário de Campanha p174 - R01.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-01",
+          "referencia": "CC-N",
+          "fonte": {
+            "nome": "Forgotten Realms — Cenário de Campanha, Greenwood et al., Wizards 2001/Devir 2002, exemplar do Projeto Biblioteca Élfica",
+            "revisao_sha256": "bab8fd40f0a5694a2ab9fd0f6c1711a03a435595ebd3a58b66290cb67ab6eb5c",
+            "bytes": 205650495,
+            "folhas": 323,
+            "fonte_projeto": "file_000000002124820e80e5c5b53892b7cd",
+            "corte": "Geografia publicada no cenário de 1372 CV; não decreta acontecimentos do dia inicial.",
+            "pagina": 174,
+            "folha": 175,
+            "xrefs": [
+              4522,
+              4523,
+              4524
+            ],
+            "dimensoes_embutidas": [
+              [
+                1611,
+                464
+              ],
+              [
+                1611,
+                875
+              ],
+              [
+                1611,
+                871
+              ]
+            ]
+          },
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/COSTA.md",
+              "git_blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e"
+            },
+            {
+              "path": "atlas/regioes/DELIMBIYR.md",
+              "git_blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+            },
+            {
+              "path": "atlas/regioes/NORTE.md",
+              "git_blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+            },
+            {
+              "path": "atlas/regioes/INTERIOR.md",
+              "git_blob": "1423c387469bbb72eb6f7373e93341466ea9928a"
+            },
+            {
+              "path": "atlas/regioes/EXTERIOR.md",
+              "git_blob": "f9ef79aa12574017d511bb6ed1f043db052b8b1a"
+            },
+            {
+              "path": "atlas/ROTAS-REGIONAIS.md",
+              "git_blob": "3ea84878ec5cf670d97b46a67949e58f788b8b96"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "Base ocidental",
+            "Delimbiyr",
+            "Longa Estrada/Liga",
+            "Interior",
+            "Montanhas Inferiores",
+            "COSTA e rotas onde a prancha abrange"
+          ],
+          "escala": "N acima por orientação cartográfica inferida; barra 0–120 km mantida; sem projeção certificada; preservar escala local. Controles Águas Profundas/Ardeep e Secomber/Delimbiyr, Lua Argêntea/Rauvin.",
+          "publico": "Mestre; apresentação não autorizada por esta reserva",
+          "condicao": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central. A própria folha não cobre litoral inteiro nem prova ramais, posições finas ou trânsito.",
+          "prova_produtor": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta"
+        }
+      ]
+    },
+    "1NYU5OFQeCCN9weXOjvtiNOVlbWEd1v7j": {
+      "drive_id": "1NYU5OFQeCCN9weXOjvtiNOVlbWEd1v7j",
+      "nome": "AV4-Corte-e-Planta-Inferior-M.png",
+      "url": "https://drive.google.com/file/d/1NYU5OFQeCCN9weXOjvtiNOVlbWEd1v7j/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 1910802,
+      "sha256": "7d9d2ded026deb54c1f169403fc187b6f600082371bd91516114aed864f61e97",
+      "resolucao_ou_paginacao": [
+        1059,
+        1103
+      ],
+      "revisao": "IV-18-D-R02 / AV4-Corte-e-Planta-Inferior-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "AV4"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/AV4.md",
+              "git_blob": "e3c45854ba13079fb67947f4ebc366a552a90a5c"
+            }
+          ],
+          "fonte": {
+            "localizador": "AV",
+            "id": "1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ",
+            "url": "https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view",
+            "sha256": "4bbd605d7a2d35f21af9bccbb3d2eb0e8c50f33cc5a3b0e894ee588dccf6cb1a",
+            "folio": 2,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Corte e planta inferior preservados juntos; quadrícula 3 m; não inferir ligação ao nível.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1PdJ4OIYxrky3SBEzSj3-mOE0eQRF19Lq": {
+      "drive_id": "1PdJ4OIYxrky3SBEzSj3-mOE0eQRF19Lq",
+      "nome": "N3-Setor-68K-M.png",
+      "url": "https://drive.google.com/file/d/1PdJ4OIYxrky3SBEzSj3-mOE0eQRF19Lq/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 278688,
+      "sha256": "e371b136ee9645b11841779272fa08e6769ea392be90e6c829d59945b0697887",
+      "resolucao_ou_paginacao": [
+        358,
+        481
+      ],
+      "revisao": "IV-18-D-R02 / N3-Setor-68K-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "N3",
+            "AV2"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N3.md",
+              "git_blob": "51bd820690bb421a72788268b31c29cc54a0f871"
+            },
+            {
+              "path": "aventuras/submontanha/AV2.md",
+              "git_blob": "bcd9b073bb3e79d63192dc0c1b812aa25a0c90d5"
+            }
+          ],
+          "fonte": {
+            "localizador": "M3S",
+            "id": "1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa",
+            "url": "https://drive.google.com/file/d/1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa/view",
+            "sha256": "dd5725c8f63eb4afdd343487654779d4893d67355d4cc50838c3772302cf9d67",
+            "folio": null,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Preservar recorte separado; grade editorial 3 m; não Q11.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1TsxKnEnfB_bwAsuFATwykx-ZE4i9FuTG": {
+      "drive_id": "1TsxKnEnfB_bwAsuFATwykx-ZE4i9FuTG",
+      "nome": "N1-Diagrama-Escada-M.png",
+      "url": "https://drive.google.com/file/d/1TsxKnEnfB_bwAsuFATwykx-ZE4i9FuTG/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 718739,
+      "sha256": "85909cf052ff221ab1431c58d429bf8d10bfbe18c848f26734415972af6d7074",
+      "resolucao_ou_paginacao": [
+        840,
+        766
+      ],
+      "revisao": "IV-18-D-R02 / N1-Diagrama-Escada-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "N1"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N1.md",
+              "git_blob": "65e60e2d8540bf2b1b15b497006fffb0ea5ff5fb"
+            }
+          ],
+          "fonte": {
+            "localizador": "AV",
+            "id": "1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ",
+            "url": "https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view",
+            "sha256": "4bbd605d7a2d35f21af9bccbb3d2eb0e8c50f33cc5a3b0e894ee588dccf6cb1a",
+            "folio": 34,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Diagrama de orientação e relações, não métrico.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1WJUJyh7Tznfw-6Yon2V2nUbulCA704xp": {
+      "drive_id": "1WJUJyh7Tznfw-6Yon2V2nUbulCA704xp",
+      "nome": "Neve Morta - Fronteiras Prateadas p140 - R01.png",
+      "url": "https://drive.google.com/file/d/1WJUJyh7Tznfw-6Yon2V2nUbulCA704xp/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p"
+      ],
+      "mime_type": "image/png",
+      "bytes": 1496651,
+      "sha256": "ec38587b81f3f6b1d494ab8f813d0d3bca1789535be7bec37b6b97b82ce8c38d",
+      "resolucao_ou_paginacao": [
+        1370,
+        912
+      ],
+      "revisao": "IV-18-ATLAS-R02 / Neve Morta - Fronteiras Prateadas p140 - R01.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-02",
+          "referencia": "FP-U",
+          "fonte": {
+            "nome": "Forgotten Realms — Fronteiras Prateadas (Silver Marches), exemplar Biblioteca Élfica",
+            "revisao_sha256": "bdf94bff279206c9ba18d5b4c908a43ab0eee729d6331d3f6327cdbfcc103984",
+            "bytes": 68145414,
+            "folhas": 162,
+            "id": "1EdS3OIOUSkmanzhNNPg74CU7A4r921oH",
+            "url": "https://drive.google.com/file/d/1EdS3OIOUSkmanzhNNPg74CU7A4r921oH/view?usp=drivesdk",
+            "pasta_id": "1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp",
+            "pasta": "Acervo preexistente/Livros/Forgotten Realms",
+            "modified_time": "2023-09-11T15:07:43.260Z",
+            "pagina": 140,
+            "folha": 140,
+            "xref": 2088,
+            "raster_px": [
+              1542,
+              2173
+            ]
+          },
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/NORTE.md",
+              "git_blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "Neve Morta urbana",
+            "NORTE Neve Morta e entorno"
+          ],
+          "escala": "N acima pela rosa; 0–240 m na barra; controles Riacho Lança de Gelo/ponte e muralha/vias internas.",
+          "publico": "Mestre; apresentação não autorizada por esta reserva",
+          "condicao": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central. Mestre: chaves numeradas não autorizam revelação; não planta de interiores; rótulo 10 ausente da prancha, não inventado.",
+          "prova_produtor": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta"
+        }
+      ]
+    },
+    "1Z_4BEgdhm7c2Z8B3fkkT1PUweTGBuiPZ": {
+      "drive_id": "1Z_4BEgdhm7c2Z8B3fkkT1PUweTGBuiPZ",
+      "nome": "B01-AP-Cava-M-v01.png",
+      "url": "https://drive.google.com/file/d/1Z_4BEgdhm7c2Z8B3fkkT1PUweTGBuiPZ/view?usp=drivesdk",
+      "pasta_ids": [
+        "1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc"
+      ],
+      "mime_type": "image/png",
+      "bytes": 119183,
+      "sha256": "7e3e905e029176055acbed3ef377c3adf1c0ed11b3069c444f64b5203ef7de7f",
+      "resolucao_ou_paginacao": [
+        2228,
+        2081
+      ],
+      "revisao": "IV-18-CENARIOS-R02 / B01-AP-Cava-M-v01.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_planta_AP_condicional",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "planta técnica AP; não ilustração C",
+          "referencia": "B01",
+          "proprietarios": [
+            {
+              "path": "aventuras/secundarias/B01.md",
+              "git_blob": "ea559056ae55d610ee7480f042942c9b689e6acc"
+            }
+          ],
+          "fonte": "preparacao/producao/unidades/IV-16-B1/01/01-PACOTE.md",
+          "fonte_git_blob": "41667b0cc06eb29f30374cd94b32dca990b4c88f",
+          "escala": "1,5 m por célula; 128 px por célula",
+          "finalidade": "16x12; cava, cotas, rampa e setores AP",
+          "publico": "M",
+          "condicao": "sem posicionamento de agentes/estado acontecido; AP condicional; versão J apenas quando necessária; central integra/adota Aplicação conforme a implantação e as condições de jogo. A prova técnica cobre apenas a geometria e a escala declaradas.",
+          "prova_produtor": "arquivo local produzido deterministicamente e inspecionado; upload por destino exato; metadados parent conferidos; download por ID, SHA-256 local idêntico"
+        }
+      ]
+    },
+    "1Zl0tMwr9gOj9ogbRi57yA8RS-L8OxpnN": {
+      "drive_id": "1Zl0tMwr9gOj9ogbRi57yA8RS-L8OxpnN",
+      "nome": "D&D 3E - Além do Véu (Aventura) - Biblioteca Élfica.pdf",
+      "url": "https://drive.google.com/file/d/1Zl0tMwr9gOj9ogbRi57yA8RS-L8OxpnN/view?usp=drivesdk",
+      "pasta_ids": [
+        "1F33CsFKzjbu35l8CySknVFtqLMKqpxN1"
+      ],
+      "mime_type": "application/pdf",
+      "bytes": 20183054,
+      "sha256": "ae3700bf466792321ddef163f10023277eaa76d8c17b897a3d0e9c0ada12d011",
+      "resolucao_ou_paginacao": {
+        "paginas": 50,
+        "folios_consultados": [
+          20,
+          27,
+          48
+        ]
+      },
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P05",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P05.md",
+              "git_blob": "f5f9c80d42bd5ab93130b9e24aba49a0c831d02c"
+            }
+          ],
+          "fonte": "01-MATRIZES-E-REFERENCIAS.md / blob 11651643b6cd2b3451ca6cf809633fe9826c948f",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "edição e enquadramento subordinados ao proprietário; não é nova cena nem mapa tático Q11",
+          "prova_produtor": "bytes recuperados, SHA-256 local conferido, folhas renderizadas e inspecionadas em contato"
+        }
+      ]
+    },
+    "1_5a7v-ccz9TYdB0Z39a7baAcBDL7pHKr": {
+      "drive_id": "1_5a7v-ccz9TYdB0Z39a7baAcBDL7pHKr",
+      "nome": "D&D 3E - A Forja da Fúria (Aventura) - Biblioteca Élfica.pdf",
+      "url": "https://drive.google.com/file/d/1_5a7v-ccz9TYdB0Z39a7baAcBDL7pHKr/view?usp=drivesdk",
+      "pasta_ids": [
+        "1F33CsFKzjbu35l8CySknVFtqLMKqpxN1"
+      ],
+      "mime_type": "application/pdf",
+      "bytes": 21161986,
+      "sha256": "1bef503a741785d5823d6f0e20b8ae861b95dc2b1948723b9cda65d9aebdd304",
+      "resolucao_ou_paginacao": {
+        "paginas": 36,
+        "folios_consultados": [
+          2,
+          4,
+          6,
+          35
+        ]
+      },
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P09",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P09.md",
+              "git_blob": "24e7ff580d056d71d798086d9bc8a886ecbfa1d2"
+            }
+          ],
+          "fonte": "01-MATRIZES-E-REFERENCIAS.md / blob 11651643b6cd2b3451ca6cf809633fe9826c948f",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "edição e enquadramento subordinados ao proprietário; não é nova cena nem mapa tático Q11",
+          "prova_produtor": "bytes recuperados, SHA-256 local conferido, folhas renderizadas e inspecionadas em contato"
+        }
+      ]
+    },
+    "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_": {
+      "drive_id": "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
+      "nome": "Faerûn Interactive Map.pdf",
+      "url": "https://drive.google.com/file/d/1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p"
+      ],
+      "mime_type": "application/pdf",
+      "bytes": 16363426,
+      "sha256": "5badc22a1a19fee6ac73d5c54729d395191d7ff3a31d74b5900007d42008ec85",
+      "resolucao_ou_paginacao": {
+        "folhas": 1,
+        "pagina_pt": [
+          2508,
+          1277.04
+        ],
+        "raster_principal_px": [
+          7990,
+          5635
+        ],
+        "minimapa_px": [
+          60,
+          40
+        ]
+      },
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-01",
+          "referencia": "F",
+          "fonte": "Captura estática de mapa interativo, matriz F de R01; autoria/época não certificadas",
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/COSTA.md",
+              "git_blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e"
+            },
+            {
+              "path": "atlas/regioes/DELIMBIYR.md",
+              "git_blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+            },
+            {
+              "path": "atlas/regioes/SUL.md",
+              "git_blob": "fa7ca981181404add3f345975d5052f09cc94270"
+            },
+            {
+              "path": "atlas/regioes/INTERIOR.md",
+              "git_blob": "1423c387469bbb72eb6f7373e93341466ea9928a"
+            },
+            {
+              "path": "atlas/regioes/MAR.md",
+              "git_blob": "c697c5a763bb3fbab4acf6423a3785e6a7120917"
+            },
+            {
+              "path": "atlas/ROTAS-REGIONAIS.md",
+              "git_blob": "3ea84878ec5cf670d97b46a67949e58f788b8b96"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "Macrogeografia",
+            "Base ocidental",
+            "COSTA",
+            "DELIMBIYR",
+            "SUL",
+            "INTERIOR",
+            "MAR"
+          ],
+          "escala": "N acima, barra 500 mi da própria matriz; sem projeção conhecida; não transportar escala entre raster e PDF",
+          "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+          "condicao": "reuso para consulta comparativa do Mestre, não adoção histórica automática. Pontos/legendas de significado e época incertos; não mapa canônico 1372, não rota assegurada.",
+          "prova_produtor": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica"
+        }
+      ]
+    },
+    "1aGjYHRKZ0cqthAwYIzRF7_eOM_pkahxo": {
+      "drive_id": "1aGjYHRKZ0cqthAwYIzRF7_eOM_pkahxo",
+      "nome": "N3-Recorte-Porto-M.png",
+      "url": "https://drive.google.com/file/d/1aGjYHRKZ0cqthAwYIzRF7_eOM_pkahxo/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 1501131,
+      "sha256": "fa85c070b0dfed89ddea687b67d5af5329161c70f39d8f8e10aea4379158978d",
+      "resolucao_ou_paginacao": [
+        959,
+        999
+      ],
+      "revisao": "IV-18-D-R02 / N3-Recorte-Porto-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "N3",
+            "PORTO-COLINAS"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N3.md",
+              "git_blob": "51bd820690bb421a72788268b31c29cc54a0f871"
+            },
+            {
+              "path": "aventuras/submontanha/PORTO-COLINAS.md",
+              "git_blob": "cd6d2314ad99ed06e2b18aeceb6df5846e6e7731"
+            }
+          ],
+          "fonte": {
+            "localizador": "M3S",
+            "id": "1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa",
+            "url": "https://drive.google.com/file/d/1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa/view",
+            "sha256": "dd5725c8f63eb4afdd343487654779d4893d67355d4cc50838c3772302cf9d67",
+            "folio": null,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Recorte parcial de Porto, não planta urbana integral; grade editorial 3 m; não Q11.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1aLT2JYGdI2i0JJ_lbxqdJrYtzJ3RkYbO": {
+      "drive_id": "1aLT2JYGdI2i0JJ_lbxqdJrYtzJ3RkYbO",
+      "nome": "Tomb of Diderius.jpg",
+      "url": "https://drive.google.com/file/d/1aLT2JYGdI2i0JJ_lbxqdJrYtzJ3RkYbO/view?usp=drivesdk",
+      "pasta_ids": [
+        "1CifT9XFpClp87F-yrSiwMXcdtVub6z4d"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 8927636,
+      "sha256": "c18a9cd53ddaf547dcca2d8cda55ca819f7c739b1552cf12c7138b484499ee2f",
+      "resolucao_ou_paginacao": [
+        4050,
+        3000
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P12",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P12.md",
+              "git_blob": "368dd8a9bed5faae5c1e9c66a6e45ae5ff50fce6"
+            }
+          ],
+          "fonte": "The Rise of Tiamat (2014), matriz B do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA": {
+      "drive_id": "1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA",
+      "nome": "Mapa_Waterdeep.jpeg",
+      "url": "https://drive.google.com/file/d/1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA/view?usp=drivesdk",
+      "pasta_ids": [
+        "1rPWjWFF2ciBHnCvjMUsFEfGH1hIGxLRa"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 5031014,
+      "sha256": "7e7773d7cbd0d8e7e2e98532ec1ac873ef14b09980f561b6876d58f6143ec45e",
+      "resolucao_ou_paginacao": [
+        6000,
+        5200
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-02",
+          "referencia": "W",
+          "fonte": "Matriz W original, autoria e data não comprovadas",
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/AGUAS-PROFUNDAS.md",
+              "git_blob": "7bc8a73d87f006982a2a62c7a894a8b604ec382b"
+            },
+            {
+              "path": "atlas/regioes/MAR.md",
+              "git_blob": "c697c5a763bb3fbab4acf6423a3785e6a7120917"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "Waterdeep geral",
+            "Marítimo/Norte",
+            "Castelo/Comercial",
+            "Sul/Docas",
+            "Portos",
+            "Cidade dos Mortos"
+          ],
+          "escala": "Rosas da prancha; barra de 1000 ft/189 px local conforme H/01 (não reestimada); sem transferir para outros quadros",
+          "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+          "condicao": "reuso para consulta comparativa do Mestre, não adoção histórica automática. Prancha composta central e chaves laterais; consulta em zoom, sem desmembrar legenda ou extrapolar escala; referência morfológica, não prova de estabelecimento/época ou acesso.",
+          "prova_produtor": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica"
+        }
+      ]
+    },
+    "1cUhP2BIRKz5kJ5ED3rQHKnWn9xextdtc": {
+      "drive_id": "1cUhP2BIRKz5kJ5ED3rQHKnWn9xextdtc",
+      "nome": "D&D 3E - A Pedra Fundamental (Aventura) - Biblioteca Élfica.pdf",
+      "url": "https://drive.google.com/file/d/1cUhP2BIRKz5kJ5ED3rQHKnWn9xextdtc/view?usp=drivesdk",
+      "pasta_ids": [
+        "1F33CsFKzjbu35l8CySknVFtqLMKqpxN1"
+      ],
+      "mime_type": "application/pdf",
+      "bytes": 7047537,
+      "sha256": "c42d7b036907cd2666a42caa1a1418c20c7d52f98c4a13cee1fbee2756e1470e",
+      "resolucao_ou_paginacao": {
+        "paginas": 36,
+        "folios_consultados": [
+          2,
+          35
+        ]
+      },
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P01",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P01.md",
+              "git_blob": "7b2beb3ce9c285d8474e3302ac905bdf0c21f9da"
+            }
+          ],
+          "fonte": "01-MATRIZES-E-REFERENCIAS.md / blob 11651643b6cd2b3451ca6cf809633fe9826c948f",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "edição e enquadramento subordinados ao proprietário; não é nova cena nem mapa tático Q11",
+          "prova_produtor": "bytes recuperados, SHA-256 local conferido, folhas renderizadas e inspecionadas em contato"
+        }
+      ]
+    },
+    "1dQm68uIK-1MGwDcupi-kB4IUfoeSJhOG": {
+      "drive_id": "1dQm68uIK-1MGwDcupi-kB4IUfoeSJhOG",
+      "nome": "Tharchs de Thay - Cenário de Campanha p206 - R01.png",
+      "url": "https://drive.google.com/file/d/1dQm68uIK-1MGwDcupi-kB4IUfoeSJhOG/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p"
+      ],
+      "mime_type": "image/png",
+      "bytes": 919189,
+      "sha256": "7b7db2b7fa90889e18084993329438e77945e9a2bf6517c14cdf2c49754bd13f",
+      "resolucao_ou_paginacao": [
+        652,
+        853
+      ],
+      "revisao": "IV-18-ATLAS-R02 / Tharchs de Thay - Cenário de Campanha p206 - R01.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-01",
+          "referencia": "CC-T",
+          "fonte": {
+            "nome": "Forgotten Realms — Cenário de Campanha, Greenwood et al., Wizards 2001/Devir 2002, exemplar do Projeto Biblioteca Élfica",
+            "revisao_sha256": "bab8fd40f0a5694a2ab9fd0f6c1711a03a435595ebd3a58b66290cb67ab6eb5c",
+            "bytes": 205650495,
+            "folhas": 323,
+            "fonte_projeto": "file_000000002124820e80e5c5b53892b7cd",
+            "corte": "Geografia publicada no cenário de 1372 CV; não decreta acontecimentos do dia inicial.",
+            "pagina": 206,
+            "folha": 207,
+            "xref": 4426,
+            "raster_px": [
+              1601,
+              2190
+            ]
+          },
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/EXTERIOR.md",
+              "git_blob": "f9ef79aa12574017d511bb6ed1f043db052b8b1a"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "EXTERIOR Thay/Lapendrar"
+          ],
+          "escala": "N não marcado, escala não impressa; controles Monte Thay/Eltabbar e Lapendrar/Tyraturos; hidrografia e divisões conservadas.",
+          "publico": "Mestre; apresentação não autorizada por esta reserva",
+          "condicao": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central. Resolução nativa pequena, suficiente para divisões rotuladas; não planta urbana ou coordenada de fortaleza. Não medir.",
+          "prova_produtor": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta"
+        }
+      ]
+    },
+    "1ds01wOEdKM_gCG_dC7uHXUyfV3q7M-x3": {
+      "drive_id": "1ds01wOEdKM_gCG_dC7uHXUyfV3q7M-x3",
+      "nome": "Castle_Naerytar_Dungeon_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/1ds01wOEdKM_gCG_dC7uHXUyfV3q7M-x3/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 6546037,
+      "sha256": "206a987c02227e097c16b9d629fc3c094fccc06bdb4f4224c92fe14d582c5d7d",
+      "resolucao_ou_paginacao": [
+        3375,
+        2500
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P06",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P06.md",
+              "git_blob": "b207c78b2bdce9424e2bb9b0552426f112ae2ace"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1iGfgam98_XIxL7xuPr109GY7CuBTE4Ja": {
+      "drive_id": "1iGfgam98_XIxL7xuPr109GY7CuBTE4Ja",
+      "nome": "Raider_Camp_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/1iGfgam98_XIxL7xuPr109GY7CuBTE4Ja/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 4073932,
+      "sha256": "db066705d347df43e4039ac63d82f6fc1bc91358dbe5c3bb6a2803db87c34742",
+      "resolucao_ou_paginacao": [
+        3375,
+        2500
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P02",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P02.md",
+              "git_blob": "cc5d4e47e5fefda5ff51e875a66664c0fd55e29a"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1izcMWAewhuZrA0nKSi_vjsOxRMpCBBS0": {
+      "drive_id": "1izcMWAewhuZrA0nKSi_vjsOxRMpCBBS0",
+      "nome": "AV3-Planta-Colina-M.png",
+      "url": "https://drive.google.com/file/d/1izcMWAewhuZrA0nKSi_vjsOxRMpCBBS0/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 576350,
+      "sha256": "50a177c56ba1f0692be0c84eee8475b10fac76c5130c8cda576eb29c53061f90",
+      "resolucao_ou_paginacao": [
+        678,
+        532
+      ],
+      "revisao": "IV-18-D-R02 / AV3-Planta-Colina-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "AV3"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/AV3.md",
+              "git_blob": "26aa5336c307fda913f95c4fd6059faa246707d9"
+            }
+          ],
+          "fonte": {
+            "localizador": "AV",
+            "id": "1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ",
+            "url": "https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view",
+            "sha256": "4bbd605d7a2d35f21af9bccbb3d2eb0e8c50f33cc5a3b0e894ee588dccf6cb1a",
+            "folio": 35,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Quadrícula editorial 3 m, conservar orientação e legenda.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3": {
+      "drive_id": "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
+      "nome": "Sword-Coast-Map_HighRes.jpg",
+      "url": "https://drive.google.com/file/d/1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 27206941,
+      "sha256": "b3c2522246efed96f5ae00a3f06183dd1d36909efe132ee095258767cf085518",
+      "resolucao_ou_paginacao": [
+        10200,
+        6600
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-01",
+          "referencia": "S",
+          "fonte": "Mapa ©2015 Wizards, matriz S de R01; não confundir edição com ano ficcional",
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/COSTA.md",
+              "git_blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e"
+            },
+            {
+              "path": "atlas/regioes/DELIMBIYR.md",
+              "git_blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d"
+            },
+            {
+              "path": "atlas/regioes/SUL.md",
+              "git_blob": "fa7ca981181404add3f345975d5052f09cc94270"
+            },
+            {
+              "path": "atlas/regioes/NORTE.md",
+              "git_blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+            },
+            {
+              "path": "atlas/regioes/INTERIOR.md",
+              "git_blob": "1423c387469bbb72eb6f7373e93341466ea9928a"
+            },
+            {
+              "path": "atlas/regioes/MAR.md",
+              "git_blob": "c697c5a763bb3fbab4acf6423a3785e6a7120917"
+            },
+            {
+              "path": "atlas/ROTAS-REGIONAIS.md",
+              "git_blob": "3ea84878ec5cf670d97b46a67949e58f788b8b96"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "Litoral norte",
+            "Daggerford–Mere",
+            "SUL Chionthar/Boareskyr",
+            "Interior",
+            "MAR",
+            "NORTE"
+          ],
+          "escala": "N acima, escala impressa 0–500 milhas; estimativa H/01 1816 px para 500 mi, somente local",
+          "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+          "condicao": "reuso para consulta comparativa do Mestre, não adoção histórica automática. Referência topológica comparativa, não fronteiras/autoridade/condições de 1372; sem projeção certificada.",
+          "prova_produtor": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica"
+        }
+      ]
+    },
+    "1m0k-pJieAL8f3tZKCIZP7teWRu_xOgaI": {
+      "drive_id": "1m0k-pJieAL8f3tZKCIZP7teWRu_xOgaI",
+      "nome": "Tiamats Temple DM&#039;s Version.jpg",
+      "url": "https://drive.google.com/file/d/1m0k-pJieAL8f3tZKCIZP7teWRu_xOgaI/view?usp=drivesdk",
+      "pasta_ids": [
+        "1CifT9XFpClp87F-yrSiwMXcdtVub6z4d"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 8474089,
+      "sha256": "9677d8d1dfb36d799801d325e50904b1249d7d3a218317fd6dadd119d98f5344",
+      "resolucao_ou_paginacao": [
+        3300,
+        4750
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P16",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P16.md",
+              "git_blob": "5cc0803e9ccb4941c18794360d404507167266e5"
+            }
+          ],
+          "fonte": "The Rise of Tiamat (2014), matriz B do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1mu50kszDTA22fj0tUa2omA--k4RI8Vsb": {
+      "drive_id": "1mu50kszDTA22fj0tUa2omA--k4RI8Vsb",
+      "nome": "N2-Setor-48-M.png",
+      "url": "https://drive.google.com/file/d/1mu50kszDTA22fj0tUa2omA--k4RI8Vsb/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 1046135,
+      "sha256": "2ca09c424965438aca1b4309989969c7ae98e8be109edb99fbdc65105769c3c1",
+      "resolucao_ou_paginacao": [
+        718,
+        819
+      ],
+      "revisao": "IV-18-D-R02 / N2-Setor-48-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "N2",
+            "AV5"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N2.md",
+              "git_blob": "f92ca824816a7931150d5973ad2cd20ad165db1c"
+            },
+            {
+              "path": "aventuras/submontanha/AV5.md",
+              "git_blob": "6ca3f575eac911bf78133c9d954d43f016250546"
+            }
+          ],
+          "fonte": {
+            "localizador": "M2",
+            "id": "1pvrjgrCzMs42fAT-5I5yngpEAYtuw20K",
+            "url": "https://drive.google.com/file/d/1pvrjgrCzMs42fAT-5I5yngpEAYtuw20K/view",
+            "sha256": "091ad8657dd7cd4dbd7c6bc0ae5ae2b50df199eb5276b248d2b116c75130f5ef",
+            "folio": null,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Grade original 3 m; não desenhar pavimentos não publicados; não Q11.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1nHZiiq9MVvArzuQMTAMPjfoWUsE0ZyhM": {
+      "drive_id": "1nHZiiq9MVvArzuQMTAMPjfoWUsE0ZyhM",
+      "nome": "AV1-Planta-Camara-M.png",
+      "url": "https://drive.google.com/file/d/1nHZiiq9MVvArzuQMTAMPjfoWUsE0ZyhM/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 183724,
+      "sha256": "09ea78c13a8cd4bf25db9ff6ceb7eda5cbce0c5c403da08d9e12b793603efc62",
+      "resolucao_ou_paginacao": [
+        771,
+        239
+      ],
+      "revisao": "IV-18-D-R02 / AV1-Planta-Camara-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "AV1"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/AV1.md",
+              "git_blob": "a43d6fe573b13783cd5d96e152fab55d4a422b08"
+            }
+          ],
+          "fonte": {
+            "localizador": "AV",
+            "id": "1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ",
+            "url": "https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view",
+            "sha256": "4bbd605d7a2d35f21af9bccbb3d2eb0e8c50f33cc5a3b0e894ee588dccf6cb1a",
+            "folio": 2,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Planta parcial; dimensão textual 6×9 m prevalece; não extrapolar a legenda.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1oAvGXcgHbz3nRsiwGEzrz5ogLN0F5R9w": {
+      "drive_id": "1oAvGXcgHbz3nRsiwGEzrz5ogLN0F5R9w",
+      "nome": "AV6-Planta-Aposentos-M.png",
+      "url": "https://drive.google.com/file/d/1oAvGXcgHbz3nRsiwGEzrz5ogLN0F5R9w/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 264072,
+      "sha256": "5447456788363ac59d3039c7b5244a032990c2a48f0789b9b33599cae8657e32",
+      "resolucao_ou_paginacao": [
+        820,
+        436
+      ],
+      "revisao": "IV-18-D-R02 / AV6-Planta-Aposentos-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "AV6"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/AV6.md",
+              "git_blob": "45340fd744e07e41154b5d500a06a4f5f0ba1924"
+            }
+          ],
+          "fonte": {
+            "localizador": "AV",
+            "id": "1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ",
+            "url": "https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view",
+            "sha256": "4bbd605d7a2d35f21af9bccbb3d2eb0e8c50f33cc5a3b0e894ee588dccf6cb1a",
+            "folio": 34,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Planta de aposentos; não há escala métrica verificável.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1pEu1lutsok8U9pmxpdaDs_hQjfDSqHoL": {
+      "drive_id": "1pEu1lutsok8U9pmxpdaDs_hQjfDSqHoL",
+      "nome": "AV1-Corte-Lateral-M.png",
+      "url": "https://drive.google.com/file/d/1pEu1lutsok8U9pmxpdaDs_hQjfDSqHoL/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 402662,
+      "sha256": "adfe465ca6bf44db4aaf2e518d11799e67984384ea8f206e2d71b7ebbf949801",
+      "resolucao_ou_paginacao": [
+        832,
+        869
+      ],
+      "revisao": "IV-18-D-R02 / AV1-Corte-Lateral-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "AV1"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/AV1.md",
+              "git_blob": "a43d6fe573b13783cd5d96e152fab55d4a422b08"
+            }
+          ],
+          "fonte": {
+            "localizador": "AV",
+            "id": "1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ",
+            "url": "https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view",
+            "sha256": "4bbd605d7a2d35f21af9bccbb3d2eb0e8c50f33cc5a3b0e894ee588dccf6cb1a",
+            "folio": 2,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Corte lateral; fragmento de título vizinho removido apenas na margem x746–831/y107–176, sem alterar geometria; sem escala métrica inferida.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1pYUGue7jAel3Bk8KM94FioH97ZZaJCI0": {
+      "drive_id": "1pYUGue7jAel3Bk8KM94FioH97ZZaJCI0",
+      "nome": "B06-AP-Patio-deposito-M-v01.png",
+      "url": "https://drive.google.com/file/d/1pYUGue7jAel3Bk8KM94FioH97ZZaJCI0/view?usp=drivesdk",
+      "pasta_ids": [
+        "1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc"
+      ],
+      "mime_type": "image/png",
+      "bytes": 104622,
+      "sha256": "6650d68b20e5f52f7d33e6fd9c99d5fbcfd11733ca05fbb35a62e5a4d12cada1",
+      "resolucao_ou_paginacao": [
+        1800,
+        2209
+      ],
+      "revisao": "IV-18-CENARIOS-R02 / B06-AP-Patio-deposito-M-v01.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "substituido_nao_usar",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "planta técnica AP; não ilustração C",
+          "referencia": "B06",
+          "proprietarios": [
+            {
+              "path": "aventuras/secundarias/B06.md",
+              "git_blob": "591dd735261f31548a53f0e955a0285999fbd0ce"
+            }
+          ],
+          "fonte": "preparacao/producao/unidades/IV-16-B1/02/03-PACOTE.md",
+          "fonte_git_blob": "87642ba3b2a7baa240c2932908921bf56c69e481",
+          "escala": "1,5 m por célula; 128 px por célula",
+          "finalidade": "revisão histórica; pequeno contorno norte sem fundamento suficiente",
+          "publico": "M",
+          "condicao": "sem posicionamento de agentes/estado acontecido; AP condicional; versão J apenas quando necessária; central integra/adota",
+          "prova_produtor": "arquivo local produzido deterministicamente e inspecionado; upload por destino exato; metadados parent conferidos; download por ID, SHA-256 local idêntico"
+        }
+      ],
+      "substituido_por": "1G86P7yYPTbRCjB7Vd8dCuSweFXevLvFy"
+    },
+    "1pvrjgrCzMs42fAT-5I5yngpEAYtuw20K": {
+      "drive_id": "1pvrjgrCzMs42fAT-5I5yngpEAYtuw20K",
+      "nome": "Forgotten Realms AD&D - Undermountain - Mapa 2 - Biblioteca Élfica.jpg",
+      "url": "https://drive.google.com/file/d/1pvrjgrCzMs42fAT-5I5yngpEAYtuw20K/view?usp=drivesdk",
+      "pasta_ids": [
+        "1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 10562741,
+      "sha256": "091ad8657dd7cd4dbd7c6bc0ae5ae2b50df199eb5276b248d2b116c75130f5ef",
+      "resolucao_ou_paginacao": [
+        4179,
+        6384
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "folha cartográfica original de consulta",
+          "referencia": "M2",
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N2.md",
+              "git_blob": "f92ca824816a7931150d5973ad2cd20ad165db1c"
+            }
+          ],
+          "fonte": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria.",
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "Consultar em conjunto com os proprietários 3.5 e a matriz de cobertura. Conservar as folhas separadas.",
+          "prova_produtor": {
+            "metadados_conciliados": true,
+            "sha256_de_bytes_verificado": true
+          }
+        }
+      ]
+    },
+    "1quhaLboKx7VmYEzcZnjZDzQ99WAp8EKJ": {
+      "drive_id": "1quhaLboKx7VmYEzcZnjZDzQ99WAp8EKJ",
+      "nome": "Hunting_Lodge_Upper_Floor_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/1quhaLboKx7VmYEzcZnjZDzQ99WAp8EKJ/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 6303250,
+      "sha256": "678a8b10924604799ac7956d88d04da25cace7a34497f61f953824a01f4b30a7",
+      "resolucao_ou_paginacao": [
+        3375,
+        2500
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P07",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P07.md",
+              "git_blob": "45500e5c3c99537a5851bdb5261cec648672c62f"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa": {
+      "drive_id": "1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa",
+      "nome": "Forgotten Realms AD&D - Undermountain - Mapa 3 - Sul - Biblioteca Élfica.jpg",
+      "url": "https://drive.google.com/file/d/1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa/view?usp=drivesdk",
+      "pasta_ids": [
+        "1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 2356640,
+      "sha256": "dd5725c8f63eb4afdd343487654779d4893d67355d4cc50838c3772302cf9d67",
+      "resolucao_ou_paginacao": [
+        1881,
+        2871
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "folha cartográfica original de consulta",
+          "referencia": "M3S",
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N3.md",
+              "git_blob": "51bd820690bb421a72788268b31c29cc54a0f871"
+            },
+            {
+              "path": "aventuras/submontanha/AV2.md",
+              "git_blob": "bcd9b073bb3e79d63192dc0c1b812aa25a0c90d5"
+            },
+            {
+              "path": "aventuras/submontanha/PORTO-COLINAS.md",
+              "git_blob": "cd6d2314ad99ed06e2b18aeceb6df5846e6e7731"
+            }
+          ],
+          "fonte": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria.",
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "Consultar em conjunto com os proprietários 3.5 e a matriz de cobertura. Conservar as folhas separadas.",
+          "prova_produtor": {
+            "metadados_conciliados": true,
+            "sha256_de_bytes_verificado": true
+          }
+        }
+      ]
+    },
+    "1uCoR42sbMBgaL_TCjZSYZnWkWu6JqHIo": {
+      "drive_id": "1uCoR42sbMBgaL_TCjZSYZnWkWu6JqHIo",
+      "nome": "AV1-Planta-Santuario-M.png",
+      "url": "https://drive.google.com/file/d/1uCoR42sbMBgaL_TCjZSYZnWkWu6JqHIo/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 277298,
+      "sha256": "19ffd969b05ea66cc14e1e876d62b0ffe8fcec549e4eeb5bbf560e8bdd399f9a",
+      "resolucao_ou_paginacao": [
+        651,
+        495
+      ],
+      "revisao": "IV-18-D-R02 / AV1-Planta-Santuario-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "AV1"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/AV1.md",
+              "git_blob": "a43d6fe573b13783cd5d96e152fab55d4a422b08"
+            }
+          ],
+          "fonte": {
+            "localizador": "AV",
+            "id": "1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ",
+            "url": "https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view",
+            "sha256": "4bbd605d7a2d35f21af9bccbb3d2eb0e8c50f33cc5a3b0e894ee588dccf6cb1a",
+            "folio": 2,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Quadrícula editorial 3 m; consulta, não malha tática 3.5.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1uR6MdOhJNA9yXaKkNwlg4Ucve352CORG": {
+      "drive_id": "1uR6MdOhJNA9yXaKkNwlg4Ucve352CORG",
+      "nome": "B03-AP-Banco-de-argila-M-v01.png",
+      "url": "https://drive.google.com/file/d/1uR6MdOhJNA9yXaKkNwlg4Ucve352CORG/view?usp=drivesdk",
+      "pasta_ids": [
+        "1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc"
+      ],
+      "mime_type": "image/png",
+      "bytes": 123487,
+      "sha256": "1b13f6f0e4eb41946f04636d9ffaca176fccc618c043915636b0fba4fa349950",
+      "resolucao_ou_paginacao": [
+        2484,
+        2081
+      ],
+      "revisao": "IV-18-CENARIOS-R02 / B03-AP-Banco-de-argila-M-v01.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_planta_AP_condicional",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "planta técnica AP; não ilustração C",
+          "referencia": "B03",
+          "proprietarios": [
+            {
+              "path": "aventuras/secundarias/B03.md",
+              "git_blob": "cc6f9ea59c97dfa095baca291df4fc1c69c5175f"
+            }
+          ],
+          "fonte": "preparacao/producao/unidades/IV-16-B1/01/03-PACOTE.md",
+          "fonte_git_blob": "78618101c5d295ceacdd16296bc8fb90c4cd6070",
+          "escala": "1,5 m por célula; 128 px por célula",
+          "finalidade": "18x12; banco, face e setores AP",
+          "publico": "M",
+          "condicao": "sem posicionamento de agentes/estado acontecido; AP condicional; versão J apenas quando necessária; central integra/adota Aplicação conforme a implantação e as condições de jogo. A prova técnica cobre apenas a geometria e a escala declaradas.",
+          "prova_produtor": "arquivo local produzido deterministicamente e inspecionado; upload por destino exato; metadados parent conferidos; download por ID, SHA-256 local idêntico"
+        }
+      ]
+    },
+    "1vMHAWa3Gb_npo4K5c6WM7yZ02egFf_3a": {
+      "drive_id": "1vMHAWa3Gb_npo4K5c6WM7yZ02egFf_3a",
+      "nome": "Hunting_Lodge_Ground_Floor_DM_version1.jpg",
+      "url": "https://drive.google.com/file/d/1vMHAWa3Gb_npo4K5c6WM7yZ02egFf_3a/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 6583201,
+      "sha256": "b042d1b1bcb764bf7d8b6d900d82ef5af661a39433046a13e05d91bdf1830d43",
+      "resolucao_ou_paginacao": [
+        3375,
+        2500
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P07",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P07.md",
+              "git_blob": "45500e5c3c99537a5851bdb5261cec648672c62f"
+            }
+          ],
+          "fonte": "Hoard of the Dragon Queen (2014), matriz A do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1wC8_QaHIz9rU022H01dnozMkmjpNN0FN": {
+      "drive_id": "1wC8_QaHIz9rU022H01dnozMkmjpNN0FN",
+      "nome": "N1-Mapa-Fragmentario-M.png",
+      "url": "https://drive.google.com/file/d/1wC8_QaHIz9rU022H01dnozMkmjpNN0FN/view?usp=drivesdk",
+      "pasta_ids": [
+        "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+      ],
+      "mime_type": "image/png",
+      "bytes": 259771,
+      "sha256": "7c392dab48a79066ee364566a0c732c0e422b3dc07323e9fdae3ed48836bc673",
+      "resolucao_ou_paginacao": [
+        606,
+        669
+      ],
+      "revisao": "IV-18-D-R02 / N1-Mapa-Fragmentario-M.png",
+      "origem_integracao": "arquivo recebido em IV-17",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "recorte cartográfico editorial de consulta",
+          "referencia": [
+            "N1"
+          ],
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N1.md",
+              "git_blob": "65e60e2d8540bf2b1b15b497006fffb0ea5ff5fb"
+            }
+          ],
+          "fonte": {
+            "localizador": "AV",
+            "id": "1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ",
+            "url": "https://drive.google.com/file/d/1kRJOfAyDB_z7plrYNxduf_ltlxseSJVQ/view",
+            "sha256": "4bbd605d7a2d35f21af9bccbb3d2eb0e8c50f33cc5a3b0e894ee588dccf6cb1a",
+            "folio": 34,
+            "atribuicao": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria."
+          },
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "consulta cartográfica pelo Mestre; não homologado como Q11 nem como material J. Fragmento diegético não métrico; não completar lacunas.",
+          "prova_produtor": {
+            "visual_source_and_result": true,
+            "drive_metadata_readback": true,
+            "raw_download": true,
+            "raw_sha256_matches_local": true,
+            "bytes_match": true,
+            "dimensions_match": true
+          }
+        }
+      ]
+    },
+    "1x-nKwVfABCrGr2mYyuhUMwSfTU_ITgnW": {
+      "drive_id": "1x-nKwVfABCrGr2mYyuhUMwSfTU_ITgnW",
+      "nome": "Forgotten Realms AD&D - Undermountain - Mapa 1 - Biblioteca Élfica.jpg",
+      "url": "https://drive.google.com/file/d/1x-nKwVfABCrGr2mYyuhUMwSfTU_ITgnW/view?usp=drivesdk",
+      "pasta_ids": [
+        "1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 10708351,
+      "sha256": "97e08588885eeffa9bafbc274e2548b5e2f3c77dc4e5d8a278c1b14c7f02b13f",
+      "resolucao_ou_paginacao": [
+        4179,
+        6385
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-D-R02",
+          "commit_produtor": "0e0d867860ec804fc2c2dc521faf8069d8f4c89e",
+          "manifesto": "preparacao/producao/unidades/IV-18-D/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "df4897d7941c58bf4e8b896e95b8832042ddafba",
+          "tipo_funcao": "folha cartográfica original de consulta",
+          "referencia": "M1",
+          "proprietarios": [
+            {
+              "path": "aventuras/submontanha/N1.md",
+              "git_blob": "65e60e2d8540bf2b1b15b497006fffb0ea5ff5fb"
+            },
+            {
+              "path": "aventuras/submontanha/AV4.md",
+              "git_blob": "e3c45854ba13079fb67947f4ebc366a552a90a5c"
+            }
+          ],
+          "fonte": "TSR/Abril Jovem; digitalização Biblioteca Élfica; originais existentes no acervo. Recortes funcionais da campanha; não demonstrada licença para redistribuição ampla. Preservar originais e autoria.",
+          "escala": "legendas originais quando verificáveis; 3 m na matriz editorial não equivale a quadrícula tática 1,5 m; nenhum Q11 homologado",
+          "publico": "Mestre",
+          "condicao": "Consultar em conjunto com os proprietários 3.5 e a matriz de cobertura. Conservar as folhas separadas.",
+          "prova_produtor": {
+            "metadados_conciliados": true,
+            "sha256_de_bytes_verificado": true
+          }
+        }
+      ]
+    },
+    "1ytzyf_VhZXfz0nd7So3oIXG17JXXBekY": {
+      "drive_id": "1ytzyf_VhZXfz0nd7So3oIXG17JXXBekY",
+      "nome": "Neronvain&#039;s Stronghold DM&#039;s Version.jpg",
+      "url": "https://drive.google.com/file/d/1ytzyf_VhZXfz0nd7So3oIXG17JXXBekY/view?usp=drivesdk",
+      "pasta_ids": [
+        "1CifT9XFpClp87F-yrSiwMXcdtVub6z4d"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 13946747,
+      "sha256": "11c84f76c1fb97bf9c2333b26ed453050276b0090423d2e8135e013ba269945f",
+      "resolucao_ou_paginacao": [
+        6000,
+        4444
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-CENARIOS-R02",
+          "commit_produtor": "d846b0d34b56976c819e57ac9655ecc063782ac4",
+          "manifesto": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "9e5b2e7a53102f65911f14bea0c3eaf0cd1a2c2c",
+          "tipo_funcao": "matriz editorial de consulta",
+          "referencia": "P13",
+          "proprietarios": [
+            {
+              "path": "aventuras/primarias/P13.md",
+              "git_blob": "6353c8142cc91582c8067af6a2f7ca38202cff4f"
+            }
+          ],
+          "fonte": "The Rise of Tiamat (2014), matriz B do R01",
+          "fonte_git_blob": null,
+          "escala": "Consultar a escala editorial quando legível na matriz; sem validação tática neste recorte.",
+          "finalidade": "consulta localizada no proprietário identificado",
+          "publico": "M",
+          "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
+          "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo": {
+      "drive_id": "1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo",
+      "nome": "The_Sword_Coast_REVISED_II_500dpi.jpg",
+      "url": "https://drive.google.com/file/d/1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo/view?usp=drivesdk",
+      "pasta_ids": [
+        "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn"
+      ],
+      "mime_type": "image/jpeg",
+      "bytes": 10856673,
+      "sha256": "1322b657519395f7dba0d658907fa1c503849d0496d569247d0895762e9ec080",
+      "resolucao_ou_paginacao": [
+        3313,
+        4749
+      ],
+      "revisao": "original preservado no ID e no SHA-256 indicados",
+      "origem_integracao": "original preexistente, reutilizado no lugar",
+      "estado": "reuso_consulta",
+      "prova_releitura": "metadados do Drive conferidos por ID, SHA-256, tamanho e pasta de origem quando registrada pelo produtor",
+      "usos": [
+        {
+          "reserva": "IV-18-ATLAS-R02",
+          "commit_produtor": "2cafb3f5234e0e8715499f5fc279122f4ca1c421",
+          "manifesto": "preparacao/producao/unidades/IV-18-ATLAS/producao/MANIFESTO-ATIVOS.json",
+          "manifesto_git_blob": "03cd97a5220632b6c6a7b39d10c92ba8dbbdef31",
+          "tipo_funcao": "cartografia de consulta, MAP-01",
+          "referencia": "A",
+          "fonte": "Tesouro da Rainha Dragão, 2014, 5e, p4/f5, versão Mestre; A/INVENTARIO-MAPAS",
+          "proprietarios": [
+            {
+              "path": "atlas/BASE-REGIONAL.md",
+              "git_blob": "42fb1f45449709af2d35694f6e04c25198f14222"
+            },
+            {
+              "path": "atlas/regioes/COSTA.md",
+              "git_blob": "326dcc09cf21638a0a223ee3d9b1918c7afdca6e"
+            },
+            {
+              "path": "atlas/regioes/SUL.md",
+              "git_blob": "fa7ca981181404add3f345975d5052f09cc94270"
+            },
+            {
+              "path": "atlas/regioes/MAR.md",
+              "git_blob": "c697c5a763bb3fbab4acf6423a3785e6a7120917"
+            },
+            {
+              "path": "atlas/regioes/NORTE.md",
+              "git_blob": "0efb6c840165a8fa9592a4a181f21c62211e7a51"
+            },
+            {
+              "path": "atlas/ROTAS-REGIONAIS.md",
+              "git_blob": "3ea84878ec5cf670d97b46a67949e58f788b8b96"
+            }
+          ],
+          "identidade": "não emitida; vínculo ao proprietário documental existente",
+          "finalidade": [
+            "COSTA Parnast–Llorkh",
+            "SUL Chionthar",
+            "MAR/NORTE comparação"
+          ],
+          "escala": "N marcado; escala numérica não certificada",
+          "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+          "condicao": "reuso para consulta comparativa do Mestre, não adoção histórica automática. Acervo original já recuperável: referência auxiliar sem duplicação. Não transportar data, estado, topônimos tardios, ou garantir trânsito.",
+          "prova_produtor": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica"
+        }
+      ]
+    }
+  },
+  "por_proprietario": {
+    "atlas/AGUAS-PROFUNDAS.md": [
+      "1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA"
+    ],
+    "atlas/BASE-REGIONAL.md": [
+      "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
+      "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
+      "1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA",
+      "12kYltQKu_HQ7TeDkY3VDNMWT3kQKIhWD",
+      "1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo",
+      "111Kznmp_rOCyPsG7SAhF-bXIgHhsFCu-",
+      "1IeMxX_8CXMVHw6uxtaMFc61kS4OoI_Dy",
+      "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
+      "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl",
+      "1Lpip9GfMwmA9f1K5u5T9Mu10htmOAgtL",
+      "1dQm68uIK-1MGwDcupi-kB4IUfoeSJhOG",
+      "1WJUJyh7Tznfw-6Yon2V2nUbulCA704xp",
+      "118VE56r0dTFNTlcYZ6yd17od1K4SIWoJ"
+    ],
+    "atlas/ROTAS-REGIONAIS.md": [
+      "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
+      "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
+      "1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo",
+      "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
+      "118VE56r0dTFNTlcYZ6yd17od1K4SIWoJ"
+    ],
+    "atlas/regioes/COSTA.md": [
+      "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
+      "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
+      "1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo",
+      "1IeMxX_8CXMVHw6uxtaMFc61kS4OoI_Dy",
+      "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
+      "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl"
+    ],
+    "atlas/regioes/DELIMBIYR.md": [
+      "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
+      "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
+      "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
+      "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl"
+    ],
+    "atlas/regioes/EXTERIOR.md": [
+      "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
+      "1Lpip9GfMwmA9f1K5u5T9Mu10htmOAgtL",
+      "1dQm68uIK-1MGwDcupi-kB4IUfoeSJhOG"
+    ],
+    "atlas/regioes/INTERIOR.md": [
+      "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
+      "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
+      "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
+      "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl"
+    ],
+    "atlas/regioes/MAR.md": [
+      "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
+      "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
+      "1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA",
+      "1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo",
+      "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl"
+    ],
+    "atlas/regioes/NORTE.md": [
+      "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
+      "1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo",
+      "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
+      "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl",
+      "1WJUJyh7Tznfw-6Yon2V2nUbulCA704xp",
+      "118VE56r0dTFNTlcYZ6yd17od1K4SIWoJ"
+    ],
+    "atlas/regioes/SUL.md": [
+      "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
+      "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
+      "12kYltQKu_HQ7TeDkY3VDNMWT3kQKIhWD",
+      "1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo",
+      "111Kznmp_rOCyPsG7SAhF-bXIgHhsFCu-",
+      "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl"
+    ],
+    "aventuras/primarias/P01.md": [
+      "1cUhP2BIRKz5kJ5ED3rQHKnWn9xextdtc"
+    ],
+    "aventuras/primarias/P02.md": [
+      "111Kznmp_rOCyPsG7SAhF-bXIgHhsFCu-",
+      "1iGfgam98_XIxL7xuPr109GY7CuBTE4Ja",
+      "193vAsSi7LuKXzHWoAd9_rWu0tBbFelEd"
+    ],
+    "aventuras/primarias/P03.md": [
+      "10FzarZs5pAoc3IRZHOCWYYWdk7iQ_bLo"
+    ],
+    "aventuras/primarias/P05.md": [
+      "1Zl0tMwr9gOj9ogbRi57yA8RS-L8OxpnN"
+    ],
+    "aventuras/primarias/P06.md": [
+      "16RMU8J2wed11KS2ODiKixRzF3YqluUcs",
+      "15w1iHJ20HgaM9TLN-Eo0Qbfc-v9txgxO",
+      "1HvECa0uEFzjKcS2oJtArWsDFAaAqmrQ-",
+      "1DpZT1eFQ_pn744P6KO1poajLX7npyPVB",
+      "1ds01wOEdKM_gCG_dC7uHXUyfV3q7M-x3"
+    ],
+    "aventuras/primarias/P07.md": [
+      "1vMHAWa3Gb_npo4K5c6WM7yZ02egFf_3a",
+      "1quhaLboKx7VmYEzcZnjZDzQ99WAp8EKJ",
+      "1IeMxX_8CXMVHw6uxtaMFc61kS4OoI_Dy",
+      "1AU8kX4yF1b1yZSSIxr21CYSp0_lx5DqQ"
+    ],
+    "aventuras/primarias/P09.md": [
+      "1_5a7v-ccz9TYdB0Z39a7baAcBDL7pHKr"
+    ],
+    "aventuras/primarias/P10.md": [
+      "1Kgy9DTs5rSUlOuigk9o6Bd5ZKns9bU3F"
+    ],
+    "aventuras/primarias/P11.md": [
+      "1EdS3OIOUSkmanzhNNPg74CU7A4r921oH"
+    ],
+    "aventuras/primarias/P12.md": [
+      "1aLT2JYGdI2i0JJ_lbxqdJrYtzJ3RkYbO"
+    ],
+    "aventuras/primarias/P13.md": [
+      "1ytzyf_VhZXfz0nd7So3oIXG17JXXBekY"
+    ],
+    "aventuras/primarias/P14.md": [
+      "17qXWuXJK6psrvYqD1NA2oHq5gAEUbgys"
+    ],
+    "aventuras/primarias/P16.md": [
+      "1-LI7vZ7aScaEcjNZiROWcxNJhM2fl-li",
+      "1m0k-pJieAL8f3tZKCIZP7teWRu_xOgaI"
+    ],
+    "aventuras/secundarias/B01.md": [
+      "1Z_4BEgdhm7c2Z8B3fkkT1PUweTGBuiPZ"
+    ],
+    "aventuras/secundarias/B03.md": [
+      "1uR6MdOhJNA9yXaKkNwlg4Ucve352CORG"
+    ],
+    "aventuras/secundarias/B06.md": [
+      "1G86P7yYPTbRCjB7Vd8dCuSweFXevLvFy"
+    ],
+    "aventuras/submontanha/AV1.md": [
+      "1pEu1lutsok8U9pmxpdaDs_hQjfDSqHoL",
+      "1nHZiiq9MVvArzuQMTAMPjfoWUsE0ZyhM",
+      "1uCoR42sbMBgaL_TCjZSYZnWkWu6JqHIo",
+      "188e2hR9MQxSVyb30nxUbznUnt_6VkF9C"
+    ],
+    "aventuras/submontanha/AV2.md": [
+      "1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa",
+      "1BCP9L13l5RTwaY8OyA4-3_dacHuMD5Hn",
+      "1PdJ4OIYxrky3SBEzSj3-mOE0eQRF19Lq"
+    ],
+    "aventuras/submontanha/AV3.md": [
+      "16v7dIQ7ABH-ZOlL_3CyMHze0WJqrUHz_",
+      "1izcMWAewhuZrA0nKSi_vjsOxRMpCBBS0",
+      "1KE6wNZx8we8s5L2GlZ-rjybjK0Pf4Kyw"
+    ],
+    "aventuras/submontanha/AV4.md": [
+      "1x-nKwVfABCrGr2mYyuhUMwSfTU_ITgnW",
+      "1NYU5OFQeCCN9weXOjvtiNOVlbWEd1v7j"
+    ],
+    "aventuras/submontanha/AV5.md": [
+      "1mu50kszDTA22fj0tUa2omA--k4RI8Vsb"
+    ],
+    "aventuras/submontanha/AV6.md": [
+      "11j-CLiaxzyzZWu1VpEXtzpb8XOiwMjpa",
+      "1oAvGXcgHbz3nRsiwGEzrz5ogLN0F5R9w"
+    ],
+    "aventuras/submontanha/AV7.md": [
+      "11j-CLiaxzyzZWu1VpEXtzpb8XOiwMjpa"
+    ],
+    "aventuras/submontanha/N1.md": [
+      "1x-nKwVfABCrGr2mYyuhUMwSfTU_ITgnW",
+      "1wC8_QaHIz9rU022H01dnozMkmjpNN0FN",
+      "1TsxKnEnfB_bwAsuFATwykx-ZE4i9FuTG",
+      "1CMYBtA-QvWeJnQnQtpUUSTTNGEHWxnlH"
+    ],
+    "aventuras/submontanha/N2.md": [
+      "1pvrjgrCzMs42fAT-5I5yngpEAYtuw20K",
+      "188e2hR9MQxSVyb30nxUbznUnt_6VkF9C",
+      "1mu50kszDTA22fj0tUa2omA--k4RI8Vsb"
+    ],
+    "aventuras/submontanha/N3.md": [
+      "11j-CLiaxzyzZWu1VpEXtzpb8XOiwMjpa",
+      "1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa",
+      "1BCP9L13l5RTwaY8OyA4-3_dacHuMD5Hn",
+      "1aGjYHRKZ0cqthAwYIzRF7_eOM_pkahxo",
+      "1PdJ4OIYxrky3SBEzSj3-mOE0eQRF19Lq"
+    ],
+    "aventuras/submontanha/PORTO-COLINAS.md": [
+      "1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa",
+      "1aGjYHRKZ0cqthAwYIzRF7_eOM_pkahxo"
+    ]
+  },
+  "pendencias": {
+    "retratos_e_vistas": "Retomar apenas em reserva própria com geração e transferência comprovadas, nas necessidades materiais já identificadas. A aparência de Aelar depende do jogador.",
+    "referencias_de_agentes": {
+      "cobertura": "preparacao/producao/unidades/IV-18-AGENTES/producao/MATRIZ-COBERTURA.md",
+      "manifesto": "preparacao/producao/unidades/IV-18-AGENTES/producao/MANIFESTO-ATIVOS.json",
+      "estado": "dossiês de referência, sem retrato final"
+    },
+    "territoriais_e_urbanas": "preparacao/producao/unidades/IV-18-ATLAS/producao/MATRIZ-COBERTURA.md",
+    "plantas_taticas_condicionais": {
+      "aven": "preparacao/producao/unidades/IV-18-CENARIOS/producao/MATRIZ-COBERTURA.md",
+      "submontanha": "preparacao/producao/unidades/IV-18-D/producao/COBERTURA-E-QUALIDADE.md",
+      "regra": "Completar uma planta métrica onde posições, distâncias, cobertura ou deslocamento forem indispensáveis e a matéria publicada ainda for insuficiente. As vistas ornamentais não condicionam ações cobertas."
+    }
+  }
+}

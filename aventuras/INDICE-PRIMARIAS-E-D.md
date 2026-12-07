@@ -40,3 +40,5 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · D&D 3.5 · 1372 CV. Publicaçã
 | SETORES-INFERIORES | [Página publicada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/370e90b20d35e2fd9ae5007ad00bf39fb66463b7/preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/SETORES-INFERIORES.md) | Recorte setorial | Publicado com condições locais; prontidão, disponibilidade e oferta por verificar |
 
 16 primárias e cinco obras adicionais em seu interior, composição preservada. Submontanha independente/facultativa, sem obrigação de exploração. Nenhuma chave presume ocorrência, conhecimento ou participação.
+
+Consultar as referências visuais de cada unidade no [catálogo do Atlas](../atlas/ACERVO-VISUAL.json), sob `por_proprietario`. A cartografia editorial de Submontanha conserva a escala de origem demonstrada.
