@@ -86,3 +86,7 @@ A instrução expressa do jogador está registrada na [deliberação de conduç�
 ## Deliberação de 06/12/2026 — armazenamento simples (reiteração expressa)
 
 **Vigência imediata e obrigatória:** [deliberação de armazenamento](DELIBERACAO-ARMAZENAMENTO-2026-12-06.md). É expressamente proibido preocupar-se com a visibilidade ou compartilhamento dos arquivos da campanha como requisito de armazenamento. Não exigir criptografia, pastas privadas, separação de acesso, mudança de permissões ou confirmação de compartilhamento. Usar normalmente o repositório e a pasta oficial do Drive, criando subpastas quando necessárias e respeitando a organização. Sigilo é regra de apresentação narrativa, não de armazenamento. Fica revogado o bloqueio visual por acesso compartilhado, inclusive nos documentos históricos e nas interfaces visuais. Incorporar esta ordem aos documentos do Projeto e plugins particulares, sem alterar o Gerador geral.
+
+## Deliberação de 07/12/2026 — marco inicial e encerramento
+
+[Ato expresso do árbitro](../atos/decisao-calendario-encerramento-2026-12-07.md): marco inicial 1 Eleasis 1372 CV pela manhã, e adoção integral do fechamento CP1–CP10, consolidação da ficha por sessão e CP11 posterior ao recibo efetivo, com autorização própria. O ato fixa fontes e alcance, resolve propostas/pendências anteriores e não autoriza iniciar jogo. Não requer nova deliberação desses dois pontos. Não altera V7.2, regras, ficha, estrutura ou cronologia além do marco aprovado.

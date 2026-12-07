@@ -35,14 +35,28 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "preparacao-inicial-concluida-aguarda-deliberacoes-e-acesso",
-    "condition": "VI-21 recebida. Prontidão material demonstrada; operação de abertura condicionada a calendário, regime de fechamento adotado, leitura protegida da ficha quando exigida e autorização expressa separada. Nenhuma nova reserva produtora ou jogo autorizados."
+    "state": "preparacao-concluida-deliberacoes-aprovadas-acesso-reservado",
+    "condition": "Calendário e regime de encerramento aprovados expressamente em ato de 07/12. VI-21-ACESSO-R01 única verificação residual da ficha existente; autorização de jogo permanece ausente."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "central de direção",
+    "active_owner": "Mestre particular — conferência final de acesso protegido à ficha",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": null,
+    "reservation": {
+      "id": "VI-21-ACESSO-R01",
+      "owner": "Mestre particular — conferência final de acesso protegido à ficha",
+      "state": "reservado",
+      "date": "2026-12-07",
+      "base_revision": "bec1fee07ec69955638fe41a379148a373cdd636",
+      "scope": "Somente conferir a leitura protegida da ficha existente e a suficiência da evidência pertinente para a abertura/consolidação adotada, sem executar abertura, log, escrita mecânica ou narração.",
+      "authorization": "governanca/direcao/PROMPT-VI-21-ACESSO-R01.md",
+      "exclusive_path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/",
+      "environment": "Chat no Projeto, Mestre particular efetivamente selecionado; preferir a mesma conversa VI-21. Work apenas impedimento indispensável concreto e ambiente apto; falta de credencial não se resolve por Work.",
+      "dependency_gate": "Etapa 21 recebida, calendário e regime de encerramento aprovados por ato humano de 07/12. Acesso de Mestre do escopo a disponibilizar privadamente. Sem autorização de jogo.",
+      "record_path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/REGISTRO.md",
+      "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
+      "plugin_release": "pluginrel_6b16037e653c8191b1449ca6cc530bcf"
+    },
     "last_reservation": {
       "id": "VI-21-PREPARACAO-R01",
       "owner": "Mestre particular — preparação inicial e conferência operacional da abertura",
@@ -455,7 +469,7 @@
         }
       }
     ],
-    "preparation_rule": "VI-21 recebida e encerrada; preparação documental concluída no alcance homologado. Aguardar decisões expressas de calendário e regime de fechamento/consolidação/CP11, verificar acesso protegido pertinente à abertura e depois autorização humana de jogo. Não há reserva produtora ativa. Sem novo ciclo, narração, sessão/log, efeitos ou alteração de ficha.",
+    "preparation_rule": "VI-21 recebida, preparação documental concluída. Ato humano de 07/12 resolve data inicial 1 Eleasis 1372 CV pela manhã e adota CP1–CP10, consolidação por sessão e CP11 com autorização própria. Única reserva VI-21-ACESSO-R01 de conferência protegida da ficha, sem nova preparação ou jogo. Após leitura pertinente demonstrada e devolução, aguardar autorização expressa separada de início.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",

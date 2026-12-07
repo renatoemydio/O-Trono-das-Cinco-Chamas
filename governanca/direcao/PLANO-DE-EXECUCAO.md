@@ -177,3 +177,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Recepção da preparação inicial e encaminhamento final — 07/12/2026
 
 [Recepção VI-21](LOTE-VI-21-RECEBIMENTO.md) encerra a reserva com preparação inicial suficiente e prontidão operacional condicionada. Não repetir produção nem auditoria. Central aguarda deliberação expressa sobre calendário e regime de encerramento, comprovação de leitura protegida pertinente da ficha e, separadamente após condições necessárias, autorização do árbitro para iniciar. Nenhuma reserva produtora ativa ou jogo autorizado.
+
+## Decisões finais de ingresso — 07/12/2026
+
+[Ato humano](../atos/decisao-calendario-encerramento-2026-12-07.md): aprovados marco 1 Eleasis 1372 CV pela manhã e CP1–CP10, consolidação por sessão e CP11 com autorização própria. [VI-21-ACESSO-R01](PROMPT-VI-21-ACESSO-R01.md) única reserva de conferência protegida da ficha existente no Mestre em Chat; não repetir preparação. Após devolução, autorização humana separada de jogo. Sem sessão, log, efeitos ou narração.
