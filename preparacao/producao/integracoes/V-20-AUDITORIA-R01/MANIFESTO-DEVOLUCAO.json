@@ -1,0 +1,1322 @@
+{
+  "reserva": "V-20-AUDITORIA-R01",
+  "etapa": "20/P5",
+  "campanha": "O Trono das Cinco Chamas",
+  "uuid": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "repositorio": "renatoemydio/O-Trono-das-Cinco-Chamas",
+  "ramo": "main",
+  "data": "2026-12-06",
+  "corte_autorizado": "8372f8e3508405108c929c6f61a7d5ad1fd3c51e",
+  "corte_auditado": "de04867d936a1de1ff6368a1563120c8ca19bf81",
+  "arvore_auditada": "99fc12773d5c5fe897cb9b8eed62ef89c52cb1eb",
+  "checkpoint_1": {
+    "commit": "6580895b47ccf933efd3d25329244f073949246b",
+    "arvore": "56370e6bfd18466ad972fc0820aa5adbae4d1479",
+    "matriz_blob": "33a25cd32f90b27f999bd1ce0e69e8cc9be07395",
+    "registro_blob": "5b7f9810454f18a64a04b6c8a05c423558ae160f",
+    "releitura": "igualdade integral dos dois textos comprovada"
+  },
+  "publicacao_final": {
+    "pai_esperado": "6580895b47ccf933efd3d25329244f073949246b",
+    "escopo_exclusivo": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/",
+    "metodo": "árvore conferida, commit filho do pai real, expected_sha e force=false, leitura posterior; hash final comprovado externamente para evitar autorreferência"
+  },
+  "produtos": [
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MATRIZ-PRONTIDAO.json",
+      "blob": "33a25cd32f90b27f999bd1ce0e69e8cc9be07395",
+      "commit_checkpoint": "6580895b47ccf933efd3d25329244f073949246b"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/PARECER-PRONTIDAO.md",
+      "blob": "9afc1284b4d056a558a88ae3331c2711b35b9ff7"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MANIFESTO-DEVOLUCAO.json",
+      "blob": "verificação posterior no próprio commit, não autorreferenciar"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/REGISTRO.md",
+      "blob": "verificação posterior no próprio commit, não autorreferenciar"
+    }
+  ],
+  "recepcao_preservada": {
+    "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/RECEPCAO-IV-19.json",
+    "blob": "edee32cbce2777394dd8e71547bb68bcb8c97e9f"
+  },
+  "evidencias": [
+    {
+      "path": "governanca/direcao/PROMPT-V-20-AUDITORIA-R01.md",
+      "blob": "573b42fac1d86ac222750a56a2167bbf3d6c0b63",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/LOTE-IV-19-RECEBIMENTO.md",
+      "blob": "1ca380d8a46534f7a6f99d41355f7361ae755b51",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md",
+      "blob": "44ac3d81521fc693f02ae9382c8d32ba46de0ae4",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md",
+      "blob": "a07b88918d04b773c8afd6221f6ae5babc308753",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "configuracao/entrada-operacional.json",
+      "blob": "93204ebe489c5d20416d39b62fe792f46c29c5f7",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "configuracao/CONFIGURACAO.md",
+      "blob": "598936967d5b8c45fda9380db1be9d511c947b4e",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "configuracao/operacional/INSTRUCOES-PROJETO.md",
+      "blob": "6c928484ec76eaec723b76ee30b279eae1f1cb42",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "configuracao/operacional/PROCEDIMENTOS.md",
+      "blob": "0dadda759cc544811f8eca2ec9bffbd0c9dd03c5",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "configuracao/operacional/VINCULACAO-E-FONTES.md",
+      "blob": "6ea2220157709719d394f4a8d3b252593b174606",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/MANIFESTO-ADOTADOS.md",
+      "blob": "e333cdbca15988845f9f441b4df64378032af624",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/RETOMADA.md",
+      "blob": "dfa750544a8655227a5220d09fec149d84107acc",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "preparacao/producao/FILA-CICLO-IV.json",
+      "blob": "a8ecd28db6963e983e7e11fc939e6f07d5224f34",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "livro/ORIGEM.md",
+      "blob": "7b0d97d1828c78a42674753ee4dea9f7388af410",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "preparacao/HORIZONTE.md",
+      "blob": "aaec65c9bb1e24762ac350e955f4baf25705e34d",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "preparacao/CONDUCAO-ADAPTATIVA.md",
+      "blob": "2fb24fdf0a7b010fa37b546a50080aa4fef2d072",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "preparacao/INTERFACES-VISUAIS.md",
+      "blob": "9eaa9e7261a81a5f84e4235c1a3159c4017fc283",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "configuracao/visual/CADERNO-ESTETICO.md",
+      "blob": "748beb6669623030a6f9877276c5c0b6b7171b30",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "instrumentos/documentacao/Metodo-Inteligencia-Dramatica-V7.2.md",
+      "blob": "8d5e3fc8b25ecade2b712387f434f57e78519079",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "atlas/ELENCOS-E-IMPLANTACOES.md",
+      "blob": "9d8db3bf32c58c7f4681d510f6f0a47ff42cf6a8",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "atlas/regioes/DELIMBIYR.md",
+      "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "atlas/AGUAS-PROFUNDAS.md",
+      "blob": "7bc8a73d87f006982a2a62c7a894a8b604ec382b",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "nucleos/PROCESSOS-DA-CAMPANHA.md",
+      "blob": "f56dbcd8063327039fccd7083bb49df775cdceaa",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "historico/README.md",
+      "blob": "6730b579f4fbc533c6dee18bf592cb76c401a6f3",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "ficha/README.md",
+      "blob": "1d739af34f244924608a4b8642a4b89b7ce66a04",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "preparacao/producao/unidades/IV-11-DELIMBIYR/01-BOSQUE-ARDEEP.md",
+      "blob": "bbd43a4bc8549b61b8171e3117644b1dc8efaa35",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "preparacao/producao/integracoes/IV-INT-R07/MANIFESTO-DEVOLUCAO.json",
+      "blob": "870b129b2ba57a65c4e8da93ab07b15f5c60febd",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-19-INT-R01/MANIFESTO-DEVOLUCAO.json",
+      "blob": "036789281c3341405cd071c77b2974d8e2db1976",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/RECEPCAO-IV-19.json",
+      "blob": "edee32cbce2777394dd8e71547bb68bcb8c97e9f",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "controle/operacoes/recibos/a998fdf4df6db08e752fd11e2e76b64cde6c0f86c2106a86d77e998ff61e3d36.json",
+      "blob": "be7b170356c143f9f01f6655c484b68629630e30",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md",
+      "blob": "eebcb003b5c1f29cc3cf4603810533ff0ad93a21",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/LOTE-07-COMPLEMENTOS-RECEBIMENTO.md",
+      "blob": "12a985e5368c08979026a42e4afad80e7fdb13f9",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/LOTE-07-D-RECEBIMENTO.md",
+      "blob": "7581ed98a2ea1af2f453df29203024ee01c6973b",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/LOTE-07-INTEGRACAO-RECEBIMENTO.md",
+      "blob": "90b7d930e2b01d8a30578a04fb33455e1ac4d5df",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/LOTE-07-MEC-RECEBIMENTO.md",
+      "blob": "44da3a96ef2770e9881761bac90e0d6e5d10df60",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/LOTE-IV-15-RECEBIMENTO.md",
+      "blob": "533139ea8d2001921580cd77c5c3961ae2eed222",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/LOTE-IV-17-RECEBIMENTO.md",
+      "blob": "a529335b7c3362aab6b63e83e45d95ab48e40b8a",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "governanca/direcao/LOTE-IV-18-RECEBIMENTO.md",
+      "blob": "31823d70a4c8a0be51479256f1009e4e5d13a32c",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "instrumentos/documentacao/Arquitetura-Integrada-Gerador-V2.2.md",
+      "blob": "f34aed0f0d51466bdd53925e66c8a2b47499e487",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "instrumentos/documentacao/Contratos-Operacionais-Gerador-V2.md",
+      "blob": "404c6d96b0063d07ca1686cbd698a3d43dcf8b77",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "instrumentos/documentacao/Fluxo-Preparacao-e-Recuperacao-V7.2.md",
+      "blob": "a680a256011252a321dfbdf56502a3f97f0fb04d",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/MANIFESTO-ATIVOS.json",
+      "blob": "a5a1e1b6d93bc6b6bf215567e3c39bfbdd3d6dd5",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/REGISTRO.md",
+      "blob": "123d822aef09390ee680fb7d9401483891614fdc",
+      "revision": "de04867d936a1de1ff6368a1563120c8ca19bf81"
+    }
+  ],
+  "unidades": [
+    {
+      "unidade": "P01",
+      "proprietario": "aventuras/primarias/P01.md",
+      "blob": "7b2beb3ce9c285d8474e3302ac905bdf0c21f9da",
+      "identidade": "AVT-000001",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P01/08-PARECER-E-COBERTURA.md",
+          "blob": "a59b820a2e85c1e6aabdae270b808a29e600764d"
+        }
+      ]
+    },
+    {
+      "unidade": "P02",
+      "proprietario": "aventuras/primarias/P02.md",
+      "blob": "cc5d4e47e5fefda5ff51e875a66664c0fd55e29a",
+      "identidade": "AVT-000002",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P02/05-T09-T10-VERIFICACAO.md",
+          "blob": "34f39701219fc8b1355fbd5ab8a3cef3a2ea06c1"
+        }
+      ]
+    },
+    {
+      "unidade": "P03",
+      "proprietario": "aventuras/primarias/P03.md",
+      "blob": "33be79bdd458804be86c72f1c70b9c559fceaf32",
+      "identidade": "AVT-000003",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P03/05-CAUSALIDADE-E-VERIFICACAO.md",
+          "blob": "498c43f19d13235accc0a443522748f58a695dfc"
+        }
+      ]
+    },
+    {
+      "unidade": "P04",
+      "proprietario": "aventuras/primarias/P04.md",
+      "blob": "a05c8acf37d4849f407d601f2e5bbb36e6da4fd3",
+      "identidade": "AVT-000004",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P04/05-PROVA-E-PARECER.md",
+          "blob": "9e395216898985fd0167f5be4b5a44b2873bbce2"
+        }
+      ]
+    },
+    {
+      "unidade": "P05",
+      "proprietario": "aventuras/primarias/P05.md",
+      "blob": "f5f9c80d42bd5ab93130b9e24aba49a0c831d02c",
+      "identidade": "AVT-000005",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P05/03-REGRAS-DESAFIOS-E-PARECER.md",
+          "blob": "2063c12bdd02cbd508f27c94c4cae356f72a5e94"
+        }
+      ]
+    },
+    {
+      "unidade": "P06",
+      "proprietario": "aventuras/primarias/P06.md",
+      "blob": "b207c78b2bdce9424e2bb9b0552426f112ae2ace",
+      "identidade": "AVT-000006",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P06/05-T09-T10-COBERTURA-E-PARECER.md",
+          "blob": "de41176b605619aabf65a9ad208556c819b2afe5"
+        }
+      ]
+    },
+    {
+      "unidade": "P07",
+      "proprietario": "aventuras/primarias/P07.md",
+      "blob": "45500e5c3c99537a5851bdb5261cec648672c62f",
+      "identidade": "AVT-000007",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P07/05-VERIFICACOES-T09-T10-E-PARECER-R02.md",
+          "blob": "9caf48e132439ef2e1939a2464f88577e52758bf"
+        }
+      ]
+    },
+    {
+      "unidade": "P08",
+      "proprietario": "aventuras/primarias/P08.md",
+      "blob": "b10e023d007417ec0d47f756e6fc4064279a31d7",
+      "identidade": "AVT-000008",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P08/03-MECANICA-XP-E-PARECER.md",
+          "blob": "356bf5b6368ea3e2b37d812f9153f507cec2e5e7"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-13-P08/04-COMPLEMENTO-DE-VERIFICACAO.md",
+          "blob": "29c0af3fb4f19f883494be3cc6653e034ad69ce7"
+        }
+      ]
+    },
+    {
+      "unidade": "P09",
+      "proprietario": "aventuras/primarias/P09.md",
+      "blob": "24e7ff580d056d71d798086d9bc8a886ecbfa1d2",
+      "identidade": "AVT-000009",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P09/06-PROVA-T09-T10-E-PARECER.md",
+          "blob": "3b94ed433d5eac7fa296e1823e7634a284ded859"
+        }
+      ]
+    },
+    {
+      "unidade": "P10",
+      "proprietario": "aventuras/primarias/P10.md",
+      "blob": "d64126060f8c43f82f8ec5f72551f70e43988bfd",
+      "identidade": "AVT-000010",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P10/04-CONTABILIDADE-VERIFICACOES-E-PARECER.md",
+          "blob": "e5d275c9ea87a321fb6c2baa4e4a2edb4ae4d3d7"
+        }
+      ]
+    },
+    {
+      "unidade": "P11",
+      "proprietario": "aventuras/primarias/P11.md",
+      "blob": "ac676316091ac4450fca1d6e30f59d294ca91399",
+      "identidade": "AVT-000011",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P11/05-PROVA-T09-T10-E-PARECER.md",
+          "blob": "10f7002884742ae3e6fb18ab67d4004405376793"
+        }
+      ]
+    },
+    {
+      "unidade": "P12",
+      "proprietario": "aventuras/primarias/P12.md",
+      "blob": "368dd8a9bed5faae5c1e9c66a6e45ae5ff50fce6",
+      "identidade": "AVT-000012",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P12/03-ENCLAVE-E-DESFECHOS.md",
+          "blob": "d279dbc3351e40b37edd98052c4eec46859bb362"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-13-P12/04-REGRAS-MAPAS-E-VALIDACAO.md",
+          "blob": "16f343c48f6ecb0de21bdafe53a1299c03803911"
+        }
+      ]
+    },
+    {
+      "unidade": "P13",
+      "proprietario": "aventuras/primarias/P13.md",
+      "blob": "6353c8142cc91582c8067af6a2f7ca38202cff4f",
+      "identidade": "AVT-000013",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P13/04-PROVA-E-PARECER.md",
+          "blob": "6c8cdee9973a4e889fec6df810fbd2cf9aaf761b"
+        }
+      ]
+    },
+    {
+      "unidade": "P14",
+      "proprietario": "aventuras/primarias/P14.md",
+      "blob": "9f06ec714731a23e807d4de005b2049b368a4705",
+      "identidade": "AVT-000014",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P14/04-COBERTURA-T09-T10-E-PARECER.md",
+          "blob": "fd888fa3bf6dd0bdcc26c21173cb474617acbb0a"
+        }
+      ]
+    },
+    {
+      "unidade": "P15",
+      "proprietario": "aventuras/primarias/P15.md",
+      "blob": "f74da499b6a543f91c02c0fa1156134bc63b7fcd",
+      "identidade": "AVT-000015",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P15/03-VERIFICACAO-E-RETIFICACOES.md",
+          "blob": "b6faabfc2017c66ed77eaef938292d9c80e50a09"
+        }
+      ]
+    },
+    {
+      "unidade": "P16",
+      "proprietario": "aventuras/primarias/P16.md",
+      "blob": "5cc0803e9ccb4941c18794360d404507167266e5",
+      "identidade": "AVT-000016",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P16/05-AUDITORIA-E-DEVOLUCAO.md",
+          "blob": "44294f41ee7fbfedab5a899928a2eb70dac7aa1b"
+        }
+      ]
+    },
+    {
+      "unidade": "AV1",
+      "proprietario": "aventuras/submontanha/AV1.md",
+      "blob": "a43d6fe573b13783cd5d96e152fab55d4a422b08",
+      "identidade": "AVT-000047",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ]
+    },
+    {
+      "unidade": "AV2",
+      "proprietario": "aventuras/submontanha/AV2.md",
+      "blob": "bcd9b073bb3e79d63192dc0c1b812aa25a0c90d5",
+      "identidade": "AVT-000048",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ]
+    },
+    {
+      "unidade": "AV3",
+      "proprietario": "aventuras/submontanha/AV3.md",
+      "blob": "26aa5336c307fda913f95c4fd6059faa246707d9",
+      "identidade": "AVT-000049",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ]
+    },
+    {
+      "unidade": "AV4",
+      "proprietario": "aventuras/submontanha/AV4.md",
+      "blob": "e3c45854ba13079fb67947f4ebc366a552a90a5c",
+      "identidade": "AVT-000050",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ]
+    },
+    {
+      "unidade": "AV5",
+      "proprietario": "aventuras/submontanha/AV5.md",
+      "blob": "6ca3f575eac911bf78133c9d954d43f016250546",
+      "identidade": "AVT-000051",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ]
+    },
+    {
+      "unidade": "AV6",
+      "proprietario": "aventuras/submontanha/AV6.md",
+      "blob": "45340fd744e07e41154b5d500a06a4f5f0ba1924",
+      "identidade": "AVT-000052",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ]
+    },
+    {
+      "unidade": "AV7",
+      "proprietario": "aventuras/submontanha/AV7.md",
+      "blob": "7716995081d577bf2365aafa37a08fdc4d0ab9c5",
+      "identidade": "AVT-000053",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ]
+    },
+    {
+      "unidade": "N1",
+      "proprietario": "aventuras/submontanha/N1.md",
+      "blob": "65e60e2d8540bf2b1b15b497006fffb0ea5ff5fb",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-N1/07-XP-CONTRAPROVAS-E-PARECER.md",
+          "blob": "389f823471bbc54130a66dac15497060bc666601"
+        }
+      ]
+    },
+    {
+      "unidade": "N2",
+      "proprietario": "aventuras/submontanha/N2.md",
+      "blob": "f92ca824816a7931150d5973ad2cd20ad165db1c",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-N2/05-AUDITORIA-E-DEVOLUCAO.md",
+          "blob": "41ef297301a47d8189e86e69072a16157754eb37"
+        }
+      ]
+    },
+    {
+      "unidade": "N3",
+      "proprietario": "aventuras/submontanha/N3.md",
+      "blob": "51bd820690bb421a72788268b31c29cc54a0f871",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-N3/03-REGRAS-OPORTUNIDADES-E-PARECER.md",
+          "blob": "ebbc79522028bd87c3bcb2bbdf2171f5ab054af3"
+        }
+      ]
+    },
+    {
+      "unidade": "N4",
+      "proprietario": "aventuras/submontanha/N4.md",
+      "blob": "d9dd6f879172aae15531ca6d9228d9e22245fcbd",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-PROFUNDO/04-MECANICA-CONTABILIDADE-E-PARECER.md",
+          "blob": "4c4bee06278a281573fc19c7e50e1bad44a4c8b7"
+        }
+      ]
+    },
+    {
+      "unidade": "PORTO-COLINAS",
+      "proprietario": "aventuras/submontanha/PORTO-COLINAS.md",
+      "blob": "cd6d2314ad99ed06e2b18aeceb6df5846e6e7731",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-PROFUNDO/04-MECANICA-CONTABILIDADE-E-PARECER.md",
+          "blob": "4c4bee06278a281573fc19c7e50e1bad44a4c8b7"
+        }
+      ]
+    },
+    {
+      "unidade": "SETORES-INFERIORES",
+      "proprietario": "aventuras/submontanha/SETORES-INFERIORES.md",
+      "blob": "f226b66cedbfc43588ae63ef92dde7ab3b84ed8b",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-PROFUNDO/04-MECANICA-CONTABILIDADE-E-PARECER.md",
+          "blob": "4c4bee06278a281573fc19c7e50e1bad44a4c8b7"
+        }
+      ]
+    },
+    {
+      "unidade": "B01",
+      "proprietario": "aventuras/secundarias/B01.md",
+      "blob": "ea559056ae55d610ee7480f042942c9b689e6acc",
+      "identidade": "AVT-000017",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ]
+    },
+    {
+      "unidade": "B02",
+      "proprietario": "aventuras/secundarias/B02.md",
+      "blob": "9279bf756d4704e76f5f7e8b2e7dd7a14df5f503",
+      "identidade": "AVT-000018",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ]
+    },
+    {
+      "unidade": "B03",
+      "proprietario": "aventuras/secundarias/B03.md",
+      "blob": "cc6f9ea59c97dfa095baca291df4fc1c69c5175f",
+      "identidade": "AVT-000019",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ]
+    },
+    {
+      "unidade": "B04",
+      "proprietario": "aventuras/secundarias/B04.md",
+      "blob": "8fb78bcdbf1eaab8fd33e6c397ee7485681c3d3b",
+      "identidade": "AVT-000020",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ]
+    },
+    {
+      "unidade": "B05",
+      "proprietario": "aventuras/secundarias/B05.md",
+      "blob": "f2e59f9ea7226c9a688d079545d1ac1cc257ea47",
+      "identidade": "AVT-000021",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ]
+    },
+    {
+      "unidade": "B06",
+      "proprietario": "aventuras/secundarias/B06.md",
+      "blob": "591dd735261f31548a53f0e955a0285999fbd0ce",
+      "identidade": "AVT-000022",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ]
+    },
+    {
+      "unidade": "B2-01",
+      "proprietario": "aventuras/secundarias/B2-01.md",
+      "blob": "3dbe882c2c3281388ba58138f3e2d87a987c731a",
+      "identidade": "AVT-000023",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ]
+    },
+    {
+      "unidade": "B2-02",
+      "proprietario": "aventuras/secundarias/B2-02.md",
+      "blob": "922b25b631febc0f1d4960e0feba5aaa59b47f22",
+      "identidade": "AVT-000024",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ]
+    },
+    {
+      "unidade": "B2-03",
+      "proprietario": "aventuras/secundarias/B2-03.md",
+      "blob": "f3e92df591b551dd75f10815a64c2a03df0cd9a5",
+      "identidade": "AVT-000025",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ]
+    },
+    {
+      "unidade": "B2-04",
+      "proprietario": "aventuras/secundarias/B2-04.md",
+      "blob": "13a948ba8047d1f8ce07dce7a0a11f7bcdb2783d",
+      "identidade": "AVT-000026",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ]
+    },
+    {
+      "unidade": "B2-05",
+      "proprietario": "aventuras/secundarias/B2-05.md",
+      "blob": "4e789840d0ce94a6f431b49fd0ff4ab3c8fc28a6",
+      "identidade": "AVT-000027",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ]
+    },
+    {
+      "unidade": "B2-06",
+      "proprietario": "aventuras/secundarias/B2-06.md",
+      "blob": "edb38d4f3c903a46e1bf3dea7eba76576a38de8d",
+      "identidade": "AVT-000028",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ]
+    },
+    {
+      "unidade": "B3-01",
+      "proprietario": "aventuras/secundarias/B3-01.md",
+      "blob": "2e0826bd21c0f143b186bac8834ca30d97843509",
+      "identidade": "AVT-000029",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob": "610f8c234e5b33fcf728910f340b79a576464262"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob": "4426a6000b4af75931832c1a5af063fc1c98e138"
+        }
+      ]
+    },
+    {
+      "unidade": "B3-02",
+      "proprietario": "aventuras/secundarias/B3-02.md",
+      "blob": "4c05cfadabf23bee56bedfb9fb1d89b8eb92e2a4",
+      "identidade": "AVT-000030",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob": "610f8c234e5b33fcf728910f340b79a576464262"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob": "4426a6000b4af75931832c1a5af063fc1c98e138"
+        }
+      ]
+    },
+    {
+      "unidade": "B3-03",
+      "proprietario": "aventuras/secundarias/B3-03.md",
+      "blob": "6d404583620700c68943f4abe510f838fd9e4d79",
+      "identidade": "AVT-000031",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob": "610f8c234e5b33fcf728910f340b79a576464262"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob": "4426a6000b4af75931832c1a5af063fc1c98e138"
+        }
+      ]
+    },
+    {
+      "unidade": "B3-04",
+      "proprietario": "aventuras/secundarias/B3-04.md",
+      "blob": "39409593601d65c88820a8a7a7949039c50c7a20",
+      "identidade": "AVT-000032",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob": "610f8c234e5b33fcf728910f340b79a576464262"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob": "4426a6000b4af75931832c1a5af063fc1c98e138"
+        }
+      ]
+    },
+    {
+      "unidade": "B4-A",
+      "proprietario": "aventuras/secundarias/B4-A.md",
+      "blob": "6319ef32a5410605f1c63be365773f2c2175b62a",
+      "identidade": "AVT-000033",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B4/03-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "e395d82dcde8f632cf53e16e9ba1677497b7feee"
+        }
+      ]
+    },
+    {
+      "unidade": "B4-B",
+      "proprietario": "aventuras/secundarias/B4-B.md",
+      "blob": "62ed7d9ebd6d83bdf04eb0ce1e624f62f56b81c2",
+      "identidade": "AVT-000034",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B4/03-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "e395d82dcde8f632cf53e16e9ba1677497b7feee"
+        }
+      ]
+    },
+    {
+      "unidade": "S01",
+      "proprietario": "aventuras/secundarias/S01.md",
+      "blob": "f5e7ae673f2b392029427a50135da6c273d92a8c",
+      "identidade": "AVT-000035",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S02",
+      "proprietario": "aventuras/secundarias/S02.md",
+      "blob": "92f37b8e09b81bd5343cb5e879207d5f9d473a96",
+      "identidade": "AVT-000036",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S03",
+      "proprietario": "aventuras/secundarias/S03.md",
+      "blob": "91dbe660675b4e4bc6d4fc15d801290ea4572578",
+      "identidade": "AVT-000037",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S04",
+      "proprietario": "aventuras/secundarias/S04.md",
+      "blob": "8f794f94d92df367831f9334e51f4a058abce4cb",
+      "identidade": "AVT-000038",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S05",
+      "proprietario": "aventuras/secundarias/S05.md",
+      "blob": "f8c8d41b0d16a2267ec6a2233a4d5114e1a2d5a6",
+      "identidade": "AVT-000039",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S06",
+      "proprietario": "aventuras/secundarias/S06.md",
+      "blob": "7082b1323326e54f6cad20ab36f2bfc5c7793e49",
+      "identidade": "AVT-000040",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S07",
+      "proprietario": "aventuras/secundarias/S07.md",
+      "blob": "34ffd5965befc384afab95cb8c3cd6b98a2361f4",
+      "identidade": "AVT-000041",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S08",
+      "proprietario": "aventuras/secundarias/S08.md",
+      "blob": "6057f0015e00048cccd529aa550884958245054d",
+      "identidade": "AVT-000042",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S09",
+      "proprietario": "aventuras/secundarias/S09.md",
+      "blob": "005c382ffa5ca256200921f4ddd1d41b67b6b2b6",
+      "identidade": "AVT-000043",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S10",
+      "proprietario": "aventuras/secundarias/S10.md",
+      "blob": "12c1c9e67cf9305d92662a8c7282ecbd1b0f56a6",
+      "identidade": "AVT-000044",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S11",
+      "proprietario": "aventuras/secundarias/S11.md",
+      "blob": "e37fcae690da8122409f645eb127c2120b1fcf79",
+      "identidade": "AVT-000045",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    },
+    {
+      "unidade": "S12",
+      "proprietario": "aventuras/secundarias/S12.md",
+      "blob": "dc058c6825b822964837b095fea4e3aed6c4747d",
+      "identidade": "AVT-000046",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "provas": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ]
+    }
+  ],
+  "contagens": {
+    "primarias": 16,
+    "secundarias": 30,
+    "submontanha": 13,
+    "niveis_desenvolvidos": 3,
+    "av_desenvolvidas": 7,
+    "recortes_profundos": 3,
+    "produtos_fila_conferidos": 271,
+    "checkpoints_conferidos": 45,
+    "alvos_integracao": 66,
+    "insuficiencias_indispensaveis_iniciais_demonstradas": 0
+  },
+  "conferencia": {
+    "produtos_fila_iguais": 271,
+    "checkpoints_fila_iguais": 45,
+    "alvos_r07_iguais": 62,
+    "alvos_atualizados_v19_com_prova": 4,
+    "origens_r05_iguais": 66,
+    "recibos_publicacao_r07_recuperados": 10,
+    "identidades_novas_r07": 59,
+    "identidades_registro": 74,
+    "ativos_vigentes": 25,
+    "originais": 32,
+    "substituidos": 1
+  },
+  "plugins": {
+    "mestre": {
+      "versao": "0.6.25",
+      "release": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
+      "arquivos": 29,
+      "arquivos_essenciais_conferidos": 3
+    },
+    "ilustrador": {
+      "versao": "1.0.2",
+      "release": "pluginrel_6b160373a10c8191aac948114c65fbc8",
+      "arquivos": 18,
+      "arquivos_essenciais_conferidos": 3
+    },
+    "ativacao_em_sessao": "não demonstrada e não presumida"
+  },
+  "resultado": {
+    "P1": "C",
+    "P2": "S",
+    "P3": "C",
+    "P4": "C com R locais",
+    "P5": "entrega de auditoria; global C",
+    "prontidao_inicial": "suficiente no alcance auditado",
+    "prontidao_global": "suficiente sob condições legítimas, retenções específicas preservadas",
+    "T09_T10": "viabilidade contextual favorável e condicionada; prova numérica anterior não reexecutada nem declarada positiva",
+    "impedimentos_indispensaveis_iniciais": [],
+    "homologacao": false
+  },
+  "pendencias_localizadas": [
+    {
+      "tipo": "material",
+      "escopo": "P1-I/IV-10-WATERDEEP especializado",
+      "acao": "fonte pertinente antes de aplicação dependente; manter estado bloqueado do recorte"
+    },
+    {
+      "tipo": "material",
+      "escopo": "usos R nas unidades, fontes/mecânicas/identidades/geometria",
+      "acao": "manter retenção e recuperar/completar somente quando ação exigir; ver matriz"
+    },
+    {
+      "tipo": "tecnico",
+      "escopo": "rótulos históricos na entrada operacional",
+      "acao": "sinalizar à central; não editar nesta reserva"
+    },
+    {
+      "tipo": "tecnico",
+      "escopo": "ativação efetiva dos plugins",
+      "acao": "verificar no ato que depender deles; sem repetir geração"
+    },
+    {
+      "tipo": "editorial",
+      "escopo": "links indefinidos na recepção IV-17 e rótulos de proveniência",
+      "acao": "correção mínima pela central se pertinente, sem efeito impeditivo inicial"
+    }
+  ],
+  "limites": "59 páginas e provas de produção por recorte; reutilização de evidência válida. Não releitura integral de todos os PDFs/anexos, recálculo geral de regras, inspeção de pixels, prova de disponibilidade futura, execução de sessão ou ativação de plugin. Não existem resultados garantidos. Sem consulta/escrita da ficha viva, compartilhamento, geração, homologação, etapa 21 ou narração.",
+  "organizacao": "Prefixo existente, sem nova pasta externa, Drive ou temporários; preservação de todos os produtos e da recepção.",
+  "exclusividade": "devolvida à central; não editar fila central",
+  "efeitos": {
+    "jogo": false,
+    "ficha": false,
+    "xp": false,
+    "relogio": false,
+    "sessao": false,
+    "identidades": false,
+    "recibos_gerador": false
+  }
+}
