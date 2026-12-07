@@ -35,18 +35,54 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "integracao-operacional-devolvida-a-central",
-    "condition": "Cinco documentos publicados com recibo, instruções aplicadas e relidas, 25 ativos vigentes e 32 originais no catálogo, dois plugins privados publicados e disponíveis no seletor do Projeto. Etapas 20–21, homologação e narração exigem autorização própria."
+    "state": "plugins-constituidos-retomada-visual-localizada",
+    "condition": "IV-18: V-19-INT-R01 recebida, documentos e acervo publicados, instruções do Projeto aplicadas segundo prova anterior, Mestre/Ilustrador privados confirmados. V-18-ILUSTRADOR-R01 autorizada para retratos/vistas úteis pendentes somente com capacidade demonstrada. Sem nova preparação geral, ficha, alteração de plugins, 20–21, homologação ou jogo."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "central de direção",
+    "active_owner": "Ilustrador particular — retomada visual localizada",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": null,
+    "reservation": {
+      "id": "V-18-ILUSTRADOR-R01",
+      "owner": "Ilustrador particular — retomada visual localizada",
+      "state": "reservado",
+      "date": "2026-12-06",
+      "base_revision": "d484e463ef0e28013832333f05cf2c53aeea0fc6",
+      "scope": "Retomar exclusivamente retratos e vistas cinematográficas realmente necessárias dos recortes IV-18-AGENTES/CENARIOS/D; comprovar inicialmente a geração, inspeção e armazenamento de um primeiro ativo útil. Preservar 25 ativos vigentes, 32 originais, versão substituída, 19 planos, narrativa, documentos e plugins. Plantas adicionais somente quando a geometria indispensável estiver fundamentada. Sem pesquisa geral, alteração de plugin, ficha, efeitos, jogo ou adoção concorrente.",
+      "authorization": "governanca/direcao/PROMPT-V-18-ILUSTRADOR-R01.md",
+      "exclusive_path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/",
+      "environment": "Chat no Projeto, Ilustrador particular efetivamente selecionado quando disponível; verificar capacidade nativa de imagens, não confundir skills com ferramenta. Work apenas operação de arquivo/transferência concretamente bloqueada e tecnicamente apta. Se a cadeia geração–arquivo–Drive não puder ser comprovada, devolver bloqueio localizado sem repetir ensaio.",
+      "dependency_gate": "V-19-INT-R01 recebida; dois plugins privados confirmados por metadados atuais, disponibilidade para seleção registrada anteriormente, mas geração/transferência não demonstrada. Primeiro ativo real, não teste genérico. Não fazer de imagens não indispensáveis impedimento à auditoria final.",
+      "plugin_id": "plugins_6b16037234008191a59dbe598e8d4f00",
+      "plugin_release": "pluginrel_6b160373a10c8191aac948114c65fbc8",
+      "media_destinations": [
+        {
+          "id": "18rOFwwB7DKURk6AVDRylH91d1megBdMH",
+          "path": "RPG/O Trono das Cinco Chamas/Personagens e Criaturas",
+          "url": "https://drive.google.com/drive/folders/18rOFwwB7DKURk6AVDRylH91d1megBdMH"
+        },
+        {
+          "id": "1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc",
+          "path": "RPG/O Trono das Cinco Chamas/Cenários",
+          "url": "https://drive.google.com/drive/folders/1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc"
+        },
+        {
+          "id": "1c9O0-C8gLwW_p2lnULdL0iy2zS0bA91V",
+          "path": "RPG/O Trono das Cinco Chamas/Cenários/Submontanha",
+          "url": "https://drive.google.com/drive/folders/1c9O0-C8gLwW_p2lnULdL0iy2zS0bA91V"
+        },
+        {
+          "id": "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ",
+          "path": "RPG/O Trono das Cinco Chamas/Mapas/Submontanha",
+          "url": "https://drive.google.com/drive/folders/1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
+        }
+      ],
+      "record_path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/REGISTRO.md"
+    },
     "last_reservation": {
       "id": "V-19-INT-R01",
       "owner": "Integrador V-19-INT-R01 — integração visual, publicação operacional e plugins",
-      "state": "devolvida",
+      "state": "encerrada",
       "date": "2026-12-06",
       "base_revision": "3c3c16ac4ae47245e651446ac57cbc53c6f23090",
       "scope": "Integrar ativos reais IV-18 recebidos, publicar cinco documentos operacionais e ajustar remissões indispensáveis pelo Gerador V2; compor e publicar privadamente os dois plugins particulares Mestre/Ilustrador pelo programa oficial, conferir identidade, versão, vínculos e provas; aplicação do texto no Projeto se interface apta. Não repetir geração narrativa/visual, ficha ou prova XP; verificar disponibilidade real de ferramentas para retomada posterior.",
@@ -65,6 +101,11 @@
         "manifest_git_blob": "036789281c3341405cd071c77b2974d8e2db1976",
         "official_receipt": "controle/operacoes/recibos/f137518343baa8e28fd19fb357eef96040259b154c746c24b4a0f7a881dae69e.json",
         "recebimento": "a cargo da central"
+      },
+      "central_receipt": {
+        "path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/RECEPCAO-IV-18.json",
+        "source_cut": "d484e463ef0e28013832333f05cf2c53aeea0fc6",
+        "previous_state": "devolvida"
       }
     },
     "reconciliation_reservations": [
@@ -428,7 +469,7 @@
         }
       }
     ],
-    "preparation_rule": "Integração técnica V-19-INT-R01 devolvida. A central recebe as provas e decide eventual retomada visual com capacidade demonstrada. Aplicam-se as deliberações vigentes e as condições funcionais do Atlas.",
+    "preparation_rule": "V-19-INT-R01 recebida: cinco documentos publicados, três recibos conferidos, 25 ativos vigentes e 32 originais integrados, dois plugins privados confirmados. V-18-ILUSTRADOR-R01 única reserva localizada de produção visual, primeira imagem útil com geração, inspeção e gravação comprovadas antes de continuar. Não repetir arquivos, pesquisas, narrativa, ficha ou plugins. Aplicar deliberações vigentes. Se falha de ferramenta persistir, devolver sem novo ensaio; central passa à avaliação final de prontidão no alcance coberto. 20–21 e jogo dependem de autorização.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
@@ -1088,7 +1129,7 @@
       {
         "id": "V-19-INT-R01",
         "owner": "Integrador V-19-INT-R01 — integração visual, publicação operacional e plugins",
-        "state": "devolvida",
+        "state": "encerrada",
         "date": "2026-12-06",
         "base_revision": "3c3c16ac4ae47245e651446ac57cbc53c6f23090",
         "scope": "Integrar ativos reais IV-18 recebidos, publicar cinco documentos operacionais e ajustar remissões indispensáveis pelo Gerador V2; compor e publicar privadamente os dois plugins particulares Mestre/Ilustrador pelo programa oficial, conferir identidade, versão, vínculos e provas; aplicação do texto no Projeto se interface apta. Não repetir geração narrativa/visual, ficha ou prova XP; verificar disponibilidade real de ferramentas para retomada posterior.",
@@ -1107,6 +1148,11 @@
           "manifest_git_blob": "036789281c3341405cd071c77b2974d8e2db1976",
           "official_receipt": "controle/operacoes/recibos/f137518343baa8e28fd19fb357eef96040259b154c746c24b4a0f7a881dae69e.json",
           "recebimento": "a cargo da central"
+        },
+        "central_receipt": {
+          "path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/RECEPCAO-IV-18.json",
+          "source_cut": "d484e463ef0e28013832333f05cf2c53aeea0fc6",
+          "previous_state": "devolvida"
         }
       }
     ],

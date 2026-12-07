@@ -1,0 +1,216 @@
+{
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "kind": "recepcao-etapa19-e-retomada-visual",
+  "source_cut": "d484e463ef0e28013832333f05cf2c53aeea0fc6",
+  "source_tree": "9be2bac7da4b7e345105a544be5edd6601d6eefc",
+  "authorization_commit": "863c8c1cdd7084225bac299f8d9606f03f5cbd3f",
+  "record": {
+    "path": "preparacao/producao/integracoes/V-19-INT-R01/REGISTRO.md",
+    "git_blob": "44f9e30e2932fc726707c6e99fdb68e6502b82ca"
+  },
+  "manifest": {
+    "path": "preparacao/producao/integracoes/V-19-INT-R01/MANIFESTO-DEVOLUCAO.json",
+    "git_blob": "036789281c3341405cd071c77b2974d8e2db1976"
+  },
+  "receipts": [
+    {
+      "phase": "publicacao-operacional",
+      "path": "controle/operacoes/recibos/9dcff873b9fc1cd59e3f90084b8eaacefd6fbdf7c8702a9f9d21b41a49263bdd.json",
+      "sha": "ae3d70b70de3af58ed336d0ab8281bda630a3c7f",
+      "commit": "d50a1f09b7ed89de9790907f08d78c8c2aca4ff4"
+    },
+    {
+      "phase": "integracao-visual",
+      "path": "controle/operacoes/recibos/2bdaa05df87588749e3066733cfb912a4312b5a778ea7635bc4b349f1c568a6a.json",
+      "sha": "568cf4a685195a879abaecda4b01f502a9918c70",
+      "commit": "030c05100dfc7a75e9110df852564d277bb11261"
+    },
+    {
+      "phase": "devolucao",
+      "path": "controle/operacoes/recibos/f137518343baa8e28fd19fb357eef96040259b154c746c24b4a0f7a881dae69e.json",
+      "sha": "99500ec155b06d91f49861e7bbd7d0dfab15ecd3",
+      "commit": "d484e463ef0e28013832333f05cf2c53aeea0fc6"
+    }
+  ],
+  "documents": [
+    {
+      "path": "configuracao/operacional/INSTRUCOES-PROJETO.md",
+      "publication_blob": "6c928484ec76eaec723b76ee30b279eae1f1cb42",
+      "current_blob": "6c928484ec76eaec723b76ee30b279eae1f1cb42",
+      "publication_bytes": 15084,
+      "current_bytes": 15084
+    },
+    {
+      "path": "configuracao/operacional/GUIA-JOGADOR.md",
+      "publication_blob": "7b66e89d5068ee37866866c7b4ca5c443e0acd86",
+      "current_blob": "7b66e89d5068ee37866866c7b4ca5c443e0acd86",
+      "publication_bytes": 5708,
+      "current_bytes": 5708
+    },
+    {
+      "path": "configuracao/operacional/PROCEDIMENTOS.md",
+      "publication_blob": "0dadda759cc544811f8eca2ec9bffbd0c9dd03c5",
+      "current_blob": "0dadda759cc544811f8eca2ec9bffbd0c9dd03c5",
+      "publication_bytes": 17263,
+      "current_bytes": 17263
+    },
+    {
+      "path": "configuracao/operacional/VINCULACAO-E-FONTES.md",
+      "publication_blob": "6ea2220157709719d394f4a8d3b252593b174606",
+      "current_blob": "6ea2220157709719d394f4a8d3b252593b174606",
+      "publication_bytes": 10806,
+      "current_bytes": 10806
+    },
+    {
+      "path": "configuracao/CONFIGURACAO.md",
+      "publication_blob": "43a30a71b32f9896edbf2bbdaa21af9031736a1f",
+      "current_blob": "598936967d5b8c45fda9380db1be9d511c947b4e",
+      "publication_bytes": 15212,
+      "current_bytes": 15307
+    }
+  ],
+  "visual": {
+    "catalogue": "atlas/ACERVO-VISUAL.json",
+    "git_blob": "acd6e3932b1f2fe6443b74e723b8beae6ff35cd9",
+    "counts": {
+      "vigente_consulta_cartografica": 22,
+      "vigente_planta_AP_condicional": 3,
+      "substituido_nao_usar": 1,
+      "reuso_consulta": 32,
+      "novos_recebidos": 26,
+      "novos_vigentes": 25,
+      "citacoes_de_reuso": 34,
+      "retratos_ou_vistas_c_originais": 0
+    },
+    "files": [
+      {
+        "path": "atlas/ACERVO-VISUAL.json",
+        "git_blob": "acd6e3932b1f2fe6443b74e723b8beae6ff35cd9",
+        "bytes": 163023
+      },
+      {
+        "path": "atlas/ACERVO-VISUAL.md",
+        "git_blob": "c56c50aeb9d35c3f4fb459a85abcad4cd7b47983",
+        "bytes": 1733
+      },
+      {
+        "path": "atlas/README.md",
+        "git_blob": "8bdc31a16434ef882ff330b77d5029e7e3c0b876",
+        "bytes": 1417
+      },
+      {
+        "path": "aventuras/README.md",
+        "git_blob": "0c3adf3576a0e19e094431b92e6c5150f30c3b69",
+        "bytes": 921
+      },
+      {
+        "path": "aventuras/INDICE-PRIMARIAS-E-D.md",
+        "git_blob": "3dbe6c015253dde00c0fcd20784f75866c3c2345",
+        "bytes": 11317
+      },
+      {
+        "path": "aventuras/INDICE-SECUNDARIAS.md",
+        "git_blob": "dfeca88f633a119fd891d61e9b59bbdf685b5db7",
+        "bytes": 11976
+      },
+      {
+        "path": "preparacao/INTERFACES-VISUAIS.md",
+        "git_blob": "9eaa9e7261a81a5f84e4235c1a3159c4017fc283",
+        "bytes": 6462
+      },
+      {
+        "path": "preparacao/HORIZONTE.md",
+        "git_blob": "aaec65c9bb1e24762ac350e955f4baf25705e34d",
+        "bytes": 5296
+      },
+      {
+        "path": "controle/operacoes/recibos/2bdaa05df87588749e3066733cfb912a4312b5a778ea7635bc4b349f1c568a6a.json",
+        "git_blob": "568cf4a685195a879abaecda4b01f502a9918c70",
+        "bytes": 2461
+      }
+    ],
+    "evidence": "Catálogo e arquivos publicados conferidos por blob/tamanho. O executor anterior conferiu 58 IDs e hashes; não reexecutada inspeção de pixels."
+  },
+  "project_instructions": {
+    "estado": "salvas_e_relidas_sem_truncamento",
+    "project_url": "https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/project",
+    "source_path": "preparacao/producao/integracoes/V-19-DOC-R01/INSTRUCOES-PARA-COLAR.txt",
+    "source_blob": "e0db5f3bb181864ee536b9fc79f9c97825331aee",
+    "sha256": "c997e397092c9a89610238e34bc0f1c39ac0e5d5b2de8f9f20ee9a02d0a62508",
+    "bytes": 7270,
+    "ui_evidence": "Project settings / Instructions / Save; releitura integral após recarregar, 6980 caracteres",
+    "evidence_scope": "Prova da execução anterior, não nova releitura pela central."
+  },
+  "plugins": {
+    "manifest": "plugins/manifesto-plugins.json",
+    "manifest_blob": "49007b29e07a9984e54ddff51052fbd2f214b3ac",
+    "publications": "plugins/publicacoes.json",
+    "publication_blob": "9a6b545f7518579bd601c56dfc00c50099955108",
+    "packages": [
+      {
+        "role": "mestre",
+        "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
+        "release_id": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
+        "version": "0.6.25",
+        "url": "https://chatgpt.com/plugins/plugins_6b16037c95b48191825de5b795fc1b93",
+        "directory": "plugins/mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+        "archive": "plugins/mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163.zip",
+        "archive_blob": "00288c59ee5f81c97741049bbbbc91fe74bb3dc7",
+        "archive_bytes": 1527213,
+        "archive_sha256": "99964ffdcf84e8fd8ebf8b55e0970df191afe7843251fa535aaf42fe7936fddb",
+        "files": 29,
+        "live_metadata_confirmed": true
+      },
+      {
+        "role": "ilustrador",
+        "plugin_id": "plugins_6b16037234008191a59dbe598e8d4f00",
+        "release_id": "pluginrel_6b160373a10c8191aac948114c65fbc8",
+        "version": "1.0.2",
+        "url": "https://chatgpt.com/plugins/plugins_6b16037234008191a59dbe598e8d4f00",
+        "directory": "plugins/ilustrador-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+        "archive": "plugins/ilustrador-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163.zip",
+        "archive_blob": "2a30b2a4eeb2bd8b8446bb39122674b01d454747",
+        "archive_bytes": 32111,
+        "archive_sha256": "a05c08a66491607221c581315d998a5555dc8866a96123fdf4c32a6449017396",
+        "files": 18,
+        "live_metadata_confirmed": true
+      }
+    ],
+    "usage": "Disponibilidade para seleção e conexões registradas pelo executor anterior; metadados atuais de ambos (ID/release/versão/privado) consultados pela central. Não prova de geração/transferência."
+  },
+  "preserved": {
+    "configuracao/entrada-operacional.json": {
+      "git_blob": "93204ebe489c5d20416d39b62fe792f46c29c5f7",
+      "sha256": "f412f15d33972a735dabe472025b815e6720413cffa63865185ee736888800f2"
+    },
+    "configuracao/perfil-campanha.json": {
+      "git_blob": "618327bf23aef745d4b32b46f3ea715777c2f23c",
+      "sha256": "011cb33b6d84cceefa80df3d927bee6e81e6364670c1e2e0f6456feb03aa5a2f"
+    },
+    "configuracao/visual/CADERNO-ESTETICO.md": {
+      "git_blob": "748beb6669623030a6f9877276c5c0b6b7171b30",
+      "sha256": "22f8caf59e636d17e99d794807c73dc861427a680050e75c72d98132e90b3bf3"
+    },
+    "governanca/MANIFESTO-ADOTADOS.md": {
+      "git_blob": "e333cdbca15988845f9f441b4df64378032af624",
+      "sha256": "21e072bdb2ff59ed05766212707c093a5da9fe9d73721c250989919dae4b5a3d"
+    },
+    "ferramentas/operar-documentos.py": {
+      "git_blob": "174d9cf76c699a2ad6b70c1dc81ba0344f059561",
+      "sha256": "0a06a77ae818ed5c7ca8f0a63040b617c96b13a6d3b582da9898c58ce1adfa52"
+    },
+    "governanca/direcao/DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md": {
+      "git_blob": "44ac3d81521fc693f02ae9382c8d32ba46de0ae4",
+      "sha256": "d453a54e653070a817713ca6fad4ad408e857e89188aa604f0a8d03824640f48"
+    },
+    "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md": {
+      "git_blob": "a07b88918d04b773c8afd6221f6ae5babc308753",
+      "sha256": "20b23c772ff5f6ef2aeaf64c125a1e95c7af5aa6b3acd2e09b9da6a5afab2ebb"
+    },
+    "preparacao/producao/integracoes/V-19-INT-R01/RECEPCAO-IV-17.json": {
+      "git_blob": "1e4017d319ce89a5f2dbe6bf833484671b171611",
+      "sha256": "f1041c907f3931a274a0e46e6bdab39ec2e61d49a5ec913fa6a0b24101fbb8b6"
+    }
+  },
+  "review_scope": "Quatro commits e 71 caminhos, registros, manifesto, três recibos, documentos operacionais e deliberações, acervo, vinculação e habilidades do Ilustrador, metadados dos plugins e arquivos/ZIPs por árvore. Não reexecução de escritor, teste mecânico ou homologação."
+}

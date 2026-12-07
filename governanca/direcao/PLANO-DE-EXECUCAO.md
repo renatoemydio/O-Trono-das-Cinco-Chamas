@@ -160,3 +160,8 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Recepção dos visuais e documentos; etapa 19 — 06/12/2026
 
 [Recepção IV-17](LOTE-IV-17-RECEBIMENTO.md): 26 arquivos visuais novos (25 vigentes) e sete documentos, devoluções encerradas. [V-19-INT-R01](PROMPT-V-19-INT-R01.md) única reserva técnica Work de adoção visual conforme função, aplicação de textos, constituição/publicação privada de Mestre/Ilustrador e encaminhamento da inserção do Projeto. Retratos/vistas não produzidos por limitação de ferramenta; retomar apenas com capacidade comprovada, sem repetir preparação. Deliberações vigentes; 20–21 e jogo pendentes.
+
+
+## Recepção da etapa 19 e retomada visual — 06/12/2026
+
+[Recepção IV-18](LOTE-IV-18-RECEBIMENTO.md): cinco documentos publicados, acervo 25 vigentes e 32 originais, instruções do Projeto aplicadas conforme prova anterior, plugins particulares publicados e confirmados. [V-18-ILUSTRADOR-R01](PROMPT-V-18-ILUSTRADOR-R01.md) única reserva de retomada visual após prova de geração/arquivo de um ativo necessário. Se impedimento persistir, central decidirá prontidão sem repetição ou exigir ilustração ornamental. Sem nova preparação, ficha, plugin, 20–21 ou jogo.

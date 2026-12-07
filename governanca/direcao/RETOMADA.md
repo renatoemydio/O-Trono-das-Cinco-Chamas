@@ -17,6 +17,8 @@ Estado: **Ciclo I fechado no recorte de infraestrutura; Ciclo II — integraçã
 
 ## Último lote efetivamente publicado
 
+- [Décima oitava recepção Ciclo IV](LOTE-IV-18-RECEBIMENTO.md): corte d484e463ef0e28013832333f05cf2c53aeea0fc6. V-19-INT-R01 recebida; três recibos, documentos, acervo e dois plugins conferidos. V-18-ILUSTRADOR-R01 autorizada, retomada localizada condicionada à cadeia real de geração e arquivo.
+
 - [Devolução V-19-INT-R01](../../preparacao/producao/integracoes/V-19-INT-R01/REGISTRO.md). Cinco documentos publicados com recibo, instruções aplicadas e relidas, 25 ativos vigentes e 32 originais no catálogo, dois plugins privados publicados e disponíveis no seletor do Projeto. [Manifesto de devolução](../../preparacao/producao/integracoes/V-19-INT-R01/MANIFESTO-DEVOLUCAO.json).
 
 - [Décima sétima recepção Ciclo IV](LOTE-IV-17-RECEBIMENTO.md): corte 3c3c16ac4ae47245e651446ac57cbc53c6f23090. Quatro visuais e documentos operacionais recebidos; 26 arquivos novos, 25 vigentes, sete documentos; A direção reservou V-19-INT-R01 para integração técnica e constituição dos plugins. Retratos/vistas ainda pendentes.
@@ -143,7 +145,7 @@ Estado: **Ciclo I fechado no recorte de infraestrutura; Ciclo II — integraçã
 - Destinos do Drive e estrutura confirmados por leitura de metadados e listagem. O destino de mídia está na entrada operacional, com verificação de escrita/recuperação pendente. Fontes principais e mapas investigados nas frentes A/B/C/D/E/G/H/I; cobertura e limites constam do índice integrado; apenas verificações específicas permanecem pendentes.
 - Repositório público; não conceder escrita a terceiros. Verificação integral de colaboradores não disponível pelo conector examinado; não houve alterações administrativas.
 - Mecanismo de produção: nove unidades P1 integradas, I especializado parcial. 50 unidades originais; 16 primárias, 30 secundárias, D três níveis/sete AV/profundezas documentadas com produção material recebida. Dez reservas IV-17 e quatro IV-18 encerradas por devolução; IV-INT-R03 recebida com T10 não demonstrado; IV-INT-R04 recebida com prova situada parcial e T10 não demonstrado; IV-CAP seis recortes recebidos e encerrados. IV-INT-R05 devolvida parcialmente, exclusividade central; matéria recuperável, conciliação individual necessária e publicação efetiva por contrato pendentes, sem homologação.
-- Documentos do Projeto e plugins ainda não produzidos.
+- Documentos operacionais publicados, instruções do Projeto aplicadas e plugins particulares publicados/confirmados em V-19-INT-R01/IV-18; geração/transferência de novas imagens ainda não demonstrada.
 
 ## Devolução IV-INT-R05 — 06/12/2026
 
@@ -157,7 +159,7 @@ Corte de conferência `1917bb7247408cd8050d3cf2e3d70a372edbf448`. [Registro](../
 
 Corte material conferido 34245b84f2adbd099bbf5a425d89ab8337e7cdf2. 66/66 alvos publicados com condições locais, 0 alvos pendentes, 59 identidades documentais novas, 10 recibos materiais e 9 históricos preservados. Publicação documental conferida; prontidão e homologação por verificar. [Registro](../../preparacao/producao/integracoes/IV-INT-R07/REGISTRO.md), [manifesto com recibos](../../preparacao/producao/integracoes/IV-INT-R07/MANIFESTO-DEVOLUCAO.json). Exclusividade devolvida à central. Condução adaptativa vigente. Narração pendente.
 
-**Próximos trabalhos:** a central retoma a autoridade pela [devolução V-19-INT-R01](../../preparacao/producao/integracoes/V-19-INT-R01/REGISTRO.md). A retomada de retratos e vistas depende de reserva própria e de geração e transferência efetivas. P5, etapas 20–21, homologação e jogo exigem decisão da direção.
+**Próximos trabalhos:** uma conversa no Projeto com o Ilustrador particular efetivamente selecionado, [V-18-ILUSTRADOR-R01](PROMPT-V-18-ILUSTRADOR-R01.md), retomada exclusiva de retratos e vistas úteis pendentes. Primeiro ativo real comprova geração/inspeção/Drive, depois continuidade na mesma reserva. [Recepção IV-18](LOTE-IV-18-RECEBIMENTO.md), [registro](../../preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/REGISTRO.md), [fila](../../preparacao/producao/FILA-CICLO-IV.json). V-19-INT-R01 recebida, cinco documentos e acervo publicados, dois plugins privados confirmados. Falha técnica real: devolver sem repetição; central avaliará prontidão no alcance coberto. Sem repetir narrativa, mapas, plugins ou cálculo. Sem 20–21, homologação ou jogo.
 
 ## Como atualizar
 
