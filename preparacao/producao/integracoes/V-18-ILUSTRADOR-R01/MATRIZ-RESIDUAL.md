@@ -1,0 +1,16 @@
+# Matriz residual — V-18-ILUSTRADOR-R01
+
+Corte 5bb64798c43e58cb43e802c9a7390f346c533272. Disposição desta passagem, não nova fila, adoção ou inventário paralelo. A porta técnica falhou antes da primeira chamada de renderização. Os manifestos R02 e o acervo integrado continuam sendo os proprietários da cobertura anterior. Os números abaixo descrevem recortes, não cotas de imagens.
+
+| Recorte | Produzido nesta reserva | Reusado/preservado de entrega anterior | Não requerido automaticamente | Retido e causa |
+|---|---:|---|---|---|
+| AGENTES, 17 ATL e correspondências | 0 | Referências de espécie e descrições já documentadas; nenhum retrato final novo | Figurantes, duplicatas, homônimos, tipos repetidos; retrato de Aelar sem definição pessoal não autorizado | Retratos e espécies materialmente úteis, conforme [matriz R02](../../unidades/IV-18-AGENTES/producao/MATRIZ-COBERTURA.md); geração indisponível; recuperar invariantes e proprietário na produção individual |
+| CENARIOS, 46 briefs | 0 | 3 plantas AP vigentes, 23 originais, 1 versão substituída preservada | 3 recortes de texto suficiente; 11 condicionais conforme R02; não exigir 46 vistas | Vistas C necessárias (inclusive B01 selecionado, P01/P02 conforme briefs); geração indisponível. 16 pendências técnicas anteriores conservam seus gatilhos, sem nova demonstração de necessidade métrica |
+| D, 13 recortes | 0 | 16 PNGs de consulta, 4 matrizes originais | D facultativa; nenhuma planta sem geometria e necessidade comprovadas | Vistas C úteis retidas, sem geração. Lacunas geográficas e plantas condicionais mantidas conforme [cobertura R02](../../unidades/IV-18-D/producao/COBERTURA-E-QUALIDADE.md) |
+| Acervo integrado (conjunto total, não somar linhas anteriores) | 0 | 25 novos vigentes, 32 originais reutilizados, 1 substituído preservado, segundo IV-18 | Não repetir imagens nem recortes; nenhum adorno obrigatório | Nenhum retrato/vista C original novo ou verificado |
+
+## Porta localizada
+
+B01, vista CEN-03/Q9 da margem, candidata útil por complementar a informação de desnível e acesso numa alternativa inicial, sem apresentar vítima, agente, evento ou informação não percebida. [Proprietário](../../../../aventuras/secundarias/B01.md), [brief](../../unidades/IV-18-CENARIOS/03-BRIEFS-SECUNDARIAS-B1-B4.md), [geometria](../../unidades/IV-16-B1/01/01-PACOTE.md). A planta AP já existente (Drive ID 1Z_4BEgdhm7c2Z8B3fkkT1PUweTGBuiPZ) foi localizada na pasta oficial, não duplicada. A seleção não certifica necessidade incondicional e não cria fato. Zero tentativas gráficas, zero correções, zero denominador artístico iniciado; não declarar taxa de aceite. Porta não transposta; inspeção de pixels, bytes, upload e releitura dependentes não realizados.
+
+Manter sem alteração a [matriz CENARIOS R02](../../unidades/IV-18-CENARIOS/producao/MATRIZ-COBERTURA.md) e os 19 planos e manifestos anteriores referidos na ordem. Não se reabriram individualmente todos os dossiês nem se reclassificaram todos os 46 briefs: a seleção final depende da possibilidade real de produzir, necessidade e fonte. Sem repetir pesquisa ou cartografia. Não condicionar jogo a ilustração ornamental. Central conserva decisão sobre prontidão e necessidades indispensáveis.
