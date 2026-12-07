@@ -197,6 +197,22 @@
       }
     }
   },
-  "uso": "No Projeto, abrir Plugins e selecionar Mestre ou Ilustrador pelo nome específico da campanha. O GitHub aparece conectado para ambos e a coleção Ficha 2.0 aparece conectada para o Mestre. Quando uma operação com a ficha exigir acesso de Mestre, usar o código vigente do escopo desta campanha, fora dos documentos e dos pacotes.",
-  "testes_mecanicos_ou_de_narracao": false
+  "uso": "No Projeto, selecione o Mestre ou Ilustrador particular. O GitHub é o proprietário documental de ambos. O Mestre usa a autorização vigente da própria conta nas consultas e atualizações pertinentes da Ficha 2.0, a partir da revisão 65. Consulte as revisões operacionais e a prova de disponibilidade do ambiente.",
+  "testes_mecanicos_ou_de_narracao": false,
+  "revisoes_operacionais": {
+    "2026-12-07": {
+      "mestre": {
+        "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
+        "version": "0.6.26",
+        "release_id": "pluginrel_6b16b923f5d08191b6b9b776c1685ca6",
+        "read_back_verified": true
+      },
+      "ficha": {
+        "app_revision": 65,
+        "installation_id": "appgprj_6b12f3b1c5b081919b2becf8804d763f",
+        "source_commit": "071bf7830af7e02bcf0594a9538a12b6ef6b86b5"
+      },
+      "proof": "governanca/direcao/CORRECAO-OPERACIONAL-2026-12-07.md"
+    }
+  }
 }
