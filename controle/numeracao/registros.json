@@ -272,11 +272,11 @@
       "ordinal": 9,
       "properties": {
         "Classe": "Sessões",
-        "Conferência": "fila inicial vazia",
+        "Conferência": "SES-000001/abertura; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "SES",
-        "Próximo disponível": "1",
+        "Próximo disponível": "2",
         "Situação": "Livre",
-        "Último emitido": "0"
+        "Último emitido": "1"
       },
       "raw_values": null,
       "property_values": {},
@@ -284,7 +284,30 @@
         "source_key": "git:controle/numeracao/SES.md",
         "path": "controle/numeracao/SES.md"
       },
-      "operational_history": []
+      "operational_history": [
+        {
+          "cause": "SES-000001/abertura",
+          "author": "Mestre — O Trono das Cinco Chamas",
+          "authorization": "Autorização expressa do árbitro humano na conversa do Mestre particular em 07/12/2026: “Vamos iniciar a primeira sessão.” Ato do árbitro de calendário/encerramento e homologação técnica da preparação vigentes.",
+          "expected_commit": "0a1339eed0f71fb7e87392c6316c414184a6717f",
+          "before": {
+            "Classe": "Sessões",
+            "Conferência": "fila inicial vazia",
+            "Prefixo": "SES",
+            "Próximo disponível": "1",
+            "Situação": "Livre",
+            "Último emitido": "0"
+          },
+          "after": {
+            "Classe": "Sessões",
+            "Conferência": "SES-000001/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "SES",
+            "Próximo disponível": "2",
+            "Situação": "Livre",
+            "Último emitido": "1"
+          }
+        }
+      ]
     },
     {
       "ordinal": 10,

@@ -1,0 +1,55 @@
+{
+  "schema_version": "2.0",
+  "kind": "rpg.identity_shard",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "database_id": "rpg:identidades:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "prefix": "SES",
+  "start": 1,
+  "end": 25,
+  "records": [
+    {
+      "ordinal": 75,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Sessão",
+        "Estado": "Confirmado",
+        "ID físico": "historico/SES-000001/SESSAO.md",
+        "Origem": "Autorização expressa de início do jogador, 07/12/2026",
+        "Proprietário": "Histórico",
+        "Prova": "Registro de abertura e base inicial de consolidação da ficha, com leitura oficial seq 11",
+        "URL físico": "",
+        "Código": "SES-000001",
+        "Número": "1"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/SES-000001.md",
+        "path": "controle/identidades/SES-000001.md"
+      },
+      "association": {},
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000001/abertura",
+          "author": "Mestre — O Trono das Cinco Chamas",
+          "authorization": "Autorização expressa do árbitro humano na conversa do Mestre particular em 07/12/2026: “Vamos iniciar a primeira sessão.” Ato do árbitro de calendário/encerramento e homologação técnica da preparação vigentes.",
+          "expected_commit": "0a1339eed0f71fb7e87392c6316c414184a6717f",
+          "before": null,
+          "after": {
+            "Classe": "Sessão",
+            "Estado": "Confirmado",
+            "ID físico": "historico/SES-000001/SESSAO.md",
+            "Origem": "Autorização expressa de início do jogador, 07/12/2026",
+            "Proprietário": "Histórico",
+            "Prova": "Registro de abertura e base inicial de consolidação da ficha, com leitura oficial seq 11",
+            "URL físico": "",
+            "Código": "SES-000001",
+            "Número": "1"
+          }
+        }
+      ]
+    }
+  ]
+}
