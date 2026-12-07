@@ -1,0 +1,722 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "reserva": "IV-18-ATLAS-R02",
+  "base_revision": "8a0d150fead58afcf623deba27ed82f7e5b4ffbd",
+  "date": "2026-12-06",
+  "estado": "devolvida com entrega material e ressalvas localizadas; adoção central pendente",
+  "owner": "Atlas",
+  "scope": "somente cartografia territorial e urbana",
+  "fonte_planos": "../01-MATRIZES-E-REFERENCIAS.md; ../02-BRIEFS-TERRITORIAIS.md; ../03-BRIEFS-URBANOS.md; ../04-DERIVACAO-ACESSO-E-COBERTURA.md",
+  "precedencia": [
+    "Deliberação de armazenamento 06/12",
+    "Deliberação adaptativa 06/12",
+    "SV-2.0, MAP-01/02/03/04, Q10",
+    "Atlas 09/11, rotas R02 e publicação R07"
+  ],
+  "totais": {
+    "novos": 6,
+    "novos_bytes": 20189616,
+    "originais_reusados_nas_pastas": 4,
+    "originais_reusados_no_acervo": 3,
+    "ativos": 13,
+    "briefs_territoriais": 22,
+    "briefs_urbanos": 23,
+    "cobertura": {
+      "produzido": 10,
+      "reusado": 16,
+      "não requerido": 3,
+      "retido": 16
+    }
+  },
+  "destinos": [
+    {
+      "id": "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p",
+      "path": "RPG/O Trono das Cinco Chamas/Mapas/Forgotten Realms",
+      "novos": 6,
+      "originais": 2,
+      "contagem_final": 8
+    },
+    {
+      "id": "1rPWjWFF2ciBHnCvjMUsFEfGH1hIGxLRa",
+      "path": "RPG/O Trono das Cinco Chamas/Mapas/Waterdeep",
+      "novos": 0,
+      "originais": 1,
+      "contagem_final": 1
+    },
+    {
+      "id": "1Jjpayg7urb-xfOTsvzpfHOgvS9ZFELRe",
+      "path": "RPG/O Trono das Cinco Chamas/Mapas/Baldurs Gate",
+      "novos": 0,
+      "originais": 1,
+      "contagem_final": 1
+    }
+  ],
+  "matrizes_fontes": [
+    {
+      "nome": "Forgotten Realms — Cenário de Campanha, Greenwood et al., Wizards 2001/Devir 2002, exemplar do Projeto Biblioteca Élfica",
+      "revisao_sha256": "bab8fd40f0a5694a2ab9fd0f6c1711a03a435595ebd3a58b66290cb67ab6eb5c",
+      "bytes": 205650495,
+      "folhas": 323,
+      "fonte_projeto": "file_000000002124820e80e5c5b53892b7cd",
+      "corte": "Geografia publicada no cenário de 1372 CV; não decreta acontecimentos do dia inicial."
+    },
+    {
+      "nome": "Forgotten Realms — Fronteiras Prateadas (Silver Marches), exemplar Biblioteca Élfica",
+      "revisao_sha256": "bdf94bff279206c9ba18d5b4c908a43ab0eee729d6331d3f6327cdbfcc103984",
+      "bytes": 68145414,
+      "folhas": 162,
+      "id": "1EdS3OIOUSkmanzhNNPg74CU7A4r921oH",
+      "url": "https://drive.google.com/file/d/1EdS3OIOUSkmanzhNNPg74CU7A4r921oH/view?usp=drivesdk",
+      "pasta_id": "1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp",
+      "pasta": "Acervo preexistente/Livros/Forgotten Realms",
+      "modified_time": "2023-09-11T15:07:43.260Z"
+    }
+  ],
+  "ativos": [
+    {
+      "localizador": "F",
+      "nome": "Faerûn Interactive Map.pdf",
+      "tipo": "original_reusado",
+      "perfil": "MAP-01",
+      "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+      "arquivo": {
+        "id": "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
+        "url": "https://drive.google.com/file/d/1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_/view?usp=drivesdk",
+        "pasta_id": "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p",
+        "pasta": "RPG/O Trono das Cinco Chamas/Mapas/Forgotten Realms",
+        "mime_drive": "application/pdf",
+        "mime_real": "application/pdf",
+        "resolucao": {
+          "folhas": 1,
+          "pagina_pt": [
+            2508,
+            1277.04
+          ],
+          "raster_principal_px": [
+            7990,
+            5635
+          ],
+          "minimapa_px": [
+            60,
+            40
+          ]
+        },
+        "bytes": 16363426,
+        "sha256": "5badc22a1a19fee6ac73d5c54729d395191d7ff3a31d74b5900007d42008ec85",
+        "modified_time": "2026-10-29T19:33:58.612Z"
+      },
+      "fonte": "Captura estática de mapa interativo, matriz F de R01; autoria/época não certificadas",
+      "transformacao": "nenhuma; mesmos bytes da matriz",
+      "orientacao_escala": "N acima, barra 500 mi da própria matriz; sem projeção conhecida; não transportar escala entre raster e PDF",
+      "necessidades": [
+        "Macrogeografia",
+        "Base ocidental",
+        "COSTA",
+        "DELIMBIYR",
+        "SUL",
+        "INTERIOR",
+        "MAR"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/COSTA.md",
+        "atlas/regioes/DELIMBIYR.md",
+        "atlas/regioes/SUL.md",
+        "atlas/regioes/INTERIOR.md",
+        "atlas/regioes/MAR.md",
+        "atlas/ROTAS-REGIONAIS.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica",
+      "aceite_tecnico": "reuso para consulta comparativa do Mestre, não adoção histórica automática",
+      "lacuna": "Pontos/legendas de significado e época incertos; não mapa canônico 1372, não rota assegurada."
+    },
+    {
+      "localizador": "S",
+      "nome": "Sword-Coast-Map_HighRes.jpg",
+      "tipo": "original_reusado",
+      "perfil": "MAP-01",
+      "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+      "arquivo": {
+        "id": "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
+        "url": "https://drive.google.com/file/d/1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3/view?usp=drivesdk",
+        "pasta_id": "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p",
+        "pasta": "RPG/O Trono das Cinco Chamas/Mapas/Forgotten Realms",
+        "mime_drive": "image/jpeg",
+        "mime_real": "image/jpeg",
+        "resolucao": [
+          10200,
+          6600
+        ],
+        "bytes": 27206941,
+        "sha256": "b3c2522246efed96f5ae00a3f06183dd1d36909efe132ee095258767cf085518",
+        "modified_time": "2026-10-20T19:14:58.951Z"
+      },
+      "fonte": "Mapa ©2015 Wizards, matriz S de R01; não confundir edição com ano ficcional",
+      "transformacao": "nenhuma; mesmos bytes da matriz",
+      "orientacao_escala": "N acima, escala impressa 0–500 milhas; estimativa H/01 1816 px para 500 mi, somente local",
+      "necessidades": [
+        "Litoral norte",
+        "Daggerford–Mere",
+        "SUL Chionthar/Boareskyr",
+        "Interior",
+        "MAR",
+        "NORTE"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/COSTA.md",
+        "atlas/regioes/DELIMBIYR.md",
+        "atlas/regioes/SUL.md",
+        "atlas/regioes/NORTE.md",
+        "atlas/regioes/INTERIOR.md",
+        "atlas/regioes/MAR.md",
+        "atlas/ROTAS-REGIONAIS.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica",
+      "aceite_tecnico": "reuso para consulta comparativa do Mestre, não adoção histórica automática",
+      "lacuna": "Referência topológica comparativa, não fronteiras/autoridade/condições de 1372; sem projeção certificada."
+    },
+    {
+      "localizador": "W",
+      "nome": "Mapa_Waterdeep.jpeg",
+      "tipo": "original_reusado",
+      "perfil": "MAP-02",
+      "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+      "arquivo": {
+        "id": "1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA",
+        "url": "https://drive.google.com/file/d/1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA/view?usp=drivesdk",
+        "pasta_id": "1rPWjWFF2ciBHnCvjMUsFEfGH1hIGxLRa",
+        "pasta": "RPG/O Trono das Cinco Chamas/Mapas/Waterdeep",
+        "mime_drive": "image/jpeg",
+        "mime_real": "image/jpeg",
+        "resolucao": [
+          6000,
+          5200
+        ],
+        "bytes": 5031014,
+        "sha256": "7e7773d7cbd0d8e7e2e98532ec1ac873ef14b09980f561b6876d58f6143ec45e",
+        "modified_time": "2026-10-28T19:29:10.947Z"
+      },
+      "fonte": "Matriz W original, autoria e data não comprovadas",
+      "transformacao": "nenhuma; mesmos bytes da matriz",
+      "orientacao_escala": "Rosas da prancha; barra de 1000 ft/189 px local conforme H/01 (não reestimada); sem transferir para outros quadros",
+      "necessidades": [
+        "Waterdeep geral",
+        "Marítimo/Norte",
+        "Castelo/Comercial",
+        "Sul/Docas",
+        "Portos",
+        "Cidade dos Mortos"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/AGUAS-PROFUNDAS.md",
+        "atlas/regioes/MAR.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica",
+      "aceite_tecnico": "reuso para consulta comparativa do Mestre, não adoção histórica automática",
+      "lacuna": "Prancha composta central e chaves laterais; consulta em zoom, sem desmembrar legenda ou extrapolar escala; referência morfológica, não prova de estabelecimento/época ou acesso."
+    },
+    {
+      "localizador": "B",
+      "nome": "Baldurs Gate.png",
+      "tipo": "original_reusado",
+      "perfil": "MAP-02",
+      "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+      "arquivo": {
+        "id": "12kYltQKu_HQ7TeDkY3VDNMWT3kQKIhWD",
+        "url": "https://drive.google.com/file/d/12kYltQKu_HQ7TeDkY3VDNMWT3kQKIhWD/view?usp=drivesdk",
+        "pasta_id": "1Jjpayg7urb-xfOTsvzpfHOgvS9ZFELRe",
+        "pasta": "RPG/O Trono das Cinco Chamas/Mapas/Baldurs Gate",
+        "mime_drive": "image/png",
+        "mime_real": "image/jpeg",
+        "resolucao": [
+          5025,
+          3338
+        ],
+        "bytes": 6144689,
+        "sha256": "af7ec2a49b0c72cb8ce54b4b2dc8806ace0f7fd585d394b26ae276f743f79d87",
+        "modified_time": "2026-10-19T19:10:23.356Z"
+      },
+      "fonte": "Matriz B original; edição/época incertas",
+      "transformacao": "nenhuma; mesmos bytes da matriz",
+      "orientacao_escala": "Rosa N inclinada para a esquerda da vertical; barra 5000 ft/1751 px local de H/01; não reestimar",
+      "necessidades": [
+        "Baldur núcleo",
+        "Baldur exterior/travessia"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/SUL.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica",
+      "aceite_tecnico": "reuso para consulta comparativa do Mestre, não adoção histórica automática",
+      "lacuna": "JPEG real sob nome e MIME declarados PNG: conservar origem, abrir por assinatura, não renomear. Bairros/expansão externa e travessia não comprovam 1372."
+    },
+    {
+      "localizador": "A",
+      "nome": "The_Sword_Coast_REVISED_II_500dpi.jpg",
+      "tipo": "original_reusado",
+      "perfil": "MAP-01",
+      "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+      "arquivo": {
+        "id": "1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo",
+        "url": "https://drive.google.com/file/d/1zEGNhnSkfJvJ59a59XZSjxT7d-w3RlQo/view?usp=drivesdk",
+        "pasta_id": "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn",
+        "pasta": "Acervo preexistente/Mapas Vol 1 Tesouro da Rainha Dragão/Mapas do Mestre",
+        "mime_drive": "image/jpeg",
+        "mime_real": "image/jpeg",
+        "resolucao": [
+          3313,
+          4749
+        ],
+        "bytes": 10856673,
+        "sha256": "1322b657519395f7dba0d658907fa1c503849d0496d569247d0895762e9ec080",
+        "modified_time": "2023-09-10T22:42:21.248Z"
+      },
+      "fonte": "Tesouro da Rainha Dragão, 2014, 5e, p4/f5, versão Mestre; A/INVENTARIO-MAPAS",
+      "transformacao": "nenhuma; mesmos bytes da matriz",
+      "orientacao_escala": "N marcado; escala numérica não certificada",
+      "necessidades": [
+        "COSTA Parnast–Llorkh",
+        "SUL Chionthar",
+        "MAR/NORTE comparação"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/COSTA.md",
+        "atlas/regioes/SUL.md",
+        "atlas/regioes/MAR.md",
+        "atlas/regioes/NORTE.md",
+        "atlas/ROTAS-REGIONAIS.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica",
+      "aceite_tecnico": "reuso para consulta comparativa do Mestre, não adoção histórica automática",
+      "lacuna": "Acervo original já recuperável: referência auxiliar sem duplicação. Não transportar data, estado, topônimos tardios, ou garantir trânsito."
+    },
+    {
+      "localizador": "G",
+      "nome": "Greenrest_DM_version1.jpg",
+      "tipo": "original_reusado",
+      "perfil": "MAP-02",
+      "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+      "arquivo": {
+        "id": "111Kznmp_rOCyPsG7SAhF-bXIgHhsFCu-",
+        "url": "https://drive.google.com/file/d/111Kznmp_rOCyPsG7SAhF-bXIgHhsFCu-/view?usp=drivesdk",
+        "pasta_id": "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn",
+        "pasta": "Acervo preexistente/Mapas Vol 1 Tesouro da Rainha Dragão/Mapas do Mestre",
+        "mime_drive": "image/jpeg",
+        "mime_real": "image/jpeg",
+        "resolucao": [
+          3375,
+          2500
+        ],
+        "bytes": 4710474,
+        "sha256": "736997c7fec2ebf75389866703825484e3f7236dc689ed8969113f8436b2ec32",
+        "modified_time": "2023-09-10T21:49:11.012Z"
+      },
+      "fonte": "Tesouro da Rainha Dragão, 2014, 5e, p10/f11, versão Mestre",
+      "transformacao": "nenhuma; mesmos bytes da matriz",
+      "orientacao_escala": "Rosa N e barra em pés, até 300 ft; manter no mesmo quadro",
+      "necessidades": [
+        "Ninho Verde (superfície)"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/SUL.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica",
+      "aceite_tecnico": "reuso para consulta comparativa do Mestre, não adoção histórica automática",
+      "lacuna": "Acervo original suficiente para comparação da superfície; referências numeradas não fatos de 1372; instalações locais competem a CENARIOS."
+    },
+    {
+      "localizador": "P",
+      "nome": "Parnast_Village_DM_version1.jpg",
+      "tipo": "original_reusado",
+      "perfil": "MAP-02",
+      "publico": "Mestre; apresentação ao jogador somente após seleção de conhecimento e estado",
+      "arquivo": {
+        "id": "1IeMxX_8CXMVHw6uxtaMFc61kS4OoI_Dy",
+        "url": "https://drive.google.com/file/d/1IeMxX_8CXMVHw6uxtaMFc61kS4OoI_Dy/view?usp=drivesdk",
+        "pasta_id": "1juyZN0dak44_fv4CTGu2nc0TxkwmpAmn",
+        "pasta": "Acervo preexistente/Mapas Vol 1 Tesouro da Rainha Dragão/Mapas do Mestre",
+        "mime_drive": "image/jpeg",
+        "mime_real": "image/jpeg",
+        "resolucao": [
+          2022,
+          2600
+        ],
+        "bytes": 3484182,
+        "sha256": "6f88c1935c758a006f93336136b1e57874c3458a5290f8bada3377ab5594a9f5",
+        "modified_time": "2023-09-10T23:17:50.218Z"
+      },
+      "fonte": "Tesouro da Rainha Dragão, 2014, 5e, p73/f74, versão Mestre",
+      "transformacao": "nenhuma; mesmos bytes da matriz",
+      "orientacao_escala": "Rosa da fonte; 10 ft/quadrícula na própria prancha, não escala regional",
+      "necessidades": [
+        "Parnast (superfície)"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/COSTA.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica",
+      "aceite_tecnico": "reuso para consulta comparativa do Mestre, não adoção histórica automática",
+      "lacuna": "Acervo original suficiente para comparação; não alinhar a versão J nem assumir estado de edifícios ou encontro. Sem adoção de grade tática."
+    },
+    {
+      "localizador": "CC-N",
+      "nome": "O Norte - Cenário de Campanha p174 - R01.png",
+      "tipo": "derivado_deterministico",
+      "perfil": "MAP-01",
+      "publico": "Mestre; apresentação não autorizada por esta reserva",
+      "arquivo": {
+        "id": "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
+        "url": "https://drive.google.com/file/d/1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z/view?usp=drivesdk",
+        "pasta_id": "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p",
+        "pasta": "RPG/O Trono das Cinco Chamas/Mapas/Forgotten Realms",
+        "mime_drive": "image/png",
+        "mime_real": "image/png",
+        "resolucao": [
+          2208,
+          1611
+        ],
+        "bytes": 6293888,
+        "sha256": "4311204984962905e8b33dc827765e0f8ed5678e048c4e2301699bde87bb4f7d",
+        "modified_time": "2026-12-06T23:51:36.551Z"
+      },
+      "fonte": {
+        "nome": "Forgotten Realms — Cenário de Campanha, Greenwood et al., Wizards 2001/Devir 2002, exemplar do Projeto Biblioteca Élfica",
+        "revisao_sha256": "bab8fd40f0a5694a2ab9fd0f6c1711a03a435595ebd3a58b66290cb67ab6eb5c",
+        "bytes": 205650495,
+        "folhas": 323,
+        "fonte_projeto": "file_000000002124820e80e5c5b53892b7cd",
+        "corte": "Geografia publicada no cenário de 1372 CV; não decreta acontecimentos do dia inicial.",
+        "pagina": 174,
+        "folha": 175,
+        "xrefs": [
+          4522,
+          4523,
+          4524
+        ],
+        "dimensoes_embutidas": [
+          [
+            1611,
+            464
+          ],
+          [
+            1611,
+            875
+          ],
+          [
+            1611,
+            871
+          ]
+        ]
+      },
+      "transformacao": "Renderização integral da página (0,0,595,815,296 pt) por PyMuPDF com fator uniforme 1611/595 próximo da amostragem nativa; rotação exata 90° anti-horária, sem completar áreas, sem união de pranchas diferentes ou ampliar para inventar detalhe.",
+      "orientacao_escala": "N acima por orientação cartográfica inferida; barra 0–120 km mantida; sem projeção certificada; preservar escala local. Controles Águas Profundas/Ardeep e Secomber/Delimbiyr, Lua Argêntea/Rauvin.",
+      "necessidades": [
+        "Base ocidental",
+        "Delimbiyr",
+        "Longa Estrada/Liga",
+        "Interior",
+        "Montanhas Inferiores",
+        "COSTA e rotas onde a prancha abrange"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/COSTA.md",
+        "atlas/regioes/DELIMBIYR.md",
+        "atlas/regioes/NORTE.md",
+        "atlas/regioes/INTERIOR.md",
+        "atlas/regioes/EXTERIOR.md",
+        "atlas/ROTAS-REGIONAIS.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta",
+      "aceite_tecnico": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central",
+      "lacuna": "A própria folha não cobre litoral inteiro nem prova ramais, posições finas ou trânsito."
+    },
+    {
+      "localizador": "CC-PO",
+      "nome": "Fronteiras Políticas - Ocidente - Cenário de Campanha p100 - R01.png",
+      "tipo": "derivado_deterministico",
+      "perfil": "MAP-01",
+      "publico": "Mestre; apresentação não autorizada por esta reserva",
+      "arquivo": {
+        "id": "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl",
+        "url": "https://drive.google.com/file/d/130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl/view?usp=drivesdk",
+        "pasta_id": "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p",
+        "pasta": "RPG/O Trono das Cinco Chamas/Mapas/Forgotten Realms",
+        "mime_drive": "image/png",
+        "mime_real": "image/png",
+        "resolucao": [
+          1586,
+          2194
+        ],
+        "bytes": 4636199,
+        "sha256": "139fe1292ff33dc53acaaf464f7cd84218b3a6ed764565b95977e3409fb10af1",
+        "modified_time": "2026-12-06T23:54:21.356Z"
+      },
+      "fonte": {
+        "nome": "Forgotten Realms — Cenário de Campanha, Greenwood et al., Wizards 2001/Devir 2002, exemplar do Projeto Biblioteca Élfica",
+        "revisao_sha256": "bab8fd40f0a5694a2ab9fd0f6c1711a03a435595ebd3a58b66290cb67ab6eb5c",
+        "bytes": 205650495,
+        "folhas": 323,
+        "fonte_projeto": "file_000000002124820e80e5c5b53892b7cd",
+        "corte": "Geografia publicada no cenário de 1372 CV; não decreta acontecimentos do dia inicial.",
+        "pagina": 100,
+        "folha": 101,
+        "xref": 4781
+      },
+      "transformacao": "Extração raster nativo completo 1586×2194 do xref, PNG sem escala, rotação ou alteração de pixels RGB; igualdade pixel a pixel antes/depois.",
+      "orientacao_escala": "Orientação norte inferível pela composição; sem escala nem projeção provadas; controles Costa da Espada/Terras Centrais e Floresta Alta/Fronteiras Prateadas.",
+      "necessidades": [
+        "Política geral",
+        "COSTA",
+        "DELIMBIYR",
+        "NORTE",
+        "SUL",
+        "INTERIOR",
+        "MAR"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/COSTA.md",
+        "atlas/regioes/DELIMBIYR.md",
+        "atlas/regioes/NORTE.md",
+        "atlas/regioes/SUL.md",
+        "atlas/regioes/INTERIOR.md",
+        "atlas/regioes/MAR.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta",
+      "aceite_tecnico": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central",
+      "lacuna": "Mapa temático; legenda na folha oriental; vincar/dobra e carimbo do exemplar conservados; não fundir nem medir."
+    },
+    {
+      "localizador": "CC-PE",
+      "nome": "Fronteiras Políticas - Oriente - Cenário de Campanha p101 - R01.png",
+      "tipo": "derivado_deterministico",
+      "perfil": "MAP-01",
+      "publico": "Mestre; apresentação não autorizada por esta reserva",
+      "arquivo": {
+        "id": "1Lpip9GfMwmA9f1K5u5T9Mu10htmOAgtL",
+        "url": "https://drive.google.com/file/d/1Lpip9GfMwmA9f1K5u5T9Mu10htmOAgtL/view?usp=drivesdk",
+        "pasta_id": "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p",
+        "pasta": "RPG/O Trono das Cinco Chamas/Mapas/Forgotten Realms",
+        "mime_drive": "image/png",
+        "mime_real": "image/png",
+        "resolucao": [
+          1616,
+          2190
+        ],
+        "bytes": 5250422,
+        "sha256": "8a91a4de9b3193e489a389ae4fd371a83a34a0d835c0fe6bfb12c6b450e567c4",
+        "modified_time": "2026-12-06T23:54:25.232Z"
+      },
+      "fonte": {
+        "nome": "Forgotten Realms — Cenário de Campanha, Greenwood et al., Wizards 2001/Devir 2002, exemplar do Projeto Biblioteca Élfica",
+        "revisao_sha256": "bab8fd40f0a5694a2ab9fd0f6c1711a03a435595ebd3a58b66290cb67ab6eb5c",
+        "bytes": 205650495,
+        "folhas": 323,
+        "fonte_projeto": "file_000000002124820e80e5c5b53892b7cd",
+        "corte": "Geografia publicada no cenário de 1372 CV; não decreta acontecimentos do dia inicial.",
+        "pagina": 101,
+        "folha": 102,
+        "xref": 4779
+      },
+      "transformacao": "Extração raster nativo completo do xref; PNG sem rotação/escala, igualdade pixel a pixel RGB; folha separada.",
+      "orientacao_escala": "N inferido; sem escala; conserva legenda de territórios disputados/terras de ninguém; controles Thay/Aglarond e Mar da Lua/Terra dos Vales.",
+      "necessidades": [
+        "Política geral",
+        "EXTERIOR"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/EXTERIOR.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta",
+      "aceite_tecnico": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central",
+      "lacuna": "Temático, não medição; folha complementar de CC-PO; dobra preservada."
+    },
+    {
+      "localizador": "CC-T",
+      "nome": "Tharchs de Thay - Cenário de Campanha p206 - R01.png",
+      "tipo": "derivado_deterministico",
+      "perfil": "MAP-01",
+      "publico": "Mestre; apresentação não autorizada por esta reserva",
+      "arquivo": {
+        "id": "1dQm68uIK-1MGwDcupi-kB4IUfoeSJhOG",
+        "url": "https://drive.google.com/file/d/1dQm68uIK-1MGwDcupi-kB4IUfoeSJhOG/view?usp=drivesdk",
+        "pasta_id": "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p",
+        "pasta": "RPG/O Trono das Cinco Chamas/Mapas/Forgotten Realms",
+        "mime_drive": "image/png",
+        "mime_real": "image/png",
+        "resolucao": [
+          652,
+          853
+        ],
+        "bytes": 919189,
+        "sha256": "7b7db2b7fa90889e18084993329438e77945e9a2bf6517c14cdf2c49754bd13f",
+        "modified_time": "2026-12-06T23:54:10.507Z"
+      },
+      "fonte": {
+        "nome": "Forgotten Realms — Cenário de Campanha, Greenwood et al., Wizards 2001/Devir 2002, exemplar do Projeto Biblioteca Élfica",
+        "revisao_sha256": "bab8fd40f0a5694a2ab9fd0f6c1711a03a435595ebd3a58b66290cb67ab6eb5c",
+        "bytes": 205650495,
+        "folhas": 323,
+        "fonte_projeto": "file_000000002124820e80e5c5b53892b7cd",
+        "corte": "Geografia publicada no cenário de 1372 CV; não decreta acontecimentos do dia inicial.",
+        "pagina": 206,
+        "folha": 207,
+        "xref": 4426,
+        "raster_px": [
+          1601,
+          2190
+        ]
+      },
+      "transformacao": "Recorte raster [848,172,1500,1025) em px, origem canto superior esquerdo do xref; sem rotação/escala, igualdade pixel a pixel RGB; moldura integral.",
+      "orientacao_escala": "N não marcado, escala não impressa; controles Monte Thay/Eltabbar e Lapendrar/Tyraturos; hidrografia e divisões conservadas.",
+      "necessidades": [
+        "EXTERIOR Thay/Lapendrar"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/EXTERIOR.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta",
+      "aceite_tecnico": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central",
+      "lacuna": "Resolução nativa pequena, suficiente para divisões rotuladas; não planta urbana ou coordenada de fortaleza. Não medir."
+    },
+    {
+      "localizador": "FP-U",
+      "nome": "Neve Morta - Fronteiras Prateadas p140 - R01.png",
+      "tipo": "derivado_deterministico",
+      "perfil": "MAP-02",
+      "publico": "Mestre; apresentação não autorizada por esta reserva",
+      "arquivo": {
+        "id": "1WJUJyh7Tznfw-6Yon2V2nUbulCA704xp",
+        "url": "https://drive.google.com/file/d/1WJUJyh7Tznfw-6Yon2V2nUbulCA704xp/view?usp=drivesdk",
+        "pasta_id": "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p",
+        "pasta": "RPG/O Trono das Cinco Chamas/Mapas/Forgotten Realms",
+        "mime_drive": "image/png",
+        "mime_real": "image/png",
+        "resolucao": [
+          1370,
+          912
+        ],
+        "bytes": 1496651,
+        "sha256": "ec38587b81f3f6b1d494ab8f813d0d3bca1789535be7bec37b6b97b82ce8c38d",
+        "modified_time": "2026-12-06T23:54:14.384Z"
+      },
+      "fonte": {
+        "nome": "Forgotten Realms — Fronteiras Prateadas (Silver Marches), exemplar Biblioteca Élfica",
+        "revisao_sha256": "bdf94bff279206c9ba18d5b4c908a43ab0eee729d6331d3f6327cdbfcc103984",
+        "bytes": 68145414,
+        "folhas": 162,
+        "id": "1EdS3OIOUSkmanzhNNPg74CU7A4r921oH",
+        "url": "https://drive.google.com/file/d/1EdS3OIOUSkmanzhNNPg74CU7A4r921oH/view?usp=drivesdk",
+        "pasta_id": "1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp",
+        "pasta": "Acervo preexistente/Livros/Forgotten Realms",
+        "modified_time": "2023-09-11T15:07:43.260Z",
+        "pagina": 140,
+        "folha": 140,
+        "xref": 2088,
+        "raster_px": [
+          1542,
+          2173
+        ]
+      },
+      "transformacao": "Recorte [113,1143,1483,2055) px do xref, sem rotação/escala; igualdade RGB pixel a pixel; moldura, rosa e barra preservadas.",
+      "orientacao_escala": "N acima pela rosa; 0–240 m na barra; controles Riacho Lança de Gelo/ponte e muralha/vias internas.",
+      "necessidades": [
+        "Neve Morta urbana",
+        "NORTE Neve Morta e entorno"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/NORTE.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta",
+      "aceite_tecnico": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central",
+      "lacuna": "Mestre: chaves numeradas não autorizam revelação; não planta de interiores; rótulo 10 ausente da prancha, não inventado."
+    },
+    {
+      "localizador": "FP-R",
+      "nome": "Neve Morta - Entorno - Fronteiras Prateadas p142 - R01.png",
+      "tipo": "derivado_deterministico",
+      "perfil": "MAP-01",
+      "publico": "Mestre; apresentação não autorizada por esta reserva",
+      "arquivo": {
+        "id": "118VE56r0dTFNTlcYZ6yd17od1K4SIWoJ",
+        "url": "https://drive.google.com/file/d/118VE56r0dTFNTlcYZ6yd17od1K4SIWoJ/view?usp=drivesdk",
+        "pasta_id": "1ADAlLjLsAtYzWLuPkgPGLlgls9SnVE5p",
+        "pasta": "RPG/O Trono das Cinco Chamas/Mapas/Forgotten Realms",
+        "mime_drive": "image/png",
+        "mime_real": "image/png",
+        "resolucao": [
+          1370,
+          918
+        ],
+        "bytes": 1593267,
+        "sha256": "926148eb45694226f40a0b834055a957df724e340fd74c0160967f18131516ad",
+        "modified_time": "2026-12-06T23:54:17.743Z"
+      },
+      "fonte": {
+        "nome": "Forgotten Realms — Fronteiras Prateadas (Silver Marches), exemplar Biblioteca Élfica",
+        "revisao_sha256": "bdf94bff279206c9ba18d5b4c908a43ab0eee729d6331d3f6327cdbfcc103984",
+        "bytes": 68145414,
+        "folhas": 162,
+        "id": "1EdS3OIOUSkmanzhNNPg74CU7A4r921oH",
+        "url": "https://drive.google.com/file/d/1EdS3OIOUSkmanzhNNPg74CU7A4r921oH/view?usp=drivesdk",
+        "pasta_id": "1sBZqsiKXj4D6iebyF-6jyL-AMHIIq8dp",
+        "pasta": "Acervo preexistente/Livros/Forgotten Realms",
+        "modified_time": "2023-09-11T15:07:43.260Z",
+        "pagina": 142,
+        "folha": 142,
+        "xref": 2082,
+        "raster_px": [
+          1538,
+          2164
+        ]
+      },
+      "transformacao": "Recorte [120,1147,1490,2065) px do xref, sem rotação/escala; igualdade RGB pixel a pixel; moldura, rosa, legenda e barra preservadas.",
+      "orientacao_escala": "N acima; 0–25 km na barra; controles Estrada da Bifurcação/Trilha de Neve Morta e Rio Lança de Gelo/Neve Morta.",
+      "necessidades": [
+        "NORTE Neve Morta e entorno"
+      ],
+      "vinculo_proposto": [
+        "atlas/BASE-REGIONAL.md",
+        "atlas/regioes/NORTE.md",
+        "atlas/ROTAS-REGIONAIS.md"
+      ],
+      "identidade_oficial": "não emitida; vínculo ao proprietário documental existente",
+      "evidencia": "fonte com hash computado e igual ao plano; imagem PNG aberta e inspecionada, moldura/topônimos/elementos preservados; upload aceito, metadados do destino conferidos, raw recuperado por ID, SHA-256 local original e do readback idênticos ao do Drive, dimensões e decodificação do readback confirmadas; listagem final na pasta",
+      "aceite_tecnico": "adequado à consulta da prancha na resolução efetiva; não é certificação de precisão além da fonte nem adoção central",
+      "lacuna": "Mestre: marcadores da fonte não fatos presentes; não extensão para instalação ou garantia de trânsito."
+    }
+  ],
+  "notas": [
+    "Nenhum binário escrito no Git; nenhuma mudança de permissões, criação de pasta Drive, renomeação de matriz ou cópia gratuita do acervo.",
+    "Reaproveitamento de AP preserva os três arquivos no acervo preexistente; nenhum duplicado no destino. Somente consulta comparativa de Mestre, não prova 1372.",
+    "As escalas nativas ou impressas foram preservadas; não recalcular distâncias, certificar projeção desconhecida, importar acontecimentos tardios ou gerar cartografia por IA.",
+    "Q10: resolução menor que alvo é a da fonte, suficiente no uso limitado; não ampliar. Crops RGB lossless; sem certificar leitura de todo rótulo diminuto ou jurisdição/estado atual.",
+    "Todos os derivados são de pranchas fornecidas no acervo do jogador, para uso da campanha; não autoriza republicação/redistribuição editorial. Não criar variante J antes da seleção do conhecimento; sigilo é apresentação, não armazenamento.",
+    "FR5 Luskan não teve bytes recuperados nesta execução; plantas/carta polar específicas ausentes ou não certificadas, não compensadas por desenho fictício. A central pode deliberar quando efetivamente necessárias.",
+    "O primeiro fetch de FP falhou por erro de digitação de ID; corrigido com ID oficial, download e hash conferidos. Nenhum bloqueio técnico residual.",
+    "Temporários do produtor e cópias locais de readback/stream removidos; PDF original fornecido no Projeto preservado. Não se excluíram arquivos do Drive. Nenhum mapa de outros recortes, ID, adoção, ficha, relógio ou narração."
+  ]
+}
