@@ -1,0 +1,1690 @@
+{
+  "reserva": "V-20-AUDITORIA-R01",
+  "etapa": "20/P5",
+  "campanha": "O Trono das Cinco Chamas",
+  "uuid": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "corte": "de04867d936a1de1ff6368a1563120c8ca19bf81",
+  "arvore": "99fc12773d5c5fe897cb9b8eed62ef89c52cb1eb",
+  "legenda": {
+    "suficiente": "Base documental completa no alcance avaliado",
+    "suficiente_sob_condicoes_legitimas": "Matéria substancial recuperável, aplicação dependente das condições concretas",
+    "retido_localmente": "Parte específica que não pode ser arbitrada sem prova ou desenvolvimento necessário",
+    "insuficiencia_indispensavel_preparacao_inicial": "Insuficiência material necessária à abertura, não demonstrada nesta auditoria"
+  },
+  "criterio": "Leitura das páginas proprietárias, conferência de provas de produção e integração, reuso de fontes válidas, confronto de revisões e avaliação substantiva por unidade. Não equivale à releitura universal de PDFs/arte ou simulação de sessão.",
+  "contagens": {
+    "primarias": 16,
+    "secundarias": 30,
+    "submontanha": 13,
+    "niveis_desenvolvidos": 3,
+    "av_desenvolvidas": 7,
+    "recortes_profundos": 3,
+    "produtos_fila_conferidos": 271,
+    "checkpoints_conferidos": 45,
+    "alvos_integracao": 66,
+    "insuficiencias_indispensaveis_iniciais_demonstradas": 0
+  },
+  "unidades": [
+    {
+      "unidade": "P01",
+      "proprietario": "aventuras/primarias/P01.md",
+      "blob_no_corte": "7b2beb3ce9c285d8474e3302ac905bdf0c21f9da",
+      "identidade": "AVT-000001",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P01.md",
+        "blob": "cb3b5eeed2f48fb62f75fa97c944fb1be7ffafa3",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P01",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P01/08-PARECER-E-COBERTURA.md",
+          "blob": "a59b820a2e85c1e6aabdae270b808a29e600764d"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "14 cenas, 18 chaves e três apêndices; testemunho, vestígios e acesso autorizado são vias independentes de intervenção.",
+      "limite_ou_retencao_local": "Disfarce integral/variante ambígua e geometria A/I/IS apenas quando indispensáveis.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P02",
+      "proprietario": "aventuras/primarias/P02.md",
+      "blob_no_corte": "cc5d4e47e5fefda5ff51e875a66664c0fd55e29a",
+      "identidade": "AVT-000002",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P02.md",
+        "blob": "bd9b9308852120f39edc991d35218f50c7e0c24c",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P02",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P02/05-T09-T10-VERIFICACAO.md",
+          "blob": "34f39701219fc8b1355fbd5ab8a3cef3a2ea06c1"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "A1–A3: três episódios, situações e áreas 1–13 com 10A/B; socorro, investigação e retirada; identidades e recursos não duplicados.",
+      "limite_ou_retencao_local": "Perfis singulares/reféns e condições físicas de retorno/ovo somente na situação que os exige.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P03",
+      "proprietario": "aventuras/primarias/P03.md",
+      "blob_no_corte": "33be79bdd458804be86c72f1c70b9c559fceaf32",
+      "identidade": "AVT-000003",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P03.md",
+        "blob": "110bbfae5301d634cb65261473fcd27bd6d12875",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P03",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P03/05-CAUSALIDADE-E-VERIFICACAO.md",
+          "blob": "498c43f19d13235accc0a443522748f58a695dfc"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "C08: feira, coerção, autoridade, rito e lacre; testemunho e resistência independentes; identidade Felga conciliada.",
+      "limite_ou_retencao_local": "Patrulha/variantes, tipologia e microgeografia sem comprovação, se determinantes.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P04",
+      "proprietario": "aventuras/primarias/P04.md",
+      "blob_no_corte": "a05c8acf37d4849f407d601f2e5bbb36e6da4fd3",
+      "identidade": "AVT-000004",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P04.md",
+        "blob": "324dd056a2411510205259edda0b4461a8574ea6",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P04",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P04/05-PROVA-E-PARECER.md",
+          "blob": "9e395216898985fd0167f5be4b5a44b2873bbce2"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "A4: 12 incidentes e quatro estruturas; comércio e caravana têm curso próprio; intervenção, recusa e retorno possíveis.",
+      "limite_ou_retencao_local": "Transporte, carga, posição e mecanismo singular dependem do meio efetivo e da regra comprovada.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P05",
+      "proprietario": "aventuras/primarias/P05.md",
+      "blob_no_corte": "f5f9c80d42bd5ab93130b9e24aba49a0c831d02c",
+      "identidade": "AVT-000005",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P05.md",
+        "blob": "fff5fa937d3a4a1796792a5043bb895a962866d0",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P05",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P05/03-REGRAS-DESAFIOS-E-PARECER.md",
+          "blob": "2063c12bdd02cbd508f27c94c4cae356f72a5e94"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "C14: áreas 1a/b e 2–21, acesso planar e alternativa Q11; barreira e oposição tratadas mecanicamente.",
+      "limite_ou_retencao_local": "Guarda/dispositivo/posição fina e ND singulares só com base suficiente.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P06",
+      "proprietario": "aventuras/primarias/P06.md",
+      "blob_no_corte": "b207c78b2bdce9424e2bb9b0552426f112ae2ace",
+      "identidade": "AVT-000006",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P06.md",
+        "blob": "a96065347e7fde18bd210d91846436808586e9b7",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P06",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P06/05-T09-T10-COBERTURA-E-PARECER.md",
+          "blob": "de41176b605619aabf65a9ad208556c819b2afe5"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "A5 (8/8) e A6: infiltração, testemunho, inspeção, saída terrestre e portal com retorno real.",
+      "limite_ou_retencao_local": "Aparato 3U/Complete Scoundrel: fonte específica não verificada; reter sua aplicação, não as vias independentes.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P07",
+      "proprietario": "aventuras/primarias/P07.md",
+      "blob_no_corte": "45500e5c3c99537a5851bdb5261cec648672c62f",
+      "identidade": "AVT-000007",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P07.md",
+        "blob": "0eddb7cc10cfe39e011d7281c226309ba1b851b9",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P07",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P07/05-VERIFICACOES-T09-T10-E-PARECER-R02.md",
+          "blob": "9caf48e132439ef2e1939a2464f88577e52758bf"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "A7 (22 áreas) e A8 (6A/B–25); acesso terrestre Parnast independente; termo autêntico via D1.",
+      "limite_ou_retencao_local": "Sustentação não demonstra propulsão, capacidade, tripulação, pouso ou retorno; reter voo dependente.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P08",
+      "proprietario": "aventuras/primarias/P08.md",
+      "blob_no_corte": "b10e023d007417ec0d47f756e6fc4064279a31d7",
+      "identidade": "AVT-000008",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P08.md",
+        "blob": "2a5fcc2eed0a8ff32a44d5cca0ebc2d1e3195650",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P08",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P08/03-MECANICA-XP-E-PARECER.md",
+          "blob": "356bf5b6368ea3e2b37d812f9153f507cec2e5e7"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-13-P08/04-COMPLEMENTO-DE-VERIFICACAO.md",
+          "blob": "29c0af3fb4f19f883494be3cc6653e034ad69ce7"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "B1: quatro fases de conselho; B5: três respostas autônomas, não três aventuras; acesso social textual.",
+      "limite_ou_retencao_local": "Autoridade, presença e Ap.C/variantes singulares quando indispensáveis.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P09",
+      "proprietario": "aventuras/primarias/P09.md",
+      "blob_no_corte": "24e7ff580d056d71d798086d9bc8a886ecbfa1d2",
+      "identidade": "AVT-000009",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P09.md",
+        "blob": "d9e49231faf28281948e6ab3799469173d09be93",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P09",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P09/06-PROVA-T09-T10-E-PARECER.md",
+          "blob": "3b94ed433d5eac7fa296e1823e7634a284ded859"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "C07: 54/54 chaves; forja, cativeiro, ecologia e retirada; topologia relativa suficiente para vias documentadas.",
+      "limite_ou_retencao_local": "Azimute absoluto e geometria fina não presumidos; oposição ND12 não obrigatória.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P10",
+      "proprietario": "aventuras/primarias/P10.md",
+      "blob_no_corte": "d64126060f8c43f82f8ec5f72551f70e43988bfd",
+      "identidade": "AVT-000010",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P10.md",
+        "blob": "352a8fe70ba98450969a0f4a831d9cf96a863126",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P10",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P10/04-CONTABILIDADE-VERIFICACOES-E-PARECER.md",
+          "blob": "e5d275c9ea87a321fb6c2baa4e4a2edb4ae4d3d7"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "B2: 21/21 chaves; expedição mar/gelo, testemunho alternativo; risco superior independente.",
+      "limite_ou_retencao_local": "Navio, percurso, retorno, variante especial de frio/casco e risco ND20 exigem base situada.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P11",
+      "proprietario": "aventuras/primarias/P11.md",
+      "blob_no_corte": "ac676316091ac4450fca1d6e30f59d294ca91399",
+      "identidade": "AVT-000011",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P11.md",
+        "blob": "56bfbffbf58ac27073246587c0854c32551319ba",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P11",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P11/05-PROVA-T09-T10-E-PARECER.md",
+          "blob": "10f7002884742ae3e6fb18ab67d4004405376793"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "C27: 21/21; mina, comércio e Q7, item/varinha corrigidos; conhecimento distinto de custódia.",
+      "limite_ou_retencao_local": "Posição absoluta, rótulo 1/2 e serviço 10 em mapa B só se imprescindíveis.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P12",
+      "proprietario": "aventuras/primarias/P12.md",
+      "blob_no_corte": "368dd8a9bed5faae5c1e9c66a6e45ae5ff50fce6",
+      "identidade": "AVT-000012",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P12.md",
+        "blob": "610517733df2f41b8452e76dc187e5d06f01a6d3",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P12",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P12/03-ENCLAVE-E-DESFECHOS.md",
+          "blob": "d279dbc3351e40b37edd98052c4eec46859bb362"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-13-P12/04-REGRAS-MAPAS-E-VALIDACAO.md",
+          "blob": "16f343c48f6ecb0de21bdafe53a1299c03803911"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "B3: 22/22; grafo, acesso, custódia genuína Q8/Q13 e alternativas sem visita compulsória ao túmulo.",
+      "limite_ou_retencao_local": "Titularidade e retorno reais, saídas finas e operação que delas dependa.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P13",
+      "proprietario": "aventuras/primarias/P13.md",
+      "blob_no_corte": "6353c8142cc91582c8067af6a2f7ca38202cff4f",
+      "identidade": "AVT-000013",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P13.md",
+        "blob": "9d24decab00c27006ef3a529909e997919f27f33",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P13",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P13/04-PROVA-E-PARECER.md",
+          "blob": "6c8cdee9973a4e889fec6df810fbd2cf9aaf761b"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "B4: 10/10; investigação, cativeiro, proteção; glifo depende de conjuração efetiva, voo segue regras.",
+      "limite_ou_retencao_local": "Geometria/feitos e operação singular não demonstrados não podem ser presumidos.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P14",
+      "proprietario": "aventuras/primarias/P14.md",
+      "blob_no_corte": "9f06ec714731a23e807d4de005b2049b368a4705",
+      "identidade": "AVT-000014",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P14.md",
+        "blob": "9107d4f078ddf7e02033fafbb272bb05a1138cd3",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P14",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P14/04-COBERTURA-T09-T10-E-PARECER.md",
+          "blob": "fd888fa3bf6dd0bdcc26c21173cb474617acbb0a"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "B7: 23/23; labirinto, cinco configurações e seis desvios; retorno e portal condicionados; réplica não é original.",
+      "limite_ou_retencao_local": "Mecânica extradimensional, retorno e geometria fina no ramo que deles dependa.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P15",
+      "proprietario": "aventuras/primarias/P15.md",
+      "blob_no_corte": "f74da499b6a543f91c02c0fa1156134bc63b7fcd",
+      "identidade": "AVT-000015",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P15.md",
+        "blob": "dbca2e6c78c545f6f9f422423421e0361bdb9a5f",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P15",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P15/03-VERIFICACAO-E-RETIFICACOES.md",
+          "blob": "b6faabfc2017c66ed77eaef938292d9c80e50a09"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "B6 e B8: autoridades, delegação, negociação, acesso/retorno; não importar presença posterior para 1372.",
+      "limite_ou_retencao_local": "Prestador, destino, meios e titularidade de delegação precisam existir no caso.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "P16",
+      "proprietario": "aventuras/primarias/P16.md",
+      "blob_no_corte": "5cc0803e9ccb4941c18794360d404507167266e5",
+      "identidade": "AVT-000016",
+      "commit_publicacao": "0917947eebeca9f5182630595d42f3ed42b46a5a",
+      "recibo_publicacao": "controle/operacoes/recibos/5e9fa197f6dc9c59a30adef21b94d8a72c631153386673ca82fc857294497361.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/primarias/P16.md",
+        "blob": "e201b3b825204ec640ab77e19b413b7d6b835330",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-13-P16",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-13-P16/05-AUDITORIA-E-DEVOLUCAO.md",
+          "blob": "44294f41ee7fbfedab5a899928a2eb70dac7aa1b"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "B9: 1A–C/2A–C/3–24 e 13 chaves de santuário; materialidade, agentes, rito, finanças, condições e contraprovas; Q8/Q13 e intervenções diretas e indiretas.",
+      "limite_ou_retencao_local": "Não equiparar compromisso a dinheiro nem fechamento de portal a expulsão automática; operação excepcional sem condição verificada fica retida.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "AV1",
+      "proprietario": "aventuras/submontanha/AV1.md",
+      "blob_no_corte": "a43d6fe573b13783cd5d96e152fab55d4a422b08",
+      "identidade": "AVT-000047",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV1.md",
+        "blob": "6acbae8afcba047950dc560c2f27af5eb7868f90",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-AV",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Identificação/restituição, poço 24 m e acesso com alternativas.",
+      "limite_ou_retencao_local": "Mímico e geometria singular só onde comprovados.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "AV2",
+      "proprietario": "aventuras/submontanha/AV2.md",
+      "blob_no_corte": "bcd9b073bb3e79d63192dc0c1b812aa25a0c90d5",
+      "identidade": "AVT-000048",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV2.md",
+        "blob": "1f5355e0385d0711544d65fca747876fa41db73b",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-AV",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Sequestro urbano resistível, veneno, imunidade élfica ao sono, alternativa ao portal.",
+      "limite_ou_retencao_local": "Não forçar passagem nem pressupor efeito/imunidade além da regra.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "AV3",
+      "proprietario": "aventuras/submontanha/AV3.md",
+      "blob_no_corte": "26aa5336c307fda913f95c4fd6059faa246707d9",
+      "identidade": "AVT-000049",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV3.md",
+        "blob": "f1bdaa95f991316e69047efcc80343ad8913cfa9",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-AV",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Comunidade, custódia e acesso concreto; guardas não duplicados.",
+      "limite_ou_retencao_local": "Divergência 412/416 e passagem não provada: reter aplicação dependente.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "AV4",
+      "proprietario": "aventuras/submontanha/AV4.md",
+      "blob_no_corte": "e3c45854ba13079fb67947f4ebc366a552a90a5c",
+      "identidade": "AVT-000050",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV4.md",
+        "blob": "d93ec385acd542a032015fef1763de4e08333415",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-AV",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Acesso terrestre Cormyr independente, servidão e restauração.",
+      "limite_ou_retencao_local": "Portal sem prova não é meio disponível.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "AV5",
+      "proprietario": "aventuras/submontanha/AV5.md",
+      "blob_no_corte": "6ca3f575eac911bf78133c9d954d43f016250546",
+      "identidade": "AVT-000051",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV5.md",
+        "blob": "9000b702b882e5b5acd4d0650bf2e5baa7d9a753",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-AV",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Alauneth/Víbora conciliada; restituição na rua/48F.",
+      "limite_ou_retencao_local": "Perfume/efeito singular retido sem prova.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "AV6",
+      "proprietario": "aventuras/submontanha/AV6.md",
+      "blob_no_corte": "45340fd744e07e41154b5d500a06a4f5f0ba1924",
+      "identidade": "AVT-000052",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV6.md",
+        "blob": "88db02f1050f436c68e947c2753824251e27a377",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-AV",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Investigação urbana e resgate independentes; mãos não multiplicam enxame.",
+      "limite_ou_retencao_local": "Identidade, habitat e ocorrência singular devem estar demonstrados.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "AV7",
+      "proprietario": "aventuras/submontanha/AV7.md",
+      "blob_no_corte": "7716995081d577bf2365aafa37a08fdc4d0ab9c5",
+      "identidade": "AVT-000053",
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/AV7.md",
+        "blob": "d654745cae6ff8704e46ff64d38f22264840d977",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-AV",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-AV/01/05-AUDITORIA-E-PROVA-LOCAL.md",
+          "blob": "caaa8a7cb80ef934e0aedcc25bf4c5a0c00ffc47"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Imagem não transfere bens; portador corpóreo e recursos reais; alto risco sinalizável.",
+      "limite_ou_retencao_local": "Sem prometer oferta, acesso ou operação remota.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "N1",
+      "proprietario": "aventuras/submontanha/N1.md",
+      "blob_no_corte": "65e60e2d8540bf2b1b15b497006fffb0ea5ff5fb",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N1.md",
+        "blob": "efa01d15a9cc0fb68e2fa74ae82e33c5af70f29b",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-N1",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-N1/07-XP-CONTRAPROVAS-E-PARECER.md",
+          "blob": "389f823471bbc54130a66dac15497060bc666601"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "42 chaves, cinco instâncias da chave 25; criaturas/armadilhas e descoberta conforme 3.5.",
+      "limite_ou_retencao_local": "Divergências f9/f19, P/XZ/N e posições sem confirmação retidas nas aplicações dependentes.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "N2",
+      "proprietario": "aventuras/submontanha/N2.md",
+      "blob_no_corte": "f92ca824816a7931150d5973ad2cd20ad165db1c",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N2.md",
+        "blob": "741952a899835a758bc355c328f370620582ba38",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-N2",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-N2/05-AUDITORIA-E-DEVOLUCAO.md",
+          "blob": "41ef297301a47d8189e86e69072a16157754eb37"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "17 chaves e 26 famílias de letras; Nester fragmentário não é demilich padrão; Hlaavin não duplicado.",
+      "limite_ou_retencao_local": "Não ligar 45→46 por presunção; posição de armadilha e retorno dependentes.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "N3",
+      "proprietario": "aventuras/submontanha/N3.md",
+      "blob_no_corte": "51bd820690bb421a72788268b31c29cc54a0f871",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N3.md",
+        "blob": "fa6964cc61f65d6adbceb4b248c4a7c3a5c8f83b",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-N3",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-N3/03-REGRAS-OPORTUNIDADES-E-PARECER.md",
+          "blob": "ebbc79522028bd87c3bcb2bbdf2171f5ab054af3"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "11 chaves 60–70; M3N/S separados, grupos e níveis distintos, 64 segredo textual.",
+      "limite_ou_retencao_local": "Variantes singulares, Thearyn e geometria sem prova retidas.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "N4",
+      "proprietario": "aventuras/submontanha/N4.md",
+      "blob_no_corte": "d9dd6f879172aae15531ca6d9228d9e22245fcbd",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/N4.md",
+        "blob": "0f02d40ec464b2f23cdedf98fb3b21a39c883812",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-PROFUNDO",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-PROFUNDO/04-MECANICA-CONTABILIDADE-E-PARECER.md",
+          "blob": "4c4bee06278a281573fc19c7e50e1bad44a4c8b7"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Água, efluentes e otyugh superior AP versus comum; conteúdo no alcance documentado.",
+      "limite_ou_retencao_local": "Não certificar layout completo ou retorno sem prova.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "PORTO-COLINAS",
+      "proprietario": "aventuras/submontanha/PORTO-COLINAS.md",
+      "blob_no_corte": "cd6d2314ad99ed06e2b18aeceb6df5846e6e7731",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/PORTO-COLINAS.md",
+        "blob": "1d8952e715966f005d9dbb5bb5acabd85a380ac5",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-PROFUNDO",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-PROFUNDO/04-MECANICA-CONTABILIDADE-E-PARECER.md",
+          "blob": "4c4bee06278a281573fc19c7e50e1bad44a4c8b7"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Porto/Skullport conciliado, distinto das Colinas; relação unilateral e trânsito efetivo.",
+      "limite_ou_retencao_local": "Não presumir ligação reversa, transporte ou geometria.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "SETORES-INFERIORES",
+      "proprietario": "aventuras/submontanha/SETORES-INFERIORES.md",
+      "blob_no_corte": "f226b66cedbfc43588ae63ef92dde7ab3b84ed8b",
+      "identidade": null,
+      "commit_publicacao": "069f2789af9672a89ecde13af21bed5b259609e3",
+      "recibo_publicacao": "controle/operacoes/recibos/8609dca2c0e0006960f64c94c6e7896affbc9f40c8562e4ec1bb2a68a84606de.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/submontanha/SETORES-INFERIORES.md",
+        "blob": "227fd86c6660f242f256f39cb1d2707629920831",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-14-PROFUNDO",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-14-PROFUNDO/04-MECANICA-CONTABILIDADE-E-PARECER.md",
+          "blob": "4c4bee06278a281573fc19c7e50e1bad44a4c8b7"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Nós documentados e mecanismos singulares; não inventar planta N4–N9.",
+      "limite_ou_retencao_local": "Hlaavin, crânios, wizshade, poderes e geometria: reter aplicação sem fonte suficiente.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B01",
+      "proprietario": "aventuras/secundarias/B01.md",
+      "blob_no_corte": "ea559056ae55d610ee7480f042942c9b689e6acc",
+      "identidade": "AVT-000017",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B01.md",
+        "blob": "990b2b4cd9e0f45de04f258ee3e75cf07238b9e7",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B1",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Socorro e acesso à vítima; rampa e planta AP vigente, meios de proprietários mediante autorização; lobo não necessário.",
+      "limite_ou_retencao_local": "Posição/recursos na ação; nenhum combate imposto.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B02",
+      "proprietario": "aventuras/secundarias/B02.md",
+      "blob_no_corte": "9279bf756d4704e76f5f7e8b2e7dd7a14df5f503",
+      "identidade": "AVT-000018",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B02.md",
+        "blob": "2d901b731bf11180c9666d84a616e4f4857c9c66",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B1",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Comparação de artigos, documentos e restituição; investigação e negociação textuais bastam.",
+      "limite_ou_retencao_local": "Agência e acesso efetivos; nenhuma planta ornamental necessária.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B03",
+      "proprietario": "aventuras/secundarias/B03.md",
+      "blob_no_corte": "cc6f9ea59c97dfa095baca291df4fc1c69c5175f",
+      "identidade": "AVT-000019",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B03.md",
+        "blob": "660e5fc5305fa98375c6c43352e3e1d74aebe193",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B1",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Impureza de argila, vias alternativas e uso seguro; planta AP vigente.",
+      "limite_ou_retencao_local": "Microhabitat e oposição eventual só quando presentes.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B04",
+      "proprietario": "aventuras/secundarias/B04.md",
+      "blob_no_corte": "8fb78bcdbf1eaab8fd33e6c397ee7485681c3d3b",
+      "identidade": "AVT-000020",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B04.md",
+        "blob": "86e93af65b257113b22aae2bcbb7853680336777",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B1",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Retorno de ovelhas, posse autônoma e negociação; solução sem combate obrigatório.",
+      "limite_ou_retencao_local": "Acesso/posse reais; não deslocar a oportunidade para a abertura.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B05",
+      "proprietario": "aventuras/secundarias/B05.md",
+      "blob_no_corte": "f2e59f9ea7226c9a688d079545d1ac1cc257ea47",
+      "identidade": "AVT-000021",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B05.md",
+        "blob": "41d5d62a4a9fd145523ba4f7ecbd70869d43b856",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B1",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Segurança de trabalhadores, exposição e alternativa de proteção.",
+      "limite_ou_retencao_local": "Stirge condicionado ao habitat; planta técnica se posição efetiva exigir e texto não bastar.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B06",
+      "proprietario": "aventuras/secundarias/B06.md",
+      "blob_no_corte": "591dd735261f31548a53f0e955a0285999fbd0ce",
+      "identidade": "AVT-000022",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B06.md",
+        "blob": "d3620d2eb64f371e38c3be771ae29b40604dca81",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B1",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B1/01/04-PROVA-E-PARECER.md",
+          "blob": "5fb97dccf42b0adb414a3cd2c43634f2b8939e83"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Recuperação do pátio, ordens residuais e saída; planta AP v02.",
+      "limite_ou_retencao_local": "Acesso e oposição efetivos; não usar versão de planta substituída.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B2-01",
+      "proprietario": "aventuras/secundarias/B2-01.md",
+      "blob_no_corte": "3dbe882c2c3281388ba58138f3e2d87a987c731a",
+      "identidade": "AVT-000023",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-01.md",
+        "blob": "aabe5faadc06117f339da74f1ef0d8cf836b67fd",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B2",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Prova e custódia no transporte; oposição e meios definidos.",
+      "limite_ou_retencao_local": "Máquina/posição exigem geometria somente se determinantes.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B2-02",
+      "proprietario": "aventuras/secundarias/B2-02.md",
+      "blob_no_corte": "922b25b631febc0f1d4960e0feba5aaa59b47f22",
+      "identidade": "AVT-000024",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-02.md",
+        "blob": "88c2cd82cb6f227bf55d645407e4130a21cfd2f0",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B2",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Inundação, evacuação e alternativas de risco; intervenção distinta de alerta trivial.",
+      "limite_ou_retencao_local": "Margem/rampa e meios reais; planta técnica se necessária.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B2-03",
+      "proprietario": "aventuras/secundarias/B2-03.md",
+      "blob_no_corte": "f3e92df591b551dd75f10815a64c2a03df0cd9a5",
+      "identidade": "AVT-000025",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-03.md",
+        "blob": "f80f9dd13dc566ec9c5be2097b2dc41644c01c3c",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B2",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Carcaça e carroça, bloqueio, javali eventual e desvio privado.",
+      "limite_ou_retencao_local": "Largura, acesso e oposição somente onde efetivamente relevantes.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B2-04",
+      "proprietario": "aventuras/secundarias/B2-04.md",
+      "blob_no_corte": "13a948ba8047d1f8ce07dce7a0a11f7bcdb2783d",
+      "identidade": "AVT-000026",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-04.md",
+        "blob": "e16c76a47dff97c0d1fe52a8e38a4c7f5f9e0dfa",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B2",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Remuneração, lesão e conflito de veterano; mediação e credenciais.",
+      "limite_ou_retencao_local": "Linha de visão/posição se houver ação física dependente.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B2-05",
+      "proprietario": "aventuras/secundarias/B2-05.md",
+      "blob_no_corte": "4e789840d0ce94a6f431b49fd0ff4ab3c8fc28a6",
+      "identidade": "AVT-000027",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-05.md",
+        "blob": "fac36c1523d36556f016b27c00feb267cb0738ff",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B2",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Perdas de serviço e depósito; alternativa de isolamento, sem crédito repetido.",
+      "limite_ou_retencao_local": "Barracão/nicho e meios, quando a intervenção depender deles.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B2-06",
+      "proprietario": "aventuras/secundarias/B2-06.md",
+      "blob_no_corte": "edb38d4f3c903a46e1bf3dea7eba76576a38de8d",
+      "identidade": "AVT-000028",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B2-06.md",
+        "blob": "b209bc72af4f3f3139ec8e092ee659132d5315c1",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B2",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/01/04-QUADRO-VERIFICACAO.md",
+          "blob": "a316d71793e288e2d8acceb62c31cf8efbcc36c6"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B2/02/04-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "4589efbb925854e08777a2296d641953d4faa057"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Custódia, tratamento e liberação de grifo; recursos/consentimento e recinto.",
+      "limite_ou_retencao_local": "Capacidade de recinto e acesso reais, sem aquisição imposta.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B3-01",
+      "proprietario": "aventuras/secundarias/B3-01.md",
+      "blob_no_corte": "2e0826bd21c0f143b186bac8834ca30d97843509",
+      "identidade": "AVT-000029",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-01.md",
+        "blob": "5d001346ba6622caa4bb0e25f91c0f7125b907a5",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B3",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob": "610f8c234e5b33fcf728910f340b79a576464262"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob": "4426a6000b4af75931832c1a5af063fc1c98e138"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Comércio contestado de vítimas petrificadas, custódia e restituição independentes.",
+      "limite_ou_retencao_local": "Prestador de restauração real; geometria se a ação exigir.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B3-02",
+      "proprietario": "aventuras/secundarias/B3-02.md",
+      "blob_no_corte": "4c05cfadabf23bee56bedfb9fb1d89b8eb92e2a4",
+      "identidade": "AVT-000030",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-02.md",
+        "blob": "72faab06265ebce311680c1630187b56b213bb7a",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B3",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob": "610f8c234e5b33fcf728910f340b79a576464262"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob": "4426a6000b4af75931832c1a5af063fc1c98e138"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Proteção, dissipação e situação posterior à libertação.",
+      "limite_ou_retencao_local": "Capacidade e disponibilidade do prestador, não presumidas.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B3-03",
+      "proprietario": "aventuras/secundarias/B3-03.md",
+      "blob_no_corte": "6d404583620700c68943f4abe510f838fd9e4d79",
+      "identidade": "AVT-000031",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-03.md",
+        "blob": "b33bc355a60a116313a141cad378209d56354a56",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B3",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob": "610f8c234e5b33fcf728910f340b79a576464262"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob": "4426a6000b4af75931832c1a5af063fc1c98e138"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Socorro, gigantes, troca/distração, bem-estar e suprimento.",
+      "limite_ou_retencao_local": "Comunicação, declive e saída conforme posição real.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B3-04",
+      "proprietario": "aventuras/secundarias/B3-04.md",
+      "blob_no_corte": "39409593601d65c88820a8a7a7949039c50c7a20",
+      "identidade": "AVT-000032",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B3-04.md",
+        "blob": "7933c90de5ed176671a95dfd9e39171311ddf7ec",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B3",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/01/03-VERIFICACAO-E-PROVA.md",
+          "blob": "610f8c234e5b33fcf728910f340b79a576464262"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B3/02/03-VERIFICACAO-E-PROVA.md",
+          "blob": "4426a6000b4af75931832c1a5af063fc1c98e138"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Rampa bloqueada ou acesso vertical; resgate, entulho, ventilação e barco.",
+      "limite_ou_retencao_local": "Geometria e meios reais se determinantes.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B4-A",
+      "proprietario": "aventuras/secundarias/B4-A.md",
+      "blob_no_corte": "6319ef32a5410605f1c63be365773f2c2175b62a",
+      "identidade": "AVT-000033",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B4-A.md",
+        "blob": "e7d1a3663366fbf5cda484eec3be09a570d406fd",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B4",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B4/03-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "e395d82dcde8f632cf53e16e9ba1677497b7feee"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Demonstração cancelável e proteção independente; alternativas à oposição.",
+      "limite_ou_retencao_local": "Reter combinação planar singular sem regra suficiente.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "B4-B",
+      "proprietario": "aventuras/secundarias/B4-B.md",
+      "blob_no_corte": "62ed7d9ebd6d83bdf04eb0ce1e624f62f56b81c2",
+      "identidade": "AVT-000034",
+      "commit_publicacao": "5ca9fc9e51c91719a9d4c43b14c9b9da8ee6ae62",
+      "recibo_publicacao": "controle/operacoes/recibos/5aedef3a1463f9503bcd956774fa31f78b4a2cb9180a8ca344534283808666e6.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/B4-B.md",
+        "blob": "8e40d46cbcd8ba8c2b69f67a9591567c06d46290",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B4",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B4/03-VERIFICACAO-E-DEVOLUCAO.md",
+          "blob": "e395d82dcde8f632cf53e16e9ba1677497b7feee"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Bacia e vias alternativas; habitat não inventado.",
+      "limite_ou_retencao_local": "Reter B4-Bc ND12 até prova ecológica/implantação, não a unidade inteira.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S01",
+      "proprietario": "aventuras/secundarias/S01.md",
+      "blob_no_corte": "f5e7ae673f2b392029427a50135da6c273d92a8c",
+      "identidade": "AVT-000035",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S01.md",
+        "blob": "cdcae9ec10ae8dc5ed4176fdc8a0b668de4341e4",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Disputa hídrica, meios civis, custódia e socorro.",
+      "limite_ou_retencao_local": "Reter golem ND11 sem base singular.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S02",
+      "proprietario": "aventuras/secundarias/S02.md",
+      "blob_no_corte": "92f37b8e09b81bd5343cb5e879207d5f9d473a96",
+      "identidade": "AVT-000036",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S02.md",
+        "blob": "4f5e42bb43adebcdd7b0fd08072f4058d413e0d3",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Registros e negociação, alternativas de oposição e prova.",
+      "limite_ou_retencao_local": "Reter construto S02c sem prova suficiente.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S03",
+      "proprietario": "aventuras/secundarias/S03.md",
+      "blob_no_corte": "91dbe660675b4e4bc6d4fc15d801290ea4572578",
+      "identidade": "AVT-000037",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S03.md",
+        "blob": "d67d0e244c636fe1edd6761eab1560d68c556f84",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Suprimento e custódia; meios de terceiros e frete são possibilidades concretas.",
+      "limite_ou_retencao_local": "S03e depende de carga, contrato, capacidade e frete reais; não crédito automático nem teste logístico prévio.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S04",
+      "proprietario": "aventuras/secundarias/S04.md",
+      "blob_no_corte": "8f794f94d92df367831f9334e51f4a058abce4cb",
+      "identidade": "AVT-000038",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S04.md",
+        "blob": "b473f4631516010aea1ddcf947d83a62932294f3",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Prova, proteção e comando opositor; escolha pode extinguir situação.",
+      "limite_ou_retencao_local": "Não repor oposição extinta; prova/acesso situados.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S05",
+      "proprietario": "aventuras/secundarias/S05.md",
+      "blob_no_corte": "f8c8d41b0d16a2267ec6a2233a4d5114e1a2d5a6",
+      "identidade": "AVT-000039",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S05.md",
+        "blob": "193e9aa5f5ff7b3d08da532a61833197e253e725",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Conflito hídrico humano independente do ramo elemental.",
+      "limite_ou_retencao_local": "Reter S05b por habitat/identidade; geometria se imprescindível.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S06",
+      "proprietario": "aventuras/secundarias/S06.md",
+      "blob_no_corte": "7082b1323326e54f6cad20ab36f2bfc5c7793e49",
+      "identidade": "AVT-000040",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S06.md",
+        "blob": "72b2a5b09aa76fd60a4a7d31693f82aae8447d67",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Sementes e conflito humano independente; meios e oposição próprios.",
+      "limite_ou_retencao_local": "Reter S06e até território/identidade/presença do dragão comprovados.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S07",
+      "proprietario": "aventuras/secundarias/S07.md",
+      "blob_no_corte": "34ffd5965befc384afab95cb8c3cd6b98a2361f4",
+      "identidade": "AVT-000041",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S07.md",
+        "blob": "62b1de1c5f633652d0e5221bd1df2e69675161d0",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Pacote original integral; famílias, ponte e contrato; cinco opções condicionais, sem necessidade de novo CAP.",
+      "limite_ou_retencao_local": "Ramo f somente com veículo/rota/segurança reais; geometria se necessária.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S08",
+      "proprietario": "aventuras/secundarias/S08.md",
+      "blob_no_corte": "6057f0015e00048cccd529aa550884958245054d",
+      "identidade": "AVT-000042",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S08.md",
+        "blob": "1ed184eea32b6b98d961f85a7b2855efed3b5d32",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Pacote original integral; socorro, elementais e abrigo, prova Lethra; b suprimida e f H/C.",
+      "limite_ou_retencao_local": "Não reintroduzir ramo suprimido; posição/meios efetivos.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S09",
+      "proprietario": "aventuras/secundarias/S09.md",
+      "blob_no_corte": "005c382ffa5ca256200921f4ddd1d41b67b6b2b6",
+      "identidade": "AVT-000043",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S09.md",
+        "blob": "166bcd187c8acf1786db964160c41bc0bcbeb6e1",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Território, marcos, ravina e disputa independente.",
+      "limite_ou_retencao_local": "S09d/f em X/R; reter o ramo não demonstrado; geometria quando necessária.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S10",
+      "proprietario": "aventuras/secundarias/S10.md",
+      "blob_no_corte": "12c1c9e67cf9305d92662a8c7282ecbd1b0f56a6",
+      "identidade": "AVT-000044",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S10.md",
+        "blob": "db950e18d7afa5e8406a3a1eddb5755a286e8b98",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Pedágio, comando e custódia; efetivo 24 total não equivale a 24 hostis.",
+      "limite_ou_retencao_local": "Situação concreta e oposição real.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S11",
+      "proprietario": "aventuras/secundarias/S11.md",
+      "blob_no_corte": "e37fcae690da8122409f645eb127c2120b1fcf79",
+      "identidade": "AVT-000045",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S11.md",
+        "blob": "a78331a648cfd22674d5b84a75ebb3c6af77f413",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Ameaça a testemunha/atendimento e custódia alternativa.",
+      "limite_ou_retencao_local": "S11f marut retido; não retirar alternativas autônomas.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    },
+    {
+      "unidade": "S12",
+      "proprietario": "aventuras/secundarias/S12.md",
+      "blob_no_corte": "dc058c6825b822964837b095fea4e3aed6c4747d",
+      "identidade": "AVT-000046",
+      "commit_publicacao": "2c86f208810445e03d1817019e1008f48a0df43c",
+      "recibo_publicacao": "controle/operacoes/recibos/d861f29a22dbcdddeb7876cbd624eea7a08162c20b11a39c412547c0561c0c44.json",
+      "proveniencia": {
+        "path": "preparacao/producao/integracoes/IV-INT-R05/material/aventuras/secundarias/S12.md",
+        "blob": "7227b5acb3f705006c6455af819181bba67aab76",
+        "correspondencia_atual": true
+      },
+      "grupo_producao": "IV-16-B5",
+      "provas_de_producao": [
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/01/05-PROVA-E-AUDITORIA.md",
+          "blob": "d752175cc61d28330ef82203f820dcbd4a6c1e0d"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/02/05-PROVA-E-PARECER.md",
+          "blob": "a672f8ad80d3e8379369f8b6e30dda1fa873b2c2"
+        },
+        {
+          "path": "preparacao/producao/unidades/IV-16-B5/03/04-OFERTA-AUDITORIA-PARECER.md",
+          "blob": "7d7ebc2a5418fd678a1681b197f3a0ece85950e6"
+        }
+      ],
+      "classe_material": "suficiente_sob_condicoes_legitimas",
+      "evidencia_material": "Socorro, propriedade e naufrágio; alternativa terrestre; armador condicionado a contrato.",
+      "limite_ou_retencao_local": "S12e/f retidos; capacidade, meio e planta técnica apenas quando necessários.",
+      "alcance": "Material desenvolvido; disponibilidade, oferta, ação e resultado não presumidos. Reter somente aplicação dependente de insuficiência comprovada."
+    }
+  ],
+  "interfaces": [
+    {
+      "interface": "P1",
+      "path": "preparacao/producao/FILA-CICLO-IV.json",
+      "blob": "a8ecd28db6963e983e7e11fc939e6f07d5224f34",
+      "classe": "suficiente_sob_condicoes_legitimas",
+      "nota": "Base aceita; IV-10-WATERDEEP permanece parcial para usos especializados; consulta ordinária não depende dessas fontes."
+    },
+    {
+      "interface": "P2",
+      "path": "livro/ORIGEM.md",
+      "blob": "7b0d97d1828c78a42674753ee4dea9f7388af410",
+      "classe": "suficiente",
+      "nota": "Composição aceita, fio causal e propósito central; não reabrir decisões nem importar outra instância."
+    },
+    {
+      "interface": "Atlas agentes",
+      "path": "atlas/ELENCOS-E-IMPLANTACOES.md",
+      "blob": "9d8db3bf32c58c7f4681d510f6f0a47ff42cf6a8",
+      "classe": "suficiente_sob_condicoes_legitimas",
+      "nota": "Identidades e aliases reconciliados; autoridades/poderes excepcionais não demonstrados retidos somente no uso específico."
+    },
+    {
+      "interface": "Atlas abertura",
+      "path": "atlas/regioes/DELIMBIYR.md",
+      "blob": "6d655bb9c72c82a1092d23ea3047aab1f3220f3d",
+      "classe": "suficiente_sob_condicoes_legitimas",
+      "nota": "Geografia, vida local, sinais e vias iniciais; não fixar percurso, data/hora ou posição sem necessidade."
+    },
+    {
+      "interface": "Atlas urbano",
+      "path": "atlas/AGUAS-PROFUNDAS.md",
+      "blob": "7bc8a73d87f006982a2a62c7a894a8b604ec382b",
+      "classe": "suficiente_sob_condicoes_legitimas",
+      "nota": "Recorte ordinário; fonte especializada ausente não autoriza inventar militar, magia, identidade ou instituição particular."
+    },
+    {
+      "interface": "Núcleos",
+      "path": "nucleos/PROCESSOS-DA-CAMPANHA.md",
+      "blob": "f56dbcd8063327039fccd7083bb49df775cdceaa",
+      "classe": "suficiente_sob_condicoes_legitimas",
+      "nota": "Gatilhos, agentes, transições, meios e consequências; nenhum relógio avançado por preparação."
+    },
+    {
+      "interface": "Integração R07",
+      "path": "preparacao/producao/integracoes/IV-INT-R07/MANIFESTO-DEVOLUCAO.json",
+      "blob": "870b129b2ba57a65c4e8da93ab07b15f5c60febd",
+      "classe": "suficiente",
+      "nota": "66 alvos, 59 unidades/recortes, 62 blobs iguais e 4 atualizações V19 justificadas; 59 identidades novas na integração."
+    },
+    {
+      "interface": "Integração V19",
+      "path": "preparacao/producao/integracoes/V-19-INT-R01/MANIFESTO-DEVOLUCAO.json",
+      "blob": "036789281c3341405cd071c77b2974d8e2db1976",
+      "classe": "suficiente",
+      "nota": "Conferência da documentação, acervo e atualização autorizada; não prova ativação automática."
+    },
+    {
+      "interface": "Entrada",
+      "path": "configuracao/entrada-operacional.json",
+      "blob": "93204ebe489c5d20416d39b62fe792f46c29c5f7",
+      "classe": "suficiente_sob_condicoes_legitimas",
+      "nota": "Vínculo de ficha verificado, identidade e preparo com rótulos técnicos históricos; central decide atualização competente."
+    },
+    {
+      "interface": "Método",
+      "path": "instrumentos/documentacao/Metodo-Inteligencia-Dramatica-V7.2.md",
+      "blob": "8d5e3fc8b25ecade2b712387f434f57e78519079",
+      "classe": "suficiente",
+      "nota": "V7.2 efetivamente adotado; §3.2B possibilidade concreta e condicional, sem garantia."
+    },
+    {
+      "interface": "Mestre/Ilustrador",
+      "path": "configuracao/operacional/PROCEDIMENTOS.md",
+      "blob": "0dadda759cc544811f8eca2ec9bffbd0c9dd03c5",
+      "classe": "suficiente_sob_condicoes_legitimas",
+      "nota": "Conferir ativação/acesso efetivos quando necessários; versões publicadas 0.6.25/1.0.2, três arquivos por plugin iguais ao repositório."
+    },
+    {
+      "interface": "Visual",
+      "path": "preparacao/INTERFACES-VISUAIS.md",
+      "blob": "9eaa9e7261a81a5f84e4235c1a3159c4017fc283",
+      "classe": "suficiente_sob_condicoes_legitimas",
+      "nota": "25 vigentes, 32 originais, uma substituída; arte ornamental não é requisito. B05/B2-01..06/B3-01,03,04/B4-B/S05,07,08,09,12: conter somente uso métrico sem geometria suficiente."
+    },
+    {
+      "interface": "Ficha",
+      "path": "ficha/README.md",
+      "blob": "1d739af34f244924608a4b8642a4b89b7ce66a04",
+      "classe": "suficiente_sob_condicoes_legitimas",
+      "nota": "Ficha 2.0 proprietária, vínculo documental verificado; consultar revisão viva só quando arbitragem exigir, sem inventário/carga por rotina."
+    },
+    {
+      "interface": "Histórico",
+      "path": "historico/README.md",
+      "blob": "6730b579f4fbc533c6dee18bf592cb76c401a6f3",
+      "classe": "suficiente",
+      "nota": "Nenhuma sessão; modelos e controles sem execução ficcional."
+    }
+  ],
+  "limites": "Os limites e retenções são locais, não anulam as alternativas suficientes. A classificação não certifica todos os usos, disponibilidade futura, XP, nível, vitória, rota, cronologia ou ficha viva. Nenhuma aprovação/homologação ou etapa 21."
+}
