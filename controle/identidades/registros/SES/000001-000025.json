@@ -1,0 +1,55 @@
+{
+  "schema_version": "2.0",
+  "kind": "rpg.identity_shard",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "database_id": "rpg:identidades:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "prefix": "SES",
+  "start": 1,
+  "end": 25,
+  "records": [
+    {
+      "ordinal": 75,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Sessão",
+        "Estado": "Confirmado",
+        "ID físico": "historico/SES-000001/ENSAIO-TECNICO.md",
+        "Origem": "Ensaio isolado",
+        "Proprietário": "Histórico de teste",
+        "Prova": "Ordem de correção, item 9",
+        "URL físico": "",
+        "Código": "SES-000001",
+        "Número": "1"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/SES-000001.md",
+        "path": "controle/identidades/SES-000001.md"
+      },
+      "association": {},
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "operacao-chat-2026-12-07/ensaio-abertura",
+          "author": "Validação técnica da campanha",
+          "authorization": "Ordem de correção de 07/12/2026, item 9. Ensaio isolado, fora do ramo operacional.",
+          "expected_commit": "18af9da2a42bf8bee0950f42cea92c5e8044ced3",
+          "before": null,
+          "after": {
+            "Classe": "Sessão",
+            "Estado": "Confirmado",
+            "ID físico": "historico/SES-000001/ENSAIO-TECNICO.md",
+            "Origem": "Ensaio isolado",
+            "Proprietário": "Histórico de teste",
+            "Prova": "Ordem de correção, item 9",
+            "URL físico": "",
+            "Código": "SES-000001",
+            "Número": "1"
+          }
+        }
+      ]
+    }
+  ]
+}

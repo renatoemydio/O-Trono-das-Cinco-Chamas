@@ -272,11 +272,11 @@
       "ordinal": 9,
       "properties": {
         "Classe": "Sessões",
-        "Conferência": "fila inicial vazia",
+        "Conferência": "operacao-chat-2026-12-07/ensaio-abertura; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "SES",
-        "Próximo disponível": "1",
+        "Próximo disponível": "2",
         "Situação": "Livre",
-        "Último emitido": "0"
+        "Último emitido": "1"
       },
       "raw_values": null,
       "property_values": {},
@@ -284,7 +284,30 @@
         "source_key": "git:controle/numeracao/SES.md",
         "path": "controle/numeracao/SES.md"
       },
-      "operational_history": []
+      "operational_history": [
+        {
+          "cause": "operacao-chat-2026-12-07/ensaio-abertura",
+          "author": "Validação técnica da campanha",
+          "authorization": "Ordem de correção de 07/12/2026, item 9. Ensaio isolado, fora do ramo operacional.",
+          "expected_commit": "18af9da2a42bf8bee0950f42cea92c5e8044ced3",
+          "before": {
+            "Classe": "Sessões",
+            "Conferência": "fila inicial vazia",
+            "Prefixo": "SES",
+            "Próximo disponível": "1",
+            "Situação": "Livre",
+            "Último emitido": "0"
+          },
+          "after": {
+            "Classe": "Sessões",
+            "Conferência": "operacao-chat-2026-12-07/ensaio-abertura; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "SES",
+            "Próximo disponível": "2",
+            "Situação": "Livre",
+            "Último emitido": "1"
+          }
+        }
+      ]
     },
     {
       "ordinal": 10,
