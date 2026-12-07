@@ -35,17 +35,18 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "preparacao-inicial-homologada-documentalmente-etapa21-reservada",
-    "condition": "IV-20: parecer favorável no alcance, homologação técnica documental em governanca/atos/homologacao-tecnica-preparacao-2026-12-07.md. VI-21-PREPARACAO-R01 única reserva para preparar primeira sessão. A autorização de jogo permanece ausente; condições reais de execução e prontidão pelo Mestre ainda a confirmar."
+    "state": "preparacao-inicial-concluida-aguarda-deliberacoes-e-acesso",
+    "condition": "VI-21 recebida. Prontidão material demonstrada; operação de abertura condicionada a calendário, regime de fechamento adotado, leitura protegida da ficha quando exigida e autorização expressa separada. Nenhuma nova reserva produtora ou jogo autorizados."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Mestre particular — preparação inicial e conferência operacional da abertura",
+    "active_owner": "central de direção",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "VI-21-PREPARACAO-R01",
       "owner": "Mestre particular — preparação inicial e conferência operacional da abertura",
-      "state": "reservado",
+      "state": "encerrada",
       "date": "2026-12-07",
       "base_revision": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
       "scope": "Etapa 21: preparar exclusivamente a primeira sessão e confirmar condições reais de ingresso, sem sessão aberta, narração, efeitos ou decisões do jogador. Homologação técnica documental da preparação recebida; aprovação humana para início continua ausente.",
@@ -55,56 +56,41 @@
       "dependency_gate": "P5 recebida e homologação técnica documental no ato próprio. Conferir Mestre real, acesso necessário, base inicial e adoções efetivas. Se faltar condição impeditiva ou decisão humana, devolver sem iniciar. Não fazer nova auditoria geral, cálculo ou produção visual.",
       "record_path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/REGISTRO.md",
       "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
-      "plugin_release": "pluginrel_6b16037e653c8191b1449ca6cc530bcf"
-    },
-    "last_reservation": {
-      "id": "V-20-AUDITORIA-R01",
-      "owner": "Auditor P5 — prontidão integral e condições locais",
-      "state": "encerrada",
-      "date": "2026-12-06",
-      "base_revision": "8372f8e3508405108c929c6f61a7d5ad1fd3c51e",
-      "scope": "Auditoria final P5/20 da preparação publicada, da suficiência material e das condições locais; parecer fundamentado à central, sem homologação, abertura ou nova produção geral.",
-      "authorization": "governanca/direcao/PROMPT-V-20-AUDITORIA-R01.md",
-      "exclusive_path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/",
-      "environment": "Chat padrão; Work somente operação indispensável concretamente bloqueada e ambiente comprovadamente apto.",
-      "dependency_gate": "R07 e V-19-INT-R01 recebidas; V-18-ILUSTRADOR-R01 encerrada por bloqueio de geração. Ausência ornamental não é veto; retenções indispensáveis são avaliadas pelo alcance e fonte. Deliberações vigentes. Sem prova numérica antiga, sem nova consulta de ficha por rotina.",
-      "record_path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/REGISTRO.md",
+      "plugin_release": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
       "date_closed": "2026-12-07",
-      "source_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+      "source_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
       "returned_to": "central de direção",
-      "record_git_blob": "58ea76564e26d0c27d7849fcd4931da6cc56f411",
-      "result": "Auditoria P5 recebida. Prontidão inicial documental suficiente no alcance, global condicionada com retenções locais. Nenhuma insuficiência indispensável inicial demonstrada. 59 páginas e 42 evidências reconferidas por blob na árvore atual. Sem nova produção ou jogo.",
+      "record_git_blob": "771088fe62366b36985beb5c96624ccf7e93a471",
+      "result": "Preparação material da primeira sessão entregue e recebida; Mestre particular efetivamente selecionado na conversa produtora, acesso GitHub e identificação da instalação da ficha demonstrados. Prontidão operacional condicionada a decisões de calendário e encerramento, leitura protegida pertinente e autorização expressa de início. Sem nova produção geral ou jogo.",
       "delivery": {
-        "review_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+        "review_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
         "products": [
           {
-            "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MATRIZ-PRONTIDAO.json",
-            "git_blob": "33a25cd32f90b27f999bd1ce0e69e8cc9be07395"
+            "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/PREPARACAO-INICIAL.md",
+            "git_blob": "0de504943e260670feff11641daf2a93d9c81409"
           },
           {
-            "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/PARECER-PRONTIDAO.md",
-            "git_blob": "9afc1284b4d056a558a88ae3331c2711b35b9ff7"
+            "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/VERIFICACAO-OPERACIONAL.md",
+            "git_blob": "5eb1cc2115faf27091700d2273a42f5a229547ec"
           },
           {
-            "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MANIFESTO-DEVOLUCAO.json",
-            "git_blob": "5290a79ec84e5c78c903d68a3a9cce44150e25f9"
+            "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/MANIFESTO-DEVOLUCAO.json",
+            "git_blob": "4a173a51e344f8f4533d38a69b80c8b648c34d9b"
           },
           {
-            "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/REGISTRO.md",
-            "git_blob": "58ea76564e26d0c27d7849fcd4931da6cc56f411"
+            "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/REGISTRO.md",
+            "git_blob": "771088fe62366b36985beb5c96624ccf7e93a471"
           }
         ],
         "accepted_for_integration": true,
         "partial": false,
-        "scope": "entrega da auditoria P5, não prontidão incondicional",
-        "matrix_units": 59,
-        "initial_blockers_demonstrated": 0,
-        "manifest": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MANIFESTO-DEVOLUCAO.json",
-        "manifest_git_blob": "5290a79ec84e5c78c903d68a3a9cce44150e25f9"
+        "scope": "entrega de preparação e verificação localizada; não certifica prontidão operacional plena",
+        "manifest": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/MANIFESTO-DEVOLUCAO.json",
+        "manifest_git_blob": "4a173a51e344f8f4533d38a69b80c8b648c34d9b"
       },
       "central_receipt": {
-        "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/RECEPCAO-IV-20.json",
-        "source_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+        "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/RECEPCAO-VI-21.json",
+        "source_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
         "previous_state": "devolvida_a_central"
       }
     },
@@ -469,7 +455,7 @@
         }
       }
     ],
-    "preparation_rule": "IV-20: P5 recebida e preparação inicial homologada tecnicamente no alcance auditado, com retenções locais. Única reserva VI-21-PREPARACAO-R01 para preparação da primeira sessão e conferência operacional pelo Mestre particular, sem narrar, abrir sessão ou obter autorização tácita. Não repetir preparação geral. Central recebe antes da autorização expressa de início pelo árbitro.",
+    "preparation_rule": "VI-21 recebida e encerrada; preparação documental concluída no alcance homologado. Aguardar decisões expressas de calendário e regime de fechamento/consolidação/CP11, verificar acesso protegido pertinente à abertura e depois autorização humana de jogo. Não há reserva produtora ativa. Sem novo ciclo, narração, sessão/log, efeitos ou alteração de ficha.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
@@ -1273,6 +1259,57 @@
         "central_receipt": {
           "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/RECEPCAO-IV-20.json",
           "source_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+          "previous_state": "devolvida_a_central"
+        }
+      },
+      {
+        "id": "VI-21-PREPARACAO-R01",
+        "owner": "Mestre particular — preparação inicial e conferência operacional da abertura",
+        "state": "encerrada",
+        "date": "2026-12-07",
+        "base_revision": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+        "scope": "Etapa 21: preparar exclusivamente a primeira sessão e confirmar condições reais de ingresso, sem sessão aberta, narração, efeitos ou decisões do jogador. Homologação técnica documental da preparação recebida; aprovação humana para início continua ausente.",
+        "authorization": "governanca/direcao/PROMPT-VI-21-PREPARACAO-R01.md",
+        "exclusive_path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/",
+        "environment": "Chat no Projeto com Mestre particular efetivamente selecionado; Work somente impedimento concreto indispensável, ambiente apto.",
+        "dependency_gate": "P5 recebida e homologação técnica documental no ato próprio. Conferir Mestre real, acesso necessário, base inicial e adoções efetivas. Se faltar condição impeditiva ou decisão humana, devolver sem iniciar. Não fazer nova auditoria geral, cálculo ou produção visual.",
+        "record_path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/REGISTRO.md",
+        "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
+        "plugin_release": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
+        "date_closed": "2026-12-07",
+        "source_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
+        "returned_to": "central de direção",
+        "record_git_blob": "771088fe62366b36985beb5c96624ccf7e93a471",
+        "result": "Preparação material da primeira sessão entregue e recebida; Mestre particular efetivamente selecionado na conversa produtora, acesso GitHub e identificação da instalação da ficha demonstrados. Prontidão operacional condicionada a decisões de calendário e encerramento, leitura protegida pertinente e autorização expressa de início. Sem nova produção geral ou jogo.",
+        "delivery": {
+          "review_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
+          "products": [
+            {
+              "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/PREPARACAO-INICIAL.md",
+              "git_blob": "0de504943e260670feff11641daf2a93d9c81409"
+            },
+            {
+              "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/VERIFICACAO-OPERACIONAL.md",
+              "git_blob": "5eb1cc2115faf27091700d2273a42f5a229547ec"
+            },
+            {
+              "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/MANIFESTO-DEVOLUCAO.json",
+              "git_blob": "4a173a51e344f8f4533d38a69b80c8b648c34d9b"
+            },
+            {
+              "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/REGISTRO.md",
+              "git_blob": "771088fe62366b36985beb5c96624ccf7e93a471"
+            }
+          ],
+          "accepted_for_integration": true,
+          "partial": false,
+          "scope": "entrega de preparação e verificação localizada; não certifica prontidão operacional plena",
+          "manifest": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/MANIFESTO-DEVOLUCAO.json",
+          "manifest_git_blob": "4a173a51e344f8f4533d38a69b80c8b648c34d9b"
+        },
+        "central_receipt": {
+          "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/RECEPCAO-VI-21.json",
+          "source_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
           "previous_state": "devolvida_a_central"
         }
       }

@@ -173,3 +173,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Recepção de P5 e passagem limitada à etapa 21 — 07/12/2026
 
 [Recepção IV-20](LOTE-IV-20-RECEBIMENTO.md) encerra a auditoria; [homologação técnica documental da preparação](../atos/homologacao-tecnica-preparacao-2026-12-07.md) no alcance auditado, global sob condições e retenções locais. [VI-21-PREPARACAO-R01](PROMPT-VI-21-PREPARACAO-R01.md) única reserva de preparação da primeira sessão, pelo Mestre particular em Chat. Conferir condições reais de execução sem repetir produção e sem abrir sessão ou narrar. O retorno à central antecede a autorização expressa do árbitro para jogar; homologação técnica não a substitui.
+
+## Recepção da preparação inicial e encaminhamento final — 07/12/2026
+
+[Recepção VI-21](LOTE-VI-21-RECEBIMENTO.md) encerra a reserva com preparação inicial suficiente e prontidão operacional condicionada. Não repetir produção nem auditoria. Central aguarda deliberação expressa sobre calendário e regime de encerramento, comprovação de leitura protegida pertinente da ficha e, separadamente após condições necessárias, autorização do árbitro para iniciar. Nenhuma reserva produtora ativa ou jogo autorizado.

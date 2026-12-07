@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "kind": "recepcao-etapa21-e-encaminhamento-final",
+  "date": "2026-12-07",
+  "source_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
+  "source_tree": "412bb6b7c61a4d62d6a106f88365362ebc72f385",
+  "previous_authorization": "334810028acc8a56e59f0f827aeee5bcc26e8593",
+  "returned_reservation": "VI-21-PREPARACAO-R01",
+  "products": [
+    {
+      "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/PREPARACAO-INICIAL.md",
+      "git_blob": "0de504943e260670feff11641daf2a93d9c81409"
+    },
+    {
+      "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/VERIFICACAO-OPERACIONAL.md",
+      "git_blob": "5eb1cc2115faf27091700d2273a42f5a229547ec"
+    },
+    {
+      "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/MANIFESTO-DEVOLUCAO.json",
+      "git_blob": "4a173a51e344f8f4533d38a69b80c8b648c34d9b"
+    },
+    {
+      "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/REGISTRO.md",
+      "git_blob": "771088fe62366b36985beb5c96624ccf7e93a471"
+    }
+  ],
+  "compare": {
+    "commits": 1,
+    "paths": 4,
+    "added": 3,
+    "modified": 1,
+    "preserved": "todos os demais caminhos, incluindo RECEPCAO-IV-20.json"
+  },
+  "verification": {
+    "producer_source_cut": "334810028acc8a56e59f0f827aeee5bcc26e8593",
+    "producer_source_tree_real": "1898f589f36ab9494b6024cace1e1e809981d78b",
+    "manifest_source_tree_recorded": "334810028acc8a56e59f0f827aeee5bcc26e8593",
+    "editorial_note": "O produtor repetiu o SHA do commit no campo source_tree. Conferência central usa commit.tree.sha real; manifesto histórico preservado. Não afeta identidade ou conteúdo.",
+    "sources_matched_at_producer_cut": 44,
+    "sources_total": 44,
+    "sources_unchanged_at_return": 43,
+    "expected_changed_source": "REGISTRO.md da própria reserva, substituído pelo registro de devolução",
+    "new_products": 4,
+    "prior_receipt_blob": "cbd69fc674202d64a9be3205af09e996361d5fdf"
+  },
+  "readiness": {
+    "material": "suficiente e entregue",
+    "operational": "condicionada",
+    "plugin": "seleção efetiva registrada pelo produtor, não prova outra conversa",
+    "sheet": "instalação e vínculo confirmados; app_revision 64 no serviço, 59 no manifesto de referência, sem prova de incompatibilidade; leitura protegida não demonstrada por falta de acesso válido",
+    "pending": [
+      {
+        "id": "calendario",
+        "state": "aguarda-deliberacao-humana",
+        "proposal": "1 Eleasis 1372 CV, manhã; não fixados até aprovação, sem evento ocorrido."
+      },
+      {
+        "id": "encerramento",
+        "state": "aguarda-deliberacao-humana",
+        "proposal": "Adotar expressamente CP1–CP10, consolidação por sessão e CP11 posterior ao recibo efetivo, com autorização própria."
+      },
+      {
+        "id": "ficha",
+        "state": "leitura-protegida-nao-demonstrada",
+        "scope": "Vínculo e instalação confirmados; disponibilizar ao Mestre o acesso vigente do escopo por canal próprio, verificar leitura pertinente à abertura/consolidação quando exigida e antes de arbitragem dependente; não gravar credencial."
+      },
+      {
+        "id": "autorizacao-jogo",
+        "state": "ausente",
+        "scope": "Ato expresso separado do árbitro, após prontidão real; retorno de chat não autoriza jogar."
+      }
+    ]
+  },
+  "decision": "Receber e encerrar a reserva; central recupera exclusividade; encaminhar decisões finais sem novo lote de produção. Não homologar operação não provada nem autorizar jogo.",
+  "next_reservation": null,
+  "game_authorized": false,
+  "session_opened": false
+}
