@@ -35,17 +35,18 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "integracao-operacional-e-constituicao-plugins",
-    "condition": "IV-17: 26 novos arquivos visuais, 25 vigentes, 7 documentos recebidos. V-19-INT-R01 única reserva técnica Work para publicação protegida dos textos/integração visual e constituição dos plugins específicos, aplicação das instruções do Projeto se tecnicamente possível. Geração cinematográfica ainda pendente; não repetir mapas/plantas nem presumir capacidade do Ilustrador. Sem 20–21, homologação ou narração."
+    "state": "integracao-operacional-devolvida-a-central",
+    "condition": "Cinco documentos publicados com recibo, instruções aplicadas e relidas, 25 ativos vigentes e 32 originais no catálogo, dois plugins privados publicados e disponíveis no seletor do Projeto. Etapas 20–21, homologação e narração exigem autorização própria."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Integrador V-19-INT-R01 — integração visual, publicação operacional e plugins",
+    "active_owner": "central de direção",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "V-19-INT-R01",
       "owner": "Integrador V-19-INT-R01 — integração visual, publicação operacional e plugins",
-      "state": "reservado",
+      "state": "devolvida",
       "date": "2026-12-06",
       "base_revision": "3c3c16ac4ae47245e651446ac57cbc53c6f23090",
       "scope": "Integrar ativos reais IV-18 recebidos, publicar cinco documentos operacionais e ajustar remissões indispensáveis pelo Gerador V2; compor e publicar privadamente os dois plugins particulares Mestre/Ilustrador pelo programa oficial, conferir identidade, versão, vínculos e provas; aplicação do texto no Projeto se interface apta. Não repetir geração narrativa/visual, ficha ou prova XP; verificar disponibilidade real de ferramentas para retomada posterior.",
@@ -53,37 +54,17 @@
       "exclusive_path": "preparacao/producao/integracoes/V-19-INT-R01/",
       "environment": "Work efetivamente selecionado: checkout íntegro, escritor oficial e geração local dos pacotes são operações comprovadamente bloqueadas em Chat (R05/R06), bem-sucedidas no Work R07. Publicação privada somente ferramenta oficial disponível; instalação/conexão dependem da ação do usuário.",
       "dependency_gate": "R07 publicada; IV-18-R02 quatro devoluções recebidas parcialmente (26 novos arquivos, 25 vigentes) e V-19-DOC-R01 recebida; aplicar somente material válido com condições, sem nova prova matemática ou análise de ficha; geração cinematográfica fica para reserva posterior após prova de capacidade. Deliberações de condução adaptativa e armazenamento prevalentes.",
-      "record_path": "preparacao/producao/integracoes/V-19-INT-R01/REGISTRO.md"
-    },
-    "last_reservation": {
-      "id": "IV-INT-R07",
-      "owner": "Operador IV-INT-R07 — publicação protegida em Work comprovado",
-      "base_revision": "1847d5b1372d264381d78f7665433e7c6baa2e66",
-      "date": "2026-12-06",
-      "scope": "Retomada única da operação técnica IV-INT-R06, 66 alvos de R05 no mesmo escopo, sem nova preparação. Execução condicionada à abertura efetiva de Work e comprovação de acesso Git, checkout íntegro e escritor oficial. Não executar em Chat.",
-      "authorization": "governanca/direcao/PROMPT-IV-INT-R07.md",
-      "exclusive_path": "preparacao/producao/integracoes/IV-INT-R07/",
-      "state": "encerrada",
-      "environment": "Work efetivamente selecionado pelo jogador antes de enviar o prompt; instrução textual não converte Chat em Work.",
-      "dependency_gate": "Porta técnica antes de executar: Work efetivo e capacidade real de clone/escritor oficial. R06 foi executada em Chat e encerrou sem publicação; não repetir falha em Chat. Sem prova do ambiente, não iniciar publicação, informar central e preservar estado. 66 alvos íntegros, 9 recibos históricos preservados. Sem ampliação de escopo, pesquisa, cálculo, ficha ou jogo.",
-      "record_path": "preparacao/producao/integracoes/IV-INT-R07/REGISTRO.md",
+      "record_path": "preparacao/producao/integracoes/V-19-INT-R01/REGISTRO.md",
       "date_closed": "2026-12-06",
-      "source_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
+      "source_cut": "e1a6dc035b83e8bbfbec50639ab3aed41c7c79e9",
       "returned_to": "central de direção",
-      "record_git_blob": "142efa4e8380fe5d2f96335d4571291dbffdbbe9",
-      "result": "66/66 alvos publicados com condições locais, 0 alvos pendentes, 59 identidades documentais novas, 10 recibos materiais e 9 históricos preservados. Publicação documental conferida; prontidão e homologação por verificar.",
+      "record_git_blob": "44f9e30e2932fc726707c6e99fdb68e6502b82ca",
+      "result": "Cinco documentos publicados com recibo, instruções aplicadas e relidas, 25 ativos vigentes e 32 originais no catálogo, dois plugins privados publicados e disponíveis no seletor do Projeto.",
       "delivery": {
-        "review_cut": "34245b84f2adbd099bbf5a425d89ab8337e7cdf2",
-        "record_git_blob": "142efa4e8380fe5d2f96335d4571291dbffdbbe9",
-        "manifest": "preparacao/producao/integracoes/IV-INT-R07/MANIFESTO-DEVOLUCAO.json",
-        "manifest_git_blob": "870b129b2ba57a65c4e8da93ab07b15f5c60febd",
-        "partial": false,
-        "accepted_for_integration": true,
-        "published": 66,
-        "pending": 0,
-        "new_identities": 59,
-        "new_official_receipts": 10,
-        "summary": "66/66 alvos publicados com condições locais, 0 alvos pendentes, 59 identidades documentais novas, 10 recibos materiais e 9 históricos preservados. Publicação documental conferida; prontidão e homologação por verificar."
+        "manifest": "preparacao/producao/integracoes/V-19-INT-R01/MANIFESTO-DEVOLUCAO.json",
+        "manifest_git_blob": "036789281c3341405cd071c77b2974d8e2db1976",
+        "official_receipt": "controle/operacoes/recibos/f137518343baa8e28fd19fb357eef96040259b154c746c24b4a0f7a881dae69e.json",
+        "recebimento": "a cargo da central"
       }
     },
     "reconciliation_reservations": [
@@ -447,7 +428,7 @@
         }
       }
     ],
-    "preparation_rule": "Recebidas quatro devoluções IV-18-R02 e V-19-DOC-R01. V-19-INT-R01 único integrador autorizado a aplicar textos e integração visual material disponível, gerar e publicar privadamente Mestre/Ilustrador, com contratos e recibos. Work efetivo apenas para execução técnica. Não repetir produção visual ou narrativa; futura retomada de retratos/vistas depende de capacidade real. Preservar deliberações e não condicionar por compartilhamento.",
+    "preparation_rule": "Integração técnica V-19-INT-R01 devolvida. A central recebe as provas e decide eventual retomada visual com capacidade demonstrada. Aplicam-se as deliberações vigentes e as condições funcionais do Atlas.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
@@ -1102,6 +1083,30 @@
           "new_identities": 59,
           "new_official_receipts": 10,
           "summary": "66/66 alvos publicados com condições locais, 0 alvos pendentes, 59 identidades documentais novas, 10 recibos materiais e 9 históricos preservados. Publicação documental conferida; prontidão e homologação por verificar."
+        }
+      },
+      {
+        "id": "V-19-INT-R01",
+        "owner": "Integrador V-19-INT-R01 — integração visual, publicação operacional e plugins",
+        "state": "devolvida",
+        "date": "2026-12-06",
+        "base_revision": "3c3c16ac4ae47245e651446ac57cbc53c6f23090",
+        "scope": "Integrar ativos reais IV-18 recebidos, publicar cinco documentos operacionais e ajustar remissões indispensáveis pelo Gerador V2; compor e publicar privadamente os dois plugins particulares Mestre/Ilustrador pelo programa oficial, conferir identidade, versão, vínculos e provas; aplicação do texto no Projeto se interface apta. Não repetir geração narrativa/visual, ficha ou prova XP; verificar disponibilidade real de ferramentas para retomada posterior.",
+        "authorization": "governanca/direcao/PROMPT-V-19-INT-R01.md",
+        "exclusive_path": "preparacao/producao/integracoes/V-19-INT-R01/",
+        "environment": "Work efetivamente selecionado: checkout íntegro, escritor oficial e geração local dos pacotes são operações comprovadamente bloqueadas em Chat (R05/R06), bem-sucedidas no Work R07. Publicação privada somente ferramenta oficial disponível; instalação/conexão dependem da ação do usuário.",
+        "dependency_gate": "R07 publicada; IV-18-R02 quatro devoluções recebidas parcialmente (26 novos arquivos, 25 vigentes) e V-19-DOC-R01 recebida; aplicar somente material válido com condições, sem nova prova matemática ou análise de ficha; geração cinematográfica fica para reserva posterior após prova de capacidade. Deliberações de condução adaptativa e armazenamento prevalentes.",
+        "record_path": "preparacao/producao/integracoes/V-19-INT-R01/REGISTRO.md",
+        "date_closed": "2026-12-06",
+        "source_cut": "e1a6dc035b83e8bbfbec50639ab3aed41c7c79e9",
+        "returned_to": "central de direção",
+        "record_git_blob": "44f9e30e2932fc726707c6e99fdb68e6502b82ca",
+        "result": "Cinco documentos publicados com recibo, instruções aplicadas e relidas, 25 ativos vigentes e 32 originais no catálogo, dois plugins privados publicados e disponíveis no seletor do Projeto.",
+        "delivery": {
+          "manifest": "preparacao/producao/integracoes/V-19-INT-R01/MANIFESTO-DEVOLUCAO.json",
+          "manifest_git_blob": "036789281c3341405cd071c77b2974d8e2db1976",
+          "official_receipt": "controle/operacoes/recibos/f137518343baa8e28fd19fb357eef96040259b154c746c24b4a0f7a881dae69e.json",
+          "recebimento": "a cargo da central"
         }
       }
     ],

@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "reservation": "V-19-INT-R01",
+  "date": "2026-12-06",
+  "authority": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/863c8c1cdd7084225bac299f8d9606f03f5cbd3f/governanca/direcao/PROMPT-V-19-INT-R01.md",
+  "status": "devolvida_a_central",
+  "owner_after_return": "central de direção",
+  "authority_review": "recebimento posterior pela central",
+  "authorized_source_cut": "3c3c16ac4ae47245e651446ac57cbc53c6f23090",
+  "execution_base": "863c8c1cdd7084225bac299f8d9606f03f5cbd3f",
+  "exclusive_path": "preparacao/producao/integracoes/V-19-INT-R01/",
+  "expected_return_parent": "e1a6dc035b83e8bbfbec50639ab3aed41c7c79e9",
+  "official_return_receipt": "controle/operacoes/recibos/f137518343baa8e28fd19fb357eef96040259b154c746c24b4a0f7a881dae69e.json",
+  "technical_gate": {
+    "environment": "ChatGPT Work selecionado na interface do Projeto",
+    "git": "2.56.1",
+    "python": "3.12.16",
+    "campaign_checkout_integrity": "clone integral, git fsck --full --strict, checkout limpo, ramo e cortes conferidos",
+    "generator_checkout_integrity": "objetos Git originais recuperados pelo GitHub autenticado após indisponibilidade de HTTPS anônimo para o repositório privado; clone integral do corte autorizado com git fsck --full --strict",
+    "generator_release": "5.6.0",
+    "generator_commit": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
+    "generator_tree": "aa227ac79f873da28617cdc559b9a5f1fccfeb4d",
+    "generator_reachable_commits": 164,
+    "generator_script_blob": "f71c52240aae410c53b71ff8dbee893658bd904f",
+    "writer": "ferramentas/operar-documentos.py",
+    "writer_git_blob": "174d9cf76c699a2ad6b70c1dc81ba0344f059561",
+    "git_publication": "atualização sem força em main sobre o pai esperado, com releitura de árvore, dos bytes e do recibo"
+  },
+  "operational_documents": {
+    "commit": "d50a1f09b7ed89de9790907f08d78c8c2aca4ff4",
+    "tree": "c67413f5137d902ede7b2e9dd70c45c21ef51f4d",
+    "parent": "863c8c1cdd7084225bac299f8d9606f03f5cbd3f",
+    "files": [
+      {
+        "path": "configuracao/operacional/INSTRUCOES-PROJETO.md",
+        "size_bytes": 15084,
+        "sha256": "df4a1aa3cb38d7473f95a8cb0ea595bed0675374434e8beeacbbc316b49318a2",
+        "git_blob": "6c928484ec76eaec723b76ee30b279eae1f1cb42"
+      },
+      {
+        "path": "configuracao/operacional/GUIA-JOGADOR.md",
+        "size_bytes": 5708,
+        "sha256": "84caf59d6ff187f6682da2d51e502011595cb44aa322d3550af0934257733189",
+        "git_blob": "7b66e89d5068ee37866866c7b4ca5c443e0acd86"
+      },
+      {
+        "path": "configuracao/operacional/PROCEDIMENTOS.md",
+        "size_bytes": 17263,
+        "sha256": "7e7305539c883c90164f698f63f0e0b4d3a2bc979cb87daf07709e2d6269aae4",
+        "git_blob": "0dadda759cc544811f8eca2ec9bffbd0c9dd03c5"
+      },
+      {
+        "path": "configuracao/operacional/VINCULACAO-E-FONTES.md",
+        "size_bytes": 10806,
+        "sha256": "e10cdaa3eda269a06b001ed92954b4de03fb684c84e6e3cabf9ecaf9e3e428f2",
+        "git_blob": "6ea2220157709719d394f4a8d3b252593b174606"
+      },
+      {
+        "path": "configuracao/CONFIGURACAO.md",
+        "size_bytes": 15212,
+        "sha256": "87580b86c1da6e98fc4caaeb013d4164ebafaf262e2c3307f1312a9d2355d8ee",
+        "git_blob": "43a30a71b32f9896edbf2bbdaa21af9031736a1f"
+      },
+      {
+        "path": "controle/operacoes/recibos/9dcff873b9fc1cd59e3f90084b8eaacefd6fbdf7c8702a9f9d21b41a49263bdd.json",
+        "size_bytes": 1864,
+        "sha256": "d58c11d108195946aaee7debca80a8ea87fb40e6ca9697a267dd176c33ca1ed2",
+        "git_blob": "ae3d70b70de3af58ed336d0ab8281bda630a3c7f"
+      }
+    ],
+    "recibo_oficial": {
+      "path": "controle/operacoes/recibos/9dcff873b9fc1cd59e3f90084b8eaacefd6fbdf7c8702a9f9d21b41a49263bdd.json",
+      "url": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/d50a1f09b7ed89de9790907f08d78c8c2aca4ff4/controle/operacoes/recibos/9dcff873b9fc1cd59e3f90084b8eaacefd6fbdf7c8702a9f9d21b41a49263bdd.json",
+      "sha256": "d58c11d108195946aaee7debca80a8ea87fb40e6ca9697a267dd176c33ca1ed2",
+      "git_blob": "ae3d70b70de3af58ed336d0ab8281bda630a3c7f",
+      "request_sha256": "679078e7f2b87c3b87376c019f24d9df9658eea3c6f772d331fc1a375ced0a9a",
+      "releitura_escritor": "already_recorded"
+    },
+    "ajustes_fatuais": [
+      {
+        "path": "configuracao/operacional/VINCULACAO-E-FONTES.md",
+        "before": "IV-16 autorizou produtores visuais em paralelo; V-19-DOC-R01 não produz mídia nem declara resultados alheios. Publicação dos textos, inserção das instruções no Projeto e plugins particulares são atos posteriores.",
+        "after": "IV-16 autorizou produtores visuais em paralelo. [IV-17](../../governanca/direcao/LOTE-IV-17-RECEBIMENTO.md) recebeu 26 novos arquivos visuais, 25 vigentes. V-19-DOC-R01 preparou os textos, publicados pela reserva V-19-INT-R01. A inserção das instruções no Projeto e os plugins particulares constam no [registro da reserva](../../preparacao/producao/integracoes/V-19-INT-R01/REGISTRO.md)."
+      },
+      {
+        "path": "configuracao/CONFIGURACAO.md",
+        "before": "Publicação/aplicação dos textos, plugins particulares e homologação geral permanecem pendentes.",
+        "after": "Os documentos operacionais foram publicados no repositório pela reserva V-19-INT-R01. A aplicação das instruções no Projeto e os plugins particulares constam no [registro da reserva](../preparacao/producao/integracoes/V-19-INT-R01/REGISTRO.md). A homologação geral é ato posterior."
+      },
+      {
+        "path": "configuracao/CONFIGURACAO.md",
+        "before": "Nenhum plugin próprio gerado, publicado ou instalado nesta etapa.",
+        "after": "Mestre e Ilustrador particulares foram gerados e publicados privadamente. Consulte os [comprovantes e a disponibilidade no Projeto](../plugins/publicacoes.json).",
+        "operacao": "V-19-INT-R01:devolucao-a-central"
+      }
+    ]
+  },
+  "atlas_visual_integration": {
+    "commit": "030c05100dfc7a75e9110df852564d277bb11261",
+    "tree": "447be15313ca6767a9a4c6cabce8c23baa3bac65",
+    "parent": "d50a1f09b7ed89de9790907f08d78c8c2aca4ff4",
+    "files": [
+      {
+        "path": "atlas/ACERVO-VISUAL.json",
+        "size_bytes": 163023,
+        "sha256": "7daf21ff979c291d48caebf52e92a4d39898d691e92bd7f496996cb708e86336",
+        "git_blob": "acd6e3932b1f2fe6443b74e723b8beae6ff35cd9"
+      },
+      {
+        "path": "atlas/ACERVO-VISUAL.md",
+        "size_bytes": 1733,
+        "sha256": "909ccf5acae7b03c7cff64770a2e6d2bf4d3fc4dee96d62709e6599ffe673573",
+        "git_blob": "c56c50aeb9d35c3f4fb459a85abcad4cd7b47983"
+      },
+      {
+        "path": "atlas/README.md",
+        "size_bytes": 1417,
+        "sha256": "e84273ac2ce246698d1a138ef971e7c2dd71d392070ce787e828fc7e3a0a0341",
+        "git_blob": "8bdc31a16434ef882ff330b77d5029e7e3c0b876"
+      },
+      {
+        "path": "aventuras/README.md",
+        "size_bytes": 921,
+        "sha256": "7a7528d1cdd8c99621a0808ff6a367cdcd3f646a173999ca1823d968af0ff78b",
+        "git_blob": "0c3adf3576a0e19e094431b92e6c5150f30c3b69"
+      },
+      {
+        "path": "aventuras/INDICE-PRIMARIAS-E-D.md",
+        "size_bytes": 11317,
+        "sha256": "8e1117988f305d33891c52cc08112f99b51ecf2a715e8d1253003445ffdd0a37",
+        "git_blob": "3dbe6c015253dde00c0fcd20784f75866c3c2345"
+      },
+      {
+        "path": "aventuras/INDICE-SECUNDARIAS.md",
+        "size_bytes": 11976,
+        "sha256": "9dab86f4aeecee5e4cc3e4f7514561a22c07566917a136c1ebf4202e7797fe26",
+        "git_blob": "dfeca88f633a119fd891d61e9b59bbdf685b5db7"
+      },
+      {
+        "path": "preparacao/INTERFACES-VISUAIS.md",
+        "size_bytes": 6462,
+        "sha256": "ec570bc46ebb9cec943e7b90d2fea92b7c9892a47d81ea9671031abd6099dcf4",
+        "git_blob": "9eaa9e7261a81a5f84e4235c1a3159c4017fc283"
+      },
+      {
+        "path": "preparacao/HORIZONTE.md",
+        "size_bytes": 5296,
+        "sha256": "5e85c87e9486c8d86528faa66e2efa718bb3211f459ab15663e8712e7571d46e",
+        "git_blob": "aaec65c9bb1e24762ac350e955f4baf25705e34d"
+      },
+      {
+        "path": "controle/operacoes/recibos/2bdaa05df87588749e3066733cfb912a4312b5a778ea7635bc4b349f1c568a6a.json",
+        "size_bytes": 2461,
+        "sha256": "95c6c2853604b325f208e75a41583b4fba3228c62ade968d8fdcba1e0742ee43",
+        "git_blob": "568cf4a685195a879abaecda4b01f502a9918c70"
+      }
+    ],
+    "recibo_oficial": {
+      "path": "controle/operacoes/recibos/2bdaa05df87588749e3066733cfb912a4312b5a778ea7635bc4b349f1c568a6a.json",
+      "url": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/030c05100dfc7a75e9110df852564d277bb11261/controle/operacoes/recibos/2bdaa05df87588749e3066733cfb912a4312b5a778ea7635bc4b349f1c568a6a.json",
+      "sha256": "95c6c2853604b325f208e75a41583b4fba3228c62ade968d8fdcba1e0742ee43",
+      "git_blob": "568cf4a685195a879abaecda4b01f502a9918c70",
+      "request_sha256": "0bd0d3801f95ac17f0324e70aa195d134c5c3cdff80094b2d2a96d7b92764b12",
+      "releitura_escritor": "already_recorded"
+    },
+    "catalogo": "atlas/ACERVO-VISUAL.json",
+    "catalogo_pagina": "atlas/ACERVO-VISUAL.md",
+    "contagem": {
+      "vigente_consulta_cartografica": 22,
+      "vigente_planta_AP_condicional": 3,
+      "substituido_nao_usar": 1,
+      "reuso_consulta": 32,
+      "novos_recebidos": 26,
+      "novos_vigentes": 25,
+      "citacoes_de_reuso": 34,
+      "retratos_ou_vistas_c_originais": 0
+    },
+    "proprietarios_vinculados": 37,
+    "verificacao": "58 IDs com leitura de metadados e correspondência de SHA-256 e tamanho. Pastas conferidas quando registradas na fonte. As provas de inspeção de mídia são dos produtores."
+  },
+  "project_instructions": {
+    "estado": "salvas_e_relidas_sem_truncamento",
+    "project_url": "https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/project",
+    "source_path": "preparacao/producao/integracoes/V-19-DOC-R01/INSTRUCOES-PARA-COLAR.txt",
+    "source_blob": "e0db5f3bb181864ee536b9fc79f9c97825331aee",
+    "sha256": "c997e397092c9a89610238e34bc0f1c39ac0e5d5b2de8f9f20ee9a02d0a62508",
+    "bytes": 7270,
+    "ui_evidence": "Project settings / Instructions / Save; releitura integral após recarregar, 6980 caracteres"
+  },
+  "plugins": {
+    "commit": "e1a6dc035b83e8bbfbec50639ab3aed41c7c79e9",
+    "tree": "0b392cbbbede292ff7feaad172fbd3a1ef0c60cc",
+    "parent": "030c05100dfc7a75e9110df852564d277bb11261",
+    "arquivos_relidos_git": 51,
+    "manifesto_gerado": "plugins/manifesto-plugins.json",
+    "publicacoes": "plugins/publicacoes.json",
+    "publicacoes_sha256": "a775ea7eadca7d06797d7b372a97bf075c5afb5002c8383eb8c4e5a28759bbee",
+    "publicacoes_confirmadas": {
+      "ilustrador": {
+        "plugin_id": "plugins_6b16037234008191a59dbe598e8d4f00",
+        "name": "ilustrador-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+        "description": "Ilustrador específico da campanha O Trono das Cinco Chamas. Consulta a identidade, os documentos e as decisões dessa campanha antes de operar.",
+        "version": "1.0.2",
+        "current_release_id": "pluginrel_6b160373a10c8191aac948114c65fbc8",
+        "scope": "USER",
+        "discoverability": "PRIVATE",
+        "plugin_url": "https://chatgpt.com/plugins/plugins_6b16037234008191a59dbe598e8d4f00",
+        "release_id": "pluginrel_6b160373a10c8191aac948114c65fbc8",
+        "latest_release_id": "pluginrel_6b160373a10c8191aac948114c65fbc8",
+        "status": "created"
+      },
+      "mestre": {
+        "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
+        "name": "mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+        "description": "Mestre específico da campanha O Trono das Cinco Chamas. Consulta a identidade, os documentos e as decisões dessa campanha antes de operar.",
+        "version": "0.6.25",
+        "current_release_id": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
+        "scope": "USER",
+        "discoverability": "PRIVATE",
+        "plugin_url": "https://chatgpt.com/plugins/plugins_6b16037c95b48191825de5b795fc1b93",
+        "release_id": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
+        "latest_release_id": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
+        "status": "created"
+      }
+    },
+    "disponibilidade": "Dois plugins no seletor Plugins do Projeto em Work. A opção Uninstall está visível nas páginas de ambos. Conexões observadas de GitHub para ambos e Ficha 2.0 para o Mestre. Ação do jogador é selecionar o plugin na conversa pertinente.",
+    "recursos_verificados": "Arquivos publicados, habilidades, Apps e vínculo. Consulta documental às fontes da campanha pelo GitHub. A geração e a transferência de imagens ficam sujeitas a comprovação em reserva própria."
+  },
+  "preserved_files": {
+    "configuracao/entrada-operacional.json": {
+      "git_blob": "93204ebe489c5d20416d39b62fe792f46c29c5f7",
+      "sha256": "f412f15d33972a735dabe472025b815e6720413cffa63865185ee736888800f2"
+    },
+    "configuracao/perfil-campanha.json": {
+      "git_blob": "618327bf23aef745d4b32b46f3ea715777c2f23c",
+      "sha256": "011cb33b6d84cceefa80df3d927bee6e81e6364670c1e2e0f6456feb03aa5a2f"
+    },
+    "configuracao/visual/CADERNO-ESTETICO.md": {
+      "git_blob": "748beb6669623030a6f9877276c5c0b6b7171b30",
+      "sha256": "22f8caf59e636d17e99d794807c73dc861427a680050e75c72d98132e90b3bf3"
+    },
+    "governanca/MANIFESTO-ADOTADOS.md": {
+      "git_blob": "e333cdbca15988845f9f441b4df64378032af624",
+      "sha256": "21e072bdb2ff59ed05766212707c093a5da9fe9d73721c250989919dae4b5a3d"
+    },
+    "ferramentas/operar-documentos.py": {
+      "git_blob": "174d9cf76c699a2ad6b70c1dc81ba0344f059561",
+      "sha256": "0a06a77ae818ed5c7ca8f0a63040b617c96b13a6d3b582da9898c58ce1adfa52"
+    },
+    "governanca/direcao/DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md": {
+      "git_blob": "44ac3d81521fc693f02ae9382c8d32ba46de0ae4",
+      "sha256": "d453a54e653070a817713ca6fad4ad408e857e89188aa604f0a8d03824640f48"
+    },
+    "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md": {
+      "git_blob": "a07b88918d04b773c8afd6221f6ae5babc308753",
+      "sha256": "20b23c772ff5f6ef2aeaf64c125a1e95c7af5aa6b3acd2e09b9da6a5afab2ebb"
+    },
+    "preparacao/producao/integracoes/V-19-INT-R01/RECEPCAO-IV-17.json": {
+      "git_blob": "1e4017d319ce89a5f2dbe6bf833484671b171611",
+      "sha256": "f1041c907f3931a274a0e46e6bdab39ec2e61d49a5ec913fa6a0b24101fbb8b6"
+    }
+  },
+  "pending": [
+    "Selecionar o plugin particular na conversa apropriada do Projeto.",
+    "Validar geração e transferência de imagens no Ilustrador em reserva própria. Retratos e vistas funcionalmente necessários, plantas métricas condicionais e retenções singulares seguem o catálogo e os manifestos.",
+    "A aparência de Aelar depende de decisão do jogador.",
+    "Etapas 20–21, homologação e abertura dependem de autorização própria da central."
+  ],
+  "organization": {
+    "git_new_package_directories": [
+      "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/tree/e1a6dc035b83e8bbfbec50639ab3aed41c7c79e9/plugins/ilustrador-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+      "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/tree/e1a6dc035b83e8bbfbec50639ab3aed41c7c79e9/plugins/mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163"
+    ],
+    "receipts_owner": "controle/operacoes/recibos",
+    "drive_assets": "mantidos nas localizações existentes",
+    "staging": "/workspace/scratch/4f10508840b5/O-Trono-das-Cinco-Chamas/_Temporários/V-19-INT-R01",
+    "staging_scope": "clones e verificações descartáveis removíveis após conferência final; originais e recibos nos destinos documentais"
+  },
+  "scope": {
+    "narração_iniciada": false,
+    "ficha_mutada": false,
+    "midia_nova": false,
+    "efeitos_mecanicos": false,
+    "alteracao_das_deliberacoes": false,
+    "reserva_nova": false
+  }
+}
