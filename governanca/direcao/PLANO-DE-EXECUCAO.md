@@ -181,3 +181,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Decisões finais de ingresso — 07/12/2026
 
 [Ato humano](../atos/decisao-calendario-encerramento-2026-12-07.md): aprovados marco 1 Eleasis 1372 CV pela manhã e CP1–CP10, consolidação por sessão e CP11 com autorização própria. [VI-21-ACESSO-R01](PROMPT-VI-21-ACESSO-R01.md) única reserva de conferência protegida da ficha existente no Mestre em Chat; não repetir preparação. Após devolução, autorização humana separada de jogo. Sem sessão, log, efeitos ou narração.
+
+## Recepção final e conclusão da preparação — 07/12/2026
+
+[Recepção final VI-21](LOTE-VI-21-ACESSO-RECEBIMENTO.md) encerra a verificação de integração com a ficha. Preparação concluída no alcance homologado, decisões humanas registradas, nenhuma reserva de produção ativa. Aguardar autorização expressa do árbitro na conversa do Mestre particular, então observar o procedimento de abertura e base inicial no corte real. Sem narração antes de autorização e condições de ingresso; não renovar auditorias ou ensaios.

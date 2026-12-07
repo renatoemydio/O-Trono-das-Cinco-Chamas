@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "kind": "recepcao-final-integracao-ficha-e-prontidao",
+  "date": "2026-12-07",
+  "source_cut": "4d8e6aa6604aaa76fa4d41112e53c7ddc4ffbffb",
+  "source_tree": "ee5194fcc637a0807b141bdc40963da69c954c92",
+  "previous_authorization": "04b87c34dc3508047bae28d46bae9fb7b5b29c22",
+  "returned_reservation": "VI-21-ACESSO-R01",
+  "products": [
+    {
+      "path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/VERIFICACAO-ACESSO.md",
+      "git_blob": "f092446155c0f4dc97d16f9e962e8014142b983a"
+    },
+    {
+      "path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/REGISTRO.md",
+      "git_blob": "82d8aa110eb75a6504d3e8a5b7fb43c02d437c01"
+    }
+  ],
+  "compare": {
+    "commits": 1,
+    "paths": 2,
+    "added": 1,
+    "modified": 1,
+    "preserved": "todos os demais caminhos"
+  },
+  "verification": {
+    "source_blobs_matched": 16,
+    "source_blobs_total": 16,
+    "tree_entries": 2013,
+    "tree_truncated": false,
+    "scope": "conferência documental dos produtos e das fontes; não repetição da consulta à ficha"
+  },
+  "integration": {
+    "installation_id": "appgprj_6b12f3b1c5b081919b2becf8804d763f",
+    "contract_version": 1,
+    "app_revision_observed": 64,
+    "technical_id": "3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a",
+    "scope": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+    "seq_observed": 11,
+    "successful_read_and_readback": "comprovadas pelo produtor",
+    "checkpoint_compressed_bytes": 57116,
+    "checkpoint_sha256": "70ce9cf998b12527d24ccf89352bb1475fa11241a32923473fdcbdd8a7458b7a",
+    "limits": "não houve inspeção do conteúdo mecânico, restauração ou base inicial da sessão. A revisão 11 é observação, não congelamento; leitura e base no corte efetivo da abertura."
+  },
+  "readiness": {
+    "preparation": "concluida_no_alcance_homologado",
+    "calendar": "1 Eleasis 1372 CV, manhã, aprovado",
+    "session_closure": "CP1–CP10, consolidação, CP11 com autorização própria, adotados",
+    "integration": "demonstrada",
+    "decision": "apta à autorização expressa de início; revalidações pertinentes no ato de abertura, sem novo ensaio preparatório",
+    "authorization_game": false
+  },
+  "next_reservation": null,
+  "session_opened": false,
+  "fictional_time_advanced": false
+}

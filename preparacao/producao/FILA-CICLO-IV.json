@@ -35,17 +35,18 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "preparacao-concluida-deliberacoes-aprovadas-acesso-reservado",
-    "condition": "Calendário e regime de encerramento aprovados expressamente em ato de 07/12. VI-21-ACESSO-R01 única verificação residual da ficha existente; autorização de jogo permanece ausente."
+    "state": "preparacao-concluida-apta-a-autorizacao-de-inicio",
+    "condition": "Recepção final VI-21: integração com a ficha comprovada, data e procedimentos aprovados, preparação homologada. Nenhuma nova reserva de produção. A autorização de início continua ausente; somente o árbitro a concede expressamente no Mestre."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Mestre particular — conferência final de acesso protegido à ficha",
+    "active_owner": "central de direção",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
-    "reservation": {
+    "reservation": null,
+    "last_reservation": {
       "id": "VI-21-ACESSO-R01",
       "owner": "Mestre particular — conferência final de acesso protegido à ficha",
-      "state": "reservado",
+      "state": "encerrada",
       "date": "2026-12-07",
       "base_revision": "bec1fee07ec69955638fe41a379148a373cdd636",
       "scope": "Somente conferir a leitura protegida da ficha existente e a suficiência da evidência pertinente para a abertura/consolidação adotada, sem executar abertura, log, escrita mecânica ou narração.",
@@ -55,56 +56,33 @@
       "dependency_gate": "Etapa 21 recebida, calendário e regime de encerramento aprovados por ato humano de 07/12. Acesso de Mestre do escopo a disponibilizar privadamente. Sem autorização de jogo.",
       "record_path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/REGISTRO.md",
       "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
-      "plugin_release": "pluginrel_6b16037e653c8191b1449ca6cc530bcf"
-    },
-    "last_reservation": {
-      "id": "VI-21-PREPARACAO-R01",
-      "owner": "Mestre particular — preparação inicial e conferência operacional da abertura",
-      "state": "encerrada",
-      "date": "2026-12-07",
-      "base_revision": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
-      "scope": "Etapa 21: preparar exclusivamente a primeira sessão e confirmar condições reais de ingresso, sem sessão aberta, narração, efeitos ou decisões do jogador. Homologação técnica documental da preparação recebida; aprovação humana para início continua ausente.",
-      "authorization": "governanca/direcao/PROMPT-VI-21-PREPARACAO-R01.md",
-      "exclusive_path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/",
-      "environment": "Chat no Projeto com Mestre particular efetivamente selecionado; Work somente impedimento concreto indispensável, ambiente apto.",
-      "dependency_gate": "P5 recebida e homologação técnica documental no ato próprio. Conferir Mestre real, acesso necessário, base inicial e adoções efetivas. Se faltar condição impeditiva ou decisão humana, devolver sem iniciar. Não fazer nova auditoria geral, cálculo ou produção visual.",
-      "record_path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/REGISTRO.md",
-      "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
       "plugin_release": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
       "date_closed": "2026-12-07",
-      "source_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
+      "source_cut": "4d8e6aa6604aaa76fa4d41112e53c7ddc4ffbffb",
       "returned_to": "central de direção",
-      "record_git_blob": "771088fe62366b36985beb5c96624ccf7e93a471",
-      "result": "Preparação material da primeira sessão entregue e recebida; Mestre particular efetivamente selecionado na conversa produtora, acesso GitHub e identificação da instalação da ficha demonstrados. Prontidão operacional condicionada a decisões de calendário e encerramento, leitura protegida pertinente e autorização expressa de início. Sem nova produção geral ou jogo.",
+      "record_git_blob": "82d8aa110eb75a6504d3e8a5b7fb43c02d437c01",
+      "result": "Integração com a ficha existente demonstrada em Chat pelo Mestre; leitura e releitura oficiais, escopo/ID coincidentes e seq 11 observado. Condição residual resolvida no alcance testado. Preparação concluída; apta à autorização expressa de início pelo árbitro. Base de consolidação e revalidação pertinente no ato de abertura. Nenhuma sessão ou efeito.",
       "delivery": {
-        "review_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
+        "review_cut": "4d8e6aa6604aaa76fa4d41112e53c7ddc4ffbffb",
         "products": [
           {
-            "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/PREPARACAO-INICIAL.md",
-            "git_blob": "0de504943e260670feff11641daf2a93d9c81409"
+            "path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/VERIFICACAO-ACESSO.md",
+            "git_blob": "f092446155c0f4dc97d16f9e962e8014142b983a"
           },
           {
-            "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/VERIFICACAO-OPERACIONAL.md",
-            "git_blob": "5eb1cc2115faf27091700d2273a42f5a229547ec"
-          },
-          {
-            "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/MANIFESTO-DEVOLUCAO.json",
-            "git_blob": "4a173a51e344f8f4533d38a69b80c8b648c34d9b"
-          },
-          {
-            "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/REGISTRO.md",
-            "git_blob": "771088fe62366b36985beb5c96624ccf7e93a471"
+            "path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/REGISTRO.md",
+            "git_blob": "82d8aa110eb75a6504d3e8a5b7fb43c02d437c01"
           }
         ],
         "accepted_for_integration": true,
         "partial": false,
-        "scope": "entrega de preparação e verificação localizada; não certifica prontidão operacional plena",
-        "manifest": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/MANIFESTO-DEVOLUCAO.json",
-        "manifest_git_blob": "4a173a51e344f8f4533d38a69b80c8b648c34d9b"
+        "scope": "conferência de integração, não inspeção mecânica integral ou abertura de sessão",
+        "source_blobs_matched": 16,
+        "sheet_seq_observed": 11
       },
       "central_receipt": {
-        "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/RECEPCAO-VI-21.json",
-        "source_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
+        "path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/RECEPCAO-FINAL.json",
+        "source_cut": "4d8e6aa6604aaa76fa4d41112e53c7ddc4ffbffb",
         "previous_state": "devolvida_a_central"
       }
     },
@@ -469,7 +447,7 @@
         }
       }
     ],
-    "preparation_rule": "VI-21 recebida, preparação documental concluída. Ato humano de 07/12 resolve data inicial 1 Eleasis 1372 CV pela manhã e adota CP1–CP10, consolidação por sessão e CP11 com autorização própria. Única reserva VI-21-ACESSO-R01 de conferência protegida da ficha, sem nova preparação ou jogo. Após leitura pertinente demonstrada e devolução, aguardar autorização expressa separada de início.",
+    "preparation_rule": "VI-21-ACESSO-R01 recebida e encerrada. Preparação integral no alcance homologado, marco inicial e encerramento aprovados, integração com a ficha demonstrada. Nenhum novo lote de preparação. Aguardar autorização expressa do árbitro; o comando inequívoco de iniciar, na conversa do Mestre particular, constitui essa autorização e aciona apenas a abertura conforme procedimentos vigentes, com base de consolidação e conferências pertinentes no corte real. Sem sessão, efeito ou narração até autorização e condições de ingresso.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
@@ -1324,6 +1302,49 @@
         "central_receipt": {
           "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/RECEPCAO-VI-21.json",
           "source_cut": "94ad4658f941263362c3d5f32693bf7dd0478716",
+          "previous_state": "devolvida_a_central"
+        }
+      },
+      {
+        "id": "VI-21-ACESSO-R01",
+        "owner": "Mestre particular — conferência final de acesso protegido à ficha",
+        "state": "encerrada",
+        "date": "2026-12-07",
+        "base_revision": "bec1fee07ec69955638fe41a379148a373cdd636",
+        "scope": "Somente conferir a leitura protegida da ficha existente e a suficiência da evidência pertinente para a abertura/consolidação adotada, sem executar abertura, log, escrita mecânica ou narração.",
+        "authorization": "governanca/direcao/PROMPT-VI-21-ACESSO-R01.md",
+        "exclusive_path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/",
+        "environment": "Chat no Projeto, Mestre particular efetivamente selecionado; preferir a mesma conversa VI-21. Work apenas impedimento indispensável concreto e ambiente apto; falta de credencial não se resolve por Work.",
+        "dependency_gate": "Etapa 21 recebida, calendário e regime de encerramento aprovados por ato humano de 07/12. Acesso de Mestre do escopo a disponibilizar privadamente. Sem autorização de jogo.",
+        "record_path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/REGISTRO.md",
+        "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
+        "plugin_release": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
+        "date_closed": "2026-12-07",
+        "source_cut": "4d8e6aa6604aaa76fa4d41112e53c7ddc4ffbffb",
+        "returned_to": "central de direção",
+        "record_git_blob": "82d8aa110eb75a6504d3e8a5b7fb43c02d437c01",
+        "result": "Integração com a ficha existente demonstrada em Chat pelo Mestre; leitura e releitura oficiais, escopo/ID coincidentes e seq 11 observado. Condição residual resolvida no alcance testado. Preparação concluída; apta à autorização expressa de início pelo árbitro. Base de consolidação e revalidação pertinente no ato de abertura. Nenhuma sessão ou efeito.",
+        "delivery": {
+          "review_cut": "4d8e6aa6604aaa76fa4d41112e53c7ddc4ffbffb",
+          "products": [
+            {
+              "path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/VERIFICACAO-ACESSO.md",
+              "git_blob": "f092446155c0f4dc97d16f9e962e8014142b983a"
+            },
+            {
+              "path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/REGISTRO.md",
+              "git_blob": "82d8aa110eb75a6504d3e8a5b7fb43c02d437c01"
+            }
+          ],
+          "accepted_for_integration": true,
+          "partial": false,
+          "scope": "conferência de integração, não inspeção mecânica integral ou abertura de sessão",
+          "source_blobs_matched": 16,
+          "sheet_seq_observed": 11
+        },
+        "central_receipt": {
+          "path": "preparacao/producao/integracoes/VI-21-ACESSO-R01/RECEPCAO-FINAL.json",
+          "source_cut": "4d8e6aa6604aaa76fa4d41112e53c7ddc4ffbffb",
           "previous_state": "devolvida_a_central"
         }
       }
