@@ -35,17 +35,32 @@
     "E": "PES-II-E/01-CRONOLOGIA-E-CORTE.md@7b902b3fb3053f6d9662ecc7207707c17085e8a7; 02-GEOGRAFIA-SOCIEDADE-E-POLITICA.md@890ea7f2bc02e2fc0419b1ea9f295cc4b2d6e34d; 03-COSMOLOGIA-RELIGIAO-E-MAGIA.md@5ad747f76ab254cac54710c1faa3419f100ff8f6; 04-FACCOES-E-CULTO-DO-DRAGAO.md@52b2abadde6cd3910ad25e3079bdc123a94eee71; 05-POVOS-CRIATURAS-E-TRADICOES.md@581c8d9ed29a1b12e3ae3e4d8ab4ee84937406a1; 06-MATRIZ-DE-COBERTURA-E-CONCILIACAO.md@f280b07efa585189887c9d6d3c0ff06a79e038ec"
   },
   "release": {
-    "state": "auditoria-final-p5-reservada",
-    "condition": "IV-19: V-18-ILUSTRADOR-R01 encerrada por bloqueio anterior à geração. V-20-AUDITORIA-R01 única autorizada para avaliar prontidão e suficiência integral no contexto; sem nova produção geral, ficha, plugins, homologação, 21 ou jogo."
+    "state": "preparacao-inicial-homologada-documentalmente-etapa21-reservada",
+    "condition": "IV-20: parecer favorável no alcance, homologação técnica documental em governanca/atos/homologacao-tecnica-preparacao-2026-12-07.md. VI-21-PREPARACAO-R01 única reserva para preparar primeira sessão. A autorização de jogo permanece ausente; condições reais de execução e prontidão pelo Mestre ainda a confirmar."
   },
   "integration": {
     "role": "central de direção / integrador único designado",
-    "active_owner": "Auditor P5 — prontidão integral e condições locais",
+    "active_owner": "Mestre particular — preparação inicial e conferência operacional da abertura",
     "rule": "Uma autoridade integradora de cada vez; somente ela reserva, libera e consolida. Sem reserva não há início.",
     "reservation": {
+      "id": "VI-21-PREPARACAO-R01",
+      "owner": "Mestre particular — preparação inicial e conferência operacional da abertura",
+      "state": "reservado",
+      "date": "2026-12-07",
+      "base_revision": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+      "scope": "Etapa 21: preparar exclusivamente a primeira sessão e confirmar condições reais de ingresso, sem sessão aberta, narração, efeitos ou decisões do jogador. Homologação técnica documental da preparação recebida; aprovação humana para início continua ausente.",
+      "authorization": "governanca/direcao/PROMPT-VI-21-PREPARACAO-R01.md",
+      "exclusive_path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/",
+      "environment": "Chat no Projeto com Mestre particular efetivamente selecionado; Work somente impedimento concreto indispensável, ambiente apto.",
+      "dependency_gate": "P5 recebida e homologação técnica documental no ato próprio. Conferir Mestre real, acesso necessário, base inicial e adoções efetivas. Se faltar condição impeditiva ou decisão humana, devolver sem iniciar. Não fazer nova auditoria geral, cálculo ou produção visual.",
+      "record_path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/REGISTRO.md",
+      "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
+      "plugin_release": "pluginrel_6b16037e653c8191b1449ca6cc530bcf"
+    },
+    "last_reservation": {
       "id": "V-20-AUDITORIA-R01",
       "owner": "Auditor P5 — prontidão integral e condições locais",
-      "state": "reservado",
+      "state": "encerrada",
       "date": "2026-12-06",
       "base_revision": "8372f8e3508405108c929c6f61a7d5ad1fd3c51e",
       "scope": "Auditoria final P5/20 da preparação publicada, da suficiência material e das condições locais; parecer fundamentado à central, sem homologação, abertura ou nova produção geral.",
@@ -53,76 +68,44 @@
       "exclusive_path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/",
       "environment": "Chat padrão; Work somente operação indispensável concretamente bloqueada e ambiente comprovadamente apto.",
       "dependency_gate": "R07 e V-19-INT-R01 recebidas; V-18-ILUSTRADOR-R01 encerrada por bloqueio de geração. Ausência ornamental não é veto; retenções indispensáveis são avaliadas pelo alcance e fonte. Deliberações vigentes. Sem prova numérica antiga, sem nova consulta de ficha por rotina.",
-      "record_path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/REGISTRO.md"
-    },
-    "last_reservation": {
-      "id": "V-18-ILUSTRADOR-R01",
-      "owner": "Ilustrador particular — retomada visual localizada",
-      "state": "encerrada",
-      "date": "2026-12-06",
-      "base_revision": "d484e463ef0e28013832333f05cf2c53aeea0fc6",
-      "scope": "Retomar exclusivamente retratos e vistas cinematográficas realmente necessárias dos recortes IV-18-AGENTES/CENARIOS/D; comprovar inicialmente a geração, inspeção e armazenamento de um primeiro ativo útil. Preservar 25 ativos vigentes, 32 originais, versão substituída, 19 planos, narrativa, documentos e plugins. Plantas adicionais somente quando a geometria indispensável estiver fundamentada. Sem pesquisa geral, alteração de plugin, ficha, efeitos, jogo ou adoção concorrente.",
-      "authorization": "governanca/direcao/PROMPT-V-18-ILUSTRADOR-R01.md",
-      "exclusive_path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/",
-      "environment": "Chat no Projeto, Ilustrador particular efetivamente selecionado quando disponível; verificar capacidade nativa de imagens, não confundir skills com ferramenta. Work apenas operação de arquivo/transferência concretamente bloqueada e tecnicamente apta. Se a cadeia geração–arquivo–Drive não puder ser comprovada, devolver bloqueio localizado sem repetir ensaio.",
-      "dependency_gate": "V-19-INT-R01 recebida; dois plugins privados confirmados por metadados atuais, disponibilidade para seleção registrada anteriormente, mas geração/transferência não demonstrada. Primeiro ativo real, não teste genérico. Não fazer de imagens não indispensáveis impedimento à auditoria final.",
-      "plugin_id": "plugins_6b16037234008191a59dbe598e8d4f00",
-      "plugin_release": "pluginrel_6b160373a10c8191aac948114c65fbc8",
-      "media_destinations": [
-        {
-          "id": "18rOFwwB7DKURk6AVDRylH91d1megBdMH",
-          "path": "RPG/O Trono das Cinco Chamas/Personagens e Criaturas",
-          "url": "https://drive.google.com/drive/folders/18rOFwwB7DKURk6AVDRylH91d1megBdMH"
-        },
-        {
-          "id": "1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc",
-          "path": "RPG/O Trono das Cinco Chamas/Cenários",
-          "url": "https://drive.google.com/drive/folders/1IT23OeRdCXlWopz4sKAOg47oz-EJ3Ecc"
-        },
-        {
-          "id": "1c9O0-C8gLwW_p2lnULdL0iy2zS0bA91V",
-          "path": "RPG/O Trono das Cinco Chamas/Cenários/Submontanha",
-          "url": "https://drive.google.com/drive/folders/1c9O0-C8gLwW_p2lnULdL0iy2zS0bA91V"
-        },
-        {
-          "id": "1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ",
-          "path": "RPG/O Trono das Cinco Chamas/Mapas/Submontanha",
-          "url": "https://drive.google.com/drive/folders/1ifvHmq_XGq408ry_2_4UONdGDQaS5gpJ"
-        }
-      ],
-      "record_path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/REGISTRO.md",
-      "date_closed": "2026-12-06",
-      "source_cut": "8372f8e3508405108c929c6f61a7d5ad1fd3c51e",
+      "record_path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/REGISTRO.md",
+      "date_closed": "2026-12-07",
+      "source_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
       "returned_to": "central de direção",
-      "record_git_blob": "123d822aef09390ee680fb7d9401483891614fdc",
-      "result": "Recebida e encerrada por bloqueio técnico anterior à renderização; zero ativos novos. Não repetir sem mudança efetiva de capacidade. Acervo anterior preservado. Avaliação de necessidade e prontidão na etapa 20, sem dispensar matéria indispensável.",
+      "record_git_blob": "58ea76564e26d0c27d7849fcd4931da6cc56f411",
+      "result": "Auditoria P5 recebida. Prontidão inicial documental suficiente no alcance, global condicionada com retenções locais. Nenhuma insuficiência indispensável inicial demonstrada. 59 páginas e 42 evidências reconferidas por blob na árvore atual. Sem nova produção ou jogo.",
       "delivery": {
-        "review_cut": "8372f8e3508405108c929c6f61a7d5ad1fd3c51e",
+        "review_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
         "products": [
           {
-            "path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/REGISTRO.md",
-            "git_blob": "123d822aef09390ee680fb7d9401483891614fdc"
+            "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MATRIZ-PRONTIDAO.json",
+            "git_blob": "33a25cd32f90b27f999bd1ce0e69e8cc9be07395"
           },
           {
-            "path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/MANIFESTO-ATIVOS.json",
-            "git_blob": "a5a1e1b6d93bc6b6bf215567e3c39bfbdd3d6dd5"
+            "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/PARECER-PRONTIDAO.md",
+            "git_blob": "9afc1284b4d056a558a88ae3331c2711b35b9ff7"
           },
           {
-            "path": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/MATRIZ-RESIDUAL.md",
-            "git_blob": "f4f614128da07c36e74d6bddb9ae25a6e03a5d10"
+            "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MANIFESTO-DEVOLUCAO.json",
+            "git_blob": "5290a79ec84e5c78c903d68a3a9cce44150e25f9"
+          },
+          {
+            "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/REGISTRO.md",
+            "git_blob": "58ea76564e26d0c27d7849fcd4931da6cc56f411"
           }
         ],
-        "new_files": 0,
-        "current_files": 0,
-        "partial": true,
-        "accepted_for_integration": false,
-        "manifest": "preparacao/producao/integracoes/V-18-ILUSTRADOR-R01/MANIFESTO-ATIVOS.json",
-        "manifest_git_blob": "a5a1e1b6d93bc6b6bf215567e3c39bfbdd3d6dd5"
+        "accepted_for_integration": true,
+        "partial": false,
+        "scope": "entrega da auditoria P5, não prontidão incondicional",
+        "matrix_units": 59,
+        "initial_blockers_demonstrated": 0,
+        "manifest": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MANIFESTO-DEVOLUCAO.json",
+        "manifest_git_blob": "5290a79ec84e5c78c903d68a3a9cce44150e25f9"
       },
       "central_receipt": {
-        "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/RECEPCAO-IV-19.json",
-        "source_cut": "8372f8e3508405108c929c6f61a7d5ad1fd3c51e",
-        "previous_state": "devolvida_por_bloqueio_tecnico"
+        "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/RECEPCAO-IV-20.json",
+        "source_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+        "previous_state": "devolvida_a_central"
       }
     },
     "reconciliation_reservations": [
@@ -486,7 +469,7 @@
         }
       }
     ],
-    "preparation_rule": "IV-19: retomada visual recebida e encerrada sem novo ativo. Única reserva V-20-AUDITORIA-R01 para auditoria final P5 e parecer de prontidão por alcance, sem homologação ou narração. Não repetir produção, exigir arte ornamental, refazer provas de XP ou alterar ficha. Ressalvas materiais e dependências locais preservadas; direção recebe e decide.",
+    "preparation_rule": "IV-20: P5 recebida e preparação inicial homologada tecnicamente no alcance auditado, com retenções locais. Única reserva VI-21-PREPARACAO-R01 para preparação da primeira sessão e conferência operacional pelo Mestre particular, sem narrar, abrir sessão ou obter autorização tácita. Não repetir preparação geral. Central recebe antes da autorização expressa de início pelo árbitro.",
     "reservation_history": [
       {
         "id": "IV-INT-R02",
@@ -1240,6 +1223,57 @@
           "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/RECEPCAO-IV-19.json",
           "source_cut": "8372f8e3508405108c929c6f61a7d5ad1fd3c51e",
           "previous_state": "devolvida_por_bloqueio_tecnico"
+        }
+      },
+      {
+        "id": "V-20-AUDITORIA-R01",
+        "owner": "Auditor P5 — prontidão integral e condições locais",
+        "state": "encerrada",
+        "date": "2026-12-06",
+        "base_revision": "8372f8e3508405108c929c6f61a7d5ad1fd3c51e",
+        "scope": "Auditoria final P5/20 da preparação publicada, da suficiência material e das condições locais; parecer fundamentado à central, sem homologação, abertura ou nova produção geral.",
+        "authorization": "governanca/direcao/PROMPT-V-20-AUDITORIA-R01.md",
+        "exclusive_path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/",
+        "environment": "Chat padrão; Work somente operação indispensável concretamente bloqueada e ambiente comprovadamente apto.",
+        "dependency_gate": "R07 e V-19-INT-R01 recebidas; V-18-ILUSTRADOR-R01 encerrada por bloqueio de geração. Ausência ornamental não é veto; retenções indispensáveis são avaliadas pelo alcance e fonte. Deliberações vigentes. Sem prova numérica antiga, sem nova consulta de ficha por rotina.",
+        "record_path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/REGISTRO.md",
+        "date_closed": "2026-12-07",
+        "source_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+        "returned_to": "central de direção",
+        "record_git_blob": "58ea76564e26d0c27d7849fcd4931da6cc56f411",
+        "result": "Auditoria P5 recebida. Prontidão inicial documental suficiente no alcance, global condicionada com retenções locais. Nenhuma insuficiência indispensável inicial demonstrada. 59 páginas e 42 evidências reconferidas por blob na árvore atual. Sem nova produção ou jogo.",
+        "delivery": {
+          "review_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+          "products": [
+            {
+              "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MATRIZ-PRONTIDAO.json",
+              "git_blob": "33a25cd32f90b27f999bd1ce0e69e8cc9be07395"
+            },
+            {
+              "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/PARECER-PRONTIDAO.md",
+              "git_blob": "9afc1284b4d056a558a88ae3331c2711b35b9ff7"
+            },
+            {
+              "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MANIFESTO-DEVOLUCAO.json",
+              "git_blob": "5290a79ec84e5c78c903d68a3a9cce44150e25f9"
+            },
+            {
+              "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/REGISTRO.md",
+              "git_blob": "58ea76564e26d0c27d7849fcd4931da6cc56f411"
+            }
+          ],
+          "accepted_for_integration": true,
+          "partial": false,
+          "scope": "entrega da auditoria P5, não prontidão incondicional",
+          "matrix_units": 59,
+          "initial_blockers_demonstrated": 0,
+          "manifest": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MANIFESTO-DEVOLUCAO.json",
+          "manifest_git_blob": "5290a79ec84e5c78c903d68a3a9cce44150e25f9"
+        },
+        "central_receipt": {
+          "path": "preparacao/producao/integracoes/VI-21-PREPARACAO-R01/RECEPCAO-IV-20.json",
+          "source_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+          "previous_state": "devolvida_a_central"
         }
       }
     ],
@@ -8788,8 +8822,7 @@
     "unidades_de_trabalho": 50
   },
   "subsequent_not_released": [
-    17,
-    21
+    17
   ],
   "support_reservations": [
     {

@@ -169,3 +169,7 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Recepção da retomada visual e auditoria final — 06/12/2026
 
 [Recepção IV-19](LOTE-IV-19-RECEBIMENTO.md) encerra V-18-ILUSTRADOR-R01 por bloqueio técnico anterior ao render, zero novos ativos. Acervo anterior preservado; não renovar ensaio sem capacidade concreta. [V-20-AUDITORIA-R01](PROMPT-V-20-AUDITORIA-R01.md) é única reserva da etapa 20/P5, para parecer de prontidão por alcance, integralidade e condições locais sob deliberações vigentes. Chat padrão; não reabrir decisões ou exigir arte ornamental/prova matemática antiga. Central recebe e decide; etapa 21, homologação e jogo não liberados.
+
+## Recepção de P5 e passagem limitada à etapa 21 — 07/12/2026
+
+[Recepção IV-20](LOTE-IV-20-RECEBIMENTO.md) encerra a auditoria; [homologação técnica documental da preparação](../atos/homologacao-tecnica-preparacao-2026-12-07.md) no alcance auditado, global sob condições e retenções locais. [VI-21-PREPARACAO-R01](PROMPT-VI-21-PREPARACAO-R01.md) única reserva de preparação da primeira sessão, pelo Mestre particular em Chat. Conferir condições reais de execução sem repetir produção e sem abrir sessão ou narrar. O retorno à central antecede a autorização expressa do árbitro para jogar; homologação técnica não a substitui.

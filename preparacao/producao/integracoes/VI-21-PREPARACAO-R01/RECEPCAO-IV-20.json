@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "kind": "recepcao-auditoria-p5-homologacao-documental-e-reserva-etapa21",
+  "date": "2026-12-07",
+  "source_cut": "59afc2b6d7970e5b070524d7e602b9d480e8ce0b",
+  "source_tree": "29f0aeb0b863bebcee5dccd8f2f3dbb5debf66e0",
+  "previous_authorization": "de04867d936a1de1ff6368a1563120c8ca19bf81",
+  "returned_reservation": "V-20-AUDITORIA-R01",
+  "products": [
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MATRIZ-PRONTIDAO.json",
+      "git_blob": "33a25cd32f90b27f999bd1ce0e69e8cc9be07395"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/PARECER-PRONTIDAO.md",
+      "git_blob": "9afc1284b4d056a558a88ae3331c2711b35b9ff7"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/MANIFESTO-DEVOLUCAO.json",
+      "git_blob": "5290a79ec84e5c78c903d68a3a9cce44150e25f9"
+    },
+    {
+      "path": "preparacao/producao/integracoes/V-20-AUDITORIA-R01/REGISTRO.md",
+      "git_blob": "58ea76564e26d0c27d7849fcd4931da6cc56f411"
+    }
+  ],
+  "compare": {
+    "commits": 2,
+    "paths": 4,
+    "added": 3,
+    "modified": 1,
+    "preserved": "todos os demais caminhos"
+  },
+  "verification": {
+    "tree_entries": 1997,
+    "tree_truncated": false,
+    "matrix_units_matched": 59,
+    "manifest_evidence_matched": 42,
+    "prior_receipt_blob": "edee32cbce2777394dd8e71547bb68bcb8c97e9f",
+    "producer_report": {
+      "queue_products": 271,
+      "checkpoints": 45,
+      "publication_targets": 66,
+      "initial_indispensable_blockers_demonstrated": 0
+    },
+    "scope": "conferência central de blobs/evidências e parecer, não repetição da auditoria material ou testes de serviços"
+  },
+  "decision": "Receber P5; homologar tecnicamente a preparação documental no alcance examinado e condições preservadas. Não homologar execução futura de serviços nem autorizar jogo. Ato distinto da autorização humana do art. 10.4.",
+  "act": "governanca/atos/homologacao-tecnica-preparacao-2026-12-07.md",
+  "next_reservation": "VI-21-PREPARACAO-R01",
+  "game_authorized": false
+}
