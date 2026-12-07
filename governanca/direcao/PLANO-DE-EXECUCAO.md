@@ -155,3 +155,8 @@ A direção conferiu P1-INT-R01, oito frentes integradas e duas parcialmente apr
 ## Produção visual efetiva — IV-16, 06/12/2026
 
 [Autorização IV-16](LOTE-IV-16-AUTORIZACAO.md) e [ordem IV-18-R02](PROMPT-IV-18-PRODUCAO.md). Quatro reservas independentes de produção/reuso de arquivos reais, destinos Drive organizados, SV-2.0/estética C e deliberações vigentes. V-19-DOC-R01 segue em paralelo; não repetir preparação. Central confere e integra/adota material, depois decide publicação operacional, plugins e auditoria. Nenhuma narração.
+
+
+## Recepção dos visuais e documentos; etapa 19 — 06/12/2026
+
+[Recepção IV-17](LOTE-IV-17-RECEBIMENTO.md): 26 arquivos visuais novos (25 vigentes) e sete documentos, devoluções encerradas. [V-19-INT-R01](PROMPT-V-19-INT-R01.md) única reserva técnica Work de adoção visual conforme função, aplicação de textos, constituição/publicação privada de Mestre/Ilustrador e encaminhamento da inserção do Projeto. Retratos/vistas não produzidos por limitação de ferramenta; retomar apenas com capacidade comprovada, sem repetir preparação. Deliberações vigentes; 20–21 e jogo pendentes.
