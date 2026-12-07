@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "reservation": "V-19-INT-R01",
+  "data_da_reserva": "2026-12-06",
+  "projeto": "https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/project",
+  "procedencia_geracao": {
+    "gerador": "renatoemydio/Gerador-de-Campanha",
+    "versao": "5.6.0",
+    "commit": "9553cca49a09e5777e18cf09861cc63b59f3e1f2",
+    "tree": "aa227ac79f873da28617cdc559b9a5f1fccfeb4d",
+    "commit_da_campanha": "030c05100dfc7a75e9110df852564d277bb11261",
+    "manifesto_gerado": "plugins/manifesto-plugins.json",
+    "manifesto_sha256": "c4d784ff4c8950030109ccbf3ea07d25f6c673112f0a8c0d45c1f0b98c68a65e",
+    "fontes_vivas_conferidas": [
+      "configuracao/CONFIGURACAO.md",
+      "configuracao/operacional/INSTRUCOES-PROJETO.md",
+      "governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md",
+      "governanca/direcao/DELIBERACAO-CONDUCAO-ADAPTATIVA-2026-12-06.md"
+    ]
+  },
+  "publicacoes": {
+    "ilustrador": {
+      "nome_exibido": "Ilustrador — O Trono das Cinco Chamas",
+      "publicacao": "confirmada_privada",
+      "recebido_do_publicador": {
+        "plugin_id": "plugins_6b16037234008191a59dbe598e8d4f00",
+        "name": "ilustrador-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+        "description": "Ilustrador específico da campanha O Trono das Cinco Chamas. Consulta a identidade, os documentos e as decisões dessa campanha antes de operar.",
+        "version": "1.0.2",
+        "current_release_id": "pluginrel_6b160373a10c8191aac948114c65fbc8",
+        "scope": "USER",
+        "discoverability": "PRIVATE",
+        "plugin_url": "https://chatgpt.com/plugins/plugins_6b16037234008191a59dbe598e8d4f00",
+        "release_id": "pluginrel_6b160373a10c8191aac948114c65fbc8",
+        "latest_release_id": "pluginrel_6b160373a10c8191aac948114c65fbc8",
+        "status": "created"
+      },
+      "publicado_em": "2026-12-07T00:53:07.629222Z",
+      "diretorio_gerado": "plugins/ilustrador-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+      "zip_gerado": "plugins/ilustrador-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163.zip",
+      "zip_sha256": "a05c08a66491607221c581315d998a5555dc8866a96123fdf4c32a6449017396",
+      "zip_bytes": 32111,
+      "releitura_da_publicacao": {
+        "file_count": 18,
+        "byte_exact": 16,
+        "manifest_format_only": [
+          ".codex-plugin/plugin.json",
+          "plugin.json"
+        ],
+        "archived_bytes_sha256": "e48bf478742efffd7233a289fb5e69838f815ccc0b9bd95eb2bad5dff5cf7de6",
+        "assets_binary_byte_verified": 0
+      },
+      "base": {
+        "name": "ilustrador-dnd-35",
+        "sha256": "4c47893df3063ca3d515151664da6647ebd351699ee42e6796041e90cd0631e9",
+        "version": "1.0.2"
+      },
+      "inventario_historico_da_base": "4bcf9ef2c08aa7cdf33530d93ce9bdbf8eaaa1b91296c2bbeefea652cd29cfbb",
+      "proveniencia_git_blob": "b0170e061934f72498dd77aac1a1780da906354d",
+      "conciliacao_documental_da_base": [],
+      "habilidades_comprovadas_no_pacote": [
+        "auditoria-visual",
+        "cartografia",
+        "cartografia-tatica",
+        "continuidade-visual",
+        "coordenacao-visual",
+        "direcao-artistica",
+        "gestao-acervo",
+        "pesquisa-curadoria",
+        "producao-artistica"
+      ],
+      "dependencias_manifestadas": {
+        "github": {
+          "id": "connector_76869538009648d5b282a4bb21c3d157"
+        }
+      },
+      "sheet_scope": null,
+      "conexoes_visiveis_na_conta": {
+        "github": "Connected na página do plugin"
+      },
+      "instalacao": {
+        "observacao": "Página exibe Try in chat e a ação Uninstall. O plugin aparece como opção no Projeto em Work.",
+        "instalacao_manual_executada_nesta_reserva": false
+      },
+      "utilizacao_no_projeto": {
+        "estado": "disponivel_para_selecao_no_compositor",
+        "ativado_em_conversa_nesta_reserva": false,
+        "verificacao": "Busca pelo título da campanha após recarregar a página do Projeto, com ambos os plugins listados."
+      },
+      "geracao_e_transferencia_de_imagem": {
+        "estado": "pendente_de_verificacao_em_reserva_propria",
+        "app_confirmado": "GitHub",
+        "observacao": "A página lista GitHub e as habilidades. O campo Capabilities mostra Unavailable. A geração e o envio de imagens dependem de comprovação em conversa específica."
+      }
+    },
+    "mestre": {
+      "nome_exibido": "Mestre — O Trono das Cinco Chamas",
+      "publicacao": "confirmada_privada",
+      "recebido_do_publicador": {
+        "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
+        "name": "mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+        "description": "Mestre específico da campanha O Trono das Cinco Chamas. Consulta a identidade, os documentos e as decisões dessa campanha antes de operar.",
+        "version": "0.6.25",
+        "current_release_id": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
+        "scope": "USER",
+        "discoverability": "PRIVATE",
+        "plugin_url": "https://chatgpt.com/plugins/plugins_6b16037c95b48191825de5b795fc1b93",
+        "release_id": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
+        "latest_release_id": "pluginrel_6b16037e653c8191b1449ca6cc530bcf",
+        "status": "created"
+      },
+      "publicado_em": "2026-12-07T00:53:18.395575Z",
+      "diretorio_gerado": "plugins/mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+      "zip_gerado": "plugins/mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163.zip",
+      "zip_sha256": "99964ffdcf84e8fd8ebf8b55e0970df191afe7843251fa535aaf42fe7936fddb",
+      "zip_bytes": 1527213,
+      "releitura_da_publicacao": {
+        "file_count": 29,
+        "byte_exact": 27,
+        "manifest_format_only": [
+          ".codex-plugin/plugin.json",
+          "plugin.json"
+        ],
+        "archived_bytes_sha256": "c6fc3584bb7764f14f24802feeefc82f08617c6ad5f11d63d1f2290d2b64bea3",
+        "assets_binary_byte_verified": 6
+      },
+      "base": {
+        "name": "mestre-dnd-35",
+        "sha256": "41a286f50ffcd228d1967af2c4b8f2753a05f404359f0d20be69fccd4d9a0816",
+        "version": "0.6.25"
+      },
+      "inventario_historico_da_base": "0333639d3414f80e66edec1b305ae8cf26e20a46d715fcae57637c56bd5393b0",
+      "proveniencia_git_blob": "043ee8d4f84b3a3350fab139703db828544d0ca8",
+      "conciliacao_documental_da_base": [
+        {
+          "efetivo": {
+            "bytes": 32958,
+            "sha256": "3d0886d831cf6921e98fd88b7ad9c7062749feb5a13d352a43a8ac5472d0a777"
+          },
+          "historico": {
+            "bytes": 31962,
+            "sha256": "2d47693ff14dcc5d09689e195a63c29c9d3399fb79a23268710e72cd075b6953"
+          },
+          "path": "skills/arbitragem-dnd35/references/ficha-site.md",
+          "revisao_da_atualizacao": "a575145e38d01e6d2416d024b8b1e311eeb3db04",
+          "revisao_do_registro_historico": "6ed01b930a5d2d1e156df0e1ba56f33adc9250d5"
+        },
+        {
+          "efetivo": {
+            "bytes": 6115,
+            "sha256": "d95649b88c90cd9b40565a9019263de139337026d5b4a6e1e1241c991c3230d1"
+          },
+          "historico": {
+            "bytes": 5890,
+            "sha256": "c8486cb60f1eae5d66c894b005cb460049f0f387242d8da181385f1e53513319"
+          },
+          "path": "skills/mestragem-autonoma/references/recuperacao-da-ficha.md",
+          "revisao_da_atualizacao": "a575145e38d01e6d2416d024b8b1e311eeb3db04",
+          "revisao_do_registro_historico": "6ed01b930a5d2d1e156df0e1ba56f33adc9250d5"
+        }
+      ],
+      "habilidades_comprovadas_no_pacote": [
+        "agencia-de-agentes",
+        "arbitragem-dnd35",
+        "expressao-em-cena",
+        "julgamento-causal",
+        "mestragem-autonoma",
+        "triagem-de-prontidao-e-orientacao",
+        "validacao-de-mestragem"
+      ],
+      "dependencias_manifestadas": {
+        "ficha-campanha": {
+          "id": "asdk_app_sites_74935e4ae4dc8191859346a784471162"
+        },
+        "github": {
+          "id": "connector_76869538009648d5b282a4bb21c3d157"
+        }
+      },
+      "sheet_scope": {
+        "adapter": "ficha-2.0-conta",
+        "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+        "installation_id": "appgprj_6b12f3b1c5b081919b2becf8804d763f"
+      },
+      "conexoes_visiveis_na_conta": {
+        "github": "Connected na página do plugin",
+        "ficha-campanha": "Gerador de Fichas 2.0 Connected na página do Mestre; vínculo validado no manifesto"
+      },
+      "instalacao": {
+        "observacao": "Página exibe Try in chat e a ação Uninstall. O plugin aparece como opção no Projeto em Work.",
+        "instalacao_manual_executada_nesta_reserva": false
+      },
+      "utilizacao_no_projeto": {
+        "estado": "disponivel_para_selecao_no_compositor",
+        "ativado_em_conversa_nesta_reserva": false,
+        "verificacao": "Busca pelo título da campanha após recarregar a página do Projeto, com ambos os plugins listados."
+      }
+    }
+  },
+  "uso": "No Projeto, abrir Plugins e selecionar Mestre ou Ilustrador pelo nome específico da campanha. O GitHub aparece conectado para ambos e a coleção Ficha 2.0 aparece conectada para o Mestre. Quando uma operação com a ficha exigir acesso de Mestre, usar o código vigente do escopo desta campanha, fora dos documentos e dos pacotes.",
+  "testes_mecanicos_ou_de_narracao": false
+}

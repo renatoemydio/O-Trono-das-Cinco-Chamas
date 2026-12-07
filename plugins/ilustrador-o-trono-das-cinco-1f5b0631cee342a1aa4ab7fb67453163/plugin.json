@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "emydio.renato@gmail.com",
+    "name": "Renato Emydio"
+  },
+  "description": "Ilustrador específico da campanha O Trono das Cinco Chamas. Consulta a identidade, os documentos e as decisões dessa campanha antes de operar.",
+  "extensions": {
+    "com.openai": {
+      "apps": "./.app.json",
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Entertainment",
+        "defaultPrompt": [
+          "Na campanha O Trono das Cinco Chamas, confirme primeiro o vínculo em campanha.json. Faça uma auditoria da cobertura visual desta campanha. Verifique primeiro a Configuração, o Atlas e o SRVC particular; não altere nada ainda.",
+          "Na campanha O Trono das Cinco Chamas, confirme primeiro o vínculo em campanha.json. Prepare as ilustrações necessárias ao próximo horizonte da campanha, respeitando a estética adotada, o Atlas e a proteção dos segredos.",
+          "Na campanha O Trono das Cinco Chamas, confirme primeiro o vínculo em campanha.json. Crie ou revise uma ilustração canônica desta campanha. Consulte antes a identidade, as imagens-matriz e as fontes autorizadas."
+        ],
+        "developerName": "Renato Emydio",
+        "displayName": "Ilustrador — O Trono das Cinco Chamas",
+        "longDescription": "Ilustrador específico da campanha O Trono das Cinco Chamas. Consulta a identidade, os documentos e as decisões dessa campanha antes de operar. Especialista em identidade visual, pesquisa de referências, produção de retratos, ambientes e mapas, continuidade entre versões, cartografia tática e auditoria. Adota exclusivamente a estética e as fontes da campanha ativa; utiliza o Atlas e o SRVC particulares sem instituir cânone nem substituir o Mestre.",
+        "shortDescription": "Ilustrador desta campanha"
+      }
+    }
+  },
+  "keywords": [
+    "D&D 3.5",
+    "RPG",
+    "ilustração",
+    "cartografia",
+    "Atlas",
+    "SRVC",
+    "GitHub",
+    "direção artística",
+    "acervo visual"
+  ],
+  "name": "ilustrador-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+  "version": "1.0.2"
+}
