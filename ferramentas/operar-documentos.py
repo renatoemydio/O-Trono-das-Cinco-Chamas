@@ -5,6 +5,7 @@ from pathlib import Path,PurePosixPath
 import sys
 if __name__=='__main__':sys.dont_write_bytecode=True
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+from corte_conector import active_cut, connector_cut
 from adocao_metodo import ENTRY, committed_file, json_object, prepare_adoption, validate_manifest_edit
 from registro_ids import ROOT as REGISTRY_ROOT, Registry, campaign_for, catalogs, git_blob
 from operar_registro import (ReconciliationPending, package_status, prepare as prepare_v2,
@@ -21,7 +22,8 @@ def safe(root,name):
  dest=root.joinpath(*p.parts)
  if not dest.resolve().is_relative_to(root.resolve()):raise ValueError('Caminho fora da raiz')
  if any(x.is_symlink() for x in [dest,*dest.parents]):raise ValueError('Link simbólico recusado')
- return dest
+ cut=active_cut(root)
+ return cut.file(cut.head,name) if cut is not None else dest
 def page_path(row):
  p=row.get('record_page')
  if not isinstance(p,dict) or not p.get('path'):raise ValueError('Registro sem página recuperável')
@@ -36,10 +38,14 @@ def _prepare(root,request):
  for k in ['cause','author','authorization','expected_commit']:
   if not isinstance(request.get(k),str) or not request[k].strip():raise ValueError('Campo obrigatório: '+k)
  if not re.fullmatch('[0-9a-f]{40}',request['expected_commit']):raise ValueError('Commit esperado inválido')
- if not (root/'.git').exists():raise ValueError('Preparação requer repositório Git no commit esperado')
- head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()
- if head!=request['expected_commit']:raise ValueError('Checkout não corresponde ao commit esperado')
- if subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],cwd=root):raise ValueError('Checkout possui alterações não confirmadas')
+ cut=active_cut(root)
+ if cut is not None:
+  head=cut.head
+ else:
+  if not (root/'.git').exists():raise ValueError('Preparação requer Git local ou --corte-conector')
+  head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip()
+  if head!=request['expected_commit']:raise ValueError('Checkout não corresponde ao commit esperado')
+  if subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],cwd=root):raise ValueError('Checkout possui alterações não confirmadas')
  rp=receipt_path(request['cause'],campaign_id); fingerprint=semantic_request(request)
  recovered=recover_receipt(root,rp,request,fingerprint,head)
  if recovered is not None:
@@ -155,6 +161,7 @@ def _prepare(root,request):
      if profile_after!=profile_before:put(profile_path,profile_after)
    put(path,dumps(entry))
   elif kind=='method-adopt':
+   if cut is not None:raise ValueError('A adoção de método exige comprovação histórica pelo Git local')
    if len(request['actions'])!=1:raise ValueError('Adoção de instrumento exige pedido isolado')
    for path,data in prepare_adoption(root,head,campaign_id,action).items():put(path,data)
   elif kind=='document':
@@ -172,7 +179,7 @@ def _prepare(root,request):
   elif kind=='bank':
    bank=action['bank']
    if bank not in BANKS:raise ValueError('Banco inválido')
-   if bank=='identidades' and (root/REGISTRY_ROOT).exists():raise ValueError('Registro v2: usar identity-update/identity-create, nunca o descritor legado')
+   if bank=='identidades' and safe(root,REGISTRY_ROOT).exists():raise ValueError('Registro v2: usar identity-update/identity-create, nunca o descritor legado')
    base,records,pages=load_bank(bank,action['expected_sha256'])
    matches=[index for index,row in enumerate(base['records']) if row['ordinal']==action['ordinal']]
    if len(matches)!=1:raise ValueError('Identidade ambígua')
@@ -186,7 +193,7 @@ def _prepare(root,request):
     raise ValueError('Propriedades incompletas')
    if bank=='numeracao' and props.get('Prefixo')!=prior.get('Prefixo'):
     raise ValueError('Prefixo do registro de numeração não pode ser alterado')
-   if bank=='numeracao' and (root/REGISTRY_ROOT).exists() and any(
+   if bank=='numeracao' and safe(root,REGISTRY_ROOT).exists() and any(
        props.get(k)!=prior.get(k) for k in ['Último emitido','Próximo disponível']):
     raise ValueError('Emissão exige identity-create com fila e identidades no mesmo pacote')
    if any(h.get('cause')==request['cause'] for h in original.get('operational_history',[])):
@@ -263,12 +270,9 @@ def print_result(package,out):
  print(json.dumps(result))
  return 2 if result['status']=='reconciliation_pending' else 0
 
-def main():
- ap=argparse.ArgumentParser();ap.add_argument('--repo',required=True);ap.add_argument('--pedido',required=True);ap.add_argument('--saida',required=True);args=ap.parse_args()
- root=Path(args.repo).resolve();out=Path(args.saida).resolve()
+def prepare_package(root,req,out):
  if out.exists():raise ValueError('Saída já existe')
  if out.is_relative_to(root):raise ValueError('Saída deve ficar fora do repositório')
- req=json.load(open(args.pedido))
  if any(a.get('kind','').startswith('identity-') for a in req.get('actions',[])):
   return print_result(write_package(root,req,out),out)
  try:
@@ -287,4 +291,13 @@ def main():
               tree_elements=elements,files=files,remote_applied=False,**status)
  (out/'pacote-git.json').write_bytes(dumps(package))
  return print_result(package,out)
+
+def main():
+ ap=argparse.ArgumentParser();ap.add_argument('--repo',required=True);ap.add_argument('--pedido',required=True);ap.add_argument('--saida',required=True)
+ ap.add_argument('--corte-conector',help='Manifesto JSON de um corte recuperado pelo conector GitHub')
+ args=ap.parse_args()
+ root=Path(args.repo).resolve();out=Path(args.saida).resolve()
+ req=json.loads(Path(args.pedido).read_bytes())
+ with connector_cut(root,args.corte_conector,req['expected_commit']):
+  return prepare_package(root,req,out)
 if __name__=='__main__':sys.exit(main())

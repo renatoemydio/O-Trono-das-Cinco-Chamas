@@ -10,6 +10,7 @@ import re
 import uuid
 from collections import defaultdict
 from pathlib import Path, PurePosixPath
+from corte_conector import active_cut
 
 ROOT = "controle/identidades/registro.json"
 LEGACY = "controle/identidades/registros.json"
@@ -45,7 +46,8 @@ def safe(root, name):
         raise ValueError("Caminho fora do repositório")
     if any(p.is_symlink() for p in [target, *target.parents]):
         raise ValueError("Link simbólico recusado")
-    return target
+    cut = active_cut(root)
+    return cut.file(cut.head, name) if cut is not None else target
 
 
 def campaign_for(root):

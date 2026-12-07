@@ -9,7 +9,7 @@ from pathlib import Path, PurePosixPath
 if __name__ == "__main__":
     sys.dont_write_bytecode = True
 
-from operar_registro import ReconciliationPending, git_entries, git_evidence
+from operar_registro import ReconciliationPending, git_entries, git_evidence, git_file
 from registro_ids import digest, dumps
 
 ENTRY = "configuracao/entrada-operacional.json"
@@ -80,7 +80,7 @@ def committed_file(root, revision, path, *, optional=False):
     blob = entries.get(path)
     if blob is None:
         raise ValueError(f"Arquivo regular ausente em {revision}: {path}")
-    return git_evidence(root, "cat-file", "blob", blob)
+    return git_file(root, revision, path, blob)
 
 
 def text_field(value):

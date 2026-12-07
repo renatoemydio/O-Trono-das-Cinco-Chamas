@@ -6,6 +6,7 @@ import os
 import re
 import subprocess
 from pathlib import Path, PurePosixPath
+from corte_conector import ConnectorEvidenceMissing, active_cut
 from registro_ids import (ROOT, Registry, build, campaign_for, catalogs, code_parts,
                           digest, dumps, git_blob, safe, semantic, validate_rows, identity_locators, navigation_entries)
 from indices_particionados import build_index, project_identity_index
@@ -51,6 +52,9 @@ def git_evidence(root, *args):
 
 
 def git_entries(root, revision, paths):
+    cut = active_cut(root)
+    if cut is not None:
+        return cut.entries(revision, paths)
     raw = git_evidence(root, "ls-tree", "-z", "--full-tree", revision, "--",
                        *(f":(literal){path}" for path in paths))
     entries = {}
@@ -61,6 +65,26 @@ def git_entries(root, revision, paths):
             regular = kind == b"blob" and mode in (b"100644", b"100755")
             entries[os.fsdecode(path)] = blob.decode("ascii") if regular else None
     return entries
+
+
+def git_file(root, revision, path, blob):
+    cut = active_cut(root)
+    if cut is not None:
+        return cut.file(revision, path).read_bytes()
+    return git_evidence(root, "cat-file", "blob", blob)
+
+
+def receipt_introductions(root, base, head, path):
+    cut = active_cut(root)
+    if cut is not None:
+        yield from cut.introductions(path)
+        return
+    history = git_evidence(root, "log", "--full-history", "--diff-filter=A", "--no-renames",
+                           "--no-notes", "--no-show-signature", "--no-decorate", "--format=%H %P",
+                           f"{base}..{head}", "--", f":(literal){path}").decode("ascii")
+    for line in history.splitlines():
+        revision, *parents = line.split()
+        yield revision, parents
 
 
 def receipt_files(receipt, path):
@@ -88,6 +112,13 @@ def receipt_files(receipt, path):
 
 
 def recover_receipt(root, path, request, fingerprint, head):
+    try:
+        return _recover_receipt(root, path, request, fingerprint, head)
+    except ConnectorEvidenceMissing as exc:
+        raise ReconciliationPending(str(exc)) from exc
+
+
+def _recover_receipt(root, path, request, fingerprint, head):
     if head is None:
         # Fixtures podem preparar um pacote, mas não comprovar sua publicação.
         local = safe(root, path)
@@ -103,7 +134,7 @@ def recover_receipt(root, path, request, fingerprint, head):
         blob = entries[path]
         if blob is None:
             raise ReconciliationPending("recibo na árvore Git deve ser um arquivo regular")
-        raw = git_evidence(root, "cat-file", "blob", blob)
+        raw = git_file(root, head, path, blob)
     try:
         receipt = json.loads(raw)
     except ValueError as exc:
@@ -121,12 +152,8 @@ def recover_receipt(root, path, request, fingerprint, head):
         raise ReconciliationPending("recibo sem histórico Git recuperável")
     base, files = receipt_files(receipt, path)
     # O contrato publica a operação e seu recibo juntos em um commit filho da base.
-    history = git_evidence(root, "log", "--full-history", "--diff-filter=A", "--no-renames",
-                           "--no-notes", "--no-show-signature", "--no-decorate", "--format=%H %P",
-                           f"{base}..{head}", "--", f":(literal){path}").decode("ascii")
     detail = "commit que introduziu o recibo sobre a base declarada não encontrado"
-    for line in history.splitlines():
-        revision, *parents = line.split()
+    for revision, parents in receipt_introductions(root, base, head, path):
         if parents != [base]:
             continue
         entries = git_entries(root, revision, [path, *(f["path"] for f in files)])
@@ -135,7 +162,7 @@ def recover_receipt(root, path, request, fingerprint, head):
         for entry in files:
             name = entry["path"]
             if entries.get(name) == entry["git_blob"]:
-                data = git_evidence(root, "cat-file", "blob", entry["git_blob"])
+                data = git_file(root, revision, name, entry["git_blob"])
                 if len(data) == entry["size_bytes"] and digest(data) == entry["sha256"]:
                     continue
             detail = f"arquivo ausente ou divergente em {revision}: {name}"
@@ -181,7 +208,10 @@ def _prepare(root, request, *, permitir_fixture_sem_git=False):
     rp = receipt_path(request["cause"], campaign_id)
     fingerprint = semantic_request(request)
     head = None
-    if (Path(root) / ".git").exists():
+    cut = active_cut(root)
+    if cut is not None:
+        head = cut.head
+    elif (Path(root) / ".git").exists():
         head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
         if head != request["expected_commit"]:
             raise ValueError("Checkout não corresponde ao commit esperado")
@@ -368,7 +398,10 @@ def _prepare(root, request, *, permitir_fixture_sem_git=False):
                         overlay[name]["entries"][key] = [v for v in values if v.get("path") not in affected_paths]
             changes[overlay_path] = dumps(overlay)
 
-    changed = {p: b for p, b in changes.items() if not safe(root, p).exists() or safe(root, p).read_bytes() != b}
+    if cut is not None:
+        changed = {p: b for p, b in changes.items() if not cut.unchanged(p, b)}
+    else:
+        changed = {p: b for p, b in changes.items() if not safe(root, p).exists() or safe(root, p).read_bytes() != b}
     receipt = dict(schema_version="2.0", kind="rpg.document_receipt", campaign_id=campaign_id,
                    cause=request["cause"], author=request["author"], authorization=request["authorization"],
                    request_sha256=fingerprint, base_commit=request["expected_commit"],
