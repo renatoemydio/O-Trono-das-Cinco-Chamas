@@ -23,3 +23,7 @@ Aplicar CONDUCAO-ADAPTATIVA.md. Selecionar/atualizar situações próximas ao fi
 
 ## Impedimentos e encaminhamento
 A publicação IV-INT-R07 foi processada pelo escritor V2 em Work. Aplicam-se as condições singulares descritas nas páginas proprietárias e a prevalência da deliberação adaptativa. A V-19-INT-R01 integrou os [ativos do Atlas](../atlas/ACERVO-VISUAL.md) no alcance funcional comprovado. A [ordem de armazenamento de 06/12](../governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md) rege seus destinos. Etapas 20–21, homologação e jogo exigem autorização própria. Aparência de Aelar depende do jogador. Ver [manifesto de origem](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/8b361702e0fd299d3e2327492a59f5c3a36bc61f/preparacao/producao/integracoes/IV-INT-R05/MANIFESTO-FINAL.json) e [registro de execução](producao/integracoes/IV-INT-R07/REGISTRO.md). O horizonte não constitui autorização para jogar.
+
+## Atualização localizada de continuidade — SES-000001 / P01-R01
+
+[Complemento investigativo R01](producao/unidades/IV-13-P01/09-COMPLEMENTO-INVESTIGATIVO-SES-000001.md), autorizado em 08/12/2026: cobertura do diálogo e vias investigativas próximas no corte de 21 Eleasis 1372 CV, 17h30. Fonte, cronologia, testemunhos, geografia relacional, motivos, limites e oportunidades conciliados; sem avanço da ficção, promessa de desfecho, nova unidade ou homologação global. Gates mecânicos e condições dos demais recortes permanecem. Retomar apenas o trecho coberto, conforme decisão de Aelar.

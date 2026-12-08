@@ -235,3 +235,7 @@ Conservar os blocos de Atlas já oficiais, recuperar as fichas integrais pinadas
 
 - [Jamna Gleamsilver](entidades/JAMNA-GLEAMSILVER.md)
 - [Lennithon](entidades/LENNITHON.md)
+
+## P01 — complemento localizado de conhecimento, SES-000001
+
+Consultar o [adendo de investigação R01, §§2–4 e 7](../preparacao/producao/unidades/IV-13-P01/09-COMPLEMENTO-INVESTIGATIVO-SES-000001.md) para posições, fontes de conhecimento e limites dos testemunhos no corte preservado. Mesmos referentes de P01, nenhuma nova identidade, ficha ou alteração de capacidade; não confundir AP de preparação, conhecimento de NPC e informação efetivamente revelada ao PJ.
