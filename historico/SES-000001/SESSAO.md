@@ -19,7 +19,9 @@ A abertura constitui a sessão e a base; a transcrição literal será importada
 
 ## CP1 — Transcrição original
 
-**Estado da etapa:** original importado no recorte entregue, com conferência documental e aceite do jogador pendente.
+**Estado da etapa:** aprovado pelo jogador.
+
+O jogador respondeu “Aprovado” em 09/12/2026 à apresentação do CP1 nesta conversa de encerramento. O aceite abrange o original e o corte descritos abaixo.
 
 - Origem e identidade. Arquivo `Sessão 01-20261209-1344.md`, fornecido pelo jogador e exportado pelo ChatGPT Exporter. O cabeçalho identifica a [conversa Sessão 01](https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/c/6b16ab29-c090-83e9-b362-080f936f6924) no Projeto vinculado. A primeira declaração do jogador abre expressamente a primeira sessão. O cabeçalho do exportador identifica o usuário como `Anonymous`.
 - Integridade. [Original](transcricoes/cp1-01/original.md) com 395.278 bytes e 9.568 linhas, SHA-256 `53ed33d73974a6ec6710aeb8e9e8c385d072e0f3ef4697cad03f37e731c0e1c4`. [Metadados da importação](transcricoes/cp1-01/importacao.json) e [recibo documental](../../controle/operacoes/recibos/9aa0a6097b22cda12b6e915efd80567fe0c2cab45643b6f5eaa3f22d10a908f5.json).
@@ -27,3 +29,12 @@ A abertura constitui a sessão e a base; a transcrição literal será importada
 - Corte conferido. Da autorização de abertura à resposta de Henwen à espera declarada por Aelar, nas linhas 9525–9563, em 09/12/2026 segundo o carimbo do exportador. O último marco ficcional explícito anterior à fala está na linha 9523, em 24 Eleasis de 1372 CV, cerca de 19h10. O aceite se refere ao intervalo efetivamente presente na exportação.
 - Imagens. Nas linhas 2728 e 2730, os endereços do exportador devolveram HTTP 403 nesta conferência. Os IDs de arquivo citados correspondem a `image-gen-1.png` e `image-gen-2.png` nos arquivos salvos da sessão. A linha 9352 referencia `Ossington-e-arredores-Aelar-V1.png` por caminho local da conversa, com arquivo homônimo localizado. O original preserva as três referências.
 - Próxima etapa. O aceite expresso de CP1 em mensagem posterior libera CP2, a identificação das mensagens pelas posições efetivamente comprovadas.
+
+## CP2 — Identidades das mensagens
+
+**Estado da etapa:** 522 identidades consolidadas e conferidas, aguardando o aceite do jogador.
+
+- Cobertura. 261 mensagens do jogador e 261 do Mestre, em posições consecutivas de 1 a 522. A ordem é a do [Markdown aprovado no CP1](transcricoes/cp1-01/original.md). A primeira posição corresponde à ordem de abertura. A última corresponde à resposta de Henwen presente no corte aprovado.
+- Referências. De [T-000001](../../controle/identidades/T-000001.md) a [T-000522](../../controle/identidades/T-000522.md). Cada registro aponta à posição, às linhas e à autoria na exportação. A posição e o intervalo de bytes distinguem ocorrências com texto repetido.
+- Prova. Recibos das posições [1 a 98](../../controle/operacoes/recibos/b4045d341745d33c7a5c50f0003840176d864d234e15d49866286c7d0ba4ac71.json), [99 a 196](../../controle/operacoes/recibos/4c38d2d253c4911432fccc0b6c3d310e5324bcb738ff0a97a42f41a07afe8001.json), [197 a 294](../../controle/operacoes/recibos/8c9c6e1a6f678942dcf89e7f022f67181d4a89c6692dff21dcd2cba43800318a.json), [295 a 392](../../controle/operacoes/recibos/fad57b20111b718f44b3e86835eb0d56bd29bb2a74ad2e447cfd39eb9f894a24.json), [393 a 490](../../controle/operacoes/recibos/025cf6217cb342b4568b4d39ec4a40cc6852f71a7bf15257919d8032599d9cf0.json), [491 a 522](../../controle/operacoes/recibos/39a0c8e468c8a149fb713f4eb7d9304680e7fbd42913c3467b47549896ab94ef.json). [Índice por sessão](../../controle/indices/por-sessao.json).
+- Próxima etapa. Após o aceite expresso de CP2, CP3 registra as ocorrências pertinentes com as respectivas mensagens de origem.
