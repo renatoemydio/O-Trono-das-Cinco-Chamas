@@ -32,9 +32,20 @@ O jogador respondeu “Aprovado” em 09/12/2026 à apresentação do CP1 nesta 
 
 ## CP2 — Identidades das mensagens
 
-**Estado da etapa:** 522 identidades consolidadas e conferidas, aguardando o aceite do jogador.
+**Estado da etapa:** aprovado pelo jogador.
+
+O jogador respondeu “Aprovado” em 09/12/2026 à apresentação do CP2 nesta conversa de encerramento. O aceite abrange as 522 mensagens consolidadas.
 
 - Cobertura. 261 mensagens do jogador e 261 do Mestre, em posições consecutivas de 1 a 522. A ordem é a do [Markdown aprovado no CP1](transcricoes/cp1-01/original.md). A primeira posição corresponde à ordem de abertura. A última corresponde à resposta de Henwen presente no corte aprovado.
 - Referências. De [T-000001](../../controle/identidades/T-000001.md) a [T-000522](../../controle/identidades/T-000522.md). Cada registro aponta à posição, às linhas e à autoria na exportação. A posição e o intervalo de bytes distinguem ocorrências com texto repetido.
 - Prova. Recibos das posições [1 a 98](../../controle/operacoes/recibos/b4045d341745d33c7a5c50f0003840176d864d234e15d49866286c7d0ba4ac71.json), [99 a 196](../../controle/operacoes/recibos/4c38d2d253c4911432fccc0b6c3d310e5324bcb738ff0a97a42f41a07afe8001.json), [197 a 294](../../controle/operacoes/recibos/8c9c6e1a6f678942dcf89e7f022f67181d4a89c6692dff21dcd2cba43800318a.json), [295 a 392](../../controle/operacoes/recibos/fad57b20111b718f44b3e86835eb0d56bd29bb2a74ad2e447cfd39eb9f894a24.json), [393 a 490](../../controle/operacoes/recibos/025cf6217cb342b4568b4d39ec4a40cc6852f71a7bf15257919d8032599d9cf0.json), [491 a 522](../../controle/operacoes/recibos/39a0c8e468c8a149fb713f4eb7d9304680e7fbd42913c3467b47549896ab94ef.json). [Índice por sessão](../../controle/indices/por-sessao.json).
 - Próxima etapa. Após o aceite expresso de CP2, CP3 registra as ocorrências pertinentes com as respectivas mensagens de origem.
+
+## CP3 — Ocorrências da sessão
+
+**Estado da etapa:** 55 ocorrências registradas e conferidas, aguardando o aceite do jogador.
+
+- Resultado. De [I-000001](OCORRENCIAS.md#i-000001) a [I-000055](OCORRENCIAS.md#i-000055), sustentadas por 383 mensagens distintas do CP2. O [registro de ocorrências](OCORRENCIAS.md) preserva a autoria dos depoimentos, as ações realizadas e as retificações relevantes.
+- Corte. No acampamento provisório a nordeste da capela, Henwen acaba de responder sobre os recursos de Dyson, Tully e o Cuco. Vesley partiu em reconhecimento. Murdows permanece no abrigo com os cavalos.
+- Prova. [Recibo documental](../../controle/operacoes/recibos/bacf1c5a6b8ba77ff6a3b7532b42914b20939bfd5e79b745b44684eded0944d7.json) e [índice por sessão](../../controle/indices/por-sessao.json).
+- Próxima etapa. O aceite expresso do CP3 libera CP4, a conferência da Ficha 2.0 e dos recursos no corte da sessão.

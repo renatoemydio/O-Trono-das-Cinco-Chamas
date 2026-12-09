@@ -16,11 +16,11 @@
       "ordinal": 1,
       "properties": {
         "Classe": "Ocorrências",
-        "Conferência": "fila inicial vazia",
+        "Conferência": "SES-000001/encerramento/cp3; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "I",
-        "Próximo disponível": "1",
+        "Próximo disponível": "56",
         "Situação": "Livre",
-        "Último emitido": "0"
+        "Último emitido": "55"
       },
       "raw_values": null,
       "property_values": {},
@@ -28,7 +28,30 @@
         "source_key": "git:controle/numeracao/I.md",
         "path": "controle/numeracao/I.md"
       },
-      "operational_history": []
+      "operational_history": [
+        {
+          "cause": "SES-000001/encerramento/cp3",
+          "author": "Mestre particular — O Trono das Cinco Chamas",
+          "authorization": "Aceite expresso do CP2 pelo árbitro em 09/12/2026: “Aprovado”. Autoriza CP3.",
+          "expected_commit": "c46801f15bdd96b102ac9ff2782c1c21abc184ab",
+          "before": {
+            "Classe": "Ocorrências",
+            "Conferência": "fila inicial vazia",
+            "Prefixo": "I",
+            "Próximo disponível": "1",
+            "Situação": "Livre",
+            "Último emitido": "0"
+          },
+          "after": {
+            "Classe": "Ocorrências",
+            "Conferência": "SES-000001/encerramento/cp3; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "I",
+            "Próximo disponível": "56",
+            "Situação": "Livre",
+            "Último emitido": "55"
+          }
+        }
+      ]
     },
     {
       "ordinal": 2,

@@ -3,8 +3,8 @@
   "kind": "rpg.identity_registry",
   "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
   "database_id": "rpg:identidades:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
-  "row_count": 597,
-  "max_ordinal": 597,
+  "row_count": 652,
+  "max_ordinal": 652,
   "metadata": {
     "schema_version": "1.0",
     "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
@@ -21,7 +21,7 @@
       "Prova",
       "URL físico"
     ],
-    "row_count": 597
+    "row_count": 652
   },
   "limits": {
     "data_bytes": 262144,
@@ -46,6 +46,13 @@
       "sha256": "0baa2fa24e3f59448ce6778f5fdcd1bec98a37b37d8022232b6946a11596a1e4",
       "prefix": "AVT",
       "rows": 53
+    },
+    {
+      "path": "controle/identidades/manifestos/I.json",
+      "size_bytes": 339,
+      "sha256": "637f3fff4eb83f2eef2ae220637546a2f6d1f53d6225f15e66cb0daad2352cbf",
+      "prefix": "I",
+      "rows": 55
     },
     {
       "path": "controle/identidades/manifestos/NUC.json",
