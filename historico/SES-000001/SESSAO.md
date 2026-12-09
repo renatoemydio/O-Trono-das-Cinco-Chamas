@@ -64,8 +64,19 @@ O jogador aprovou o CP4 em 09/12/2026 e autorizou a conciliação dos efeitos ap
 
 ## CP5 — Conciliação da ficha
 
-**Estado da etapa:** ficha conciliada e relida na revisão 46, com aceite do CP5 pendente.
+**Estado da etapa:** aprovado pelo jogador.
 
-- Resultado. Aelar atingiu 2.350 XP e permanece ranger de nível 2. A ficha passou a registrar 243 PO e 9 PP, 10 rações, o cavalo e seus equipamentos e a posse do cajado de Henwen. A carga pessoal aguarda a confirmação do peso do cajado.
-- Prova. [Relatório da conciliação](CONCILIACAO-FICHA-CP5.md) e [recibo documental](../../controle/operacoes/recibos/17c083044f114b0691bc9a0718a67de9cc29707912dac8078c333a160e7d59ec.json).
-- Próxima etapa. O aceite expresso do CP5 libera o CP6, relativo às consequências e aos processos da sessão.
+O jogador aprovou o CP5 em 09/12/2026 e determinou a inclusão do peso típico do cajado na ficha para fins de cálculo de carga.
+
+- Resultado. O cotejo da sessão consolidou 2.350 XP no nível 2 de ranger, 243 PO e 9 PP, 10 rações, a montaria e seu equipamento e a posse do cajado. A retificação de peso foi gravada e relida na revisão 47. O cajado passou a registrar 2,5 kg, e a ficha calculou 42,145 kg de carga pessoal, faixa média.
+- Prova. [Relatório da conciliação e retificação](CONCILIACAO-FICHA-CP5.md) e [recibo documental da conciliação inicial](../../controle/operacoes/recibos/17c083044f114b0691bc9a0718a67de9cc29707912dac8078c333a160e7d59ec.json). A operação e os hashes da revisão 47 constam na retificação.
+- Encaminhamento. O aceite expresso de CP5 liberou o CP6.
+
+## CP6 — Consequências da sessão
+
+**Estado da etapa:** consequências e processos registrados no corte aprovado, com aceite do CP6 pendente.
+
+- Corte preservado. A Sessão 01 chega ao último depoimento de Henwen no acampamento provisório, pouco depois das 19h10 de 24 Eleasis de 1372 CV. Vesley está em reconhecimento, Henwen está sob guarda e Murdows permanece no abrigo com as montarias.
+- Resultado. Foram registrados os desfechos confirmados, a situação das duas aventuras atingidas, os agentes, os processos em curso e a incumbência de Vesley. Os registros conservam o último marco comprovado de cada processo.
+- Prova. [Consequências da sessão](CONSEQUENCIAS-CP6.md), [processos de Ossington](../../nucleos/processos/P01-OSSINGTON.md), [incumbência pontual](../../preparacao/TAREFAS-PONTUAIS-P01.md) e [recibo documental](../../controle/operacoes/recibos/9f6683ca06e767d6848053fb378394f8f364ba8a69146df7ea9365f95f817bf5.json).
+- Próxima etapa. O aceite expresso do CP6 libera o CP7, a cópia do corte e da trilha de encerramento.

@@ -36,4 +36,10 @@ A leitura da revisão 44 foi feita antes da entrega por Meron. A última aplica�
 - Vínculos das novas entradas da ficha. Cavalo `item-e61030e5a7641dcd9c81`, sela `item-41bf4ec3b9bd690f0d5f`, freio e rédeas `item-a77514cf1638ba924b1e`, alimentação `item-8129303a21c61315a925` e cajado `item-bcf815e9e41cb9671d3a`.
 - Continua aplicável a ressalva sobre a recuperação integral dos valores da revisão 11, cuja identidade e prova de abertura constam em [SESSAO](SESSAO.md#base-inicial-de-consolidação-da-ficha).
 
-O CP5 aguarda o aceite expresso do jogador. Seu aceite libera o CP6, que trata das consequências e dos processos da sessão.
+O jogador aprovou o CP5 em 09/12/2026, com a retificação abaixo, e liberou o CP6.
+
+## Retificação do peso do cajado
+
+Em 09/12/2026, o jogador aprovou o CP5 e determinou que o cajado tivesse o peso lançado na ficha para o cálculo de carga. Foi aplicado **2,5 kg**, peso típico do cajado no *Livro do Mestre 3.5*, p. 243, seção Cajados, Descrição Física. O valor foi adotado para o cálculo, dispensada pesagem individual em cena. O motor passou a calcular **42,145 kg**, na faixa **média**, com deslocamento terrestre de **6 m**. O peso ocupa o campo próprio do item `item-bcf815e9e41cb9671d3a`.
+
+A Ficha 2.0 gravou da revisão 46 para a **47** e confirmou a mesma operação e os mesmos bytes na releitura. Operação `9e64b17f-6cd1-44e0-9783-0a4ea7f28b02`, SHA-256 comprimido `dc9353be1891c2db7c1d4353dbde1f7f8f66159e31aa5d4e124257f51f1415ac`, SHA-256 descomprimido `3c3f30f2f9dc4b14d05c2c6aee24ebe699e4cab2a0414e1db2129a553c56a608`. O cálculo usou o mesmo motor da conciliação inicial. O [Histórico da sessão](SESSAO.md#cp5--conciliação-da-ficha) registra o aceite.
