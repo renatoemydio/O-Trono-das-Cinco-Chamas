@@ -85,8 +85,19 @@ O jogador respondeu “Aprovado” em 09/12/2026 à apresentação do CP6, liber
 
 ## CP7 — Cópia documental do encerramento
 
-**Estado da etapa:** cópia gravada e verificada, com aceite do CP7 pendente.
+**Estado da etapa:** aprovado pelo jogador.
+
+O jogador respondeu “Tá aprovado” em 09/12/2026 à apresentação do CP7, liberando a auditoria do CP8.
 
 - Resultado. A cópia do corte e da trilha da Sessão 01 foi arquivada em RPG/O Trono das Cinco Chamas/Sessões. O ZIP tem 658 entradas, com as 522 mensagens, 55 ocorrências e doze recibos entre os registros conferidos.
 - Prova. [SES-000001-CP7-77ec4b4.zip](https://drive.google.com/file/d/1Gn3b2q0Jp6FnEnB3ygDbbq3oywUZFBHw/view?usp=drivesdk), [relatório da cópia e dos hashes](COPIA-CP7.md) e [recibo documental](../../controle/operacoes/recibos/c53dd1d10985a41c50d71d413127db38809bdeaee92e3b025bb000117c2c41b5.json).
-- Próxima etapa. O aceite expresso do CP7 libera o CP8, a auditoria das provas e dependências.
+- Encaminhamento. [Auditoria do CP8](AUDITORIA-CP8.md).
+
+## CP8 — Auditoria do encerramento
+
+**Estado da etapa:** auditoria concluída, com aceite do CP8 pendente.
+
+- Resultado. Verificados os 13 recibos e os 1.993 alvos nas revisões correspondentes, a identidade e a sequência do original, a conciliação da ficha, a cópia recuperada e as dependências do corte.
+- Ressalvas. Abertura da revisão 11 identificada por hash, com valores detalhados fora da trilha recuperada. Duas imagens com erro HTTP 403 documentado no CP1. As ressalvas delimitam o escopo da prova.
+- Prova. [Auditoria do CP8](AUDITORIA-CP8.md) e [recibo documental](../../controle/operacoes/recibos/4e0707ff66884ccc019d0e23208517e8de2d425827e23bde24214f3968ab5491.json).
+- Próxima etapa. O aceite expresso do CP8 libera o CP9, registro do marco de retomada, cobertura e pendências.
