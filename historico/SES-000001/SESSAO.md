@@ -127,6 +127,6 @@ Em 09/12/2026, o jogador aprovou o recibo e autorizou gravar e conferir o encerr
 
 ## CP11 — Continuidade temporal
 
-**Estado da etapa:** pendente de autorização própria.
+**Estado da etapa:** concluído em 09/12/2026 após autorização expressa de Renato. O corte ficcional é o mesmo do encerramento. O [registro da continuidade](CONTINUIDADE-TEMPORAL-CP11.md) documenta a revisão até esse ponto e o [encaminhamento de preparação](../../preparacao/ENCAMINHAMENTO-CONTINUIDADE-SES-000001.md) indica a cobertura localizada para a próxima ação que dela dependa. [Recibo do CP11](../../controle/operacoes/recibos/ed0d8eea8ffcb230e0adb7a53a684ddee3f04262eda7bdc8b271d56e6a09b1d7.json).
 
 Ponto de partida e dependências no [marco de retomada](MARCO-RETOMADA-CP9.md) e nas [consequências da sessão](CONSEQUENCIAS-CP6.md). [Ato de adoção](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md) · [Procedimento de continuidade](../../configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md)
