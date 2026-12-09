@@ -27,3 +27,7 @@ A publicação IV-INT-R07 foi processada pelo escritor V2 em Work. Aplicam-se as
 ## Atualização localizada de continuidade — SES-000001 / P01-R01
 
 [Complemento investigativo R01](producao/unidades/IV-13-P01/09-COMPLEMENTO-INVESTIGATIVO-SES-000001.md), autorizado em 08/12/2026: cobertura do diálogo e vias investigativas próximas no corte de 21 Eleasis 1372 CV, 17h30. Fonte, cronologia, testemunhos, geografia relacional, motivos, limites e oportunidades conciliados; sem avanço da ficção, promessa de desfecho, nova unidade ou homologação global. Gates mecânicos e condições dos demais recortes permanecem. Retomar apenas o trecho coberto, conforme decisão de Aelar.
+
+
+## Atualização localizada de continuidade — SES-000001 / P01-R02
+[Complemento tático da capela](producao/unidades/IV-13-P01/10-COMPLEMENTO-TATICO-CAPELA-SES-000001.md): fechamento das dependências mecânicas e geométricas imediatas no marco de 24 Eleasis 1372 CV, crepúsculo, antes da primeira rodada. Iniciativa de Aelar 16 preservada; nenhuma resolução, efeito, XP ou alteração do relógio/ficha. Retomar pelo comando do jogador; demais recortes e retenções permanecem.

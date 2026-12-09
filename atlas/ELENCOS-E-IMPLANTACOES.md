@@ -239,3 +239,7 @@ Conservar os blocos de Atlas já oficiais, recuperar as fichas integrais pinadas
 ## P01 — complemento localizado de conhecimento, SES-000001
 
 Consultar o [adendo de investigação R01, §§2–4 e 7](../preparacao/producao/unidades/IV-13-P01/09-COMPLEMENTO-INVESTIGATIVO-SES-000001.md) para posições, fontes de conhecimento e limites dos testemunhos no corte preservado. Mesmos referentes de P01, nenhuma nova identidade, ficha ou alteração de capacidade; não confundir AP de preparação, conhecimento de NPC e informação efetivamente revelada ao PJ.
+
+
+## P01 — complemento tático localizado, SES-000001 / R02
+[Adendo R02](../preparacao/producao/unidades/IV-13-P01/10-COMPLEMENTO-TATICO-CAPELA-SES-000001.md) §§2–4: implantação da capela, blocos e deltas conferidos de seus ocupantes e dos aliados; Thorek, anão guarda já introduzido na sessão, recebe bloco de NPC para campos antes indefinidos, sem duplicar identidade nem criar ficha na coleção. Os dados do original jogado prevalecem se posteriormente demonstrados.
