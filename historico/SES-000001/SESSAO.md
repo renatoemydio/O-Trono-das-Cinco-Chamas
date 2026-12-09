@@ -74,9 +74,19 @@ O jogador aprovou o CP5 em 09/12/2026 e determinou a inclusão do peso típico d
 
 ## CP6 — Consequências da sessão
 
-**Estado da etapa:** consequências e processos registrados no corte aprovado, com aceite do CP6 pendente.
+**Estado da etapa:** aprovado pelo jogador.
+
+O jogador respondeu “Aprovado” em 09/12/2026 à apresentação do CP6, liberando a cópia documental no CP7.
 
 - Corte preservado. A Sessão 01 chega ao último depoimento de Henwen no acampamento provisório, pouco depois das 19h10 de 24 Eleasis de 1372 CV. Vesley está em reconhecimento, Henwen está sob guarda e Murdows permanece no abrigo com as montarias.
 - Resultado. Foram registrados os desfechos confirmados, a situação das duas aventuras atingidas, os agentes, os processos em curso e a incumbência de Vesley. Os registros conservam o último marco comprovado de cada processo.
 - Prova. [Consequências da sessão](CONSEQUENCIAS-CP6.md), [processos de Ossington](../../nucleos/processos/P01-OSSINGTON.md), [incumbência pontual](../../preparacao/TAREFAS-PONTUAIS-P01.md) e [recibo documental](../../controle/operacoes/recibos/9f6683ca06e767d6848053fb378394f8f364ba8a69146df7ea9365f95f817bf5.json).
-- Próxima etapa. O aceite expresso do CP6 libera o CP7, a cópia do corte e da trilha de encerramento.
+- Encaminhamento. [Cópia documental verificada no CP7](COPIA-CP7.md).
+
+## CP7 — Cópia documental do encerramento
+
+**Estado da etapa:** cópia gravada e verificada, com aceite do CP7 pendente.
+
+- Resultado. A cópia do corte e da trilha da Sessão 01 foi arquivada em RPG/O Trono das Cinco Chamas/Sessões. O ZIP tem 658 entradas, com as 522 mensagens, 55 ocorrências e doze recibos entre os registros conferidos.
+- Prova. [SES-000001-CP7-77ec4b4.zip](https://drive.google.com/file/d/1Gn3b2q0Jp6FnEnB3ygDbbq3oywUZFBHw/view?usp=drivesdk), [relatório da cópia e dos hashes](COPIA-CP7.md) e [recibo documental](../../controle/operacoes/recibos/c53dd1d10985a41c50d71d413127db38809bdeaee92e3b025bb000117c2c41b5.json).
+- Próxima etapa. O aceite expresso do CP7 libera o CP8, a auditoria das provas e dependências.
