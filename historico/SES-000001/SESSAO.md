@@ -106,9 +106,19 @@ O jogador respondeu “aprovado” em 09/12/2026 à auditoria do CP8, liberando 
 
 ## CP9 — Marco de retomada
 
-**Estado da etapa:** marco registrado e aceite do CP9 pendente.
+**Estado da etapa:** aprovado pelo jogador.
+
+Em 09/12/2026, o jogador aprovou expressamente o CP9 e autorizou apresentar a proposta de recibo do CP10.
 
 - Marco. A Sessão 01 para em 24 Eleasis de 1372 CV, pouco depois das 19h10, no acampamento a nordeste da Capela dos Nove Deuses. O corte termina logo após a resposta de Henwen a Thilvara. Vesley está em reconhecimento, e Thorek mantém a guarda.
 - Resultado. Registrados o ponto de retomada, as incumbências e as dependências de cobertura para a continuidade de Ossington, com as ressalvas documentais do CP8.
 - Prova. [Marco detalhado de retomada](MARCO-RETOMADA-CP9.md) e [recibo documental](../../controle/operacoes/recibos/74bba85dec8b64a53678b7b121d51cb9f02ffb0916fb421c9e6913340035be7c.json).
-- Próxima etapa. O aceite expresso do CP9 libera a apresentação do recibo proposto no CP10, para o aceite final do fechamento.
+- Encaminhamento. [Proposta de recibo do CP10](PROPOSTA-RECIBO-CP10.md).
+
+## CP10 — Proposta de recibo de encerramento
+
+**Estado da etapa:** proposta apresentada e aguardando aceite final.
+
+- Proposta. Encerrar a Sessão 01 no corte de 24 Eleasis de 1372 CV, pouco depois das 19h10, após a resposta de Henwen a Thilvara, e fixar a consolidação de Aelar na revisão 47 da Ficha 2.0, com as ressalvas explicitadas.
+- Prova. [Proposta de recibo de encerramento](PROPOSTA-RECIBO-CP10.md) e [recibo documental da publicação da proposta](../../controle/operacoes/recibos/5ffce8c813d5708abf72db1d552c403dea0528460e42f72add52707b11578410.json).
+- Próxima etapa. O aceite final expresso autoriza gravar e reler o fechamento e emitir o recibo efetivo do CP10. O CP11 segue a autorização própria prevista no ato de adoção.
