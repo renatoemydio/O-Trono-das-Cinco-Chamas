@@ -15,4 +15,15 @@
 
 ## Continuidade e fechamento
 
-A abertura constitui a sessão e a base; a transcrição literal será importada do original exportado pelo jogador no encerramento. CP1–CP10 adotados com aceites sequenciais, ainda não iniciados; CP11 posterior ao fechamento e autorização própria. Nenhum fato de jogo ou efeito lançado por este ato. Aguardar atos efetivamente narrados e declarados, preservar o marco inicial até seu avanço legítimo. Causa documental estável: `SES-000001/abertura`.
+A abertura constitui a sessão e a base; a transcrição literal será importada do original exportado pelo jogador no encerramento. Na abertura, CP1–CP10 estavam adotados com aceites sequenciais e ainda aguardavam início. CP11 é posterior ao fechamento e depende de autorização própria. Nenhum fato de jogo ou efeito lançado por este ato. Aguardar atos efetivamente narrados e declarados, preservar o marco inicial até seu avanço legítimo. Causa documental estável: `SES-000001/abertura`.
+
+## CP1 — Transcrição original
+
+**Estado da etapa:** original importado no recorte entregue, com conferência documental e aceite do jogador pendente.
+
+- Origem e identidade. Arquivo `Sessão 01-20261209-1344.md`, fornecido pelo jogador e exportado pelo ChatGPT Exporter. O cabeçalho identifica a [conversa Sessão 01](https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/c/6b16ab29-c090-83e9-b362-080f936f6924) no Projeto vinculado. A primeira declaração do jogador abre expressamente a primeira sessão. O cabeçalho do exportador identifica o usuário como `Anonymous`.
+- Integridade. [Original](transcricoes/cp1-01/original.md) com 395.278 bytes e 9.568 linhas, SHA-256 `53ed33d73974a6ec6710aeb8e9e8c385d072e0f3ef4697cad03f37e731c0e1c4`. [Metadados da importação](transcricoes/cp1-01/importacao.json) e [recibo documental](../../controle/operacoes/recibos/9aa0a6097b22cda12b6e915efd80567fe0c2cab45643b6f5eaa3f22d10a908f5.json).
+- Autoria e ordem. 261 blocos `Prompt` do jogador e 261 blocos `Response` do Mestre, alternados na sequência exportada. Todos os blocos têm conteúdo. A sequência não apresenta marca de truncamento ou de variante. Em 54 pares o carimbo da resposta antecede o do pedido por alguns segundos. A ordem textual da exportação é a referência das posições. O campo de atualização do cabeçalho é posterior à última mensagem presente no arquivo.
+- Corte conferido. Da autorização de abertura à resposta de Henwen à espera declarada por Aelar, nas linhas 9525–9563, em 09/12/2026 segundo o carimbo do exportador. O último marco ficcional explícito anterior à fala está na linha 9523, em 24 Eleasis de 1372 CV, cerca de 19h10. O aceite se refere ao intervalo efetivamente presente na exportação.
+- Imagens. Nas linhas 2728 e 2730, os endereços do exportador devolveram HTTP 403 nesta conferência. Os IDs de arquivo citados correspondem a `image-gen-1.png` e `image-gen-2.png` nos arquivos salvos da sessão. A linha 9352 referencia `Ossington-e-arredores-Aelar-V1.png` por caminho local da conversa, com arquivo homônimo localizado. O original preserva as três referências.
+- Próxima etapa. O aceite expresso de CP1 em mensagem posterior libera CP2, a identificação das mensagens pelas posições efetivamente comprovadas.
