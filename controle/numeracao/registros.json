@@ -295,11 +295,11 @@
       "ordinal": 9,
       "properties": {
         "Classe": "Sessões",
-        "Conferência": "SES-000001/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000002/abertura; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "SES",
-        "Próximo disponível": "2",
+        "Próximo disponível": "3",
         "Situação": "Livre",
-        "Último emitido": "1"
+        "Último emitido": "2"
       },
       "raw_values": null,
       "property_values": {},
@@ -328,6 +328,28 @@
             "Próximo disponível": "2",
             "Situação": "Livre",
             "Último emitido": "1"
+          }
+        },
+        {
+          "cause": "SES-000002/abertura",
+          "author": "Mestre — O Trono das Cinco Chamas",
+          "authorization": "Autorização expressa do jogador e árbitro humano, Renato, em 09/12/2026, no pedido “Registro operacional de abertura da Sessão 02”: “A abertura da Sessão 02 está expressamente autorizada pelo jogador e árbitro humano.” Escopo de abertura e publicação documental no ramo main.",
+          "expected_commit": "f3ce7aca80934d9957fc74533789c6eba1442cba",
+          "before": {
+            "Classe": "Sessões",
+            "Conferência": "SES-000001/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "SES",
+            "Próximo disponível": "2",
+            "Situação": "Livre",
+            "Último emitido": "1"
+          },
+          "after": {
+            "Classe": "Sessões",
+            "Conferência": "SES-000002/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "SES",
+            "Próximo disponível": "3",
+            "Situação": "Livre",
+            "Último emitido": "2"
           }
         }
       ]
