@@ -95,9 +95,20 @@ O jogador respondeu “Tá aprovado” em 09/12/2026 à apresentação do CP7, l
 
 ## CP8 — Auditoria do encerramento
 
-**Estado da etapa:** auditoria concluída, com aceite do CP8 pendente.
+**Estado da etapa:** aprovado pelo jogador.
+
+O jogador respondeu “aprovado” em 09/12/2026 à auditoria do CP8, liberando o registro do marco de retomada no CP9.
 
 - Resultado. Verificados os 13 recibos e os 1.993 alvos nas revisões correspondentes, a identidade e a sequência do original, a conciliação da ficha, a cópia recuperada e as dependências do corte.
 - Ressalvas. Abertura da revisão 11 identificada por hash, com valores detalhados fora da trilha recuperada. Duas imagens com erro HTTP 403 documentado no CP1. As ressalvas delimitam o escopo da prova.
 - Prova. [Auditoria do CP8](AUDITORIA-CP8.md) e [recibo documental](../../controle/operacoes/recibos/4e0707ff66884ccc019d0e23208517e8de2d425827e23bde24214f3968ab5491.json).
-- Próxima etapa. O aceite expresso do CP8 libera o CP9, registro do marco de retomada, cobertura e pendências.
+- Encaminhamento. [Marco de retomada no CP9](MARCO-RETOMADA-CP9.md).
+
+## CP9 — Marco de retomada
+
+**Estado da etapa:** marco registrado e aceite do CP9 pendente.
+
+- Marco. A Sessão 01 para em 24 Eleasis de 1372 CV, pouco depois das 19h10, no acampamento a nordeste da Capela dos Nove Deuses. O corte termina logo após a resposta de Henwen a Thilvara. Vesley está em reconhecimento, e Thorek mantém a guarda.
+- Resultado. Registrados o ponto de retomada, as incumbências e as dependências de cobertura para a continuidade de Ossington, com as ressalvas documentais do CP8.
+- Prova. [Marco detalhado de retomada](MARCO-RETOMADA-CP9.md) e [recibo documental](../../controle/operacoes/recibos/74bba85dec8b64a53678b7b121d51cb9f02ffb0916fb421c9e6913340035be7c.json).
+- Próxima etapa. O aceite expresso do CP9 libera a apresentação do recibo proposto no CP10, para o aceite final do fechamento.
