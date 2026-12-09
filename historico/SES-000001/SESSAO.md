@@ -54,8 +54,18 @@ O jogador afirmou “aprovo o CP3” em 09/12/2026 nesta conversa de encerrament
 
 ## CP4 — Ficha e recursos
 
-**Estado da etapa:** conferido com pendências de conciliação e aguardando o aceite do jogador.
+**Estado da etapa:** aprovado pelo jogador.
+
+O jogador aprovou o CP4 em 09/12/2026 e autorizou a conciliação dos efeitos apurados na ficha de Aelar.
 
 - Resultado. Vínculo oficial confirmado na revisão 45 da ficha de Aelar. Flechas, saúde e equipagem conferidas. Moedas, montaria com seus recursos, rações de viagem e cajado apreendido foram os pontos pendentes registrados.
 - Prova. [Conferência da ficha e dos recursos](CONFERENCIA-FICHA-CP4.md) e [recibo documental](../../controle/operacoes/recibos/0082a6af294eaa4d586b21132e9c77039a5aa7b5f59300eeae242ab2dc5bb81d.json). O relatório delimita a leitura recuperada e a ressalva sobre os valores da revisão de abertura.
-- Próxima etapa. O aceite do CP4 libera CP5, a conciliação de experiência, progressão e companheiros.
+- Encaminhamento. Os efeitos confirmados foram conciliados no [CP5](#cp5--conciliação-da-ficha).
+
+## CP5 — Conciliação da ficha
+
+**Estado da etapa:** ficha conciliada e relida na revisão 46, com aceite do CP5 pendente.
+
+- Resultado. Aelar atingiu 2.350 XP e permanece ranger de nível 2. A ficha passou a registrar 243 PO e 9 PP, 10 rações, o cavalo e seus equipamentos e a posse do cajado de Henwen. A carga pessoal aguarda a confirmação do peso do cajado.
+- Prova. [Relatório da conciliação](CONCILIACAO-FICHA-CP5.md) e [recibo documental](../../controle/operacoes/recibos/17c083044f114b0691bc9a0718a67de9cc29707912dac8078c333a160e7d59ec.json).
+- Próxima etapa. O aceite expresso do CP5 libera o CP6, relativo às consequências e aos processos da sessão.
