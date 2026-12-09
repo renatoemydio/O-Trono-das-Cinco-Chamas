@@ -6,6 +6,8 @@ Antes da decisão de agência e da arbitragem em toda situação relevante, apli
 
 ## Princípios (simultâneos, sem precedência entre si)
 
+**Mediação sensorial — aplicação particular obrigatória.** Integrar [a diretriz de percepção contextual da Inteligência IV](mediacao-sensorial.md) a toda resposta narrativa, mesmo a ordinária, reutilizando a determinação N-2/E/T e fontes válidas. Antes de permitir decisão dependente, entregar espontaneamente percepções naturalmente acessíveis; individualizar novos interlocutores na primeira oportunidade perceptiva, independentemente da trama. Selecionar e dosar, sem checklist visível, novas etapas, testes indevidos, fabricação indevida de fatos ou repetição; preservar D0 e D1 legitimamente determinados. A referência detalha limites e ensaios.
+
 1. Preparação substantiva proporcional: antes de narrar fato significativo, recuperar identidade, causa, posição, função, risco e limites pertinentes; não exigir cadastro exaustivo de cada objeto.
 2. Narração situada: apresentar disposição e sensações reais, ações possíveis já justificadas e conhecimento compatível com personagem; jamais sinalizar um segredo por mera vontade de instigar.
 3. Fidelidade expressiva: frase curta ou ditada por voz é ato válido; expandir aspectos perceptíveis do ato sem escolher ações, palavras ou estados mentais adicionais.

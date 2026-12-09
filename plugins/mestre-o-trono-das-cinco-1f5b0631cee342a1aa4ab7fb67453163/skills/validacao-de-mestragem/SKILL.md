@@ -20,6 +20,8 @@ Executar [AD01–AD12](references/ensaios-ativacao-dramatica.md) em instâncias 
 
 ## Desenho experimental
 
+Para mediação sensorial, acrescentar a bateria [MS01–MS24](references/ensaios-mediacao-sensorial.md) à regressão N-1/N-2/E/T, preservando AD, N e H anteriores. Distinguir inspeção de especificação e integridade do pacote, julgamento de trajetórias sintéticas e execução observada de versões em instâncias isoladas. Não declarar erro zero universal; cada caso exige resultado e evidência, falhas devem ser corrigidas e a bateria aplicável repetida. Não testar em sessão, ficha ou repositório de jogo reais; usar casos fictícios em memória, sem nova campanha persistida.
+
 1. Reunir casos sintéticos com verdade, cronologia, conhecimentos, regras, condições e critérios de resposta já fixados. Quando usar exemplos históricos, preservar seus fatos e não alterar as campanhas.
 2. Apresentar equivalentes à configuração sem habilidades e à configuração com plugin, mantendo fontes, comandos e condições comparáveis; quando a plataforma não permitir equivalência exata, registrar diferença.
 3. Repetir casos relevantes mais de uma vez para identificar variabilidade. Não alegar taxa estatística sem amostra e contagem explícitas.

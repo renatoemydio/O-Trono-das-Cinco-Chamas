@@ -255,6 +255,53 @@
         "behavioral_homologation": false
       },
       "scope": "somente Mestre particular; nenhuma alteração de ficha, Histórico, sessão, base geral ou outro plugin"
+    },
+    "2026-12-08-mediacao-sensorial": {
+      "mestre": {
+        "plugin_id": "plugins_6b16037c95b48191825de5b795fc1b93",
+        "version": "0.6.28",
+        "release_id": "pluginrel_6b189cd2a1d88191b63b9170c12cfaff",
+        "read_back_verified": true,
+        "previous_version": "0.6.27",
+        "previous_release_id": "pluginrel_6b17328164f48191baa11a42bf151aa8",
+        "status": "publicacao_tecnica_privada_confirmada; homologacao_comportamental_pendente"
+      },
+      "proof": "governanca/direcao/CORRECAO-MEDIACAO-SENSORIAL-2026-12-08.md",
+      "source_sync": {
+        "kind": "releitura_textual_da_release_efetiva",
+        "directory": "plugins/mestre-o-trono-das-cinco-1f5b0631cee342a1aa4ab7fb67453163",
+        "changed_files": [
+          ".codex-plugin/plugin.json",
+          "plugin.json",
+          "skills/mestragem-autonoma/references/ativacao-dramatica.md",
+          "skills/mestragem-autonoma/references/mediacao-sensorial.md",
+          "skills/mestragem-autonoma/references/protocolo-narrativo.md",
+          "skills/validacao-de-mestragem/SKILL.md",
+          "skills/validacao-de-mestragem/references/ensaios-mediacao-sensorial.md"
+        ],
+        "text_fingerprints_fnv1a": {
+          ".codex-plugin/plugin.json": "68152532",
+          "plugin.json": "eb1a99d0",
+          "skills/mestragem-autonoma/references/ativacao-dramatica.md": "7accbd87",
+          "skills/mestragem-autonoma/references/mediacao-sensorial.md": "545e5586",
+          "skills/mestragem-autonoma/references/protocolo-narrativo.md": "45506170",
+          "skills/validacao-de-mestragem/SKILL.md": "63f8b44e",
+          "skills/validacao-de-mestragem/references/ensaios-mediacao-sensorial.md": "d5c26bff"
+        },
+        "overlay_sha256": "123ece9d1a4a624f405ab972807d5eebb233fd7edbba370dba4b6f1c39f72316",
+        "historical_zip_and_generation_manifest_preserved": true,
+        "binary_assets": "seis caminhos e tamanhos coincidentes; bytes remotos não comparados"
+      },
+      "validation": {
+        "documental": true,
+        "case_matrix": 24,
+        "text_clause_mutations_detected": 53,
+        "independent_mestragem_runs": 0,
+        "planned_paired_runs_minimum": 240,
+        "planned_long_trajectories_per_release": 3,
+        "behavioral_homologation": false
+      },
+      "scope": "somente Mestre particular; nenhuma alteração de ficha, Histórico, sessão, base geral ou outro plugin"
     }
   }
 }
