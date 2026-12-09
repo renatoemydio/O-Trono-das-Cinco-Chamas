@@ -1,6 +1,6 @@
 # SES-000001 — Primeira sessão
 
-**Estado: aberta.** Campanha O Trono das Cinco Chamas (`1f5b0631-cee3-42a1-aa4a-b7fb67453163`), D&D 3.5, Forgotten Realms. Abertura administrativa em 07/12/2026, por comando expresso do jogador. Mestre particular; jogador único e árbitro humano controla Aelar Valethor.
+**Estado: encerrada.** Fechamento administrativo em 09/12/2026, mediante aceite final do CP10. Campanha O Trono das Cinco Chamas (`1f5b0631-cee3-42a1-aa4a-b7fb67453163`), D&D 3.5, Forgotten Realms. Abertura administrativa em 07/12/2026, por comando expresso do jogador. Mestre particular; jogador único e árbitro humano controla Aelar Valethor.
 
 ## Marco inaugural
 
@@ -115,10 +115,18 @@ Em 09/12/2026, o jogador aprovou expressamente o CP9 e autorizou apresentar a pr
 - Prova. [Marco detalhado de retomada](MARCO-RETOMADA-CP9.md) e [recibo documental](../../controle/operacoes/recibos/74bba85dec8b64a53678b7b121d51cb9f02ffb0916fb421c9e6913340035be7c.json).
 - Encaminhamento. [Proposta de recibo do CP10](PROPOSTA-RECIBO-CP10.md).
 
-## CP10 — Proposta de recibo de encerramento
+## CP10 — Encerramento e recibo efetivo
 
-**Estado da etapa:** proposta apresentada e aguardando aceite final.
+**Estado da etapa:** efetivado após aceite final do jogador.
 
-- Proposta. Encerrar a Sessão 01 no corte de 24 Eleasis de 1372 CV, pouco depois das 19h10, após a resposta de Henwen a Thilvara, e fixar a consolidação de Aelar na revisão 47 da Ficha 2.0, com as ressalvas explicitadas.
-- Prova. [Proposta de recibo de encerramento](PROPOSTA-RECIBO-CP10.md) e [recibo documental da publicação da proposta](../../controle/operacoes/recibos/5ffce8c813d5708abf72db1d552c403dea0528460e42f72add52707b11578410.json).
-- Próxima etapa. O aceite final expresso autoriza gravar e reler o fechamento e emitir o recibo efetivo do CP10. O CP11 segue a autorização própria prevista no ato de adoção.
+Em 09/12/2026, o jogador aprovou o recibo e autorizou gravar e conferir o encerramento da Sessão 01.
+
+- Corte encerrado. 24 Eleasis de 1372 CV, pouco depois das 19h10, no acampamento a nordeste da Capela dos Nove Deuses, após a resposta de Henwen a Thilvara.
+- Consolidação. Aelar Valethor, no vínculo desta sessão com a Ficha 2.0, tem a revisão 47 como estado comprovado no corte. A releitura oficial corroborou sua aplicação e identificou a revisão atual 49, cuja mudança cadastrou posteriormente o local do cavalo na ficha.
+- Provas. [Proposta aprovada](PROPOSTA-RECIBO-CP10.md), [recibo efetivo](RECIBO-ENCERRAMENTO-CP10.md) e [recibo documental da efetivação](../../controle/operacoes/recibos/f1e8adcf9cc2133a1d6a890ca775f1a44a105c6306cfcb9941f4f303b460e910.json). As ressalvas do CP8 integram o recibo efetivo.
+
+## CP11 — Continuidade temporal
+
+**Estado da etapa:** pendente de autorização própria.
+
+Ponto de partida e dependências no [marco de retomada](MARCO-RETOMADA-CP9.md) e nas [consequências da sessão](CONSEQUENCIAS-CP6.md). [Ato de adoção](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md) · [Procedimento de continuidade](../../configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md)
