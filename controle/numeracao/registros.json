@@ -412,11 +412,11 @@
       "ordinal": 13,
       "properties": {
         "Classe": "Mensagens",
-        "Conferência": "SES-000001/encerramento/cp2/posicoes-000295-000392; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000001/encerramento/cp2/posicoes-000393-000490; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "T",
-        "Próximo disponível": "393",
+        "Próximo disponível": "491",
         "Situação": "Livre",
-        "Último emitido": "392"
+        "Último emitido": "490"
       },
       "raw_values": null,
       "property_values": {},
@@ -511,6 +511,28 @@
             "Próximo disponível": "393",
             "Situação": "Livre",
             "Último emitido": "392"
+          }
+        },
+        {
+          "cause": "SES-000001/encerramento/cp2/posicoes-000393-000490",
+          "author": "Mestre particular — O Trono das Cinco Chamas",
+          "authorization": "Aceite expresso do CP1 pelo árbitro em 09/12/2026: “Aprovado”. Autoriza CP2.",
+          "expected_commit": "1f1dd01fb331de57045d34be33d33e6d9aa619d1",
+          "before": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000001/encerramento/cp2/posicoes-000295-000392; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "393",
+            "Situação": "Livre",
+            "Último emitido": "392"
+          },
+          "after": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000001/encerramento/cp2/posicoes-000393-000490; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "491",
+            "Situação": "Livre",
+            "Último emitido": "490"
           }
         }
       ]
