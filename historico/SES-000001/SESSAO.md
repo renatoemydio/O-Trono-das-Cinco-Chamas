@@ -43,9 +43,19 @@ O jogador respondeu “Aprovado” em 09/12/2026 à apresentação do CP2 nesta 
 
 ## CP3 — Ocorrências da sessão
 
-**Estado da etapa:** 55 ocorrências registradas e conferidas, aguardando o aceite do jogador.
+**Estado da etapa:** aprovado pelo jogador.
+
+O jogador afirmou “aprovo o CP3” em 09/12/2026 nesta conversa de encerramento. O aceite se refere às 55 ocorrências registradas.
 
 - Resultado. De [I-000001](OCORRENCIAS.md#i-000001) a [I-000055](OCORRENCIAS.md#i-000055), sustentadas por 383 mensagens distintas do CP2. O [registro de ocorrências](OCORRENCIAS.md) preserva a autoria dos depoimentos, as ações realizadas e as retificações relevantes.
 - Corte. No acampamento provisório a nordeste da capela, Henwen acaba de responder sobre os recursos de Dyson, Tully e o Cuco. Vesley partiu em reconhecimento. Murdows permanece no abrigo com os cavalos.
 - Prova. [Recibo documental](../../controle/operacoes/recibos/bacf1c5a6b8ba77ff6a3b7532b42914b20939bfd5e79b745b44684eded0944d7.json) e [índice por sessão](../../controle/indices/por-sessao.json).
 - Próxima etapa. O aceite expresso do CP3 libera CP4, a conferência da Ficha 2.0 e dos recursos no corte da sessão.
+
+## CP4 — Ficha e recursos
+
+**Estado da etapa:** conferido com pendências de conciliação e aguardando o aceite do jogador.
+
+- Resultado. Vínculo oficial confirmado na revisão 45 da ficha de Aelar. Flechas, saúde e equipagem conferidas. Moedas, montaria com seus recursos, rações de viagem e cajado apreendido foram os pontos pendentes registrados.
+- Prova. [Conferência da ficha e dos recursos](CONFERENCIA-FICHA-CP4.md) e [recibo documental](../../controle/operacoes/recibos/0082a6af294eaa4d586b21132e9c77039a5aa7b5f59300eeae242ab2dc5bb81d.json). O relatório delimita a leitura recuperada e a ressalva sobre os valores da revisão de abertura.
+- Próxima etapa. O aceite do CP4 libera CP5, a conciliação de experiência, progressão e companheiros.
