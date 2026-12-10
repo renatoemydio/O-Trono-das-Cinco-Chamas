@@ -15,3 +15,8 @@ Variantes, cargos ou formas registrados para consulta — sem variante comprovad
 - [Custódias e condições de transição](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/08e4c097ea376a9ba6e135af4c0ab9bff30788ce/preparacao/producao/unidades/IV-12-CENTRAIS/03-CUSTODIAS-E-ESTADOS.md). Consultar o estado aplicável antes de qualquer uso que dependa de recurso, efeito, localização ou ato.
 
 O [índice do Atlas](../INDICE-PERSONAGENS-CENTRAIS.md) localiza o cadastro deste referente. O conhecimento em jogo depende de revelação situada.
+
+
+## Continuidade descritiva R04
+
+A matriz de aparência ordinária, percepções comprovadas, características AP-R04 e limites de apresentação consta do [registro único de continuidade visual de P01](P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual), ficha 01. Não duplicar identidade ATL-000010, ficha mecânica ou conhecimento; retrato ainda não produzido.

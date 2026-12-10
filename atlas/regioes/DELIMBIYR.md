@@ -98,3 +98,8 @@ Pontos de encontro condicionais: guarda, Meron, taverna das Sete Cordas, Fada Ca
 
 
 Os procedimentos de audiência e custódia, limites de confronto e oportunidades são proprietários de [P01](../../aventuras/primarias/P01.md#complemento-localizado-r03--secomber-e-retorno-a-ossington). O estado comunicado e a agência dos agentes seguem [Atlas de estados](../entidades/P01-OSSINGTON-ESTADO.md) e [Núcleos](../../nucleos/processos/P01-OSSINGTON.md).
+
+
+## Continuidade descritiva localizada P01-R04
+
+As matrizes textuais de Lethra, Arven dos Observadores (não os homônimos), Edrina, Neral Vint, Traskar Selarn e Meron Dalmir estão no [registro único de continuidade visual e descritiva](../entidades/P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual), fichas 03–08. O registro distingue R03, fragmentos da SES-000002 e determinações AP-R04; não altera perfis de classe, oferta, identidades, presença, jurisdição, conhecimento ou estado. A fila de necessidade visual é do Atlas.

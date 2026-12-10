@@ -21,3 +21,8 @@ O [índice do Atlas](../INDICE-PERSONAGENS-CENTRAIS.md) localiza o cadastro dest
 Em 24 Eleasis de 1372 CV, pouco depois das 19h10, Henwen está viva, desarmada e sob guarda de Thorek no acampamento a nordeste da capela. Thilvara conteve seu sangramento após a rendição. O cajado permanece sob posse de Aelar. O último ato comprovado de Henwen foi responder a Thilvara sobre a torre, Dyson, Tully e o Cuco. O alcance dessa informação é o de seu depoimento aos presentes.
 
 [Rendição](../../historico/SES-000001/OCORRENCIAS.md#i-000048) · [Mudança de custódia do cajado](../../historico/SES-000001/OCORRENCIAS.md#i-000049) · [Último depoimento](../../historico/SES-000001/OCORRENCIAS.md#i-000055) · [Estados dos demais agentes](P01-OSSINGTON-ESTADO.md)
+
+
+## Continuidade descritiva R04
+
+A matriz de aparência habitual, percepções comprovadas e distinção entre estado ferido, custódia, objetos e aparência permanente consta do [registro único de continuidade visual de P01](P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual), ficha 17. Não duplicar identidade ATL-000011 ou converter o estado anterior da capela em estado atual. Retrato ainda não produzido.

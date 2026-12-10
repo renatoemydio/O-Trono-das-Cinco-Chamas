@@ -35,3 +35,167 @@ O Histórico oficial da sessão registra a abertura em 24 Eleasis; a atualizaç�
 | Dyson, Cuco e demais | Ameaças ainda não neutralizadas; conhecimento dos acontecimentos, identidade dos observadores e destino de Henwen/Murdows indeterminados até evidência de transmissão. Não converter informação do Mestre em conhecimento deles. |
 
 Revisão mecânica de referência: R03 registra leitura anterior seq57, ranger2, vínculo oficial preservado; não é consulta atual nem confirmação de PV, efeitos, dinheiro ou equipamento disponível. Consultar o proprietário somente antes de arbitragem que dependa do dado; nenhuma escrita. Ver [processos](../../nucleos/processos/P01-OSSINGTON.md) e [prontidão](../../preparacao/HORIZONTE.md).
+
+
+<a id="p01-r04-continuidade-visual"></a>
+## Continuidade visual e descritiva — P01-R04
+
+10/12/2026 — campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163, revisão-base 3e809c5f26f081fb1341fc893f3a3dcce3c57722. Autorização expressa do jogador e árbitro humano nesta conversa: executar a consolidação, auditoria e publicação das 17 descrições, sem narração nem geração de imagens. Proprietário documental: Atlas. P01-R04 não constitui nova aventura, sessão, efeito, registro de percepção retroativa ou avanço temporal. Não se altera o estado mecânico de ninguém.
+
+### Proveniência e regra de emprego
+
+- **P**: percepção ou contato diretamente sustentado pela transcrição CP1 da SES-000001, com indicação das linhas da leitura recuperada. **T**: testemunho ouvido por Aelar, não observação própria nem verificação da afirmação. **J2**: fragmento de conversa da SES-000002 recuperado nesta revisão, não original integral, sem aceite CP1; preservado conservadoramente para não contradizer o já narrado. **FP**: fonte publicada adaptada, não fato jogado. **AP-R04**: determinação própria prospectiva do Mestre para caracterização ordinária, em lacunas genuínas; não cânone editorial, nem memória de Aelar. **R**: reservado à condução, não se fornece ao Ilustrador na instrução destinada à apresentação do personagem. **L**: lacuna real de evidência ou condição situada. D = descrição exterior a empregar apenas em contato legítimo, com luz, distância, visibilidade, forma, equipamento e estado efetivos; dados exatos de altura servem à matriz, não a uma medição espontânea do personagem.
+- Base documental: [elenco P01](../ELENCOS-E-IMPLANTACOES.md), [Delimbiyr R03](../regioes/DELIMBIYR.md), [P01](../../aventuras/primarias/P01.md), [dossiês centrais Dyson](DYSON.md) e [Henwen](HENWEN.md), [IV-12-C/04](../../preparacao/producao/unidades/IV-12-C/04-R02-C09-ADENDO.md), [Meron IV-12-C/03](../../preparacao/producao/unidades/IV-12-C/03-C07-C27-E-FRETES.md), [P01/01](../../preparacao/producao/unidades/IV-13-P01/01-ABERTURA-E-ACESSOS.md), [P01/02](../../preparacao/producao/unidades/IV-13-P01/02-POVOADO-E-INVESTIGACAO.md), [P01-R02](../../preparacao/producao/unidades/IV-13-P01/10-COMPLEMENTO-TATICO-CAPELA-SES-000001.md), [R03](../../preparacao/HORIZONTE.md#integração-localizada-r03--ses-000002--secomber), [ocorrências](../../historico/SES-000001/OCORRENCIAS.md) e [original CP1](../../historico/SES-000001/transcricoes/cp1-01/original.md). FP C09: John D. Rateliff, A Pedra Fundamental, exemplar autenticado [Drive](https://drive.google.com/file/d/1cUhP2BIRKz5kJ5ED3rQHKnWn9xextdtc/view), 7.047.537 bytes, SHA-256 c42d7b036907cd2666a42caa1a1418c20c7d52f98c4a13cee1fbee2756e1470e, cenas 2–7 e Apêndice I, PDF pp.30–32 (impressas 28–30), estas três páginas conferidas visualmente nesta execução. MM3.5, p.123 (PDF p.127), pixie: referência de 75 cm e roupas claras, capa e calçados de pontas curvas. H para Selarn: Volo e FR5 no alcance já recuperado em R03, sem atribuir feições novas a essas obras.
+- [Correção de mediação sensorial](../../governanca/direcao/CORRECAO-MEDIACAO-SENSORIAL-2026-12-08.md), [Caderno Estético](../../configuracao/visual/CADERNO-ESTETICO.md), [Interfaces Visuais](../../preparacao/INTERFACES-VISUAIS.md) e SV-2.0: informar antes de escolha dependente quando legitimamente perceptível, preservar agência, surpresa e ações resolvidas; não compensar atraso descritivo com reação gratuita. Não fixar classe/tendência/natureza por fisionomia. Proporções, pele, olhos, cabelos, marcas e voz habitual são invariantes após definição; vestes, presença de objetos, expressão, sujeira, ferimentos, iluminação, posição e forma legitimamente assumida são estados flexíveis. Nenhuma cicatriz, tatuagem, símbolo oculto, aura, doença permanente ou poder novo é criado para sinalizar papel dramático. Idades aparentes élficas/anãs/feéricas são aproximações visuais de maturidade, não idades cronológicas ou efeitos de envelhecimento.
+- O R03 documenta a tarde de 28 Eleasis em Secomber, antes da saída do estabelecimento de Meron. Não presumir que seja o marco vivo atual: fragmentos recuperados da conversa de jogo indicam atos posteriores, inclusive encontro com Selarn e relatos no posto avançado. Não se consolida posição, hora, custódia, aquisição, deslocamento ou nova percepção a partir de resumo incompleto. O original integral da SES-000002 não foi localizado na árvore do repositório, no Drive Sessões (somente cópia da primeira sessão) ou na recuperação contextual. J2 registra limites abaixo e não substitui o original. Se o original posterior contradisser AP-R04, conservar o já narrado, corrigir a matriz no Atlas com procedência e jamais retroagir uma percepção não ocorrida. Não importar outros homônimos nem emitir IDs nesta reserva.
+
+### Fichas de continuidade (17)
+
+#### 01 — Dyson (ATL-000010)
+
+**P:** homem apresentado como estudioso, recebido pessoalmente na torre, escutou com atenção e discorreu de forma comedida sobre a região (CP1 linhas 4874–4912); não houve descrição facial suficiente. **T:** Henwen falou de sua ancestralidade e capacidades na resposta final de 24 Eleasis (9533–9553); não é reconhecimento anatômico direto.
+
+**D:** figura masculina de aparência humanoide adulta, cerca de 40 anos aparentes, 1,82 m (FP), esguia. AP-R04: rosto comprido de maçãs discretas, nariz reto, pele morena clara, olhos cinza-azulados, cabelos negros ondulados, curtos e penteados para trás; têmporas com poucos fios grisalhos, rosto barbeado. Manto de lã grafite sobre vestes azul-índigo sóbrias, cinto de couro simples; o manto e a adaga documentados não revelam suas propriedades nem implicam empunhadura. Fala articulada de timbre médio e controlado, mãos econômicas, atenção sustentada; aparência de erudito, não caricatura ameaçadora. Invariante: silhueta alta e fina, nariz e cabelo, voz comedida.
+
+**R/L:** FP p.32 menciona cauda fina mantida disfarçada fora de aliados; ocultá-la na vista ordinária conforme condição real, sem inventar chifres, asas, olhos luminosos ou meio mágico. Identidade real e capacidades remetem ao dossiê; distinguir a informação testemunhal já recebida da descoberta direta. Forma/vestes presentes e o que Aelar viu na SES-000002 exigem confirmação situada. Estudo visual da apresentação ordinária possível, sem retrato de forma revelada.
+
+#### 02 — Cuco
+
+**P/T:** Murdows descreveu o músico e seus vínculos (7753–7759); Henwen informou a natureza atribuída e recursos (9214–9224, 9551). Não se comprovou encontro visual pessoal na SES-000001. J2 menciona presença junto à torre, sem prova de observação pessoal de Aelar nem de forma avistada.
+
+**D:** apresentação humana da FP, caso esta seja legitimamente sustentada: figura masculina alta e magra, 1,90 m (FP), aparência de adulto de 35 anos (AP-R04), semblante algo abatido, rosto longo, nariz fino, olhos castanho-escuros frequentemente semicerrados; cabelo castanho-acobreado penteado para trás, barba muito rala. Roupas de músico em vermelho desbotado, amarelo-ocre e azul, coloridas mas puídas, alaúde quando portado. Assobia ou cantarola com facilidade, fala pouco, voz rouca e áspera, gesticula; não insinuar uma forma diferente por pose, sombra, anatomia ou adereço. FP cena 4 sustenta a silhueta, roupa, alaúde e voz; cor específica, idade e rosto são AP-R04.
+
+**R/L:** espécie real e forma distinta pertencem a IV-12-C/04 e P01; o testemunho não constitui confirmação ocular. Retenção do mecanismo da aparência humana integral continua vigente (a fonte da forma e o anel não resolvem por si a conversão 3.5). A ficha descritiva da aparência de músico é referência condicional, não autorização de arbitragem dessa forma, de geração de matriz definitiva ou de apresentação ao jogador. Nenhum elemento visual reservado pode ser transferido para a versão ordinária.
+
+#### 03 — Lethra
+
+**P/J2:** R03 preparou a agente humana sem encontro realizado naquele corte. Fragmento da conversa de 10/12 às 10h13 UTC recupera uma mulher junto a grande árvore, sem outras feições confirmadas; original CP1 pendente.
+
+**D (AP-R04 sobre AP-R03):** mulher humana de cerca de 45 anos, 1,66 m, constituição firme e ombros naturais. Rosto alongado marcado pelo tempo, pele morena de sol, olhos avelã-esverdeados, cabelos castanhos entremeados de grisalho numa trança baixa. Couro batido e vestes rústicas de marrom e verde-oliva; escudo leve de madeira, cimitarra e funda conforme o equipamento e a situação. Voz médio-grave pausada, olhar atento, postura independente e gestos precisos, sem agressividade presumida. Invariante: trança, rosto e postura; não criar companheiro, forma animal ou símbolo novo.
+
+**R/L:** papel, conhecimentos e poderes do perfil R03 não são automaticamente conhecidos por observação; indumentária, equipamento atual e alcance do contato dependem do original/situação.
+
+#### 04 — Arven (druida dos Observadores, não Arven Tahl nem Arven Hol)
+
+**P/J2:** R03 preparou o meio-elfo sem encontro realizado naquele corte; fragmento de 10/12 às 10h13 UTC o apresenta como meio-elfo, sem outros traços recuperados.
+
+**D (AP-R04 sobre AP-R03):** homem meio-elfo de aparência adulta jovem (aproximadamente 28 anos humanos), 1,74 m, esguio, pele oliva clara, rosto estreito, orelhas suavemente afiladas, olhos verde-acastanhados, cabelo castanho de comprimento até o pescoço parcialmente preso atrás, sem barba. Túnica verde acinzentada, couro de viagem castanho, bordão; escudo de madeira e funda só conforme presença, mãos e situação. Voz clara e tranquila, escuta antes de responder, postura observadora. Invariante: perfil meio-élfico, cabelo e silhueta; não fundir com homônimos.
+
+**R/L:** competências, interesses, anuência e conhecimento remetem a R03; não inferir devoção, poderes ou companhia pela imagem. Contato e equipamento atual sujeitos a conciliação.
+
+#### 05 — Irmã Edrina
+
+**P/J2:** R03 definiu a prestadora; fragmento de 10/12 às 12h32 UTC recupera a apresentação como sacerdotisa de Chauntea durante tratamento de um agricultor, sem retrato físico consolidado.
+
+**D (AP-R04 sobre AP-R03):** mulher humana de aproximadamente 48 anos, 1,63 m, porte mediano, rosto arredondado, sobrancelhas suaves, pele morena clara e olhos castanho-escuros. Cabelos castanhos com fios grisalhos presos junto à nuca. Túnica de linho cru, sobrevestes ocre e marrom simples, roupa de assistência prática; cota de escamas, escudo leve e maça conforme a situação, nunca armada obrigatoriamente durante atendimento. Voz acolhedora e firme, mãos atentas, movimentos econômicos. Invariante: rosto, penteado e apresentação sóbria; não inserir símbolo religioso sem fonte e acesso.
+
+**R/L:** domínio, recursos, agenda e serviços dependem do perfil e da ação, não do aspecto. Roupas/insígnia efetivamente usadas e encontro integral dependem de original.
+
+#### 06 — Neral Vint
+
+**P/J2:** prestador preparado em R03. Fragmento de 10/12 às 10h07 UTC registra Neral observando três interlocutores com cautela, sem descrição corporal suficiente. Não inferir a identidade dos três nem ato de identificação.
+
+**D (AP-R04 sobre AP-R03):** homem humano de cerca de 35 anos, 1,78 m, magro; pele clara levemente tostada, rosto estreito, olhos verde-acinzentados, cabelo escuro liso de corte curto e barba curta bem aparada. Vestes de viajante em azul-acinzentado e couro castanho, sem ostentação; besta leve e adaga somente quando legitimamente portadas/visíveis. Fala ponderada de timbre médio, gestos precisos, atenção aos objetos e ao interlocutor; cautela sem aparência de culpa. Invariante: barba curta, olhos e silhueta.
+
+**R/L:** recursos de trabalho, propriedades de itens, serviços, magia e conhecimento não são revelados por adereços. R03 é base, não garantia de posse/serviço no corte atual.
+
+#### 07 — Traskar Selarn
+
+**P/J2:** R03 previa audiência, não a executou. Fragmento posterior de 10/12 às 02h31 UTC recupera a apresentação de um homem atlético, vestido com simplicidade, espada longa à cintura. Conservar esses três elementos sem transformar o excerto em CP1.
+
+**D (H/AP-R03 e AP-R04):** homem humano de aparência madura, cerca de 48 anos, 1,80 m, compleição atlética, ombros largos e postura ereta. Rosto quadrado com linhas de sol, pele curtida, olhos cinza, cabelo castanho curto com têmporas grisalhas, barba raspada. Túnica e cinto sóbrios em verde escuro e castanho, espada longa à cintura na apresentação recuperada; não acrescentar brasão, armadura, patente visual ou pompa não atestados. Voz firme e clara, atenção direta, autoridade sem teatralidade. Invariante: porte, simplicidade, feições e cabelo; medidas/feições novas são AP-R04, não cânone de Volo.
+
+**R/L:** condição atual de equipamento, presença, disposições, decisões e alcance do conhecimento dependem da sessão; não consolidar seus atos aqui. O retrato é utilizável como estudo após verificação do encontro e eventual fonte histórica adicional; ausência de arte não impede diálogo.
+
+#### 08 — Meron Dalmir
+
+**P:** apresentou-se como comerciante enquanto conferia sacas, fechou livro de contas e baixou a voz em assunto delicado (4137–4173); contato pessoal e negociação conhecidos.
+
+**D (AP-R04 sobre IV-12-C/03):** homem humano de meia-idade, cerca de 49 anos, 1,72 m, porte mediano ligeiramente encorpado; rosto oval, pele morena clara, olhos castanho-avelã, cabelo castanho curto rareando nas têmporas e barba bem aparada da mesma cor. Camisa de linho cru, colete castanho-avermelhado e roupas de mercador estabelecido, funcionais e sem luxo excessivo. Livro de contas apenas quando em uso; fala medida, voz moderada, gestos metódicos de quem confere registros. Invariante: feições, barba e silhueta.
+
+**R/L:** contratos, recursos e intenções não se deduzem de riqueza aparente; não recreditar, reconstituir valores ou declarar nova assistência. R03 e original da sessão regem o estado.
+
+#### 09 — Yellis
+
+**P:** elfa de arco longo e armadura de couro, voz baixa, sorriso discreto, vigilância e mediação (5350–5384, 6233, 9002); aparência de equipamento e postura reconhecíveis.
+
+**D:** elfa selvagem de 1,42 m (FP p.32), constituição leve e ágil. AP-R04: aparência adulta jovem (~28 anos humanos), pele bronzeada quente, maçãs altas, rosto oval, olhos verdes, cabelo negro comprido recolhido em trança presa à nuca; orelhas élficas. Couro batido em castanho e verde-musgo, aljava e arco longo composto quando visíveis; espada longa/curta e anel somente se situados. Voz clara, geralmente baixa, porte alerta sem hostilidade permanente. Invariante: baixa estatura, rosto oval, trança e olhos; não representar encantamento por brilho gratuito.
+
+**R/L:** ancestralidade específica e propriedades mágicas só como legitimamente conhecidas; inventário, posição, vigília e efeitos atuais não se inferem de R02 ou J2.
+
+#### 10 — Zarn
+
+**P:** elfo armado com arco, inicialmente não o apontou a Aelar; cruzou braços, mostrou severidade e conduziu o grupo por passagens (5376–5384, 5546–5550, 7620–7626, 9004). Não transformar uma expressão em atitude perpétua.
+
+**D:** elfo selvagem de 1,47 m (FP p.32, corrigida a leitura OCR anterior), mais vigoroso que Yellis. AP-R04: adulto aparente de cerca de 30 anos humanos, pele acobreada, maxilar angular, nariz largo reto, olhos castanhos, cabelo negro curto e irregular, orelhas élficas. Couro batido castanho escuro, verde fosco, aljava e arco longo composto reforçado conforme estado, espadas apenas quando visíveis. Voz média-grave concisa, postura firme de rastreador; impaciência ocasional não é expressão fixa. Invariante: porte compacto, cabelo curto, maxilar e voz.
+
+**R/L:** perícias, preferências, planos e equipamento real não se revelam por retrato; conservar posições e relatos da SES-000002 somente quando recuperados.
+
+#### 11 — Thilvara
+
+**P:** mulher elfa selvagem, voz feminina, falcão inicialmente no ombro e depois num galho; expressão severa em discussão e cuidado com curativo (7626–7664, 9008, 9102).
+
+**D:** elfa selvagem de 1,73 m (FP p.32 confirmada visualmente), esguia, aparência adulta (~32 anos humanos). AP-R04: pele bronze-acobreada, rosto estreito com queixo fino, olhos castanho-âmbar, cabelo castanho-escuro longo com reflexos acobreados, preso de modo funcional. Vestes leves de viagem verde profundo e azul-terra, braçadeiras simples e aljava quando presentes, lança curta e arco longo composto apenas em estado confirmado. Voz clara, tom preciso e atento. Falcão de porte natural, plumagem castanha e ventre mais claro como referência AP de aparência somente quando presente; não fixar nova espécie/capacidade. Invariante: estatura alta relativa a Yellis/Zarn, cabelo e perfil.
+
+**R/L:** meios arcanos, estado do falcão, custódias e serviços recentes exigem confirmação. Não atribuir propriedade ou função mágica de objetos por aparência.
+
+#### 12 — Thorek
+
+**P:** anão guarda, machado de batalha e besta (2545); barba tocada em diversas conversas (2873, 4195, 4944, 6743), robusto e vigilante (9006, 9555), humor e camaradagem observados.
+
+**D:** anão do escudo (AP-R02), aproximadamente 1,30 m (AP-R04), adulto maduro em termos de aparência, proporção atarracada, braços fortes, rosto largo e sobrancelhas espessas. AP-R04: pele curtida clara, olhos castanhos, cabelo castanho curto, barba espessa castanho-avermelhada até o peito, presa ao centro por tira simples de couro. Camisa de cota de malha de R02 e vestes robustas de viagem, machado e besta conforme estado. Timbre grave e ligeiramente áspero, humor seco e gestos francos. Invariante: robustez, barba, rosto e voz; não importar visual de outros anões.
+
+**R/L:** nenhuma ficha, habilidade, ferimento, troca de equipamento ou posição é alterada por descrição. Cor e penteado foram fixados agora prospectivamente; reconciliar se original posterior já os definiu de modo diferente.
+
+#### 13 — Vesley
+
+**P:** pequeno ser feérico masculino de asas delicadas, visto em companhia e descendo pelo ar ao tornar-se visível (7664, 9010–9012).
+
+**D:** pixie de escala pequena, 0,75 m (referência racial MM3.5 individualizada AP-R04), corpo leve de proporções adultas, aparência jovem-adulta sem infantilização; pele clara dourada, rosto triangular, olhos verde-âmbar, cabelo louro escuro curto. Asas finas translúcidas de nervuras delicadas, não halo ou brilho próprio; roupas claras em bege e verde pálido, capa leve e calçados de ponta curva conforme a referência racial, adaptados à mata. Voz clara de timbre mais alto, movimentos ágeis; arco e espada curta conforme estado de R02, sem flechas especiais gratuitas. Invariante: escala relativa, asas e feições; não representar quando invisível, nem converter simples voo em posição comprovada.
+
+**R/L:** MM e R02 regem capacidades e equipamento; voo, visibilidade, recursos e localização exigem situação efetiva. Não presumir toda característica racial observada ou identificada por Aelar.
+
+#### 14 — Tarbee
+
+**P:** velho camponês com rosto emagrecido, roupas gastas e rastelo, inquieto e desconfiado (4616–4642, 4652–4666).
+
+**D:** homem humano envelhecido, cerca de 70 anos aparentes (AP), 1,52 m (FP p.30), magro, cabelo grisalho ralo (FP cena 2), rosto anguloso com pele curtida, olhos castanho-escuros, barba grisalha rala (AP-R04). Camisa e calças de trabalho de tecido cru, casaco pardo puído; rastelo enferrujado conforme FP e situação, cachimbo só quando portado. Voz rouca, postura encurvada leve e gestos cautelosos; sem ferimento ou debilidade mecânica nova. Invariante: velhice, magreza, cabelo grisalho e feições.
+
+**R/L:** situação familiar, recursos e destino não se ampliam a partir de aparência ou relato; vestes e estado de saúde recentes não comprovados.
+
+#### 15 — Tanasha (Tanasha Lu na FP)
+
+**P:** jovem ruiva, apareceu na porta e interveio de modo mais receptivo que Tarbee (4638–4642, 4654–4670). Tarbee apresentou-a como filha; isso é declaração, não comprovação de parentesco.
+
+**D:** jovem de aparência feminina humana com discretas feições élficas, cerca de 22 anos aparentes (AP), 1,57 m (FP p.30), esguia, cabelos ruivos escuros (FP cena 2) até os ombros parcialmente presos, pele clara, olhos verde-acastanhados (AP-R04), rosto delicado. Vestes simples rurais em linho cru e marrom; colar de pedra azul da FP apenas se legitimamente visível, besta leve/adaga somente na condição real. Voz suave e direta, atitude receptiva sem insinuações visuais; não criar olhos/orelhas animalescos ou sinais de segredo. Invariante: ruivo escuro, estatura, rosto e silhueta.
+
+**R/L:** Henwen contestou a filiação no depoimento (I-000052); identidade real e origem permanecem no dossiê FP/P01 e não se revelam por imagem. O testemunho recebido não equivale a confirmação pessoal. Sem inferir arma visível no encontro anterior ou presença atual.
+
+#### 16 — Murdows
+
+**P:** homem mais velho, ancião que acolheu viajantes, constrangido, hesitante e depois temeroso em conversa; retirada com manto escuro e pequena bolsa (4840–4876, 6929–7053, 7250–7272).
+
+**D:** humano de cerca de 60 anos e 1,57 m, pouco imponente, sem sinais de desnutrição na apresentação editorial (FP cena 5 e p.30), não garantia após a viagem. AP-R04: rosto arredondado de linhas suaves, olhos castanho-claros, cabelo grisalho ralo penteado para o lado, barbeado. Vestes nobres de seda escarlate e sinete de ouro da FP p.31 apenas no estado em que legitimamente usados; o manto escuro e bolsa vistos na retirada não são vestes obrigatórias atuais. Fala eloquente, gesticulação frequente (FP), voz variável de acordo com circunstância, sem fixar medo como semblante permanente. Invariante: baixa estatura, idade aparente e rosto.
+
+**R/L:** o que confessou é relato com alcance próprio; preservar resguardo solicitado e não revelar novo conteúdo pelo retrato. Vestes e sinete atuais, local exato e estado exigem confirmação.
+
+#### 17 — Henwen (ATL-000011)
+
+**P:** voz feminina rouca em oração, mulher que voltou lentamente o rosto; manto esfarrapado e, após ferimento, palidez, manchas de sangue, inquietação e murmúrios (8045, 8071–8083, 9008–9018). O cajado foi desarmado e a custódia mudou conforme registros; a criatura no ombro pertence a estado anterior.
+
+**D:** mulher humana de 1,65 m (FP p.31), aparência madura (~45 anos), constituição esguia. AP-R04: rosto estreito de traços marcados, pele clara, olhos cinza-escuros, cabelo castanho-acinzentado desalinhado até os ombros. Manto esfarrapado de lã cinza-terrosa, vestes simples, sem auréola, emblema secreto ou fenômeno mágico decorativo. Voz rouca e ritmo repetitivo em oração, fala articulada e por vezes inquieta; distinguir expressão e palidez circunstanciais de identidade permanente. Invariante: estatura, cabelo, feições, voz e tecido habitual. Retrato-matriz neutro não reencena ferimento; versão de custódia só com estado atual confirmado, sem cajado/familiar por conveniência.
+
+**R/L:** patronato, poderes e outras informações só no alcance dos relatos e da percepção legítima; itens, ferimentos, guarda e roupas atuais não são presumidos por imagem.
+
+### Quadro de continuidade e apresentação
+
+Cada ficha acima constitui a matriz textual de invariantes, estados condicionais e lacunas. O Atlas não registra retrato inexistente. As 17 identidades foram tratadas como os mesmos referentes já documentados, com duas centrais ATL existentes e perfis remissivos locais; não se emitiu identificador novo. A [fila visual R04](../ACERVO-VISUAL.md#p01-r04-fila-visual) contém prioridade e finalidade, sem geração. Para um retrato futuro, selecionar somente D e os elementos P/J2 compatíveis com estado e destinatário; o campo R/L não integra o comando visual público. Não representar simultaneamente estados incompatíveis, portar objetos sem prova, usar a classe como diagnóstico visual ou revelar traços de natureza oculta pela composição. Se a cena for coletiva, preservar alturas (Yellis 1,42; Zarn 1,47; Thilvara 1,73; Thorek 1,30; Vesley 0,75; demais conforme ficha), sem tratar escala exata como percepção de Aelar.
+
+### Auditoria localizada e conclusão descritiva
+
+1. Cobertura: 17/17 referentes, cada ficha tem sexo/aparência, ancestralidade aparente, idade aparente, altura/porte, rosto/cabelo/olhos, vestes/equipamento condicional, voz/postura, sinais e conhecimento delimitado. Os campos ordinários antes em aberto foram definidos AP-R04; não se alteram atributos, fichas, estoques, relações, cronologia ou regras.
+2. Fonte visual: C09 original teve hash igual ao autenticado; confronto das pp.30–32 resolveu as alturas de Zarn (1,47, não 1,41), Thilvara (1,73) e confirmou as demais alturas explícitas. Para Vesley, 0,75 é referência racial individualizada; não é medição jogada. Os dados ordinários sem fonte foram marcados AP, não inferidos de classe/tendência.
+3. Continuidade: as percepções da SES-000001 foram cotejadas com o original; fragmentos J2 não autorizam completar CP1 nem retroagir percepção. As características explicitadas nos fragmentos de Selarn, Lethra, Arven, Edrina e Neral foram preservadas, com limites individuais; Cuco junto à torre não equivale a observação direta. Não fixar a narrativa no corte R03 quando houver atos posteriores.
+4. Visual: catálogo integrado e pasta Personagens e Criaturas do Drive não apresentaram retratos individuais adotados destes referentes; isso não prova inexistência de qualquer referência em fonte ou outra localização. Reutilizar matriz idônea se encontrada, preservar procedência e direitos. Nenhuma imagem gerada, transferida ou adotada; fila é necessidade documental, não execução de SV.
+5. Retenções materiais: Cuco (forma humana integral e forma situada; mecanismo preexistente), conhecimento e estado dependentes da transcrição integral da SES-000002, e validação de aparência/insígnias ou objetos específicos quando efetivamente materiais. Selarn tem base física do fragmento e AP-R04, sem atribuir pormenores à fonte histórica. Essas retenções não bloqueiam narração independente coberta nem a caracterização ordinária. 
+6. Parecer: preparação descritiva localizada concluída no alcance verificável. Auditoria documental favorável para uso prospectivo e textual, salvo as retenções singulares. Não é homologação de combate, autorização de sessão, atualização do Histórico ou validação de toda a campanha; a decisão de Aelar permanece do jogador.

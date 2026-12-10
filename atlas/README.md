@@ -13,3 +13,8 @@ Catálogo e estados de entidades, lugares, recursos e conhecimento. Cada registr
 | [Elencos e implantações](ELENCOS-E-IMPLANTACOES.md) | Perfis remissivos para o Mestre, com custódia, implantações e condições por unidade. |
 
 A [integração IV-INT-R02](../preparacao/producao/integracoes/IV-INT-R02/INTEGRACAO-REGIONAL.md) recupera as decisões, a precedência e as condições de uso por unidade.
+
+
+## Recorte localizado em continuidade
+
+[Ossington/Secomber — matrizes descritivas P01-R04](entidades/P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual) e [necessidades visuais correspondentes](ACERVO-VISUAL.md#p01-r04-fila-visual): 17 referentes, AP-R04 e conhecimento situado, sem retrato adotado ou novo fato de jogo.

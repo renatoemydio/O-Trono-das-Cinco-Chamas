@@ -243,3 +243,8 @@ Consultar o [adendo de investigação R01, §§2–4 e 7](../preparacao/producao
 
 ## P01 — complemento tático localizado, SES-000001 / R02
 [Adendo R02](../preparacao/producao/unidades/IV-13-P01/10-COMPLEMENTO-TATICO-CAPELA-SES-000001.md) §§2–4: implantação da capela, blocos e deltas conferidos de seus ocupantes e dos aliados; Thorek, anão guarda já introduzido na sessão, recebe bloco de NPC para campos antes indefinidos, sem duplicar identidade nem criar ficha na coleção. Os dados do original jogado prevalecem se posteriormente demonstrados.
+
+
+## P01 — continuidade visual e descritiva localizada R04
+
+Os 17 referentes do recorte Ossington/Secomber possuem [matrizes textuais únicas e auditadas](entidades/P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual) com percepções, testemunhos, AP-R04, retenções e invariantes. Manter as identidades, os dossiês e as implantações anteriores no respectivo alcance; não cadastrar novamente, antecipar estado ou produzir imagem.
