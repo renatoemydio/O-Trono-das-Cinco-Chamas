@@ -19,4 +19,8 @@ O [índice do Atlas](../INDICE-PERSONAGENS-CENTRAIS.md) localiza o cadastro dest
 
 ## Continuidade descritiva R04
 
-A matriz de aparência ordinária, percepções comprovadas, características AP-R04 e limites de apresentação consta do [registro único de continuidade visual de P01](P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual), ficha 01. Não duplicar identidade ATL-000010, ficha mecânica ou conhecimento; retrato ainda não produzido.
+A matriz de aparência ordinária, percepções comprovadas, características AP-R04 e limites de apresentação consta do [registro único de continuidade visual de P01](P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual), ficha 01. Não duplicar identidade ATL-000010, ficha mecânica ou conhecimento; a condição anterior de retrato ainda não produzido foi superada pela adoção abaixo.
+
+## Matriz visual canônica adotada
+
+**[Dyson-Retrato-Canonico-v01.png](https://drive.google.com/file/d/1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O/view?usp=drivesdk)** — original v01, SER-01, aprovado pelo jogador em 10/12/2026, para toda a campanha. Drive ID `1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O`, SHA-256 `a08917921d6697f979b2e1ce8063edf4d3af886a110e1a5a260d673c70580362`. Referência visual canônica da apresentação ordinária observada por Aelar em 2 Eleint 1372 CV, SES-000002, aproximadamente 8h40, Ossington. Não define condição futura, equipamento completo, fundo, arquitetura, posição, iluminação, gesto ou ação jogada. A referência vinculante é a imagem exata, com os traços de identidade e limites no [Atlas P01](P01-OSSINGTON-ESTADO.md#p01-matrizes-canonicas-dyson-cuco) e a prova no [acervo visual](../ACERVO-VISUAL.md#p01-retratos-canonicos). Não substituir automaticamente por outro rosto, nem revelar por retrato o que não foi legitimamente visto.

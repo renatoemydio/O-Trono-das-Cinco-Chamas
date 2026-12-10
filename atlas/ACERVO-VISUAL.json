@@ -18,10 +18,11 @@
     "vigente_planta_AP_condicional": 3,
     "substituido_nao_usar": 1,
     "reuso_consulta": 32,
-    "novos_recebidos": 26,
-    "novos_vigentes": 25,
+    "novos_recebidos": 28,
+    "novos_vigentes": 27,
     "citacoes_de_reuso": 34,
-    "retratos_ou_vistas_c_originais": 0
+    "retratos_ou_vistas_c_originais": 2,
+    "vigente_retrato_canonico": 2
   },
   "manifestos_produtores": {
     "ATLAS": {
@@ -1070,6 +1071,58 @@
           "publico": "M",
           "condicao": "não certifica escala Q11, implantação local, calendário, ocupação, eventos ou versão J; usar somente trechos compatíveis com proprietário",
           "prova_produtor": "bytes recuperados pelo ID; SHA-256 local igual ao inventário; PIL abriu e decodificou; inspeção visual em folha de contato"
+        }
+      ]
+    },
+    "1IWv4gXD8XfOjs9YJkP4yWS1bZxetOpkW": {
+      "drive_id": "1IWv4gXD8XfOjs9YJkP4yWS1bZxetOpkW",
+      "nome": "Cuco-Retrato-Canonico-v01.png",
+      "url": "https://drive.google.com/file/d/1IWv4gXD8XfOjs9YJkP4yWS1bZxetOpkW/view?usp=drivesdk",
+      "pasta_ids": [
+        "18rOFwwB7DKURk6AVDRylH91d1megBdMH"
+      ],
+      "mime_type": "image/png",
+      "bytes": 2547559,
+      "sha256": "632d6fb3ff88cf6e4824acbd7f8400e1a295ba8f0c8d93249177abb8c37a3d86",
+      "resolucao_ou_paginacao": [
+        1122,
+        1402
+      ],
+      "revisao": "v01 — original adotado, sem predecessor",
+      "origem_integracao": "Imagem original gerada por ChatGPT, aprovada expressamente pelo proprietário em 10/12/2026",
+      "estado": "vigente_retrato_canonico",
+      "prova_releitura": "PNG local decodificado; tamanho, SHA-256 e pasta do original confrontados com metadados do Google Drive por ID; coincide integralmente",
+      "identidade": "P01/estado de Ossington, ficha 02 (referente existente, sem novo ID de identidade)",
+      "geracao_id": "ba62fa0a-169e-4feb-8844-486a0af7a235",
+      "arquivo_origem_chat": "file_000000004fac820eafcbe32ff14ebe1a",
+      "aceite": {
+        "autor": "Renato — jogador único e árbitro humano",
+        "data": "2026-12-10",
+        "escopo": "toda a campanha; retrato ordinário específico",
+        "ato": "Então que essas imagens se tornem imagens canônicas de Dyson e de Cuco.",
+        "reiteracao": "Então tome todas as medidas cabíveis para que essas imagens se tornem as imagens canônicas não somente nesse chat aqui, mas para qualquer outro chat dentro deste projeto"
+      },
+      "usos": [
+        {
+          "reserva": "SV-P01/AD-RETRATOS-DYSON-CUCO-2026-12-10",
+          "commit_produtor": null,
+          "manifesto": "atlas/ACERVO-VISUAL.md",
+          "manifesto_git_blob": "115cbb0703cc5e52dd447ccef082862fc1d5c040",
+          "tipo_funcao": "SER-01 — matriz canônica de identidade visual",
+          "referencia": "Cuco",
+          "proprietarios": [
+            {
+              "path": "atlas/entidades/P01-OSSINGTON-ESTADO.md",
+              "git_blob": "9a5bc0436580a16c1e54ff5da545cdd8570269aa"
+            }
+          ],
+          "fonte": "Descrição AP-R04, continuidade R05 e encontro efetivo SES-000002; original gerado nesta campanha",
+          "fonte_git_blob": "ce533da208ec0ec5fd83bf27f3edd40160ed2e94",
+          "escala": "retrato sem escala métrica; altura na descrição da entidade",
+          "finalidade": "referência visual de identidade em toda a campanha e futuras representações; preservar matriz",
+          "publico": "J/M (apresentação ordinária conhecida)",
+          "condicao": "Referência visual canônica da apresentação ordinária observada por Aelar em 2 Eleint 1372 CV, SES-000002, aproximadamente 8h40, Ossington. Não define condição futura, equipamento completo, fundo, arquitetura, posição, iluminação, gesto ou ação jogada. Aprovação humana expressa de Renato em 10/12/2026. Realismo cinematográfico C, perfil SER-01; original PNG gerado por ChatGPT nesta sessão, 1122×1402, sem reamostragem. Inspeção visual de identidade, pose e vestuário e decodificação PNG realizadas; SHA-256 local dos bytes coincide com sha256Checksum do Google Drive e tamanho/pasta conferidos. Dimensão nativa atende 1024×1024; área útil facial de 512 px não foi certificada por medição específica, razão pela qual não se declara homologação técnica integral para usos que exijam esse detalhe. A adoção do jogador fixa a matriz identitária; eventual close ou figura inteira é derivação, não substituição automática. Elementos incidentais de cenário, broche/ornamento, pose e atividade não se tornam fatos do mundo. Não representar aspectos não percebidos. Conservar altura/porte e demais dados textuais não mensuráveis pelo retrato; divergência ordinária de cabelo, detalhe de fisionomia ou vestuário na matriz aprovada tem precedência apenas na referência visual. Não gerar novo rosto para mesma identidade.",
+          "prova_produtor": "PNG original; dimensão 1122 × 1402; SHA-256 local igual ao Drive, original não reprocessado; aprovação humana expressa"
         }
       ]
     },
@@ -2168,6 +2221,62 @@
         }
       ]
     },
+    "1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O": {
+      "drive_id": "1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O",
+      "nome": "Dyson-Retrato-Canonico-v01.png",
+      "url": "https://drive.google.com/file/d/1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O/view?usp=drivesdk",
+      "pasta_ids": [
+        "18rOFwwB7DKURk6AVDRylH91d1megBdMH"
+      ],
+      "mime_type": "image/png",
+      "bytes": 2354892,
+      "sha256": "a08917921d6697f979b2e1ce8063edf4d3af886a110e1a5a260d673c70580362",
+      "resolucao_ou_paginacao": [
+        1122,
+        1402
+      ],
+      "revisao": "v01 — original adotado, sem predecessor",
+      "origem_integracao": "Imagem original gerada por ChatGPT, aprovada expressamente pelo proprietário em 10/12/2026",
+      "estado": "vigente_retrato_canonico",
+      "prova_releitura": "PNG local decodificado; tamanho, SHA-256 e pasta do original confrontados com metadados do Google Drive por ID; coincide integralmente",
+      "identidade": "ATL-000010",
+      "geracao_id": "8d8eae7e-1a79-4469-884e-60351d5ccde2",
+      "arquivo_origem_chat": "file_000000005854820ea7c18e7a7af705a7",
+      "aceite": {
+        "autor": "Renato — jogador único e árbitro humano",
+        "data": "2026-12-10",
+        "escopo": "toda a campanha; retrato ordinário específico",
+        "ato": "Então que essas imagens se tornem imagens canônicas de Dyson e de Cuco.",
+        "reiteracao": "Então tome todas as medidas cabíveis para que essas imagens se tornem as imagens canônicas não somente nesse chat aqui, mas para qualquer outro chat dentro deste projeto"
+      },
+      "usos": [
+        {
+          "reserva": "SV-P01/AD-RETRATOS-DYSON-CUCO-2026-12-10",
+          "commit_produtor": null,
+          "manifesto": "atlas/ACERVO-VISUAL.md",
+          "manifesto_git_blob": "115cbb0703cc5e52dd447ccef082862fc1d5c040",
+          "tipo_funcao": "SER-01 — matriz canônica de identidade visual",
+          "referencia": "Dyson",
+          "proprietarios": [
+            {
+              "path": "atlas/entidades/DYSON.md",
+              "git_blob": "7e3674fa5cfa5ce40d2599bd2b9b25a449d022b2"
+            },
+            {
+              "path": "atlas/entidades/P01-OSSINGTON-ESTADO.md",
+              "git_blob": "9a5bc0436580a16c1e54ff5da545cdd8570269aa"
+            }
+          ],
+          "fonte": "Descrição AP-R04, continuidade R05 e encontro efetivo SES-000002; original gerado nesta campanha",
+          "fonte_git_blob": "ce533da208ec0ec5fd83bf27f3edd40160ed2e94",
+          "escala": "retrato sem escala métrica; altura na descrição da entidade",
+          "finalidade": "referência visual de identidade em toda a campanha e futuras representações; preservar matriz",
+          "publico": "J/M (apresentação ordinária conhecida)",
+          "condicao": "Referência visual canônica da apresentação ordinária observada por Aelar em 2 Eleint 1372 CV, SES-000002, aproximadamente 8h40, Ossington. Não define condição futura, equipamento completo, fundo, arquitetura, posição, iluminação, gesto ou ação jogada. Aprovação humana expressa de Renato em 10/12/2026. Realismo cinematográfico C, perfil SER-01; original PNG gerado por ChatGPT nesta sessão, 1122×1402, sem reamostragem. Inspeção visual de identidade, pose e vestuário e decodificação PNG realizadas; SHA-256 local dos bytes coincide com sha256Checksum do Google Drive e tamanho/pasta conferidos. Dimensão nativa atende 1024×1024; área útil facial de 512 px não foi certificada por medição específica, razão pela qual não se declara homologação técnica integral para usos que exijam esse detalhe. A adoção do jogador fixa a matriz identitária; eventual close ou figura inteira é derivação, não substituição automática. Elementos incidentais de cenário, broche/ornamento, pose e atividade não se tornam fatos do mundo. Não representar aspectos não percebidos. Conservar altura/porte e demais dados textuais não mensuráveis pelo retrato; divergência ordinária de cabelo, detalhe de fisionomia ou vestuário na matriz aprovada tem precedência apenas na referência visual. Não gerar novo rosto para mesma identidade.",
+          "prova_produtor": "PNG original; dimensão 1122 × 1402; SHA-256 local igual ao Drive, original não reprocessado; aprovação humana expressa"
+        }
+      ]
+    },
     "1iGfgam98_XIxL7xuPr109GY7CuBTE4Ja": {
       "drive_id": "1iGfgam98_XIxL7xuPr109GY7CuBTE4Ja",
       "nome": "Raider_Camp_DM_version1.jpg",
@@ -3171,6 +3280,13 @@
       "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
       "118VE56r0dTFNTlcYZ6yd17od1K4SIWoJ"
     ],
+    "atlas/entidades/DYSON.md": [
+      "1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O"
+    ],
+    "atlas/entidades/P01-OSSINGTON-ESTADO.md": [
+      "1IWv4gXD8XfOjs9YJkP4yWS1bZxetOpkW",
+      "1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O"
+    ],
     "atlas/regioes/COSTA.md": [
       "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
       "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
@@ -3331,11 +3447,11 @@
     ]
   },
   "pendencias": {
-    "retratos_e_vistas": "Retomar apenas em reserva própria com geração e transferência comprovadas, nas necessidades materiais já identificadas. A aparência de Aelar depende do jogador.",
+    "retratos_e_vistas": "Dyson e Cuco: retratos ordinários v01 adotados e recuperáveis; demais referentes e derivações somente conforme necessidade. Aparência de Aelar depende do jogador.",
     "referencias_de_agentes": {
       "cobertura": "preparacao/producao/unidades/IV-18-AGENTES/producao/MATRIZ-COBERTURA.md",
       "manifesto": "preparacao/producao/unidades/IV-18-AGENTES/producao/MANIFESTO-ATIVOS.json",
-      "estado": "dossiês de referência, sem retrato final"
+      "estado": "Dossiês de referência; dois retratos finais adotados (Dyson, Cuco); demais retratos não presumidos."
     },
     "territoriais_e_urbanas": "preparacao/producao/unidades/IV-18-ATLAS/producao/MATRIZ-COBERTURA.md",
     "plantas_taticas_condicionais": {
@@ -3343,5 +3459,19 @@
       "submontanha": "preparacao/producao/unidades/IV-18-D/producao/COBERTURA-E-QUALIDADE.md",
       "regra": "Completar uma planta métrica onde posições, distâncias, cobertura ou deslocamento forem indispensáveis e a matéria publicada ainda for insuficiente. As vistas ornamentais não condicionam ações cobertas."
     }
-  }
+  },
+  "atualizacoes": [
+    {
+      "reserva": "SV-P01/AD-RETRATOS-DYSON-CUCO-2026-12-10",
+      "data": "2026-12-10",
+      "base_commit": "8d2ead2b22154fd7dfa8614e49c25ba0432b95f3",
+      "autor": "Ilustrador — O Trono das Cinco Chamas (ChatGPT)",
+      "autorizacao": "Ato expresso do jogador para toda a campanha",
+      "ativos_adotados": [
+        "1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O",
+        "1IWv4gXD8XfOjs9YJkP4yWS1bZxetOpkW"
+      ],
+      "prova": "Drive: hashes e tamanhos verificados. Publicação por conector, validação equivalente, não execução do programa Python."
+    }
+  ]
 }

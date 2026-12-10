@@ -17,4 +17,8 @@ A [integração IV-INT-R02](../preparacao/producao/integracoes/IV-INT-R02/INTEGR
 
 ## Recorte localizado em continuidade
 
-[Ossington/Secomber — matrizes descritivas P01-R04](entidades/P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual) e [necessidades visuais correspondentes](ACERVO-VISUAL.md#p01-r04-fila-visual): 17 referentes, AP-R04 e conhecimento situado, sem retrato adotado ou novo fato de jogo.
+[Ossington/Secomber — matrizes descritivas P01-R04](entidades/P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual) e [necessidades visuais correspondentes](ACERVO-VISUAL.md#p01-r04-fila-visual): 17 referentes, AP-R04 e conhecimento situado, fotografia anterior à adoção de dois retratos. Sem novo fato de jogo.
+
+## Retratos canônicos adotados — referência transversal ao Projeto
+
+[Dyson e Cuco — originais v01, invariantes e aprovação do jogador](ACERVO-VISUAL.md#p01-retratos-canonicos), com [matrizes identitárias na entidade proprietária](entidades/P01-OSSINGTON-ESTADO.md#p01-matrizes-canonicas-dyson-cuco). Para reconhecimento, descrição ou nova produção visual desses referentes, recuperar as imagens exatas no Drive pelos IDs do catálogo antes de gerar uma variante. Esta decisão é da campanha e se aplica a todos os chats que consultem o Atlas vivo; não exige novo ato de adoção.
