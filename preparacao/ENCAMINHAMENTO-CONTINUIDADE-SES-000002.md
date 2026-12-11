@@ -1,0 +1,20 @@
+# Sessão 02 — Encaminhamento de continuidade
+
+Campanha O Trono das Cinco Chamas, `1f5b0631-cee3-42a1-aa4a-b7fb67453163`, sessão `SES-000002`. CP11 concluído no corte de **16 de Eleint de 1372 CV, em Secomber, antes da partida**. Matéria reservada ao Mestre. A retomada local está coberta. Há preparação localizada a recuperar e completar para a abordagem institucional e o começo da investigação em Águas Profundas, conforme a iniciativa de Aelar. [Marco do CP9](../historico/SES-000002/MARCO-RETOMADA-CP9.md) · [Revisão temporal](../historico/SES-000002/CONTINUIDADE-TEMPORAL-CP11.md) · [Recibo](../controle/operacoes/recibos/87ff2eca4051fb7cbbb26acee2905ef937b8bdde4907e526440ba8c037521ef1.json)
+
+## Cobertura recuperada e dependência
+
+| Fonte na revisão `357b59205e5a3f22792be3f311539e1dbfe2f453` | Uso e limite |
+| --- | --- |
+| [Secomber e seus agentes](../atlas/regioes/DELIMBIYR.md#complemento-localizado-r03--secomber-28-eleasis) · [P01 jogada](../aventuras/primarias/P01.md#estado-jogado--sessão-02) | Estalagem, mercado, guarda, autoridades e contatos sustentam a ação local. A carta de Selarn requer confirmação no forte. O exame das cópias pelo oficial local ocorreu em 7 Eleint. |
+| [Rotas regionais](../atlas/ROTAS-REGIONAIS.md) · [Vau da Adaga](producao/unidades/IV-11-COSTA/01-DAGGERFORD-E-ENTORNO.md) | Há cobertura do corredor previsto. Usar o trecho efetivamente escolhido e os seus acessos, travessias, pouso e serviços. As medições de outros percursos, como os ensaios Q8, têm condições próprias. |
+| [Atlas urbano](../atlas/AGUAS-PROFUNDAS.md) · [Catálogo IV-10](producao/unidades/IV-10-WATERDEEP/07-CATALOGO-OPERACIONAL-DE-LOCAIS-E-AGENTES.md) · [Lacunas IV-10](producao/unidades/IV-10-WATERDEEP/08-COBERTURA-LACUNAS-E-DEVOLUCAO.md) | Há base para os distritos, instituições e agentes gerais. O catálogo distingue Khelben e a Ordem Vigilante, mas deixa por demonstrar o canal competente, a disponibilidade concreta e a tramitação da apresentação no caso de Ossington. É o recorte a desenvolver antes da abordagem dependente. |
+| [Documentos recuperados](../historico/SES-000002/OCORRENCIAS.md#i-000107) · [Custódia e cópias](../historico/SES-000002/OCORRENCIAS.md#i-000111) · [Tarefas](TAREFAS-PONTUAIS-P01.md#revisão-temporal-da-sessão-02) | Procurar o que as cópias podem provar e o que o interlocutor conseguiria apurar. Considerar origem, autoria, idioma, íntegra, custódia, competência e conhecimento. A menção a Catezar fundamenta uma pergunta, com identidade ainda indeterminada. |
+
+## Preparação a desenvolver
+
+1. Recuperar os recortes autorizados de Águas Profundas em 1372 CV para situar a apresentação prevista. Precisar quem pode receber a carta ou as informações, que alternativas de consulta estão ao alcance e o que cada interlocutor poderia efetivamente conhecer, decidir e transmitir. Resolver somente as lacunas do acesso e da primeira diligência. Preservar oportunidade de buscar o destinatário proposto, a Ordem Vigilante ou outra via fundada, conforme a escolha de Aelar.
+2. Conciliar o estado das provas da P01 com o que será apresentado. Preparar as respostas possíveis à vista de prova suficiente, a via para estudo adicional quando necessário e os sinais percebidos no local. Tratar condição de acesso, encontro, aceitação da incumbência e resultado como etapas distintas.
+3. Revalidar o trecho de estrada escolhido, a travessia aplicável e os sinais de oportunidades já preparadas pelo modo de viagem e companhia efetivos. As unidades prontas só se tornam disponíveis pelas causas, lugar e condições pertinentes. O potencial de progressão deve ser avaliado depois das decisões de Aelar e mediante evidência da ficha quando necessária. Usar oposição proporcional à ação, com alternativas e risco perceptível sustentados pelo contexto. [Condução adaptativa](CONDUCAO-ADAPTATIVA.md) · [Horizonte](HORIZONTE.md)
+
+A campanha pode ser retomada em Secomber no marco comprovado quando houver comando de jogo. Para preparar a abordagem prevista, recuperar este encaminhamento e trabalhar sobre a preparação existente. A passagem de tempo, a entrega da carta e o contato em outra cidade têm atos próprios.

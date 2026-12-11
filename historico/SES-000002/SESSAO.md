@@ -135,4 +135,4 @@ O jogador respondeu “Aprovo o recibo do CP10 e autorizo o encerramento” à p
 
 ## CP11 — Continuidade temporal
 
-**Pendente de autorização própria.** A etapa usa o corte do encerramento e os efeitos documentados no CP6. [Marco de retomada](MARCO-RETOMADA-CP9.md) · [Consequências do CP6](CONSEQUENCIAS-CP6.md) · [Procedimento do CP11](../../configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md)
+**CP11 concluído em 11/12/2026.** Após o fechamento efetivo, o árbitro autorizou esta etapa nesta conversa. A continuidade foi conciliada até **16 de Eleint de 1372 CV, em Secomber, antes da partida**. A retomada local está coberta e há preparação localizada encaminhada para uma etapa posterior. [Recibo do CP11](../../controle/operacoes/recibos/87ff2eca4051fb7cbbb26acee2905ef937b8bdde4907e526440ba8c037521ef1.json) · [Registro da continuidade](CONTINUIDADE-TEMPORAL-CP11.md) · [Marco de retomada](MARCO-RETOMADA-CP9.md)

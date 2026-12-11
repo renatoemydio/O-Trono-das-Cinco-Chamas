@@ -71,3 +71,5 @@ Publicação documental por conector com precondições, hash de árvore integra
 ## Corte de continuidade — fim da Sessão 02
 
 Em 16 Eleint de 1372 CV, Aelar, Thorek e Thilvara estão em Secomber, após restauração e identificação dos espólios. O itinerário previsto passa pelo Vau da Adaga rumo a Águas Profundas. Antes de qualquer partida, recuperar a situação da carta de Selarn, as cópias que a companhia levou e as escolhas de Aelar sobre avanço, equipagem e montarias. Os fatos do confronto e do Grande Túmulo estão no estado jogado de P01. [Corte e pendências](../historico/SES-000002/CONSEQUENCIAS-CP6.md) · [Estado jogado de P01](../aventuras/primarias/P01.md#estado-jogado--sessão-02)
+
+O [CP11 da Sessão 02](../historico/SES-000002/CONTINUIDADE-TEMPORAL-CP11.md) revisou os processos até o corte. A cobertura local em Secomber sustenta a retomada. A apresentação prevista em Águas Profundas e sua primeira diligência têm [encaminhamento de preparação localizada](ENCAMINHAMENTO-CONTINUIDADE-SES-000002.md), com as fontes e condições a conferir segundo a abordagem escolhida.
