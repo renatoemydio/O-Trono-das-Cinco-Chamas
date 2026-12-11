@@ -81,3 +81,11 @@ O aceite expresso do CP4 liberou a conciliação mecânica e a apuração de exp
 - Os dez registros de espólios estão na carga pessoal, que o motor calculou em **56,535 kg**, faixa média. Aelar decidirá os itens que vai equipar e a distribuição nas montarias. [Recibo da retificação](../../controle/operacoes/recibos/88dc55b564b8c9bc59f8d3cb89bcd81afaa3d46429ed1609b876970f12b7e315.json)
 - O saldo é de 138 PO e 9 PP e 33 flechas. Os espólios foram registrados e o cajado identificado com 16 cargas. Thorek está com 11/11 PV e seu segundo nível de Combatente foi restaurado. [Ficha oficial](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/?ficha=3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a&campanha=1f5b0631-cee3-42a1-aa4a-b7fb67453163) · [Restauração](OCORRENCIAS.md#i-000115)
 - [Recibo documental do CP5](../../controle/operacoes/recibos/4013654efb27fd3d90e1f8d8becab3ce529376adbcc21e48ecb76d97609de23d.json)
+
+## CP6 — Consequências, responsáveis e pendências
+
+**Aguarda aceite expresso do jogador.**
+
+O registro vai até 16 de Eleint de 1372 CV, em Secomber, antes da partida. O contrato de Meron, o estado de Henwen, os desfechos em Ossington e no Grande Túmulo, a custódia dos manuscritos e os compromissos abertos foram documentados nos registros competentes. [Consequências e pendências](CONSEQUENCIAS-CP6.md) · [Recibo documental](../../controle/operacoes/recibos/fa79b4d50ff90954bbadb02709f1888ff5231595e468311e898c7bc73ae5b34f.json)
+
+O aceite expresso do CP6 libera a cópia finita do corte e da trilha no CP7.

@@ -1,5 +1,7 @@
 # Dyson
 
+O [estado jogado mais recente](#estado-jogado--sessão-02) registra o desfecho de Dyson em Ossington.
+
 Personagens e Criaturas · Tiefling (descendente de linhagem extraplanar), feiticeiro · Atlas · uso de Mestre e direção. Recorte de preparação de 1 Eleasis de 1372 CV (Calendário dos Vales).
 
 ## Identidade e estado de preparação
@@ -24,3 +26,7 @@ A matriz de aparência ordinária, percepções comprovadas, características AP
 ## Matriz visual canônica adotada
 
 **[Dyson-Retrato-Canonico-v01.png](https://drive.google.com/file/d/1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O/view?usp=drivesdk)** — original v01, SER-01, aprovado pelo jogador em 10/12/2026, para toda a campanha. Drive ID `1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O`, SHA-256 `a08917921d6697f979b2e1ce8063edf4d3af886a110e1a5a260d673c70580362`. Referência visual canônica da apresentação ordinária observada por Aelar em 2 Eleint 1372 CV, SES-000002, aproximadamente 8h40, Ossington. Não define condição futura, equipamento completo, fundo, arquitetura, posição, iluminação, gesto ou ação jogada. A referência vinculante é a imagem exata, com os traços de identidade e limites no [Atlas P01](P01-OSSINGTON-ESTADO.md#p01-matrizes-canonicas-dyson-cuco) e a prova no [acervo visual](../ACERVO-VISUAL.md#p01-retratos-canonicos). Não substituir automaticamente por outro rosto, nem revelar por retrato o que não foi legitimamente visto.
+
+## Estado jogado — Sessão 02
+
+Dyson morreu em Ossington na manhã de 2 Eleint de 1372 CV, após recusar a rendição e ter a conjuração interrompida. Aelar recolheu os objetos portados. Na torre, a companhia recuperou anotações e correspondências. Os originais ficaram sob guarda em Ossington, e as cópias seguiram a Secomber. As interpretações sobre os experimentos e o nome Catezar pertencem à investigação em andamento. [Confronto](../../historico/SES-000002/OCORRENCIAS.md#i-000083) · [Morte](../../historico/SES-000002/OCORRENCIAS.md#i-000085) · [Manuscritos](../../historico/SES-000002/OCORRENCIAS.md#i-000087) · [Custódia](../../historico/SES-000002/OCORRENCIAS.md#i-000111)

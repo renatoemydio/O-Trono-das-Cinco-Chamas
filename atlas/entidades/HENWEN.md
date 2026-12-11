@@ -1,5 +1,7 @@
 # Henwen
 
+O [estado jogado mais recente](#estado-jogado--sessão-02) registra a custódia em Secomber.
+
 Personagens e Criaturas · Humana, druida e clériga de Talos na adaptação particular · Atlas · uso de Mestre e direção. Recorte de preparação de 1 Eleasis de 1372 CV (Calendário dos Vales).
 
 ## Identidade e estado de preparação
@@ -26,3 +28,7 @@ Em 24 Eleasis de 1372 CV, pouco depois das 19h10, Henwen está viva, desarmada e
 ## Continuidade descritiva R04
 
 A matriz de aparência habitual, percepções comprovadas e distinção entre estado ferido, custódia, objetos e aparência permanente consta do [registro único de continuidade visual de P01](P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual), ficha 17. Não duplicar identidade ATL-000011 ou converter o estado anterior da capela em estado atual. Retrato ainda não produzido.
+
+## Estado jogado — Sessão 02
+
+Em 28 Eleasis de 1372 CV, Aelar entregou Henwen sob guarda reforçada às autoridades de Secomber. Na confirmação de 6 Eleint, ela continuava sob custódia, já havia prestado depoimento e aguardava julgamento. A entrega à guarda abrangeu Henwen. Os espólios ficaram com Aelar, e Selarn solicitou informação sobre o cajado após sua identificação. [Entrega](../../historico/SES-000002/OCORRENCIAS.md#i-000071) · [Última confirmação](../../historico/SES-000002/OCORRENCIAS.md#i-000112)
