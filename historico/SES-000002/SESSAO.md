@@ -75,8 +75,9 @@ O aceite expresso do CP4 liberou a conciliação mecânica e a apuração de exp
 
 ## CP5 — Experiência, progressão e companheiros
 
-**Aguarda aceite expresso do jogador.**
+**Aprovado pelo jogador em 11/12/2026, com duas retificações aplicadas e relidas.**
 
-- A ficha de Aelar foi gravada e confirmada na revisão 58. Foram creditados 3.649 dos 9.371 XP apurados. Aelar tem 5.999 XP e um avanço disponível. As escolhas do avanço cabem ao jogador. [Apuração e conciliação](CONCILIACAO-FICHA-CP5.md)
+- A revisão 59 confirma o crédito integral de **9.371 XP na sessão** e o saldo de **11.721 XP**. Aelar permanece no 2º nível até suas escolhas de avanço, com progressão disponível até o 5º. [Apuração e retificação](CONCILIACAO-FICHA-CP5.md#retificação-aprovada-pelo-árbitro-em-11122026)
+- Os dez registros de espólios estão na carga pessoal, que o motor calculou em **56,535 kg**, faixa média. Aelar decidirá os itens que vai equipar e a distribuição nas montarias. [Recibo da retificação](../../controle/operacoes/recibos/88dc55b564b8c9bc59f8d3cb89bcd81afaa3d46429ed1609b876970f12b7e315.json)
 - O saldo é de 138 PO e 9 PP e 33 flechas. Os espólios foram registrados e o cajado identificado com 16 cargas. Thorek está com 11/11 PV e seu segundo nível de Combatente foi restaurado. [Ficha oficial](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/?ficha=3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a&campanha=1f5b0631-cee3-42a1-aa4a-b7fb67453163) · [Restauração](OCORRENCIAS.md#i-000115)
 - [Recibo documental do CP5](../../controle/operacoes/recibos/4013654efb27fd3d90e1f8d8becab3ce529376adbcc21e48ecb76d97609de23d.json)
