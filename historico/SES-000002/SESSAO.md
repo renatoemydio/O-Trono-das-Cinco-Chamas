@@ -63,10 +63,20 @@ O aceite expresso do CP3 libera a conferência da ficha e dos recursos no CP4.
 
 ## CP4 — Ficha e recursos
 
-**Aguarda aceite expresso do jogador.**
+**Aprovado pelo jogador em 11/12/2026.**
+
+O jogador confirmou “Sim, tá aprovado. Tá? O CP4” nesta conversa de encerramento em referência à conferência da Sessão 02. [Publicação do CP4](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/abfd7fb29d5993da50b63753864fb43757e3440c)
 
 - **Leitura oficial.** Ficha de Aelar na revisão 57, aplicativo na revisão 69. Aelar tem 20/20 PV, em acordo com o corte em Secomber. [Conferência documentada](CONFERENCIA-FICHA-CP4.md)
 - **Divergências apuradas.** Pelos efeitos comprovados, são esperados 138 PO e 9 PP e 33 flechas. A ficha ainda mostra 243 PO e 9 PP e 35 flechas. Os espólios de Tully e Dyson e a identificação do cajado de Henwen aguardam conciliação. As ressalvas sobre a trilha de seleções, consumos sem quantidade comprovada e equipagem constam do relatório.
 - **Prova.** [Recibo documental do CP4](../../controle/operacoes/recibos/582b1ed8daac83b7f9838ba3cdaa39cee6fcb0b356df21f208d3d6fde83ada9d.json)
 
-O aceite expresso do CP4 libera o CP5, a apuração de experiência, progressão e companheiros e a conciliação mecânica dos efeitos autorizados.
+O aceite expresso do CP4 liberou a conciliação mecânica e a apuração de experiência, progressão e companheiros do CP5.
+
+## CP5 — Experiência, progressão e companheiros
+
+**Aguarda aceite expresso do jogador.**
+
+- A ficha de Aelar foi gravada e confirmada na revisão 58. Foram creditados 3.649 dos 9.371 XP apurados. Aelar tem 5.999 XP e um avanço disponível. As escolhas do avanço cabem ao jogador. [Apuração e conciliação](CONCILIACAO-FICHA-CP5.md)
+- O saldo é de 138 PO e 9 PP e 33 flechas. Os espólios foram registrados e o cajado identificado com 16 cargas. Thorek está com 11/11 PV e seu segundo nível de Combatente foi restaurado. [Ficha oficial](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/?ficha=3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a&campanha=1f5b0631-cee3-42a1-aa4a-b7fb67453163) · [Restauração](OCORRENCIAS.md#i-000115)
+- [Recibo documental do CP5](../../controle/operacoes/recibos/4013654efb27fd3d90e1f8d8becab3ce529376adbcc21e48ecb76d97609de23d.json)
