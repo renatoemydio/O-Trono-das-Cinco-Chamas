@@ -38,10 +38,23 @@ O aceite expresso do CP1 libera o CP2, que registra cada mensagem pela posição
 
 ## CP2 — Identidades das mensagens
 
-**Aguarda aceite expresso do jogador.**
+**Aprovado pelo jogador em 11/12/2026.**
+
+O jogador respondeu “Aprovo o CP2.” nesta conversa de encerramento, em referência às 442 mensagens numeradas. [Publicação do CP2](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/e0af7e76051d5236281612c561d87430eb10e10c)
 
 - **Cobertura.** As 442 mensagens da exportação aprovada foram registradas em ordem. São 221 mensagens do jogador e 221 do Mestre. O intervalo vai da ordem de abertura à resposta que termina em Secomber, em 16 de Eleint de 1372 CV. [Markdown aprovado](transcricoes/cp1-01/original.md)
 - **Identidades.** A fila atribuiu [T-000523](../../controle/identidades/T-000523.md) à primeira mensagem e [T-000964](../../controle/identidades/T-000964.md) à última. Cada registro traz a autoria, a posição e a referência às linhas e aos bytes do bloco original. Mensagens que repetem o mesmo texto ocupam registros próprios.
 - **Prova.** Recibos por intervalo de posições [1–98](../../controle/operacoes/recibos/231e0bbdd072b7da64efe3aa6d67b5495220350932a7cbfc647dbb9153c2b728.json) · [99–196](../../controle/operacoes/recibos/6b246d88551c047f405b12e1c3464e6a44872b1b93a8619fe3e57417c4131ba8.json) · [197–294](../../controle/operacoes/recibos/64267379de71e3e7256da5e608da46b3c1c5edc452c9f9c85457039b3b0befcd.json) · [295–392](../../controle/operacoes/recibos/bffc067405ed13d84dcf18dc0e3bf0f09ea616700e380baa2a573c1b9cad4cca.json) · [393–442](../../controle/operacoes/recibos/2b40ed15e035ffa9bb7b23dc65b7678cae6a6cf16f10f0a6ed63f2b6e567917a.json). [Índice por sessão](../../controle/indices/por-sessao.json)
 
 O aceite expresso do CP2 libera o CP3, que registra as ocorrências da sessão com as mensagens que as sustentam.
+
+## CP3 — Ocorrências da sessão
+
+**Aguarda aceite expresso do jogador.**
+
+- **Cobertura.** Foram registradas 62 ocorrências seletivas, apoiadas por 428 mensagens distintas. O registro identifica os fatos jogados, os relatos atribuídos e as retificações dos combates e da rota do Grande Túmulo. [Ocorrências](OCORRENCIAS.md)
+- **Identidades.** De [I-000056](OCORRENCIAS.md#i-000056) a [I-000117](OCORRENCIAS.md#i-000117). Cada ocorrência remete às mensagens do CP2 que a sustentam.
+- **Corte.** 16 de Eleint de 1372 CV, em Secomber, após a restauração de Thorek e a identificação dos equipamentos. Cuco continua com paradeiro desconhecido. As decisões sobre equipamento e montarias ainda cabem a Aelar antes da partida.
+- **Prova documental.** [Recibo do CP3](../../controle/operacoes/recibos/0ce706a3a02fc22bc2de90e485a630b2ae9f4d1a34ac9c36813c57d8baa6b4a0.json) · [Índice por sessão](../../controle/indices/por-sessao.json)
+
+O aceite expresso do CP3 libera a conferência da ficha e dos recursos no CP4.
