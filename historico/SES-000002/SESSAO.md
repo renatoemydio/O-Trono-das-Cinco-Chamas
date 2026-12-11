@@ -24,7 +24,9 @@ A retomada parte do acampamento no marco acima. A cobertura necessária a inicia
 
 ## CP1 — Transcrição original
 
-**Importação de 11/12/2026. Aguarda aceite expresso do jogador.**
+**Importação aprovada pelo jogador em 11/12/2026.**
+
+Ao ser apresentado o CP1 desta sessão, o jogador respondeu “aprovado”. O aceite abrange o Markdown e o corte conferidos. [Publicação do CP1](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/a9386fb404b68723a558d0985fa14e6703829075)
 
 - **Origem.** `Sessão 02-20261211-1030.md` entregue pelo jogador, com exportação indicada em 11/12/2026, às 10h30min28s. O cabeçalho identifica a Sessão 02 do Projeto vinculado e apresenta o usuário como `Anonymous`. [Conversa de origem](https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/c/6b1966ab-a848-83e9-a8b4-4c58700bff97)
 - **Integridade.** O Markdown recebido tem 417.113 bytes e 10.373 linhas. O SHA-256 é `5f9fd160e609ffd179a7a178c64788886b148a126c0f05d9795a1f168ecaa7c2`. [Original](transcricoes/cp1-01/original.md) · [Metadados](transcricoes/cp1-01/importacao.json) · [Recibo documental](../../controle/operacoes/recibos/24092aaecb6dbe51fef1457b86c89d789628e9af8d51be1036c1279d7b2f4599.json)
