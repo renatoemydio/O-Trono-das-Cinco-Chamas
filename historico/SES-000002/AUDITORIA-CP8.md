@@ -1,0 +1,32 @@
+# CP8 — Auditoria do encerramento da Sessão 02
+
+O jogador respondeu “Aprovado” em 11/12/2026 à apresentação do CP7. A auditoria cobre **16 de Eleint de 1372 CV, em Secomber**, antes da partida. A referência documental da auditoria é `2e7c5fbe5b65e3ed0f4ecc5a8161ec71b3ed0f7c` na main. [Ato de adoção](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md) · [Trilha da sessão](SESSAO.md)
+
+## Provas conferidas
+
+Para cada recibo, a publicação foi localizada pelo histórico do caminho no GitHub. O commit-base coincide com o pai da publicação, e o próprio recibo está na árvore correspondente. Conferi o identificador Git e o tamanho dos **1.761 alvos**, contados nas revisões em que foram publicados.
+
+| Etapa | Recibos | Alvos nas revisões comprovadas | Publicações |
+|---|---:|---:|---|
+| Abertura | 1 | 43 | [21860ab](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/21860ab332c2f9904bc8b16fdb1b8e683b60feb7) |
+| CP1 | 1 | 3 | [a9386fb](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/a9386fb404b68723a558d0985fa14e6703829075) |
+| CP2 | 5 | 1.435 | [e083811](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/e083811e15c5576067a37e17dcbbf8db9c153d3e) · [7e124e1](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/7e124e13c9308327c3d7c1ef830a66f2f9ef1f1d) · [c775cad](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/c775cada17f487802f25dca7fb2dbba2be12ef1f) · [01a1dd9](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/01a1dd9ad5cd85918b40b971340d9703aeef120a) · [e0af7e7](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/e0af7e76051d5236281612c561d87430eb10e10c) |
+| CP3 | 1 | 263 | [4bbfc10](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/4bbfc109817f3c2137792ed0eb28227c22c47ac7) |
+| CP4 | 1 | 2 | [abfd7fb](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/abfd7fb29d5993da50b63753864fb43757e3440c) |
+| CP5 e retificação | 2 | 4 | [d14c746](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/d14c746d209ca130770739a5c23cac395c6aeb1e) · [7fdaa74](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/7fdaa74716bca3a718bf7be968e242e2cc3adf0e) |
+| CP6 | 1 | 9 | [6fc431d](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/6fc431d8df0b6852dcb856434661de75c8efbda7) |
+| CP7 | 1 | 2 | [2e7c5fb](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/2e7c5fbe5b65e3ed0f4ecc5a8161ec71b3ed0f7c) |
+
+- **Transcrição e ocorrências.** Os 417.113 bytes do original coincidem com o SHA-256 da importação e com o blob `01b965d0903bdf9e143e39ba95ca76ea9509ff57`. As 442 posições têm ordem, autoria alternada, intervalos e hashes de bloco conferidos. O índice e as páginas abrangem 62 ocorrências, que citam 428 mensagens distintas. O último bloco é T-000964, linhas **10.284–10.368**. [Importação](transcricoes/cp1-01/importacao.json) · [Ocorrências](OCORRENCIAS.md) · [Último bloco](../../controle/identidades/T-000964.md)
+- **Ficha.** A consolidação da sessão anterior fornece a revisão 47, e o vínculo da abertura da Sessão 02 identifica a revisão 49. A conferência da revisão 57, a aplicação na 58 e a retificação relida na 59 documentam a mesma ficha, personagem e campanha. A operação `58558451-99d8-46be-bacf-2c3c2f438d45` e o SHA-256 `6ddf3ded749a33232a06534fad10fd79a50fe7b341a84ac1f34181ab272c96db` coincidem com o manifesto da cópia. O crédito integral de 9.371 XP e o saldo de 11.721 XP pertencem à retificação do CP5. [Consolidação da Sessão 01](../SES-000001/RECIBO-ENCERRAMENTO-CP10.md#conferência-da-ficha-no-fechamento) · [CP4](CONFERENCIA-FICHA-CP4.md) · [CP5 e retificação](CONCILIACAO-FICHA-CP5.md)
+- **Cópia arquivada.** O ZIP foi recuperado e reaberto. As 592 entradas conferem com os hashes do manifesto, e 589 arquivos coincidem em bytes com o GitHub no corte da cópia. A transcrição de consulta deriva do original com duas assinaturas temporárias suprimidas, preservadas as posições de linha e de byte. O SHA-256 do ZIP é `620bfe04b713628203a5a254da4f7b62f1d74d384fa99270117141e1baf0e8d7`. [ZIP conferido](https://drive.google.com/file/d/1zuvnNRgdtB_Q6gQl6O0mZZz0_a87GU8W/view?usp=drivesdk) · [CP7](COPIA-CP7.md)
+- **Dependências.** Os 641 caminhos relativos e as 79 âncoras verificadas nos documentos principais apontam para referências existentes. Os sete documentos de Aventuras, Atlas, Núcleos e Preparação publicados no CP6 coincidem com a cópia do corte. A carta de Selarn, o paradeiro de Cuco, a identificação de Catezar e as escolhas de Aelar para a partida seguem com os responsáveis e os limites de prova registrados. [Consequências](CONSEQUENCIAS-CP6.md) · [Processos de Ossington](../../nucleos/processos/P01-OSSINGTON.md#corte-da-sessão-02--16-de-eleint) · [Horizonte](../../preparacao/HORIZONTE.md#corte-de-continuidade--fim-da-sessão-02)
+
+## Apresentação e ressalvas
+
+Os relatos estão atribuídos a quem os prestou. Os fatos jogados, os acordos e as pendências têm registros próprios. A apresentação em jogo segue a percepção e o conhecimento de Aelar. [Ocorrências](OCORRENCIAS.md) · [Consequências](CONSEQUENCIAS-CP6.md) · [Ordem de armazenamento](../../governanca/direcao/DELIBERACAO-ARMAZENAMENTO-2026-12-06.md)
+
+1. **Trilha mecânica.** O consumo pessoal de rações e de alimentação da montaria, a carga efetiva em cada cena e a correspondência entre uma entrada da ficha e a rolagem declarada na emboscada têm a extensão de prova indicada no CP4. O registro do corte usa os valores conciliados no CP5. [Limites da comparação](CONFERENCIA-FICHA-CP4.md#carga-e-limites-da-comparação) · [Retificação do CP5](CONCILIACAO-FICHA-CP5.md#retificação-aprovada-pelo-árbitro-em-11122026)
+2. **Mídia da transcrição.** Os dois endereços diretos exportados retornaram HTTP 403 no CP1. A conferência documental pelo Drive recuperou o mapa pelo nome e ID, e os metadados dos dois retratos originais coincidem com os tamanhos e SHA-256 do Atlas. A imagem ilustrativa externa está identificada na conferência do CP1. [Conferência do CP1](SESSAO.md#cp1--transcrição-original) · [Mapa](https://drive.google.com/file/d/10WadZVnZ0zjX_-SBP4wTGIhgY893k8h-/view?usp=drivesdk) · [Retratos no Atlas](../../atlas/ACERVO-VISUAL.md#adoção-visual--retratos-canônicos-de-dyson-e-cuco)
+
+As provas sustentam a passagem ao CP9, que registra o marco de retomada, a cobertura e as pendências. O CP8 aguarda aceite expresso. [Recibo do CP8](../../controle/operacoes/recibos/1d5887f1a6c7b9d83fb60867bf498a710f7f64ab6f164d08d767ae7569a74dbf.json)

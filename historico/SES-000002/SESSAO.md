@@ -94,9 +94,19 @@ O aceite expresso do CP6 liberou a cópia finita do corte e da trilha no CP7.
 
 ## CP7 — Cópia do corte e da trilha
 
-**Aguarda aceite expresso do jogador.**
+**Aprovado pelo jogador em 11/12/2026.**
+
+O jogador respondeu “Aprovado” à apresentação do CP7 nesta conversa de encerramento.
 
 - A cópia documental do corte em Secomber foi arquivada na pasta Sessões. A releitura confirmou os bytes do ZIP. Entre suas 592 entradas estão 442 mensagens, 62 ocorrências e 12 recibos. [Arquivo SES-000002-CP7-6fc431d.zip](https://drive.google.com/file/d/1zuvnNRgdtB_Q6gQl6O0mZZz0_a87GU8W/view?usp=drivesdk) · [Conferência da cópia](COPIA-CP7.md)
 - [Recibo documental do CP7](../../controle/operacoes/recibos/36810b63adbbf3187a4c7ed68ecde67fbace8153bab2c42117c8807f8c26229c.json)
 
-O aceite expresso do CP7 libera a auditoria das provas e dependências no CP8.
+O aceite expresso do CP7 liberou a auditoria das provas e dependências no CP8.
+
+## CP8 — Auditoria do encerramento
+
+**Aguarda aceite expresso do jogador.**
+
+Foram conferidos 13 recibos, 1.761 alvos nas revisões correspondentes, a integridade do original e da cópia arquivada, a prova do vínculo de ficha e as dependências da sessão. A auditoria documenta o alcance das referências de mídia e as ressalvas mecânicas. [Relatório do CP8](AUDITORIA-CP8.md) · [Recibo documental](../../controle/operacoes/recibos/1d5887f1a6c7b9d83fb60867bf498a710f7f64ab6f164d08d767ae7569a74dbf.json)
+
+O aceite expresso do CP8 libera o registro do marco de retomada, da cobertura e das pendências no CP9.
