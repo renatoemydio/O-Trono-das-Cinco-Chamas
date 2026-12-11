@@ -35,3 +35,13 @@ Ao ser apresentado o CP1 desta sessão, o jogador respondeu “aprovado”. O ac
 - **Referências de mídia.** O mapa da linha 1199 corresponde ao PNG indicado na linha 1201, localizado na pasta Mapas pelo título e ID. Os endereços diretos dos retratos nas linhas 4989 e 4991 devolveram HTTP 403. O [Atlas](../../atlas/ACERVO-VISUAL.md#adoção-visual--retratos-canônicos-de-dyson-e-cuco) liga seus IDs de origem aos originais de Dyson e Cuco. Os metadados dos dois PNGs no Drive coincidem com os tamanhos e SHA-256 do Atlas. A imagem da linha 3180 é uma referência ilustrativa externa. [SES-000002-Ossington-Reconhecimento-Aelar-v01.png](https://drive.google.com/file/d/10WadZVnZ0zjX_-SBP4wTGIhgY893k8h-/view?usp=drivesdk) · [Dyson-Retrato-Canonico-v01.png](https://drive.google.com/file/d/1hcJWhFqy7V-T_Wk2kiRhN4g5ENhKB24O/view?usp=drivesdk) · [Cuco-Retrato-Canonico-v01.png](https://drive.google.com/file/d/1IWv4gXD8XfOjs9YJkP4yWS1bZxetOpkW/view?usp=drivesdk)
 
 O aceite expresso do CP1 libera o CP2, que registra cada mensagem pela posição que ocupa no Markdown.
+
+## CP2 — Identidades das mensagens
+
+**Aguarda aceite expresso do jogador.**
+
+- **Cobertura.** As 442 mensagens da exportação aprovada foram registradas em ordem. São 221 mensagens do jogador e 221 do Mestre. O intervalo vai da ordem de abertura à resposta que termina em Secomber, em 16 de Eleint de 1372 CV. [Markdown aprovado](transcricoes/cp1-01/original.md)
+- **Identidades.** A fila atribuiu [T-000523](../../controle/identidades/T-000523.md) à primeira mensagem e [T-000964](../../controle/identidades/T-000964.md) à última. Cada registro traz a autoria, a posição e a referência às linhas e aos bytes do bloco original. Mensagens que repetem o mesmo texto ocupam registros próprios.
+- **Prova.** Recibos por intervalo de posições [1–98](../../controle/operacoes/recibos/231e0bbdd072b7da64efe3aa6d67b5495220350932a7cbfc647dbb9153c2b728.json) · [99–196](../../controle/operacoes/recibos/6b246d88551c047f405b12e1c3464e6a44872b1b93a8619fe3e57417c4131ba8.json) · [197–294](../../controle/operacoes/recibos/64267379de71e3e7256da5e608da46b3c1c5edc452c9f9c85457039b3b0befcd.json) · [295–392](../../controle/operacoes/recibos/bffc067405ed13d84dcf18dc0e3bf0f09ea616700e380baa2a573c1b9cad4cca.json) · [393–442](../../controle/operacoes/recibos/2b40ed15e035ffa9bb7b23dc65b7678cae6a6cf16f10f0a6ed63f2b6e567917a.json). [Índice por sessão](../../controle/indices/por-sessao.json)
+
+O aceite expresso do CP2 libera o CP3, que registra as ocorrências da sessão com as mensagens que as sustentam.
