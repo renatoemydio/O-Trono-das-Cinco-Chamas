@@ -105,8 +105,18 @@ O aceite expresso do CP7 liberou a auditoria das provas e dependências no CP8.
 
 ## CP8 — Auditoria do encerramento
 
-**Aguarda aceite expresso do jogador.**
+**Aprovado pelo jogador em 11/12/2026.**
+
+O jogador respondeu “aprovado” à apresentação do CP8 nesta conversa de encerramento.
 
 Foram conferidos 13 recibos, 1.761 alvos nas revisões correspondentes, a integridade do original e da cópia arquivada, a prova do vínculo de ficha e as dependências da sessão. A auditoria documenta o alcance das referências de mídia e as ressalvas mecânicas. [Relatório do CP8](AUDITORIA-CP8.md) · [Recibo documental](../../controle/operacoes/recibos/1d5887f1a6c7b9d83fb60867bf498a710f7f64ab6f164d08d767ae7569a74dbf.json)
 
-O aceite expresso do CP8 libera o registro do marco de retomada, da cobertura e das pendências no CP9.
+O aceite expresso do CP8 liberou o registro do marco de retomada, da cobertura e das pendências no CP9.
+
+## CP9 — Marco de retomada
+
+**Aguarda aceite expresso do jogador.**
+
+O marco é **16 de Eleint de 1372 CV, em Secomber, antes da partida**. O registro fixa a última decisão de Aelar e os resultados da estadia, a carta que Selarn concordou em fornecer, as pendências dos agentes e a cobertura disponível para as próximas escolhas. [Marco e cobertura](MARCO-RETOMADA-CP9.md) · [Recibo documental do CP9](../../controle/operacoes/recibos/25c2659b0b9b920dae4cea4765ff5927d3c04f9d04516a4201e8f445e3d1e5a9.json)
+
+O aceite expresso do CP9 libera a apresentação da proposta de recibo no CP10.
