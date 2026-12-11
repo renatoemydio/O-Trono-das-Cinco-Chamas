@@ -1,3 +1,9 @@
 # Histórico
 
-Sessões, transcrições importadas e referências aos acontecimentos comprovados. Não há sessão nem texto de jogo. Uma sessão real tem identidade, corte, estado, provas, pendências e, quando adotados, CP1–CP10 e a etapa posterior CP11. MD original, derivados e aceites são distintos; não registrar resposta planejada como fala enviada.
+Sessões, transcrições importadas e referências aos acontecimentos comprovados. Cada sessão reúne sua identidade, corte, estado, provas e pendências. O Markdown original, os derivados e os aceites possuem registros próprios. [Modelo de sessão](MODELO-SESSAO.md)
+
+| Sessão | Estado |
+| --- | --- |
+| [SES-000001](SES-000001/SESSAO.md) | Encerrada, com CP11 concluído |
+| [SES-000002](SES-000002/SESSAO.md) | Encerrada, com CP11 concluído |
+| [SES-000003](SES-000003/SESSAO.md) | Aberta |

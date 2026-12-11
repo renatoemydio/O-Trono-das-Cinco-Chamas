@@ -1,0 +1,58 @@
+# SES-000003 — Terceira sessão
+
+**Estado: aberta.** Registro de abertura de 11/12/2026, autorizado expressamente por Renato, jogador único e árbitro humano. O Trono das Cinco Chamas (`1f5b0631-cee3-42a1-aa4a-b7fb67453163`), D&D 3.5, Forgotten Realms. [Identidade oficial](../../controle/identidades/SES-000003.md) · [Recibo de abertura](../../controle/operacoes/recibos/6a9357e32da839c3b1dae7e749119e8ad710db4fb7efa8dfccb8370ffa995857.json)
+
+## Marco de abertura
+
+**16 de Eleint de 1372 CV (Calendário dos Vales), em Secomber.** Aelar Valethor, Thorek e Thilvara estão na cidade após o informe final sobre a restauração de Thorek e a identificação dos espólios. A hospedagem combinada foi na Fada Cantante. O marco antecede a partida prevista para Águas Profundas. A decisão de partir e a execução do percurso cabem a Aelar. O CP9 conserva integralmente as decisões, os resultados e as pendências no corte. [Marco aprovado](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/5d1c6e3ac42977fb09ed957b5f038974fd1b120f/historico/SES-000002/MARCO-RETOMADA-CP9.md)
+
+A Sessão 02 está encerrada. A publicação do CP10 e a conclusão do CP11 foram conferidas no Histórico. A retomada local em Secomber está coberta. A carta de apresentação aguarda confirmação de entrega. A abordagem institucional e as primeiras diligências em Águas Profundas seguem as condições registradas no encaminhamento, conforme as escolhas do jogador. [CP10 efetivo](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/357b59205e5a3f22792be3f311539e1dbfe2f453/historico/SES-000002/RECIBO-ENCERRAMENTO-CP10.md) · [CP11 concluído](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/ea180796a98e171a59460248e1c776221951ffc6/historico/SES-000002/CONTINUIDADE-TEMPORAL-CP11.md) · [Homologação técnica](../../governanca/atos/homologacao-tecnica-preparacao-2026-12-07.md) · [Encaminhamento de continuidade](../../preparacao/ENCAMINHAMENTO-CONTINUIDADE-SES-000002.md)
+
+## Base de consolidação da ficha
+
+- **Vínculo.** Aelar Valethor, elfo do sol. Personagem e ficha `3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a`, escopo `1f5b0631-cee3-42a1-aa4a-b7fb67453163`, adaptador `ficha-2.0-conta`, instalação `appgprj_6b12f3b1c5b081919b2becf8804d763f`, contrato 1. A leitura autenticada por `ler_ficha_2` confirmou a identidade no aplicativo de revisão 73. [Entrada operacional no corte](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/6d98735cb8519794758bdb59692b248a81329459/configuracao/entrada-operacional.json) · [Ficha oficial](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/?ficha=3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a&campanha=1f5b0631-cee3-42a1-aa4a-b7fb67453163)
+- **Última consolidação efetiva.** Revisão **59**, reconhecida no CP10 da Sessão 02. Aplicação `58558451-99d8-46be-bacf-2c3c2f438d45` e SHA-256 do estado comprimido `6ddf3ded749a33232a06534fad10fd79a50fe7b341a84ac1f34181ab272c96db` coincidem com o recibo da ficha. [Consolidação histórica](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/357b59205e5a3f22792be3f311539e1dbfe2f453/historico/SES-000002/RECIBO-ENCERRAMENTO-CP10.md#consolidação-de-aelar-valethor-no-corte)
+- **Estado mecânico de abertura.** Revisão **88**, aplicação `d5115e67-b16c-442a-a5d5-0453e42b59b9`. Aelar está no **5º nível, Ranger 2 / Mago 3**. Os três avanços constam no histórico da ficha como `advance-cf061ac2a10bb85e59d5`, `advance-455c6e9dc630a72a2c1b`, `advance-ee0ccd1edd7227c72848`. O progresso usa os 11.721 XP já conciliados na Sessão 02. A trilha confirma o aumento de Destreza de 17 para 18. [Ficha oficial](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/?ficha=3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a&campanha=1f5b0631-cee3-42a1-aa4a-b7fb67453163)
+- **Conferência do intervalo.** Os saldos de moedas e flechas, as cargas do cajado e as quantidades dos espólios coincidem com o corte consolidado. A ficha de abertura registra mudanças de recipiente e de equipamento em uso. O grimório e as preparações constam do estado vigente da ficha. Entre as leituras verificadas nas revisões 73 e 88, o motor registrou 14 novos cadastros de magia, 15 vínculos de repertório e 1 novo preparo. As duas leituras coincidem quanto à progressão, aos movimentos de XP, ao inventário, aos recursos cadastrados e à vitalidade. A atribuição dessas alterações a atos ficcionais segue o Histórico e as decisões de Renato. [Escopo do CP10](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/357b59205e5a3f22792be3f311539e1dbfe2f453/historico/SES-000002/RECIBO-ENCERRAMENTO-CP10.md#consolidação-de-aelar-valethor-no-corte) · [Contrato de consolidação](../../instrumentos/documentacao/Consolidacao-da-Ficha-por-Sessao.md)
+- **Alcance da prova.** O serviço retornou o estado integral vigente e a sequência de 29 recibos posteriores à base. Os recibos identificam os salvamentos e seus hashes. A prova das mudanças acima vem dos registros internos da ficha e da comparação com o corte aprovado. Para recuperar o detalhe de um salvamento intermediário ou um efeito dependente, usar a prova específica do serviço e o Histórico pertinente. A interface consultada oferece a trilha de aplicações da ficha. Um identificador de log próprio desta sessão não foi disponibilizado.
+
+### Prova da leitura de abertura
+
+O SHA-256 calculado sobre o estado comprimido da revisão 88 coincide com o hash do último recibo da ficha. O SHA-256 do estado descomprimido é `104fb52a2d1ff903a8f61b9c0cb83a088585020ebfaab36e8df8869f5345a0a3`. A revisão 59 ancora a ordem dos recibos abaixo. A Ficha 2.0 é a autoridade dos valores mecânicos.
+
+| Revisão | Aplicação confirmada no serviço | SHA-256 do estado comprimido |
+| --- | --- | --- |
+| 59 | `58558451-99d8-46be-bacf-2c3c2f438d45` | `6ddf3ded749a33232a06534fad10fd79a50fe7b341a84ac1f34181ab272c96db` |
+| 60 | `881c7c6d-07fb-48bc-b56d-6d97b1fd96cf` | `b6f3d35abfebc2f26f0c8613d7f3e13014ab6f6bebc57eba5f2aee0862bb96c9` |
+| 61 | `a3ba8ba5-091a-400c-a065-cc177a4bd66c` | `eec67ddc1ef9be3ec21b15464ae902b3199037b3a204f7c04e5cff4f449abeae` |
+| 62 | `8b8dec3b-3e2e-4340-8586-22fe487af516` | `3e901c7c9a4f18eb0d65987d9d54c8b76bf22290db2fc16b34de002f8259eb21` |
+| 63 | `7e05d963-7361-49fc-8fea-99867e85d6a9` | `d9d3ee54118b731cc617389c0e40422c5878fe2a2b5e00e2f2158d254bde0de2` |
+| 64 | `8b9ffdde-f556-4ebe-94c2-fa72d4bfc74a` | `c5953dcd37413e9b4f8a2c370c0105acaefe64896ac768b7e3388e42fe9b615f` |
+| 65 | `25bc677e-1588-4b89-ad85-942cee9d6340` | `b9de7463b1ad112eeeb52a577a27d57a3e81eafa1ef856ac2550a470e6d67c6e` |
+| 66 | `efa6ef6c-8047-424f-ba5b-f361c0c9d647` | `78def2a243b1eac2fd312706faa91fef6f09e679328c741d88b55728bc6db9d8` |
+| 67 | `89651f59-597a-4c3f-891c-eddb70152dda` | `c9bd1730131c6f6f3cbc41fb8c1870e996b66c47e8cb6a3bb70b95da82f3301b` |
+| 68 | `763c2e99-044f-4fd9-bcf1-0563aebf495d` | `f0f8063e359143f97fde85ae7af056ea2ac15f1e3e439c270b292e8aca9f4623` |
+| 69 | `c1673cb1-3280-4960-9f1a-c14589ed5a23` | `3c20f521ccd10cd1c553876f596fae3330895f91cb69fc830ec158ff78053b51` |
+| 70 | `4cc0ff5f-14cb-4360-a6d5-3259fb5f7bc2` | `8ebe171d3e483889afe26177471063abce867a11d988e50bfdff5cf1252ee132` |
+| 71 | `69dcad52-9b63-4efd-b7f6-1c350c0f1513` | `fec1f60672cfd25ca46a49edc900e4ed1f666f6a01fba6ee56e33fb7121790cb` |
+| 72 | `a7ff1ce0-ee19-4bc9-9b18-9ee022ca65dc` | `1cfa5103f8e1c11436b6256404f92d9fe326055d96b5ee0ef93afade84aaf221` |
+| 73 | `bd7a6be0-4480-4993-8ca1-e46de21e1f0f` | `5ec9bbe1c8d91504239693f326649d4735b13c6eb0443a2ae26fd62520f0e897` |
+| 74 | `f5be5e4a-ffcf-474b-92e5-dab5c995272b` | `278f3a44872465e18f2e01712fa39dea4222022b0512c17e99ac897867f25932` |
+| 75 | `9aa4611d-d2d3-449f-809a-fc34b5e37658` | `caec021ddae8ab49e0409ec2552855aeb3f045193cf3cfc577df028579782237` |
+| 76 | `02ef4087-8f3e-4476-9629-34fb17f731e6` | `ccd2991c09ebb2559c41ae5409385d92fd0704d7f802ca72f24d90f414954a65` |
+| 77 | `96b9b739-5a83-45ea-b2fa-633e4959f039` | `9c0c0e8e451cd5af6d7298efa691ee2a7ac585944f2e5fe5b7c0735a5363476d` |
+| 78 | `82c89cd5-3ff8-4b37-99b6-d75713b90633` | `9705f9e39c13cc48e7853ad7a9a293ede51c5a5c9157d343acfeb78ba67af8f9` |
+| 79 | `6bf02dcf-fcbe-47f3-9670-39e9f02e66c3` | `42cdae331dfe9d0efae1a31cad43c4bc335a15c115d83e5df43f05637623eca7` |
+| 80 | `0926cdbc-5884-4419-8571-e02b5213330c` | `fcfb0b9e86f8b877f06cd1739aea20ca397f1923000bf18a63d0e5341b324e6b` |
+| 81 | `bd89d02c-7ed1-4aab-a089-372e8e6b4a32` | `185e256b05bcd66b1b28ab3b9aaf2b0e515babb7a53a85bd2eddd12f29414f81` |
+| 82 | `1e209475-cb77-4ac6-83d9-2de566e40e7f` | `40ac0c5edfe8ade466f1e3b9ab9bbcb0c98252a03303cd1c1d70813e74cc9a6d` |
+| 83 | `00d59e70-f9a6-483f-8e94-33894bb03e99` | `a09f032ceb9f548336729a8e2bfb4385433eb6df80492d7eea102ba5c6340109` |
+| 84 | `07b9131c-ebaa-4f6b-b703-36175c53178a` | `dbc849f806888abd1643fe07eac0deb98e03c0ac6fd44e4217dff13c7549963a` |
+| 85 | `a4d35abe-05d8-4675-9074-123c86c81f58` | `8bfb7aced8ec9612401c7c29a645f1ef7aa67c200482bb6a6ff01dc393eb0a9c` |
+| 86 | `0985e29e-7fa3-46ed-be09-f4d2d14915f3` | `7fa139ce07c6545d8acef8d6c2330ca3c6f3a09fb4b2566a0b1d323887775f85` |
+| 87 | `b08ad471-fe74-41c2-89ca-2c83ff5758c3` | `ccaa89614e79ed4243a8ba000ed5248e68e54761776343a04ce351061e2c049a` |
+| 88 | `d5115e67-b16c-442a-a5d5-0453e42b59b9` | `4c47acfc84d6b8252f43ae593e7639a1135085ce19082460d9aa6630597e6dfc` |
+
+## Continuidade documental
+
+A causa `SES-000003/abertura` registra a abertura e o vínculo no corte acima. As etapas de encerramento da Sessão 03 estão por iniciar. Na retomada, recuperar esta abertura e preservar o marco de Secomber. [Recibo oficial](../../controle/operacoes/recibos/6a9357e32da839c3b1dae7e749119e8ad710db4fb7efa8dfccb8370ffa995857.json)
