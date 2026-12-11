@@ -115,8 +115,18 @@ O aceite expresso do CP8 liberou o registro do marco de retomada, da cobertura e
 
 ## CP9 — Marco de retomada
 
-**Aguarda aceite expresso do jogador.**
+**Aprovado pelo jogador em 11/12/2026.**
+
+O jogador respondeu “aprovado” à apresentação do CP9 nesta conversa de encerramento.
 
 O marco é **16 de Eleint de 1372 CV, em Secomber, antes da partida**. O registro fixa a última decisão de Aelar e os resultados da estadia, a carta que Selarn concordou em fornecer, as pendências dos agentes e a cobertura disponível para as próximas escolhas. [Marco e cobertura](MARCO-RETOMADA-CP9.md) · [Recibo documental do CP9](../../controle/operacoes/recibos/25c2659b0b9b920dae4cea4765ff5927d3c04f9d04516a4201e8f445e3d1e5a9.json)
 
-O aceite expresso do CP9 libera a apresentação da proposta de recibo no CP10.
+O aceite expresso do CP9 liberou a apresentação da proposta de recibo no CP10.
+
+## CP10 — Proposta de recibo de encerramento
+
+**Aguarda o aceite final expresso do jogador.**
+
+A proposta indica o fechamento no marco de 16 de Eleint em Secomber e a consolidação da revisão 59 no vínculo de Aelar, com as ressalvas da auditoria. [Proposta de recibo](PROPOSTA-RECIBO-CP10.md) · [Recibo documental da proposta](../../controle/operacoes/recibos/d5b4c4b6deeca1b5587156e6292fa9e91cae5f9ff215a69f8654af1f775431fa.json)
+
+O aceite final autoriza a gravação e a releitura do encerramento efetivo.
