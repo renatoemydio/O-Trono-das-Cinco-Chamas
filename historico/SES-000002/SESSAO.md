@@ -50,7 +50,9 @@ O aceite expresso do CP2 libera o CP3, que registra as ocorrências da sessão c
 
 ## CP3 — Ocorrências da sessão
 
-**Aguarda aceite expresso do jogador.**
+**Aprovado pelo jogador em 11/12/2026.**
+
+O jogador respondeu “aprovado” em referência ao CP3 da Sessão 02, liberando a conferência da ficha e dos recursos. [Publicação do CP3](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/4bbfc109817f3c2137792ed0eb28227c22c47ac7)
 
 - **Cobertura.** Foram registradas 62 ocorrências seletivas, apoiadas por 428 mensagens distintas. O registro identifica os fatos jogados, os relatos atribuídos e as retificações dos combates e da rota do Grande Túmulo. [Ocorrências](OCORRENCIAS.md)
 - **Identidades.** De [I-000056](OCORRENCIAS.md#i-000056) a [I-000117](OCORRENCIAS.md#i-000117). Cada ocorrência remete às mensagens do CP2 que a sustentam.
@@ -58,3 +60,13 @@ O aceite expresso do CP2 libera o CP3, que registra as ocorrências da sessão c
 - **Prova documental.** [Recibo do CP3](../../controle/operacoes/recibos/0ce706a3a02fc22bc2de90e485a630b2ae9f4d1a34ac9c36813c57d8baa6b4a0.json) · [Índice por sessão](../../controle/indices/por-sessao.json)
 
 O aceite expresso do CP3 libera a conferência da ficha e dos recursos no CP4.
+
+## CP4 — Ficha e recursos
+
+**Aguarda aceite expresso do jogador.**
+
+- **Leitura oficial.** Ficha de Aelar na revisão 57, aplicativo na revisão 69. Aelar tem 20/20 PV, em acordo com o corte em Secomber. [Conferência documentada](CONFERENCIA-FICHA-CP4.md)
+- **Divergências apuradas.** Pelos efeitos comprovados, são esperados 138 PO e 9 PP e 33 flechas. A ficha ainda mostra 243 PO e 9 PP e 35 flechas. Os espólios de Tully e Dyson e a identificação do cajado de Henwen aguardam conciliação. As ressalvas sobre a trilha de seleções, consumos sem quantidade comprovada e equipagem constam do relatório.
+- **Prova.** [Recibo documental do CP4](../../controle/operacoes/recibos/582b1ed8daac83b7f9838ba3cdaa39cee6fcb0b356df21f208d3d6fde83ada9d.json)
+
+O aceite expresso do CP4 libera o CP5, a apuração de experiência, progressão e companheiros e a conciliação mecânica dos efeitos autorizados.
