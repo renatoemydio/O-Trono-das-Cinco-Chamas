@@ -1,6 +1,6 @@
 # SES-000002 — Segunda sessão
 
-**Estado: aberta.** Abertura documental em 09/12/2026, autorizada expressamente por Renato, jogador único e árbitro humano. Campanha O Trono das Cinco Chamas (`1f5b0631-cee3-42a1-aa4a-b7fb67453163`), D&D 3.5, Forgotten Realms. Aelar Valethor permanece sob controle do jogador. [Homologação técnica da preparação](../../governanca/atos/homologacao-tecnica-preparacao-2026-12-07.md) · [Ato de adoção do encerramento e da consolidação](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md)
+**Estado: encerrada.** Fechamento documental em 11/12/2026, mediante aceite final do CP10. Abertura documental em 09/12/2026, autorizada expressamente por Renato, jogador único e árbitro humano. Campanha O Trono das Cinco Chamas (`1f5b0631-cee3-42a1-aa4a-b7fb67453163`), D&D 3.5, Forgotten Realms. Aelar Valethor permanece sob controle do jogador. [Homologação técnica da preparação](../../governanca/atos/homologacao-tecnica-preparacao-2026-12-07.md) · [Ato de adoção do encerramento e da consolidação](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md)
 
 ## Marco de abertura
 
@@ -123,10 +123,16 @@ O marco é **16 de Eleint de 1372 CV, em Secomber, antes da partida**. O registr
 
 O aceite expresso do CP9 liberou a apresentação da proposta de recibo no CP10.
 
-## CP10 — Proposta de recibo de encerramento
+## CP10 — Encerramento efetivo
 
-**Aguarda o aceite final expresso do jogador.**
+**Fechamento aprovado e registrado em 11/12/2026.**
 
-A proposta indica o fechamento no marco de 16 de Eleint em Secomber e a consolidação da revisão 59 no vínculo de Aelar, com as ressalvas da auditoria. [Proposta de recibo](PROPOSTA-RECIBO-CP10.md) · [Recibo documental da proposta](../../controle/operacoes/recibos/d5b4c4b6deeca1b5587156e6292fa9e91cae5f9ff215a69f8654af1f775431fa.json)
+O jogador respondeu “Aprovo o recibo do CP10 e autorizo o encerramento” à proposta aprovada nesta conversa.
 
-O aceite final autoriza a gravação e a releitura do encerramento efetivo.
+- **Corte encerrado.** 16 de Eleint de 1372 CV, em Secomber, antes da partida. [Marco de retomada](MARCO-RETOMADA-CP9.md)
+- **Consolidação.** O vínculo de Aelar com a Ficha 2.0 foi consolidado na revisão 59 do corte, com 11.721 XP. A releitura confirmou essa aplicação e registrou as revisões posteriores na trilha da ficha. [Conciliação do CP5](CONCILIACAO-FICHA-CP5.md#retificação-aprovada-pelo-árbitro-em-11122026)
+- **Provas.** As ressalvas do CP8 integram o recibo efetivo. [Proposta aprovada](PROPOSTA-RECIBO-CP10.md) · [Recibo efetivo](RECIBO-ENCERRAMENTO-CP10.md) · [Recibo documental da efetivação](../../controle/operacoes/recibos/dd7dc080db728ca2bb105ae273682c2ab14f8b11ce095803911a4a9582659363.json)
+
+## CP11 — Continuidade temporal
+
+**Pendente de autorização própria.** A etapa usa o corte do encerramento e os efeitos documentados no CP6. [Marco de retomada](MARCO-RETOMADA-CP9.md) · [Consequências do CP6](CONSEQUENCIAS-CP6.md) · [Procedimento do CP11](../../configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md)
