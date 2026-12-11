@@ -73,6 +73,14 @@ Antes de uma operação: ocorrência, causa, competência, autorização, propri
 
 Durante o jogo, não transcrever cada mensagem por rotina. Registrar apenas efeitos e fatos que realmente devam persistir nos proprietários competentes. Não alegar captura automática nem encaminhar informação reservada ao jogador sem autorização.
 
+## Registrar itens no inventário
+
+Todo item entra na Ficha 2.0 com **peso unitário em kg** e **valor unitário em PO**, inclusive compras, espólios, presentes, munições, recipientes, grimórios, montarias e bens guardados fora da carga pessoal. Para pilhas, registre a medida e o valor de uma unidade.
+
+Antes de gravar, o Mestre ou o jogador confere o modelo do acervo e a fonte D&D 3.5 aplicável. Quando a fonte der uma faixa ou omitir um dado, use a medição do exemplar ou uma estimativa fundamentada e identificada na ficha. Use zero somente quando a fonte ou a avaliação justificar o valor. Com algum dos campos ausente, aguarde o dado para lançar o item e preserve o fato ocorrido no Histórico, quando pertinente.
+
+O valor unitário registrado é a referência do item. O saldo de moedas só muda por transação confirmada. O local e o portador continuam determinando de quem é a carga. Recebimentos e consolidações conferem a gravação na Ficha 2.0.
+
 ## Limite de cobertura e retorno
 
 Detalhe conservador pode ser improvisado se não mudar causa, regra ou segredo. Se a decisão depender de matéria ainda não preparada, avisar explicitamente sem spoiler antes de partida, gastos, tempo ou desfecho dependentes, preservar escolha e último ponto sustentado, preparar o necessário e conter apenas resolução dependente. Distinguir ausência de arte de ausência de informação métrica/posicional indispensável. A existência destes procedimentos não demonstra sua execução automática.
