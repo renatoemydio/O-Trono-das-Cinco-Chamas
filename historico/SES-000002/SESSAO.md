@@ -84,8 +84,19 @@ O aceite expresso do CP4 liberou a conciliação mecânica e a apuração de exp
 
 ## CP6 — Consequências, responsáveis e pendências
 
-**Aguarda aceite expresso do jogador.**
+**Aprovado pelo jogador em 11/12/2026.**
+
+O jogador respondeu “Aprovado” à apresentação do CP6 nesta conversa de encerramento.
 
 O registro vai até 16 de Eleint de 1372 CV, em Secomber, antes da partida. O contrato de Meron, o estado de Henwen, os desfechos em Ossington e no Grande Túmulo, a custódia dos manuscritos e os compromissos abertos foram documentados nos registros competentes. [Consequências e pendências](CONSEQUENCIAS-CP6.md) · [Recibo documental](../../controle/operacoes/recibos/fa79b4d50ff90954bbadb02709f1888ff5231595e468311e898c7bc73ae5b34f.json)
 
-O aceite expresso do CP6 libera a cópia finita do corte e da trilha no CP7.
+O aceite expresso do CP6 liberou a cópia finita do corte e da trilha no CP7.
+
+## CP7 — Cópia do corte e da trilha
+
+**Aguarda aceite expresso do jogador.**
+
+- A cópia documental do corte em Secomber foi arquivada na pasta Sessões. A releitura confirmou os bytes do ZIP. Entre suas 592 entradas estão 442 mensagens, 62 ocorrências e 12 recibos. [Arquivo SES-000002-CP7-6fc431d.zip](https://drive.google.com/file/d/1zuvnNRgdtB_Q6gQl6O0mZZz0_a87GU8W/view?usp=drivesdk) · [Conferência da cópia](COPIA-CP7.md)
+- [Recibo documental do CP7](../../controle/operacoes/recibos/36810b63adbbf3187a4c7ed68ecde67fbace8153bab2c42117c8807f8c26229c.json)
+
+O aceite expresso do CP7 libera a auditoria das provas e dependências no CP8.
