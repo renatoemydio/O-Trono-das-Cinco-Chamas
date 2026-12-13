@@ -22,3 +22,5 @@ A [integração IV-INT-R02](../preparacao/producao/integracoes/IV-INT-R02/INTEGR
 ## Retratos canônicos adotados — referência transversal ao Projeto
 
 [Dyson e Cuco — originais v01, invariantes e aprovação do jogador](ACERVO-VISUAL.md#p01-retratos-canonicos), com [matrizes identitárias na entidade proprietária](entidades/P01-OSSINGTON-ESTADO.md#p01-matrizes-canonicas-dyson-cuco). Para reconhecimento, descrição ou nova produção visual desses referentes, recuperar as imagens exatas no Drive pelos IDs do catálogo antes de gerar uma variante. Esta decisão é da campanha e se aplica a todos os chats que consultem o Atlas vivo; não exige novo ato de adoção.
+
+[Aelar Valethor — cinco matrizes canônicas v01](ACERVO-VISUAL.md#aelar-matrizes-canonicas): aprovação de 13/12/2026; retrato frontal como matriz principal e quatro referências complementares. Recuperar os originais no Drive pelo catálogo de IDs. Não inferir altura, inventário, dados mecânicos ou características anatômicas ainda não definidas.

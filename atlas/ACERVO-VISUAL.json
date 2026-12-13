@@ -21,8 +21,9 @@
     "novos_recebidos": 28,
     "novos_vigentes": 27,
     "citacoes_de_reuso": 34,
-    "retratos_ou_vistas_c_originais": 2,
-    "vigente_retrato_canonico": 2
+    "retratos_ou_vistas_c_originais": 7,
+    "vigente_retrato_canonico": 4,
+    "vigente_vista_canonica": 3
   },
   "manifestos_produtores": {
     "ATLAS": {
@@ -3252,6 +3253,261 @@
           "prova_produtor": "listagem do destino ou metadados do acervo; recuperação raw por ID, SHA-256 computado localmente igual ao SHA-256 do Drive e à revisão do plano; abertura do formato e inspeção visual da prancha em redução, legibilidade nativa herdada de H/01 ou H/02 para revisão idêntica"
         }
       ]
+    },
+    "19PBCnF-Bjfbc9UQtV48wsNSfH716HmWM": {
+      "drive_id": "19PBCnF-Bjfbc9UQtV48wsNSfH716HmWM",
+      "nome": "Aelar-Retrato-Canonico-v01.png",
+      "url": "https://drive.google.com/file/d/19PBCnF-Bjfbc9UQtV48wsNSfH716HmWM/view?usp=drivesdk",
+      "pasta_ids": [
+        "18rOFwwB7DKURk6AVDRylH91d1megBdMH"
+      ],
+      "mime_type": "image/png",
+      "bytes": 2838804,
+      "sha256": "836f640586fbb1c78a7ca2877e184c35bcd28982c6af7729d3b10b4bc6dc10bd",
+      "resolucao_ou_paginacao": [
+        1122,
+        1402
+      ],
+      "revisao": "v01 — original aprovado",
+      "origem_integracao": "Imagem original gerada por ChatGPT nesta conversa e aprovada em 13/12/2026",
+      "estado": "vigente_retrato_canonico",
+      "prova_releitura": "PNG local decodificado, SHA-256, tamanho e pasta conferidos com metadados Drive",
+      "identidade": "3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a",
+      "geracao_id": "a9e72629-d06e-44ac-b468-6b6733ac0b1e",
+      "arquivo_origem_chat": "file_0000000007f8820e89d5561dfcfb8f82",
+      "aceite": {
+        "autor": "Renato — jogador único e árbitro humano",
+        "data": "2026-12-13",
+        "escopo": "campanha; referência visual, não mecânica",
+        "ato": "Pode salvar estas fotos como fotos canônicas."
+      },
+      "usos": [
+        {
+          "reserva": "SV-AELAR/AD-MATRIZES-CANONICAS-2026-12-13",
+          "commit_produtor": null,
+          "manifesto": "atlas/ACERVO-VISUAL.md",
+          "manifesto_git_blob": "db288e69a2f99a60f18fe38efe092471c163714a",
+          "tipo_funcao": "SER-01 — retrato frontal, matriz facial principal",
+          "referencia": "Aelar Valethor",
+          "proprietarios": [
+            {
+              "path": "governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md",
+              "git_blob": "eebcb003b5c1f29cc3cf4603810533ff0ad93a21"
+            }
+          ],
+          "fonte": "Aprovação expressa do jogador; original gerado na conversa",
+          "fonte_git_blob": null,
+          "escala": "sem escala métrica validada",
+          "finalidade": "identidade visual em toda a campanha; reuso de matriz original",
+          "publico": "J/M",
+          "condicao": "Adoção da aparência visual, sem homologação métrica integral. O rosto frontal é a matriz de precedência; preservar fisionomia, cabelo longo louro-escuro/castanho-dourado, olhos verdes, orelhas pontudas, ausência de barba e tonalidade de pele aprovada. A prancha contém texto gerado em inglês, rótulo racial genérico, altura de 188 cm e itens ilustrativos não confirmados como dados de ficha; prevalecem elfo do sol, biografia e ficha vigentes. Trajes, armas, acessórios, pose, penteado e fundo não instituem inventário, ação ou fato jogado. Definição corporal fina (braços, pernas, tronco, pelve, marcas e demais características) ainda depende de decisão do jogador; não inferir anatomia oculta, medidas ou marcas pelas roupas. Não substituir matriz por nova geração sem autorização.",
+          "prova_produtor": "PNG original 1122×1402; SHA-256 local igual ao Drive; aceite humano"
+        }
+      ]
+    },
+    "1Jo0RTwnHJ8AFT7vyK0L-6mUDiMgsknbo": {
+      "drive_id": "1Jo0RTwnHJ8AFT7vyK0L-6mUDiMgsknbo",
+      "nome": "Aelar-Perfil-Canonico-v01.png",
+      "url": "https://drive.google.com/file/d/1Jo0RTwnHJ8AFT7vyK0L-6mUDiMgsknbo/view?usp=drivesdk",
+      "pasta_ids": [
+        "18rOFwwB7DKURk6AVDRylH91d1megBdMH"
+      ],
+      "mime_type": "image/png",
+      "bytes": 2804426,
+      "sha256": "d273c07cf6423d2eeb8a8675ec88bddbc46bb9dca1d83e44bd8fb11cd0104c98",
+      "resolucao_ou_paginacao": [
+        1122,
+        1402
+      ],
+      "revisao": "v01 — original aprovado",
+      "origem_integracao": "Imagem original gerada por ChatGPT nesta conversa e aprovada em 13/12/2026",
+      "estado": "vigente_retrato_canonico",
+      "prova_releitura": "PNG local decodificado, SHA-256, tamanho e pasta conferidos com metadados Drive",
+      "identidade": "3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a",
+      "geracao_id": "80dd419b-6044-49bf-a909-90914a8d810a",
+      "arquivo_origem_chat": "file_00000000f1f8820e82ed58cafdd9406e",
+      "aceite": {
+        "autor": "Renato — jogador único e árbitro humano",
+        "data": "2026-12-13",
+        "escopo": "campanha; referência visual, não mecânica",
+        "ato": "Pode salvar estas fotos como fotos canônicas."
+      },
+      "usos": [
+        {
+          "reserva": "SV-AELAR/AD-MATRIZES-CANONICAS-2026-12-13",
+          "commit_produtor": null,
+          "manifesto": "atlas/ACERVO-VISUAL.md",
+          "manifesto_git_blob": "db288e69a2f99a60f18fe38efe092471c163714a",
+          "tipo_funcao": "SER-01 — perfil, referência complementar",
+          "referencia": "Aelar Valethor",
+          "proprietarios": [
+            {
+              "path": "governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md",
+              "git_blob": "eebcb003b5c1f29cc3cf4603810533ff0ad93a21"
+            }
+          ],
+          "fonte": "Aprovação expressa do jogador; original gerado na conversa",
+          "fonte_git_blob": null,
+          "escala": "sem escala métrica validada",
+          "finalidade": "identidade visual em toda a campanha; reuso de matriz original",
+          "publico": "J/M",
+          "condicao": "Adoção da aparência visual, sem homologação métrica integral. O rosto frontal é a matriz de precedência; preservar fisionomia, cabelo longo louro-escuro/castanho-dourado, olhos verdes, orelhas pontudas, ausência de barba e tonalidade de pele aprovada. A prancha contém texto gerado em inglês, rótulo racial genérico, altura de 188 cm e itens ilustrativos não confirmados como dados de ficha; prevalecem elfo do sol, biografia e ficha vigentes. Trajes, armas, acessórios, pose, penteado e fundo não instituem inventário, ação ou fato jogado. Definição corporal fina (braços, pernas, tronco, pelve, marcas e demais características) ainda depende de decisão do jogador; não inferir anatomia oculta, medidas ou marcas pelas roupas. Não substituir matriz por nova geração sem autorização.",
+          "prova_produtor": "PNG original 1122×1402; SHA-256 local igual ao Drive; aceite humano"
+        }
+      ]
+    },
+    "1ABjAh30pD50ZRHM0DRkyGfe8b3UBJN58": {
+      "drive_id": "1ABjAh30pD50ZRHM0DRkyGfe8b3UBJN58",
+      "nome": "Aelar-Meio-Corpo-Canonico-v01.png",
+      "url": "https://drive.google.com/file/d/1ABjAh30pD50ZRHM0DRkyGfe8b3UBJN58/view?usp=drivesdk",
+      "pasta_ids": [
+        "18rOFwwB7DKURk6AVDRylH91d1megBdMH"
+      ],
+      "mime_type": "image/png",
+      "bytes": 2481987,
+      "sha256": "36213e26ccd69fe2eda42fc8c1784b8fcbd65e40e3bf6e3601bfc94e12d0f662",
+      "resolucao_ou_paginacao": [
+        1122,
+        1402
+      ],
+      "revisao": "v01 — original aprovado",
+      "origem_integracao": "Imagem original gerada por ChatGPT nesta conversa e aprovada em 13/12/2026",
+      "estado": "vigente_vista_canonica",
+      "prova_releitura": "PNG local decodificado, SHA-256, tamanho e pasta conferidos com metadados Drive",
+      "identidade": "3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a",
+      "geracao_id": "1cb364ba-4724-4fbb-9c26-3b7246813e45",
+      "arquivo_origem_chat": "file_000000002af0820e9311052c15d999fa",
+      "aceite": {
+        "autor": "Renato — jogador único e árbitro humano",
+        "data": "2026-12-13",
+        "escopo": "campanha; referência visual, não mecânica",
+        "ato": "Pode salvar estas fotos como fotos canônicas."
+      },
+      "usos": [
+        {
+          "reserva": "SV-AELAR/AD-MATRIZES-CANONICAS-2026-12-13",
+          "commit_produtor": null,
+          "manifesto": "atlas/ACERVO-VISUAL.md",
+          "manifesto_git_blob": "db288e69a2f99a60f18fe38efe092471c163714a",
+          "tipo_funcao": "Vista de meio corpo — referência complementar",
+          "referencia": "Aelar Valethor",
+          "proprietarios": [
+            {
+              "path": "governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md",
+              "git_blob": "eebcb003b5c1f29cc3cf4603810533ff0ad93a21"
+            }
+          ],
+          "fonte": "Aprovação expressa do jogador; original gerado na conversa",
+          "fonte_git_blob": null,
+          "escala": "sem escala métrica validada",
+          "finalidade": "identidade visual em toda a campanha; reuso de matriz original",
+          "publico": "J/M",
+          "condicao": "Adoção da aparência visual, sem homologação métrica integral. O rosto frontal é a matriz de precedência; preservar fisionomia, cabelo longo louro-escuro/castanho-dourado, olhos verdes, orelhas pontudas, ausência de barba e tonalidade de pele aprovada. A prancha contém texto gerado em inglês, rótulo racial genérico, altura de 188 cm e itens ilustrativos não confirmados como dados de ficha; prevalecem elfo do sol, biografia e ficha vigentes. Trajes, armas, acessórios, pose, penteado e fundo não instituem inventário, ação ou fato jogado. Definição corporal fina (braços, pernas, tronco, pelve, marcas e demais características) ainda depende de decisão do jogador; não inferir anatomia oculta, medidas ou marcas pelas roupas. Não substituir matriz por nova geração sem autorização.",
+          "prova_produtor": "PNG original 1122×1402; SHA-256 local igual ao Drive; aceite humano"
+        }
+      ]
+    },
+    "1RbUU6i3Za24Z3Be0XUlGyxZQlqL35vzM": {
+      "drive_id": "1RbUU6i3Za24Z3Be0XUlGyxZQlqL35vzM",
+      "nome": "Aelar-Prancha-Canonica-v01.png",
+      "url": "https://drive.google.com/file/d/1RbUU6i3Za24Z3Be0XUlGyxZQlqL35vzM/view?usp=drivesdk",
+      "pasta_ids": [
+        "18rOFwwB7DKURk6AVDRylH91d1megBdMH"
+      ],
+      "mime_type": "image/png",
+      "bytes": 2466894,
+      "sha256": "c27b37522503c4c3689ceb88d8b887178023e0c5146a8cfb0cea78fe11a24fdc",
+      "resolucao_ou_paginacao": [
+        1122,
+        1402
+      ],
+      "revisao": "v01 — original aprovado",
+      "origem_integracao": "Imagem original gerada por ChatGPT nesta conversa e aprovada em 13/12/2026",
+      "estado": "vigente_vista_canonica",
+      "prova_releitura": "PNG local decodificado, SHA-256, tamanho e pasta conferidos com metadados Drive",
+      "identidade": "3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a",
+      "geracao_id": "ea2d13ae-c5f9-4073-8c01-54cd6323c7d6",
+      "arquivo_origem_chat": "file_000000009810820ea616077e1d0e243a",
+      "aceite": {
+        "autor": "Renato — jogador único e árbitro humano",
+        "data": "2026-12-13",
+        "escopo": "campanha; referência visual, não mecânica",
+        "ato": "Pode salvar estas fotos como fotos canônicas."
+      },
+      "usos": [
+        {
+          "reserva": "SV-AELAR/AD-MATRIZES-CANONICAS-2026-12-13",
+          "commit_produtor": null,
+          "manifesto": "atlas/ACERVO-VISUAL.md",
+          "manifesto_git_blob": "db288e69a2f99a60f18fe38efe092471c163714a",
+          "tipo_funcao": "Prancha de conjunto — referência estética, textos e escala não autorizados como dados",
+          "referencia": "Aelar Valethor",
+          "proprietarios": [
+            {
+              "path": "governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md",
+              "git_blob": "eebcb003b5c1f29cc3cf4603810533ff0ad93a21"
+            }
+          ],
+          "fonte": "Aprovação expressa do jogador; original gerado na conversa",
+          "fonte_git_blob": null,
+          "escala": "sem escala métrica validada",
+          "finalidade": "identidade visual em toda a campanha; reuso de matriz original",
+          "publico": "J/M",
+          "condicao": "Adoção da aparência visual, sem homologação métrica integral. O rosto frontal é a matriz de precedência; preservar fisionomia, cabelo longo louro-escuro/castanho-dourado, olhos verdes, orelhas pontudas, ausência de barba e tonalidade de pele aprovada. A prancha contém texto gerado em inglês, rótulo racial genérico, altura de 188 cm e itens ilustrativos não confirmados como dados de ficha; prevalecem elfo do sol, biografia e ficha vigentes. Trajes, armas, acessórios, pose, penteado e fundo não instituem inventário, ação ou fato jogado. Definição corporal fina (braços, pernas, tronco, pelve, marcas e demais características) ainda depende de decisão do jogador; não inferir anatomia oculta, medidas ou marcas pelas roupas. Não substituir matriz por nova geração sem autorização.",
+          "prova_produtor": "PNG original 1122×1402; SHA-256 local igual ao Drive; aceite humano"
+        }
+      ]
+    },
+    "1XbSQ1Pi2iugBlkzGzyPM0ZFQe4c484Sv": {
+      "drive_id": "1XbSQ1Pi2iugBlkzGzyPM0ZFQe4c484Sv",
+      "nome": "Aelar-Costas-Canonico-v01.png",
+      "url": "https://drive.google.com/file/d/1XbSQ1Pi2iugBlkzGzyPM0ZFQe4c484Sv/view?usp=drivesdk",
+      "pasta_ids": [
+        "18rOFwwB7DKURk6AVDRylH91d1megBdMH"
+      ],
+      "mime_type": "image/png",
+      "bytes": 2008020,
+      "sha256": "f7b840e41d66f8393548910de7da08b5c5b0f4a4cd21767e543a020ce8aa6a3c",
+      "resolucao_ou_paginacao": [
+        1122,
+        1402
+      ],
+      "revisao": "v01 — original aprovado",
+      "origem_integracao": "Imagem original gerada por ChatGPT nesta conversa e aprovada em 13/12/2026",
+      "estado": "vigente_vista_canonica",
+      "prova_releitura": "PNG local decodificado, SHA-256, tamanho e pasta conferidos com metadados Drive",
+      "identidade": "3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a",
+      "geracao_id": "6cd40f73-e72f-4b48-9f71-03c51dfae7d3",
+      "arquivo_origem_chat": "file_000000002504820e8300124af438d30e",
+      "aceite": {
+        "autor": "Renato — jogador único e árbitro humano",
+        "data": "2026-12-13",
+        "escopo": "campanha; referência visual, não mecânica",
+        "ato": "Pode salvar estas fotos como fotos canônicas."
+      },
+      "usos": [
+        {
+          "reserva": "SV-AELAR/AD-MATRIZES-CANONICAS-2026-12-13",
+          "commit_produtor": null,
+          "manifesto": "atlas/ACERVO-VISUAL.md",
+          "manifesto_git_blob": "db288e69a2f99a60f18fe38efe092471c163714a",
+          "tipo_funcao": "SER-02 — figura posterior, referência complementar",
+          "referencia": "Aelar Valethor",
+          "proprietarios": [
+            {
+              "path": "governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md",
+              "git_blob": "eebcb003b5c1f29cc3cf4603810533ff0ad93a21"
+            }
+          ],
+          "fonte": "Aprovação expressa do jogador; original gerado na conversa",
+          "fonte_git_blob": null,
+          "escala": "sem escala métrica validada",
+          "finalidade": "identidade visual em toda a campanha; reuso de matriz original",
+          "publico": "J/M",
+          "condicao": "Adoção da aparência visual, sem homologação métrica integral. O rosto frontal é a matriz de precedência; preservar fisionomia, cabelo longo louro-escuro/castanho-dourado, olhos verdes, orelhas pontudas, ausência de barba e tonalidade de pele aprovada. A prancha contém texto gerado em inglês, rótulo racial genérico, altura de 188 cm e itens ilustrativos não confirmados como dados de ficha; prevalecem elfo do sol, biografia e ficha vigentes. Trajes, armas, acessórios, pose, penteado e fundo não instituem inventário, ação ou fato jogado. Definição corporal fina (braços, pernas, tronco, pelve, marcas e demais características) ainda depende de decisão do jogador; não inferir anatomia oculta, medidas ou marcas pelas roupas. Não substituir matriz por nova geração sem autorização.",
+          "prova_produtor": "PNG original 1122×1402; SHA-256 local igual ao Drive; aceite humano"
+        }
+      ]
     }
   },
   "por_proprietario": {
@@ -3444,10 +3700,17 @@
     "aventuras/submontanha/PORTO-COLINAS.md": [
       "1sYQW04CZbjEQz8qMwwgw4lwkJiwRj2Sa",
       "1aGjYHRKZ0cqthAwYIzRF7_eOM_pkahxo"
+    ],
+    "governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md": [
+      "19PBCnF-Bjfbc9UQtV48wsNSfH716HmWM",
+      "1Jo0RTwnHJ8AFT7vyK0L-6mUDiMgsknbo",
+      "1ABjAh30pD50ZRHM0DRkyGfe8b3UBJN58",
+      "1RbUU6i3Za24Z3Be0XUlGyxZQlqL35vzM",
+      "1XbSQ1Pi2iugBlkzGzyPM0ZFQe4c484Sv"
     ]
   },
   "pendencias": {
-    "retratos_e_vistas": "Dyson e Cuco: retratos ordinários v01 adotados e recuperáveis; demais referentes e derivações somente conforme necessidade. Aparência de Aelar depende do jogador.",
+    "retratos_e_vistas": "Dyson, Cuco e Aelar: matrizes v01 adotadas e recuperáveis; definição anatômica fina de Aelar ainda não adotada. Demais referentes e derivações conforme necessidade.",
     "referencias_de_agentes": {
       "cobertura": "preparacao/producao/unidades/IV-18-AGENTES/producao/MATRIZ-COBERTURA.md",
       "manifesto": "preparacao/producao/unidades/IV-18-AGENTES/producao/MANIFESTO-ATIVOS.json",
@@ -3472,6 +3735,21 @@
         "1IWv4gXD8XfOjs9YJkP4yWS1bZxetOpkW"
       ],
       "prova": "Drive: hashes e tamanhos verificados. Publicação por conector, validação equivalente, não execução do programa Python."
+    },
+    {
+      "reserva": "SV-AELAR/AD-MATRIZES-CANONICAS-2026-12-13",
+      "data": "2026-12-13",
+      "base_commit": "cef889f7a9175659bfe193ad1180acb528995716",
+      "autor": "ChatGPT — O Trono das Cinco Chamas",
+      "autorizacao": "Renato, jogador único e árbitro humano, 13/12/2026: “Imagem aprovada. Pode produzir outras imagens de referência” e “Pode salvar estas fotos como fotos canônicas.” Adoção visual das cinco imagens exatas; não altera ficha, biografia, equipamento, altura, fatos de jogo ou relógio.",
+      "ativos_adotados": [
+        "19PBCnF-Bjfbc9UQtV48wsNSfH716HmWM",
+        "1Jo0RTwnHJ8AFT7vyK0L-6mUDiMgsknbo",
+        "1ABjAh30pD50ZRHM0DRkyGfe8b3UBJN58",
+        "1RbUU6i3Za24Z3Be0XUlGyxZQlqL35vzM",
+        "1XbSQ1Pi2iugBlkzGzyPM0ZFQe4c484Sv"
+      ],
+      "prova": "Drive: SHA-256 local coincide com releitura de todos os cinco arquivos, tamanhos e pasta verificados. Publicação documental equivalente pelo conector, não execução do preparador Python."
     }
   ]
 }
