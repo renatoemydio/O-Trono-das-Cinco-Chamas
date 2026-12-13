@@ -98,11 +98,19 @@ O jogador respondeu “aprovado” à apresentação do [CP2 desta sessão](http
 
 ## CP4 — Conferência da ficha e dos recursos
 
-**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+**CP4 aprovado pelo jogador em 13/12/2026.** Ao receber a [conferência da revisão 109](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/37e0bf9d04ff363d8ccf498cf05f25b0b6c4cd98/historico/SES-000003/CONFERENCIA-FICHA-CP4.md), Renato respondeu “Aprovado. Concilie completamente a ficha”.
 
 - **Conferência.** A [apuração do CP4](CONFERENCIA-FICHA-CP4.md) compara a última consolidação válida da Sessão 02, a abertura na revisão 88 da ficha e a leitura autenticada da revisão 109. A [trilha conferida](CONFERENCIA-FICHA-CP4.md#trilha-da-ficha-no-intervalo) documenta os 21 salvamentos posteriores à abertura. A atualização do aplicativo da revisão 86 para a 88 preservou o estado lido e a projeção do motor.
 - **Retificação de I-000162.** Aelar derrubou os orcs 1 e 3 e Thorek derrubou o 2. A [correção da atribuição](CONFERENCIA-FICHA-CP4.md#retificação-de-i-000162) preserva os identificadores, a transcrição e os resultados do combate.
 - **Diferenças.** Os negócios e as despesas já presentes na ficha foram separados dos lançamentos faltantes. Permanecem a conciliar os últimos negócios, a descida de Aelar, os consumos, a posição da bagagem, a equipagem e os objetos recolhidos. A ativação da pedra e a partilha dos espólios permanecem em aberto. A consulta também identificou uma indicação de dois vínculos de magia a conferir na progressão.
 - **Limites.** Esta etapa não gravou alterações mecânicas. O painel da plataforma continua fechado e destrancado. [Recibo do CP4](../../controle/operacoes/recibos/ef47eb84223ba62bbd978845327db0cd4acd64c54236e56cb6bc071ec24064ff.json).
 
-O aceite do CP4 libera somente o CP5, para conciliar as correções aprovadas e apurar experiência, progressão e companheiros, com releitura da ficha.
+## CP5 — Experiência, progressão, recursos e companheiros
+
+**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+
+- A [conciliação do CP5](CONCILIACAO-FICHA-CP5.md) confirmou uma única gravação na [ficha de Aelar](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/?ficha=3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a&campanha=1f5b0631-cee3-42a1-aa4a-b7fb67453163), da revisão 109 à **110**. A [releitura](CONCILIACAO-FICHA-CP5.md#prova-de-aplicação-e-releitura) confere com o recibo mecânico da operação `ef7f9c76-2d3b-46b0-9e4f-24923d49e052`.
+- Os três encontros somaram 825 XP. As duas escolhas de mago e a ativação da pedra foram expressamente decididas pelo jogador. A explicação dos PV do 1º nível está retificada no CP5, sem mudança no total. As preparações permaneceram intactas.
+- [Espólios sob guarda e critérios de carga](CONCILIACAO-FICHA-CP5.md#objetos-sob-guarda-e-critérios-de-carga) distinguem partilha, medidas e avaliações ainda abertas. A [situação dos companheiros](CONCILIACAO-FICHA-CP5.md#companheiros) preserva a autonomia de Thorek e Thilvara. O painel permanece fechado e destrancado. [Recibo do CP5](../../controle/operacoes/recibos/078c8ac351d44bc54030124959ff1d46d26d4d420c6c15da2d9d452af230cc7c.json).
+
+O aceite do CP5 libera somente o CP6, para registrar as consequências, os agentes, os processos e as pendências da sessão.
