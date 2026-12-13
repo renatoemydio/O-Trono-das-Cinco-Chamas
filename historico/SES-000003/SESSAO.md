@@ -76,7 +76,9 @@ A importação preservou o original sem alterar a ficha ou avançar o tempo ficc
 
 ## CP2 — Identidades das mensagens
 
-**302 mensagens registradas. Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+**302 mensagens registradas. CP2 aprovado pelo jogador em 13/12/2026.**
+
+O jogador respondeu “aprovado” à apresentação do [CP2 desta sessão](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/137b17ff732c0f491bb5464aaff31628f598b9e7). O aceite abrange o registro das mensagens e autoriza o CP3.
 
 - **Cobertura** — Posições 1 a 302 do [Markdown aprovado](transcricoes/cp1-01/original.md), com 151 mensagens do jogador e 151 respostas. A sequência vai de [T-000965](../../controle/identidades/T-000965.md) a [T-001266](../../controle/identidades/T-001266.md).
 - **Critério** — A posição no original determina a ordem, inclusive nos pares com horários invertidos ou iguais. Mensagens de texto idêntico em posições diferentes conservam identidades próprias. Cada registro vincula o papel, o carimbo exportado, as linhas inicial e final, os limites em bytes e o SHA-256 do bloco. O campo de autoria segue a convenção da campanha para os blocos do jogador e do Mestre. As notas de processamento, citações e referências visuais internas ficam no bloco de origem.
@@ -85,4 +87,13 @@ A importação preservou o original sem alterar a ficha ou avançar o tempo ficc
 
 *O último bloco documenta a preparação concluída após a pausa, sem resolver a abertura do painel.*
 
-O aceite expresso do CP2 libera somente o CP3, para registrar as ocorrências sustentadas pelas mensagens.
+## CP3 — Ocorrências da sessão
+
+**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+
+- **Registro** — [As 67 ocorrências](OCORRENCIAS.md), de [I-000118](OCORRENCIAS.md#i-000118) a [I-000184](OCORRENCIAS.md#i-000184), remetem a 296 mensagens distintas das 302 aprovadas. [Recibo do CP3](../../controle/operacoes/recibos/7b23b20731488ed2d8679b0cca249b38d503e3727da290d420cc884e72c9babc.json) · [Índice por sessão](../../controle/indices/por-sessao.json).
+- **Critério** — Uma ocorrência pode reunir várias mensagens. Uma mesma mensagem pode sustentar mais de uma ocorrência. Abertura administrativa, pausas técnicas e produção visual por si sós não criam acontecimentos em jogo. Relatos, hipóteses, compromissos, gastos e efeitos declarados conservam seus limites de prova.
+- **Pendências** — Entre outras, a resposta da Torre, o recebimento da correspondência por Meron, o parecer da Ordem e a partilha dos espólios com Thorek continuam sem desfecho comprovado. A guarda dos objetos foi distinguida da mera inspeção. A ficha, os recursos e a experiência não foram alterados no CP3.
+- **Pausa preservada** — Aelar ergueu o painel das costas da estátua. O painel da plataforma permanece fechado e destrancado. Thorek cuida da elfa resgatada. A intenção de Aelar de abrir a plataforma segue pendente, sem passagem adicional de tempo.
+
+O aceite expresso do CP3 libera somente o CP4, para conferir a ficha e os recursos de Aelar na Ficha 2.0.
