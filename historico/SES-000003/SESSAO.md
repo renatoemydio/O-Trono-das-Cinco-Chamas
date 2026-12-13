@@ -89,11 +89,20 @@ O jogador respondeu “aprovado” à apresentação do [CP2 desta sessão](http
 
 ## CP3 — Ocorrências da sessão
 
-**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+**CP3 aprovado pelo jogador em 13/12/2026.** O jogador respondeu “Aprovado” à apresentação das [67 ocorrências da sessão](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/2e3fab788dcb9f6f4ae43ec5b40ab49f8de3c228/historico/SES-000003/OCORRENCIAS.md). O aceite autorizou o CP4. A retificação documental identificada durante a conferência consta abaixo.
 
 - **Registro** — [As 67 ocorrências](OCORRENCIAS.md), de [I-000118](OCORRENCIAS.md#i-000118) a [I-000184](OCORRENCIAS.md#i-000184), remetem a 296 mensagens distintas das 302 aprovadas. [Recibo do CP3](../../controle/operacoes/recibos/7b23b20731488ed2d8679b0cca249b38d503e3727da290d420cc884e72c9babc.json) · [Índice por sessão](../../controle/indices/por-sessao.json).
 - **Critério** — Uma ocorrência pode reunir várias mensagens. Uma mesma mensagem pode sustentar mais de uma ocorrência. Abertura administrativa, pausas técnicas e produção visual por si sós não criam acontecimentos em jogo. Relatos, hipóteses, compromissos, gastos e efeitos declarados conservam seus limites de prova.
 - **Pendências** — Entre outras, a resposta da Torre, o recebimento da correspondência por Meron, o parecer da Ordem e a partilha dos espólios com Thorek continuam sem desfecho comprovado. A guarda dos objetos foi distinguida da mera inspeção. A ficha, os recursos e a experiência não foram alterados no CP3.
 - **Pausa preservada** — Aelar ergueu o painel das costas da estátua. O painel da plataforma permanece fechado e destrancado. Thorek cuida da elfa resgatada. A intenção de Aelar de abrir a plataforma segue pendente, sem passagem adicional de tempo.
 
-O aceite expresso do CP3 libera somente o CP4, para conferir a ficha e os recursos de Aelar na Ficha 2.0.
+## CP4 — Conferência da ficha e dos recursos
+
+**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+
+- **Conferência.** A [apuração do CP4](CONFERENCIA-FICHA-CP4.md) compara a última consolidação válida da Sessão 02, a abertura na revisão 88 da ficha e a leitura autenticada da revisão 109. A [trilha conferida](CONFERENCIA-FICHA-CP4.md#trilha-da-ficha-no-intervalo) documenta os 21 salvamentos posteriores à abertura. A atualização do aplicativo da revisão 86 para a 88 preservou o estado lido e a projeção do motor.
+- **Retificação de I-000162.** Aelar derrubou os orcs 1 e 3 e Thorek derrubou o 2. A [correção da atribuição](CONFERENCIA-FICHA-CP4.md#retificação-de-i-000162) preserva os identificadores, a transcrição e os resultados do combate.
+- **Diferenças.** Os negócios e as despesas já presentes na ficha foram separados dos lançamentos faltantes. Permanecem a conciliar os últimos negócios, a descida de Aelar, os consumos, a posição da bagagem, a equipagem e os objetos recolhidos. A ativação da pedra e a partilha dos espólios permanecem em aberto. A consulta também identificou uma indicação de dois vínculos de magia a conferir na progressão.
+- **Limites.** Esta etapa não gravou alterações mecânicas. O painel da plataforma continua fechado e destrancado. [Recibo do CP4](../../controle/operacoes/recibos/ef47eb84223ba62bbd978845327db0cd4acd64c54236e56cb6bc071ec24064ff.json).
+
+O aceite do CP4 libera somente o CP5, para conciliar as correções aprovadas e apurar experiência, progressão e companheiros, com releitura da ficha.

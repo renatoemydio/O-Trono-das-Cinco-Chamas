@@ -370,7 +370,9 @@ A pedido do jogador, o Mestre passou a explicitar curvas, medidas, altura e dire
 
 **Os três orcs sobreviveram** · 30 Eleint · Câmara dos orcs · Combate e constatação posterior
 
-Os orcs perceberam a luz e não houve surpresa. Aelar obteve iniciativa 22 e derrubou um orc. Thorek derrubou os outros dois. Os companheiros saíram ilesos. A revista confirmou os três orcs vivos, estabilizados e inconscientes. O Mestre registrou o uso de duas flechas e anunciou 225 XP para Aelar, com lançamento pendente.
+Os orcs perceberam a luz e não houve surpresa. Aelar obteve iniciativa 22 e derrubou os orcs 1 e 3. Thorek derrubou o orc 2. Os companheiros saíram ilesos. A revista confirmou os três orcs vivos, estabilizados e inconscientes. O Mestre registrou o uso de duas flechas e anunciou 225 XP para Aelar, com lançamento pendente.
+
+*Retificação de 13/12/2026, no CP4.* A [redação anterior](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/2e3fab788dcb9f6f4ae43ec5b40ab49f8de3c228/historico/SES-000003/OCORRENCIAS.md#i-000162) inverteu a atribuição dos três orcs. A [conferência da transcrição](CONFERENCIA-FICHA-CP4.md#retificação-de-i-000162) preserva o desfecho e o consumo de duas flechas.
 
 **Mensagens de origem** [T-001168](../../controle/identidades/T-001168.md), [T-001169](../../controle/identidades/T-001169.md), [T-001170](../../controle/identidades/T-001170.md), [T-001171](../../controle/identidades/T-001171.md), [T-001172](../../controle/identidades/T-001172.md), [T-001173](../../controle/identidades/T-001173.md), [T-001174](../../controle/identidades/T-001174.md), [T-001175](../../controle/identidades/T-001175.md), [T-001176](../../controle/identidades/T-001176.md), [T-001177](../../controle/identidades/T-001177.md), [T-001178](../../controle/identidades/T-001178.md), [T-001179](../../controle/identidades/T-001179.md), [T-001180](../../controle/identidades/T-001180.md), [T-001181](../../controle/identidades/T-001181.md), [T-001182](../../controle/identidades/T-001182.md).
 
