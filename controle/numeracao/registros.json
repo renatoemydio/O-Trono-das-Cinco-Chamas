@@ -501,11 +501,11 @@
       "ordinal": 13,
       "properties": {
         "Classe": "Mensagens",
-        "Conferência": "SES-000003/encerramento/cp2/posicoes-000153-000228; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000003/encerramento/cp2/posicoes-000229-000302; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "T",
-        "Próximo disponível": "1193",
+        "Próximo disponível": "1267",
         "Situação": "Livre",
-        "Último emitido": "1192"
+        "Último emitido": "1266"
       },
       "raw_values": null,
       "property_values": {},
@@ -820,6 +820,28 @@
             "Próximo disponível": "1193",
             "Situação": "Livre",
             "Último emitido": "1192"
+          }
+        },
+        {
+          "cause": "SES-000003/encerramento/cp2/posicoes-000229-000302",
+          "author": "Mestre — O Trono das Cinco Chamas",
+          "authorization": "Aceite expresso do jogador e árbitro humano em 13/12/2026, “aprovado”, em resposta ao CP1 documentado no commit 28a68f3b8455dd665680e115931bad86cea97108. Autoriza a execução do CP2 da Sessão 03.",
+          "expected_commit": "fa6c00f54cf96d38aeab8f442f460186b9c4c405",
+          "before": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000003/encerramento/cp2/posicoes-000153-000228; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "1193",
+            "Situação": "Livre",
+            "Último emitido": "1192"
+          },
+          "after": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000003/encerramento/cp2/posicoes-000229-000302; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "1267",
+            "Situação": "Livre",
+            "Último emitido": "1266"
           }
         }
       ]
