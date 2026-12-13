@@ -59,7 +59,11 @@ A causa `SES-000003/abertura` registra a abertura e o vínculo no corte acima. N
 
 ## CP1 — Transcrição original
 
-**Importação de 13/12/2026. Aguarda aceite expresso do jogador.** A sessão permanece aberta, em encerramento. O [ato de 07/12](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md) e o [procedimento de encerramento](../../configuracao/operacional/ENCERRAMENTO-CP1-CP10.md) limitam a ordem “Encerre a sessão 03” a esta etapa.
+**Importação aprovada pelo jogador em 13/12/2026.**
+
+O jogador respondeu “aprovado” à apresentação do [CP1 desta sessão](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/28a68f3b8455dd665680e115931bad86cea97108). O aceite abrange a transcrição e o corte apresentados, com as ressalvas registradas, e autoriza o CP2.
+
+O [ato de 07/12](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md) e o [procedimento de encerramento](../../configuracao/operacional/ENCERRAMENTO-CP1-CP10.md) limitam a ordem “Encerre a sessão 03” a esta etapa.
 
 - **Procedência e autoria** — O jogador entregou `Sessão 03-20261213-1930.md`, exportado em 13/12/2026 às 19h30min46s. O cabeçalho da [conversa de origem](https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/c/6b1c354a-fa7c-83e9-b61d-1041845f32fd) traz o Projeto vinculado e `Anonymous`. Os papéis são os indicados pela exportação e pelo contexto da [abertura registrada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/aa87423bab563e31e6d12c9bb3d158d78cd788e0). As citações e instruções reproduzidas dentro dos blocos pertencem ao texto de origem.
 - **Integridade** — [Original](transcricoes/cp1-01/original.md) em UTF-8, 242.313 bytes, 6.417 linhas, sem quebra após o rodapé. SHA-256 `656ad398f1f15cb31152f26ce03964c50158277fdddfcd085d8bb70ad8f0925c`. [Metadados da importação](transcricoes/cp1-01/importacao.json) · [Recibo documental](../../controle/operacoes/recibos/0c2efb0ad3f4109eaefac358695098d8fda76786e2bb1090a64d3108263d99ad.json).
@@ -68,4 +72,15 @@ A causa `SES-000003/abertura` registra a abertura e o vínculo no corte acima. N
 - **Mapas e ilustrações** — Os identificadores dos mapas nas linhas 1584 e 2913 foram conferidos pelos metadados do Drive, [Mapa_Waterdeep.jpeg](https://drive.google.com/file/d/1cDvr_frAkFla8Gz9AOvBEwxoPGQyHPzA/view) e [Sword-Coast-Map_HighRes.jpg](https://drive.google.com/file/d/1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3/view). O desenho vetorial da linha 2903 está incorporado ao texto. As seis ilustrações externas das linhas 2063, 2071, 2085, 3701, 3713 e 3873 estão referenciadas por links. O bloco das linhas 3288–3306 anuncia três cenas e termina em um registro de processamento, sem as imagens ou seus links. A entrega dessas cenas fica sem comprovação pelo Markdown.
 - **Corte da partida** — A abertura em Secomber, 16 de Eleint, está nas linhas 220–244. A última data explícita é **30 de Eleint de 1372 CV, primeiro nível da Submontanha** (linhas 4096–4097). A linha 6332 indica cerca de 25 minutos desde a entrada no santuário naquele ponto. Sem fixar hora final, conservar a pausa das linhas 6376–6387. Aelar ergueu o painel das costas da estátua e destrancou com a chave de latão o painel da plataforma, que continua fechado. A intenção de abri-lo aguarda resolução. Thorek cuida da elfa resgatada. A [preparação posterior](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/d5eeb3ab0b7fc2d194445b2acf26521845bed275) corresponde ao último bloco e preserva a pausa.
 
-O aceite expresso deste CP1 libera somente o CP2, para identificar as mensagens por posição. Esta importação preserva o original sem emitir identidades de mensagens ou ocorrências, alterar a ficha ou avançar o tempo ficcional.
+A importação preservou o original sem alterar a ficha ou avançar o tempo ficcional.
+
+## CP2 — Identidades das mensagens
+
+**Em andamento. 76 de 302 mensagens registradas.** A Sessão 03 permanece aberta, em encerramento.
+
+- **Cobertura** — Posições 1 a 76 do [Markdown aprovado](transcricoes/cp1-01/original.md), com 38 mensagens do jogador e 38 respostas. A sequência vai de [T-000965](../../controle/identidades/T-000965.md) a [T-001040](../../controle/identidades/T-001040.md).
+- **Critério** — A posição no original determina a ordem, inclusive nos pares com horários invertidos ou iguais. Mensagens de texto idêntico em posições diferentes conservam identidades próprias. Cada registro vincula o papel, o carimbo exportado, as linhas inicial e final, os limites em bytes e o SHA-256 do bloco. O campo de autoria segue a convenção da campanha para os blocos do jogador e do Mestre. As notas de processamento, citações e referências visuais internas ficam no bloco de origem.
+- **Limites** — A contagem começa no primeiro cabeçalho de mensagem. Cada bloco termina antes do cabeçalho seguinte, e o último termina na linha 6412, antes dos separadores do rodapé. Cabeçalho do arquivo, rodapé, aceites desta conversa e conteúdos ausentes da exportação ficam fora da numeração.
+- **Recibos por posição** — [1–76](../../controle/operacoes/recibos/afb7aa4560a003ae60b05c807dbd633d117a949aec8f2b8ae15f4b7bd5bc63a6.json). [Índice por sessão](../../controle/indices/por-sessao.json).
+
+Prosseguir no mesmo CP2 a partir da posição 77, após conferir o último recibo. O aceite desta etapa só cabe ao fim das 302 posições.
