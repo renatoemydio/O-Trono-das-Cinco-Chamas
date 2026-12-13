@@ -76,11 +76,11 @@ A importação preservou o original sem alterar a ficha ou avançar o tempo ficc
 
 ## CP2 — Identidades das mensagens
 
-**Em andamento. 152 de 302 mensagens registradas.** A Sessão 03 permanece aberta, em encerramento.
+**Em andamento. 228 de 302 mensagens registradas.** A Sessão 03 permanece aberta, em encerramento.
 
-- **Cobertura** — Posições 1 a 152 do [Markdown aprovado](transcricoes/cp1-01/original.md), com 76 mensagens do jogador e 76 respostas. A sequência vai de [T-000965](../../controle/identidades/T-000965.md) a [T-001116](../../controle/identidades/T-001116.md).
+- **Cobertura** — Posições 1 a 228 do [Markdown aprovado](transcricoes/cp1-01/original.md), com 114 mensagens do jogador e 114 respostas. A sequência vai de [T-000965](../../controle/identidades/T-000965.md) a [T-001192](../../controle/identidades/T-001192.md).
 - **Critério** — A posição no original determina a ordem, inclusive nos pares com horários invertidos ou iguais. Mensagens de texto idêntico em posições diferentes conservam identidades próprias. Cada registro vincula o papel, o carimbo exportado, as linhas inicial e final, os limites em bytes e o SHA-256 do bloco. O campo de autoria segue a convenção da campanha para os blocos do jogador e do Mestre. As notas de processamento, citações e referências visuais internas ficam no bloco de origem.
 - **Limites** — A contagem começa no primeiro cabeçalho de mensagem. Cada bloco termina antes do cabeçalho seguinte, e o último termina na linha 6412, antes dos separadores do rodapé. Cabeçalho do arquivo, rodapé, aceites desta conversa e conteúdos ausentes da exportação ficam fora da numeração.
-- **Recibos por posição** — [1–76](../../controle/operacoes/recibos/afb7aa4560a003ae60b05c807dbd633d117a949aec8f2b8ae15f4b7bd5bc63a6.json) · [77–152](../../controle/operacoes/recibos/c39f328daf2ff3b51b4211a7e4ac61003832fce018415e68df05f7c57df84f6d.json). [Índice por sessão](../../controle/indices/por-sessao.json).
+- **Recibos por posição** — [1–76](../../controle/operacoes/recibos/afb7aa4560a003ae60b05c807dbd633d117a949aec8f2b8ae15f4b7bd5bc63a6.json) · [77–152](../../controle/operacoes/recibos/c39f328daf2ff3b51b4211a7e4ac61003832fce018415e68df05f7c57df84f6d.json) · [153–228](../../controle/operacoes/recibos/a91bd9e3948c0364283fb86aa69530b3852813fda4eaa200f1117a3e8a3f7fe5.json). [Índice por sessão](../../controle/indices/por-sessao.json).
 
-Prosseguir no mesmo CP2 a partir da posição 153, após conferir o último recibo. O aceite desta etapa só cabe ao fim das 302 posições.
+Prosseguir no mesmo CP2 a partir da posição 229, após conferir o último recibo. O aceite desta etapa só cabe ao fim das 302 posições.
