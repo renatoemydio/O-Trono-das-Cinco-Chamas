@@ -28,3 +28,9 @@ A [entrada operacional](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas
 A leitura de abertura confere com a consolidação do CP10 nos dois hashes. Os 32 recibos disponíveis, das revisões 79 a 110, coincidem em operação e estado com a trilha anterior. Não há alteração intermediária a aplicar. A ficha permanece a autoridade mecânica. Os companheiros seguem no Histórico.
 
 O serviço disponibilizou a trilha de aplicações da ficha, sem identificador separado de registro por sessão. Para a [consolidação desta sessão](../../instrumentos/documentacao/Consolidacao-da-Ficha-por-Sessao.md), partir da revisão 110 e conferir as operações posteriores do mesmo vínculo com as ocorrências e os recibos pertinentes. A causa `SES-000004/abertura` registra apenas a abertura documental. Nenhum efeito mecânico ou acontecimento ficcional foi lançado.
+
+## Resolução comercial já aplicada
+
+Por decisão expressa de Renato, as compras de Aelar foram entregues e pagas, inclusive a Corda de Escalada. A [resolução comercial](RESOLUCAO-COMERCIAL.md) discrimina os bens, a partilha, a custódia de Thorek e a conciliação financeira. A operação `d1c011d6-bfe3-443a-8963-cd5a3f26fcb9` passou da revisão 112 à **113** da ficha oficial e foi relida. O [recibo documental](../../controle/operacoes/recibos/59eca473decfae67f5917e698978a12267235bb4aca92d8b87d81d5149fbe325.json) vincula esta resolução à sessão. Preservar a revisão 110 como referência de abertura e não reaplicar os movimentos já confirmados.
+
+A sessão permanece **aberta**. A resolução não fixa data ficcional nova, não executa o fechamento e mantém os livros de estudo intactos, o antigo grimório, as lâminas e as pedras de armazenamento sem novas inscrições ou magias armazenadas.
