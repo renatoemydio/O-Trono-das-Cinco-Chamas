@@ -322,3 +322,75 @@ Patrimônio: ver [desfecho comercial](../../historico/SES-000004/RESOLUCAO-COMER
 **Experiência:** mantém-se Combatente 2, sem promover por aquisição de riqueza. Os 825 XP de participação na SES-000003 são referência histórica, não saldo acumulado. Não recreditar; a premiação do resgate e a conciliação de experiência seguem a apuração efetiva da sessão. Nenhum efeito na ficha de Aelar por este documento.
 
 **Marco:** Thorek retorna com Aelar à Adaga Gotejante. Aelar retoma seus estudos. Nenhum dia adicional ou encerramento da sessão é estabelecido por esta consolidação.
+
+
+## Sessão 04 — Thilvara e Thorek, companheiros de campanha (14 de Uktar de 1372 CV)
+
+**Ato de continuidade do árbitro humano, 14/12/2026.** Renato solicitou a lista de equipamento de Thilvara, custeou as compras mediante acordo aceito pela própria elfa e determinou explicitamente que as fichas e os equipamentos dos dois companheiros sejam completos e preservados. Sua orientação anterior foi manter os dois em evolução contínua junto de Aelar. Estes são os mesmos NPCs de P01, não novos referentes, fichas de jogador, dependentes do talento Liderança ou integrantes compulsórios. São personagens de importância continuada, com agência, interesses, patrimônio, recursos e progressão próprios; o Mestre os interpreta e arbitra. Aelar permanece sob controle exclusivo do jogador. Atualizar este proprietário documental quando ocorrer aquisição, perda, gasto, descanso, ferimento, mudança de classe, nível, talento, perícia, magia ou outro efeito relevante. Apurar XP individual por contribuição e nível, conforme LM3.5 pp. 36–42, na sessão e em seu fechamento; não forçar equiparação de níveis nem premiar o mero tempo, riqueza ou treinamento. Recuperar este bloco antes de arbitragem dependente; as mudanças futuras não apagam os estados históricos. Não criar outro cadastro no Gerador ou alterar a Ficha 2.0 de Aelar por esta operação.
+
+### Thilvara — ficha NPC integral no corte
+
+Elfa selvagem, Médio, caótica neutra, Feiticeira 5, 1,73 m; aparência [matriz R04](#11--thilvara), familiar falcão já estabelecido. Idiomas Comum e Élfico. Interesses: conhecer outras terras e sua magia, investigar os encantamentos de Dydd, proteger a região e acompanhar voluntariamente Aelar e Thorek. Mantém decisões e relação afetiva próprias. Base mecânica: [IV-12-C/04](../../preparacao/producao/unidades/IV-12-C/04-R02-C09-ADENDO.md), [R02](../../preparacao/producao/unidades/IV-13-P01/10-COMPLEMENTO-TATICO-CAPELA-SES-000001.md), LdJ3.5 feiticeiro, elfo, familiar, perícias e magias. Preservar valores individuais finais já definidos; não repetir ajustes raciais. Os valores equipados abaixo são calculados pelos efeitos reais das compras concluídas, sem ativar magia temporária.
+
+| Atributo | Permanente | Equipado | Mod. equipado |
+|---|---:|---:|---:|
+| Força | 8 | 8 | −1 |
+| Destreza | 14 | 20 | +5 |
+| Constituição | 14 | 20 | +5 |
+| Inteligência | 10 | 10 | +0 |
+| Sabedoria | 12 | 12 | +1 |
+| Carisma | 15 | 21 | +5 |
+
+| Indicador | Estado |
+|---|---|
+| Dados de vida e PV | 5d4+25+3 Vitalidade = 40/40 PV após repouso; 25 PV de base |
+| BBA / agarrar / iniciativa | +2 / +1 / +5 |
+| Deslocamento terrestre | 9 m sem sobrecarga |
+| CA / toque / surpresa | 28 / 20 / 23; 10+8 armadura+5 Des+5 deflexão |
+| Fortitude / Reflexos / Vontade | +11 / +11 / +10, incluindo +5 resistência |
+| Lança curta comum | +1 corpo a corpo, 1d6−1 mínimo 1, ×2; arremesso +7, incremento 6 m |
+| Arco longo composto obra-prima | +8, 1d8−1 mínimo 1, ×3; incremento 33 m |
+| Talentos | Vitalidade; Foco em Perícia (Esconder-se); Prontidão quando familiar adjacente |
+| Perícias com graduações | Concentração 8 (+13); Identificar Magia 4 (+4); Esconder-se 2 (+10, classe cruzada); 16 pontos de perícia históricos |
+| Perícias raciais e sentidos | Procurar +2; Ouvir/Observar +3, ou +5 com Prontidão; visão na penumbra, imunidade a sono mágico, +2 racial vs encantamento, proficiências élficas conforme bloco adotado |
+| Nível de conjurador e CD | NC 5; CD 15 + círculo; nenhum novo círculo adquirido com os equipamentos |
+| Magias por dia | 6/8/5 (0º/1º/2º); base 6/6/4 + 0/2/1 por Carisma 21; magias conhecidas 6/4/2 |
+
+Magias conhecidas preservadas: **0º** brilho, detectar magia, globos de luz, mãos mágicas, pasmar, som fantasma; **1º** aumentar pessoa, escudo arcano, imagem silenciosa, névoa obscurecente; **2º** invisibilidade, invocar monstro II. Não acrescentar fórmulas por ler grimórios, elevar Carisma ou comprar varinhas. Como feiticeira, usa varinhas de magias da lista feiticeiro/mago mesmo acima do círculo que conjura pessoalmente; não confundir uso de gatilho de magia com pergaminho ou magia conhecida. Pergaminhos sujeitos às respectivas regras, componentes, capacidade e posse. Não pressupor bônus de Carisma nos itens de NC/CD próprios.
+
+Familiar falcão, Miúdo, mantém identidade e capacidades do vínculo de Feiticeira 5 (MM3.5 p. 276 e LdJ3.5 tabela de familiares): 20 PV máximos (metade dos 40 da mestra), Int 8, +3 de armadura natural sobre base 2, CA 20/toque 15/surpresa 17, BBA +2, garra +7 (1d4−2, mínimo 1), marcha 3 m, voo 18 m médio, iniciativa +3, visão na penumbra; evasão aprimorada, compartilhar magias, vínculo empático, entregar toque, falar com a mestra, Prontidão adjacente. Para resistência usar melhor base própria/do mestre com atributos do falcão, não transferir itens da mestra; DV reais 1, nível efetivo conforme vínculo. Presença e PV atuais do falcão verificados no contexto quando atuar; não materializá-lo em toda cena. Habilidades e perícias do animal pelo bloco publicado e regras de familiar, não por nova ficha independente.
+
+#### Inventário adquirido em 14 de Uktar
+
+As quinze aquisições foram concluídas, pagas por Aelar e entregues à proprietária Thilvara. Preços acordados em PO, não novos gastos a executar. Fontes: LM3.5 anéis, bastões, varinhas e itens maravilhosos; O Livro Completo do Arcano, itens mágicos, Colete da Resistência. Preços da lista aceita prevalecem como fato comercial; as cargas e benefícios seguem D&D 3.5.
+
+| Bem | Posição / utilização | Efeito / estado inicial | PO |
+|---|---|---|---:|
+| Braçadeiras da Armadura +8 | braços | +8 armadura, não acumula com outra armadura | 64.000 |
+| Amuleto da Saúde +6 | pescoço | +6 melhoria Constituição | 36.000 |
+| Manto do Carisma +6 | ombros | +6 melhoria Carisma | 36.000 |
+| Luvas da Destreza +6 | mãos | +6 melhoria Destreza | 36.000 |
+| Colete da Resistência +5 | torso | +5 resistência nos três TR | 25.000 |
+| Anel de Proteção +5 | anel | +5 deflexão CA | 50.000 |
+| Anel de Movimentação Livre | segundo anel | efeito contínuo da magia movimentação livre enquanto usado | 40.000 |
+| Botas do Teletransporte | pés | teletransporte comum NC9, 3/dia; alcance 1.350 km pela tradução adotada, titular +3 criaturas Médias equivalentes, contato e familiaridade | 49.000 |
+| Vassoura Voadora | dispositivo | voo independente conforme verbete LM3.5, comando e limites de carga; 9h/dia, 12 m até 100 kg, 9 m até 200 kg, manobra média; convocação até 300 m | 17.000 |
+| Bastão Metamágico Menor de Extensão | empunhado | 3/dia, magias até 3º círculo, dobra duração conforme talento, tempo de execução espontâneo conforme regra de bastões | 3.000 |
+| Bastão Metamágico Menor de Potencialização | empunhado | 3/dia, magias até 3º círculo, efeitos numéricos variáveis ×1,5, tempo espontâneo conforme regra | 9.000 |
+| Varinha de Velocidade | gatilho | 50/50 cargas NC5; duração 5 rodadas | 11.250 |
+| Varinha de Dissipar Magia | gatilho | 50/50 cargas NC5; teste de dissipação +5 | 11.250 |
+| Varinha de Mísseis Mágicos | gatilho | 50/50 cargas NC9; 5 mísseis, 1d4+1 cada | 6.750 |
+| Mochila Prática de Heward | costas | 2 kg de massa externa; três compartimentos: 40 kg e 10 kg em cada lateral; retirada de item específico como ação de movimento sem AO | 2.000 |
+| **Total** | | | **396.250** |
+
+Equipamento anterior preservado: braçadeiras da armadura +1 (substituídas no uso, sem venda ou descarte), lança curta, arco longo composto obra-prima, flechas remanescentes (20 como provisão de origem), bolsa e pertences ordinários; pergaminho de invocar monstro IV NC7 e poção de curar ferimentos moderados NC3 conforme a base, posse/consumo a conferir pelas ocorrências efetivas, sem renovação gratuita. Égua castanha e arreios comprados por ela em 16 Eleint ([I-000120](../../historico/SES-000003/OCORRENCIAS.md#i-000120)), não alienados. Bens em casa e bens portados são distintos. Os itens novos começam cheios, não presumir ativações nem cargas gastas por passagem de tempo; recuperar uso efetivo e repouso. Conferir carga/capacidade quando material à ação. Não atribuir estoques desconhecidos, saldo anterior ou componentes caros sem prova.
+
+**Acordo financeiro:** custo 396.250 PO pago por Aelar; Thilvara aceitou restituir pelo menos 50%, correspondentes a 198.125 PO. Sem prazo fixo, juros ou parcelas mínimas; somente ela determina quando, quanto e se tem condições de pagar, podendo pagar mais voluntariamente. Saldo de restituição mínima de 198.125 PO no corte, nenhum pagamento efetuado, nenhuma moeda nova para Aelar; a obrigação não integra caixa disponível. [Resolução comercial](../../historico/SES-000004/RESOLUCAO-COMERCIAL.md#thilvara--equipamento-e-acordo-de-restituição). Não duplicar despesa/baixa.
+
+### Thorek — continuidade da ficha e patrimônio
+
+Mantém todos os dados do [bloco completo de 3 de Marpenoth](#sessão-04--thorek-em-3-de-marpenoth-de-1372-cv), inclusive armadura completa +2, escudo pesado de aço +2, machado de batalha +2, manto da resistência +2 e amuleto da armadura natural +1, no total de 24.130 PO pagos por Aelar, sem obrigação de restituição; e seus bens anteriores não alienados. Combatente 2, For13 Des12 Con13 Int10 Sab9 Car6, 11/11 PV após repouso, CA26/toque11/surpresa25, Fort6 Ref3 Von1, machado +6 1d8+3; conservar ficha anterior integral. A riqueza comprovada de 21.000 PL, mais parcela de espólios de 348,75 PO menos 1 PO de transporte, não é saldo total inventado; esmeralda alienada, restituição perdoada. Mudança para a residência de Aelar no Distrito Norte em 21 Marpenoth é mudança de endereço, não prova de que cofres foram deixados, perdidos ou transportados em circunstância específica: permanecem sob responsabilidade de Thorek, sem incorporar ao patrimônio de Aelar. Nenhum avanço ou compra adicional declarado.
+
+### Progressão e continuidade obrigatória dos dois NPCs
+
+A cada encontro ou feito significativo registrar participantes, nível vigente, ND/dificuldade, XP individual e causa, evitando recreditar. Na primeira conciliação de experiência dos companheiros, recuperar SES-000001 a SES-000004, separar as bases anteriores (níveis preexistentes, perda e restauração de Thorek), participação efetiva e quaisquer créditos comprovados. Thorek tem 825 XP calculados em SES-000003, não um saldo total. As premiações anteriores de Aelar não podem ser copiadas integralmente a ambos: Thilvara participou da capela e de Ossington, não dos encontros subterrâneos da SES-000003; Thorek participou conforme ocorrências. Determinar eventuais lacunas e sua resolução expressa, não inventar saldos. Manter níveis confirmados até apurar avanço conforme regras. Não impedir evolução por ausência de ficha eletrônica nem substituir o registro de NPC por registro de jogador. Aplicar [Condução Adaptativa](../../preparacao/CONDUCAO-ADAPTATIVA.md) e a orientação do árbitro de 14/12/2026, sem novas regras da casa. Registrar recuperação e progressão junto deste Atlas; no Histórico, provas/causas e eventos, não cópia concorrente de ficha. 
