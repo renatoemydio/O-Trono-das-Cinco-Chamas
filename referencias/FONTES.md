@@ -24,3 +24,7 @@ Os estados de leitura efetiva, páginas, edições, hashes, proveniência e limi
 ## Regra da casa e comércio — 13/12/2026
 
 A [RC-001 — Portabilidade das Pedras Iônicas](../governanca/atos/rc-001-portabilidade-pedras-ionicas.md) é exceção particular expressamente aprovada; confrontada com LM3.5 pp. 260–261 e 287 e LJ3.5 p. 147. A disponibilidade comercial, as quantidades de itens e a capacidade econômica das comunidades permanecem regidas pelo LM3.5 p. 137 (Tabela 5–2 e seção Riqueza e População de uma Comunidade). Águas Profundas é metrópole (Forgotten Realms, Cenário de Campanha, p. 178); limite normal de 100.000 PO por item. Não se cria regra da casa comercial.
+
+## Equipamentos de Aelar — 14/12/2026
+
+O [ato de homologação](../governanca/atos/homologacao-equipamento-aelar-2026-12-14.md) registra os recortes de fontes efetivamente conferidos e os limites de adoção para esta seleção, incluindo MIC pp.233–234, Dungeonscape p.34, Orbe de Energia e varinhas eternas. O arco energético tem base em reprodução do artigo original indisponível; é adaptação particular expressamente delimitada. Gema da Visão usa o SRD 3.5 inglês para resolver a divergência de tradução. As especificações personalizadas não são preços oficiais nem norma geral de aquisição.
