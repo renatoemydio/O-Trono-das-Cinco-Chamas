@@ -115,10 +115,18 @@ O jogador respondeu “aprovado” à apresentação do [CP2 desta sessão](http
 
 ## CP6 — Consequências e pendências
 
-**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+**CP6 aprovado pelo jogador em 13/12/2026.** Renato respondeu “Aprovado” à apresentação das [consequências e pendências](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/1228454da7032d22c91b80fa1a5108b93cf5f01c/historico/SES-000003/CONSEQUENCIAS-CP6.md).
 
 O [registro do CP6](CONSEQUENCIAS-CP6.md) reúne as consequências das 67 ocorrências, a situação dos agentes e as diligências que ainda dependem de prova. A correspondência para Meron chegou ao portador. A carta de Selarn chegou ao magista da Torre. A Ordem começou o exame das cópias segundo Thilvara. Os resultados e as comunicações posteriores seguem em aberto.
 
 Na [última cena](OCORRENCIAS.md#i-000184), Thorek cuida da elfa libertada. Aelar está diante do painel da plataforma, fechado e destrancado. A abertura continua por resolver. O CP6 não modificou a ficha, a transcrição, as ocorrências ou o relógio da partida. [Recibo documental](../../controle/operacoes/recibos/d197d1940def843eaf4dbcd6797fe50a87c01f2291e174ecf4fe44fde6b030d2.json).
 
-O aceite do CP6 libera somente o CP7, para produzir e conferir a cópia do corte e de sua trilha.
+## CP7 — Cópia do corte e da trilha
+
+**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+
+A [cópia documental](COPIA-CP7.md) preserva a revisão [1228454](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/1228454da7032d22c91b80fa1a5108b93cf5f01c), publicada no CP6. O arquivo [SES-000003-CP7-1228454.zip](https://drive.google.com/file/d/1jBcBFJZsKTkDrSvd2iaJTKwT35L2ePns/view?usp=drivesdk) foi recuperado da pasta [Sessões](https://drive.google.com/drive/folders/10cEcJReTfAbkGvLQiK3p0d8vy3bnO80p) e conferido em bytes e conteúdo. As 473 entradas abrangem os 471 documentos de origem, o guia e o manifesto. Há 302 mensagens, 67 ocorrências e 12 recibos da sessão.
+
+O ZIP contém a prova da revisão 110 da ficha de Aelar. A operação preservou a ficha, os originais e o tempo da partida. [Recibo documental do CP7](../../controle/operacoes/recibos/f3389002a776ddc7f5f4c17e71b98561ba0353d372943d586cd926a972d5fe02.json).
+
+O aceite do CP7 libera somente o CP8, para auditar as provas, as dependências e o sigilo do encerramento.
