@@ -123,10 +123,16 @@ Na [última cena](OCORRENCIAS.md#i-000184), Thorek cuida da elfa libertada. Aela
 
 ## CP7 — Cópia do corte e da trilha
 
-**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+**CP7 aprovado pelo jogador em 13/12/2026.** Renato respondeu “Aprovado” à apresentação da [cópia e da conferência](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/f3220ca5a6f6f481ba59b1dd763f9f8f2b818a91/historico/SES-000003/COPIA-CP7.md).
 
 A [cópia documental](COPIA-CP7.md) preserva a revisão [1228454](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/1228454da7032d22c91b80fa1a5108b93cf5f01c), publicada no CP6. O arquivo [SES-000003-CP7-1228454.zip](https://drive.google.com/file/d/1jBcBFJZsKTkDrSvd2iaJTKwT35L2ePns/view?usp=drivesdk) foi recuperado da pasta [Sessões](https://drive.google.com/drive/folders/10cEcJReTfAbkGvLQiK3p0d8vy3bnO80p) e conferido em bytes e conteúdo. As 473 entradas abrangem os 471 documentos de origem, o guia e o manifesto. Há 302 mensagens, 67 ocorrências e 12 recibos da sessão.
 
 O ZIP contém a prova da revisão 110 da ficha de Aelar. A operação preservou a ficha, os originais e o tempo da partida. [Recibo documental do CP7](../../controle/operacoes/recibos/f3389002a776ddc7f5f4c17e71b98561ba0353d372943d586cd926a972d5fe02.json).
 
-O aceite do CP7 libera somente o CP8, para auditar as provas, as dependências e o sigilo do encerramento.
+## CP8 — Auditoria do encerramento
+
+**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+
+A [auditoria](AUDITORIA-CP8.md) confirmou os 13 recibos da sessão até o CP7, a integridade da cópia e a prova da revisão 110 da ficha de Aelar. As referências internas conferem. As [ressalvas](AUDITORIA-CP8.md#ressalvas-para-a-continuidade) abrangem o tempo de iluminação, as medidas de carga e as imagens sem entrega demonstrada no original. [Recibo documental do CP8](../../controle/operacoes/recibos/2004e578d6e078a944905973eeb8543c9bfa819606e007eab946f008a142669c.json).
+
+O aceite do CP8 libera somente o CP9, que registrará o marco de retomada, a cobertura e as pendências.
