@@ -111,3 +111,15 @@ Na superfície, distinguir a possibilidade de reencontro dos [prazos em curso](T
 ## Preparação de continuidade da Sessão 03
 
 O [ciclo de preparação localizada](CICLO-CONTINUIDADE-SES-000003.md) reúne o mandato, os produtos, as revisões conferidas e o estado da passagem mais recente. O [encaminhamento](ENCAMINHAMENTO-CONTINUIDADE-SES-000003.md) e o [limite do CP11](../historico/SES-000003/CONTINUIDADE-TEMPORAL-CP11.md) permanecem como fontes do pedido.
+
+### Prontidão localizada após a Sessão 03
+
+**30 de Eleint de 1372 CV · [integração P5](CICLO-CONTINUIDADE-SES-000003.md#integração-p5) concluída no alcance do encaminhamento.** A Sessão 03 está encerrada. Para outra sessão, partir do [marco de retomada](../historico/SES-000003/MARCO-RETOMADA-CP9.md) e da [continuidade já arbitrada](../historico/SES-000003/CONTINUIDADE-TEMPORAL-CP11.md). A preparação não consome tempo nem executa a intenção preservada.
+
+| Quando consultar | Cobertura e próxima verificação |
+| --- | --- |
+| Retomada no primeiro nível | [N1 após a Sessão 03](../aventuras/submontanha/N1.md#continuidade-após-a-sessão-03). Ação pendente ou mudança de decisão, acesso pelo norte, companheiros, percepção e circulação. O complemento 08 rege o compartimento. O 09 de N1 rege o entorno. Usar a posição real antes de fixar alcance ou sinal. |
+| Permanência, deslocamento ou retirada | [Contagens e percurso](producao/unidades/IV-14-N1/09-CONTINUIDADE-SES-000003.md). Distinguir a duração da luz, da expedição e do intervalo desde a entrada no recinto. A oposição possível supera a dupla. Preservar as saídas fisicamente disponíveis e tornar perceptível o risco quando houver meio para tanto. Ação, contato e segurança não estão garantidos. |
+| Superfície, se alcançada | [P01 após a Sessão 03](../aventuras/primarias/P01.md#continuidade-após-a-sessão-03). Revalidar hora, pessoas, resposta, custódia, custo e via de entrega por canal. O acesso ao Portal não implica reunião com Thilvara. Não adiantar parecer nem trocar de dia por conveniência. |
+
+**Alcance.** A cobertura permite a retomada imediata. Exatidão do minuto, massa e volume incertos só exigem decisão quando alterarem a resolução. Para outras interações com o ídolo, uma ala diversa ou uma expedição nova, recuperar o proprietário pertinente e suprir eventual falta indispensável antes do trecho dependente. Preservar a escolha e avisar sem antecipar o conteúdo. As ressalvas do [CP8](../historico/SES-000003/AUDITORIA-CP8.md#ressalvas-para-a-continuidade) permanecem. Na abertura autorizada, conferir o vínculo e as alterações posteriores à [consolidação de Aelar](../historico/SES-000003/RECIBO-ENCERRAMENTO-CP10.md) nos termos dos [procedimentos](../configuracao/operacional/PROCEDIMENTOS.md#abrir-ou-retomar-a-sessão).
