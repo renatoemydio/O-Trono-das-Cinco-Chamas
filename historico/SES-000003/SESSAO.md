@@ -137,8 +137,16 @@ A [auditoria](AUDITORIA-CP8.md) confirmou os 13 recibos da sessão até o CP7, a
 
 ## CP9 — Marco de retomada
 
-**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+**CP9 aprovado pelo jogador em 13/12/2026.** Renato respondeu “Aprovado” à apresentação do [marco de retomada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/9994215d2ddfffeb425974a992caca12b44743e0/historico/SES-000003/MARCO-RETOMADA-CP9.md).
 
 Em **30 de Eleint de 1372 CV, no primeiro nível da Submontanha**, Aelar examinou o compartimento dorsal e está diante do painel da plataforma, fechado e destrancado. A intenção de abri-lo está preservada. Thorek cuida da elfa libertada. O [marco de retomada](MARCO-RETOMADA-CP9.md) registra a preparação local já disponível, os limites de tempo e carga, o acordo de partilha e as diligências da companhia. A ficha e o tempo de jogo foram preservados. [Recibo do CP9](../../controle/operacoes/recibos/a31368ad20823748ff843279f0bb19920689b15bf1a5ec5a7284c1a04b9e9b6d.json)
 
-O aceite do CP9 libera somente a apresentação da proposta de recibo do CP10.
+O aceite do CP9 autorizou a apresentação da proposta de recibo do CP10.
+
+## CP10 — Proposta de recibo de encerramento
+
+**Aguarda o aceite final expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+
+A [proposta de recibo](PROPOSTA-RECIBO-CP10.md) fixa o corte de 30 de Eleint de 1372 CV diante do painel da plataforma, fechado e destrancado. Propõe consolidar a revisão 110 da ficha de Aelar, conferida novamente em 13/12/2026, com as ressalvas de tempo, iluminação, carga e mídia. [Recibo documental da proposta](../../controle/operacoes/recibos/59e86b1ad279f23a02e4be5bae7d4506785973ef87b13f5b77ea092e4c936036.json)
+
+O aceite final autoriza a gravação, a releitura e a emissão do recibo efetivo de encerramento. O CP11 dependerá de autorização própria posterior.
