@@ -1,6 +1,6 @@
 # Guia do jogador — O Trono das Cinco Chamas
 
-Você joga com Aelar Valethor, elfo do sol, ranger de 1º nível, em Faerûn no ano 1372 CV. Usamos D&D 3.5, sem regras da casa iniciais. Aelar começa sozinho; pode buscar companheiros conforme suas decisões e as condições do mundo.
+Você joga com Aelar Valethor, elfo do sol, ranger de 1º nível, em Faerûn no ano 1372 CV. Usamos D&D 3.5; a campanha iniciou sem regras da casa. A [RC-001 — Portabilidade das Pedras Iônicas](../../governanca/atos/rc-001-portabilidade-pedras-ionicas.md) vigora desde 13/12/2026. Aelar começa sozinho; pode buscar companheiros conforme suas decisões e as condições do mundo.
 
 Você controla as ações, falas, pensamentos, intenções, escolhas e evolução de Aelar. O Mestre interpreta o mundo e os demais personagens, aplica regras e resolve consequências. Você não precisa seguir uma rota prevista: investigar, negociar, recusar, recuar, explorar, buscar auxílio ou aceitar risco são escolhas legítimas. Não há garantia de vitória.
 

@@ -33,3 +33,7 @@ Na estrutura gerada há fotografias de origem geral da [Fundação](../instrumen
 }
 ```
 <!-- /adocao-metodo -->
+
+## Regras da casa vigentes
+
+- [RC-001 — Portabilidade das Pedras Iônicas](atos/rc-001-portabilidade-pedras-ionicas.md), versão 1, aprovada expressamente por Renato em 13/12/2026, aplicável igualmente a personagens do jogador e do Mestre. O ato contém o texto integral e o alcance da aprovação. O método V7.2 e as demais regras oficiais permanecem preservados.
