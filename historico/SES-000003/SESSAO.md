@@ -131,8 +131,14 @@ O ZIP contém a prova da revisão 110 da ficha de Aelar. A operação preservou 
 
 ## CP8 — Auditoria do encerramento
 
-**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+**CP8 aprovado pelo jogador em 13/12/2026.** Renato respondeu “Aprovado” à apresentação da [auditoria do encerramento](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/378a77aa7d96c898891e27562faad12522452d4b/historico/SES-000003/AUDITORIA-CP8.md).
 
 A [auditoria](AUDITORIA-CP8.md) confirmou os 13 recibos da sessão até o CP7, a integridade da cópia e a prova da revisão 110 da ficha de Aelar. As referências internas conferem. As [ressalvas](AUDITORIA-CP8.md#ressalvas-para-a-continuidade) abrangem o tempo de iluminação, as medidas de carga e as imagens sem entrega demonstrada no original. [Recibo documental do CP8](../../controle/operacoes/recibos/2004e578d6e078a944905973eeb8543c9bfa819606e007eab946f008a142669c.json).
 
-O aceite do CP8 libera somente o CP9, que registrará o marco de retomada, a cobertura e as pendências.
+## CP9 — Marco de retomada
+
+**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+
+Em **30 de Eleint de 1372 CV, no primeiro nível da Submontanha**, Aelar examinou o compartimento dorsal e está diante do painel da plataforma, fechado e destrancado. A intenção de abri-lo está preservada. Thorek cuida da elfa libertada. O [marco de retomada](MARCO-RETOMADA-CP9.md) registra a preparação local já disponível, os limites de tempo e carga, o acordo de partilha e as diligências da companhia. A ficha e o tempo de jogo foram preservados. [Recibo do CP9](../../controle/operacoes/recibos/a31368ad20823748ff843279f0bb19920689b15bf1a5ec5a7284c1a04b9e9b6d.json)
+
+O aceite do CP9 libera somente a apresentação da proposta de recibo do CP10.
