@@ -266,3 +266,59 @@ O [Atlas urbano](../AGUAS-PROFUNDAS.md#sessão-03) distingue as informações de
 - O posto tem a instrução de Selarn e a informação colhida ali. Selarn recebeu a resposta do posto. Meron conhece a necessidade de buscar provisões e conserva a proteção de Murdows. Não recebeu a declaração do entreposto. A reserva de identidade de Murdows subsiste.
 - Vesley pode informar os limites de suas vigílias e o que deixou de detectar. Desconhece o destino do Cuco. Saithnar não foi procurado para a aliança e sua oferta à companhia depende de reencontro.
 - Thilvara conhece o início do exame e o teor da carta que redigiu. Não recebeu notícia da situação no subterrâneo. Aelar e Thorek tiveram o informe de meio-dia e ouviram a intenção de escrever. O conteúdo do trabalho posterior ainda não lhes chegou. [Contatos na cidade](../AGUAS-PROFUNDAS.md#revisão-temporal-da-sessão-03)
+
+## Sessão 04 — Thorek em 3 de Marpenoth de 1372 CV
+
+**Ficha operacional completa do mesmo NPC, não nova ficha eletrônica.** Corte: retorno à Adaga Gotejante após a venda da esmeralda a Borin, durante a SES-000004 aberta. Autorização de Renato, árbitro humano, em 14/12/2026: “quero que você consolide a ficha de Thorek com todos os dados que estão sendo alterados e feitos nesta sessão. Talvez Thorek mereça uma ficha completa de NPC.” A entrada operacional vincula somente Aelar; nenhum vínculo técnico de Thorek foi comprovado. A presente consolidação atualiza o bloco original de Thorek, preserva identidade e classe e não cria cadastro no Gerador.
+
+### Identidade, características e agência
+
+Anão do escudo, Médio, adulto de aparência madura, cerca de 1,30 m, neutro, Combatente 2 (classe de PdM). Guarda e aventureiro, amigo e aliado autônomo de Aelar. Aparência: [matriz do Atlas](#12--thorek) e retratos aprovados quando disponíveis. Pretende conhecer fortalezas anãs, constituir patrimônio e família. Recebeu livremente a esmeralda de Aelar e, depois, o perdão da restituição dos equipamentos e a comissão de consultoria. A amizade não impõe serviço, lealdade mágica, nova classe ou decisões futuras. Conhece o resgate de Maith e os negócios dos quais participou; não se presume conhecimento de diligências alheias.
+
+### Ficha de combate consolidada
+
+Base anterior: [bloco de Thorek, AP-R02](../../preparacao/producao/unidades/IV-13-P01/10-COMPLEMENTO-TATICO-CAPELA-SES-000001.md#thorek--completar-somente-campos-não-definidos-criação-própria-ap-r02), [restauração do nível 2](../../historico/SES-000002/CONCILIACAO-FICHA-CP5.md) e [corte da SES-000003](../../historico/SES-000003/CONCILIACAO-FICHA-CP5.md). Conciliação: 9/11 PV no subterrâneo; 11/11 após repouso. Mantidos os atributos, nível, talento e graduações anteriores. Estatísticas abaixo consideram os cinco bens novos equipados, sem efeitos temporários; não significa que ele vista armadura durante o repouso.
+
+| Atributo | Valor | Mod. |
+|---|---:|---:|
+| Força | 13 | +1 |
+| Destreza | 12 | +1 |
+| Constituição | 13 | +1 |
+| Inteligência | 10 | +0 |
+| Sabedoria | 9 | −1 |
+| Carisma | 6 | −2 |
+
+| Indicador | Valor |
+|---|---|
+| DV e PV | 2d8+2; 11/11 PV |
+| BBA / agarrar | +2 / +3 |
+| Iniciativa / deslocamento | +1 / 6 m |
+| CA | 26 = 10 + 10 armadura + 4 escudo + 1 Des + 1 natural |
+| CA toque / surpresa | 11 / 25 |
+| Fortitude / Reflexos / Vontade | +6 / +3 / +1, incluindo resistência +2 |
+| Machado de batalha +2 | +6; 1d8+3 cortante; crítico 20/×3 |
+| Besta leve comum | +3; 1d8 perfurante; 19–20/×2; incremento 24 m, com mãos disponíveis |
+| Talento | Foco em Arma (machado de batalha) |
+| Perícias graduadas | Escalar 5 graduações (+0); Saltar 5 graduações (−6, inclui ajuste de deslocamento); ACP combinado −6 com armadura e escudo |
+| Idiomas | Comum e Anão |
+
+Anão: visão no escuro 18 m; estabilidade +4 nas condições raciais; +2 racial contra venenos, magias e habilidades similares a magia; +1 racial nos ataques contra orcs/goblinoides; +4 esquiva de CA contra gigantes nas condições raciais; familiaridade com armas anãs, conhecimento da pedra e bônus raciais de ofício/avaliação pertinentes. Proficiências do Combatente com armas simples e comuns, armaduras e escudos, conforme a classe. Sem escudo, CA 22 (toque 11, surpresa 21) e ACP −5; ajustar quando a configuração mudar. A besta exige disponibilidade das mãos e recarga apropriada. Fonte mecânica: LdJ 3.5, raça anão, Tabela 7–6 e regras de combate/perícias; LM 3.5, classe Combatente, equipamentos mágicos e acumulação de bônus.
+
+### Inventário e patrimônio
+
+| Aquisição | Valor (PO) |
+|---|---:|
+| Armadura completa +2 | 5.650 |
+| Escudo pesado de aço +2 | 4.170 |
+| Machado de batalha +2 | 8.310 |
+| Manto da Resistência +2 | 4.000 |
+| Amuleto da Armadura Natural +1 | 2.000 |
+| Total | 24.130 |
+
+Proprietário: Thorek. Pagas por Aelar; restituição expressamente dispensada em 3 de Marpenoth. Conserva a camisa de cota comum, o machado comum, a besta leve, os virotes remanescentes, os pertences ordinários e a montaria adquirida anteriormente; nenhuma alienação desses bens foi jogada. O bloco original indicava 20 virotes como provisão inicial, não uma contagem nova. Não presumir itens adicionais. Os bens de Aelar não integram este inventário.
+
+Patrimônio: ver [desfecho comercial](../../historico/SES-000004/RESOLUCAO-COMERCIAL.md#thorek--venda-concluída-em-3-de-marpenoth). 21.000 PL recebidas (210.000 PO), mais a parcela de 348,75 PO dos espólios desta sessão. A esmeralda deixou sua propriedade. Não existe dívida de 24.130 PO para com Aelar. Thorek contrata transporte dos cofres por 1 PO, com seus próprios recursos; conserva os cofres sob sua responsabilidade no alojamento. As 21.000 PL pesam 210 kg na convenção monetária adotada e não constituem carga corporal. Acréscimo líquido comprovado nesta sessão: 210.347,75 PO, fora os cinco bens recebidos; não é saldo total de caixa anterior mais atual, pois a base monetária anterior não foi integralmente registrada.
+
+**Experiência:** mantém-se Combatente 2, sem promover por aquisição de riqueza. Os 825 XP de participação na SES-000003 são referência histórica, não saldo acumulado. Não recreditar; a premiação do resgate e a conciliação de experiência seguem a apuração efetiva da sessão. Nenhum efeito na ficha de Aelar por este documento.
+
+**Marco:** Thorek retorna com Aelar à Adaga Gotejante. Aelar retoma seus estudos. Nenhum dia adicional ou encerramento da sessão é estabelecido por esta consolidação.

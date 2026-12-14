@@ -368,3 +368,21 @@ Para localizar os recursos individuais de nomes semelhantes, usam-se os identifi
 | Prismas ampliados 1 a 4 | `item-b50eb115284963904cbe` · `item-68239ba1879dc812fa50` · `item-95ba05f405072d980e8c` · `item-6cd1e701bd4f4304f481` |
 
 A Ficha 2.0 continua sendo a autoridade mecânica. Na consolidação da Sessão 04, conciliar a operação acima com o vínculo de abertura e com os demais fatos do Histórico. Estes movimentos já foram aplicados. Repeti-los duplicaria compras, vendas e tesouro. A resolução mantém a sessão aberta, sem avanço do relógio de jogo.
+
+## Thorek — venda concluída em 3 de Marpenoth
+
+**SES-000004 aberta; 3 de Marpenoth de 1372 CV, manhã, Casa da Balança de Prata.** A negociação com Borin, iniciada no Festival da Colheita, foi concluída. Borin reuniu os recursos, apresentou 20.000 PL pela grande esmeralda e 1.000 PL pela consultoria. Thorek conferiu as moedas. Aelar entregou a esmeralda, até então sob sua custódia, e determinou: “Fique com esse dinheiro, meu amigo, e com as 1.000 PL também.” Thorek aceitou. Assim, recebeu integralmente 21.000 PL e fica dispensado de restituir a Aelar os 24.130 PO gastos em seus equipamentos. Aelar também renunciou às 1.000 PL de sua consultoria em favor de Thorek. Nenhum pagamento adicional é devido por esse negócio.
+
+| Movimento de Thorek na sessão | Valor em PO |
+|---|---:|
+| Parcela já apurada da venda dos espólios | +348,75 |
+| Venda da esmeralda | +200.000 |
+| Comissão de consultoria cedida por Aelar | +10.000 |
+| Transporte dos cofres, contratado por Thorek | −1 |
+| **Acréscimo líquido comprovado em dinheiro** | **210.347,75** |
+
+O transporte dos cofres, arbitrado como serviço ordinário do NPC, é pago por Thorek com a sua parcela anterior; 21.000 PL permanecem integralmente com ele. A esmeralda, agora pertencente a Borin, sai do patrimônio e da custódia de Thorek/Aelar. O peso de 210 kg em moedas de platina não se atribui à carga corporal de nenhum dos dois. Os cofres ficam sob responsabilidade de Thorek no alojamento da Adaga Gotejante. Os cinco equipamentos de Thorek, já relacionados nesta resolução, permanecem em sua propriedade, sem obrigação de reembolso. O saldo anterior integral do NPC não foi inventado.
+
+Para Aelar, a esmeralda nunca integrou o patrimônio próprio; a comissão e a restituição não haviam sido recebidas. O desfecho não altera o saldo monetário anteriormente conciliado de 3.945.681,25 PO; deve-se remover somente a entrada de custódia da esmeralda na ficha, conforme a ação que o jogador informou realizar pessoalmente. Não declarar gravação ou repetir baixa. O Mestre não alterou a Ficha 2.0 neste ato.
+
+O estado mecânico e o inventário de Thorek foram consolidados no [Atlas](../../atlas/entidades/P01-OSSINGTON-ESTADO.md#sessão-04--thorek-em-3-de-marpenoth-de-1372-cv), com base no bloco AP-R02 e nas ocorrências já jogadas. Nenhuma nova ficha eletrônica, identidade ou vínculo foi emitido. A sessão permanece aberta; Aelar voltou à estalagem e retomou os estudos. O presente adendo não reabre a resolução comercial anterior nem substitui a futura transcrição CP1.
