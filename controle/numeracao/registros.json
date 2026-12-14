@@ -339,11 +339,11 @@
       "ordinal": 9,
       "properties": {
         "Classe": "Sessões",
-        "Conferência": "SES-000003/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000004/abertura; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "SES",
-        "Próximo disponível": "4",
+        "Próximo disponível": "5",
         "Situação": "Livre",
-        "Último emitido": "3"
+        "Último emitido": "4"
       },
       "raw_values": null,
       "property_values": {},
@@ -416,6 +416,28 @@
             "Próximo disponível": "4",
             "Situação": "Livre",
             "Último emitido": "3"
+          }
+        },
+        {
+          "cause": "SES-000004/abertura",
+          "author": "Mestre — O Trono das Cinco Chamas",
+          "authorization": "Renato, jogador único e árbitro humano, em 13/12/2026, no Projeto O Trono das Cinco Chamas [RPG], solicitou “Registre a abertura da sessão 4”.",
+          "expected_commit": "9e9c0e2bfe0f8838b2b2f03d3992638051ffc24c",
+          "before": {
+            "Classe": "Sessões",
+            "Conferência": "SES-000003/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "SES",
+            "Próximo disponível": "4",
+            "Situação": "Livre",
+            "Último emitido": "3"
+          },
+          "after": {
+            "Classe": "Sessões",
+            "Conferência": "SES-000004/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "SES",
+            "Próximo disponível": "5",
+            "Situação": "Livre",
+            "Último emitido": "4"
           }
         }
       ]
