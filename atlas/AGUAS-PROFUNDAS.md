@@ -55,3 +55,13 @@ A lógica causal, critérios de resposta e oportunidades estão em [P01-R06](../
 | Loja de Saern, Salões de Hilmer e Fonte do Conhecimento | Os armeiros reconheceram a tradição da marca e forneceram uma cronologia aproximada. O erudito indicou o Dente de Pedra e Ravina Marcada, a cerca de 45 km ao sul da fortaleza. O relato não identifica os ocupantes atuais ou o percurso da espada até Tully. | [I-000151](../historico/SES-000003/OCORRENCIAS.md#i-000151) |
 
 A [companhia](entidades/P01-OSSINGTON-ESTADO.md#sessão-03) possui informações diferentes das disponíveis a Selarn, Meron ou Lethra. [Incumbências e respostas em aberto](../preparacao/TAREFAS-PONTUAIS-P01.md#sessão-03).
+
+## Revisão temporal da Sessão 03
+
+**Mestre · corte de 30 de Eleint de 1372 CV.** Atualização de conhecimento a partir das [diligências arbitradas](../preparacao/TAREFAS-PONTUAIS-P01.md#revisão-temporal-da-sessão-03). Preservar os [contatos jogados](#sessão-03).
+
+- A Torre tem a apresentação e o endereço. O encaminhamento pelo atendente não inclui os manuscritos. Não se atribui a Khelben leitura pessoal nem resposta. A última informação da companhia na Adaga Gotejante é a do desjejum.
+- A Ordem tem acesso às cópias apresentadas e ao relato de Thilvara. Os especialistas distinguem o que precisa de cotejo e o que falta nas inscrições. Não receberam os originais de Ossington. A carta escrita por Thilvara permanece com ela.
+- A declaração saiu da cidade com o carreteiro. A cópia da encomenda devolvida no entreposto tem custódia distinta. O círculo de atendimento da Torre e os compradores particulares não participam dessa entrega.
+- Os contatos das Docas transmitiram relatos de procedências distintas. O nome de Nab chegou ao grupo por indicação de um comerciante. Não lhe atribuir depoimento ouvido pessoalmente. A notícia sobre a marca de Durgeddin veio depois da venda. A consulta não põe a peça à disposição de quem pesquisa.
+- Durnan dispõe do relato que ouviu, do pagamento da descida e dos meios normais de operação do poço. Não recebeu sinal de retorno ou notícia do interior. A ausência por algumas horas, sem prazo de resgate combinado, não desencadeia uma busca. [Estado local](../aventuras/submontanha/N1.md#revisão-temporal-da-sessão-03)

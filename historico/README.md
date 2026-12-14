@@ -6,4 +6,4 @@ Sessões, transcrições importadas e referências aos acontecimentos comprovado
 | --- | --- |
 | [SES-000001](SES-000001/SESSAO.md) | Encerrada, com CP11 concluído |
 | [SES-000002](SES-000002/SESSAO.md) | Encerrada, com CP11 concluído |
-| [SES-000003](SES-000003/SESSAO.md) | Encerrada, com CP11 pendente de autorização própria |
+| [SES-000003](SES-000003/SESSAO.md) | Encerrada, com CP11 concluído |

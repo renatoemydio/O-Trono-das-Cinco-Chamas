@@ -36,3 +36,7 @@ Em 28 Eleasis de 1372 CV, Aelar entregou Henwen sob guarda reforçada às autori
 ## Sessão 03
 
 Em 16 de Eleint, Aelar informou Selarn sobre as propriedades e as dezesseis cargas atribuídas ao cajado identificado. Selarn distinguiu a capacidade do objeto da prova de seu uso por Henwen. Comprometeu-se a levar o informe a julgamento e recusou comprar o cajado. A declaração de procedência foi oferecida, sem entrega comprovada. Em 28 de Eleint, um comprador particular em Águas Profundas verificou o objeto e adquiriu-o. O negócio não determina sentença, comunicação posterior a Selarn ou notícia recebida por Henwen. [Informe a Selarn](../../historico/SES-000003/OCORRENCIAS.md#i-000119) · [Passagem pelo Vau](../../historico/SES-000003/OCORRENCIAS.md#i-000128) · [Venda efetiva](../../historico/SES-000003/OCORRENCIAS.md#i-000133).
+
+## Revisão temporal da Sessão 03
+
+**Mestre · Secomber, até 30 de Eleint de 1372 CV.** A custódia continua enquanto se apuram os atos atribuídos a Henwen. Selarn fez incorporar o informe de 16 de Eleint à apuração. O retorno sobre as dificuldades da aldeia não resolve a questão do uso efetivo do cajado. A notícia da venda em Águas Profundas não chegou por esse canal. Não atribuir a Henwen conhecimento do negócio nem um segundo depoimento. Não houve sentença neste intervalo. [Causa e tramitação](../../nucleos/processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-03)

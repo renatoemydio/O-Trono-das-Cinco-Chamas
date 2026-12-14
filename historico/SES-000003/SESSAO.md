@@ -155,4 +155,4 @@ O aceite do CP9 autorizou a apresentação da proposta de recibo do CP10.
 
 ## CP11 — Continuidade temporal
 
-**Pendente de autorização própria.** O encerramento não avançou o tempo da partida. A etapa posterior observará as [consequências do CP6](CONSEQUENCIAS-CP6.md), o [marco de retomada](MARCO-RETOMADA-CP9.md) e o [procedimento do CP11](../../configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md).
+**Concluído em 13/12/2026, com autorização própria de Renato após o recibo efetivo do CP10.** A sessão permanece encerrada no [marco de 30 de Eleint de 1372 CV](MARCO-RETOMADA-CP9.md). A revisão não avançou o tempo além do corte nem reaplicou consequências. Há encaminhamento de preparação localizada. [Revisão do CP11](CONTINUIDADE-TEMPORAL-CP11.md) · [Encaminhamento](../../preparacao/ENCAMINHAMENTO-CONTINUIDADE-SES-000003.md) · [Recibo da continuidade](../../controle/operacoes/recibos/8df0fae1c5ba752ded35028928892b6ef9a1e60d5d25659d2fe56ed1c91f3087.json)

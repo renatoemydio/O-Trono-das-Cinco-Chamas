@@ -257,3 +257,12 @@ O [núcleo de processos de Ossington](../../nucleos/processos/P01-OSSINGTON.md#c
 | Lethra e os demais em Ossington | A custódia dos originais continua no último marco local. A investigação na cidade emprega cópias. O convite a Lethra depende do envio e da recepção da carta e da decisão dela. | [I-000146](../../historico/SES-000003/OCORRENCIAS.md#i-000146) · [I-000153](../../historico/SES-000003/OCORRENCIAS.md#i-000153) · [Documentos de Dyson](DYSON.md#sessão-03) |
 
 O [Atlas urbano](../AGUAS-PROFUNDAS.md#sessão-03) distingue as informações de cada interlocutor. O [registro de processos](../../nucleos/processos/P01-OSSINGTON.md#sessão-03) conserva os marcos de comunicação, custódia e abastecimento. A posição de Thorek e da elfa no fim do encontro consta do [registro de N1](../../aventuras/submontanha/N1.md#sessão-03).
+
+## Revisão temporal da Sessão 03
+
+**Mestre · conhecimento situado em 30 de Eleint de 1372 CV.** Os fatos que fundam as distinções abaixo estão na [apuração e na proteção local](../../nucleos/processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-03) e nas [tarefas de correspondência](../../preparacao/TAREFAS-PONTUAIS-P01.md#revisão-temporal-da-sessão-03).
+
+- Lethra e Arven dispõem dos originais e dos apontamentos que produziram no local. Ainda não receberam o pedido da cidade. Yellis e Zarn conhecem as pessoas que ouviram e as lacunas dos relatos. A comparação feita por uns não concede aos outros uma tradução ou conhecimento do estudo da Ordem.
+- O posto tem a instrução de Selarn e a informação colhida ali. Selarn recebeu a resposta do posto. Meron conhece a necessidade de buscar provisões e conserva a proteção de Murdows. Não recebeu a declaração do entreposto. A reserva de identidade de Murdows subsiste.
+- Vesley pode informar os limites de suas vigílias e o que deixou de detectar. Desconhece o destino do Cuco. Saithnar não foi procurado para a aliança e sua oferta à companhia depende de reencontro.
+- Thilvara conhece o início do exame e o teor da carta que redigiu. Não recebeu notícia da situação no subterrâneo. Aelar e Thorek tiveram o informe de meio-dia e ouviram a intenção de escrever. O conteúdo do trabalho posterior ainda não lhes chegou. [Contatos na cidade](../AGUAS-PROFUNDAS.md#revisão-temporal-da-sessão-03)
