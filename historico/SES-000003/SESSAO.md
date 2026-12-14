@@ -1,6 +1,8 @@
 # SES-000003 — Terceira sessão
 
-**Estado: aberta.** Registro de abertura de 11/12/2026, autorizado expressamente por Renato, jogador único e árbitro humano. O Trono das Cinco Chamas (`1f5b0631-cee3-42a1-aa4a-b7fb67453163`), D&D 3.5, Forgotten Realms. [Identidade oficial](../../controle/identidades/SES-000003.md) · [Recibo de abertura](../../controle/operacoes/recibos/6a9357e32da839c3b1dae7e749119e8ad710db4fb7efa8dfccb8370ffa995857.json)
+**Estado: encerrada.** Renato, jogador único e árbitro humano, autorizou a abertura em 11/12/2026 e aprovou o encerramento no CP10 em 13/12/2026. [Recibo de encerramento](RECIBO-ENCERRAMENTO-CP10.md) · [Continuidade temporal](#cp11--continuidade-temporal)
+
+O Trono das Cinco Chamas (`1f5b0631-cee3-42a1-aa4a-b7fb67453163`), D&D 3.5, Forgotten Realms. [Identidade oficial](../../controle/identidades/SES-000003.md) · [Recibo de abertura](../../controle/operacoes/recibos/6a9357e32da839c3b1dae7e749119e8ad710db4fb7efa8dfccb8370ffa995857.json)
 
 ## Marco de abertura
 
@@ -143,10 +145,14 @@ Em **30 de Eleint de 1372 CV, no primeiro nível da Submontanha**, Aelar examino
 
 O aceite do CP9 autorizou a apresentação da proposta de recibo do CP10.
 
-## CP10 — Proposta de recibo de encerramento
+## CP10 — Encerramento efetivo
 
-**Aguarda o aceite final expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+**Fechamento aprovado e registrado em 13/12/2026.** Renato respondeu “Aprovado” à apresentação da [proposta do CP10](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/510710f61a380d776f05d9545905dafea15ea366/historico/SES-000003/PROPOSTA-RECIBO-CP10.md) e ao pedido de autorização para encerrar definitivamente a Sessão 03.
 
-A [proposta de recibo](PROPOSTA-RECIBO-CP10.md) fixa o corte de 30 de Eleint de 1372 CV diante do painel da plataforma, fechado e destrancado. Propõe consolidar a revisão 110 da ficha de Aelar, conferida novamente em 13/12/2026, com as ressalvas de tempo, iluminação, carga e mídia. [Recibo documental da proposta](../../controle/operacoes/recibos/59e86b1ad279f23a02e4be5bae7d4506785973ef87b13f5b77ea092e4c936036.json)
+- **Corte.** 30 de Eleint de 1372 CV, no primeiro nível da Submontanha. O painel da plataforma permanece fechado e destrancado. A intenção de Aelar de abri-lo aguarda resolução em jogo. [Marco de retomada](MARCO-RETOMADA-CP9.md)
+- **Ficha.** A releitura após o aceite confirmou a revisão 110, com 12.546 XP e 38/38 PV. O encerramento consolidou o vínculo de Aelar no escopo aprovado e preservou as ressalvas de tempo, iluminação, carga e mídia. [Consolidação de Aelar](RECIBO-ENCERRAMENTO-CP10.md#consolidação-de-aelar-valethor-no-corte) · [Ressalvas](RECIBO-ENCERRAMENTO-CP10.md#continuidade-e-ressalvas)
+- **Provas.** [Recibo da proposta](../../controle/operacoes/recibos/59e86b1ad279f23a02e4be5bae7d4506785973ef87b13f5b77ea092e4c936036.json) · [Recibo efetivo](RECIBO-ENCERRAMENTO-CP10.md) · [Recibo documental da efetivação](../../controle/operacoes/recibos/7ef575e1567f9e99bac284d75e482387cb248ddfaa7c585edcb740d1999edfa6.json)
 
-O aceite final autoriza a gravação, a releitura e a emissão do recibo efetivo de encerramento. O CP11 dependerá de autorização própria posterior.
+## CP11 — Continuidade temporal
+
+**Pendente de autorização própria.** O encerramento não avançou o tempo da partida. A etapa posterior observará as [consequências do CP6](CONSEQUENCIAS-CP6.md), o [marco de retomada](MARCO-RETOMADA-CP9.md) e o [procedimento do CP11](../../configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md).
