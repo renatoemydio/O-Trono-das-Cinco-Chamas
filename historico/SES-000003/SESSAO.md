@@ -107,10 +107,18 @@ O jogador respondeu “aprovado” à apresentação do [CP2 desta sessão](http
 
 ## CP5 — Experiência, progressão, recursos e companheiros
 
-**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+**CP5 aprovado pelo jogador em 13/12/2026.** Renato respondeu “Aprovado” à [conciliação da revisão 110](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/53f9e526f8aceb8d9fb3f431903ff94571d206bd/historico/SES-000003/CONCILIACAO-FICHA-CP5.md).
 
 - A [conciliação do CP5](CONCILIACAO-FICHA-CP5.md) confirmou uma única gravação na [ficha de Aelar](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/?ficha=3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a&campanha=1f5b0631-cee3-42a1-aa4a-b7fb67453163), da revisão 109 à **110**. A [releitura](CONCILIACAO-FICHA-CP5.md#prova-de-aplicação-e-releitura) confere com o recibo mecânico da operação `ef7f9c76-2d3b-46b0-9e4f-24923d49e052`.
 - Os três encontros somaram 825 XP. As duas escolhas de mago e a ativação da pedra foram expressamente decididas pelo jogador. A explicação dos PV do 1º nível está retificada no CP5, sem mudança no total. As preparações permaneceram intactas.
 - [Espólios sob guarda e critérios de carga](CONCILIACAO-FICHA-CP5.md#objetos-sob-guarda-e-critérios-de-carga) distinguem partilha, medidas e avaliações ainda abertas. A [situação dos companheiros](CONCILIACAO-FICHA-CP5.md#companheiros) preserva a autonomia de Thorek e Thilvara. O painel permanece fechado e destrancado. [Recibo do CP5](../../controle/operacoes/recibos/078c8ac351d44bc54030124959ff1d46d26d4d420c6c15da2d9d452af230cc7c.json).
 
-O aceite do CP5 libera somente o CP6, para registrar as consequências, os agentes, os processos e as pendências da sessão.
+## CP6 — Consequências e pendências
+
+**Aguarda aceite expresso do jogador.** A Sessão 03 permanece aberta, em encerramento.
+
+O [registro do CP6](CONSEQUENCIAS-CP6.md) reúne as consequências das 67 ocorrências, a situação dos agentes e as diligências que ainda dependem de prova. A correspondência para Meron chegou ao portador. A carta de Selarn chegou ao magista da Torre. A Ordem começou o exame das cópias segundo Thilvara. Os resultados e as comunicações posteriores seguem em aberto.
+
+Na [última cena](OCORRENCIAS.md#i-000184), Thorek cuida da elfa libertada. Aelar está diante do painel da plataforma, fechado e destrancado. A abertura continua por resolver. O CP6 não modificou a ficha, a transcrição, as ocorrências ou o relógio da partida. [Recibo documental](../../controle/operacoes/recibos/d197d1940def843eaf4dbcd6797fe50a87c01f2291e174ecf4fe44fde6b030d2.json).
+
+O aceite do CP6 libera somente o CP7, para produzir e conferir a cópia do corte e de sua trilha.

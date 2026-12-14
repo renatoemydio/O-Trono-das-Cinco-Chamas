@@ -248,3 +248,9 @@ Consultar o [adendo de investigação R01, §§2–4 e 7](../preparacao/producao
 ## P01 — continuidade visual e descritiva localizada R04
 
 Os 17 referentes do recorte Ossington/Secomber possuem [matrizes textuais únicas e auditadas](entidades/P01-OSSINGTON-ESTADO.md#p01-r04-continuidade-visual) com percepções, testemunhos, AP-R04, retenções e invariantes. Manter as identidades, os dossiês e as implantações anteriores no respectivo alcance; não cadastrar novamente, antecipar estado ou produzir imagem.
+
+## Sessão 03
+
+**Submontanha, N1, 30 de Eleint.** A posição dos participantes do santuário mudou durante a incursão. Para o Mestre, manter a identidade da cativa da chave 12 conforme o [registro de indivíduos e diferenças de N1](../preparacao/producao/unidades/IV-14-N1/06-TIPOS-DELTAS-E-OBJETOS.md). A referência de origem a Maith permite recuperar a mesma pessoa. Para Aelar, a jovem continua sendo a elfa lunar cujo nome ainda não ouviu. Ele pode reconhecer o pedido em élfico e o que presenciou. Local de origem, intenções, conhecimentos e disposição para acompanhar o grupo dependem do que vier a ser comunicado ou observado.
+
+Os dois guardas presentes morreram. A jovem está livre das amarras, da venda e da mordaça. Thorek ficou ao lado dela, longe da estátua, enquanto Aelar examinava os painéis. A última posição não estabelece linha de visão de Thorek ou da elfa sobre o interior do cubículo. Não transmitir o ocorrido a terceiros sem percepção ou aviso. [I-000176](../historico/SES-000003/OCORRENCIAS.md#i-000176) · [I-000177](../historico/SES-000003/OCORRENCIAS.md#i-000177) · [I-000179](../historico/SES-000003/OCORRENCIAS.md#i-000179) · [I-000180](../historico/SES-000003/OCORRENCIAS.md#i-000180) · [I-000183](../historico/SES-000003/OCORRENCIAS.md#i-000183) · [I-000184](../historico/SES-000003/OCORRENCIAS.md#i-000184) · [Estado local](../aventuras/submontanha/N1.md#sessão-03).

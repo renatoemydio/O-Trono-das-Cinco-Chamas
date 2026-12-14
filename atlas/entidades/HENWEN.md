@@ -32,3 +32,7 @@ A matriz de aparência habitual, percepções comprovadas e distinção entre es
 ## Estado jogado — Sessão 02
 
 Em 28 Eleasis de 1372 CV, Aelar entregou Henwen sob guarda reforçada às autoridades de Secomber. Na confirmação de 6 Eleint, ela continuava sob custódia, já havia prestado depoimento e aguardava julgamento. A entrega à guarda abrangeu Henwen. Os espólios ficaram com Aelar, e Selarn solicitou informação sobre o cajado após sua identificação. [Entrega](../../historico/SES-000002/OCORRENCIAS.md#i-000071) · [Última confirmação](../../historico/SES-000002/OCORRENCIAS.md#i-000112)
+
+## Sessão 03
+
+Em 16 de Eleint, Aelar informou Selarn sobre as propriedades e as dezesseis cargas atribuídas ao cajado identificado. Selarn distinguiu a capacidade do objeto da prova de seu uso por Henwen. Comprometeu-se a levar o informe a julgamento e recusou comprar o cajado. A declaração de procedência foi oferecida, sem entrega comprovada. Em 28 de Eleint, um comprador particular em Águas Profundas verificou o objeto e adquiriu-o. O negócio não determina sentença, comunicação posterior a Selarn ou notícia recebida por Henwen. [Informe a Selarn](../../historico/SES-000003/OCORRENCIAS.md#i-000119) · [Passagem pelo Vau](../../historico/SES-000003/OCORRENCIAS.md#i-000128) · [Venda efetiva](../../historico/SES-000003/OCORRENCIAS.md#i-000133).
