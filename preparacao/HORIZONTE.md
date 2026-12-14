@@ -107,3 +107,7 @@ Este registro de consequências preserva a decisão de Aelar e o alcance da prep
 Aelar está no 5º nível no corte conciliado. O contingente efetivo no subterrâneo inclui Thorek ferido. Thilvara trabalha na cidade e está ausente da incursão. A pessoa libertada precisa decidir por si. Antes de oferecer uma consequência, conferir tempo, condições de percepção, mobilidade, meios de saída e risco reconhecível. Não compensar vitórias alterando adversários fixados. Uma visita curta é uma possibilidade escolhida pela dupla, sem prazo compulsório. A [orientação adaptativa](CONDUCAO-ADAPTATIVA.md) vale também para o retorno e a eventual busca de ajuda.
 
 Na superfície, distinguir a possibilidade de reencontro dos [prazos em curso](TAREFAS-PONTUAIS-P01.md#revisão-temporal-da-sessão-03). Revalidar as [frentes externas](../nucleos/PROCESSOS-DA-CAMPANHA.md#revisão-temporal-da-sessão-03) apenas pelo que a companhia puder alcançar. A [preparação localizada encaminhada](ENCAMINHAMENTO-CONTINUIDADE-SES-000003.md) precisa cobrir a vizinhança da ação e os contatos próximos antes de resoluções dependentes. Não inicia uma nova aventura ou sessão.
+
+## Preparação de continuidade da Sessão 03
+
+O [ciclo de preparação localizada](CICLO-CONTINUIDADE-SES-000003.md) reúne o mandato, os produtos, as revisões conferidas e o estado da passagem mais recente. O [encaminhamento](ENCAMINHAMENTO-CONTINUIDADE-SES-000003.md) e o [limite do CP11](../historico/SES-000003/CONTINUIDADE-TEMPORAL-CP11.md) permanecem como fontes do pedido.
