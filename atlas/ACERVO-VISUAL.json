@@ -14,7 +14,7 @@
     "aplicacao": "Usar os originais e derivados no Drive oficial, com sigilo na apresentação. Adotar no alcance funcional de cada entrada. Geometria, estado, edição, escala e direitos seguem a fonte e os proprietários da campanha."
   },
   "totais": {
-    "vigente_consulta_cartografica": 22,
+    "vigente_consulta_cartografica": 23,
     "vigente_planta_AP_condicional": 3,
     "substituido_nao_usar": 1,
     "reuso_consulta": 32,
@@ -3814,6 +3814,59 @@
           "prova_produtor": "PNG original, decodificação local, SHA-256 e tamanho local iguais ao Drive; aprovação expressa"
         }
       ]
+    },
+    "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz": {
+      "drive_id": "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz",
+      "nome": "SES-000004-Iversham-Derideth-Aelar-v01.png",
+      "url": "https://drive.google.com/file/d/1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz/view?usp=drivesdk",
+      "pasta_ids": [
+        "1EAGGB8YltsXsWMVbgvqnY15s5VDX4Yl4"
+      ],
+      "mime_type": "image/png",
+      "bytes": 19314775,
+      "sha256": "9c4141b0c3b8ef392d7bd3071e0c2ac4caac7259ea6b4dbe837e9b68a24a16e6",
+      "resolucao_ou_paginacao": [
+        4240,
+        2920
+      ],
+      "revisao": "v01 · primeira carta deste percurso para Aelar",
+      "origem_integracao": "Cartografia original em geometria vetorial desenhada por código, composição em papel texturizado e exportação digital em PNG. Letreiros, norte, orientação do percurso, somas de horas e separação da vinheta conferidos visualmente. Caderno C e SV-2.0, exceção funcional de carta de orientação. Sem geração de geografia por pintura nem reprodução de páginas.",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "PNG inspecionado, tamanho e SHA-256 conferidos em metadados e por releitura integral do Drive. Pasta Mapas verificada.",
+      "identidade": "P05 / C14 · Iversham e Pântano de Derideth · de Iversham a São Chausle",
+      "aceite": {
+        "autor": "ChatGPT · Mestre e Ilustrador de O Trono das Cinco Chamas",
+        "data": "2026-12-15",
+        "escopo": "Croqui de orientação de Aelar, sem escala métrica. Não institui coordenadas geográficas nem certifica o itinerário ou o acesso.",
+        "ato": "Conferência técnica e uso limitado à orientação de viagem. Sem atribuir aprovação humana ou instituir mapa métrico."
+      },
+      "usos": [
+        {
+          "reserva": "SES-000004/SV/Derideth-Aelar-v01",
+          "commit_produtor": null,
+          "manifesto": "atlas/ACERVO-VISUAL.md",
+          "manifesto_git_blob": "8e5ba97da12ec6cba88ba3101abf2f9aed4b6211",
+          "tipo_funcao": "Carta da jornada a pé · vista de personagem",
+          "referencia": "Iversham e Pântano de Derideth · de Iversham a São Chausle",
+          "proprietarios": [
+            {
+              "path": "atlas/regioes/DELIMBIYR.md",
+              "git_blob": "6e6ccab6fb62f8b6ec0d751781e5d01b4bc1da90"
+            },
+            {
+              "path": "aventuras/primarias/P05.md",
+              "git_blob": "f5f9c80d42bd5ab93130b9e24aba49a0c831d02c"
+            }
+          ],
+          "fonte": "Atlas do Delimbiyr, implantação de Iversham a oeste de Secomber. Além do Véu, exemplar do acervo, Iversham e Derideth, morfologia dos sítios, no limite do conhecimento disponível. Sessão 04, relatos de Nab, Gastar e Aberith na preparação da jornada.",
+          "fonte_git_blob": "5391ad0f86f2a8f488d552306427e84905e32cfe",
+          "escala": "Sem escala. Norte no alto do croqui principal.",
+          "finalidade": "Consulta de percurso a pé em 23 de Uktar de 1372 CV",
+          "publico": "Aelar e jogador",
+          "condicao": "Vista de Aelar na véspera da saída, 22 Uktar 1372 CV. 23 Uktar identifica a partida prevista. Os rumos e as durações locais são estimativas da orientação dada pelos guias a pedido do jogador. Pouso, traçado exato e estado da água sujeitos à verificação no terreno. Símbolos de edifícios, vegetação e canais esquemáticos. A torre e a ponte aparecem em detalhe independente, sem posição relativa ao mosteiro nem rota. Não usar para distância, linha de visão, terreno tático ou revelação de destinos desconhecidos.",
+          "prova_produtor": "Conferência do original de 4240 × 2920 px e comparação binária por SHA-256. Direitos de uso da campanha e preservação das fontes."
+        }
+      ]
     }
   },
   "por_proprietario": {
@@ -3861,7 +3914,8 @@
       "1_PecqlVha8LRIbEjCBh_CVrJLGrWmhN_",
       "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
       "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
-      "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl"
+      "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl",
+      "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz"
     ],
     "atlas/regioes/EXTERIOR.md": [
       "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
@@ -3909,7 +3963,8 @@
       "10FzarZs5pAoc3IRZHOCWYYWdk7iQ_bLo"
     ],
     "aventuras/primarias/P05.md": [
-      "1Zl0tMwr9gOj9ogbRi57yA8RS-L8OxpnN"
+      "1Zl0tMwr9gOj9ogbRi57yA8RS-L8OxpnN",
+      "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz"
     ],
     "aventuras/primarias/P06.md": [
       "16RMU8J2wed11KS2ODiKixRzF3YqluUcs",
@@ -4078,6 +4133,17 @@
         "1v24utNK2rS7lIxEEY0E81RpOqruw8gTO"
       ],
       "prova": "Seis PNG locais decodificados e hashes SHA-256, tamanhos e pasta confirmados por Drive. Publicação equivalente pelo conector, não execução do preparador Python."
+    },
+    {
+      "reserva": "SES-000004/SV/Derideth-Aelar-v01",
+      "data": "2026-12-15",
+      "base_commit": "0e8fd8ec7d910463f5348a513a8e9b5d1ddfb3d0",
+      "autor": "ChatGPT · Mestre e Ilustrador de O Trono das Cinco Chamas",
+      "autorizacao": "Pedido expresso de Renato, em 15/12/2026, de uma carta detalhada para a jornada a pé conforme os relatos disponíveis na sessão 04. Conservação e registro de referência de orientação no Atlas conforme SV-2.0 e deliberação de armazenamento de 06/12/2026. Sem efeito mecânico, transcrição ou encerramento.",
+      "ativos_adotados": [
+        "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz"
+      ],
+      "escopo": "Croqui de orientação de Aelar, sem escala métrica. Não institui coordenadas geográficas nem certifica o itinerário ou o acesso."
     }
   ]
 }
