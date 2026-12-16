@@ -117,8 +117,18 @@ A [conciliação da sessão](CONCILIACAO-FICHA-CP5.md) reúne as provas do fecha
 
 ## CP6 — Consequências e pendências
 
-**O CP6 aguarda o aceite do jogador.** O [registro das consequências](CONSEQUENCIAS-CP6.md) relaciona as 81 ocorrências aos agentes, lugares, compromissos e processos afetados. Maith foi acolhida no Portal Bocejante. Meron recebeu a carta sobre os cereais. Khelben confirmou o recebimento do depoimento de Henwen. A busca pelo pai de Tae e a investigação dos ataques continuam em curso. [Recibo documental](../../controle/operacoes/recibos/96ef0f9578833e2cdfd1da1130c65104edc2b8241a41614f8309cc5f828ad8d5.json).
+**CP6 aprovado em 16/12/2026.** Renato, jogador e árbitro humano, respondeu “aprovado” à apresentação das [consequências e pendências](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/6b07e5b82f18d2110e21ca767cae2562c33021cd/historico/SES-000004/CONSEQUENCIAS-CP6.md). O aceite autoriza o CP7.
+
+O [registro das consequências](CONSEQUENCIAS-CP6.md) relaciona as 81 ocorrências aos agentes, lugares, compromissos e processos afetados. Maith foi acolhida no Portal Bocejante. Meron recebeu a carta sobre os cereais. Khelben confirmou o recebimento do depoimento de Henwen. A busca pelo pai de Tae e a investigação dos ataques continuam em curso. [Recibo documental](../../controle/operacoes/recibos/96ef0f9578833e2cdfd1da1130c65104edc2b8241a41614f8309cc5f828ad8d5.json).
 
 No [salão de São Chausle](OCORRENCIAS.md#i-000265), ao fim da tarde de 23 de Uktar, Aelar ainda não deu a garantia pedida por Savisoll. Pediu a Thorek que mantivesse o monge ali e a Freton que o acompanhasse na busca da crônica. As reações dos três continuam pendentes. O CP6 conserva o relógio da partida, a ficha, a transcrição e as ocorrências.
 
-**Próxima etapa.** O aceite expresso do CP6 libera apenas a cópia e a conferência do registro da sessão e das respectivas provas no CP7. A sessão permanece aberta.
+## CP7 — Cópia do corte e da trilha
+
+**Cópia gravada e conferida em 16/12/2026. O CP7 aguarda o aceite do jogador.**
+
+A [cópia documental](https://docs.google.com/spreadsheets/d/140_mWdoTyelLFR20lriAB-CLRvLUzYrUxgckEzsG4p0/edit?usp=drivesdk) na pasta [Sessões](https://drive.google.com/drive/folders/10cEcJReTfAbkGvLQiK3p0d8vy3bnO80p) preserva a [revisão 6b07e5b](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/6b07e5b82f18d2110e21ca767cae2562c33021cd) até a publicação do CP6. O arquivo `SES-000004-CP7-6b07e5b.zip` está incorporado à planilha. A recuperação a partir do Drive confirmou os 1.418.233 bytes do ZIP e as 504 entradas. Os registros abrangem 302 mensagens, 81 ocorrências e 449 vínculos de origem.
+
+A [conferência do CP7](COPIA-CP7.md) distingue 501 documentos integrais e a transcrição de consulta. Onze assinaturas temporárias de imagens foram ocultadas apenas na cópia. O original, a ficha de Aelar e o instante da última fala em São Chausle permanecem intactos. [Recibo documental](../../controle/operacoes/recibos/2938b63c6099e160d5811e53194c080571d961029959c0cf81fdc32aad93c815.json).
+
+**Próxima etapa.** O aceite expresso do CP7 autoriza somente o CP8, a auditoria das provas, dependências e sigilo do encerramento. A sessão continua aberta.
