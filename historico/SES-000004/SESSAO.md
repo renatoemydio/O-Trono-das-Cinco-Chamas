@@ -67,4 +67,18 @@ Há 16 referências de imagem, sem os arquivos binários no Markdown. Os links t
 
 No [último pedido](transcricoes/cp1-01/original.md#L10183-L10192), Aelar disse a Thorek que mantivesse Savisoll ali e pediu a Freton para procurar a crônica com ele. A última nota do Mestre esclarece que a ordem não pressupõe agarrar Savisoll. **Ficam por resolver as reações de Thorek, Savisoll e Freton e a busca pela crônica.** Nenhuma contenção, saída do salão, localização ou leitura do livro está confirmada por essa fala.
 
-**Próxima etapa.** Aguardar o aceite expresso do jogador sobre o original e o corte para iniciar o CP2, que identifica as mensagens por posição. Este registro mantém o tempo ficcional e a ficha inalterados.
+**CP1 aprovado em 16/12/2026.** Renato, jogador e árbitro humano, respondeu “aprovado” à apresentação do [original e do corte da sessão](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/7e0a1a7eb7614a6b7cfae9f39ced39ff2c93eb71). O aceite autoriza o CP2.
+
+## CP2 — Identidades das mensagens
+
+**Registro parcial de 76 das 302 mensagens.** A próxima posição a registrar é 77.
+
+As posições 1 a 76 do [original aprovado](transcricoes/cp1-01/original.md) correspondem a 38 mensagens do jogador e 38 respostas do Mestre, de [T-001267](../../controle/identidades/T-001267.md) a [T-001342](../../controle/identidades/T-001342.md).
+
+A ordem segue a posição dos blocos no arquivo, inclusive nos 17 pares com horários invertidos e nos seis com horários iguais. As três mensagens “Sigo em frente”, nas linhas 458, 826 e 886, ocupam posições distintas. Cada registro guarda o papel, o horário impresso, as linhas, os limites em bytes e o SHA-256 do bloco. O papel acompanha os marcadores da exportação, conforme a convenção de autoria da campanha.
+
+Cada bloco começa no cabeçalho de mensagem e termina antes do seguinte. O último vai até a linha 10192, inclusive a quebra de linha. As notas do Mestre, citações e referências visuais permanecem nos blocos em que aparecem. O cabeçalho do arquivo, o rodapé e os aceites desta conversa ficam fora da numeração.
+
+**Recibos por posição** — [1–76](../../controle/operacoes/recibos/c0b30df882976fb96e1dd91aa1acde83de847c28e93090cd139063c60b452db1.json) · [Índice por sessão](../../controle/indices/por-sessao.json)
+
+O CP2 continua em execução. A ficha e o tempo de jogo permanecem inalterados.
