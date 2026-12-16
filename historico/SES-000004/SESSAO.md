@@ -71,7 +71,7 @@ No [último pedido](transcricoes/cp1-01/original.md#L10183-L10192), Aelar disse 
 
 ## CP2 — Identidades das mensagens
 
-**302 mensagens registradas. O CP2 aguarda o aceite do jogador.**
+**CP2 aprovado em 16/12/2026.** Renato, jogador e árbitro humano, respondeu “aprovado” à apresentação do [registro das 302 mensagens](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/d8fc178edef00ee94720faf8077d0c8a979262fc). O aceite autoriza o CP3.
 
 As posições 1 a 302 do [original aprovado](transcricoes/cp1-01/original.md) correspondem a 151 mensagens do jogador e 151 respostas do Mestre, de [T-001267](../../controle/identidades/T-001267.md) a [T-001568](../../controle/identidades/T-001568.md).
 
@@ -83,4 +83,15 @@ Cada bloco começa no cabeçalho de mensagem e termina antes do seguinte. O últ
 
 [A última fala do jogador](../../controle/identidades/T-001567.md) e [a nota do Mestre](../../controle/identidades/T-001568.md) mantêm em aberto a reação dos presentes e a busca pela crônica. O registro das mensagens preserva a ficha e o tempo de jogo.
 
-**Próxima etapa.** O aceite expresso do CP2 autoriza o CP3, que registra as ocorrências da sessão e vincula cada uma às mensagens que a comprovam.
+## CP3 — Ocorrências da sessão
+
+**81 ocorrências registradas. O CP3 aguarda o aceite do jogador.**
+
+O [Histórico das ocorrências](OCORRENCIAS.md) vai de [I-000185](OCORRENCIAS.md#i-000185) a [I-000265](OCORRENCIAS.md#i-000265), com 449 vínculos a 292 mensagens distintas. [Recibo do CP3](../../controle/operacoes/recibos/1ae1cf28ee1fe3b53db4704d2fee0b5d4e7b1413a29c98b534cb119a424ed397.json) · [Índice por sessão](../../controle/indices/por-sessao.json).
+
+- **Critério** — As retificações de iniciativa e de percurso prevalecem. Permanecem na transcrição, sem ocorrência própria, as posições 1–3 sobre a abertura, 95–96, 133–134 e 253–254 sobre ilustração e 127, que contém a referência ao anexo. As decisões comerciais posteriores e a [aplicação já comprovada](RESOLUCAO-COMERCIAL.md) documentam o resultado das compras.
+- **Efeitos** — A esmeralda já foi entregue a Borin. O produto da venda e a comissão ficaram com Thorek. A restituição combinada com Thilvara, o restante da encomenda do grifo, os serviços dos guias e as diárias futuras conservam suas condições. O CP3 não movimenta recursos, concede experiência ou atualiza a ficha.
+- **Investigações** — A ligação entre as crises de abastecimento, a identidade da criatura atual e o paradeiro do pai de Tae e dos aventureiros continuam em aberto. A companhia reconheceu o provável afluente da torre e chegou ao mosteiro. A ponte e a torre ainda não foram visitadas.
+- **Corte** — Fim da tarde de 23 de Uktar de 1372 CV, no salão de São Chausle. Aelar pediu a Thorek que mantivesse Savisoll ali e a Freton que o acompanhasse na busca. As reações e a consulta à crônica permanecem pendentes. Aelar ainda não deu a garantia pedida por Savisoll.
+
+**Próxima etapa.** O aceite expresso do CP3 autoriza o CP4, que confere a ficha e os recursos a partir da abertura, das ocorrências e dos comprovantes da sessão.
