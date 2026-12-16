@@ -34,3 +34,11 @@ Dyson morreu em Ossington na manhã de 2 Eleint de 1372 CV, após recusar a rend
 ## Sessão 03
 
 Os originais de Ossington permaneceram sob a custódia local já registrada. As cópias acompanharam a companhia a Águas Profundas. O magista da Torre recebeu a carta de Selarn e a companhia conservou os documentos de trabalho. Na Ordem, Thilvara expôs o caso, recolheu as cópias após a primeira leitura e, em 30 de Eleint, relatou que as examinava com dois especialistas. Os escritos comprovam um objeto de investigação. Autoria das mensagens, alcance dos experimentos e identidade de Catezar exigem apuração própria. [Torre](../../historico/SES-000003/OCORRENCIAS.md#i-000140) · [Apresentação](../../historico/SES-000003/OCORRENCIAS.md#i-000146) · [Primeira leitura](../../historico/SES-000003/OCORRENCIAS.md#i-000148) · [Estudo](../../historico/SES-000003/OCORRENCIAS.md#i-000152) · [Diligências](../../preparacao/TAREFAS-PONTUAIS-P01.md#sessão-03).
+
+## Sessão 04
+
+**Documentos e autoria.** Em 8 de Marpenoth, Khelben ouviu os três companheiros, recebeu autorização para reproduzir os manuscritos sob supervisão de Thilvara e assumiu a investigação da correspondência. A reprodução ocorreu. Na carta recebida em 20 de Uktar, Khelben confirmou o recebimento do depoimento de Henwen e considerou plausível o interesse de terceiros. Permanecem sem identificação Catezar e os interlocutores externos de Dyson. [I-000214](../../historico/SES-000004/OCORRENCIAS.md#i-000214) · [I-000215](../../historico/SES-000004/OCORRENCIAS.md#i-000215) · [I-000218](../../historico/SES-000004/OCORRENCIAS.md#i-000218) · [I-000226](../../historico/SES-000004/OCORRENCIAS.md#i-000226)
+
+A versão de Henwen sobre a iniciativa dos crimes chegou à companhia por Selarn. O estudo das inscrições de Dydd, as motivações de Dyson e a origem dos saques têm provas distintas. [Apuração e proteção dos círculos](../../nucleos/processos/P01-OSSINGTON.md#sessão-04). [I-000223](../../historico/SES-000004/OCORRENCIAS.md#i-000223) · [I-000230](../../historico/SES-000004/OCORRENCIAS.md#i-000230) · [I-000234](../../historico/SES-000004/OCORRENCIAS.md#i-000234)
+
+[Consequências da Sessão 04](../../historico/SES-000004/CONSEQUENCIAS-CP6.md).

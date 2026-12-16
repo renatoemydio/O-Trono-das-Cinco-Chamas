@@ -68,3 +68,20 @@ A [vigilância anterior de Vesley](#revisão-temporal-da-sessão-02) conserva se
 | Thilvara, depois do almoço de 30 | Redigiu o pedido a Lethra, solicitando a posição relativa, a ordem e a forma dos sinais, com indicação das partes duvidosas. Incluiu o convite condicionado às responsabilidades locais. Conservou a carta consigo. O portador anterior já partira e tinha outro destino final. | Encontrar via até Ossington, acertar transporte e verificar despacho. Depois, recepção e decisão de Lethra. A estimativa de semanas não vale como prazo vencido nem como garantia de viagem. |
 
 [Destinatários e alcance](../atlas/AGUAS-PROFUNDAS.md#revisão-temporal-da-sessão-03) · [Continuidade](../historico/SES-000003/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Sessão 04
+
+**Recepção das respostas e limites de cada incumbência.** Os atos abaixo atualizam os [últimos envios](#revisão-temporal-da-sessão-03) sem alterar a data ou o teor dos documentos anteriores.
+
+| Diligência | Resultado na partida | Ponto ainda dependente de prova |
+| --- | --- | --- |
+| Apresentação a Khelben | Convite recebido em 7 de Marpenoth. Audiência dos três no dia 8 e reprodução autorizada sob supervisão de Thilvara. [I-000213](../historico/SES-000004/OCORRENCIAS.md#i-000213) · [I-000214](../historico/SES-000004/OCORRENCIAS.md#i-000214) · [I-000215](../historico/SES-000004/OCORRENCIAS.md#i-000215) · [I-000218](../historico/SES-000004/OCORRENCIAS.md#i-000218) | Apresentação cumprida. Investigar os interlocutores de Dyson continua a cargo de Khelben. |
+| Pedido de depoimento | Khelben confirmou por carta recebida em 20 de Uktar que Selarn lhe enviara o depoimento de Henwen. [I-000226](../historico/SES-000004/OCORRENCIAS.md#i-000226) · [I-000234](../historico/SES-000004/OCORRENCIAS.md#i-000234) | Envio cumprido. Continuam a apuração de responsabilidade e a identificação dos correspondentes. |
+| Ordem e Lethra | Thilvara expediu a carta por caravana via Selarn. A Adaga Gotejante encaminhou os materiais recebidos de Lethra. Em 9 de Uktar houve exame com Aelar. Em 20, Thilvara declarou encerrada sua parte com os magistas. [I-000211](../historico/SES-000004/OCORRENCIAS.md#i-000211) · [I-000223](../historico/SES-000004/OCORRENCIAS.md#i-000223) · [I-000227](../historico/SES-000004/OCORRENCIAS.md#i-000227) | Resposta recebida. O parecer de Thilvara não comprova reversão nem viagem de Lethra à cidade. |
+| Cópia em Ossington | Thilvara entregou uma cópia das notas a Lethra no dia 21. Ambas combinaram correspondência. [I-000230](../historico/SES-000004/OCORRENCIAS.md#i-000230) | Entrega cumprida. Aviso a Selarn depende de notícia nova. [Vigilância](../nucleos/processos/P01-OSSINGTON.md#sessão-04) |
+| Carreteiro e Meron | Meron confirmou o recebimento da carta sobre o cereal em 21 de Uktar. [I-000232](../historico/SES-000004/OCORRENCIAS.md#i-000232) | Apurar à parte eventual pagamento ao portador ou acerto comercial. A companhia não assumiu nova despesa. |
+| Meron e Nab | Aelar encontrou Nab em 22 de Uktar e lhe disse que Meron não estava aborrecido. [I-000238](../historico/SES-000004/OCORRENCIAS.md#i-000238) | Não se confirmou transmissão integral da oferta, aceite ou retomada do fornecimento de pescado. [Encomendas](../aventuras/primarias/P04.md#sessão-04) |
+
+O relato de Lethra sobre o Cuco não constitui encontro ou notícia de paradeiro. Conservar as demais pendências de Vesley segundo a última informação que chegou a cada envolvido. As [notícias dos Campos Verdes](../aventuras/primarias/P02.md#sessão-04) e a [investigação em Iversham](../aventuras/primarias/P05.md#sessão-04) seguem caminhos próprios.
+
+[Consequências da Sessão 04](../historico/SES-000004/CONSEQUENCIAS-CP6.md).

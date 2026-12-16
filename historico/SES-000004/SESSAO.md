@@ -106,7 +106,7 @@ A [conferência da ficha](CONFERENCIA-FICHA-CP4.md) compara a revisão 110 da ab
 
 ## CP5 — Experiência, progressão e companheiros
 
-**Conciliação gravada e relida em 16/12/2026. O CP5 aguarda o aceite do jogador.**
+**CP5 aprovado em 16/12/2026.** Renato, jogador e árbitro humano, respondeu “aprovado” à [conciliação da ficha, experiência e companheiros](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/9c9f5f1a3d1259c2c36c97b5d93c3fcec61c4049). O aceite autoriza o CP6.
 
 A [conciliação da sessão](CONCILIACAO-FICHA-CP5.md) reúne as provas do fechamento parcial. O [recibo documental](../../controle/operacoes/recibos/d049c473e4e6663fdf1d9896037b235c1f16b04a414464c6c39c39787303af91.json) vincula esta página, o demonstrativo e a progressão dos companheiros no Atlas. A [Ficha 2.0 de Aelar](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/?ficha=3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a&campanha=1f5b0631-cee3-42a1-aa4a-b7fb67453163) confirmou uma gravação da revisão 177 à **178**, operação `de191888-428c-4e8a-8861-0b4791d2b210`.
 
@@ -115,4 +115,10 @@ A [conciliação da sessão](CONCILIACAO-FICHA-CP5.md) reúne as provas do fecha
 - **Companheiros** — O [Atlas](../../atlas/entidades/P01-OSSINGTON-ESTADO.md#thorek-no-corte-do-cp5) incorpora as quatro sessões. Thorek passa a Combatente 3, com 4.146 pontos de experiência e 19 de 19 pontos de vida. Thilvara segue Feiticeira 5, com 40 de 40 pontos de vida, 1.392 pontos de experiência ganhos e ao menos 11.392 acumulados.
 - **Ressalvas** — Permanecem indeterminados o saldo inicial exato de Thilvara acima do piso, a divisão e o consumo das provisões e os títulos das 22 magias copiadas. As escolhas do jogador nos dois grimórios e os três perfis de combate foram preservados.
 
-**Próxima etapa.** O aceite expresso do CP5 autoriza o CP6, que registra consequências, agentes, processos e pendências nos documentos correspondentes. A sessão permanece aberta no [mesmo ponto em São Chausle](OCORRENCIAS.md#i-000265).
+## CP6 — Consequências e pendências
+
+**O CP6 aguarda o aceite do jogador.** O [registro das consequências](CONSEQUENCIAS-CP6.md) relaciona as 81 ocorrências aos agentes, lugares, compromissos e processos afetados. Maith foi acolhida no Portal Bocejante. Meron recebeu a carta sobre os cereais. Khelben confirmou o recebimento do depoimento de Henwen. A busca pelo pai de Tae e a investigação dos ataques continuam em curso. [Recibo documental](../../controle/operacoes/recibos/96ef0f9578833e2cdfd1da1130c65104edc2b8241a41614f8309cc5f828ad8d5.json).
+
+No [salão de São Chausle](OCORRENCIAS.md#i-000265), ao fim da tarde de 23 de Uktar, Aelar ainda não deu a garantia pedida por Savisoll. Pediu a Thorek que mantivesse o monge ali e a Freton que o acompanhasse na busca da crônica. As reações dos três continuam pendentes. O CP6 conserva o relógio da partida, a ficha, a transcrição e as ocorrências.
+
+**Próxima etapa.** O aceite expresso do CP6 libera apenas a cópia e a conferência do registro da sessão e das respectivas provas no CP7. A sessão permanece aberta.

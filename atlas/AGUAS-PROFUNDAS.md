@@ -65,3 +65,28 @@ A [companhia](entidades/P01-OSSINGTON-ESTADO.md#sessão-03) possui informações
 - A declaração saiu da cidade com o carreteiro. A cópia da encomenda devolvida no entreposto tem custódia distinta. O círculo de atendimento da Torre e os compradores particulares não participam dessa entrega.
 - Os contatos das Docas transmitiram relatos de procedências distintas. O nome de Nab chegou ao grupo por indicação de um comerciante. Não lhe atribuir depoimento ouvido pessoalmente. A notícia sobre a marca de Durgeddin veio depois da venda. A consulta não põe a peça à disposição de quem pesquisa.
 - Durnan dispõe do relato que ouviu, do pagamento da descida e dos meios normais de operação do poço. Não recebeu sinal de retorno ou notícia do interior. A ausência por algumas horas, sem prazo de resgate combinado, não desencadeia uma busca. [Estado local](../aventuras/submontanha/N1.md#revisão-temporal-da-sessão-03)
+
+## Sessão 04
+
+**Regresso e acolhimento.** Durnan recebeu o sinal, os três viajantes e o pagamento das subidas. Ouviu sobre o santuário, os drows e o enigma. Aelar lhe apresentou a bigorna como rumor. Durnan não reconheceu o percurso nem a bigorna. A alusão a Lolth e a referência aos Melairkyn continuam conjecturais. Mhaere recebeu Maith para a hospedagem oferecida por Durnan, responsável pelas despesas ordinárias. Aelar deu 100 PO de uso livre à jovem e se ofereceu para cobrir despesas extraordinárias. A recomendação de procurar a Guarda e a ajuda posterior de Thilvara na procura dos pais não atestam denúncia ou reencontro. [I-000195](../historico/SES-000004/OCORRENCIAS.md#i-000195) · [I-000196](../historico/SES-000004/OCORRENCIAS.md#i-000196) · [I-000198](../historico/SES-000004/OCORRENCIAS.md#i-000198) · [I-000199](../historico/SES-000004/OCORRENCIAS.md#i-000199) · [I-000218](../historico/SES-000004/OCORRENCIAS.md#i-000218)
+
+**Casa da Balança de Prata e Ordem Vigilante.** Borin Martelo de Prata avaliou três amostras e assumiu o sigilo sobre a esmeralda. A quantidade das pedras menores permaneceu reservada. Em 3 de Marpenoth, Borin recebeu a esmeralda após conferência do pagamento por Thorek. Comissão e preço ficaram com o anão. O exame de encantamento da Ordem foi pago. O comprador da espada luminosa conhecia a maldição. Os prazos das compras abrangidas pela [resolução comercial](../historico/SES-000004/RESOLUCAO-COMERCIAL.md) foram superados pela entrega integral. [I-000203](../historico/SES-000004/OCORRENCIAS.md#i-000203) · [I-000204](../historico/SES-000004/OCORRENCIAS.md#i-000204) · [I-000205](../historico/SES-000004/OCORRENCIAS.md#i-000205) · [I-000206](../historico/SES-000004/OCORRENCIAS.md#i-000206) · [I-000208](../historico/SES-000004/OCORRENCIAS.md#i-000208) · [I-000209](../historico/SES-000004/OCORRENCIAS.md#i-000209) · [I-000212](../historico/SES-000004/OCORRENCIAS.md#i-000212)
+
+**Torre, Ordem e Docas.** O convite chegou à Adaga Gotejante em 7 de Marpenoth. No dia 8, Khelben ouviu os três e assumiu a investigação da correspondência de Dyson. Thilvara supervisionou a reprodução autorizada dos manuscritos. A Ordem tinha pedido a disposição dos sinais. Em 20 de Uktar, Thilvara declarou concluída sua parte com os magistas. A carta de Khelben chegou à nova residência. Nas Docas, um comerciante de pescado indicou Nab e Unnis. Um mercador de cereais indicou Tarbaw Nighthill. [Alcance de cada comunicação](../preparacao/TAREFAS-PONTUAIS-P01.md#sessão-04). [I-000211](../historico/SES-000004/OCORRENCIAS.md#i-000211) · [I-000213](../historico/SES-000004/OCORRENCIAS.md#i-000213) · [I-000214](../historico/SES-000004/OCORRENCIAS.md#i-000214) · [I-000215](../historico/SES-000004/OCORRENCIAS.md#i-000215) · [I-000216](../historico/SES-000004/OCORRENCIAS.md#i-000216) · [I-000217](../historico/SES-000004/OCORRENCIAS.md#i-000217) · [I-000218](../historico/SES-000004/OCORRENCIAS.md#i-000218) · [I-000226](../historico/SES-000004/OCORRENCIAS.md#i-000226) · [I-000227](../historico/SES-000004/OCORRENCIAS.md#i-000227)
+
+### Residência no Distrito Norte
+
+Em 21 de Marpenoth, Aelar recebeu as chaves e o título em seu nome. A casa tem dois andares, oito cômodos, jardim e porão. Imóvel, mobiliário, provisões e primeiro mês de salários foram pagos. Thilvara se encarregou de informar o endereço à Torre e à Ordem. A Adaga Gotejante encaminhou o material de Lethra à casa. [I-000219](../historico/SES-000004/OCORRENCIAS.md#i-000219) · [I-000220](../historico/SES-000004/OCORRENCIAS.md#i-000220) · [I-000221](../historico/SES-000004/OCORRENCIAS.md#i-000221) · [I-000223](../historico/SES-000004/OCORRENCIAS.md#i-000223)
+
+| Pessoa | Incumbência | Salário mensal |
+| --- | --- | --- |
+| Elsbeth Marlow | Governanta, responsável pela casa durante a ausência | 30 PO |
+| Marta | Cozinha | 15 PO |
+| Lina | Arrumação | 9 PO |
+| Aldren | Jardim e manutenção | 9 PO |
+
+Elsbeth recebeu de Thilvara as 100 PO que Aelar destinou a emergências. Conferir separadamente a competência seguinte dos salários, de 63 PO ao todo. Só há prova do primeiro pagamento. As antigas montarias de Thilvara e Thorek ficaram na cidade, a expensas de seus donos. [I-000227](../historico/SES-000004/OCORRENCIAS.md#i-000227) · [I-000228](../historico/SES-000004/OCORRENCIAS.md#i-000228)
+
+**Encomenda de 21 de Uktar.** O artífice indicado pela Ordem aceitou produzir uma segunda estatueta de grifo, com duas utilizações diárias de até oito horas cada. Recebeu sinal de 47.000 PO e deverá avisar Elsbeth. A estimativa de 94 dias não prova conclusão. Restam 47.000 PO na entrega. Aelar conservou a peça original. [I-000228](../historico/SES-000004/OCORRENCIAS.md#i-000228)
+
+[Consequências da Sessão 04](../historico/SES-000004/CONSEQUENCIAS-CP6.md).

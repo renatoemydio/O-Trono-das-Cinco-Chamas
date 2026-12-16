@@ -15,3 +15,14 @@ Variantes, cargos ou formas registrados para consulta — dragão fantasma (desc
 - [Custódias e condições de transição](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/08e4c097ea376a9ba6e135af4c0ab9bff30788ce/preparacao/producao/unidades/IV-12-CENTRAIS/03-CUSTODIAS-E-ESTADOS.md). Consultar o estado aplicável antes de qualquer uso que dependa de recurso, efeito, localização ou ato.
 
 O [índice do Atlas](../INDICE-PERSONAGENS-CENTRAIS.md) localiza o cadastro deste referente. O conhecimento em jogo depende de revelação situada.
+
+## Sessão 04
+
+**Conhecimento da companhia até 23 de Uktar.** A investigação não produziu identificação direta por Aelar. Conservar a procedência de cada relato ao confrontá-lo com as fontes do Mestre.
+
+- **Nab.** Disse ter visto uma única vez uma criatura negra alada atravessar troncos sem quebrar galhos. Atribuiu a terceiros o nome, a fala, o hálito corrosivo, o olhar lesivo e outros traços. A história da casa e da morte dos Gerrith veio pelo mesmo interlocutor. [I-000238](../../historico/SES-000004/OCORRENCIAS.md#i-000238) · [I-000239](../../historico/SES-000004/OCORRENCIAS.md#i-000239)
+- **Freton.** Reproduziu o que ouviu do irmão Ustis sobre Schinde, a soberba do dragão e sua morte nas imediações do mosteiro quase 250 anos antes. Comparou o tronco ao corpo de um cavalo. Associou a torre a um antigo adorador de dragões e a ponte ao palácio de Leashadram, a quem chamou pai de Storamere. [I-000257](../../historico/SES-000004/OCORRENCIAS.md#i-000257) · [I-000258](../../historico/SES-000004/OCORRENCIAS.md#i-000258) · [I-000259](../../historico/SES-000004/OCORRENCIAS.md#i-000259)
+- **Savisoll.** Repetiu a tradição da morte fora do covil. Sustentou ter visto um dragão negro na véspera e admitiu não poder reconhecê-lo pessoalmente como Storamere. Freton não se recordava dessa visão. O qualificativo “etéreo” é do depoente. [I-000254](../../historico/SES-000004/OCORRENCIAS.md#i-000254) · [I-000260](../../historico/SES-000004/OCORRENCIAS.md#i-000260) · [I-000263](../../historico/SES-000004/OCORRENCIAS.md#i-000263) · [I-000264](../../historico/SES-000004/OCORRENCIAS.md#i-000264)
+- **Conjecturas.** Incorporeidade, ilusão, proteção especial do covil, reativação de magia, traslado dos restos e natureza da travessia continuam hipóteses para os respectivos interlocutores. A conversa em voz baixa ficou entre Aelar, Thilvara e Tae. A [crônica](../../aventuras/primarias/P05.md#sessão-04) ainda não foi consultada. [I-000241](../../historico/SES-000004/OCORRENCIAS.md#i-000241) · [I-000242](../../historico/SES-000004/OCORRENCIAS.md#i-000242) · [I-000259](../../historico/SES-000004/OCORRENCIAS.md#i-000259) · [I-000261](../../historico/SES-000004/OCORRENCIAS.md#i-000261) · [I-000265](../../historico/SES-000004/OCORRENCIAS.md#i-000265)
+
+[Consequências da Sessão 04](../../historico/SES-000004/CONSEQUENCIAS-CP6.md).

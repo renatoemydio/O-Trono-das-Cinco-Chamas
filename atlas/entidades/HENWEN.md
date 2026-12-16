@@ -40,3 +40,11 @@ Em 16 de Eleint, Aelar informou Selarn sobre as propriedades e as dezesseis carg
 ## Revisão temporal da Sessão 03
 
 **Mestre · Secomber, até 30 de Eleint de 1372 CV.** A custódia continua enquanto se apuram os atos atribuídos a Henwen. Selarn fez incorporar o informe de 16 de Eleint à apuração. O retorno sobre as dificuldades da aldeia não resolve a questão do uso efetivo do cajado. A notícia da venda em Águas Profundas não chegou por esse canal. Não atribuir a Henwen conhecimento do negócio nem um segundo depoimento. Não houve sentença neste intervalo. [Causa e tramitação](../../nucleos/processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-03)
+
+## Sessão 04
+
+**Dois canais sobre o mesmo depoimento.** Em 8 de Marpenoth, Khelben anunciou que pediria a íntegra a Selarn. Em carta recebida em 20 de Uktar, confirmou o recebimento e apontou indícios de interesses externos. O envio não demonstra nova oitiva de Henwen. [I-000214](../../historico/SES-000004/OCORRENCIAS.md#i-000214) · [I-000215](../../historico/SES-000004/OCORRENCIAS.md#i-000215) · [I-000226](../../historico/SES-000004/OCORRENCIAS.md#i-000226)
+
+Em 21 de Uktar, Selarn informou que Henwen continuava sob custódia e lhe atribuiu a declaração de que Dyson tomara a iniciativa dos crimes mais graves. A responsabilidade individual continua em apuração. Selarn não comunicou sentença nem identificou Catezar ou os interlocutores de Dyson. [Andamento em Secomber](../../nucleos/processos/P01-OSSINGTON.md#sessão-04). [I-000234](../../historico/SES-000004/OCORRENCIAS.md#i-000234)
+
+[Consequências da Sessão 04](../../historico/SES-000004/CONSEQUENCIAS-CP6.md).
