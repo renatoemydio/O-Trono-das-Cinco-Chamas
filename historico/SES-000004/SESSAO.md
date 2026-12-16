@@ -125,10 +125,16 @@ No [salão de São Chausle](OCORRENCIAS.md#i-000265), ao fim da tarde de 23 de U
 
 ## CP7 — Cópia do corte e da trilha
 
-**Cópia gravada e conferida em 16/12/2026. O CP7 aguarda o aceite do jogador.**
+**CP7 aprovado em 16/12/2026.** Renato, jogador e árbitro humano, respondeu “aprovado” à apresentação da [cópia e da conferência do CP7](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/9ecc2ccec375d686a9a1d411d473d6e52dfb0dad/historico/SES-000004/COPIA-CP7.md). O aceite autoriza o CP8.
 
 A [cópia documental](https://docs.google.com/spreadsheets/d/140_mWdoTyelLFR20lriAB-CLRvLUzYrUxgckEzsG4p0/edit?usp=drivesdk) na pasta [Sessões](https://drive.google.com/drive/folders/10cEcJReTfAbkGvLQiK3p0d8vy3bnO80p) preserva a [revisão 6b07e5b](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/6b07e5b82f18d2110e21ca767cae2562c33021cd) até a publicação do CP6. O arquivo `SES-000004-CP7-6b07e5b.zip` está incorporado à planilha. A recuperação a partir do Drive confirmou os 1.418.233 bytes do ZIP e as 504 entradas. Os registros abrangem 302 mensagens, 81 ocorrências e 449 vínculos de origem.
 
 A [conferência do CP7](COPIA-CP7.md) distingue 501 documentos integrais e a transcrição de consulta. Onze assinaturas temporárias de imagens foram ocultadas apenas na cópia. O original, a ficha de Aelar e o instante da última fala em São Chausle permanecem intactos. [Recibo documental](../../controle/operacoes/recibos/2938b63c6099e160d5811e53194c080571d961029959c0cf81fdc32aad93c815.json).
 
-**Próxima etapa.** O aceite expresso do CP7 autoriza somente o CP8, a auditoria das provas, dependências e sigilo do encerramento. A sessão continua aberta.
+## CP8 — Auditoria do encerramento
+
+**Auditoria registrada em 16/12/2026. O CP8 aguarda o aceite do jogador.**
+
+A [auditoria do encerramento](AUDITORIA-CP8.md) confirmou os 15 recibos da sessão até o CP7 e o da homologação dos equipamentos, a integridade da cópia do Drive, os vínculos das 81 ocorrências e a prova da revisão 178 da ficha de Aelar. As 1.883 referências internas conferem. As [ressalvas](AUDITORIA-CP8.md#ressalvas-para-a-continuidade) tratam dos recursos, compromissos e limites do conhecimento dos personagens. O instante da última fala em [São Chausle](OCORRENCIAS.md#i-000265) permanece intacto. [Recibo documental do CP8](../../controle/operacoes/recibos/dd67e5d90a708e42e6554cb38ff7ce408d960d9205ad08ff680f7a7322b891a0.json).
+
+**Próxima etapa.** O aceite expresso do CP8 autoriza somente o CP9, para registrar o marco de retomada, a cobertura e as pendências. A sessão continua aberta.
