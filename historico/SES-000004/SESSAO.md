@@ -96,7 +96,7 @@ O [Histórico das ocorrências](OCORRENCIAS.md) vai de [I-000185](OCORRENCIAS.md
 
 ## CP4 — Ficha e recursos de Aelar
 
-**Conferência concluída em 16/12/2026. O CP4 aguarda o aceite do jogador.**
+**CP4 aprovado em 16/12/2026.** Renato, jogador e árbitro humano, respondeu “aprovado” à [conferência da ficha e às correções propostas](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/6ce2a8ce73b68f48282aab87482ebf439e910e76). O aceite autoriza o CP5 e as correções descritas na conferência.
 
 A [conferência da ficha](CONFERENCIA-FICHA-CP4.md) compara a revisão 110 da abertura com as 67 gravações seguintes. A leitura e a releitura confirmaram a revisão **177**. O [recibo do CP4](../../controle/operacoes/recibos/fe9cb6fa08ca3beb25b2510de94acd51d905a1c968f50a134c6ff03bfc6b175a.json) documenta a conferência. A ficha permaneceu intacta.
 
@@ -104,4 +104,15 @@ A [conferência da ficha](CONFERENCIA-FICHA-CP4.md) compara a revisão 110 da ab
 - **A conciliar** — Os seis pagamentos posteriores totalizam 452.446,90 PO se Aelar cobriu a conta integral de Iversham. O relatório apresenta a composição proposta das gemas e moedas. Também faltam a nova montaria, as provisões adquiridas, parte da organização dos objetos e um minuto da Gema da Visão, que tem 29 disponíveis no corte.
 - **Ressalvas** — A partida fixou 22 de 42 cópias. Os 28 vínculos do Livro Abençoado correspondem à reconstrução do primeiro nível de mago. Preservar os dois livros e as decisões do jogador. A refeição da companhia não quantificou o consumo de rações nem a divisão da carga.
 
-**Próxima etapa.** O aceite expresso do CP4 autoriza o CP5, com releitura antes de qualquer correção aprovada, conciliação da experiência, progressão e companheiros. A sessão permanece aberta, no mesmo ponto de São Chausle.
+## CP5 — Experiência, progressão e companheiros
+
+**Conciliação gravada e relida em 16/12/2026. O CP5 aguarda o aceite do jogador.**
+
+A [conciliação da sessão](CONCILIACAO-FICHA-CP5.md) reúne as provas do fechamento parcial. O [recibo documental](../../controle/operacoes/recibos/d049c473e4e6663fdf1d9896037b235c1f16b04a414464c6c39c39787303af91.json) vincula esta página, o demonstrativo e a progressão dos companheiros no Atlas. A [Ficha 2.0 de Aelar](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/?ficha=3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a&campanha=1f5b0631-cee3-42a1-aa4a-b7fb67453163) confirmou uma gravação da revisão 177 à **178**, operação `de191888-428c-4e8a-8861-0b4791d2b210`.
+
+- **Aelar** — 750 pontos de experiência pela aranha, o enigma do altar e a retirada de Maith. Saldo de 13.296, guerreiro 1 e mago 4, com 56 de 56 pontos de vida. A próxima evolução começa em 15.000.
+- **Recursos** — Os seis desembolsos aprovados deixaram 3.493.234,35 PO em gemas e moedas. A Gema da Visão tem 29 minutos disponíveis. A organização dos objetos, o cavalo de Secomber e os suprimentos da companhia foram registrados. Carga pessoal cadastrada de 47,54 kg, leve.
+- **Companheiros** — O [Atlas](../../atlas/entidades/P01-OSSINGTON-ESTADO.md#thorek-no-corte-do-cp5) incorpora as quatro sessões. Thorek passa a Combatente 3, com 4.146 pontos de experiência e 19 de 19 pontos de vida. Thilvara segue Feiticeira 5, com 40 de 40 pontos de vida, 1.392 pontos de experiência ganhos e ao menos 11.392 acumulados.
+- **Ressalvas** — Permanecem indeterminados o saldo inicial exato de Thilvara acima do piso, a divisão e o consumo das provisões e os títulos das 22 magias copiadas. As escolhas do jogador nos dois grimórios e os três perfis de combate foram preservados.
+
+**Próxima etapa.** O aceite expresso do CP5 autoriza o CP6, que registra consequências, agentes, processos e pendências nos documentos correspondentes. A sessão permanece aberta no [mesmo ponto em São Chausle](OCORRENCIAS.md#i-000265).

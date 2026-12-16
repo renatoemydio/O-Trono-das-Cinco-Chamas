@@ -394,3 +394,39 @@ Mantém todos os dados do [bloco completo de 3 de Marpenoth](#sessão-04--thorek
 ### Progressão e continuidade obrigatória dos dois NPCs
 
 A cada encontro ou feito significativo registrar participantes, nível vigente, ND/dificuldade, XP individual e causa, evitando recreditar. Na primeira conciliação de experiência dos companheiros, recuperar SES-000001 a SES-000004, separar as bases anteriores (níveis preexistentes, perda e restauração de Thorek), participação efetiva e quaisquer créditos comprovados. Thorek tem 825 XP calculados em SES-000003, não um saldo total. As premiações anteriores de Aelar não podem ser copiadas integralmente a ambos: Thilvara participou da capela e de Ossington, não dos encontros subterrâneos da SES-000003; Thorek participou conforme ocorrências. Determinar eventuais lacunas e sua resolução expressa, não inventar saldos. Manter níveis confirmados até apurar avanço conforme regras. Não impedir evolução por ausência de ficha eletrônica nem substituir o registro de NPC por registro de jogador. Aplicar [Condução Adaptativa](../../preparacao/CONDUCAO-ADAPTATIVA.md) e a orientação do árbitro de 14/12/2026, sem novas regras da casa. Registrar recuperação e progressão junto deste Atlas; no Histórico, provas/causas e eventos, não cópia concorrente de ficha. 
+
+## Sessão 04 · Progressão no fechamento de 23 de Uktar
+
+**Primeira conciliação individual dos companheiros.** O [CP5 da Sessão 04](../../historico/SES-000004/CONCILIACAO-FICHA-CP5.md#experiência-dos-companheiros) reúne as causas e os cálculos das quatro sessões. A [orientação de Renato](../../historico/SES-000004/transcricoes/cp1-01/original.md#L5295-L5329) mantém Thorek e Thilvara como companheiros autônomos. Os blocos anteriores continuam válidos para as datas a que se referem. As alterações abaixo valem a partir da conciliação no salão de São Chausle, sem passagem de tempo ou nova rodada.
+
+### Thorek no corte do CP5
+
+**Combatente 3, 4.146 pontos de experiência (XP), 19/19 pontos de vida (PV).** A [Restauração de 13 de Eleint](../../historico/SES-000002/OCORRENCIAS.md#i-000115) fixa 1.000 XP no retorno ao 2º nível. O cálculo usa as premiações no encerramento de cada sessão. Assim, entram após a restauração 2.171 XP do fechamento da Sessão 02, os 825 já apurados na Sessão 03 e 150 pela retirada de Maith na Sessão 04. Os créditos da primeira sessão permanecem anteriores à drenagem. O 3º nível foi alcançado com as premiações pendentes, apuradas agora. Faltam 1.854 XP para o 4º. Os resultados anteriores permanecem como jogados.
+
+O avanço segue a classe de guarda que Thorek já exercia. Para o talento do 3º nível, escolhi **Vitalidade** pela experiência de resistir à drenagem e aos ferimentos sofridos protegendo a companhia. Os dois pontos de perícia continuam investidos nas duas perícias que ele já treinava. Mantive o critério de PV médios do [bloco inicial](../../preparacao/producao/unidades/IV-13-P01/10-COMPLEMENTO-TATICO-CAPELA-SES-000001.md). Os números abaixo consideram os mesmos cinco equipamentos do [registro de 3 de Marpenoth](#ficha-de-combate-consolidada).
+
+| Campo | Estado em 23 de Uktar |
+| --- | --- |
+| Classe, dados de vida e PV | Combatente 3. A média de 3d8 é 13,5. Com +3 de Constituição e +3 de Vitalidade, o total arredondado para baixo é 19. Nenhum dano atual comprovado. |
+| Atributos | Força 13, Destreza 12, Constituição 13, Inteligência 10, Sabedoria 9 e Carisma 6. Sem aumento de atributo neste nível. |
+| Bônus base de ataque e agarrar | +3 e +4 |
+| Iniciativa e deslocamento | +1 e 6 m |
+| Classe de Armadura | 26 normal, 11 de toque, 25 sem Destreza, com o equipamento anteriormente definido |
+| Resistências | Fortitude +6, Reflexos +4 e Vontade +2. Os modificadores raciais condicionais continuam separados. |
+| Ataques do bloco anterior | Bônus de acerto de +7 no machado de batalha +2 e +4 na besta leve. Demais parâmetros preservados. |
+| Talentos | Foco em Arma (machado de batalha) e Vitalidade |
+| Perícias graduadas | Escalar 6 graduações, total +1. Saltar 6 graduações, total −5. Incluídas a penalidade de armadura e escudo de −6 e, em Saltar, a de deslocamento. |
+
+Fontes mecânicas da mesa, *Livro do Mestre 3.5*, pp. 107–109, Combatente e tabela 4–4, e *Livro do Jogador 3.5*, tabela 3–2, p. 20, Vitalidade, p. 86, e Restauração, p. 240. O avanço aplica um talento e dois pontos de perícia. Os idiomas, traços raciais, equipamentos, conhecimento e projetos pessoais anteriores permanecem.
+
+**Bens.** Permanecem os [cinco equipamentos e os bens anteriores](#inventário-e-patrimônio). As 21.000 peças de platina e a parcela de 348,75 peças de ouro (PO), menos 1 PO pelo transporte dos cofres, perfazem 210.347,75 PO de acréscimo até 3 de Marpenoth. Deduzidas as 91 PO da [compra pessoal em Secomber](../../historico/SES-000004/OCORRENCIAS.md#i-000233), a variação comprovada nesses movimentos é de **210.256,75 PO**. O saldo anterior completo e a localização posterior dos cofres continuam sem determinação. As 25 PO recebidas de Aelar para as rações foram gastas por conta da companhia.
+
+### Thilvara no corte do CP5
+
+**Feiticeira 5, 40/40 PV.** A [ficha de 14 de Uktar](#thilvara--ficha-npc-integral-no-corte) e os [quinze bens recebidos](#inventário-adquirido-em-14-de-uktar) permanecem vigentes. Na capela, Thilvara ganhou 750 XP. Em Ossington, ganhou 642 XP pela vitória sobre Dyson. Foram apurados **1.392 XP pessoais**, uma vez por causa. O 5º nível comprova pelo menos 10.000 XP de entrada. O mínimo demonstrável é, portanto, **11.392 XP**. Falta a parcela inicial eventualmente acumulada acima de 10.000 XP. Não há base para promover a elfa ao 6º nível nem para descartar eventual excedente anterior. Somar novas premiações à parcela comprovada e incorporar uma eventual prova de origem sem repetir estes dois créditos.
+
+O familiar permanece com 20 PV máximos, sem perda demonstrada. Thilvara usou as [próprias botas em 21 de Uktar](../../historico/SES-000004/OCORRENCIAS.md#i-000231) e ficou com 2 de 3 usos naquele dia. Após a [renovação diária](../../historico/SES-000004/OCORRENCIAS.md#i-000237), os três usos estão disponíveis. Mantém a obrigação mínima de 198.125 PO para com Aelar, sem juros, vencimento ou parcela paga. As 100 PO encaminhadas a Elsbeth não constituem restituição. Thilvara pagou as próprias 91 PO pelo conjunto de montaria de Secomber. Nenhum saldo de caixa foi presumido.
+
+### Montarias e companhia em São Chausle
+
+Thorek e Thilvara deixaram as montarias que possuíam em [Águas Profundas](../../historico/SES-000004/OCORRENCIAS.md#i-000228). Cada um adquiriu em Secomber outro cavalo leve com sela, freio, rédeas e alforjes. Os dois novos animais e o de Aelar ficaram [com Tarred em Iversham](../../historico/SES-000004/OCORRENCIAS.md#i-000249). A primeira diária foi paga por Aelar na conta conjunta. A [partida a pé](../../historico/SES-000004/OCORRENCIAS.md#i-000251) reuniu Aelar, Thorek, Thilvara, Tae, Gastar e Aberith. Nenhum dos viajantes recentes recebeu vínculo permanente por acompanhar a busca.
