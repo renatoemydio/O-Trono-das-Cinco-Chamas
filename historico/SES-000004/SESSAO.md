@@ -71,14 +71,14 @@ No [último pedido](transcricoes/cp1-01/original.md#L10183-L10192), Aelar disse 
 
 ## CP2 — Identidades das mensagens
 
-**Registro parcial de 152 das 302 mensagens.** A próxima posição a registrar é 153.
+**Registro parcial de 228 das 302 mensagens.** A próxima posição a registrar é 229.
 
-As posições 1 a 152 do [original aprovado](transcricoes/cp1-01/original.md) correspondem a 76 mensagens do jogador e 76 respostas do Mestre, de [T-001267](../../controle/identidades/T-001267.md) a [T-001418](../../controle/identidades/T-001418.md).
+As posições 1 a 228 do [original aprovado](transcricoes/cp1-01/original.md) correspondem a 114 mensagens do jogador e 114 respostas do Mestre, de [T-001267](../../controle/identidades/T-001267.md) a [T-001494](../../controle/identidades/T-001494.md).
 
 A ordem segue a posição dos blocos no arquivo, inclusive nos 17 pares com horários invertidos e nos seis com horários iguais. As três mensagens “Sigo em frente”, nas linhas 458, 826 e 886, ocupam posições distintas. Cada registro guarda o papel, o horário impresso, as linhas, os limites em bytes e o SHA-256 do bloco. O papel acompanha os marcadores da exportação, conforme a convenção de autoria da campanha.
 
 Cada bloco começa no cabeçalho de mensagem e termina antes do seguinte. O último vai até a linha 10192, inclusive a quebra de linha. As notas do Mestre, citações e referências visuais permanecem nos blocos em que aparecem. O cabeçalho do arquivo, o rodapé e os aceites desta conversa ficam fora da numeração.
 
-**Recibos por posição** — [1–76](../../controle/operacoes/recibos/c0b30df882976fb96e1dd91aa1acde83de847c28e93090cd139063c60b452db1.json) · [77–152](../../controle/operacoes/recibos/49f06682026ec95e7d4eec69eb3d18f110ba02767dd7ef3e9d7a5e13e0ca9d62.json) · [Índice por sessão](../../controle/indices/por-sessao.json)
+**Recibos por posição** — [1–76](../../controle/operacoes/recibos/c0b30df882976fb96e1dd91aa1acde83de847c28e93090cd139063c60b452db1.json) · [77–152](../../controle/operacoes/recibos/49f06682026ec95e7d4eec69eb3d18f110ba02767dd7ef3e9d7a5e13e0ca9d62.json) · [153–228](../../controle/operacoes/recibos/ca7f535f272140e9faa363c9e0e7b7810223847c7b5a38f493b14a9c1b190de0.json) · [Índice por sessão](../../controle/indices/por-sessao.json)
 
 O CP2 continua em execução. A ficha e o tempo de jogo permanecem inalterados.

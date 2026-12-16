@@ -4,11 +4,11 @@
 ```json
 {
   "Classe": "Mensagens",
-  "Conferência": "SES-000004/encerramento/cp2/posicoes-000077-000152; emissão documental conjunta, sem efeitos mecânicos.",
+  "Conferência": "SES-000004/encerramento/cp2/posicoes-000153-000228; emissão documental conjunta, sem efeitos mecânicos.",
   "Prefixo": "T",
-  "Próximo disponível": "1419",
+  "Próximo disponível": "1495",
   "Situação": "Livre",
-  "Último emitido": "1418"
+  "Último emitido": "1494"
 }
 ```
 <!-- /estado-operacional-atual -->
