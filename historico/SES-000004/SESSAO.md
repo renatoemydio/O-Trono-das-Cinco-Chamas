@@ -85,7 +85,7 @@ Cada bloco começa no cabeçalho de mensagem e termina antes do seguinte. O últ
 
 ## CP3 — Ocorrências da sessão
 
-**81 ocorrências registradas. O CP3 aguarda o aceite do jogador.**
+**CP3 aprovado em 16/12/2026.** Renato, jogador e árbitro humano, respondeu “aprovado” à apresentação das [81 ocorrências da sessão](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/a3ab885b89d6c0c95111748f083962216a2feeb5). O aceite autoriza o CP4.
 
 O [Histórico das ocorrências](OCORRENCIAS.md) vai de [I-000185](OCORRENCIAS.md#i-000185) a [I-000265](OCORRENCIAS.md#i-000265), com 449 vínculos a 292 mensagens distintas. [Recibo do CP3](../../controle/operacoes/recibos/1ae1cf28ee1fe3b53db4704d2fee0b5d4e7b1413a29c98b534cb119a424ed397.json) · [Índice por sessão](../../controle/indices/por-sessao.json).
 
@@ -94,4 +94,14 @@ O [Histórico das ocorrências](OCORRENCIAS.md) vai de [I-000185](OCORRENCIAS.md
 - **Investigações** — A ligação entre as crises de abastecimento, a identidade da criatura atual e o paradeiro do pai de Tae e dos aventureiros continuam em aberto. A companhia reconheceu o provável afluente da torre e chegou ao mosteiro. A ponte e a torre ainda não foram visitadas.
 - **Corte** — Fim da tarde de 23 de Uktar de 1372 CV, no salão de São Chausle. Aelar pediu a Thorek que mantivesse Savisoll ali e a Freton que o acompanhasse na busca. As reações e a consulta à crônica permanecem pendentes. Aelar ainda não deu a garantia pedida por Savisoll.
 
-**Próxima etapa.** O aceite expresso do CP3 autoriza o CP4, que confere a ficha e os recursos a partir da abertura, das ocorrências e dos comprovantes da sessão.
+## CP4 — Ficha e recursos de Aelar
+
+**Conferência concluída em 16/12/2026. O CP4 aguarda o aceite do jogador.**
+
+A [conferência da ficha](CONFERENCIA-FICHA-CP4.md) compara a revisão 110 da abertura com as 67 gravações seguintes. A leitura e a releitura confirmaram a revisão **177**. O [recibo do CP4](../../controle/operacoes/recibos/fe9cb6fa08ca3beb25b2510de94acd51d905a1c968f50a134c6ff03bfc6b175a.json) documenta a conferência. A ficha permaneceu intacta.
+
+- **Já aplicado** — Operação comercial da revisão 113, seis estudos e retirada dos exemplares, fim da custódia da esmeralda e reconstrução do jogador para guerreiro 1 e mago 4. A ficha mostra 56 de 56 pontos de vida e 12.546 pontos de experiência.
+- **A conciliar** — Os seis pagamentos posteriores totalizam 452.446,90 PO se Aelar cobriu a conta integral de Iversham. O relatório apresenta a composição proposta das gemas e moedas. Também faltam a nova montaria, as provisões adquiridas, parte da organização dos objetos e um minuto da Gema da Visão, que tem 29 disponíveis no corte.
+- **Ressalvas** — A partida fixou 22 de 42 cópias. Os 28 vínculos do Livro Abençoado correspondem à reconstrução do primeiro nível de mago. Preservar os dois livros e as decisões do jogador. A refeição da companhia não quantificou o consumo de rações nem a divisão da carga.
+
+**Próxima etapa.** O aceite expresso do CP4 autoriza o CP5, com releitura antes de qualquer correção aprovada, conciliação da experiência, progressão e companheiros. A sessão permanece aberta, no mesmo ponto de São Chausle.
