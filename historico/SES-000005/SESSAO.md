@@ -1,0 +1,30 @@
+# SES-000005 — Quinta sessão
+
+**Sessão aberta em 16/12/2026.** Renato, jogador único e árbitro humano, solicitou “Vamos iniciar a sessão 5.” O jogador controla Aelar Valethor. O Mestre interpreta o mundo e os demais personagens.
+
+O Trono das Cinco Chamas · `1f5b0631-cee3-42a1-aa4a-b7fb67453163` · D&D 3.5 · Forgotten Realms · [Identidade da sessão](../../controle/identidades/SES-000005.md) · [Recibo de abertura](../../controle/operacoes/recibos/bf1795e838d15219fa7fc1d0ce7b4c8f0e66191a2d70c8760f693337cb84a993.json)
+
+## Marco de abertura
+
+**23 de Uktar de 1372 CV, fim da tarde, salão do mosteiro de São Chausle, em Derideth.** A última [fala de Aelar](../SES-000004/transcricoes/cp1-01/original.md#L10183-L10192) já ocorreu. Ele pediu a Thorek que mantivesse Savisoll no salão e aceitou o convite de Freton para procurar a crônica com ele. Freton está sentado junto de Thorek, perto da entrada. Do outro lado do salão, Savisoll está diante de Aelar, Thilvara e Tae. Gastar e Aberith permanecem à entrada.
+
+No instante da abertura, faltam as reações dos três interlocutores. Aelar ainda não deu a garantia pedida por Savisoll. A ordem deixa a Thorek a escolha dos meios. Ninguém foi detido ou conduzido aos aposentos em consequência dessa fala. A busca e a leitura continuam em aberto.
+
+A sessão parte de [I-000265](../SES-000004/OCORRENCIAS.md#i-000265) e do [marco aprovado no CP9](../SES-000004/MARCO-RETOMADA-CP9.md). O [CP10 encerrou a Sessão 04](../SES-000004/RECIBO-ENCERRAMENTO-CP10.md) e o [CP11](../SES-000004/CONTINUIDADE-TEMPORAL-CP11.md) preservou o instante da fala. A [homologação](../../governanca/atos/homologacao-tecnica-preparacao-2026-12-07.md) e a [preparação de continuidade](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/c47e009d30d0f942d535a29d8b9b1eeb16b3143b/preparacao/CICLO-CONTINUIDADE-SES-000004.md#integração-p5) sustentam a resposta imediata. Para posição, percepção e atos concorrentes, vale a [preparação local atualizada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/c47e009d30d0f942d535a29d8b9b1eeb16b3143b/preparacao/HORIZONTE.md#prontidão-localizada-após-a-sessão-04). Preservar as [ressalvas de encerramento](../SES-000004/RECIBO-ENCERRAMENTO-CP10.md#continuidade-e-ressalvas) em seu alcance. A hora exata permanece indeterminada.
+
+## Base de consolidação da ficha
+
+A [entrada operacional](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/c47e009d30d0f942d535a29d8b9b1eeb16b3143b/configuracao/entrada-operacional.json) e o [perfil](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/c47e009d30d0f942d535a29d8b9b1eeb16b3143b/configuracao/perfil-campanha.json) em `main`, revisão `c47e009d30d0f942d535a29d8b9b1eeb16b3143b`, confirmam o vínculo da [última consolidação](../SES-000004/RECIBO-ENCERRAMENTO-CP10.md#consolidação-de-aelar-valethor-no-corte). A leitura autenticada de 16/12/2026 da [Ficha 2.0](https://gerador-de-fichas-2.renatoemydio.chatgpt.site/?ficha=3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a&campanha=1f5b0631-cee3-42a1-aa4a-b7fb67453163) confirmou a mesma revisão e o mesmo estado.
+
+| Campo | Prova de abertura |
+| --- | --- |
+| Personagem e ficha | Aelar Valethor · identificador do personagem e identificador técnico `3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a` |
+| Escopo | Campanha `1f5b0631-cee3-42a1-aa4a-b7fb67453163` · `ficha-2.0-conta` |
+| Serviço | Instalação `appgprj_6b12f3b1c5b081919b2becf8804d763f` · contrato 1 · revisão 96 do aplicativo |
+| Base e abertura | Revisão **178** · operação `de191888-428c-4e8a-8861-0b4791d2b210` |
+| SHA-256 do estado comprimido | `fc15a3e077c2d2b06b23ab6fd5c1a5b36e2627b07da4681c08b5b35b8b5707c4` · 532.296 bytes |
+| SHA-256 do estado descomprimido | `8eae9257f79393a6f9c6a51ab05617e93a9e7ce9af780acce238bd17da4648d6` · 4.624.038 bytes |
+
+Os 32 recibos disponíveis conferem por operação e assinatura com a trilha do [CP4](../SES-000004/CONFERENCIA-FICHA-CP4.md) e do [CP5](../SES-000004/CONCILIACAO-FICHA-CP5.md). O serviço retornou o histórico de aplicações sem identificador separado por sessão. Para a [consolidação](../../instrumentos/documentacao/Consolidacao-da-Ficha-por-Sessao.md), conferir os efeitos posteriores à revisão 178 no mesmo vínculo, pelas ocorrências e recibos da Sessão 05. Os companheiros conservam os registros do [Atlas](../../atlas/entidades/P01-OSSINGTON-ESTADO.md#thorek-no-corte-do-cp5).
+
+A causa `SES-000005/abertura` registra a abertura documental. Preserva a ficha, os efeitos anteriores e o tempo ficcional.

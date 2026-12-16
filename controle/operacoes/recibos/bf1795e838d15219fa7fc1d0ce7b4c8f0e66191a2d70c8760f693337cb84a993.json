@@ -1,0 +1,280 @@
+{
+  "schema_version": "2.0",
+  "kind": "rpg.document_receipt",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "cause": "SES-000005/abertura",
+  "author": "Mestre — O Trono das Cinco Chamas",
+  "authorization": "Renato, jogador único e árbitro humano, solicitou em 16/12/2026, no Projeto O Trono das Cinco Chamas [RPG], “Vamos iniciar a sessão 5.”",
+  "request_sha256": "aa6c62e7d852ec8af7e5515d45072d77007e9ea5bd52ca2364bcfba4c8abf7db",
+  "base_commit": "c47e009d30d0f942d535a29d8b9b1eeb16b3143b",
+  "emitted_codes": [
+    "SES-000005"
+  ],
+  "effect_execution": false,
+  "files": [
+    {
+      "path": "configuracao/entrada-operacional.json",
+      "sha256": "8b859305de09cab1217fe7836ece25c9e19e0e55ca3aeeaef63204cebddb425c",
+      "git_blob": "833e66fa69fb7711e669dbb1663e5e2fcb3b9785",
+      "size_bytes": 3255
+    },
+    {
+      "path": "controle/catalogos/identidades/pagina-0039.json",
+      "sha256": "a55d24d4190d62cc4e63b67d0996d30988a5f6386ba2d41573d60603f6abbe3e",
+      "git_blob": "11e473df8cd6652fe11c674b3e05cb280e17d999",
+      "size_bytes": 2690
+    },
+    {
+      "path": "controle/catalogos/manifesto.json",
+      "sha256": "70517acc0ac438d89579f1ef4700a9b6c987e07c2bc09864c2c4daf49ac8d8c2",
+      "git_blob": "b6a2dffaa078424f6c3e9008656888324b60eecb",
+      "size_bytes": 3286
+    },
+    {
+      "path": "controle/identidades/SES-000005.md",
+      "sha256": "d683e69dc0a383f7fdc91f11350abd16d9f8dedba83b9beb7de8434f6f16c0de",
+      "git_blob": "f20b173a3ff44e4bc2bdb4c611e56d3ec44509d3",
+      "size_bytes": 682
+    },
+    {
+      "path": "controle/identidades/manifestos/SES.json",
+      "sha256": "269cef4356506cb60af5d18775bebf2751475eef01c075a1308852379ad0aaca",
+      "git_blob": "fb18148c92e9605a729a8af9847977f0b6c1ed57",
+      "size_bytes": 342
+    },
+    {
+      "path": "controle/identidades/manifestos/SES/faixas-0001.json",
+      "sha256": "955953ad2d073f88c2df6b6dffb2844ba69db39c34d165e27403d16b39312d53",
+      "git_blob": "a918cb2137328b09b0e1fd0336fff250b966eac7",
+      "size_bytes": 345
+    },
+    {
+      "path": "controle/identidades/registro.json",
+      "sha256": "da48b4c5a6c4b293c70a2682b689c31bb18dfaa687b8a0e57756711a30a76188",
+      "git_blob": "697c99603348105696be53e7042548ce37b2546c",
+      "size_bytes": 2167
+    },
+    {
+      "path": "controle/identidades/registros/SES/000001-000025.json",
+      "sha256": "37e5b6f992187e832c46f7e92792526e55ac3e7b28f3af110d60543ff0597669",
+      "git_blob": "5af74e8d49bcea7c4325f0b03cb77a20b97ea690",
+      "size_bytes": 9489
+    },
+    {
+      "path": "controle/indices/identidades-logicas.json",
+      "sha256": "52ccc6f5ef9795e0b069b2aa0859886cb3ebc512886429569f6385f8c5f5c2e4",
+      "git_blob": "9799f5fec094fa1fceb2833d94ba9f081524272f",
+      "size_bytes": 284
+    },
+    {
+      "path": "controle/indices/identidades-por-ordinal.json",
+      "sha256": "2b7cbfca15a77db335c077964486c0dacaf4e4fead1e43221670b004c76e42ec",
+      "git_blob": "8fb746f3c0d2f264380237c48177029400bfb4d9",
+      "size_bytes": 288
+    },
+    {
+      "path": "controle/indices/identidades-por-origem.json",
+      "sha256": "549a48288f8442c85e17affc62a0e26559a0db4649b31b212c159461cebf2526",
+      "git_blob": "7e87d347a2a9943905126f4e9f1fe2542730a644",
+      "size_bytes": 287
+    },
+    {
+      "path": "controle/indices/particoes/identidades-logicas/b/manifesto.json",
+      "sha256": "af38b0efe86926f4bd518adabf65a38392fc72b02bfc477bc96b33c1c3ff9fbe",
+      "git_blob": "79e9c9b7199aa92af3a1d19e13331ca3427d492e",
+      "size_bytes": 631
+    },
+    {
+      "path": "controle/indices/particoes/identidades-logicas/b/pagina-00001.json",
+      "sha256": "ff7e665fb71c70fdf767f8734296f917ff9ed2dd1591e48ee03c5d28e0e26705",
+      "git_blob": "80581418be0f4560c2d91d99ad1dd28327eaf6c2",
+      "size_bytes": 64126
+    },
+    {
+      "path": "controle/indices/particoes/identidades-logicas/manifesto.json",
+      "sha256": "9bd5770cd0d86f82e86e194ae22c52b1f0fed97165486888a45d19ac7d7d6f52",
+      "git_blob": "24cfea225a87adb03dba8dfbd29c626a0f71a2b9",
+      "size_bytes": 4759
+    },
+    {
+      "path": "controle/indices/particoes/identidades-por-ordinal/a/manifesto.json",
+      "sha256": "6ec8691bdc4f0166ba66540e5ddb9cc434be88c81c2c2a290a45c50a7afbb795",
+      "git_blob": "c6bd83d370320e7d002c61c4f886fec17306066c",
+      "size_bytes": 358
+    },
+    {
+      "path": "controle/indices/particoes/identidades-por-ordinal/a/pagina-00001.json",
+      "sha256": "75773a4fdb12c75710f506fd9f2dbe261a3e12e4931c61163d7e508fe15f5e9e",
+      "git_blob": "e2f501b1391b9c78d08750b44712692506fca3cf",
+      "size_bytes": 32998
+    },
+    {
+      "path": "controle/indices/particoes/identidades-por-ordinal/manifesto.json",
+      "sha256": "4e23cff3f4dc82af78e9642421eb600c2bff9aca3ed702e8d0fa8e3c155e1b88",
+      "git_blob": "a1fc263b44259b979473958bb01c9b3c94fe48d9",
+      "size_bytes": 4622
+    },
+    {
+      "path": "controle/indices/particoes/identidades-por-origem/9/manifesto.json",
+      "sha256": "86230fe5dc26c56236c2f5f870b8a2034399f64856f1420bb94020bd47a9498f",
+      "git_blob": "56c7a2f15ca5453c6708c769aed61e5137ded3f3",
+      "size_bytes": 425
+    },
+    {
+      "path": "controle/indices/particoes/identidades-por-origem/9/pagina-00001.json",
+      "sha256": "b6ca1dc724846b217f8cac37044add9b721cee14ce4c1367a653b5b2685a3993",
+      "git_blob": "3a5d80d9bbde6582d98b8fe0bab79fa8a9a363af",
+      "size_bytes": 35237
+    },
+    {
+      "path": "controle/indices/particoes/identidades-por-origem/manifesto.json",
+      "sha256": "59d5b200acf4b4414e46c7d67efaee530b3a283d1094831cb0b6d44666a91daf",
+      "git_blob": "ff7bedead053d8f51c25e996b51c64ccc117347d",
+      "size_bytes": 5685
+    },
+    {
+      "path": "controle/indices/particoes/por-codigo/b/manifesto.json",
+      "sha256": "cbc4b53d4390b3879aec67444d70808b7f1287cecf167508d4a6972233a2c771",
+      "git_blob": "967595ece41f4b1347e8de3c47bb9149fbf4767c",
+      "size_bytes": 357
+    },
+    {
+      "path": "controle/indices/particoes/por-codigo/b/pagina-00001.json",
+      "sha256": "ed43bca14e61abdf8bfc55d89a9d0e378cd665b9d4e011cf042f859211b67121",
+      "git_blob": "2e1b6ef580c922ced7b7d5c7d3cbdeb44450f133",
+      "size_bytes": 44346
+    },
+    {
+      "path": "controle/indices/particoes/por-codigo/manifesto.json",
+      "sha256": "3724998c457b0e46ac3d02a8a54b628560fefa99ed10ae9f3553943e141abf85",
+      "git_blob": "869d12fb619599dc5e192157cc18e2ef4e18abac",
+      "size_bytes": 4581
+    },
+    {
+      "path": "controle/indices/particoes/por-componente/7/manifesto.json",
+      "sha256": "53903ee71524cb969a50c5ae81656ebca88776a74eb5de7e06b92680132fa686",
+      "git_blob": "ea0c8171ba00acce55b7ae51880ba18eec71c048",
+      "size_bytes": 2959
+    },
+    {
+      "path": "controle/indices/particoes/por-componente/7/pagina-00011.json",
+      "sha256": "ad2cff71218bcef7d4f28f845ea7a935faf71e896510b34337c52c563610be0b",
+      "git_blob": "87dd78dc65c994490dd28c7f8afb5a598f837325",
+      "size_bytes": 42904
+    },
+    {
+      "path": "controle/indices/particoes/por-componente/manifesto.json",
+      "sha256": "a616d64b8a0335f2353deaa12ee1ed27f4e450dbe80189200fc9c73e25b0f882",
+      "git_blob": "dab98b733219b3a865052dcc05a72d46fee07b82",
+      "size_bytes": 471
+    },
+    {
+      "path": "controle/indices/particoes/por-nome/b/manifesto.json",
+      "sha256": "597625194a08a17e3d59114d28501c67e10dd4b1543aa941d9ef07e09f1d8d08",
+      "git_blob": "daacfe20bf64820ae9f9a5fa47464f9efea83506",
+      "size_bytes": 355
+    },
+    {
+      "path": "controle/indices/particoes/por-nome/b/pagina-00001.json",
+      "sha256": "ed43bca14e61abdf8bfc55d89a9d0e378cd665b9d4e011cf042f859211b67121",
+      "git_blob": "2e1b6ef580c922ced7b7d5c7d3cbdeb44450f133",
+      "size_bytes": 44346
+    },
+    {
+      "path": "controle/indices/particoes/por-nome/manifesto.json",
+      "sha256": "76866ab03a5a1bfcf841f8f0d6c3f3c7a5b21656bf2e65e224374344d3b25f92",
+      "git_blob": "b117442d60a815869feb094f6d46374a5fe8005b",
+      "size_bytes": 4549
+    },
+    {
+      "path": "controle/indices/particoes/por-sessao/b/manifesto.json",
+      "sha256": "1375d6e72a12ac2be08f890327530fce911f508d38313591f01b47cc9a1f9721",
+      "git_blob": "517f8aaf00088904be3468c728ef2c51c0276e98",
+      "size_bytes": 1139
+    },
+    {
+      "path": "controle/indices/particoes/por-sessao/b/pagina-00004.json",
+      "sha256": "0d1f5de85cf4ec160348801754ba6df8505ab0b21360bb5275c35ca158031a8c",
+      "git_blob": "cb251962c679836e154173ca866f96f1e71f86d6",
+      "size_bytes": 15850
+    },
+    {
+      "path": "controle/indices/particoes/por-sessao/manifesto.json",
+      "sha256": "9d797ceef5d966279f2a2516d4f1871b5c150734461d110a80a2ad23f0991bda",
+      "git_blob": "74272d19b3c43b1534b0d18fbbfbb63171b2db26",
+      "size_bytes": 1024
+    },
+    {
+      "path": "controle/indices/particoes/por-tipo/9/manifesto.json",
+      "sha256": "76df96037e6f79876ff15eefb962c35ec54438a53e8b6d92c74e4e4a4f84b8d7",
+      "git_blob": "9a554fc3d9db08843e34d22f565fb371084ec8fe",
+      "size_bytes": 349
+    },
+    {
+      "path": "controle/indices/particoes/por-tipo/9/pagina-00001.json",
+      "sha256": "d7605f8a6debb0b99a10a939e8a735079dac55dd381e211740c66b2167a9744c",
+      "git_blob": "d1fd5140bd56dcd36737cdb19aa2acf510050eb0",
+      "size_bytes": 3275
+    },
+    {
+      "path": "controle/indices/particoes/por-tipo/manifesto.json",
+      "sha256": "e6b85134f9218d7c34f5cb3eff801499327cc5675c4cfcd9d08ee3f4d4997087",
+      "git_blob": "838a60638ecf73e26869da3d4f3dc595c5ed126b",
+      "size_bytes": 1269
+    },
+    {
+      "path": "controle/indices/por-codigo.json",
+      "sha256": "7e35a1ac8ce43e3df585b465693f2912663e647745886ac3c72bc44b29f58bf7",
+      "git_blob": "40f33be628cc375444126e485b932a873708475f",
+      "size_bytes": 275
+    },
+    {
+      "path": "controle/indices/por-componente.json",
+      "sha256": "a316684a7ac946aaa53692abccc9a332c1d2e2488cad0bbf1882cb3b5f6c304f",
+      "git_blob": "132b92512fee38ce740bf7b65ae7a57246ef7880",
+      "size_bytes": 278
+    },
+    {
+      "path": "controle/indices/por-nome.json",
+      "sha256": "48e5c2030c5a577439a1965bdaeef171c1a5da3afa680324ae88a76de3b6a9c0",
+      "git_blob": "f7ef07466f4f827017837a090f1eff7043d586f7",
+      "size_bytes": 273
+    },
+    {
+      "path": "controle/indices/por-sessao.json",
+      "sha256": "74ad6eef301a6a96f2664c8033a8e1429a6216500acdd8d3b6184e0e88b0c14e",
+      "git_blob": "4b2b0afb827c5ce472f1f11a55e1c86065f8ef5f",
+      "size_bytes": 275
+    },
+    {
+      "path": "controle/indices/por-tipo.json",
+      "sha256": "2be8fd18756070c922428a489ef3f53a337fa2954146cd42ca106e552a27062f",
+      "git_blob": "22ed4582e8217c700b1cddc532628769c48c8be1",
+      "size_bytes": 273
+    },
+    {
+      "path": "controle/numeracao/SES.md",
+      "sha256": "bbe182a3147b370503dfecec13b405c0505f0611687efe38483004e28e3c8a3c",
+      "git_blob": "95416e698d6d373d359167a0d72a96862ed1f923",
+      "size_bytes": 384
+    },
+    {
+      "path": "controle/numeracao/registros.json",
+      "sha256": "75610de1e4683e6df9cf3fb4648f95050bb359f54a2f527d92ddb76f6981ea12",
+      "git_blob": "74e7746f09b19fbe697e805b5292d810ca205605",
+      "size_bytes": 45155
+    },
+    {
+      "path": "historico/README.md",
+      "sha256": "dda4596e9c10346cf8c1fe7c97d35663ed421d1ff9be722fae96c4a800dfc096",
+      "git_blob": "c70a28b6e7a4d6382a007963a5471b288e951c8b",
+      "size_bytes": 656
+    },
+    {
+      "path": "historico/SES-000005/SESSAO.md",
+      "sha256": "dbf1bc195aa6a19db8688d22da9e793ca58be51e27275a642884090f1cbec9f7",
+      "git_blob": "54a7d53c641f59a258002128d6a95a1263fcb06e",
+      "size_bytes": 4579
+    }
+  ]
+}
