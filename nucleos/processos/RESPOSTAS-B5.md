@@ -7,3 +7,9 @@ Continuidade da resposta do mesmo comando entre a decisão em P08 e as consequê
 Estado documental condicional. Último marco efetivamente processado: nenhum comprovado.
 
 - comando com informação efetiva; advertir, ampliar, romper ameaça · decisão, alvo conhecido, meios presentes, rota/carta/contrato, tempo de deslocamento; R1/R2/R3 são transições possíveis do mesmo processo · observar → decidir → ordenar → deslocar → executar ou perder contato; sobrevivente mantém estado; não repetir reação em P09–16, cancelar se causa extinta
+
+## Revisão temporal da Sessão 04
+
+**NUC-000002 · resposta ainda sem alvo comunicado em 23 de Uktar de 1372 CV.** Desde a [revisão anterior](../../historico/SES-000003/CONTINUIDADE-TEMPORAL-CP11.md), três vias mereceram exame. O circuito de Selarn e Khelben recebeu o depoimento e os manuscritos. Correspondentes de Elturel souberam da investigação de Leosin. Nab e Unnis ouviram a pergunta de Aelar sobre abastecimento. [Audiência](../../historico/SES-000004/OCORRENCIAS.md#i-000215) · [Carta](../../historico/SES-000004/OCORRENCIAS.md#i-000226) · [Entrevistas](../../historico/SES-000004/OCORRENCIAS.md#i-000238)
+
+Nenhum desses destinatários integra, pelo fato de ter recebido a notícia, a cadeia de comando de [P08](../../aventuras/primarias/P08.md). Os preparativos de Mondath respondem a necessidades locais. A observação das defesas da vila não identificou a companhia nem trouxe ao comando o trabalho do investigador. Mantida a iniciativa local, sem ordem R1, R2 ou R3, despesa, perseguidor ou alvo transferido entre frentes. Reabrir pela primeira comunicação efetivamente recebida, com fonte, identificação, decisão e tempo de execução próprios. [Revisão do CP11](../../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)

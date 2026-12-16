@@ -1,0 +1,73 @@
+# Sessão 04 — Continuidade temporal (CP11)
+
+**CP11 concluído · sessão encerrada · registro do Mestre.** O Trono das Cinco Chamas · `1f5b0631-cee3-42a1-aa4a-b7fb67453163` · `SES-000004`. Base de `main` em [e73b1b0](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/e73b1b057d257e71410caef17e85bf3e05ebcd1f). O [recibo definitivo do CP10](RECIBO-ENCERRAMENTO-CP10.md) e a [prova de efetivação](../../controle/operacoes/recibos/4e718731fba7cc335c1de88e8cbdc319625d6b3d53f3b2707846110d1d1f5c10.json) antecedem a autorização específica dada por Renato, jogador e árbitro humano, em 16/12/2026.
+
+> Inicie o CP11 da sessão 4 que no chat de encerramento da sessão 4 não foi possível fazer.
+
+[Ato de adoção](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md) · [Procedimento do CP11](../../configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md) · [Continuidade temporal V7.2](../../instrumentos/documentacao/Continuidade-Temporal-V7.2.md) · [Recibo desta operação](../../controle/operacoes/recibos/aa410cc34e926056baaa970c183a7cd76d266885e6ce238b170f9482fb134e79.json)
+
+## Intervalo, fontes e limites
+
+Do [último corte](../SES-000003/CONTINUIDADE-TEMPORAL-CP11.md), em **30 de Eleint de 1372 CV**, primeiro nível da Submontanha, ao **fim da tarde de 23 de Uktar**, no salão do mosteiro de São Chausle, em Derideth. A distância entre datas é de 54 dias, incluindo o Festival da Colheita. As frações de dia não têm precisão horária. As datas correspondem a T+59 e T+113. [Calendário e acontecimentos externos](../../atlas/BASE-REGIONAL.md#revisão-temporal-da-sessão-04)
+
+A revisão confrontou o [original](transcricoes/cp1-01/original.md), as 302 mensagens de T-001267 a T-001568, as [81 ocorrências](OCORRENCIAS.md) de [I-000185](OCORRENCIAS.md#i-000185) a [I-000265](OCORRENCIAS.md#i-000265) e o [registro das consequências](CONSEQUENCIAS-CP6.md). O original conferido tem 431.545 bytes e SHA-256 `7f7717876d7853d6505bdc66136ec2e7f67580bcedae3726d1744dba09df9d8c`. Os vínculos entre mensagens e ocorrências admitem mais de uma referência à mesma mensagem. Não representam prêmios, despesas ou ações adicionais.
+
+O [CP9](MARCO-RETOMADA-CP9.md) continua a fixar a interrupção na [última fala e nota de mesa](transcricoes/cp1-01/original.md#L10183-L10192). As reações de Thorek, Freton e Savisoll estão pendentes. Aelar não prestou a garantia. Nada se resolveu sobre o meio de manter Savisoll ali, a entrada nos aposentos, a busca ou a leitura. Nenhuma ação posterior ao corte foi arbitrada.
+
+Os atos conhecidos por testemunho conservam o alcance das respectivas fontes. As decisões de agentes fora de cena registradas nesta revisão são arbitragens do Mestre para o tempo já transcorrido. Ficam reservadas até que haja percepção ou notícia em jogo. As datas externas de Faerûn seguem a cronologia de 1372. Não houve motivo para aplicar um efeito mecânico, conceder experiência ou sortear retroativamente um encontro no itinerário já jogado.
+
+## Núcleos e dependências
+
+Conferidos a árvore do ramo, o [manifesto](../../controle/identidades/manifestos/NUC.json), a [faixa](../../controle/identidades/manifestos/NUC/faixas-0001.json), os [quatro registros](../../controle/identidades/registros/NUC/000001-000025.json), as cinco páginas de acompanhamento e o [índice de processos](../../nucleos/PROCESSOS-DA-CAMPANHA.md#revisão-temporal-da-sessão-04). Foram examinadas as atividades e as condições de retomada desde o corte anterior. O acompanhamento de Ossington permanece local, sem nova identidade.
+
+| Processo | Resultado até o corte e condição de revisão |
+| --- | --- |
+| [NUC-000001 · Q8](../../nucleos/processos/Q8.md#revisão-temporal-da-sessão-04) | Em 10 de Uktar alcançou-se a primeira janela de referência. A necessidade de transporte prossegue. A ocasião, o documento e o reconhecimento exigidos para D1 não se reuniram. D2 e D3 seguem dependentes de custódia e acesso. Rever por contato, carga ou mudança do titular. |
+| [NUC-000002 · respostas](../../nucleos/processos/RESPOSTAS-B5.md#revisão-temporal-da-sessão-04) | Separadas as correspondências, as investigações locais e o que chegou ao comando. Não houve identificação comunicada que suscitasse ordem dirigida à companhia. Reexaminar pelo destinatário alcançado e pelos meios disponíveis. |
+| [NUC-000003 · implantação](../../nucleos/processos/IMPLANTACAO-E-CAIXA.md#revisão-temporal-da-sessão-04) | A consulta avançou até a distinção entre entrega na origem e recebimento na obra. O risco do transporte e a comprovação da água impedem mobilização conjunta. A faixa inicial prevista para fundações perdeu validade. Próximo exame pelo acesso e pelo lote piloto. |
+| [NUC-000004 · petição](../../nucleos/processos/PETICAO-E-PASSAGEM.md#revisão-temporal-da-sessão-04) | A implantação e as custódias foram examinadas primeiro. Não se reuniram os meios de instalação e operação. Nenhuma passagem ou convocação. Verificar novamente com entrega, aceitação ou iniciativa competente. |
+| [C09 · P01](../../nucleos/processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-04) | A visita de 21 de Uktar limita os resultados da guarda, das remessas e da investigação. A orientação local sobre acesso alcançou os Observadores. O intervalo restante não comporta uma ida e volta ordinária a Secomber. Mantidas a custódia e a apuração. |
+
+## Compromissos e frentes da campanha
+
+- **Retirada e acolhimento.** A reação no [primeiro nível](../../aventuras/submontanha/N1.md#revisão-temporal-da-sessão-04) parte da saída efetiva. A chegada prevista foi consumida. O contato de Maith com a Guarda e a busca de notícias não lhe deram paradeiro seguro dos pais. A investigação não identificou os responsáveis. [Águas Profundas](../../atlas/AGUAS-PROFUNDAS.md#revisão-temporal-da-sessão-04)
+- **Correspondência.** A [carta sobre o cereal e os demais recados](../../preparacao/TAREFAS-PONTUAIS-P01.md#revisão-temporal-da-sessão-04) distinguem a entrega da carta do efetivo suprimento. A solicitação de cópias, o parecer, o estudo e a devolução das notas tiveram destinatários e tempos próprios. A [situação de Henwen](../../atlas/entidades/HENWEN.md#revisão-temporal-da-sessão-04) e a identificação dos correspondentes continuam questões distintas. A informação recebida por cada um está no [Atlas](../../atlas/entidades/P01-OSSINGTON-ESTADO.md#revisão-temporal-da-sessão-04).
+- **Residência, encomenda e estudos.** O segundo mês da casa começou em 21 de Uktar. A relação de salários e a verificação da despensa não provam quitação ou compra. A parcela da oficina depende da entrega real. Não creditar a restituição prometida nem usar a reserva de emergência para cobrir um gasto presumido. As 22 magias copiadas, as vinte ainda por copiar, os vínculos da reconstrução e os objetos sem carregamento mantêm os [limites comprovados](CONCILIACAO-FICHA-CP5.md). Não transformar passagem do tempo em estudo adicional.
+- **Viagem e buscas.** O primeiro dia dos guias está em curso. A primeira diária de estábulo foi paga. Consumo, guarda de objetos e remunerações seguintes dependem de apuração própria. O [alcance de cada relato](../../atlas/ELENCOS-E-IMPLANTACOES.md#revisão-temporal-da-sessão-04), os [atos externos](../../atlas/entidades/STORAMERE.md#revisão-temporal-da-sessão-04) e as [buscas em P05](../../aventuras/primarias/P05.md#revisão-temporal-da-sessão-04) permanecem separados. As mortes já relatadas correspondem a um episódio, sem nova aplicação.
+
+Foram confrontadas as [16 primárias](../../aventuras/INDICE-PRIMARIAS-E-D.md). [P01](../../aventuras/primarias/P01.md#revisão-temporal-da-sessão-04) preserva a conclusão anterior. [P02](../../aventuras/primarias/P02.md#revisão-temporal-da-sessão-04), [P03](../../aventuras/primarias/P03.md#revisão-temporal-da-sessão-04) e [P04](../../aventuras/primarias/P04.md#revisão-temporal-da-sessão-04) distinguem movimentos locais, passagem da feira e disponibilidade comercial. A [frente de transporte](../../nucleos/PROCESSOS-DA-CAMPANHA.md#frentes-de-abastecimento-e-transporte) abrange também P06 e P07. [P09](../../aventuras/primarias/P09.md#revisão-temporal-da-sessão-04) e [P11](../../aventuras/primarias/P11.md#revisão-temporal-da-sessão-04) exigem considerar a última ronda e a estação. As [deliberações e custódias](../../nucleos/PROCESSOS-DA-CAMPANHA.md#deliberações-custódia-e-operação) alcançam P08, P10 e P12 a P16. A decisão de [Galvan](../../atlas/entidades/GALVAN.md#revisão-temporal-da-sessão-04) e a [viabilidade de P16](../../aventuras/primarias/P16.md#revisão-temporal-da-sessão-04) impedem tomar por executado o calendário de ensaio.
+
+## Unidades locais e Submontanha
+
+A conferência dos **13 recortes** de Submontanha abrangeu AV1 a AV7, N1 a N4, Porto e Colinas e setores inferiores. A saída da companhia e a perda de custódia da chave 12 têm consequências em N1 e na superfície. Nenhum aviso dessa escolta alcançou por si as guarnições de 25, 36B ou 42B, o complexo 48 ou os intermediários de 68A–K. A continuação de uma busca arcana, a trégua e o trânsito entre setores dependem de meios locais. [Processos e limites de circulação](../../nucleos/PROCESSOS-DA-CAMPANHA.md#submontanha-e-relógios-locais)
+
+Reexaminadas individualmente as [30 secundárias](../../aventuras/INDICE-SECUNDARIAS.md) a partir dos resultados anteriores e das condições de cada local. O calendário alcançado e a semelhança de assunto com a partida não bastam para deslocar uma ocorrência.
+
+| Unidades | Exame do intervalo |
+| --- | --- |
+| B01 a B06 | Mantido o [desfecho de B04](../../aventuras/secundarias/B04.md#desfecho-jogado--sessão-01). O trabalho da oficina urbana, o abastecimento e o ataque às casas de Iversham não constituem interrupção, defeito, lote, ataque ao ofício ou interdição nas cinco outras situações. |
+| B2-01 a B2-06 | A marcha, a passagem do vau, a guarda dos cavalos e a encomenda não iniciaram o serviço suspenso, a cheia, o acidente de transporte, a disputa de passagem, o foco de corrosão ou a guarda financiada dessas unidades. |
+| B3-01 a B3-04, B4-A e B4-B | Correspondência, desaparecimentos e resgate não forneceram os agentes ou os atos locais da disputa comercial, do controle de ofício, da extorsão, do acidente, da demonstração ou da emergência no gelo. |
+| S01 a S06 | Verificadas válvula, restituição, crédito, detenção, ordem de trabalho e manejo. A guarda de Henwen, os papéis de Meron e a promessa de Thilvara têm outros titulares e objetos. Não correu prazo desses casos. |
+| S07 a S12 | Sem cobrança, experiência, contestação de divisa, suspensão, fuga ou encalhe nas condições das unidades. O calendário de Uktar importa para o ambiente, sem criar por si ordem de serviço ou emergência. |
+
+## Progressão e preparação
+
+A [revisão 178](RECIBO-ENCERRAMENTO-CP10.md#consolidação-de-aelar-valethor-no-corte) documenta Aelar no 5º nível, guerreiro 1 e mago 4, com 13.296 pontos de experiência e 56 de 56 pontos de vida. Thorek é Combatente 3. Thilvara é Feiticeira 5, com experiência inicial apenas parcialmente conhecida. A arbitragem considera os meios de cada companheiro e as atribuições limitadas dos demais viajantes. Não se presumem seis combatentes equivalentes. A ficha não foi modificada ou novamente consultada neste ato.
+
+O adversário de nível de desafio 13 em P05 supera em muito as capacidades que o grupo demonstrou. A investigação local, o eventual acesso ao volume, a retirada e um confronto direto têm exigências próprias. Conferir sinais, alternativas, apoio e possibilidade de retorno no local. Conservar as estatísticas fixadas. O [horizonte](../../preparacao/HORIZONTE.md#revisão-temporal-da-sessão-04) aplica a [condução adaptativa](../../preparacao/CONDUCAO-ADAPTATIVA.md) sem exigir uma sequência, impor nova missão ou conceder experiência por previsão.
+
+**Há preparação localizada pendente.** O [encaminhamento reservado](../../preparacao/ENCAMINHAMENTO-CONTINUIDADE-SES-000004.md) delimita a matéria que falta para decisões dependentes. A conversa está coberta no alcance do CP9. A preparação posterior tem comando próprio. Nenhuma aventura ou sessão foi criada. Não há dependência em aberto que impeça a revisão do tempo já alcançado.
+
+## Trilha documental
+
+Foram conferidos nas respectivas revisões os tamanhos e resumos criptográficos dos 29 registros de arquivo dos seis recibos anteriores abaixo. A [cópia do CP7](COPIA-CP7.md) preserva suas 504 entradas até o CP6. Mantêm-se as [ressalvas do CP8](AUDITORIA-CP8.md#cópia-e-original) sobre a cópia de consulta, as onze assinaturas temporárias ocultadas, as 16 referências visuais externas e o limite documental da ficha. A cadeia posterior permanece no GitHub. Esta revisão não amplia o alcance da cópia no Drive nem altera os aceites anteriores.
+
+| Etapa | Revisão e evidência |
+| --- | --- |
+| CP6 e CP7 | [6b07e5b](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/6b07e5b82f18d2110e21ca767cae2562c33021cd) · [Consequências](../../controle/operacoes/recibos/96ef0f9578833e2cdfd1da1130c65104edc2b8241a41614f8309cc5f828ad8d5.json) · [9ecc2cc](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/9ecc2ccec375d686a9a1d411d473d6e52dfb0dad) · [Cópia](../../controle/operacoes/recibos/2938b63c6099e160d5811e53194c080571d961029959c0cf81fdc32aad93c815.json) |
+| CP8 e CP9 | [883fd5e](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/883fd5e60eb81ee43eb34a2fce33b30dc3fb14d4) · [Auditoria](../../controle/operacoes/recibos/dd67e5d90a708e42e6554cb38ff7ce408d960d9205ad08ff680f7a7322b891a0.json) · [8e40cce](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/8e40cce0292f65806d3c0dd66a74bd34e0ce8270) · [Marco de retomada](../../controle/operacoes/recibos/810ab5f73ae249cb4e511b8e0208c5aeefab9380f1eb0c9da84f84c324791f6f.json) |
+| CP10 | [fb45478](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/fb45478f6989d9cebc3de4c32be836c77512e760) · [Proposta](../../controle/operacoes/recibos/18c7f3eac800a2739ef6eb441ae7287e7c0ab378c0addf134d2c7dcd20549885.json) · [e73b1b0](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/e73b1b057d257e71410caef17e85bf3e05ebcd1f) · [Encerramento efetivo](../../controle/operacoes/recibos/4e718731fba7cc335c1de88e8cbdc319625d6b3d53f3b2707846110d1d1f5c10.json) |
+| CP11 | `SES-000004/encerramento/cp11` · [Recibo com base e arquivos](../../controle/operacoes/recibos/aa410cc34e926056baaa970c183a7cd76d266885e6ce238b170f9482fb134e79.json) · [Estado da sessão](SESSAO.md#cp11--continuidade-temporal) |
+
+O estado pendente que se lê no recibo do CP10 é o daquele ato. A prova desta revisão está na publicação que acrescenta o recibo do CP11, com a base acima como único pai. Preservar a causa ao reconciliar eventual retorno incerto.

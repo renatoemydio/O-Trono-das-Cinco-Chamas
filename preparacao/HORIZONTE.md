@@ -135,3 +135,11 @@ O [ciclo de preparação localizada](CICLO-CONTINUIDADE-SES-000003.md) reúne o 
 Este registro delimita o alcance do que foi jogado. A revisão temporal, a preparação de continuidade e a abertura de sessão conservam seus atos próprios.
 
 [Consequências da Sessão 04](../historico/SES-000004/CONSEQUENCIAS-CP6.md).
+
+## Revisão temporal da Sessão 04
+
+**Corte mantido em 23 de Uktar de 1372 CV, fim da tarde.** A [continuidade temporal](../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md) alcançou o instante do [CP9](../historico/SES-000004/MARCO-RETOMADA-CP9.md). Há cobertura para a conversa e [preparação localizada a fazer](ENCAMINHAMENTO-CONTINUIDADE-SES-000004.md) para os atos que dependam de posição, oposição, acesso ou investigação. O [encaminhamento da Sessão 03](ENCAMINHAMENTO-CONTINUIDADE-SES-000003.md) fica como antecedente. O painel, a retirada e as diligências já cumpridas não voltam à fila.
+
+**Avaliação do Mestre.** Aelar está no 5º nível, acompanhado por Thilvara e Thorek em condições distintas. Nem os dois guias nem Tae assumiram compromisso geral de combate. O [risco superior em P05](producao/unidades/IV-13-P05/03-REGRAS-DESAFIOS-E-PARECER.md) exige avaliar capacidade de perceber o perigo, alcance, retirada e meios para agir no plano pertinente. Preservar sinais que efetivamente cheguem à companhia antes da exposição, a possibilidade de investigação parcial, auxílio legítimo, recuo ou mudança de rumo. Não atribuir à ameaça a ciência do diálogo. A ausência de uma rota medida desde o mosteiro impede prometer uma duração de viagem.
+
+Reavaliar oferta, ritmo, diversidade e interesse conforme [condução adaptativa](CONDUCAO-ADAPTATIVA.md). Os [processos remotos](../nucleos/PROCESSOS-DA-CAMPANHA.md#revisão-temporal-da-sessão-04) não definem o destino seguinte. As possibilidades de serviço, descanso e exploração dependem do lugar e dos meios reais. Nenhum prêmio, aquisição ou deslocamento antecipado.

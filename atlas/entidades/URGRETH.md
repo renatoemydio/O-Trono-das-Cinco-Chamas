@@ -15,3 +15,7 @@ Variantes, cargos ou formas registrados para consulta — Ugreth (grafia do bloc
 - [Custódias e condições de transição](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/08e4c097ea376a9ba6e135af4c0ab9bff30788ce/preparacao/producao/unidades/IV-12-CENTRAIS/03-CUSTODIAS-E-ESTADOS.md). Consultar o estado aplicável antes de qualquer uso que dependa de recurso, efeito, localização ou ato.
 
 O [índice do Atlas](../INDICE-PERSONAGENS-CENTRAIS.md) localiza o cadastro deste referente. O conhecimento em jogo depende de revelação situada.
+
+## Revisão temporal da Sessão 04
+
+**Conhecimento no posto em 23 de Uktar.** O [informe da ronda encerrada no dia 22](../../nucleos/PROCESSOS-DA-CAMPANHA.md#frentes-locais) chegou a Urgreth. Ele conhece o movimento observado no ramal e na estrada até o regresso da dupla. Não conhece por esse meio as posições posteriores dos viajantes nem a identidade da companhia. Nova presença na estrada exige outra saída. [Aplicação a P11](../../aventuras/primarias/P11.md#revisão-temporal-da-sessão-04) · [Revisão do CP11](../../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)

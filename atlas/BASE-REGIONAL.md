@@ -43,3 +43,17 @@ O [segundo recebimento](../governanca/direcao/LOTE-IV-02-RECEBIMENTO.md) integra
 P vale para dados publicados no alcance temporal da fonte. AP vale para a matéria adotada e os arranjos locais explicitamente admitidos pela direção. M, H, X, PR e L mantêm o sentido de cada documento original, pois as letras podem designar classes diferentes. As referências integradas especificam se a matéria é histórica, cartográfica, posterior, indexada, hipotética, proposta ou lacunar. CC rege geografia e instituições de época. P2 rege a implantação expressa e os deltas consolidados. As edições de origem sustentam escala e topologia na extensão comprovada. O uso mecânico segue D&D 3.5.
 
 Henwen remete a [C09 e ao cadastro publicado](entidades/HENWEN.md), prevalecendo sobre a ocorrência C14 no catálogo de trabalho. Água Ruidosa e Águas Profundas são lugares distintos, e Água Ruidosa conserva sucessão política indeterminada no corte. Em Parnast, a autoridade de via e a operação de carga têm competências distintas. A aproximação meridional usa a relação AP especificada nas rotas, com bifurcação, margem, acesso e água ainda dependentes de prova. A [matriz de conciliação](../preparacao/producao/integracoes/IV-INT-R02/INTEGRACAO-REGIONAL.md) localiza decisões, fontes e condições para cada unidade. O [recorte de Águas Profundas](AGUAS-PROFUNDAS.md) conserva a referência, a extensão da publicação e suas quatro dependências próprias.
+
+## Revisão temporal da Sessão 04
+
+**Calendário do Mestre · 30 de Eleint a 23 de Uktar de 1372 CV.** Contagem pelo [calendário de Harptos](../preparacao/concepcao/07/complementos/D/01/03-IMPLANTACAO-E-CALENDARIO.md). Entre os dias ordinais 274 e 328 há o Festival da Colheita, os trinta dias de Marpenoth e os primeiros 23 de Uktar. A diferença entre datas é de 54 dias. Não se conhecem 54 períodos completos de 24 horas. O Festival da Lua ainda não chegou.
+
+**Cânone temporal.** Conferidos o [recorte de cronologia](../preparacao/producao/unidades/PES-II-E/01-CRONOLOGIA-E-CORTE.md) e a tabela do *Livro do Jogador para Faerûn*, p. 171, folha 172 do exemplar do Projeto, com o relato das pp. 169–172. A partida não introduziu divergência nessas datas.
+
+| Data | Marco alcançado no cenário |
+| --- | --- |
+| 13, 20 e 26 de Marpenoth | Investigação dos desaparecimentos entre os drows e início das investidas contra Quenthel. Repressão da revolta em Menzoberranzan no dia 20. Partida da expedição rumo a Ched Nasad no dia 26. |
+| 3 e 4 de Uktar | Captura de Quenthel e destruição de Ched Nasad durante o golpe. No dia seguinte, o grupo passa a procurar os sacerdotes de Vhaeraun. |
+| 15 e 16 de Uktar | Começa o cerco de Menzoberranzan. No dia seguinte o grupo alcança o Fosso e presencia o conflito que envolve Lolth, Vhaeraun e Selvetarm. O relato deixa indeterminados os efeitos sobre os seguidores dos dois últimos. |
+
+**Alcance.** Os fatos acima são posteriores à [saída da Submontanha](../aventuras/submontanha/N1.md#sessão-04). O silêncio de Lolth já a precedia. Não aplicar retroativamente desdobramentos de Uktar a uma sacerdotisa de Selvetarm em Eleint. Não transferir perdas, notícias ou mudanças de poder a uma comunidade ou indivíduo sem canal e fundamento próprios. Não há nesta revisão notícia desses eventos recebida pela companhia. [Revisão do CP11](../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)

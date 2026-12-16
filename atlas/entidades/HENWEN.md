@@ -48,3 +48,7 @@ Em 16 de Eleint, Aelar informou Selarn sobre as propriedades e as dezesseis carg
 Em 21 de Uktar, Selarn informou que Henwen continuava sob custódia e lhe atribuiu a declaração de que Dyson tomara a iniciativa dos crimes mais graves. A responsabilidade individual continua em apuração. Selarn não comunicou sentença nem identificou Catezar ou os interlocutores de Dyson. [Andamento em Secomber](../../nucleos/processos/P01-OSSINGTON.md#sessão-04). [I-000234](../../historico/SES-000004/OCORRENCIAS.md#i-000234)
 
 [Consequências da Sessão 04](../../historico/SES-000004/CONSEQUENCIAS-CP6.md).
+
+## Revisão temporal da Sessão 04
+
+**Mestre · Secomber, 23 de Uktar.** A [manifestação de Selarn em 21 de Uktar](../../historico/SES-000004/OCORRENCIAS.md#i-000234) mantém a questão da responsabilidade pessoal em aberto. Nos dois dias seguintes Henwen permaneceu sob custódia, sem nova oitiva formal ou sentença. O envio de seu depoimento anterior à Torre não lhe deu conhecimento da leitura de Khelben, dos atos da companhia ou da venda do cajado. A próxima mudança depende de ato da autoridade ou de prova que a alcance. [Apuração](../../nucleos/processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-04) · [Revisão do CP11](../../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)

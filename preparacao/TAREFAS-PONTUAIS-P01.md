@@ -85,3 +85,18 @@ A [vigilância anterior de Vesley](#revisão-temporal-da-sessão-02) conserva se
 O relato de Lethra sobre o Cuco não constitui encontro ou notícia de paradeiro. Conservar as demais pendências de Vesley segundo a última informação que chegou a cada envolvido. As [notícias dos Campos Verdes](../aventuras/primarias/P02.md#sessão-04) e a [investigação em Iversham](../aventuras/primarias/P05.md#sessão-04) seguem caminhos próprios.
 
 [Consequências da Sessão 04](../historico/SES-000004/CONSEQUENCIAS-CP6.md).
+
+## Revisão temporal da Sessão 04
+
+**Mestre · conferência encerrada no fim da tarde de 23 de Uktar.** Partir das [incumbências já cumpridas](#sessão-04) e distinguir um resultado que aguarda comunicação de um trabalho que ainda depende de execução.
+
+| Responsável | Até o corte | Próximo passo legítimo |
+| --- | --- | --- |
+| Vesley | Manteve a observação possível nas idas e vindas dos seus. Não voltou a ter contato com o fugitivo. A procura antiga não foi renovada. | Rever diante de presença, sinal identificável ou contato do observador. [Processo](../nucleos/processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-04) |
+| Carreteiro e Meron | O carreteiro recebeu a carta em 29 de Eleint e partiu na manhã do dia 30. Meron confirmou a entrega em 21 de Uktar. A remuneração seria ajustada entre ambos. A confirmação não discrimina valor ou quitação do transporte. | Diligência de Aelar cumprida. Consultar os contratantes se o acerto afetar outra decisão. [Termos de origem](../historico/SES-000003/OCORRENCIAS.md#i-000142) |
+| Meron e Nab | Em 21 de Uktar houve pedido de comunicar disposição de renovar negócio. No dia 22 a [fala efetiva](../historico/SES-000004/transcricoes/cp1-01/original.md#L6590-L6601) transmitiu ausência de ressentimento. Nab acolheu a informação e ajudou a companhia. | Não há contraproposta ou compromisso de quantidade. Conservar a distinção no [registro comercial](../aventuras/primarias/P04.md#revisão-temporal-da-sessão-04). |
+| Magistas, Thilvara, Lethra | Audiência, reprodução autorizada, solicitação, resposta, exame e devolução de notas tiveram atos distintos. A participação de Thilvara com a Ordem foi dada por terminada. A orientação aos Observadores ficou local. | Nova carta depende de assunto, portador, endereço e recepção. Não existe remessa automática do mosteiro. |
+| Selarn e Khelben | Remessa do depoimento cumprida. O cotejo não individualizou os correspondentes. Mantêm-se a apuração local e o trabalho da Torre. | Examinar novo testemunho ou correspondência pela via que o receber. [Estado urbano](../atlas/AGUAS-PROFUNDAS.md#revisão-temporal-da-sessão-04) |
+| Durnan, Maith, Elsbeth e oficina | Diligências e prazos distintos revistos no [Atlas da cidade](../atlas/AGUAS-PROFUNDAS.md#revisão-temporal-da-sessão-04). | Só novo contato permite receber notícia. Conferir competência e quitação da folha, provisões e entrega real quando pertinentes. |
+
+Os contatos em Iversham, o serviço dos guias, a guarda dos animais e as buscas prosseguem em [P05](../aventuras/primarias/P05.md#revisão-temporal-da-sessão-04). Não abrir um segundo relógio aqui. [Revisão do CP11](../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)

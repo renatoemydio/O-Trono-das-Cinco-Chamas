@@ -30,3 +30,9 @@ Os verbetes históricos por recuperar estão qualificados no catálogo, incluind
 - [01 Portal de Baldur](../../preparacao/producao/unidades/IV-11-SUL/01-PORTAL-DE-BALDUR.md), [02 Ninho Verde e Elturel](../../preparacao/producao/unidades/IV-11-SUL/02-NINHO-VERDE-E-ELTUREL.md) e [03 Vau Brindin](../../preparacao/producao/unidades/IV-11-SUL/03-VAU-BRINDIN.md).
 - [04 Chionthar, entrepostos e ponte](../../preparacao/producao/unidades/IV-11-SUL/04-CHIONTHAR-ENTREPOSTOS-E-BOARESKYR.md), [05 Catálogo e cartografia](../../preparacao/producao/unidades/IV-11-SUL/05-CATALOGO-CARTOGRAFIA-INTERFACES-E-AUDITORIA.md) e [registro de produção](../../preparacao/producao/unidades/IV-11-SUL/REGISTRO.md).
 - [P2, precedência](../../preparacao/concepcao/07/consolidacao/08-INVENTARIO-E-PRECEDENCIA.md) e [P2, prova de intervenção](../../preparacao/concepcao/07/complementos/D/02/02-PROVA-DE-INTERVENCAO.md).
+
+## Revisão temporal da Sessão 04
+
+**Mestre · até 23 de Uktar.** Em [Ninho Verde](../../aventuras/primarias/P02.md#revisão-temporal-da-sessão-04), Nighthill passou a receber informes no forte. Escobert deslocou parte da atenção da guarda para os acessos comerciais, às custas da cobertura rural. Quem trafega ali pode observar a vigilância. Os registros recebidos e a condição da saída auxiliar exigem acesso próprio. Leosin sabe o que apurou entre prejudicados. O conhecimento de correspondentes em Elturel alcança sua investigação, sem garantir seu paradeiro atual.
+
+No Vau Brindin, passado o período da feira, os comerciantes passaram a tratar as cobranças separadamente. A guarda dispõe de relatos parciais. Não há interdição geral que justifique apresentar a cidade fechada a qualquer viajante. [Processos da região](../../nucleos/PROCESSOS-DA-CAMPANHA.md#revisão-temporal-da-sessão-04) · [Revisão do CP11](../../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)

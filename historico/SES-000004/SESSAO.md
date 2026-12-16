@@ -155,4 +155,6 @@ O [marco de retomada](MARCO-RETOMADA-CP9.md) registra as posições, o que cada 
 
 ## CP11 — Continuidade temporal
 
-**Pendente de autorização própria.** O encerramento preservou o instante da última fala de Aelar. A revisão temporal observará as [consequências do CP6](CONSEQUENCIAS-CP6.md), o [marco de retomada](MARCO-RETOMADA-CP9.md) e o [procedimento do CP11](../../configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md).
+**Concluído em 16/12/2026 por solicitação expressa de Renato após o CP10 efetivo.** A sessão permanece encerrada no instante da última fala de Aelar. A revisão preservou o [marco de retomada](MARCO-RETOMADA-CP9.md), os efeitos conciliados e as ressalvas do encerramento. Ficou registrada uma necessidade de preparação localizada, a executar sob comando próprio.
+
+[Revisão do CP11](CONTINUIDADE-TEMPORAL-CP11.md) · [Encaminhamento reservado](../../preparacao/ENCAMINHAMENTO-CONTINUIDADE-SES-000004.md) · [Recibo documental](../../controle/operacoes/recibos/aa410cc34e926056baaa970c183a7cd76d266885e6ce238b170f9482fb134e79.json)
