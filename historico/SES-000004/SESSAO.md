@@ -139,10 +139,16 @@ A [auditoria do encerramento](AUDITORIA-CP8.md) confirmou os 15 recibos da sess�
 
 ## CP9 — Marco de retomada
 
-**Marco registrado em 16/12/2026. O CP9 aguarda o aceite do jogador.**
+**CP9 aprovado em 16/12/2026.** Renato, jogador e árbitro humano, respondeu “aprovado” à apresentação do [marco de retomada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/8e40cce0292f65806d3c0dd66a74bd34e0ce8270/historico/SES-000004/MARCO-RETOMADA-CP9.md). O aceite autoriza a proposta de recibo do CP10.
 
 No fim da tarde de **23 de Uktar de 1372 CV**, no salão do mosteiro de São Chausle, Aelar pediu a Thorek que mantivesse Savisoll ali e a Freton que procurassem juntos a crônica. Freton estava sentado junto de Thorek, do outro lado do salão. Aelar ainda não deu a garantia pedida por Savisoll. As reações dos três e a busca continuam em aberto. [Última fala e nota do Mestre](transcricoes/cp1-01/original.md#L10183-L10192)
 
 O [marco de retomada](MARCO-RETOMADA-CP9.md) registra as posições, o que cada um sabe, a marcha, os recursos e os compromissos. Há [cobertura para o diálogo](MARCO-RETOMADA-CP9.md#cobertura-para-a-continuidade-imediata). A folha 20 da fonte contém uma ilustração sem escala. Uma ação que dependa de medidas internas exigirá conferência própria. A ficha e o tempo de jogo foram preservados. [Recibo do CP9](../../controle/operacoes/recibos/810ab5f73ae249cb4e511b8e0208c5aeefab9380f1eb0c9da84f84c324791f6f.json)
 
-**Próxima etapa.** O aceite expresso do CP9 autoriza somente a proposta de recibo do CP10. A sessão continua aberta até o aceite final da proposta, a gravação e a releitura do fechamento.
+## CP10 — Proposta de recibo de encerramento
+
+**A Sessão 04 continua aberta, aguardando o aceite final expresso do jogador.**
+
+A [proposta de recibo](PROPOSTA-RECIBO-CP10.md) preserva a última fala de Aelar no salão de São Chausle, ao fim da tarde de 23 de Uktar de 1372 CV. A leitura de 16/12/2026 confirmou a revisão 178 da ficha de Aelar, com 13.296 XP e 56/56 PV. A proposta identifica o [escopo validado](PROPOSTA-RECIBO-CP10.md#escopo-validado-no-corte) e as [ressalvas para a continuidade](PROPOSTA-RECIBO-CP10.md#continuidade-e-ressalvas). [Recibo documental da proposta](../../controle/operacoes/recibos/18c7f3eac800a2739ef6eb441ae7287e7c0ab378c0addf134d2c7dcd20549885.json)
+
+O aceite final autoriza a gravação, a releitura e a emissão do recibo efetivo da Sessão 04. A continuidade temporal do CP11 exige autorização própria posterior.
