@@ -20,3 +20,31 @@ A [biografia](../governanca/direcao/BIOGRAFIA-AELAR-VALETHOR.md) dá o contexto 
 | P4 e P5 | Completar na unidade IV-13-P05 a geometria local, os interlocutores, a consulta às fontes, as buscas e os meios de saída. Fixar no Atlas os antecedentes novos autorizados que precisem valer independentemente do itinerário. Integrar no horizonte e nos pontos de consulta. |
 
 **Passagem.** As lacunas pertencem aos quatro trabalhos delimitados no encaminhamento. Há fundamento suficiente para examinar causas e alternativas em P2 após releitura de P1. [Recibo de P1](../controle/operacoes/recibos/b9ca83a88c6dad47a18d2951048d12d94e5001fb95248ba33409d335ff014325.json)
+
+## P2 — O que depende de quê
+
+**Releitura de P1 em [9702275](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/9702275f00c23aa3e2ad2b7ca0b2a7882507d4af).** Documento e recibo conferidos na revisão filha da base do CP11. A [fundamentação](concepcao/07/consolidacao/01-NUCLEO-DRAMATICO-CONSOLIDADO.md), a [implantação](concepcao/07/consolidacao/02-TRAMA-E-ESTADO-INICIAL-CONSOLIDADOS.md) e o [estado local](../aventuras/primarias/P05.md#revisão-temporal-da-sessão-04) são compatíveis no alcance necessário. Mantém-se a base da campanha.
+
+### O bem ameaçado
+
+O pescado que falta a Meron podia faltar primeiro à mesa de quem o pescava. Quem se mantém perto de casa reduz uma exposição e perde horas de trabalho. A destruição da casa dos Gerrith atingiu justamente a segurança que o recolhimento prometia. Os moradores podem ter razões para voltar ao rio, pedir auxílio ou contrariar um aviso, sem que isso os torne indiferentes às mortes. Um serviço que torne uma travessia possível tem valor mesmo que não extinga a ameaça. Não converter esse valor em quitação de carga ou da oferta de Unnis. [Abastecimento](../aventuras/primarias/P04.md#revisão-temporal-da-sessão-04) · [Agentes e serviços](../aventuras/primarias/P05.md#motivos-e-serviços)
+
+A pretensão de [Storamere](../atlas/entidades/STORAMERE.md#revisão-temporal-da-sessão-04) põe a região em risco por uma razão própria. A dependência da comunidade em relação aos que podem protegê-la torna concreta uma questão do Livro. Nada confere a Severin comando sobre o fantasma. A ligação com a trama mais ampla passa pelo que de fato faltar, circular, for comunicado ou vier a ser protegido. Encerrar a crise aqui não precisa entregar outra missão.
+
+### Conflito no presente
+
+Freton pode oferecer o que em seguida não consegue encontrar. Savisoll pode ter mentido sobre o texto e ter motivos verdadeiros para cuidar do último acervo da ordem. O interesse pela obra envolve a intimidade de quem vive, come e dorme entre os volumes. O convite de um, a oposição do outro e a necessidade de abrigo coexistem. Admitir a leitura no salão, franquear o aposento e permitir a retirada de um livro são decisões diferentes. A intenção de Thorek de ajudar o companheiro não escolhe por ele uma maneira de intervir. Partir das [últimas posições](../historico/SES-000004/MARCO-RETOMADA-CP9.md#ponto-exato-de-retomada).
+
+Se a consulta for negada, sobrevivem a possibilidade de ouvir os dois separadamente e a de investigar a partir do que a companhia já recolheu no rio e em Iversham. Se a obra for encontrada, a distinção entre testemunha, compilador e tradição continua necessária. Nem o volume explica um desaparecimento recente nem uma recusa prova participação do monge nele.
+
+### Critério de criação para P4
+
+| Hipótese examinada | Decisão e limite |
+| --- | --- |
+| Uma causa comum para toda ausência | O testemunho de [Tae](../historico/SES-000004/transcricoes/cp1-01/original.md#L10019-L10043) e o de [Strubben](../historico/SES-000004/transcricoes/cp1-01/original.md#L7040-L7076) tratam de pessoas, datas e fins diferentes. A água e o retraimento da pesca podem afetar a possibilidade de socorro sem fazer do pescador vítima do mesmo agente. Para o caso aberto pela obra, adotar um acidente de trabalho localizado. Dar ao ausente meios próprios de reagir e à filha conhecimento limitado de sua rotina. |
+| Todos os viajantes são os escavadores | A folha 24 oferece um achado facultativo. O primeiro antecedente está fixado em 12 de Lei da Chama. Gastar ouviu um relato impreciso. Conservar distintos os expedicionários da torre e os clientes do templo. Estabelecer em P4 uma saída verificável destes últimos sem fabricar um cadáver ou recompensa no rumo tomado pela companhia. A dúvida do sacerdote continua legítima. |
+| Uma intervenção hostil no instante da consulta | A cena editorial depende de ciência e iniciativa que o [CP11](../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md) não atribuiu aos agentes. A vingança de Gaulmeth pode motivar uma ação própria. A leitura não o convoca. Uma aproximação exige motivo atual, saída, percurso e ocasião de perceber os presentes. |
+
+As duas primeiras decisões são **adaptações de preparação** no espaço deixado pelas fontes. A implantação reservada pertencerá ao Atlas. Nenhuma cria encontro retroativo, altera percepção já julgada ou concede conhecimento à companhia. A causa próxima e seus efeitos observáveis bastam. Não alongar o caso com novo mandante ou conspiração. Respeitar os limites da [matéria nova](../instrumentos/documentacao/Metodo-Inteligencia-Dramatica-V7.2.md) e os meios independentes de prova.
+
+**Passagem.** O recorte pode resultar em ajuda, conhecimento parcial, recusa, perda ou encerramento local sem depender da consumação de outra frente. P3 deve avaliar que ações o grupo poderia sustentar e quais exigem condições novas. [Recibo de P2](../controle/operacoes/recibos/49d1946c07ff2b4e7db2e0a0a5c2a9f33efe5c93549159d060a8153faa56ef28.json)
