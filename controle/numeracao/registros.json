@@ -545,11 +545,11 @@
       "ordinal": 13,
       "properties": {
         "Classe": "Mensagens",
-        "Conferência": "SES-000004/encerramento/cp2/posicoes-000001-000076; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000004/encerramento/cp2/posicoes-000077-000152; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "T",
-        "Próximo disponível": "1343",
+        "Próximo disponível": "1419",
         "Situação": "Livre",
-        "Último emitido": "1342"
+        "Último emitido": "1418"
       },
       "raw_values": null,
       "property_values": {},
@@ -908,6 +908,28 @@
             "Próximo disponível": "1343",
             "Situação": "Livre",
             "Último emitido": "1342"
+          }
+        },
+        {
+          "cause": "SES-000004/encerramento/cp2/posicoes-000077-000152",
+          "author": "Mestre — O Trono das Cinco Chamas",
+          "authorization": "Renato, jogador e árbitro humano, respondeu “aprovado” em 16/12/2026 ao CP1 da Sessão 04, revisão 7e0a1a7eb7614a6b7cfae9f39ced39ff2c93eb71. Autoriza o CP2.",
+          "expected_commit": "6002b21b1a2e33acdc6249205f64cb4ac338d435",
+          "before": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000004/encerramento/cp2/posicoes-000001-000076; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "1343",
+            "Situação": "Livre",
+            "Último emitido": "1342"
+          },
+          "after": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000004/encerramento/cp2/posicoes-000077-000152; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "1419",
+            "Situação": "Livre",
+            "Último emitido": "1418"
           }
         }
       ]
