@@ -34,3 +34,37 @@ O serviço disponibilizou a trilha de aplicações da ficha, sem identificador s
 Por decisão expressa de Renato, as compras de Aelar foram entregues e pagas, inclusive a Corda de Escalada. A [resolução comercial](RESOLUCAO-COMERCIAL.md) discrimina os bens, a partilha, a custódia de Thorek e a conciliação financeira. A operação `d1c011d6-bfe3-443a-8963-cd5a3f26fcb9` passou da revisão 112 à **113** da ficha oficial e foi relida. O [recibo documental](../../controle/operacoes/recibos/59eca473decfae67f5917e698978a12267235bb4aca92d8b87d81d5149fbe325.json) vincula esta resolução à sessão. Preservar a revisão 110 como referência de abertura e não reaplicar os movimentos já confirmados.
 
 A sessão permanece **aberta**. A resolução não fixa data ficcional nova, não executa o fechamento e mantém os livros de estudo intactos, o antigo grimório, as lâminas e as pedras de armazenamento sem novas inscrições ou magias armazenadas.
+
+## CP1 — Transcrição original
+
+**Encerramento em curso. A sessão continua aberta até o aceite final e a gravação do CP10.** Em 16/12/2026, Renato pediu “Encerre a sessão 4.” O [ato do árbitro de 07/12](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md) e o [procedimento de encerramento](../../configuracao/operacional/ENCERRAMENTO-CP1-CP10.md) reservam este pedido ao CP1.
+
+### Origem e integridade
+
+O jogador entregou o arquivo «Sessão 4-20261216-1346(1).md», exportado pelo ChatGPT Exporter em 16/12/2026 às 13h46min26s. O cabeçalho da [conversa de origem](https://chatgpt.com/g/g-p-6b101228d0408191b1e7413264937961-o-trono-das-cinco-chamas-rpg/c/6b1f550c-5d28-83e9-8d8c-49e5c6cd57b3) identifica o projeto da campanha e traz «Anonymous» no campo do usuário. Os papéis de jogador e assistente seguem os marcadores da exportação e o contexto da [abertura da sessão](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/2bc62a0782209db5a54816711382ff9b94ef1be3). O pedido inicial consta das linhas 9–12. As linhas 81–112 distinguem a abertura feita em outra conversa da retomada no primeiro nível da Submontanha, em 30 de Eleint de 1372 CV.
+
+[Original](transcricoes/cp1-01/original.md) · [Metadados](transcricoes/cp1-01/importacao.json) · [Recibo documental](../../controle/operacoes/recibos/4f29b7a7776f5bc94ea3c1d69a00e786469c01388ee10e77523c31010649fc78.json)
+
+O arquivo contém 431.545 bytes em UTF-8 e 10.197 linhas, sem quebra após o rodapé. SHA-256 do original recebido, sem conversão de texto ou de finais de linha, `7f7717876d7853d6505bdc66136ec2e7f67580bcedae3726d1744dba09df9d8c`. A cópia «Sessão 4-20261216-1346.md» coincide byte a byte com a entregue. Há uma única importação para esse intervalo.
+
+### Sequência e limites da exportação
+
+- O arquivo contém 151 blocos de jogador (Prompt) e 151 de assistente (Response), alternados e com conteúdo, de 13/12/2026 às 23h31min42s a 16/12/2026 às 13h44min40s. Os horários de cada papel crescem separadamente. Em 17 pares a resposta antecede o pedido em um a seis segundos segundo o horário impresso (linhas 2165, 2511, 4146, 4290, 4443, 5052, 5275, 5299, 5682, 6294, 6422, 6471, 6875, 7261, 7449, 8527 e 9007). Em seis pares os horários coincidem (linhas 4184, 4925, 5004, 5745, 8096 e 8800). As referências indicam o início das respostas. Conservar a ordem física.
+- Os três pedidos «Sigo em frente» são distintos (linhas 458, 826 e 886). Conservar as grafias Aelar/Ailar e Thilvara/Tilvara, as retificações de iniciativa e de percurso (linhas 190, 595–695 e 963–976) e as duas versões das instruções comerciais dentro das respostas iniciadas nas linhas 2857 e 3365. Textos citados, notas de processamento e instruções reproduzidas integram o respectivo bloco. A [resolução comercial aplicada](RESOLUCAO-COMERCIAL.md) tem prova própria. A importação não reaplica operações.
+- A exportação contém o cabeçalho, a sequência dos blocos e o rodapé do exportador. Não se vê indicação explícita de ramificação ou truncamento. A última atualização informada é das 13h45min54s. A última resposta se limita ao esclarecimento do Mestre na linha 10192. A conferência alcança o conteúdo entregue. Eventual continuação, versão alternativa ou mensagem ausente requer prova própria.
+
+### Referências visuais
+
+Há 16 referências de imagem, sem os arquivos binários no Markdown. Os links temporários do exportador podem expirar. A importação preserva as referências como recebidas, sem atribuir aprovação às imagens.
+
+- As linhas 1844, 1848, 1852 e 1854 referem quatro imagens do tesouro. A linha 1856 registra o alcance dos estudos. As linhas 4165, 4167, 4171 e 4175 trazem quatro estudos de equipamento rejeitados na sequência (linhas 4177–4182 e 4271).
+- As linhas 6370, 6378, 6386 e 6394 são referências externas. As linhas 7308, 7310 e 7312 correspondem a três imagens de Tae. A consulta de metadados no Drive confirmou o [estudo do retrato](https://drive.google.com/file/d/1E51o_xAlO_jufwsaJp9fRFeYwWbQ4eqT/view), [a brincadeira de Thorek](https://drive.google.com/file/d/12mDIMk-V8CB1Egcvek4Ek9Cu007jQyok/view) e [o pedido a Aelar](https://drive.google.com/file/d/1RZB8bBasr6SY28TOmg7w2e0UbFyyVDE8/view) nas pastas mencionadas na linha 7320. A conferência dos nomes e destinos não estabelece identidade binária com os links temporários.
+- A imagem local da linha 8586 tem [cópia no Drive](https://drive.google.com/file/d/1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz/view) na linha 8588. O identificador, o tamanho de 19.314.775 bytes e o SHA-256 informado pelo Drive conferem com o [registro da carta no Atlas](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/d527364bf7d2db4f2722616888fcc7300f68e764). O croqui registra a orientação disponível antes da viagem.
+
+### Corte da partida
+
+**23 de Uktar de 1372 CV, fim da tarde, salão do Mosteiro de São Chausle, no Pântano de Derideth** (linhas 9349–9352 e 10165–10181). Freton ofereceu a Aelar a possibilidade de acompanhá-lo até onde guardam os livros (linha 9959). Savisoll pediu a palavra de Aelar de que a crônica ficaria no mosteiro e seria devolvida intacta. Aelar ainda não deu essa garantia.
+
+No [último pedido](transcricoes/cp1-01/original.md#L10183-L10192), Aelar disse a Thorek que mantivesse Savisoll ali e pediu a Freton para procurar a crônica com ele. A última nota do Mestre esclarece que a ordem não pressupõe agarrar Savisoll. **Ficam por resolver as reações de Thorek, Savisoll e Freton e a busca pela crônica.** Nenhuma contenção, saída do salão, localização ou leitura do livro está confirmada por essa fala.
+
+**Próxima etapa.** Aguardar o aceite expresso do jogador sobre o original e o corte para iniciar o CP2, que identifica as mensagens por posição. Este registro mantém o tempo ficcional e a ficha inalterados.
