@@ -1,6 +1,6 @@
 # SES-000004 — Quarta sessão
 
-**Estado: aberta.** Em 13/12/2026, Renato, jogador único e árbitro humano, autorizou a abertura com o pedido “Registre a abertura da sessão 4”. O Mestre registrou a sessão sem iniciar a narração ou avançar o tempo de jogo.
+**Estado: encerrada.** Em 13/12/2026, Renato, jogador único e árbitro humano, autorizou a abertura com o pedido “Registre a abertura da sessão 4”. O Mestre registrou a sessão sem iniciar a narração ou avançar o tempo de jogo. Em 16/12/2026, Renato aprovou o encerramento definitivo no CP10. [Recibo de encerramento](RECIBO-ENCERRAMENTO-CP10.md) · [Continuidade temporal](#cp11--continuidade-temporal)
 
 O Trono das Cinco Chamas · `1f5b0631-cee3-42a1-aa4a-b7fb67453163` · D&D 3.5 · Forgotten Realms · [Identidade oficial](../../controle/identidades/SES-000004.md) · [Recibo de abertura](../../controle/operacoes/recibos/f8dbf83e5b446316347f5a3284a54b58a6436c7124a1d2258148cf32112e3539.json)
 
@@ -33,11 +33,11 @@ O serviço disponibilizou a trilha de aplicações da ficha, sem identificador s
 
 Por decisão expressa de Renato, as compras de Aelar foram entregues e pagas, inclusive a Corda de Escalada. A [resolução comercial](RESOLUCAO-COMERCIAL.md) discrimina os bens, a partilha, a custódia de Thorek e a conciliação financeira. A operação `d1c011d6-bfe3-443a-8963-cd5a3f26fcb9` passou da revisão 112 à **113** da ficha oficial e foi relida. O [recibo documental](../../controle/operacoes/recibos/59eca473decfae67f5917e698978a12267235bb4aca92d8b87d81d5149fbe325.json) vincula esta resolução à sessão. Preservar a revisão 110 como referência de abertura e não reaplicar os movimentos já confirmados.
 
-A sessão permanece **aberta**. A resolução não fixa data ficcional nova, não executa o fechamento e mantém os livros de estudo intactos, o antigo grimório, as lâminas e as pedras de armazenamento sem novas inscrições ou magias armazenadas.
+Na revisão 113, a sessão ainda estava em curso. A resolução comercial preservou a data ficcional, os livros de estudo intactos, o antigo grimório, as lâminas e as pedras de armazenamento sem novas inscrições ou magias armazenadas.
 
 ## CP1 — Transcrição original
 
-**Encerramento em curso. A sessão continua aberta até o aceite final e a gravação do CP10.** Em 16/12/2026, Renato pediu “Encerre a sessão 4.” O [ato do árbitro de 07/12](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md) e o [procedimento de encerramento](../../configuracao/operacional/ENCERRAMENTO-CP1-CP10.md) reservam este pedido ao CP1.
+Em 16/12/2026, Renato pediu “Encerre a sessão 4.” O [ato do árbitro de 07/12](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md) e o [procedimento de encerramento](../../configuracao/operacional/ENCERRAMENTO-CP1-CP10.md) reservam este pedido ao CP1.
 
 ### Origem e integridade
 
@@ -145,10 +145,14 @@ No fim da tarde de **23 de Uktar de 1372 CV**, no salão do mosteiro de São Cha
 
 O [marco de retomada](MARCO-RETOMADA-CP9.md) registra as posições, o que cada um sabe, a marcha, os recursos e os compromissos. Há [cobertura para o diálogo](MARCO-RETOMADA-CP9.md#cobertura-para-a-continuidade-imediata). A folha 20 da fonte contém uma ilustração sem escala. Uma ação que dependa de medidas internas exigirá conferência própria. A ficha e o tempo de jogo foram preservados. [Recibo do CP9](../../controle/operacoes/recibos/810ab5f73ae249cb4e511b8e0208c5aeefab9380f1eb0c9da84f84c324791f6f.json)
 
-## CP10 — Proposta de recibo de encerramento
+## CP10 — Encerramento efetivo
 
-**A Sessão 04 continua aberta, aguardando o aceite final expresso do jogador.**
+**Fechamento aprovado e registrado em 16/12/2026.** Renato respondeu “aprovado” à apresentação da [proposta do CP10](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/fb45478f6989d9cebc3de4c32be836c77512e760/historico/SES-000004/PROPOSTA-RECIBO-CP10.md) e ao pedido de autorização para encerrar definitivamente a Sessão 04.
 
-A [proposta de recibo](PROPOSTA-RECIBO-CP10.md) preserva a última fala de Aelar no salão de São Chausle, ao fim da tarde de 23 de Uktar de 1372 CV. A leitura de 16/12/2026 confirmou a revisão 178 da ficha de Aelar, com 13.296 XP e 56/56 PV. A proposta identifica o [escopo validado](PROPOSTA-RECIBO-CP10.md#escopo-validado-no-corte) e as [ressalvas para a continuidade](PROPOSTA-RECIBO-CP10.md#continuidade-e-ressalvas). [Recibo documental da proposta](../../controle/operacoes/recibos/18c7f3eac800a2739ef6eb441ae7287e7c0ab378c0addf134d2c7dcd20549885.json)
+- **Corte.** Fim da tarde de 23 de Uktar de 1372 CV, salão do mosteiro de São Chausle. A última fala de Aelar aguarda as reações de Thorek, Freton e Savisoll. A busca pela crônica permanece por resolver. [Marco de retomada](MARCO-RETOMADA-CP9.md)
+- **Ficha.** A releitura após o aceite confirmou a revisão 178, com 13.296 XP e 56/56 PV. O encerramento consolidou o vínculo de Aelar no [escopo aprovado](RECIBO-ENCERRAMENTO-CP10.md#consolidação-de-aelar-valethor-no-corte) e preservou as [ressalvas](RECIBO-ENCERRAMENTO-CP10.md#continuidade-e-ressalvas), inclusive os limites de tempo, medidas, carga, estudos e experiência inicial de Thilvara.
+- **Provas.** [Recibo da proposta](../../controle/operacoes/recibos/18c7f3eac800a2739ef6eb441ae7287e7c0ab378c0addf134d2c7dcd20549885.json) · [Recibo efetivo](RECIBO-ENCERRAMENTO-CP10.md) · [Recibo documental da efetivação](../../controle/operacoes/recibos/4e718731fba7cc335c1de88e8cbdc319625d6b3d53f3b2707846110d1d1f5c10.json)
 
-O aceite final autoriza a gravação, a releitura e a emissão do recibo efetivo da Sessão 04. A continuidade temporal do CP11 exige autorização própria posterior.
+## CP11 — Continuidade temporal
+
+**Pendente de autorização própria.** O encerramento preservou o instante da última fala de Aelar. A revisão temporal observará as [consequências do CP6](CONSEQUENCIAS-CP6.md), o [marco de retomada](MARCO-RETOMADA-CP9.md) e o [procedimento do CP11](../../configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md).
