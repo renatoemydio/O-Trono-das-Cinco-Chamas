@@ -133,8 +133,16 @@ A [conferência do CP7](COPIA-CP7.md) distingue 501 documentos integrais e a tra
 
 ## CP8 — Auditoria do encerramento
 
-**Auditoria registrada em 16/12/2026. O CP8 aguarda o aceite do jogador.**
+**CP8 aprovado em 16/12/2026.** Renato, jogador e árbitro humano, respondeu “aprovado” à apresentação da [auditoria do encerramento](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/883fd5e60eb81ee43eb34a2fce33b30dc3fb14d4/historico/SES-000004/AUDITORIA-CP8.md). O aceite autoriza o CP9.
 
 A [auditoria do encerramento](AUDITORIA-CP8.md) confirmou os 15 recibos da sessão até o CP7 e o da homologação dos equipamentos, a integridade da cópia do Drive, os vínculos das 81 ocorrências e a prova da revisão 178 da ficha de Aelar. As 1.883 referências internas conferem. As [ressalvas](AUDITORIA-CP8.md#ressalvas-para-a-continuidade) tratam dos recursos, compromissos e limites do conhecimento dos personagens. O instante da última fala em [São Chausle](OCORRENCIAS.md#i-000265) permanece intacto. [Recibo documental do CP8](../../controle/operacoes/recibos/dd67e5d90a708e42e6554cb38ff7ce408d960d9205ad08ff680f7a7322b891a0.json).
 
-**Próxima etapa.** O aceite expresso do CP8 autoriza somente o CP9, para registrar o marco de retomada, a cobertura e as pendências. A sessão continua aberta.
+## CP9 — Marco de retomada
+
+**Marco registrado em 16/12/2026. O CP9 aguarda o aceite do jogador.**
+
+No fim da tarde de **23 de Uktar de 1372 CV**, no salão do mosteiro de São Chausle, Aelar pediu a Thorek que mantivesse Savisoll ali e a Freton que procurassem juntos a crônica. Freton estava sentado junto de Thorek, do outro lado do salão. Aelar ainda não deu a garantia pedida por Savisoll. As reações dos três e a busca continuam em aberto. [Última fala e nota do Mestre](transcricoes/cp1-01/original.md#L10183-L10192)
+
+O [marco de retomada](MARCO-RETOMADA-CP9.md) registra as posições, o que cada um sabe, a marcha, os recursos e os compromissos. Há [cobertura para o diálogo](MARCO-RETOMADA-CP9.md#cobertura-para-a-continuidade-imediata). A folha 20 da fonte contém uma ilustração sem escala. Uma ação que dependa de medidas internas exigirá conferência própria. A ficha e o tempo de jogo foram preservados. [Recibo do CP9](../../controle/operacoes/recibos/810ab5f73ae249cb4e511b8e0208c5aeefab9380f1eb0c9da84f84c324791f6f.json)
+
+**Próxima etapa.** O aceite expresso do CP9 autoriza somente a proposta de recibo do CP10. A sessão continua aberta até o aceite final da proposta, a gravação e a releitura do fechamento.
