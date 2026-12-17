@@ -143,6 +143,8 @@ Portas ordinárias de 1,5m em centro da fachada indicada, paredes pedra, telhado
 
 O percurso proposto pelos guias parte da Lua do Pântano, segue para sul pela margem oeste do Rio Branco até os braços do rio (cerca de 2 h), inflete a sudoeste pelo brejo até terreno mais alto (3 a 4 h) e retoma o sul rumo a São Chausle (cerca de 2 h). A previsão de 7 a 8 h de marcha exclui buscas e demoras. O alto é uma possibilidade de pouso a examinar. As referências locais são estimativas do guia nesta sessão, distintas das relações geográficas da obra e sujeitas ao terreno encontrado. O detalhe da torre e da ponte indica apenas a relação entre ambas no afluente. A direção e o tempo até elas desde o mosteiro ficam em aberto. A carta não atesta deslocamento realizado.
 
+[Vau do afluente · carta v02](../ACERVO-VISUAL.md#derideth--o-vau-do-afluente-v02) · [SES-000005-Iversham-Derideth-Aelar-v02.png](https://drive.google.com/file/d/16I85UfovRXUL8oM7qLkfvwTk8qPtRfur/view?usp=drivesdk). Carta de orientação de Aelar durante a parada no vau, 24 de Uktar de 1372 CV. Norte no alto, sem escala métrica. Não estabelece posição da torre, travessia já realizada neste dia nem caminho garantido. A v01 continua disponível como referência da partida. O rumo escolhido está separado do caminho já conhecido.
+
 ## Sessão 04
 
 **Percurso verificado até o fim da tarde de 23 de Uktar.** O [croqui da véspera](#iversham-e-derideth--orientação-de-aelar) conserva sua finalidade de orientação. As observações abaixo valem para a marcha realizada.

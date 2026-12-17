@@ -14,7 +14,7 @@
     "aplicacao": "Usar os originais e derivados no Drive oficial, com sigilo na apresentação. Adotar no alcance funcional de cada entrada. Geometria, estado, edição, escala e direitos seguem a fonte e os proprietários da campanha."
   },
   "totais": {
-    "vigente_consulta_cartografica": 23,
+    "vigente_consulta_cartografica": 24,
     "vigente_planta_AP_condicional": 3,
     "substituido_nao_usar": 1,
     "reuso_consulta": 32,
@@ -3867,6 +3867,60 @@
           "prova_produtor": "Conferência do original de 4240 × 2920 px e comparação binária por SHA-256. Direitos de uso da campanha e preservação das fontes."
         }
       ]
+    },
+    "16I85UfovRXUL8oM7qLkfvwTk8qPtRfur": {
+      "drive_id": "16I85UfovRXUL8oM7qLkfvwTk8qPtRfur",
+      "nome": "SES-000005-Iversham-Derideth-Aelar-v02.png",
+      "url": "https://drive.google.com/file/d/16I85UfovRXUL8oM7qLkfvwTk8qPtRfur/view?usp=drivesdk",
+      "pasta_ids": [
+        "1EAGGB8YltsXsWMVbgvqnY15s5VDX4Yl4"
+      ],
+      "mime_type": "image/png",
+      "bytes": 19674276,
+      "sha256": "771be14576c75438ef52fbc9f59da71f0856ed8141a82608ec8de49c0b2469a9",
+      "resolucao_ou_paginacao": [
+        3000,
+        3375
+      ],
+      "revisao": "v02 · detalhe do vau e do rumo escolhido, complementar à v01 da véspera da viagem",
+      "antecessor_drive_id": "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz",
+      "origem_integracao": "Carta vetorial original, com tipografia e simbologia derivadas da carta v01 inspecionada no Drive, norte preservado. Recorte do vau desenhado pelas relações confirmadas, em papel texturizado, exportado em PNG. Exceção cartográfica do caderno C. Conferência da legibilidade e das margens após ajuste de rótulos, sem geografia gerada por pintura.",
+      "estado": "vigente_consulta_cartografica",
+      "prova_releitura": "PNG aberto em tamanho de consulta e trecho em pixels nativos. Pasta Mapas e SHA-256 conferidos. Releitura integral do Drive idêntica ao arquivo local, byte a byte.",
+      "identidade": "P05 / C14 · Iversham e Pântano de Derideth · vau do afluente",
+      "aceite": {
+        "autor": "ChatGPT · Mestre e Ilustrador de O Trono das Cinco Chamas",
+        "data": "2026-12-17",
+        "escopo": "Carta de orientação de Aelar durante a parada no vau, 24 de Uktar de 1372 CV. Norte no alto, sem escala métrica. Não estabelece posição da torre, travessia já realizada neste dia nem caminho garantido.",
+        "ato": "Conferência técnica do Ilustrador e adoção pelo Mestre para consulta de orientação, sem atribuir aprovação humana."
+      },
+      "usos": [
+        {
+          "reserva": "SES-000005/SV/Derideth-Aelar-v02",
+          "commit_produtor": null,
+          "manifesto": "atlas/ACERVO-VISUAL.md",
+          "manifesto_git_blob": "50ea10ae01c7d9011885be01aff5bcd0298436c6",
+          "tipo_funcao": "Carta de orientação a pé · vista de personagem",
+          "referencia": "Derideth · o vau do afluente",
+          "proprietarios": [
+            {
+              "path": "atlas/regioes/DELIMBIYR.md",
+              "git_blob": "3ebe5d2a92d1a0d20f341fd2755284971d05708c"
+            },
+            {
+              "path": "aventuras/primarias/P05.md",
+              "git_blob": "c2e7a88865efb848b5e63ca5db6c24cfeaeb9f96"
+            }
+          ],
+          "fonte": "Atlas do Delimbiyr, carta v01 de 22 de Uktar, relato de Nab e percurso de 23 registrado na Sessão 04. Parada e rumo escolhido na Sessão 05, antes da nova travessia. O ponto da torre e o canal de pesca não estão localizados na carta.",
+          "fonte_git_blob": "41f2a27765dca45a9f05907a65f40ffbfd78d6e1",
+          "escala": "Sem escala. Norte no alto.",
+          "finalidade": "Consulta das margens e rumos no vau durante o almoço de 24 de Uktar de 1372 CV",
+          "publico": "Aelar e jogador",
+          "condicao": "A estrela assinala a parada na margem sul. O traço castanho reúne trechos conhecidos a pé. O tracejado vermelho representa a intenção declarada de cruzar para a margem norte e subir o afluente para oeste. Setas claras indicam a corrente para leste. Durações aproximadas da marcha anterior e do regresso até o vau. Vegetação, curvas, edifícios e larguras são símbolos. Não usar para alcance, visada ou combate.",
+          "prova_produtor": "Revisão da imagem e conferência binária no Drive. Uso interno da campanha. Original v01 preservado."
+        }
+      ]
     }
   },
   "por_proprietario": {
@@ -3915,7 +3969,8 @@
       "1lv3K-GPOHgjfDWuhJkrM8UExjpzsz0x3",
       "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
       "130pncBHU8sx-ZP-N7aZZEhig2ocI-tvl",
-      "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz"
+      "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz",
+      "16I85UfovRXUL8oM7qLkfvwTk8qPtRfur"
     ],
     "atlas/regioes/EXTERIOR.md": [
       "1MbQpwsyKUefpyDJXxU95JRDZ2Ic5UB5z",
@@ -3964,7 +4019,8 @@
     ],
     "aventuras/primarias/P05.md": [
       "1Zl0tMwr9gOj9ogbRi57yA8RS-L8OxpnN",
-      "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz"
+      "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz",
+      "16I85UfovRXUL8oM7qLkfvwTk8qPtRfur"
     ],
     "aventuras/primarias/P06.md": [
       "16RMU8J2wed11KS2ODiKixRzF3YqluUcs",
@@ -4144,6 +4200,17 @@
         "1sDG7Rqic9e_PfBcuAQvKlS1E7A95-Nnz"
       ],
       "escopo": "Croqui de orientação de Aelar, sem escala métrica. Não institui coordenadas geográficas nem certifica o itinerário ou o acesso."
+    },
+    {
+      "reserva": "SES-000005/SV/Derideth-Aelar-v02",
+      "data": "2026-12-17",
+      "base_commit": "fc61af57cf1e9f344243d7db3f85d26a43c29335",
+      "autor": "ChatGPT · Mestre e Ilustrador de O Trono das Cinco Chamas",
+      "autorizacao": "Pedido expresso de Renato ao Ilustrador, durante a Sessão 05, de um mapa para avaliar a situação no vau após escolher a margem setentrional. Conservação e registro da vista de Aelar conforme SV-2.0 e deliberação de armazenamento de 06/12/2026. Sem alteração mecânica ou de Histórico.",
+      "ativos_adotados": [
+        "16I85UfovRXUL8oM7qLkfvwTk8qPtRfur"
+      ],
+      "escopo": "Carta de orientação de Aelar durante a parada no vau, 24 de Uktar de 1372 CV. Norte no alto, sem escala métrica. Não estabelece posição da torre, travessia já realizada neste dia nem caminho garantido."
     }
   ]
 }
