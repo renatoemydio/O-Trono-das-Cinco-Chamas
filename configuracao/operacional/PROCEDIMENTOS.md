@@ -75,11 +75,13 @@ Durante o jogo, não transcrever cada mensagem por rotina. Registrar apenas efei
 
 ## Registrar itens no inventário
 
-Todo item entra na Ficha 2.0 com **peso unitário em kg** e **valor unitário em PO**, inclusive compras, espólios, presentes, munições, recipientes, grimórios, montarias e bens guardados fora da carga pessoal. Para pilhas, registre a medida e o valor de uma unidade.
+Todo exemplar ativo da Ficha 2.0 exige **peso unitário em kg maior que zero** e **valor unitário em PO maior que zero**. A regra vale para recebimento, cadastro, edição, importação, reativação e consolidação de sessão, inclusive por Chat. Abrange presentes, espólios, munições, recipientes, grimórios, montarias e bens fora da carga pessoal. Para pilhas, confira os dados de uma unidade.
 
-Antes de gravar, o Mestre ou o jogador confere o modelo do acervo e a fonte D&D 3.5 aplicável. Quando a fonte der uma faixa ou omitir um dado, use a medição do exemplar ou uma estimativa fundamentada e identificada na ficha. Use zero somente quando a fonte ou a avaliação justificar o valor. Com algum dos campos ausente, aguarde o dado para lançar o item e preserve o fato ocorrido no Histórico, quando pertinente.
+Consulte o acervo e a fonte aplicável de D&D 3.5. Se o dado faltar, for indicado como desprezível, zero ou sem preço, use uma medição do exemplar ou uma estimativa positiva fundamentada e identificada na ficha. Uma referência de outra edição deve ser identificada como provisória. Se ainda faltar base, preserve o fato ocorrido no Histórico e assinale o lançamento pendente até obter o dado. Nunca preencha com zero.
 
-O valor unitário registrado é a referência do item. O saldo de moedas só muda por transação confirmada. O local e o portador continuam determinando de quem é a carga. Recebimentos e consolidações conferem a gravação na Ficha 2.0.
+O valor de referência do objeto independe do preço pago. Uma aquisição gratuita não movimenta moedas. O peso próprio do objeto independe da contribuição à carga, que depende do local, do portador e dos efeitos do recipiente. Cargas de uso podem se esgotar. A estimativa residual de um objeto esgotado não restitui usos nem representa venda.
+
+Antes de confirmar, confira a prévia. Depois de gravar, releia a revisão da ficha e confira os dois campos em todos os itens ativos. Nos CP4 e CP5, concilie os lançamentos pelo vínculo e pela revisão, registre a prova ou pendência e evite repetir efeitos já gravados.
 
 ## Limite de cobertura e retorno
 

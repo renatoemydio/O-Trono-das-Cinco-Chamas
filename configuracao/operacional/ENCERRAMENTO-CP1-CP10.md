@@ -9,8 +9,8 @@ Para cada vínculo de ficha pertinente, aplicar a [consolidação por sessão](.
 | CP1 | Receber o Markdown exportado pelo jogador; identificar campanha, sessão e corte; preservar bytes, nome, tamanho, origem e SHA-256; conferir autoria, ordem, variantes, truncamento e anexos; importar e reler literalmente. |
 | CP2 | Consolidar identidades T por mensagem comprovada e sua posição na transcrição; não emitir códigos fictícios nem duplicar ocorrências. |
 | CP3 | Registrar ocorrências I seletivas, com evidências e vínculos; uma ocorrência pode envolver várias mensagens. |
-| CP4 | Conferir ficha e recursos na autoridade mecânica adotada. Comparar o esperado a partir da abertura e das alterações comprovadas da sessão com o estado canônico no corte. |
-| CP5 | Conciliar XP, progressão e companheiros pelo mesmo recorte, com prova dos feitos, do estado apurado e da releitura das escritas devidas. |
+| CP4 | Conferir ficha e recursos na autoridade mecânica adotada. Comparar o esperado a partir da abertura e das alterações comprovadas da sessão com o estado canônico no corte. Para o inventário, [verificar peso e valor unitários positivos](PROCEDIMENTOS.md#registrar-itens-no-inventário) em todos os itens ativos. |
+| CP5 | Conciliar XP, progressão e companheiros pelo mesmo recorte, com prova dos feitos, do estado apurado e da releitura das escritas devidas. Revalidar o inventário após cada gravação e explicitar pendências sem lançar zeros. |
 | CP6 | Registrar consequências, agentes, processos e pendências no proprietário pertinente, sem decidir futuras ações do jogador. |
 | CP7 | Produzir e conferir cópia finita do corte e da trilha; exportação/restauração de ficha requer capacidade e autorização próprias. |
 | CP8 | Auditar provas, dependências e sigilo do fechamento, sem repetir revisão geral da narração. |
