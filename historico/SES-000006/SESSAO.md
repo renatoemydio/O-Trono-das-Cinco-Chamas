@@ -35,4 +35,6 @@ Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho
 
 ## CP2 — Identificação das mensagens
 
-Primeiro lote registrado, posições 1 a 54, T-002083 a T-002136. Faltam as posições 55 a 108.
+108 blocos em ordem física, de [T-002083](../../controle/identidades/T-002083.md) a [T-002190](../../controle/identidades/T-002190.md), com 54 mensagens do jogador e 54 do Mestre. Cada posição inclui o marcador, a data e o conteúdo até a última linha não vazia, com intervalo em bytes de fim exclusivo e SHA-256. Cabeçalho geral, separadores entre mensagens, rodapé e aceite externo ficam fora da contagem. Blocos técnicos internos permanecem na resposta correspondente. Aguardando aceite de CP2.
+
+[Primeiro lote, posições 1 a 54](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/d5c2866193e5a56cc4af4731cc769fcd59ec2086). Segundo lote, posições 55 a 108, nesta revisão.
