@@ -353,3 +353,13 @@ Em 25, tornou a esticar o forro claro na vara de montante, de frente para a entr
 **Moradores.** Com a partida da companhia, Freton e Savisoll separaram o material de leitura a resguardar das partes danificadas do mosteiro. Não houve reparação nem resposta do sacerdote. Nab conservou a cautela com saídas isoladas e não se aventurou sozinho atrás de Erlan. Ignora a avaria. O relato do regresso alcançou as pessoas identificadas no [marco da cena](../historico/SES-000005/MARCO-RETOMADA-CP9.md). Não lhe atribuir circulação geral.
 
 [Revisão do CP11](../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Sessão 06 · Testemunhas e acolhimento em Iversham
+
+- Unnis ouviu de Aelar a origem e o sofrimento de Udalaag. Prometeu protegê-lo contra agressão motivada pela aparência. Não atribuir a todos os moradores conhecimento ou aceitação idênticos.
+- Strubben Seim leu a carta. Examinou Udalaag com consentimento e opinou pela necessidade de Regeneração. Udalaag aceitou permanecer no Templo do Sol e recebeu promessa de visita sem prazo. Continua cego. O unguento não foi aplicado.
+- Freton e Savisoll estão acolhidos no templo, com os volumes e pertences trasladados. A intenção de reconstruir São Chausle permanece. Não há início comprovado de aulas.
+- Nab indicou os covos, sem ter visto Erlan partir. Tae e Aelar ouviram de Erlan como o casco se rompeu e como sobreviveu. Não atribuir esse testemunho a Nab ou aos aldeões sem transmissão.
+- Erlan aceitou a recompensa que Aelar lhe ofereceu e, no reencontro, estava recuperado em casa. Conhece a decisão da filha de voltar a viajar. A situação do bote permanece no [Atlas regional](regioes/DELIMBIYR.md).
+
+[Consequências e fontes](../historico/SES-000006/CONSEQUENCIAS-CP6.md)

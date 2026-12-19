@@ -183,3 +183,11 @@ Na torre, a terra apresentava cortes e o piso superior cedeu. O grupo destruiu a
 Na saída, as runas do alinhamento estavam descarregadas. A duração da desativação das barreiras pelo amuleto não foi fixada. Os livros protegidos não sofreram a reação em cadeia cogitada. Não presumir acesso permanente, colapso ou remoção de todos os perigos.
 
 [Consequências e fontes](../../historico/SES-000005/CONSEQUENCIAS-CP6.md) · [Última ocorrência](../../historico/SES-000005/OCORRENCIAS.md#i-000355)
+
+## Sessão 06 · O bote e os dois pesqueiros
+
+Nab marcou no mapa de Aelar o primeiro conjunto de covos cerca de 900 m após a entrada do canal, perto do salgueiro fendido. O segundo fica cerca de 600 m além, contornando os juncos pelo norte. Essas distâncias descrevem o trajeto. A magia indicou um objeto compatível no segundo braço. Tae reconheceu o pai no ilhote. O bote avariado foi retirado e ficou amarrado em margem firme. Não transferir o bote à casa ou considerar o casco consertado. O sinal no ilhote já não indica alguém aguardando socorro.
+
+Freton e Savisoll levaram os livros e pertences escolhidos a Iversham. Não há inventário do que restou no mosteiro nem notícia de obras concluídas.
+
+[Consequências e fontes](../../historico/SES-000006/CONSEQUENCIAS-CP6.md)

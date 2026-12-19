@@ -179,3 +179,13 @@ Há [preparação localizada a fazer](ENCAMINHAMENTO-CONTINUIDADE-SES-000005.md)
 ## Preparação de continuidade da Sessão 05
 
 [Ciclo localizado P1–P5](CICLO-CONTINUIDADE-SES-000005.md): resposta imediata e interlocução no marco CP9 prontas; dependências condicionais explicitadas para julgamento antes de atos posteriores, inclusive blocos mecânicos individuais ainda incompletos. Não houve passagem de tempo, entrada na aldeia, descanso, aquisição, determinação de destino ou efeito na ficha. A sessão seguinte exige abertura própria, autorizada pelo jogador.
+
+## Sessão 06 · Corte em Waterdeep
+
+Este corte substitui o ponto de partida em Iversham. Aelar, Thilvara, Thorek e Tae conversam na sala da residência do Distrito Norte. A última pergunta pede completar a sugestão de transporte de Aelar. Não assumir que pretendia comprar uma carruagem. O jogador também pediu entender e preparar as pedras iônicas. Não houve nova ativação. A semana em Waterdeep e a ida a Ninho Verde são propostas. Não há partida, rota ou data fixada.
+
+Para a próxima arbitragem dependente, recuperar a [conferência da ficha](../historico/SES-000006/CONFERENCIA-FICHA-CP4.md) e o [CP5](../historico/SES-000006/CONCILIACAO-FICHA-CP5.md). Distinguir as treze pedras, a única em uso e as condições de cada uma. Conferir o Livro Abençoado existente antes de tratar cópias ou novo grimório. Aelar tem avanço disponível e ainda não escolheu como evoluir. Considerar os níveis e recursos demonstrados dos companheiros, o interesse em comunicação, mobilidade conjunta e combate aéreo quando pertinentes. A forma de viagem e o rumo permanecem do jogador.
+
+Sem preparação adicional por este registro. Encerramento em curso. Não iniciar sessão ou projetar o intervalo proposto.
+
+[Consequências e fontes](../historico/SES-000006/CONSEQUENCIAS-CP6.md)

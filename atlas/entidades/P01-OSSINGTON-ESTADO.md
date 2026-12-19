@@ -488,3 +488,13 @@ Nenhum limiar adicional demonstrado. O piso de Tae está 35 pontos abaixo de 21.
 [Repouso e desjejum](../../historico/SES-000006/OCORRENCIAS.md#i-000358), T-002097 a T-002102. A noite sem incidentes e o relato de Thilvara sustentam uma noite ordinária para os três companheiros que desceram dos quartos. Pelo Livro do Jogador 3.5, Cura de Dano de Habilidade, recuperação de um ponto por oito horas de descanso. Após essa noite Thilvara recupera o ponto de Constituição e restam perdas de 1 para Tae e 2 para Thorek. Os três dias seguintes permitem recuperação, mas não há discriminação dos repousos posteriores. Não perpetuar nem apagar essas perdas sem conferir o intervalo quando relevante. Para Gastar, último dano documentado de 1 sem repouso individual confirmado. Não confundir com cura de ferimentos.
 
 [Partilha e reencontro](../../historico/SES-000006/OCORRENCIAS.md#i-000376). Acréscimos da divisão em PO, sem inferir saldo anterior. Thilvara e Thorek recebem 8.215,88 cada, Tae recebe 8.215,89 e, depois, 20 safiras estreladas de 5.000 cada. As seis unidades no depósito reservado a Tae não comprovam entrega. Thilvara recebeu a vassoura de volta, escolheu o Anel do Poder do Camaleão e a Varinha de Despedaçar com 19 cargas, sem prova de equipagem ou uso. Preservar as 33 cargas de Mísseis Mágicos e 49 de Velocidade sem nova baixa demonstrada. Thorek preferiu ouro. Gastar e Aberith receberam 6 PO cada e encerraram o contrato. Não pagar novamente.
+
+## Sessão 06 · Decisões e intenções da companhia
+
+Tae passou três dias com Erlan. Ao reencontrar Aelar, escolheu continuar viajando com a companhia e pediu poder visitar o pai. Está na residência de Waterdeep. A conversa anterior sobre ceder-lhe um quarto ocorreu sem ela. Thilvara e Thorek acolheram a ideia. A aceitação de residência permanente por Tae continua sem resposta.
+
+Os quatro ouviram o relato biográfico de Aelar e seu desejo de seguir a pista do Cuco. Thilvara expressou vontade de continuar ao lado dele e perguntou pelo futuro da companhia. A conversa não firmou organização ou compromisso novo. Thorek quer investigar os Campos Verdes e poder combater alvos em voo. Tae deseja estudar, propõe comunicação à distância e oferece estudo conjunto. Não houve cópia de magias ou cessão de grimório. Thilvara pretende acompanhar as pistas com Lethra e a Ordem. Nenhum contato adicional foi comprovado.
+
+Preservar os créditos, bens reservados e ressalvas do CP5 acima. A proposta de uma semana de preparação recebeu a concordância de Thilvara. Nenhuma decisão posterior sobre transporte foi tomada.
+
+[Consequências e fontes](../../historico/SES-000006/CONSEQUENCIAS-CP6.md)

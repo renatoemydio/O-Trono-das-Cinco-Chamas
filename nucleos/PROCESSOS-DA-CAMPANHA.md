@@ -272,3 +272,17 @@ Q9 continua dependente de notícia, decisão de quem fornece, carga, transporte 
 Em N1 a chegada da chave 12 e a oportunidade de interrogatório já ocorreram. Essra não ganhou por esse ato novo acesso à companhia. Sem pedido ou retirada adicional nos pontos 25, 36B e 42B que justifique reposição. O complexo 48 não recebeu alarme. Alauneth e Nester não identificaram intrusão. Thearyn segue sem acesso aos grimórios e Spadreera não assumiu nova guarda. O contato urbano de Maith não passou pelos intermediários de 68A–K. Não houve novo comprador, trânsito de prisioneiro ou meio de libertar Aragauthos. Nenhuma dessas ocorrências atravessou a separação entre setores por simples decurso de tempo.
 
 [Revisão do CP11](../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Sessão 06 · Consequências locais já realizadas
+
+**Iversham.** Unnis considerou cumprido o acordo e pagou. Gastar e Aberith receberam as diárias e encerraram o contrato. Não renovar seus serviços ou movê-los com a companhia. O relato posterior de Erlan de que pescadores voltavam ao rio só comprova o que ele comunicou. Não generalizar para toda a região.
+
+**São Chausle e templo.** A resposta de Strubben chegou aos irmãos e o traslado terminou. O acolhimento de Udalaag e dos monges está em curso. A escola e a reconstrução dependem de atos posteriores. A promessa de visita não fixa data ou deslocamento. Não presumir que a posse de um objeto de cura tenha restituído os olhos.
+
+**Busca.** Encerrar o isolamento de Erlan no ilhote a partir de I-000371. Não executar nova tentativa de autorresgate, naufrágio ou procura pelo desaparecido com base no quadro anterior. A retirada do bote da margem e seu reparo continuam sem prova.
+
+**Waterdeep.** O artífice confirmou que a segunda estatueta ainda não estava pronta em I-000380. Preservar a [encomenda original](../historico/SES-000004/OCORRENCIAS.md#i-000228), o sinal pago e o aviso previsto a Elsbeth. O prazo de 94 dias é estimativa original e não reinicia na consulta. Os 47.000 PO restantes vencem na entrega. Não confundir com o grifo já possuído nem com as encomendas recusadas em I-000385.
+
+Para eventual revisão temporal, conciliar a noite, o dia da busca, a audiência na manhã seguinte e o intervalo de três dias até o reencontro. A manhã da audiência integra esse intervalo. Não adicionar a semana proposta nem repetir esses eventos.
+
+[Consequências e fontes](../historico/SES-000006/CONSEQUENCIAS-CP6.md)

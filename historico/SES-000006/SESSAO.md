@@ -49,4 +49,8 @@ Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho
 
 ## CP5 — Experiência e companheiros
 
-[Conciliação e prova da revisão 238](CONCILIACAO-FICHA-CP5.md). Recompensa aplicada uma vez. Avanço de Aelar reservado ao jogador. Aguardando aceite do CP5.
+[Conciliação e prova da revisão 238](CONCILIACAO-FICHA-CP5.md). Recompensa aplicada uma vez. Avanço de Aelar reservado ao jogador. CP5 [aprovado](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/5757cf99a1adbddc6f8a8ace512a8d43bc98bc61) por Renato em 19/12/2026. “Aprovado. Pode prosseguir para o CP6.”
+
+## CP6 — Consequências e pendências
+
+[Registro dos efeitos da sessão](CONSEQUENCIAS-CP6.md). Corte I-000388 em Waterdeep. Sem nova passagem de tempo ou gravação mecânica. Aguardando aceite do CP6.

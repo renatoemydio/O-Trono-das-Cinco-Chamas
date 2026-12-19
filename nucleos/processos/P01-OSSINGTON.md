@@ -129,3 +129,11 @@ A operação de Dyson permanece encerrada. A guarda, a apuração, a recuperaç�
 Arven manteve a proteção dos moradores e a separação dos bens de Murdows. Selarn manteve homens no posto da torre. Yellis e Zarn distinguiram no cotejo quem presenciou os atos e quem apenas repetiu relatos. Preservados os originais, sem identificação conclusiva de correspondentes, sentença sobre Henwen ou segunda remessa a Khelben. Os Observadores seguem a orientação local de Lethra. Vesley mantém a vigia e o Cuco evita o lugar. Sem novo contato do hobyah, demanda a Saithnar ou motivo para reabrir a operação de Dyson. [Diligências](../../preparacao/TAREFAS-PONTUAIS-P01.md#revisão-temporal-da-sessão-05)
 
 [Revisão do CP11](../../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Sessão 06 · Relato a Khelben e perguntas em aberto
+
+Khelben recebeu pessoalmente de Aelar, Thilvara e Thorek o relato sobre Iversham, o palácio etéreo e as manifestações de Storamere. Não conseguiu identificar Catezar com segurança ou localizar o vrock. Disse não haver evidência de ligação direta com Dyson. A preocupação comum com o abastecimento é análise de Thilvara e a possível dimensão maior de Ossington é intuição de Aelar. Nenhuma das duas estabelece coordenação entre os acontecimentos.
+
+Thorek sugeriu investigar a quem o Cuco servia. Tae sugeriu adivinhação. Thilvara recordou o Cavaleiro Negro e cogitou manter contato com Lethra e a Ordem. Não houve conjuração, contratação ou nova instrução aos Observadores. Preservar o encerramento da operação de Dyson e a autonomia dos agentes.
+
+[Consequências e fontes](../../historico/SES-000006/CONSEQUENCIAS-CP6.md)
