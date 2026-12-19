@@ -10,7 +10,7 @@ Em 18/12/2026, Renato solicitou “Encerre a sessão 5”. Mestre, causa SES-000
 
 O cabeçalho identifica o usuário como Anonymous. A atribuição decorre dos papéis, da entrega e da abertura. Há 258 blocos Prompt e 256 Response, todos com conteúdo, sem inversão cronológica, de 16/12 às 18h20min08s a 18/12 às 20h51min00s. Preservar a ordem física, inclusive os pedidos seguidos de disparo e dado e as respostas consecutivas de 17/12 às 23h18, a correção do d8 de 10 para 7 e as ordens sucessivas de ir ao norte e usar a chave em 18/12. Cabeçalho e rodapé presentes. A exportação não certifica eventuais variantes externas.
 
-As linhas 2522 e 3135 referem mapas locais. As linhas 4831, 4833, 4835 e 4837 referem imagens por URLs assinadas. Não há binários incorporados nessas referências. Original preservado na Biblioteca. Pendente a definição do tratamento das assinaturas para importação no Histórico, sem registrar tokens no GitHub.
+As linhas 2522 e 3135 referem mapas locais. As linhas 4831, 4833, 4835 e 4837 referem imagens por URLs assinadas. Não há binários incorporados nessas referências. Original preservado na Biblioteca. Renato aprovou a retirada exclusiva dos quatro parâmetros `sig` na [cópia de consulta](transcricoes/cp1-01/transcricao.md). As URLs podem deixar de funcionar. Os demais bytes e a numeração das linhas foram preservados. Ver [metadados](transcricoes/cp1-01/importacao.json).
 
 ## Corte
 

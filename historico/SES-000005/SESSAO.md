@@ -28,3 +28,7 @@ A [entrada operacional](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas
 Os 32 recibos disponíveis conferem por operação e assinatura com a trilha do [CP4](../SES-000004/CONFERENCIA-FICHA-CP4.md) e do [CP5](../SES-000004/CONCILIACAO-FICHA-CP5.md). O serviço retornou o histórico de aplicações sem identificador separado por sessão. Para a [consolidação](../../instrumentos/documentacao/Consolidacao-da-Ficha-por-Sessao.md), conferir os efeitos posteriores à revisão 178 no mesmo vínculo, pelas ocorrências e recibos da Sessão 05. Os companheiros conservam os registros do [Atlas](../../atlas/entidades/P01-OSSINGTON-ESTADO.md#thorek-no-corte-do-cp5).
 
 A causa `SES-000005/abertura` registra a abertura documental. Preserva a ficha, os efeitos anteriores e o tempo ficcional.
+
+## CP1 — Transcrição da sessão
+
+Em 18/12/2026, Renato solicitou o encerramento e autorizou a remoção das quatro assinaturas de imagem na [cópia do Histórico](transcricoes/cp1-01/transcricao.md). O original permanece intacto na Biblioteca. A [conferência](CONFERENCIA-CP1.md) registra a origem, os limites e o corte antes da resposta de Aelar a Unnis Mavin. Aguarda aceite do CP1.
