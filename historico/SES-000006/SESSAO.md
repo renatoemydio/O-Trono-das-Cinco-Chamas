@@ -53,4 +53,8 @@ Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho
 
 ## CP6 — Consequências e pendências
 
-[Registro dos efeitos da sessão](CONSEQUENCIAS-CP6.md). Corte I-000388 em Waterdeep. Sem nova passagem de tempo ou gravação mecânica. Aguardando aceite do CP6.
+[Registro dos efeitos da sessão](CONSEQUENCIAS-CP6.md). Corte I-000388 em Waterdeep. Sem nova passagem de tempo ou gravação mecânica. CP6 [aprovado](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/96c7dbe742bc77b25e33645f93979ed569288880) por Renato em 19/12/2026.
+
+## CP7 — Cópia documental
+
+[Cópia conferida no Drive](COPIA-CP7.md). Aguardando aceite do CP7 antes da auditoria do CP8.
