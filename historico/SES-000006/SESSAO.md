@@ -41,4 +41,8 @@ Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho
 
 ## CP3 — Ocorrências
 
-[Registro de 33 ocorrências](OCORRENCIAS.md), de I-000356 a I-000388. [Corte em Waterdeep](OCORRENCIAS.md#i-000388). Sem alteração de ficha nem avanço do tempo. Aguardando aceite do CP3.
+[Registro de 33 ocorrências](OCORRENCIAS.md), de I-000356 a I-000388. [Corte em Waterdeep](OCORRENCIAS.md#i-000388). Sem alteração de ficha nem avanço do tempo. CP3 aprovado por Renato em 19/12/2026 após a [publicação](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/c372bcabd386c0cfac967703d4b2d78ebfc00db3). “Aprovado. Pode prosseguir para o CP4.”
+
+## CP4 — Ficha e recursos
+
+[Conferência da revisão 237](CONFERENCIA-FICHA-CP4.md) a partir da 233. Inventário com 93 registros ativos positivos em peso e valor. Ressalvas financeiras, documentais e de recursos descritas na conferência. Nenhuma alteração mecânica. Aguardando aceite do CP4.
