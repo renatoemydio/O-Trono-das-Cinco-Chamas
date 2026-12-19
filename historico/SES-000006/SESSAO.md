@@ -1,6 +1,8 @@
 # SES-000006 — Sexta sessão
 
-**Sessão aberta em 19/12/2026.** Renato, jogador único e árbitro humano, autorizou expressamente a abertura após conferência do encerramento, vínculo e prontidão. O jogador controla Aelar Valethor; o Mestre interpreta o mundo e os demais agentes.
+**Sessão encerrada em 19/12/2026.** [Recibo final](RECIBO-ENCERRAMENTO-CP10.md) · CP11 pendente de autorização própria.
+
+Abertura em 19/12/2026. Renato, jogador único e árbitro humano, autorizou expressamente a abertura após conferência do encerramento, vínculo e prontidão. O jogador controla Aelar Valethor; o Mestre interpreta o mundo e os demais agentes.
 
 O Trono das Cinco Chamas · `1f5b0631-cee3-42a1-aa4a-b7fb67453163` · D&D 3.5 · Forgotten Realms · [Identidade](../../controle/identidades/SES-000006.md) · [Recibo de abertura](../../controle/operacoes/recibos/8ccff85dc2fcc94931a6ef8a1b4314edccb1649f59631b9f4f25a3da32246be4.json)
 
@@ -67,6 +69,6 @@ Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho
 
 [Conversa na residência de Waterdeep](MARCO-RETOMADA-CP9.md), I-000388. Revisão 251 conferida. CP9 aprovado por Renato em 19/12/2026. “Aprovado. Pode prosseguir para o CP10.”
 
-## CP10 — Proposta de recibo
+## CP10 — Encerramento efetivo
 
-[Proposta de encerramento e ressalvas](PROPOSTA-RECIBO-CP10.md). Revisão 254 conferida. Aguardando aceite final expresso. A sessão permanece em encerramento.
+[Proposta de encerramento e ressalvas](PROPOSTA-RECIBO-CP10.md). Revisão 254 conferida. Renato respondeu “Aprovado. Prossiga” em 19/12/2026. [Encerramento definitivo com as ressalvas aprovadas](RECIBO-ENCERRAMENTO-CP10.md). Nenhum avanço temporal.
