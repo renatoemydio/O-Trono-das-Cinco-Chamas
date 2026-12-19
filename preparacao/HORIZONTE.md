@@ -175,3 +175,7 @@ O [marco do CP9](../historico/SES-000005/MARCO-RETOMADA-CP9.md) continua válido
 Há [preparação localizada a fazer](ENCAMINHAMENTO-CONTINUIDADE-SES-000005.md) antes dos atos que dependam dos blocos atualizados e das condições de transição após a expedição. O encaminhamento não antecipa resposta, deslocamento, descanso ou nova sessão.
 
 [Revisão do CP11](../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Preparação de continuidade da Sessão 05
+
+[Ciclo localizado P1–P5](CICLO-CONTINUIDADE-SES-000005.md): resposta imediata e interlocução no marco CP9 prontas; dependências condicionais explicitadas para julgamento antes de atos posteriores, inclusive blocos mecânicos individuais ainda incompletos. Não houve passagem de tempo, entrada na aldeia, descanso, aquisição, determinação de destino ou efeito na ficha. A sessão seguinte exige abertura própria, autorizada pelo jogador.
