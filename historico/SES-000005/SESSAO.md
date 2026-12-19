@@ -49,4 +49,10 @@ Ordem física da [cópia autorizada](transcricoes/cp1-01/transcricao.md). Cada r
 
 ## CP3 — Ocorrências
 
-[Primeiro lote de 47 ocorrências](OCORRENCIAS.md), de [I-000266](OCORRENCIAS.md#i-000266) a [I-000312](OCORRENCIAS.md#i-000312). [Recibo documental](../../controle/operacoes/recibos/1221fb0102b88bea38b25c3fbd7c9abcd7ff3bed6220727798b4b4164deb38dd.json). O corte permanece antes da resposta de Aelar a Unnis Mavin. Segundo lote até [I-000355](OCORRENCIAS.md#i-000355). [Recibo do segundo lote](../../controle/operacoes/recibos/eebe5b9d4b2f6b809e326634de2b53c1bb893a7a7390fd5f605765776c098f49.json). Total de 90 ocorrências. CP3 submetido a aceite.
+[Primeiro lote de 47 ocorrências](OCORRENCIAS.md), de [I-000266](OCORRENCIAS.md#i-000266) a [I-000312](OCORRENCIAS.md#i-000312). [Recibo documental](../../controle/operacoes/recibos/1221fb0102b88bea38b25c3fbd7c9abcd7ff3bed6220727798b4b4164deb38dd.json). O corte permanece antes da resposta de Aelar a Unnis Mavin. Segundo lote até [I-000355](OCORRENCIAS.md#i-000355). [Recibo do segundo lote](../../controle/operacoes/recibos/eebe5b9d4b2f6b809e326634de2b53c1bb893a7a7390fd5f605765776c098f49.json). Total de 90 ocorrências. **CP3 aprovado em 18/12/2026.** Renato respondeu “Aprovado. Pode prosseguir para o CP4.” ao [registro das 90 ocorrências](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/4d2495c3b7365b864f709ba8858e34d951edcdac).
+
+## CP4 — Ficha e recursos de Aelar
+
+[Conferência e proposta de conciliação](CONFERENCIA-FICHA-CP4.md) · [Recibo documental](../../controle/operacoes/recibos/ddaef7798300616228fb22dc5355404b8541d6ec07b6dd5e3bc6be2c11452291.json).
+
+A conferência partiu da revisão 178. A prévia foi calculada sobre a 219 e os campos atingidos foram conferidos novamente na 224. Nenhuma gravação mecânica foi executada. O CP4 aguarda aceite. Antes da aplicação, recuperar a revisão vigente, conferir intervenções posteriores e recalcular apenas as diferenças autorizadas. Manter os limites de duração da gema e a custódia sem partilha.
