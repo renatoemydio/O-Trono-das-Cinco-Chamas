@@ -65,4 +65,8 @@ Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho
 
 ## CP9 — Marco de retomada
 
-[Conversa na residência de Waterdeep](MARCO-RETOMADA-CP9.md), I-000388. Revisão 251 conferida. Aguardando aceite do CP9 antes da proposta de recibo do CP10.
+[Conversa na residência de Waterdeep](MARCO-RETOMADA-CP9.md), I-000388. Revisão 251 conferida. CP9 aprovado por Renato em 19/12/2026. “Aprovado. Pode prosseguir para o CP10.”
+
+## CP10 — Proposta de recibo
+
+[Proposta de encerramento e ressalvas](PROPOSTA-RECIBO-CP10.md). Revisão 254 conferida. Aguardando aceite final expresso. A sessão permanece em encerramento.
