@@ -184,8 +184,12 @@ Há [preparação localizada a fazer](ENCAMINHAMENTO-CONTINUIDADE-SES-000005.md)
 
 Este corte substitui o ponto de partida em Iversham. Aelar, Thilvara, Thorek e Tae conversam na sala da residência do Distrito Norte. A última pergunta pede completar a sugestão de transporte de Aelar. Não assumir que pretendia comprar uma carruagem. O jogador também pediu entender e preparar as pedras iônicas. Não houve nova ativação. A semana em Waterdeep e a ida a Ninho Verde são propostas. Não há partida, rota ou data fixada.
 
-Para a próxima arbitragem dependente, recuperar a [conferência da ficha](../historico/SES-000006/CONFERENCIA-FICHA-CP4.md) e o [CP5](../historico/SES-000006/CONCILIACAO-FICHA-CP5.md). Distinguir as treze pedras, a única em uso e as condições de cada uma. Conferir o Livro Abençoado existente antes de tratar cópias ou novo grimório. Aelar tem avanço disponível e ainda não escolheu como evoluir. Considerar os níveis e recursos demonstrados dos companheiros, o interesse em comunicação, mobilidade conjunta e combate aéreo quando pertinentes. A forma de viagem e o rumo permanecem do jogador.
+Para a próxima arbitragem dependente, recuperar a [conferência da ficha](../historico/SES-000006/CONFERENCIA-FICHA-CP4.md) e o [CP5](../historico/SES-000006/CONCILIACAO-FICHA-CP5.md). Distinguir as treze pedras, a única em uso e as condições de cada uma. Conferir o Livro Abençoado existente antes de tratar cópias ou novo grimório. O avanço que estava disponível no CP5 já consta da ficha desde a conferência do CP8. Aelar está no 8º nível, Guerreiro 1, Mago 6 e Lâmina Arcana 1. Considerar os níveis e recursos demonstrados dos companheiros, o interesse em comunicação, mobilidade conjunta e combate aéreo quando pertinentes. A forma de viagem e o rumo permanecem do jogador.
 
 Sem preparação adicional por este registro. Encerramento em curso. Não iniciar sessão ou projetar o intervalo proposto.
 
 [Consequências e fontes](../historico/SES-000006/CONSEQUENCIAS-CP6.md)
+
+## Sessão 06 · Continuidade do CP9
+
+[Marco de retomada, cobertura e pendências](../historico/SES-000006/MARCO-RETOMADA-CP9.md). Revisão 251 conferida. Aplicar a [RC-001](../governanca/atos/rc-001-portabilidade-pedras-ionicas.md) ao pedido sobre as pedras. Há doze exemplares em suportes pessoais e somente a azul-pálida consta em uso explícito. A semana continua proposta. Sem compra, ativação ou partida adicional. A sessão aguarda o fechamento.

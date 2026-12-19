@@ -61,4 +61,8 @@ Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho
 
 ## CP8 — Auditoria do encerramento
 
-[Provas, atualização da ficha e ressalvas](AUDITORIA-CP8.md). Revisão 248 já registra o 8º nível de Aelar. Aguardando aceite do CP8 antes do marco de retomada.
+[Provas, atualização da ficha e ressalvas](AUDITORIA-CP8.md). Revisão 248 já registra o 8º nível de Aelar. CP8 aprovado por Renato em 19/12/2026. “Aprovado. Pode prosseguir para o CP9.”
+
+## CP9 — Marco de retomada
+
+[Conversa na residência de Waterdeep](MARCO-RETOMADA-CP9.md), I-000388. Revisão 251 conferida. Aguardando aceite do CP9 antes da proposta de recibo do CP10.
