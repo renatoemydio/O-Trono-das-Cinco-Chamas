@@ -64,3 +64,7 @@ A conferência partiu da revisão 178. A prévia foi calculada sobre a 219 e os 
 ## CP6 — Consequências e pendências
 
 Renato aprovou o CP5 e autorizou o CP6 em 18/12/2026. [Registro das consequências](CONSEQUENCIAS-CP6.md) · [Recibo documental](../../controle/operacoes/recibos/e3b0b487af4f212fba9f2884fe37bbab9771636f00a2acc3d73de74df369c9e0.json). Sessão em encerramento, aguardando aceite do CP6. A resposta a Unnis continua com o jogador.
+
+## CP7 — Cópia do corte e da trilha
+
+Renato aprovou o CP6 em 18/12/2026. [SES-000005-CP7-f3e8955.zip](https://drive.google.com/file/d/18rvPK-X0lkbCtW5f1piphkPebMpSalFP/view?usp=drivesdk) preserva o corte f3e8955. [Conferência](COPIA-CP7.md) · [Recibo](../../controle/operacoes/recibos/2b304973d787d014a59a40627d4d1b501463412e43f034da1c47bb8cebf4dbf8.json). Aguardando aceite do CP7 antes da auditoria do CP8.
