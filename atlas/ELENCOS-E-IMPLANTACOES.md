@@ -363,3 +363,11 @@ Em 25, tornou a esticar o forro claro na vara de montante, de frente para a entr
 - Erlan aceitou a recompensa que Aelar lhe ofereceu e, no reencontro, estava recuperado em casa. Conhece a decisão da filha de voltar a viajar. A situação do bote permanece no [Atlas regional](regioes/DELIMBIYR.md).
 
 [Consequências e fontes](../historico/SES-000006/CONSEQUENCIAS-CP6.md)
+
+## Revisão temporal da Sessão 06
+
+Nos três dias em que Tae ficou com Erlan, Strubben pediu aos dois irmãos que identificassem os volumes que podiam ser manuseados sem agravar os danos. Freton separou esses volumes dos que requerem cuidado. Savisoll manteve os demais sob a guarda dos irmãos. A separação é para consulta, não doação, abertura da escola ou início de obra. Strubben passou a orientar Udalaag pelo próprio templo com a voz. O acolhimento continua voluntário, sem cura ou visita adicional presumida.
+
+Unnis limitou a informação que presta sobre o acordo ao serviço aceito e ao amparo dado pelo templo. Não proclamou segura toda a região. Nab pode observar o movimento do rio sem conhecer o relato privado do naufrágio. Os guias estão dispensados. Não os deslocar como integrantes da companhia.
+
+[Registro da revisão temporal](../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)

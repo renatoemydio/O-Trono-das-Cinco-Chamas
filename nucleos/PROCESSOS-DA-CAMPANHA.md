@@ -286,3 +286,32 @@ Em N1 a chegada da chave 12 e a oportunidade de interrogatório já ocorreram. E
 Para eventual revisão temporal, conciliar a noite, o dia da busca, a audiência na manhã seguinte e o intervalo de três dias até o reencontro. A manhã da audiência integra esse intervalo. Não adicionar a semana proposta nem repetir esses eventos.
 
 [Consequências e fontes](../historico/SES-000006/CONSEQUENCIAS-CP6.md)
+
+## Revisão temporal da Sessão 06
+
+Recorte do Mestre. A noite de regresso e o CP6 acima precedem esta revisão. As iniciativas fora de cena são decisões de continuidade, sem transferência automática de informação a quem não estava presente. Considerar quatro viradas de data no intervalo mínimo até o corte. A semana cogitada fica de fora.
+
+| Frente | Resultado e condição seguinte |
+|---|---|
+| P01 · C09 | [Separação das informações e disponibilidade local](processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-06). Sem segundo correio a Khelben. |
+| P02 · A1–A3 | [Seleção de carga portátil](../aventuras/primarias/P02.md#revisão-temporal-da-sessão-06) e cotejo independente. Não contar escoltas ausentes como pessoal disponível. |
+| P03 · C08 | Felga tratou os valores ainda cobrados em separado para não expor a intermediação de Axom. A guarda não recebeu nova indicação de localização. A feira já passou. |
+| P04 · A4, Q9 | [Perspectiva de pesca](../aventuras/primarias/P04.md#revisão-temporal-da-sessão-06) sem despacho comprovado. Não deslocar caravana por notícia local. |
+| P05 · C14 | [Estado local](../aventuras/primarias/P05.md#revisão-temporal-da-sessão-06) e [templo](../atlas/ELENCOS-E-IMPLANTACOES.md#revisão-temporal-da-sessão-06). Q11 já satisfeita. Nenhum novo ataque de Storamere. |
+| P06 · A5–A6 | Ventura manteve a recepção usual. Não recebeu manifesto da carga em exame. Sem desvio em Carnath ou aviso a Borngray. As queixas de Snapjaw permanecem locais e Pharblex não recebeu informação do rio. |
+| P07 · A7–A8 | Talis não obteve garantia que justificasse abrir a passagem. [Q8](processos/Q8.md#revisão-temporal-da-sessão-06) mantém a exigência de carga especificada. |
+| P08 · B1, B5 | A audiência pessoal não outorga mandato de conselho nem desencadeia [reação dirigida](processos/RESPOSTAS-B5.md#revisão-temporal-da-sessão-06). |
+| P09 · C07 | Yarrack manteve o rodízio para obter alimento e conservou a chave. Os cativos seguem sob Ulfe. Sem resgate ou contato entre a oficina e o lago. Não fixar a fase da patrulha sem uma saída identificada. |
+| P10 · B2 | Maccath prosseguiu no cotejo dos textos sob vigilância, sem mensageiro para a Irmandade. Arauthator não perdeu a custódia. Não há contrato com Lerustah. |
+| P11 · C27 | [Ronda concluída](../aventuras/primarias/P11.md#revisão-temporal-da-sessão-06). O informe limita-se a Urgreth. |
+| P12 · B3 | Varram mantém a guarda. Sem acesso de Jamna ou motivo novo para a jornada à tumba. Ilda e Diderius não receberam notícia por esse meio. |
+| P13 · B4 | Neronvain preservou a pressão por informação, sem obter compromisso de Galin. Os guardas não receberam ordem para mover cativos. Chuth não conhece o relato da audiência. |
+| P14 | Iskander não dispõe de saída segura. Jorgen conserva a confiança na peça de estudo. Nenhum pedido de auxílio entregue ou mudança da guarda de Galvan. |
+| P15 · B6, B8 | Os cinco interlocutores não receberam proposta. Sem mandato de partida para Thay ou transferência da autoridade de Hezass. |
+| P16 | [Medição e transporte](processos/IMPLANTACAO-E-CAIXA.md#revisão-temporal-da-sessão-06) sem fundação. [Passagem suspensa](processos/PETICAO-E-PASSAGEM.md#revisão-temporal-da-sessão-06). |
+
+### Submontanha e contatos urbanos
+
+A ida de Aelar aos comerciantes e à Ordem não constitui nova entrada por N1, nem a reunião em casa cria contato com Essra. A oportunidade anterior da chave 12 segue consumida. Nos pontos 25, 36B e 42B não houve nova retirada que justifique reposição. Sem aviso ao complexo 48 ou intrusão comunicada a Alauneth ou Nester. Thearyn continua sem os livros e Spadreera não recebeu nova guarda. A notícia da reunião dos Lorenorth não chegou por Maith aos intermediários de 68A–K. Nos setores inferiores não há contrato de compra ou remoção de prisioneiro, nem novo meio de libertar Aragauthos. Não mover agentes entre setores por coincidência de cidade.
+
+[Registro da revisão temporal](../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)

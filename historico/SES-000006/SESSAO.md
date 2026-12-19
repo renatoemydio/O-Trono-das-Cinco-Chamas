@@ -1,6 +1,6 @@
 # SES-000006 — Sexta sessão
 
-**Sessão encerrada em 19/12/2026.** [Recibo final](RECIBO-ENCERRAMENTO-CP10.md) · CP11 pendente de autorização própria.
+**Sessão encerrada em 19/12/2026.** [Recibo final](RECIBO-ENCERRAMENTO-CP10.md) · [CP11 concluído](CONTINUIDADE-TEMPORAL-CP11.md).
 
 Abertura em 19/12/2026. Renato, jogador único e árbitro humano, autorizou expressamente a abertura após conferência do encerramento, vínculo e prontidão. O jogador controla Aelar Valethor; o Mestre interpreta o mundo e os demais agentes.
 
@@ -72,3 +72,7 @@ Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho
 ## CP10 — Encerramento efetivo
 
 [Proposta de encerramento e ressalvas](PROPOSTA-RECIBO-CP10.md). Revisão 254 conferida. Renato respondeu “Aprovado. Prossiga” em 19/12/2026. [Encerramento definitivo com as ressalvas aprovadas](RECIBO-ENCERRAMENTO-CP10.md). Nenhum avanço temporal.
+
+## CP11 — Continuidade temporal
+
+Renato autorizou em 19/12/2026 após o fechamento. [Revisão concluída](CONTINUIDADE-TEMPORAL-CP11.md) até I-000388. [Preparação localizada encaminhada](../../preparacao/ENCAMINHAMENTO-CONTINUIDADE-SES-000006.md). Sem abertura de nova sessão.

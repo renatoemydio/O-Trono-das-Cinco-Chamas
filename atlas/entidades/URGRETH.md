@@ -25,3 +25,9 @@ O [índice do Atlas](../INDICE-PERSONAGENS-CENTRAIS.md) localiza o cadastro dest
 **Posto · 25 de Uktar.** Urgreth recebeu ali a dupla da [ronda de 24 e 25](../../aventuras/primarias/P11.md#revisão-temporal-da-sessão-05). Sabe que não encontraram alvo isolado no percurso. Não infere segurança geral nem conhece o paradeiro da companhia. Conservou os dois no posto no regresso, sem destacar mensageiro para Obould.
 
 [Revisão do CP11](../../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 06
+
+Urgreth recebeu no posto o informe seguinte da dupla, na terceira manhã após a noite de referência ou mais tarde naquele dia. Aprendeu que se tornara difícil aproximar-se de um animal isolado naquele acesso. Não viu o trabalho nos chalés nem conhece as ordens de seus responsáveis. Em vez de mandar a dupla contra os abrigos, pediu atenção à passagem entre ramal e estrada na próxima saída. A ordem não é uma nova partida. Não houve envio de mensageiro a Obould. [Ronda e corte](../../aventuras/primarias/P11.md#revisão-temporal-da-sessão-06).
+
+[Registro da revisão temporal](../../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)

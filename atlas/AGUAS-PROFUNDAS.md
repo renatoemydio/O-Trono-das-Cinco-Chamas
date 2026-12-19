@@ -112,3 +112,11 @@ A [visita de Thilvara](../historico/SES-000004/OCORRENCIAS.md#i-000218) ocorreu.
 **Comunicações.** Maith manteve aberta a via de recados por Mhaere no Portal. Sem identificação segura dos pais nas notícias disponíveis à Guarda, não houve convocação nem notícia enviada à companhia. Khelben dispõe do depoimento já recebido. Nenhum novo original ou identificação chegou pelo trabalho local de Ossington. A carta que viaja com Aelar tem outro destinatário.
 
 [Revisão do CP11](../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 06
+
+O regresso de Aelar, Thilvara e Thorek permitiu a Elsbeth distinguir, na relação feita com Marta, o consumo usual da casa da recepção de mais uma pessoa. A chegada de Tae no último dia autoriza tratá-la como presente, sem incluí-la automaticamente como moradora permanente. Não houve ordem comprovada de compra doméstica, liquidação da folha mensal ou emprego da reserva. Preservar a competência aberta em 21 de Uktar.
+
+A consulta de Aelar confirma que a segunda estatueta não estava pronta. O artífice manteve a peça em sua ordem de trabalho. Sem aviso de conclusão a Elsbeth, entrega ou segunda cobrança. O sinal permanece pago. Maith conserva o canal de recados por Mhaere, sem identificação nova dos pais pela Guarda. Na Torre, Khelben distinguiu o depoimento recebido das peças da apuração anterior. A conversa não deu a ele identificação segura de Catezar ou paradeiro do vrock. A recomendação de consultar Leosin não comprova mensagem enviada a Leosin.
+
+[Registro da revisão temporal](../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)

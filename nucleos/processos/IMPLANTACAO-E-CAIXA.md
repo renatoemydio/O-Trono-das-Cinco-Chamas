@@ -33,3 +33,11 @@ No exame de Uktar o administrador recusou liberar a mobilização conjunta. Para
 Até a noite do regresso, a verificação da água continua dependente de acesso, permissão e observações em dias próprios. O depósito inicial de 65.000 PO permanece a referência da prospecção. Sem liberação adicional, nova baixa, entrega ou aceite de obra. Galvan exige destinatário definido antes de pôr o chifre em trânsito. Conferir risco, preço e responsável antes de mobilizar a carga.
 
 [Revisão do CP11](../../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 06
+
+NUC-000003 · prospecção. Os responsáveis pela medição prepararam em separado os campos de saída, recebimento e rejeição pedidos na última revisão. Ao conferir o procedimento, o administrador reteve a liberação da carga. A oferta da associação termina na pedreira. Para não aceitar como entrega a simples extração, ele passou a exigir que o transportador indique onde assume o risco e quem confere a descarga. Não há aceite desse encargo. A folha pode ser usada, mas ainda não contém duas medições do mesmo lote.
+
+O piloto não mobilizou trabalhadores de fundação. A demonstração de água continua a exigir acesso e observações em dias próprios. Sem evidência de autorização ou de série de aferições, nenhum volume entrou na capacidade disponível. Não renovar os 65.000 PO da prospecção nem imputar nova saída de caixa. Reexaminar o compromisso de transporte e o acesso à água separadamente.
+
+[Registro da revisão temporal](../../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)

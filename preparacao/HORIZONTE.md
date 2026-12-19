@@ -193,3 +193,9 @@ Sem preparação adicional por este registro. Encerramento em curso. Não inicia
 ## Sessão 06 · Continuidade do CP9
 
 [Marco de retomada, cobertura e pendências](../historico/SES-000006/MARCO-RETOMADA-CP9.md). Revisão 251 conferida. Aplicar a [RC-001](../governanca/atos/rc-001-portabilidade-pedras-ionicas.md) ao pedido sobre as pedras. Há doze exemplares em suportes pessoais e somente a azul-pálida consta em uso explícito. A semana continua proposta. Sem compra, ativação ou partida adicional. A sessão aguarda o fechamento.
+
+## Revisão temporal da Sessão 06
+
+[Sessão 06 encerrada e CP11 concluído](../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md). Prevalecem o [recibo efetivo](../historico/SES-000006/RECIBO-ENCERRAMENTO-CP10.md), revisão 254, e o corte da conversa em Waterdeep. Não usar a indicação anterior de encerramento em curso. [Encaminhamento reservado](ENCAMINHAMENTO-CONTINUIDADE-SES-000006.md) para preparação localizada. Sem nova sessão, viagem, compra ou semana transcorrida.
+
+[Registro da revisão temporal](../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)

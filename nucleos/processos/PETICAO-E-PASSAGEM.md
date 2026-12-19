@@ -19,3 +19,9 @@ Rath e Severin conservam seus interesses distintos. Não houve chamado, mobiliza
 **NUC-000004 · suspenso.** Reexame posterior ao de [transporte](Q8.md#revisão-temporal-da-sessão-05) e [obra](IMPLANTACAO-E-CAIXA.md#revisão-temporal-da-sessão-05), até a noite do regresso. A instrução do piloto não entrega um santuário utilizável. Galvan mantém a guarda do chifre. Os cinco titulares permanecem separados, sem instalação, contratação de operação ou chamada. Nem Rath nem Severin recebeu por essa via meios para uma petição eficaz. A travessia local da companhia não acionou esse processo. Sem canto, contagem iniciada, decisão de passagem ou resposta. Reexaminar por mudança efetiva de custódia, entrega, capacidade de operar ou iniciativa competente.
 
 [Revisão do CP11](../../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 06
+
+NUC-000004 · permanece suspenso. Reexaminado após Q8 e o piloto. A relação de medição não torna o lugar operacional. Galvan não recebeu destinatário habilitado para confiar o chifre. A guarda permanece distribuída, sem reunião dos cinco titulares ou contratação da operação. Não houve pedido eficaz de Rath ou Severin, canto ou resposta. O uso local de teletransporte não afeta a passagem. Reabrir o exame se mudar a posse, a instalação, o pessoal disponível ou a iniciativa de autoridade competente.
+
+[Registro da revisão temporal](../../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)

@@ -108,3 +108,11 @@ Partir das providências já cumpridas no dia 23. A [prioridade de abastecimento
 A conferência da despensa terminou. Pagamento, encomenda e recebimento têm marcos próprios no [Atlas urbano](../atlas/AGUAS-PROFUNDAS.md#revisão-temporal-da-sessão-05). Para a correspondência de São Chausle, guias, animais e busca, consultar [P05](../aventuras/primarias/P05.md#revisão-temporal-da-sessão-05) sem abrir segunda contagem.
 
 [Revisão do CP11](../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 06
+
+Baixar como cumpridas, sem nova execução, a entrega da carta, o acolhimento dos irmãos, a localização e o retorno de Erlan, a busca de Tae no prazo combinado, a devolução da vassoura e o relato à Torre. Preservar a promessa de visita a Udalaag sem prazo. Aulas, reconstrução, cura, reparo do bote, comunicação com Lethra, pesquisa por adivinhação e cópias de magias ainda dependem de iniciativas próprias. A mera consulta à Ordem durante a pesquisa de compras não prova transmissão desses pedidos.
+
+Para Meron, separar o controle de disponibilidade em Secomber do movimento em Iversham. Para o grifo e as despesas da casa, usar o Atlas urbano. Sem novo registro de posse, cobrança ou entrega independente nestas tarefas.
+
+[Registro da revisão temporal](../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)

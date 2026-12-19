@@ -21,3 +21,9 @@ Nenhum desses destinatários integra, pelo fato de ter recebido a notícia, a ca
 Sem atribuição da ameaça a um alvo e sem ordem, R1, R2 e R3 permanecem condicionadas. Nenhuma perseguição, remuneração ou transferência de efetivo. Conferir o conteúdo recebido antes de decidir uma reação, inclusive se o contato futuro for direto.
 
 [Revisão do CP11](../../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 06
+
+NUC-000002 · respostas condicionadas. Conferidos os destinatários do relato de Iversham, o relato local do reconhecimento em A1 e a audiência na Torre. Unnis conhece o serviço prestado. Mondath recebeu informação de terreno. Khelben recebeu o relato da expedição. Nenhum desses canais entregou ao comando adversário uma identificação da companhia como ameaça nem ordem de perseguição. R1, R2 e R3 não dispõem do gatilho. Não destacar efetivo ou pagar intermediários. Reexaminar quando um destinatário competente receber informação utilizável.
+
+[Registro da revisão temporal](../../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)

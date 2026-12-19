@@ -137,3 +137,11 @@ Khelben recebeu pessoalmente de Aelar, Thilvara e Thorek o relato sobre Iversham
 Thorek sugeriu investigar a quem o Cuco servia. Tae sugeriu adivinhação. Thilvara recordou o Cavaleiro Negro e cogitou manter contato com Lethra e a Ordem. Não houve conjuração, contratação ou nova instrução aos Observadores. Preservar o encerramento da operação de Dyson e a autonomia dos agentes.
 
 [Consequências e fontes](../../historico/SES-000006/CONSEQUENCIAS-CP6.md)
+
+## Revisão temporal da Sessão 06
+
+Meron manteve a prioridade do alimento para o primeiro transporte pequeno. Pediu que se separasse na relação de saída o que já estava em mãos do que era apenas promessa de fornecedor. O tempo desde a noite do regresso comporta um trecho de cerca de 50 km a pé, mas não comprova despacho nem nova ida e volta. Sem recibo de entrega, não reduzir estoque nem registrar chegada.
+
+Yellis e Zarn isolaram para nova conferência as afirmações sem testemunha direta, preservando os originais. Selarn conservou o posto e Arven a proteção dos moradores. A separação dos bens de Murdows não equivale a decisão sobre Henwen. A ausência de identificação do vrock na audiência é compatível com a vigia de Vesley e a evasão do Cuco. A conversa em casa não chegou a Lethra, aos Observadores ou ao hobyah. Nenhum motivo novo para procurar Saithnar.
+
+[Registro da revisão temporal](../../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)
