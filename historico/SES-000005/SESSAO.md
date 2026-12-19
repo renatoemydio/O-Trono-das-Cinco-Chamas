@@ -45,4 +45,8 @@ Ordem física da [cópia autorizada](transcricoes/cp1-01/transcricao.md). Cada r
 - [Posições 381–456](../../controle/operacoes/recibos/94d672821fdd865a71f45645a129c3ed8fddc6497374549249e89ba8e8b89695.json) · [T-001949](../../controle/identidades/T-001949.md) a [T-002024](../../controle/identidades/T-002024.md)
 - [Posições 457–514](../../controle/operacoes/recibos/5df9a5a05fd9934d00aa4ef11f9a11f0260cc3dbf568c512309eaad3784f4216.json) · [T-002025](../../controle/identidades/T-002025.md) a [T-002082](../../controle/identidades/T-002082.md)
 
-514 blocos, 258 do jogador e 256 do Mestre. O último termina na linha 16343, antes do rodapé. A sequência preserva correções e mensagens consecutivas do mesmo papel. CP2 submetido a aceite.
+514 blocos, 258 do jogador e 256 do Mestre. O último termina na linha 16343, antes do rodapé. A sequência preserva correções e mensagens consecutivas do mesmo papel. **CP2 aprovado em 18/12/2026.** Renato respondeu “Aprovado” ao [registro das 514 mensagens](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/01ebd01433302de490c9de2c0895069ada6c5f2a), autorizando o CP3.
+
+## CP3 — Ocorrências
+
+[Registro de 47 ocorrências](OCORRENCIAS.md), de [I-000266](OCORRENCIAS.md#i-000266) a [I-000312](OCORRENCIAS.md#i-000312). [Recibo documental](../../controle/operacoes/recibos/1221fb0102b88bea38b25c3fbd7c9abcd7ff3bed6220727798b4b4164deb38dd.json). O corte permanece antes da resposta de Aelar a Unnis Mavin. CP3 submetido a aceite.
