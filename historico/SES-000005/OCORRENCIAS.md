@@ -483,3 +483,439 @@ As inscrições apresentaram a linhagem de Havastrene, Leashadram e Storamere, n
 [Transcrição, linhas 9046 a 9241](transcricoes/cp1-01/transcricao.md#L9046-L9241) · [Registro](../../controle/identidades/I-000312.md)
 
 **Mensagens de origem** [T-001866](../../controle/identidades/T-001866.md), [T-001867](../../controle/identidades/T-001867.md), [T-001868](../../controle/identidades/T-001868.md), [T-001869](../../controle/identidades/T-001869.md)
+
+### I-000313
+
+**O vampiro da capela** · Combate e gasto
+
+Aelar ordenou o ataque e escolheu aplicar Velocidade com sua varinha a si e a todos os aliados ao alcance, inclusive o filhote. A pergunta e a resposta de seleção pertencem à mesma ativação.
+
+[Transcrição, linhas 9171 a 9527](transcricoes/cp1-01/transcricao.md#L9171-L9527) · [Registro](../../controle/identidades/I-000313.md)
+
+**Mensagens de origem** [T-001869](../../controle/identidades/T-001869.md), [T-001870](../../controle/identidades/T-001870.md), [T-001871](../../controle/identidades/T-001871.md), [T-001872](../../controle/identidades/T-001872.md), [T-001873](../../controle/identidades/T-001873.md), [T-001874](../../controle/identidades/T-001874.md), [T-001875](../../controle/identidades/T-001875.md), [T-001876](../../controle/identidades/T-001876.md), [T-001877](../../controle/identidades/T-001877.md)
+
+### I-000314
+
+**A névoa e a estátua** · Combate e percepção
+
+Após os primeiros golpes, as espadas transmutadoras passaram a superar a defesa física do vampiro. Novo ataque o reduziu a névoa. Aelar acompanhou a fuga para dentro da escultura.
+
+[Transcrição, linhas 9528 a 9895](transcricoes/cp1-01/transcricao.md#L9528-L9895) · [Registro](../../controle/identidades/I-000314.md)
+
+**Mensagens de origem** [T-001878](../../controle/identidades/T-001878.md), [T-001879](../../controle/identidades/T-001879.md), [T-001880](../../controle/identidades/T-001880.md), [T-001881](../../controle/identidades/T-001881.md), [T-001882](../../controle/identidades/T-001882.md), [T-001883](../../controle/identidades/T-001883.md), [T-001884](../../controle/identidades/T-001884.md), [T-001885](../../controle/identidades/T-001885.md), [T-001886](../../controle/identidades/T-001886.md), [T-001887](../../controle/identidades/T-001887.md), [T-001888](../../controle/identidades/T-001888.md), [T-001889](../../controle/identidades/T-001889.md), [T-001890](../../controle/identidades/T-001890.md), [T-001891](../../controle/identidades/T-001891.md)
+
+### I-000315
+
+**O esconderijo quebrado** · Fato jogado
+
+A companhia quebrou a estátua. Encontrou o vampiro indefeso em repouso e um pergaminho.
+
+[Transcrição, linhas 9896 a 10106](transcricoes/cp1-01/transcricao.md#L9896-L10106) · [Registro](../../controle/identidades/I-000315.md)
+
+**Mensagens de origem** [T-001892](../../controle/identidades/T-001892.md), [T-001893](../../controle/identidades/T-001893.md), [T-001894](../../controle/identidades/T-001894.md), [T-001895](../../controle/identidades/T-001895.md), [T-001896](../../controle/identidades/T-001896.md), [T-001897](../../controle/identidades/T-001897.md)
+
+### I-000316
+
+**Estaca e decapitação** · Desfecho e ressalva
+
+Aelar cravou a haste de uma flecha no vampiro e o decapitou. A correção atribuiu a flecha a Aberith. A cabeça ficou no saco de Gaulmeth na mochila de Aelar. O corpo ficou nos escombros. A destruição definitiva permaneceu sem confirmação.
+
+[Transcrição, linhas 10107 a 10265](transcricoes/cp1-01/transcricao.md#L10107-L10265) · [Registro](../../controle/identidades/I-000316.md)
+
+**Mensagens de origem** [T-001898](../../controle/identidades/T-001898.md), [T-001899](../../controle/identidades/T-001899.md), [T-001900](../../controle/identidades/T-001900.md), [T-001901](../../controle/identidades/T-001901.md)
+
+### I-000317
+
+**Espólio da capela** · Espólio
+
+Após a revista, Aelar reteve peitoral de aço, manto e dois pergaminhos distintos, um das vestes e outro da estátua, ainda sem identificação.
+
+[Transcrição, linhas 10112 a 10344](transcricoes/cp1-01/transcricao.md#L10112-L10344) · [Registro](../../controle/identidades/I-000317.md)
+
+**Mensagens de origem** [T-001899](../../controle/identidades/T-001899.md), [T-001900](../../controle/identidades/T-001900.md), [T-001901](../../controle/identidades/T-001901.md), [T-001902](../../controle/identidades/T-001902.md), [T-001903](../../controle/identidades/T-001903.md)
+
+### I-000318
+
+**Arsenal e recuperação da estatueta** · Fato jogado
+
+O filhote voltou à forma de estatueta. Aelar empregou a Bainha das Lâminas Afiadas nas duas espadas, com dois usos declarados por 50 minutos. A tentativa interrompida não avançou a cena. Na retomada, Thilvara entregou a estatueta a Aelar.
+
+[Transcrição, linhas 10266 a 10502](transcricoes/cp1-01/transcricao.md#L10266-L10502) · [Registro](../../controle/identidades/I-000318.md)
+
+**Mensagens de origem** [T-001902](../../controle/identidades/T-001902.md), [T-001903](../../controle/identidades/T-001903.md), [T-001904](../../controle/identidades/T-001904.md), [T-001905](../../controle/identidades/T-001905.md), [T-001906](../../controle/identidades/T-001906.md), [T-001907](../../controle/identidades/T-001907.md), [T-001908](../../controle/identidades/T-001908.md), [T-001909](../../controle/identidades/T-001909.md)
+
+### I-000319
+
+**Storamere responde** · Admissão e alcance
+
+Aelar abriu as portas duplas e confrontou Storamere. O dragão falou em destruir casas, devorar camponeses e deixar sobreviventes contarem a história. A fala o vincula aos ataques, sem discriminar a autoria de cada desaparecimento.
+
+[Transcrição, linhas 10400 a 10676](transcricoes/cp1-01/transcricao.md#L10400-L10676) · [Registro](../../controle/identidades/I-000319.md)
+
+**Mensagens de origem** [T-001909](../../controle/identidades/T-001909.md), [T-001910](../../controle/identidades/T-001910.md), [T-001911](../../controle/identidades/T-001911.md), [T-001912](../../controle/identidades/T-001912.md), [T-001913](../../controle/identidades/T-001913.md), [T-001914](../../controle/identidades/T-001914.md), [T-001915](../../controle/identidades/T-001915.md)
+
+### I-000320
+
+**Primeiro orbe** · Combate
+
+Aelar pediu que os demais enfrentassem as outras criaturas. O primeiro Orbe de Energia atingiu Storamere por 54 de força. Thorek sofreu perda temporária de Constituição.
+
+[Transcrição, linhas 10677 a 10879](transcricoes/cp1-01/transcricao.md#L10677-L10879) · [Registro](../../controle/identidades/I-000320.md)
+
+**Mensagens de origem** [T-001916](../../controle/identidades/T-001916.md), [T-001917](../../controle/identidades/T-001917.md), [T-001918](../../controle/identidades/T-001918.md), [T-001919](../../controle/identidades/T-001919.md), [T-001920](../../controle/identidades/T-001920.md), [T-001921](../../controle/identidades/T-001921.md)
+
+### I-000321
+
+**Retirada para a entrada** · Combate e correção
+
+Aelar ordenou o recuo e usou Invisibilidade Superior. O sopro deixou-o com 27 de 56. A correção espacial distinguiu a Grande Câmara do salão de entrada, onde permaneciam os guardiões amarrados.
+
+[Transcrição, linhas 10880 a 11053](transcricoes/cp1-01/transcricao.md#L10880-L11053) · [Registro](../../controle/identidades/I-000321.md)
+
+**Mensagens de origem** [T-001922](../../controle/identidades/T-001922.md), [T-001923](../../controle/identidades/T-001923.md), [T-001924](../../controle/identidades/T-001924.md), [T-001925](../../controle/identidades/T-001925.md), [T-001926](../../controle/identidades/T-001926.md), [T-001927](../../controle/identidades/T-001927.md)
+
+### I-000322
+
+**Cura durante o recuo** · Cura
+
+Aelar recuou e recebeu 33 pontos de cura pela varinha, limitados a 56 de 56. A luta prosseguiu.
+
+[Transcrição, linhas 11054 a 11219](transcricoes/cp1-01/transcricao.md#L11054-L11219) · [Registro](../../controle/identidades/I-000322.md)
+
+**Mensagens de origem** [T-001928](../../controle/identidades/T-001928.md), [T-001929](../../controle/identidades/T-001929.md), [T-001930](../../controle/identidades/T-001930.md), [T-001931](../../controle/identidades/T-001931.md)
+
+### I-000323
+
+**A serpente alada** · Combate
+
+Aelar acertou a serpente com um crítico de 36. Quando ela avançou contra Thilvara, outro crítico de 36 em ataque de oportunidade a matou.
+
+[Transcrição, linhas 11220 a 11495](transcricoes/cp1-01/transcricao.md#L11220-L11495) · [Registro](../../controle/identidades/I-000323.md)
+
+**Mensagens de origem** [T-001932](../../controle/identidades/T-001932.md), [T-001933](../../controle/identidades/T-001933.md), [T-001934](../../controle/identidades/T-001934.md), [T-001935](../../controle/identidades/T-001935.md), [T-001936](../../controle/identidades/T-001936.md), [T-001937](../../controle/identidades/T-001937.md), [T-001938](../../controle/identidades/T-001938.md), [T-001939](../../controle/identidades/T-001939.md)
+
+### I-000324
+
+**Defesa da passagem** · Combate
+
+Aelar chamou Thilvara para o arsenal. Atingiu Storamere por 14, evitou a mordida pelo manto e empregou Contra-ataque das braçadeiras para causar mais 18. O dano acumulado no dragão chegou a 86.
+
+[Transcrição, linhas 11496 a 11671](transcricoes/cp1-01/transcricao.md#L11496-L11671) · [Registro](../../controle/identidades/I-000324.md)
+
+**Mensagens de origem** [T-001940](../../controle/identidades/T-001940.md), [T-001941](../../controle/identidades/T-001941.md), [T-001942](../../controle/identidades/T-001942.md), [T-001943](../../controle/identidades/T-001943.md), [T-001944](../../controle/identidades/T-001944.md), [T-001945](../../controle/identidades/T-001945.md)
+
+### I-000325
+
+**Invisibilidade comum e arsenal** · Manobra
+
+Após a revisão das propriedades do arco, Aelar manteve as espadas e usou invisibilidade comum. Encontrou Thilvara ferida no arsenal. Tentou atrair os inimigos para longe dela.
+
+[Transcrição, linhas 11672 a 11948](transcricoes/cp1-01/transcricao.md#L11672-L11948) · [Registro](../../controle/identidades/I-000325.md)
+
+**Mensagens de origem** [T-001946](../../controle/identidades/T-001946.md), [T-001947](../../controle/identidades/T-001947.md), [T-001948](../../controle/identidades/T-001948.md), [T-001949](../../controle/identidades/T-001949.md), [T-001950](../../controle/identidades/T-001950.md), [T-001951](../../controle/identidades/T-001951.md), [T-001952](../../controle/identidades/T-001952.md), [T-001953](../../controle/identidades/T-001953.md)
+
+### I-000326
+
+**Corrida para a sala dos casulos** · Combate
+
+Os sopros do dragão e da mantícora reduziram Aelar primeiro a 41 e depois a 35 de 56. Ele alcançou a porta da sala dos casulos com o cajado.
+
+[Transcrição, linhas 11949 a 12216](transcricoes/cp1-01/transcricao.md#L11949-L12216) · [Registro](../../controle/identidades/I-000326.md)
+
+**Mensagens de origem** [T-001954](../../controle/identidades/T-001954.md), [T-001955](../../controle/identidades/T-001955.md), [T-001956](../../controle/identidades/T-001956.md), [T-001957](../../controle/identidades/T-001957.md), [T-001958](../../controle/identidades/T-001958.md), [T-001959](../../controle/identidades/T-001959.md), [T-001960](../../controle/identidades/T-001960.md), [T-001961](../../controle/identidades/T-001961.md)
+
+### I-000327
+
+**Destruição de Storamere** · Desfecho
+
+O segundo orbe acertou Storamere por 54 de força. O corpo se desfez em névoa e desapareceu no Plano Etéreo. A resolução declarou o dragão destruído. Não restou cabeça para apresentar à aldeia.
+
+[Transcrição, linhas 12217 a 12361](transcricoes/cp1-01/transcricao.md#L12217-L12361) · [Registro](../../controle/identidades/I-000327.md)
+
+**Mensagens de origem** [T-001962](../../controle/identidades/T-001962.md), [T-001963](../../controle/identidades/T-001963.md), [T-001964](../../controle/identidades/T-001964.md), [T-001965](../../controle/identidades/T-001965.md), [T-001966](../../controle/identidades/T-001966.md), [T-001967](../../controle/identidades/T-001967.md)
+
+### I-000328
+
+**Queda da mantícora** · Combate
+
+Aelar usou a última ativação declarada de Invisibilidade Superior e o terceiro orbe. O golpe de 54 deixou a mantícora inconsciente e moribunda a −3. Derim perguntou pelo pai.
+
+[Transcrição, linhas 12362 a 12473](transcricoes/cp1-01/transcricao.md#L12362-L12473) · [Registro](../../controle/identidades/I-000328.md)
+
+**Mensagens de origem** [T-001968](../../controle/identidades/T-001968.md), [T-001969](../../controle/identidades/T-001969.md), [T-001970](../../controle/identidades/T-001970.md), [T-001971](../../controle/identidades/T-001971.md)
+
+### I-000329
+
+**Execução dos dois prisioneiros** · Ação deliberada e consequência pendente
+
+Aelar anunciou a morte do dragão. Tellifar protestou que já se haviam rendido. Aelar executou Derim e depois Tellifar com as espadas. Ambos estavam amarrados, estabilizados e indefesos. O Mestre assinalou relevância moral sem decidir mudança de tendência. O parentesco alegado na conversa final diverge das apresentações anteriores.
+
+[Transcrição, linhas 12418 a 12566](transcricoes/cp1-01/transcricao.md#L12418-L12566) · [Registro](../../controle/identidades/I-000329.md)
+
+**Mensagens de origem** [T-001971](../../controle/identidades/T-001971.md), [T-001972](../../controle/identidades/T-001972.md), [T-001973](../../controle/identidades/T-001973.md)
+
+### I-000330
+
+**Reunião no arsenal** · Observação e cura
+
+Ao recuperar o machado de batalha +2 de Thorek, Aelar viu a mantícora já sem sinais de vida. Devolveu a arma e empregou a varinha em Thorek, Thilvara e si. Foram anunciados 16, 40 e 56 pontos de vida e cinco usos restantes. A perda temporária de Constituição de Thorek persistiu.
+
+[Transcrição, linhas 12483 a 12738](transcricoes/cp1-01/transcricao.md#L12483-L12738) · [Registro](../../controle/identidades/I-000330.md)
+
+**Mensagens de origem** [T-001973](../../controle/identidades/T-001973.md), [T-001974](../../controle/identidades/T-001974.md), [T-001975](../../controle/identidades/T-001975.md), [T-001976](../../controle/identidades/T-001976.md), [T-001977](../../controle/identidades/T-001977.md)
+
+### I-000331
+
+**Guias na entrada** · Fato jogado
+
+Gastar e Aberith receberam a incumbência de guardar a entrada e recolher provas. Na passagem pelos vapores, Thorek e Tae perderam mais um ponto de Constituição cada. Aelar seguiu protegido pelo colar.
+
+[Transcrição, linhas 12739 a 12842](transcricoes/cp1-01/transcricao.md#L12739-L12842) · [Registro](../../controle/identidades/I-000331.md)
+
+**Mensagens de origem** [T-001978](../../controle/identidades/T-001978.md), [T-001979](../../controle/identidades/T-001979.md)
+
+## 25 de Uktar · Segundo andar do palácio
+
+### I-000332
+
+**Segunda câmara de casulos** · Combate e exploração
+
+A companhia enfrentou novos vermes. Aelar ativou o efeito elétrico nas duas rodadas e recusou um contra-ataque. Vencida a luta, Thorek e Thilvara queimaram corpos e casulos. Aelar revistou a sala com 56 de 56.
+
+[Transcrição, linhas 12748 a 13327](transcricoes/cp1-01/transcricao.md#L12748-L13327) · [Registro](../../controle/identidades/I-000332.md)
+
+**Mensagens de origem** [T-001979](../../controle/identidades/T-001979.md), [T-001980](../../controle/identidades/T-001980.md), [T-001981](../../controle/identidades/T-001981.md), [T-001982](../../controle/identidades/T-001982.md), [T-001983](../../controle/identidades/T-001983.md), [T-001984](../../controle/identidades/T-001984.md), [T-001985](../../controle/identidades/T-001985.md), [T-001986](../../controle/identidades/T-001986.md), [T-001987](../../controle/identidades/T-001987.md), [T-001988](../../controle/identidades/T-001988.md), [T-001989](../../controle/identidades/T-001989.md), [T-001990](../../controle/identidades/T-001990.md), [T-001991](../../controle/identidades/T-001991.md), [T-001992](../../controle/identidades/T-001992.md), [T-001993](../../controle/identidades/T-001993.md), [T-001994](../../controle/identidades/T-001994.md), [T-001995](../../controle/identidades/T-001995.md)
+
+### I-000333
+
+**Porta norte** · Fato jogado
+
+Aelar tentou a chave e depois arrombou a porta com tentativas sucessivas. Deparou-se com uma barreira e ouviu correntes além dela.
+
+[Transcrição, linhas 13328 a 13509](transcricoes/cp1-01/transcricao.md#L13328-L13509) · [Registro](../../controle/identidades/I-000333.md)
+
+**Mensagens de origem** [T-001996](../../controle/identidades/T-001996.md), [T-001997](../../controle/identidades/T-001997.md), [T-001998](../../controle/identidades/T-001998.md), [T-001999](../../controle/identidades/T-001999.md), [T-002000](../../controle/identidades/T-002000.md), [T-002001](../../controle/identidades/T-002001.md), [T-002002](../../controle/identidades/T-002002.md), [T-002003](../../controle/identidades/T-002003.md), [T-002004](../../controle/identidades/T-002004.md)
+
+### I-000334
+
+**Função do amuleto** · Fato jogado
+
+A busca não revelou um comando na sala. Ao apresentar o amuleto de ouro, Aelar desativou a barreira. Ouviu uma voz. A duração do efeito era incerta.
+
+[Transcrição, linhas 13510 a 13602](transcricoes/cp1-01/transcricao.md#L13510-L13602) · [Registro](../../controle/identidades/I-000334.md)
+
+**Mensagens de origem** [T-002005](../../controle/identidades/T-002005.md), [T-002006](../../controle/identidades/T-002006.md), [T-002007](../../controle/identidades/T-002007.md), [T-002008](../../controle/identidades/T-002008.md)
+
+### I-000335
+
+**Udalaag na prisão** · Encontro e testemunho
+
+Após as tentativas de abertura, Aelar encontrou Udalaag, um meio-dragão cego. Ele atribuiu aos irmãos a mutilação dos olhos. Aelar se apresentou e anunciou que viera libertá-lo.
+
+[Transcrição, linhas 13603 a 13833](transcricoes/cp1-01/transcricao.md#L13603-L13833) · [Registro](../../controle/identidades/I-000335.md)
+
+**Mensagens de origem** [T-002009](../../controle/identidades/T-002009.md), [T-002010](../../controle/identidades/T-002010.md), [T-002011](../../controle/identidades/T-002011.md), [T-002012](../../controle/identidades/T-002012.md), [T-002013](../../controle/identidades/T-002013.md), [T-002014](../../controle/identidades/T-002014.md), [T-002015](../../controle/identidades/T-002015.md), [T-002016](../../controle/identidades/T-002016.md)
+
+### I-000336
+
+**A promessa de Udalaag** · Compromisso recíproco
+
+Aelar segurou sua mão, ofereceu-se para lhe ensinar e pediu que jamais ferisse inocentes. Diplomacia 27 superou a dificuldade 25. Udalaag prometeu e confiou no elfo. A amizade não lhe conferiu entendimento moral pleno.
+
+[Transcrição, linhas 13834 a 13978](transcricoes/cp1-01/transcricao.md#L13834-L13978) · [Registro](../../controle/identidades/I-000336.md)
+
+**Mensagens de origem** [T-002017](../../controle/identidades/T-002017.md), [T-002018](../../controle/identidades/T-002018.md), [T-002019](../../controle/identidades/T-002019.md), [T-002020](../../controle/identidades/T-002020.md)
+
+### I-000337
+
+**Saída da prisão e segunda barreira** · Libertação e auxílio
+
+Aelar convidou Udalaag a acompanhá-los. Livre, ele se ofereceu para ajudar e reconheceu a área dos guardas. Com o amuleto, Aelar fez o grupo transpor a segunda barreira.
+
+[Transcrição, linhas 13979 a 14232](transcricoes/cp1-01/transcricao.md#L13979-L14232) · [Registro](../../controle/identidades/I-000337.md)
+
+**Mensagens de origem** [T-002021](../../controle/identidades/T-002021.md), [T-002022](../../controle/identidades/T-002022.md), [T-002023](../../controle/identidades/T-002023.md), [T-002024](../../controle/identidades/T-002024.md), [T-002025](../../controle/identidades/T-002025.md), [T-002026](../../controle/identidades/T-002026.md)
+
+### I-000338
+
+**Equipamentos dos guardas** · Espólio e aviso
+
+Aelar pôs oito escudos com emblema de dragão negro, três alabardas e uma espada longa no Buraco Portátil. Deixou os instrumentos de tortura. Nos dormitórios, Udalaag advertiu sobre uma mulher morta.
+
+[Transcrição, linhas 14158 a 14348](transcricoes/cp1-01/transcricao.md#L14158-L14348) · [Registro](../../controle/identidades/I-000338.md)
+
+**Mensagens de origem** [T-002026](../../controle/identidades/T-002026.md), [T-002027](../../controle/identidades/T-002027.md), [T-002028](../../controle/identidades/T-002028.md)
+
+### I-000339
+
+**Quarto silencioso** · Percepção limitada
+
+Thorek abriu a porta. Aelar usou a Gema da Visão sem localizar a criatura. A companhia preparou o ataque diante da advertência de Udalaag. A manifestação ocorreu depois.
+
+[Transcrição, linhas 14349 a 14651](transcricoes/cp1-01/transcricao.md#L14349-L14651) · [Registro](../../controle/identidades/I-000339.md)
+
+**Mensagens de origem** [T-002029](../../controle/identidades/T-002029.md), [T-002030](../../controle/identidades/T-002030.md), [T-002031](../../controle/identidades/T-002031.md), [T-002032](../../controle/identidades/T-002032.md), [T-002033](../../controle/identidades/T-002033.md), [T-002034](../../controle/identidades/T-002034.md), [T-002035](../../controle/identidades/T-002035.md), [T-002036](../../controle/identidades/T-002036.md), [T-002037](../../controle/identidades/T-002037.md), [T-002038](../../controle/identidades/T-002038.md)
+
+### I-000340
+
+**Destruição do espectro** · Combate e gasto
+
+Aelar empregou duas salvas de Mísseis Mágicos contra a elfa espectral. A segunda a destruiu. A recapitulação indicou provisoriamente dez usos de doze no cajado, sujeitos à conciliação.
+
+[Transcrição, linhas 14588 a 14806](transcricoes/cp1-01/transcricao.md#L14588-L14806) · [Registro](../../controle/identidades/I-000340.md)
+
+**Mensagens de origem** [T-002037](../../controle/identidades/T-002037.md), [T-002038](../../controle/identidades/T-002038.md), [T-002039](../../controle/identidades/T-002039.md), [T-002040](../../controle/identidades/T-002040.md), [T-002041](../../controle/identidades/T-002041.md), [T-002042](../../controle/identidades/T-002042.md), [T-002043](../../controle/identidades/T-002043.md), [T-002044](../../controle/identidades/T-002044.md)
+
+### I-000341
+
+**Papéis do comandante** · Fonte documental
+
+Aelar examinou documentos administrativos na língua dos elfos negros, de cerca de 280 anos antes. Não encontrou ali indicação do tesouro nem outra passagem. O baú continha pertences e armas comuns.
+
+[Transcrição, linhas 14807 a 14877](transcricoes/cp1-01/transcricao.md#L14807-L14877) · [Registro](../../controle/identidades/I-000341.md)
+
+**Mensagens de origem** [T-002045](../../controle/identidades/T-002045.md), [T-002046](../../controle/identidades/T-002046.md)
+
+### I-000342
+
+**O livro no pedestal** · Fato jogado
+
+Thilvara examinou a biblioteca com Detectar Magia. Aelar tomou a vassoura emprestada, sobrevoou os livros protegidos e examinou o pedestal. Recolheu Notas de um Penhasco Negro e um fragmento sem disparar as armadilhas.
+
+[Transcrição, linhas 14878 a 15124](transcricoes/cp1-01/transcricao.md#L14878-L15124) · [Registro](../../controle/identidades/I-000342.md)
+
+**Mensagens de origem** [T-002047](../../controle/identidades/T-002047.md), [T-002048](../../controle/identidades/T-002048.md), [T-002049](../../controle/identidades/T-002049.md), [T-002050](../../controle/identidades/T-002050.md), [T-002051](../../controle/identidades/T-002051.md), [T-002052](../../controle/identidades/T-002052.md)
+
+### I-000343
+
+**O nome do construtor** · Fonte, testemunho e custódia
+
+O fragmento instruía a dizer o nome do construtor com a estátua em mãos. Udalaag nomeou Leashadram. Aelar guardou livro e fragmento na mochila e devolveu a vassoura. A reação em cadeia cogitada para os livros não foi executada.
+
+[Transcrição, linhas 15051 a 15202](transcricoes/cp1-01/transcricao.md#L15051-L15202) · [Registro](../../controle/identidades/I-000343.md)
+
+**Mensagens de origem** [T-002052](../../controle/identidades/T-002052.md), [T-002053](../../controle/identidades/T-002053.md), [T-002054](../../controle/identidades/T-002054.md)
+
+### I-000344
+
+**Explosão dos cilindros** · Armadilha
+
+O grupo voltou pelo caminho conhecido. Aelar usou a adaga no mecanismo e alinhou os primeiros nomes. As runas explodiram. Aelar e Thilvara sofreram 18 cada, Thorek e Tae 9 cada. Tae caiu a −1, inconsciente e sangrando. Udalaag ficou fora do raio.
+
+[Transcrição, linhas 15203 a 15471](transcricoes/cp1-01/transcricao.md#L15203-L15471) · [Registro](../../controle/identidades/I-000344.md)
+
+**Mensagens de origem** [T-002055](../../controle/identidades/T-002055.md), [T-002056](../../controle/identidades/T-002056.md), [T-002057](../../controle/identidades/T-002057.md), [T-002058](../../controle/identidades/T-002058.md), [T-002059](../../controle/identidades/T-002059.md), [T-002060](../../controle/identidades/T-002060.md)
+
+### I-000345
+
+**Socorro a Tae e aos demais** · Cura e pendência
+
+Aelar priorizou os feridos. A resolução registrou Tae com 8, Thorek com 16, Thilvara com 40 e Aelar com 56 pontos de vida. Restou um uso declarado da varinha em dez. Persistiram efeitos temporários de Constituição em Thorek e Tae.
+
+[Transcrição, linhas 15472 a 15594](transcricoes/cp1-01/transcricao.md#L15472-L15594) · [Registro](../../controle/identidades/I-000345.md)
+
+**Mensagens de origem** [T-002061](../../controle/identidades/T-002061.md), [T-002062](../../controle/identidades/T-002062.md), [T-002063](../../controle/identidades/T-002063.md), [T-002064](../../controle/identidades/T-002064.md)
+
+### I-000346
+
+**Acesso ao terceiro andar** · Fato jogado
+
+Aelar completou o alinhamento Havastrene, Leashadram e Storamere. A escadaria ficou acessível, a armadilha descarregada e a adaga recuperada.
+
+[Transcrição, linhas 15512 a 15594](transcricoes/cp1-01/transcricao.md#L15512-L15594) · [Registro](../../controle/identidades/I-000346.md)
+
+**Mensagens de origem** [T-002063](../../controle/identidades/T-002063.md), [T-002064](../../controle/identidades/T-002064.md)
+
+## 25 de Uktar · Tesouros e saída do palácio
+
+### I-000347
+
+**Passagem pelo ácido** · Fato jogado
+
+No último andar, Aelar voltou a estatueta para o ácido e pronunciou Leashadram. Abriu-se um túnel de ferro. Udalaag o associou ao tesouro de seu pai.
+
+[Transcrição, linhas 15595 a 15733](transcricoes/cp1-01/transcricao.md#L15595-L15733) · [Registro](../../controle/identidades/I-000347.md)
+
+**Mensagens de origem** [T-002065](../../controle/identidades/T-002065.md), [T-002066](../../controle/identidades/T-002066.md), [T-002067](../../controle/identidades/T-002067.md), [T-002068](../../controle/identidades/T-002068.md)
+
+### I-000348
+
+**Três baús na plataforma** · Custódia
+
+Aelar atravessou sozinho, examinou a plataforma e recolheu os três baús trancados inteiros no Buraco Portátil. O conteúdo não foi apurado. O peso e os sons não autorizam saldo monetário.
+
+[Transcrição, linhas 15734 a 15849](transcricoes/cp1-01/transcricao.md#L15734-L15849) · [Registro](../../controle/identidades/I-000348.md)
+
+**Mensagens de origem** [T-002069](../../controle/identidades/T-002069.md), [T-002070](../../controle/identidades/T-002070.md)
+
+### I-000349
+
+**Demais objetos da plataforma** · Espólio sem avaliação
+
+No mesmo recolhimento entraram estátua de ébano, espada longa com joias, bainha incrustada, vela, candelabro de bronze, caixa vermelha com colar de ouro e esmeraldas, cajado, espada larga, correia de prata e tubo de marfim com pergaminho e varinha. Aelar manteve o Buraco Portátil separado da mochila e voltou com a estatueta.
+
+[Transcrição, linhas 15734 a 15849](transcricoes/cp1-01/transcricao.md#L15734-L15849) · [Registro](../../controle/identidades/I-000349.md)
+
+**Mensagens de origem** [T-002069](../../controle/identidades/T-002069.md), [T-002070](../../controle/identidades/T-002070.md)
+
+### I-000350
+
+**O baú da ilha** · Busca limitada
+
+De volta à Grande Câmara, Aelar tomou a vassoura emprestada. Na ilha, escolheu 20 em Procurar, total 33. A inspeção não excluiu toda armadilha mágica ou complexa. O baú continuou fechado.
+
+[Transcrição, linhas 15850 a 15951](transcricoes/cp1-01/transcricao.md#L15850-L15951) · [Registro](../../controle/identidades/I-000350.md)
+
+**Mensagens de origem** [T-002071](../../controle/identidades/T-002071.md), [T-002072](../../controle/identidades/T-002072.md), [T-002073](../../controle/identidades/T-002073.md), [T-002074](../../controle/identidades/T-002074.md)
+
+### I-000351
+
+**Quarto baú, harpa e cobre** · Custódia e leitura contextual
+
+A resolução da fala transcrita como “molde” registra o baú da ilha inteiro, harpa dourada de cerca de 75 kg e 983 peças de cobre no Buraco Portátil. Aelar devolveu a vassoura e adiou a avaliação. Não houve partilha.
+
+[Transcrição, linhas 15952 a 16014](transcricoes/cp1-01/transcricao.md#L15952-L16014) · [Registro](../../controle/identidades/I-000351.md)
+
+**Mensagens de origem** [T-002075](../../controle/identidades/T-002075.md), [T-002076](../../controle/identidades/T-002076.md)
+
+### I-000352
+
+**Apresentação aos guias e troféus** · Custódia
+
+Aelar apresentou Udalaag a Gastar e Aberith. Os guias ficaram com os espinhos disparados pela mantícora e as escamas negras recolhidas após o combate. Os escudos foram mencionados como prova possível, sem nova coleta.
+
+[Transcrição, linhas 16015 a 16121](transcricoes/cp1-01/transcricao.md#L16015-L16121) · [Registro](../../controle/identidades/I-000352.md)
+
+**Mensagens de origem** [T-002077](../../controle/identidades/T-002077.md), [T-002078](../../controle/identidades/T-002078.md)
+
+### I-000353
+
+**De volta ao Plano Material** · Fato jogado
+
+Aelar tomou a mão de Udalaag e conduziu os sete pela ponte até a torre em Derideth. O tesouro permaneceu no Buraco Portátil. Udalaag atravessou livre, como amigo.
+
+[Transcrição, linhas 16122 a 16232](transcricoes/cp1-01/transcricao.md#L16122-L16232) · [Registro](../../controle/identidades/I-000353.md)
+
+**Mensagens de origem** [T-002079](../../controle/identidades/T-002079.md), [T-002080](../../controle/identidades/T-002080.md)
+
+## Noite do regresso · Arredores de Iversham
+
+### I-000354
+
+**Aviso à aldeia** · Comunicação e perspectiva
+
+Aelar mandou Gastar e Aberith adiante para comunicar a morte do dragão e explicar a presença de Udalaag. Os dois partiram com os troféus. Tae ainda esperava notícias do pai. Thilvara falou da necessidade de um sacerdote poderoso para devolver a visão a Udalaag. Nenhuma cura da cegueira ocorreu.
+
+[Transcrição, linhas 16233 a 16343](transcricoes/cp1-01/transcricao.md#L16233-L16343) · [Registro](../../controle/identidades/I-000354.md)
+
+**Mensagens de origem** [T-002081](../../controle/identidades/T-002081.md), [T-002082](../../controle/identidades/T-002082.md)
+
+### I-000355
+
+**A pergunta de Unnis Mavin** · Marco de continuidade
+
+Os guias voltaram com a prefeita e dois homens armados. Unnis pediu que Aelar confirmasse se os ataques haviam terminado. Conteve os homens ao notarem Udalaag e referiu-se ao prisioneiro libertado. Aelar ainda não respondeu. Não houve entrada na aldeia, entrega da carta ou recompensa neste corte.
+
+[Transcrição, linhas 16233 a 16343](transcricoes/cp1-01/transcricao.md#L16233-L16343) · [Registro](../../controle/identidades/I-000355.md)
+
+**Mensagens de origem** [T-002081](../../controle/identidades/T-002081.md), [T-002082](../../controle/identidades/T-002082.md)

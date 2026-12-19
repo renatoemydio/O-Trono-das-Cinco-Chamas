@@ -49,4 +49,4 @@ Ordem física da [cópia autorizada](transcricoes/cp1-01/transcricao.md). Cada r
 
 ## CP3 — Ocorrências
 
-[Registro de 47 ocorrências](OCORRENCIAS.md), de [I-000266](OCORRENCIAS.md#i-000266) a [I-000312](OCORRENCIAS.md#i-000312). [Recibo documental](../../controle/operacoes/recibos/1221fb0102b88bea38b25c3fbd7c9abcd7ff3bed6220727798b4b4164deb38dd.json). O corte permanece antes da resposta de Aelar a Unnis Mavin. CP3 submetido a aceite.
+[Primeiro lote de 47 ocorrências](OCORRENCIAS.md), de [I-000266](OCORRENCIAS.md#i-000266) a [I-000312](OCORRENCIAS.md#i-000312). [Recibo documental](../../controle/operacoes/recibos/1221fb0102b88bea38b25c3fbd7c9abcd7ff3bed6220727798b4b4164deb38dd.json). O corte permanece antes da resposta de Aelar a Unnis Mavin. Segundo lote até [I-000355](OCORRENCIAS.md#i-000355). [Recibo do segundo lote](../../controle/operacoes/recibos/eebe5b9d4b2f6b809e326634de2b53c1bb893a7a7390fd5f605765776c098f49.json). Total de 90 ocorrências. CP3 submetido a aceite.
