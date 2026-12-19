@@ -405,11 +405,11 @@
       "ordinal": 9,
       "properties": {
         "Classe": "Sessões",
-        "Conferência": "SES-000005/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000006/abertura; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "SES",
-        "Próximo disponível": "6",
+        "Próximo disponível": "7",
         "Situação": "Livre",
-        "Último emitido": "5"
+        "Último emitido": "6"
       },
       "raw_values": null,
       "property_values": {},
@@ -526,6 +526,28 @@
             "Próximo disponível": "6",
             "Situação": "Livre",
             "Último emitido": "5"
+          }
+        },
+        {
+          "cause": "SES-000006/abertura",
+          "author": "Mestre — O Trono das Cinco Chamas",
+          "authorization": "Autorização expressa do árbitro humano Renato em 19/12/2026: concluir preparação localizada, conferir CP9, CP10, CP11, vínculo e prontidão e iniciar a sessão 6.",
+          "expected_commit": "4e1f00135e8deefc371e30ca479700299d58eafb",
+          "before": {
+            "Classe": "Sessões",
+            "Conferência": "SES-000005/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "SES",
+            "Próximo disponível": "6",
+            "Situação": "Livre",
+            "Último emitido": "5"
+          },
+          "after": {
+            "Classe": "Sessões",
+            "Conferência": "SES-000006/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "SES",
+            "Próximo disponível": "7",
+            "Situação": "Livre",
+            "Último emitido": "6"
           }
         }
       ]
