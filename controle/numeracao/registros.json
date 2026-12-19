@@ -16,11 +16,11 @@
       "ordinal": 1,
       "properties": {
         "Classe": "Ocorrências",
-        "Conferência": "SES-000005/encerramento/cp3/lote-02; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000006/encerramento/cp3/lote-01; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "I",
-        "Próximo disponível": "356",
+        "Próximo disponível": "389",
         "Situação": "Livre",
-        "Último emitido": "355"
+        "Último emitido": "388"
       },
       "raw_values": null,
       "property_values": {},
@@ -159,6 +159,28 @@
             "Próximo disponível": "356",
             "Situação": "Livre",
             "Último emitido": "355"
+          }
+        },
+        {
+          "cause": "SES-000006/encerramento/cp3/lote-01",
+          "author": "Mestre",
+          "authorization": "Renato, 19/12/2026 — Aprovado. Pode prosseguir para o CP3.",
+          "expected_commit": "ad70897df673378c5304c5511ff9927a02d3fc9b",
+          "before": {
+            "Classe": "Ocorrências",
+            "Conferência": "SES-000005/encerramento/cp3/lote-02; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "I",
+            "Próximo disponível": "356",
+            "Situação": "Livre",
+            "Último emitido": "355"
+          },
+          "after": {
+            "Classe": "Ocorrências",
+            "Conferência": "SES-000006/encerramento/cp3/lote-01; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "I",
+            "Próximo disponível": "389",
+            "Situação": "Livre",
+            "Último emitido": "388"
           }
         }
       ]
