@@ -159,3 +159,11 @@ Reavaliar oferta, ritmo, diversidade e interesse conforme [condução adaptativa
 | Exposição nova | [Processos em curso](../nucleos/PROCESSOS-DA-CAMPANHA.md#revisão-temporal-da-sessão-04) e [atividade exterior](producao/unidades/IV-13-P05/06-BUSCAS-E-RETIRADA-SES-000004.md#atividade-exterior). Rever possibilidade de aviso, distância, risco, retirada e meios pertinentes. No interior da torre, no limiar planar ou em outro destino, recuperar o setor e conferir suas dependências antes de resolver o ato. |
 
 **Limite.** Não há impedimento de preparação à resposta imediata. A [condução adaptativa](CONDUCAO-ADAPTATIVA.md) exige reavaliar ritmo e meios se a situação mudar, em particular se a companhia se dividir. Considerar as oportunidades que os agentes têm razão para oferecer antes de uma saída, mesmo sem pergunta. Manter em sigilo o que o personagem não alcançou. Se uma escolha exigir matéria indispensável ainda sem cobertura, preservar a decisão e o instante e avisar apenas sobre o ato afetado. A abertura de sessão depende de comando próprio.
+
+## Sessão 05 · Marco de retomada após a expedição
+
+Prevalece o encontro noturno nos arredores de Iversham sobre a preparação anterior do salão de São Chausle. Gastar e Aberith já voltaram com Unnis e dois homens armados. A prefeita conteve os homens diante de Udalaag e perguntou a Aelar se os ataques terminaram. Aguardar a resposta do jogador. Não repetir o aviso, presumir acolhida, entrar na aldeia ou passar à manhã.
+
+Antes de resolução dependente, conferir a progressão e os danos de Constituição do CP5, a condição de Udalaag e a custódia dos troféus. Manter disponíveis os compromissos com Tae e Savisoll e o acerto da expedição quando pertinentes. Não impor ordem de tratamento. O CP6 não abre nova sessão.
+
+[Consequências e fontes](../historico/SES-000005/CONSEQUENCIAS-CP6.md) · [Última ocorrência](../historico/SES-000005/OCORRENCIAS.md#i-000355)

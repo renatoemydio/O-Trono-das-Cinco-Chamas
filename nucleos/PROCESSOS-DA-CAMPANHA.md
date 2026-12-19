@@ -225,3 +225,11 @@ Na continuidade temporal, partir dos últimos fatos próprios de cada processo e
 A revisão de [N1](../aventuras/submontanha/N1.md#revisão-temporal-da-sessão-04) consome a chegada prevista na chave 12 e a oportunidade local de interrogatório. A reação de Essra não transmitiu ordem aos depósitos de Hlethvagi e Laurog nem aviso ao complexo 48. Não há demanda que justifique reposição adicional por essa retirada. Alauneth e Nester não identificaram intrusão no próprio setor. Thearyn não obteve acesso aos grimórios da companhia. Sem contato, Spadreera não assumiu nova guarda. A soltura de Maith não passou pelos intermediários de 68A–K. Não houve ordem, comprador, trânsito de prisioneiro ou meio novo de libertação para Aragauthos. Preservar os limites de circulação entre níveis, Porto e Colinas.
 
 Os [relógios das secundárias e a conferência das demais unidades](../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md#unidades-locais-e-submontanha) continuam nas respectivas aventuras. As próximas verificações partem de cada fato acima, mesmo antes do próximo encerramento se alguma ação depender dele.
+
+## Sessão 05 · C14, P05 e informação em Iversham
+
+Na noite do regresso, cessou a causa dos ataques pessoais de Storamere por sua destruição no palácio. O aviso dos guias chegou a Unnis. A intervenção dela conteve os homens presentes. Não se estabeleceu divulgação geral, reconhecimento formal, retomada da pesca ou recompensa. O efeito econômico anterior não se repete nem se desfaz automaticamente.
+
+Q9 continua dependente de notícia, decisão de quem fornece, carga, transporte e entrega. Nenhuma comunicação a Meron ou quitação de Nab foi demonstrada pela volta da companhia. Não há transmissão automática a agentes afastados. Em eventual CP11, partir destes efeitos já registrados e conferir somente o que tiver causa e intervalo próprios. Não deslocar outro processo por simples mudança de sessão.
+
+[Consequências e fontes](../historico/SES-000005/CONSEQUENCIAS-CP6.md) · [Última ocorrência](../historico/SES-000005/OCORRENCIAS.md#i-000355)

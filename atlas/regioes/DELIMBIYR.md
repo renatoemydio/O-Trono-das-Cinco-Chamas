@@ -173,3 +173,13 @@ A direção da corrente é compatível com a indicação de Nab. A companhia nã
 | Braço da torre | A partir do vau, cerca de 4,5 km de margem para oeste, contra a corrente. Dois primeiros quilômetros de raízes e leito baixo, depois terreno alternado de lama e elevações até a margem sul subir na vizinhança das ruínas. O braço tem 7,5 m de largura junto à ponte. A torre e o início do vão estão na margem elevada do mesmo lado. A outra margem não traz fundações. Esses detalhes não eram conhecidos por medida do grupo. |
 
 A extensão pela margem entre o vau e a elevação da torre é uma medida de preparação. A saída direta desde São Chausle continua sem trilha comprovada. A posição relativa acima permite orientar uma exploração sem transformar a torre em destino de todo caminho para oeste. [Indicação de Nab](../../historico/SES-000004/transcricoes/cp1-01/original.md#L8884-L8894) · [Origem e tratamento da torre](../../preparacao/producao/unidades/IV-13-P05/01-MATERIAL-E-ACESSO.md)
+
+## Sessão 05 · São Chausle, torre e passagem percorrida
+
+A crônica foi localizada no mosteiro. Thorek reconheceu pedra reaproveitável e indicou proteger o acervo pelo telhado. O estado dos alicerces sob o entulho continua incerto. O grupo voltou pelo caminho conhecido e acompanhou o riacho. Cinco minutos de busca mágica em 180 m no canal não excluem outras áreas nem esclarecem o destino do desaparecido.
+
+Na torre, a terra apresentava cortes e o piso superior cedeu. O grupo destruiu a mancha visível de gosma e venceu o pudim. Permanece desconhecido para os exploradores o que foi retirado da escavação. A continuação da ponte foi observada pela gema, testada e percorrida nos dois sentidos. Seis foram ao palácio e sete voltaram. A travessia não estabelece taxa de conversão entre planos nem torna a ponte visível para todos.
+
+Na saída, as runas do alinhamento estavam descarregadas. A duração da desativação das barreiras pelo amuleto não foi fixada. Os livros protegidos não sofreram a reação em cadeia cogitada. Não presumir acesso permanente, colapso ou remoção de todos os perigos.
+
+[Consequências e fontes](../../historico/SES-000005/CONSEQUENCIAS-CP6.md) · [Última ocorrência](../../historico/SES-000005/OCORRENCIAS.md#i-000355)

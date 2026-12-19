@@ -34,3 +34,11 @@ O [índice do Atlas](../INDICE-PERSONAGENS-CENTRAIS.md) localiza o cadastro dest
 **Arbitragem reservada de 22 e 23.** Na véspera da conversa, Storamere se manifestou ao sobrevoar o pântano, no campo de visão de Savisoll. O monge divisou a forma escura à distância. O fato de estar com Freton não demonstra que o outro olhou a tempo. A identificação que o depoente arriscou vem da tradição. A passagem não lhe permitiu distinguir o indivíduo por traço pessoal. A declaração sobre nunca ter morrido continua distinta do que foi visto. Este juízo resolve a iniciativa do agente e a base sensorial do relato, sem acrescentar prova aos viajantes.
 
 O voo da véspera não mostrou uma companhia que só partiu de Iversham na manhã seguinte. Até a interrupção não houve identificação dos seis por Storamere, comunicação do diálogo ao palácio ou ordem motivada pela presença deles. O fantasma continua ativo. Não sofreu derrota que disparasse rejuvenescimento e sua condição de permanência não mudou. A posição de um avistamento passado não fixa a do momento seguinte. [Dossiê e limites](../../preparacao/producao/unidades/IV-12-CENTRAIS/02-DOSSIES-E-IDENTIDADES.md#storamere) · [Situação local](../../aventuras/primarias/P05.md#revisão-temporal-da-sessão-04) · [Revisão do CP11](../../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Sessão 05 · Destruição no interior do palácio
+
+ATL-000012. A declaração de Storamere sobre casas, camponeses e sobreviventes vincula o dragão aos ataques. O segundo orbe de Aelar o destruiu dentro do palácio (I-000319 e I-000327). A condição terminal de [P05](../../aventuras/primarias/P05.md) foi satisfeita. Cessar a atuação e as manifestações do mesmo agente. Não iniciar rejuvenescimento, nova contagem de dias ou segunda premiação. A névoa desapareceu sem deixar cabeça. A vitória não identifica cada vítima nem resolve a investigação de Tae.
+
+A crônica atribui a construção a Leashadram. As falas dos guardiões sobre meio-irmão e pai divergem. Preservar os relatos em seus contextos. Não inferir genealogia nova da última pergunta de Derim.
+
+[Consequências e fontes](../../historico/SES-000005/CONSEQUENCIAS-CP6.md) · [Última ocorrência](../../historico/SES-000005/OCORRENCIAS.md#i-000355)

@@ -464,3 +464,9 @@ Thorek e Thilvara deixaram as montarias que possuíam em [Águas Profundas](../.
 Thorek passa de Combatente 3 a 6 e Thilvara de Feiticeira 5 a pelo menos 7. Os valores com ≥ são pisos. Os guias e Tae conservam seus vínculos temporários. Não projetar esses avanços sobre os encontros já resolvidos. Antes de nova arbitragem dependente, completar as escolhas de progressão e recalcular os blocos com as perdas abaixo.
 
 Preservar o dano de Constituição de Thilvara (1), Tae (2), Gastar (1) e Thorek (3), inclusive as perdas omitidas no último quadro de PV. Conferir linhas 8877–8886, 10834, 11148, 12789–12790 e 16221–16222 do original. Cura ordinária de PV não repara esse dano. Thilvara usou 17 cargas de Mísseis Mágicos e uma de Velocidade, restando 33 e 49. Sem descanso presumido, alteração de tempo ou quitação da dívida.
+
+## Sessão 05 · Companhia após a travessia
+
+Thilvara leu a crônica, participou da verificação da ponte e recebeu de volta a vassoura. Thorek recuperou o machado. A conversa íntima de Thilvara e Aelar sobre a lira e a vigília pertence aos dois. A conversa de Tae com Aelar no acampamento não equivale a consentimento de Thilvara nem a conversa já ocorrida entre as duas. Tae continua à espera de notícias do pai. As curas não eliminam as perdas registradas no CP5. Não repetir créditos ou resolver escolhas de Aelar.
+
+[Consequências e fontes](../../historico/SES-000005/CONSEQUENCIAS-CP6.md) · [Última ocorrência](../../historico/SES-000005/OCORRENCIAS.md#i-000355)

@@ -60,3 +60,7 @@ A conferência partiu da revisão 178. A prévia foi calculada sobre a 219 e os 
 ## CP5 — Aprovado e aplicado
 
 [Prova do CP4 e apuração preliminar](PREVIA-CP5.md) · [Recibo documental](../../controle/operacoes/recibos/209ec4c78b7e4838fac296f969c50f052885f9973f4b0ab3a1f5da221a35011b.json). [Conciliação definitiva](CONCILIACAO-FICHA-CP5.md) e [RC-002](../../governanca/atos/rc-002-experiencia-integral.md). Ficha relida na revisão 227. Não repetir os lançamentos do CP4.
+
+## CP6 — Consequências e pendências
+
+Renato aprovou o CP5 e autorizou o CP6 em 18/12/2026. [Registro das consequências](CONSEQUENCIAS-CP6.md) · [Recibo documental](../../controle/operacoes/recibos/e3b0b487af4f212fba9f2884fe37bbab9771636f00a2acc3d73de74df369c9e0.json). Sessão em encerramento, aguardando aceite do CP6. A resposta a Unnis continua com o jogador.
