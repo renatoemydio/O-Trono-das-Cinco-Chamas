@@ -19,3 +19,9 @@ O [índice do Atlas](../INDICE-PERSONAGENS-CENTRAIS.md) localiza o cadastro dest
 ## Revisão temporal da Sessão 04
 
 **Conhecimento no posto em 23 de Uktar.** O [informe da ronda encerrada no dia 22](../../nucleos/PROCESSOS-DA-CAMPANHA.md#frentes-locais) chegou a Urgreth. Ele conhece o movimento observado no ramal e na estrada até o regresso da dupla. Não conhece por esse meio as posições posteriores dos viajantes nem a identidade da companhia. Nova presença na estrada exige outra saída. [Aplicação a P11](../../aventuras/primarias/P11.md#revisão-temporal-da-sessão-04) · [Revisão do CP11](../../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 05
+
+**Posto · 25 de Uktar.** Urgreth recebeu ali a dupla da [ronda de 24 e 25](../../aventuras/primarias/P11.md#revisão-temporal-da-sessão-05). Sabe que não encontraram alvo isolado no percurso. Não infere segurança geral nem conhece o paradeiro da companhia. Conservou os dois no posto no regresso, sem destacar mensageiro para Obould.
+
+[Revisão do CP11](../../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)

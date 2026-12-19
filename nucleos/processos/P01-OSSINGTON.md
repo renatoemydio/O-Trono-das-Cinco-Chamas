@@ -121,3 +121,11 @@ A apresentação à Torre, o estudo da Ordem e o pedido a Ossington têm destina
 4. **Vigília e dispersão.** O Cuco continuou evitando o posto onde fora enfrentado. As observações de Vesley não o localizaram. A busca anterior do hobyah segue encerrada. Saithnar não recebeu nova demanda da companhia. O relato de Lethra até o dia 21 é compatível com esses limites. Entre a visita e o corte não surgiu sinal que motivasse um despacho aos viajantes ou a Selarn. A rota de referência até Secomber, cerca de 50 km em três dias de marcha já observada, não permite atribuir aos dois dias seguintes uma viagem completa de ida e volta por esse meio. Não circular a notícia da Submontanha omitida na visita.
 
 A operação de Dyson permanece encerrada. A guarda, a apuração, a recuperação da aldeia e os contatos externos prosseguem por causas próprias. [Tarefas e correspondência](../../preparacao/TAREFAS-PONTUAIS-P01.md#revisão-temporal-da-sessão-04) · [Revisão do CP11](../../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 05
+
+**Ossington e Secomber · do fim de 23 ao regresso.** A visita de 21 continua sendo o último intercâmbio com a companhia. Em Secomber, Meron deu prioridade ao alimento quando a capacidade disponível não comportasse também material de reparo. A orientação vale para a próxima remessa pequena. Não garante transporte. Uma partida no dia 21 poderia já ter chegado, mas não houve prova de expedição que identifique tal carga. Os cerca de 50 km em três dias por trecho impedem completar nova ida e volta a pé no intervalo demonstrado.
+
+Arven manteve a proteção dos moradores e a separação dos bens de Murdows. Selarn manteve homens no posto da torre. Yellis e Zarn distinguiram no cotejo quem presenciou os atos e quem apenas repetiu relatos. Preservados os originais, sem identificação conclusiva de correspondentes, sentença sobre Henwen ou segunda remessa a Khelben. Os Observadores seguem a orientação local de Lethra. Vesley mantém a vigia e o Cuco evita o lugar. Sem novo contato do hobyah, demanda a Saithnar ou motivo para reabrir a operação de Dyson. [Diligências](../../preparacao/TAREFAS-PONTUAIS-P01.md#revisão-temporal-da-sessão-05)
+
+[Revisão do CP11](../../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)

@@ -100,3 +100,11 @@ O relato de Lethra sobre o Cuco não constitui encontro ou notícia de paradeiro
 | Durnan, Maith, Elsbeth e oficina | Diligências e prazos distintos revistos no [Atlas da cidade](../atlas/AGUAS-PROFUNDAS.md#revisão-temporal-da-sessão-04). | Só novo contato permite receber notícia. Conferir competência e quitação da folha, provisões e entrega real quando pertinentes. |
 
 Os contatos em Iversham, o serviço dos guias, a guarda dos animais e as buscas prosseguem em [P05](../aventuras/primarias/P05.md#revisão-temporal-da-sessão-04). Não abrir um segundo relógio aqui. [Revisão do CP11](../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 05
+
+Partir das providências já cumpridas no dia 23. A [prioridade de abastecimento](../nucleos/processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-05) em Secomber não vale por expedição. Os registros permanecem nos locais de guarda. Sem portador novo, não repetir a remessa do depoimento, a devolução das notas ou a atuação de Thilvara junto à Ordem. Nenhum ensino ou transcrição de magia se completou pela passagem do tempo.
+
+A conferência da despensa terminou. Pagamento, encomenda e recebimento têm marcos próprios no [Atlas urbano](../atlas/AGUAS-PROFUNDAS.md#revisão-temporal-da-sessão-05). Para a correspondência de São Chausle, guias, animais e busca, consultar [P05](../aventuras/primarias/P05.md#revisão-temporal-da-sessão-05) sem abrir segunda contagem.
+
+[Revisão do CP11](../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)

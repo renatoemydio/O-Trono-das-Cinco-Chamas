@@ -13,3 +13,11 @@ Estado documental condicional. Último marco efetivamente processado: nenhum com
 **NUC-000002 · resposta ainda sem alvo comunicado em 23 de Uktar de 1372 CV.** Desde a [revisão anterior](../../historico/SES-000003/CONTINUIDADE-TEMPORAL-CP11.md), três vias mereceram exame. O circuito de Selarn e Khelben recebeu o depoimento e os manuscritos. Correspondentes de Elturel souberam da investigação de Leosin. Nab e Unnis ouviram a pergunta de Aelar sobre abastecimento. [Audiência](../../historico/SES-000004/OCORRENCIAS.md#i-000215) · [Carta](../../historico/SES-000004/OCORRENCIAS.md#i-000226) · [Entrevistas](../../historico/SES-000004/OCORRENCIAS.md#i-000238)
 
 Nenhum desses destinatários integra, pelo fato de ter recebido a notícia, a cadeia de comando de [P08](../../aventuras/primarias/P08.md). Os preparativos de Mondath respondem a necessidades locais. A observação das defesas da vila não identificou a companhia nem trouxe ao comando o trabalho do investigador. Mantida a iniciativa local, sem ordem R1, R2 ou R3, despesa, perseguidor ou alvo transferido entre frentes. Reabrir pela primeira comunicação efetivamente recebida, com fonte, identificação, decisão e tempo de execução próprios. [Revisão do CP11](../../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 05
+
+**NUC-000002 · vigilância dos gatilhos.** Entre 23 de Uktar e o regresso, o informe recebido por Mondath trata de [uma via de saída](../../aventuras/primarias/P02.md#revisão-temporal-da-sessão-05). Não identifica a companhia nem o trabalho de Leosin. O aviso que os guias levaram à prefeita tem conteúdo e destinatária locais. Não há portador de lá para o comando. Os contatos anteriores de Khelben e Meron não mudaram de destinatário.
+
+Sem atribuição da ameaça a um alvo e sem ordem, R1, R2 e R3 permanecem condicionadas. Nenhuma perseguição, remuneração ou transferência de efetivo. Conferir o conteúdo recebido antes de decidir uma reação, inclusive se o contato futuro for direto.
+
+[Revisão do CP11](../../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)

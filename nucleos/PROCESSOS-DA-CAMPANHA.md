@@ -233,3 +233,42 @@ Na noite do regresso, cessou a causa dos ataques pessoais de Storamere por sua d
 Q9 continua dependente de notícia, decisão de quem fornece, carga, transporte e entrega. Nenhuma comunicação a Meron ou quitação de Nab foi demonstrada pela volta da companhia. Não há transmissão automática a agentes afastados. Em eventual CP11, partir destes efeitos já registrados e conferir somente o que tiver causa e intervalo próprios. Não deslocar outro processo por simples mudança de sessão.
 
 [Consequências e fontes](../historico/SES-000005/CONSEQUENCIAS-CP6.md) · [Última ocorrência](../historico/SES-000005/OCORRENCIAS.md#i-000355)
+
+## Revisão temporal da Sessão 05
+
+**Mestre · intervalo posterior ao fim da tarde de 23 de Uktar de 1372 CV.** O dia 25 foi alcançado antes da travessia. Os atos fora de cena abaixo são julgamentos da continuidade até a noite do regresso. Nenhum pressupõe dias materiais adicionais. O [estado anterior](#revisão-temporal-da-sessão-04) e os efeitos locais do CP6 acima limitam o que cada agente pôde saber.
+
+### Circulação e abastecimento
+
+| Frente | Resultado no corte |
+| --- | --- |
+| A1–A3 | O [reconhecimento a pé](../aventuras/primarias/P02.md#revisão-temporal-da-sessão-05) voltou a Mondath. A informação mudou a preferência de transporte, sem reunir as escoltas ou identificar Leosin. |
+| A4 e Q9 | Nab não prometeu embarque depois do contato de 22. A notícia recebida por Unnis ainda não chegou aos fornecedores e não põe barcos na água. Meron conserva separadas a estimativa e a falta que depende do estoque real. Não impor déficit de 27 kg, frete ou quitação. Selebon e Frume não receberam carga identificada ou pedido de escolta por essa via. [P04](../aventuras/primarias/P04.md) |
+| A5–A6 | Ventura manteve a recepção ordinária em Carnath. Sem manifesto desta carga, não houve desvio para o pântano nem alarme a Borngray. Snapjaw conserva as queixas entre os seus. Pharblex não alterou a guarda por notícia do rio. |
+| A7–A8 | Talis não recebeu proposta que justificasse expor os contatos ou operar a passagem. Sem carga discriminada para Blagothkus, não se iniciou voo. [Q8](processos/Q8.md#revisão-temporal-da-sessão-05) |
+
+### Frentes locais e testemunhos
+
+- **C09 · P01.** [Mantimentos, guarda e apuração](processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-05) prosseguem sem novo correio. [Tarefas](../preparacao/TAREFAS-PONTUAIS-P01.md#revisão-temporal-da-sessão-05) independem do retorno.
+- **C08 · P03.** Felga manteve separadas as cobranças. Axom preservou a intermediação. A guarda ainda não obteve convergência que localize o refúgio. Sem repetição da feira ou substituição do governo.
+- **C14 · P05.** Ao [resultado do CP6](#sessão-05--c14-p05-e-informação-em-iversham) acrescentam-se os [atos independentes](../atlas/ELENCOS-E-IMPLANTACOES.md#revisão-temporal-da-sessão-05). A busca frustrada não encerrou a questão familiar. Q11 permanece terminal. Não há segunda retração do abastecimento.
+- **C07 · P09.** A necessidade de comida manteve a alternância das saídas sob Yarrack, que conserva a chave. Ulfe preservou a custódia dos cativos. Sem resgate pago, ordem de retirada ou ligação nova entre oficina e lago. A fase de uma patrulha depende de sua saída real.
+- **C27 · P11.** O inverno próximo mantém a pressão sobre abrigo e mão de obra. A [ronda](../aventuras/primarias/P11.md#revisão-temporal-da-sessão-05) retornou a Urgreth. O informe não chegou a Obould e não explica por si os desaparecimentos.
+
+### Decisões e custódias
+
+| Frente | Resultado no corte |
+| --- | --- |
+| P08 · B1 e B5 | Os destinatários da correspondência não receberam mandato para deliberar. Sem convocação ou [resposta dirigida](processos/RESPOSTAS-B5.md#revisão-temporal-da-sessão-05). |
+| P10 · B2 | Maccath preservou as observações sobre os textos sob controle de Arauthator. Sem transmitir posição à Irmandade, não obteve saída por esse meio. Nenhuma contratação de Lerustah nem jornada marítima iniciada. |
+| P12 · B3 | Varram mantém a peça. Sem furto ou pista para uma viagem à tumba. Ilda, Diderius e os ocupantes não receberam aviso local. |
+| P13 · B4 | Neronvain preservou o segredo da guarda e a pressão por informação. Sem adesão de Galin ou nova instrução aos guardas dos cativos. Chuth conserva iniciativa própria. |
+| P14 | Iskander não encontrou canal seguro para se expor. Jorgen continua julgando autêntica a peça de estudo. Sem fuga anunciada, pedido expedido ou transferência da peça de Galvan. |
+| P15 · B6 e B8 | Nenhuma proposta chegou aos cinco interlocutores. A delegação não recebeu mandato de viagem a Thay. As competências de Hezass permanecem distintas. |
+| P16 | A [instrução do piloto](processos/IMPLANTACAO-E-CAIXA.md#revisão-temporal-da-sessão-05) avançou sem entrega. A guarda do chifre, a separação das peças e a falta de lugar habilitado mantêm a [passagem suspensa](processos/PETICAO-E-PASSAGEM.md#revisão-temporal-da-sessão-05). |
+
+### Submontanha
+
+Em N1 a chegada da chave 12 e a oportunidade de interrogatório já ocorreram. Essra não ganhou por esse ato novo acesso à companhia. Sem pedido ou retirada adicional nos pontos 25, 36B e 42B que justifique reposição. O complexo 48 não recebeu alarme. Alauneth e Nester não identificaram intrusão. Thearyn segue sem acesso aos grimórios e Spadreera não assumiu nova guarda. O contato urbano de Maith não passou pelos intermediários de 68A–K. Não houve novo comprador, trânsito de prisioneiro ou meio de libertar Aragauthos. Nenhuma dessas ocorrências atravessou a separação entre setores por simples decurso de tempo.
+
+[Revisão do CP11](../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)

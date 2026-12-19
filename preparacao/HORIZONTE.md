@@ -167,3 +167,11 @@ Prevalece o encontro noturno nos arredores de Iversham sobre a preparação ante
 Antes de resolução dependente, conferir a progressão e os danos de Constituição do CP5, a condição de Udalaag e a custódia dos troféus. Manter disponíveis os compromissos com Tae e Savisoll e o acerto da expedição quando pertinentes. Não impor ordem de tratamento. O CP6 não abre nova sessão.
 
 [Consequências e fontes](../historico/SES-000005/CONSEQUENCIAS-CP6.md) · [Última ocorrência](../historico/SES-000005/OCORRENCIAS.md#i-000355)
+
+## Revisão temporal da Sessão 05
+
+O [marco do CP9](../historico/SES-000005/MARCO-RETOMADA-CP9.md) continua válido para a resposta de Aelar. Para sua progressão prevalece a [consolidação do CP10](../historico/SES-000005/RECIBO-ENCERRAMENTO-CP10.md), revisão 233, sobre a posição intermediária do CP5. Preservar as perdas e os compromissos em aberto.
+
+Há [preparação localizada a fazer](ENCAMINHAMENTO-CONTINUIDADE-SES-000005.md) antes dos atos que dependam dos blocos atualizados e das condições de transição após a expedição. O encaminhamento não antecipa resposta, deslocamento, descanso ou nova sessão.
+
+[Revisão do CP11](../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)

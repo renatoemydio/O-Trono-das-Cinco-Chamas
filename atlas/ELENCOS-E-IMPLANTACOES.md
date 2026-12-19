@@ -339,3 +339,17 @@ Udalaag, meio-dragão cego, atribuiu a mutilação aos irmãos. Prometeu a Aelar
 Gaulmeth morreu em combate. Aelar executou Derim e Tellifar após estabilização e amarração. Registrar a rendição alegada por Tellifar e a condição indefesa dos dois. Preservar a relevância moral e a posição dos eventuais observadores sem alterar tendência, inventar reação ou difundir o acontecimento.
 
 [Consequências e fontes](../historico/SES-000005/CONSEQUENCIAS-CP6.md) · [Última ocorrência](../historico/SES-000005/OCORRENCIAS.md#i-000355)
+
+## Revisão temporal da Sessão 05
+
+**Mestre · atividade fora de cena.** Julgamentos a partir das posições de 23 de Uktar e dos [limites físicos da busca](../preparacao/producao/unidades/IV-13-P05/06-BUSCAS-E-RETIRADA-SES-000004.md). Não são depoimentos dos presentes no regresso.
+
+**Erlan Lorenorth.** Em 24, aproveitou a claridade para apoiar a parte cedida do fundo com a tábua do banco. Experimentou o peso junto à borda, onde ainda podia pisar no raso. A madeira aguentou, mas a água passou pela junta assim que o pano foi comprimido. Erlan aliviou o casco, voltou a prendê-lo junto à raiz e guardou o estojo seco sob o abrigo. A agulha de madeira de ponta escura permanece com ele. Não ganhou uma embarcação navegável.
+
+Em 25, tornou a esticar o forro claro na vara de montante, de frente para a entrada do remanso. Preferiu conservar a lona para abrigo e recolha de água. Voltou aos covos ao alcance e repartiu o pouco peixe disponível. Consumiu parte da água de chuva já recolhida. Continua vivo e móvel no ilhote, com frio e fome. Não partiu nem recebeu socorro. Não sabe da carta. A conservação do bote cede à necessidade de sair em segurança. Ao próximo intervalo relevante reavaliar a água restante, alimento, umidade, abrigo, corrente e exposição efetiva. A intenção de avisar sobre a raiz depende de ouvir ou avistar alguém.
+
+**Antes da entrada no palácio.** Depois do voo de 22, Storamere preferiu aguardar uma indicação de rivais a repetir uma varredura sem alvo sobre margens pouco frequentadas. Gaulmeth deu precedência a servir o pai perto dele. Sem notícia da atividade dos monges nem ordem de atravessar, não foi procurar sobreviventes. Nenhum deles soube da conversa no mosteiro por esse meio. A partir da entrada prevalecem os encontros jogados. Encerradas as iniciativas pessoais com os respectivos desfechos.
+
+**Moradores.** Com a partida da companhia, Freton e Savisoll separaram o material de leitura a resguardar das partes danificadas do mosteiro. Não houve reparação nem resposta do sacerdote. Nab conservou a cautela com saídas isoladas e não se aventurou sozinho atrás de Erlan. Ignora a avaria. O relato do regresso alcançou as pessoas identificadas no [marco da cena](../historico/SES-000005/MARCO-RETOMADA-CP9.md). Não lhe atribuir circulação geral.
+
+[Revisão do CP11](../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)

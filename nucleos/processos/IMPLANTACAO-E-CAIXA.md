@@ -25,3 +25,11 @@ Na primeira parte do intervalo, os responsáveis pela obra submeteram a cotaçã
 No exame de Uktar o administrador recusou liberar a mobilização conjunta. Para o piloto exigiu delimitar o trecho acessível e comparar a pedra útil na saída e na chegada. Manteve em separado a comprovação de captação. Uma vazão calculada para a equipe inteira não substitui medição em dias distintos, autorização de uso e verificação da água já necessária no lugar. **Efeito no prazo** — perdeu-se a possibilidade de cumprir a faixa inicial das fundações pelo calendário de ensaio. T+113 não equivale a 113 dias úteis de obra.
 
 **Posição no corte.** Preservado o depósito inicial de 65.000 PO para prospecção, sem segundo crédito, baixa arbitrária ou conversão dos compromissos em numerário. Sem lote recebido, fundação medida, serviço do chifre contratado ou aceite de mobilização. O próximo resultado depende de inspeção, acesso e transporte do piloto. Se falhar, recotar o trecho ou suspender a parcela. Medir a duração produtiva somente pela execução. [Condições da obra](../../preparacao/producao/unidades/IV-13-P16/01-IMPLANTACAO-E-CIRCULACAO.md) · [Rubricas e limites](../../preparacao/concepcao/07/consolidacao/03-VIABILIDADE-MATERIAL-E-INTERVENCAO.md) · [Revisão do CP11](../../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 05
+
+**NUC-000003 · prospecção em curso.** Após a consulta de 23 de Uktar, o administrador restringiu a instrução do piloto ao primeiro trecho acessível. Pediu aos responsáveis pela medição que separem na relação a pedra aproveitável na origem, a recebida e a rejeitada. A associação limita a oferta ao que pode entregar na pedreira. Como ninguém assumiu a perda no caminho, ele reteve a autorização de saída. A comparação ainda exige percurso disponível, transporte aceito, lote e duas medições. Não se contou um dia de fundação.
+
+Até a noite do regresso, a verificação da água continua dependente de acesso, permissão e observações em dias próprios. O depósito inicial de 65.000 PO permanece a referência da prospecção. Sem liberação adicional, nova baixa, entrega ou aceite de obra. Galvan exige destinatário definido antes de pôr o chifre em trânsito. Conferir risco, preço e responsável antes de mobilizar a carga.
+
+[Revisão do CP11](../../historico/SES-000005/CONTINUIDADE-TEMPORAL-CP11.md)

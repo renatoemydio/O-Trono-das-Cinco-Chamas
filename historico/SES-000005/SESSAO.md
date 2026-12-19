@@ -93,4 +93,6 @@ Em 19/12/2026, Renato respondeu “Aprovado” à apresentação da [proposta do
 
 ## CP11 — Continuidade temporal
 
-**Pendente de autorização própria após o encerramento.** A revisão deverá conciliar os efeitos do [CP6](CONSEQUENCIAS-CP6.md) até o corte registrado, sem reaplicá-los.
+**Concluído.** Em 19/12/2026, após o fechamento comprovado no CP10, Renato respondeu “Autorizo” à solicitação específica do CP11. A [revisão](CONTINUIDADE-TEMPORAL-CP11.md) preserva o [instante do CP9](MARCO-RETOMADA-CP9.md), os efeitos do CP6 e a consolidação do CP10. Ficou registrado um [encaminhamento de preparação](../../preparacao/ENCAMINHAMENTO-CONTINUIDADE-SES-000005.md) para os atos que dependerem dele. Nenhuma outra sessão foi aberta.
+
+[Recibo documental do CP11](../../controle/operacoes/recibos/ae395104850f5950dc99a5682f9f2c33f2e788d6b67ae9143d4962e63150773f.json)
