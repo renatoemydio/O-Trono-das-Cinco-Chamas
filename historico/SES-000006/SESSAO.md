@@ -57,4 +57,8 @@ Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho
 
 ## CP7 — Cópia documental
 
-[Cópia conferida no Drive](COPIA-CP7.md). Aguardando aceite do CP7 antes da auditoria do CP8.
+[Cópia conferida no Drive](COPIA-CP7.md). CP7 [aprovado](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/6f81a59890d886fd330fe6dc9939468e6a300a2e) em 19/12/2026. Renato respondeu “Aprovado. Pode prosseguir para o CP8.”
+
+## CP8 — Auditoria do encerramento
+
+[Provas, atualização da ficha e ressalvas](AUDITORIA-CP8.md). Revisão 248 já registra o 8º nível de Aelar. Aguardando aceite do CP8 antes do marco de retomada.
