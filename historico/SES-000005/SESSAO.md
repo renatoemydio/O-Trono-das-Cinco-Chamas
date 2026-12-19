@@ -55,4 +55,8 @@ Ordem física da [cópia autorizada](transcricoes/cp1-01/transcricao.md). Cada r
 
 [Conferência e proposta de conciliação](CONFERENCIA-FICHA-CP4.md) · [Recibo documental](../../controle/operacoes/recibos/ddaef7798300616228fb22dc5355404b8541d6ec07b6dd5e3bc6be2c11452291.json).
 
-A conferência partiu da revisão 178. A prévia foi calculada sobre a 219 e os campos atingidos foram conferidos novamente na 224. Nenhuma gravação mecânica foi executada. O CP4 aguarda aceite. Antes da aplicação, recuperar a revisão vigente, conferir intervenções posteriores e recalcular apenas as diferenças autorizadas. Manter os limites de duração da gema e a custódia sem partilha.
+A conferência partiu da revisão 178. A prévia foi calculada sobre a 219 e os campos atingidos foram conferidos novamente na 224. Aprovado por Renato. Correções aplicadas e relidas na revisão 226.
+
+## CP5 — Conciliação em andamento
+
+[Prova do CP4 e apuração preliminar](PREVIA-CP5.md) · [Recibo documental](../../controle/operacoes/recibos/209ec4c78b7e4838fac296f969c50f052885f9973f4b0ab3a1f5da221a35011b.json). Aguardando decisão sobre a experiência. Não repetir os lançamentos do CP4.
