@@ -31,4 +31,10 @@ A causa `SES-000005/abertura` registra a abertura documental. Preserva a ficha, 
 
 ## CP1 — Transcrição da sessão
 
-Em 18/12/2026, Renato solicitou o encerramento e autorizou a remoção das quatro assinaturas de imagem na [cópia do Histórico](transcricoes/cp1-01/transcricao.md). O original permanece intacto na Biblioteca. A [conferência](CONFERENCIA-CP1.md) registra a origem, os limites e o corte antes da resposta de Aelar a Unnis Mavin. Aguarda aceite do CP1.
+Em 18/12/2026, Renato solicitou o encerramento e autorizou a remoção das quatro assinaturas de imagem na [cópia do Histórico](transcricoes/cp1-01/transcricao.md). O original permanece intacto na Biblioteca. A [conferência](CONFERENCIA-CP1.md) registra a origem, os limites e o corte antes da resposta de Aelar a Unnis Mavin. **CP1 aprovado em 18/12/2026.** Renato respondeu “Aprovado. Pode prosseguir para o CP2.” à [importação conferida](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/17d783e44a25a2612b0f455432c5158a72b09127).
+
+## CP2 — Identidades das mensagens
+
+Ordem física da [cópia autorizada](transcricoes/cp1-01/transcricao.md). Cada registro identifica o autor pelo marcador, hora impressa, linhas e intervalos em bytes com fim exclusivo. Há hashes SHA-256 separados para a cópia e o original. O cabeçalho geral, o rodapé e os aceites externos ficam fora da sequência.
+
+- [Posições 1–76](../../controle/operacoes/recibos/d3b512b23a0233a14f0fab50e1a0bad0bdbdea9d9486625f96c025dd04937a81.json) · [T-001569](../../controle/identidades/T-001569.md) a [T-001644](../../controle/identidades/T-001644.md)
