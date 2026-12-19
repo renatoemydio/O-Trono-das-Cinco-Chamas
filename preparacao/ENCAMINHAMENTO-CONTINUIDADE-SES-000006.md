@@ -7,3 +7,7 @@ Reservado ao Mestre. Preparação localizada pendente. Campanha 1f5b0631-cee3-42
 3. Na [cidade](../atlas/AGUAS-PROFUNDAS.md), verificar ofertas reais, prazos, capacidade conjunta, contato entre viajantes e oportunidades perceptíveis. Preservar a encomenda original. Não prometer transporte, compra ou entrega. Se houver interesse em partir, confrontar a rota efetivamente escolhida com geografia, tempo, familiaridade e meios de retirada.
 4. Rever [P02](../aventuras/primarias/P02.md), [processos](../nucleos/PROCESSOS-DA-CAMPANHA.md) e alternativas próximas conforme [condução adaptativa](CONDUCAO-ADAPTATIVA.md). Verificar escala, risco, recursos e sinais pelo grupo real. Não sincronizar acontecimentos com a chegada, mudar estatísticas fixadas, escolher o rumo ou mover informação reservada para a cena. Não criar outra primária por este encaminhamento.
 5. Executar o ciclo de preparação pertinente após comando próprio. Registrar cobertura e lacunas antes da partida ou da resolução dependente. Preservar o corte, sem executar novamente o CP11.
+
+## Retorno
+
+Atendido no [ciclo localizado](CICLO-CONTINUIDADE-SES-000006.md). A indicação inicial de pendência fica superada no escopo da retomada. Dependências condicionais em P5.

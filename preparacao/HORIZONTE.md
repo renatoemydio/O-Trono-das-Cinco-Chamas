@@ -199,3 +199,7 @@ Sem preparação adicional por este registro. Encerramento em curso. Não inicia
 [Sessão 06 encerrada e CP11 concluído](../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md). Prevalecem o [recibo efetivo](../historico/SES-000006/RECIBO-ENCERRAMENTO-CP10.md), revisão 254, e o corte da conversa em Waterdeep. Não usar a indicação anterior de encerramento em curso. [Encaminhamento reservado](ENCAMINHAMENTO-CONTINUIDADE-SES-000006.md) para preparação localizada. Sem nova sessão, viagem, compra ou semana transcorrida.
 
 [Registro da revisão temporal](../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Preparação de continuidade da Sessão 06
+
+[Ciclo P1–P5](CICLO-CONTINUIDADE-SES-000006.md) integrado no corte I-000388. Prontos o diálogo, a explicação das pedras, o estudo comparativo e a avaliação inicial de meios. Ver dependências de companhia e viagem antes de atos correspondentes. Sem passagem da semana ou abertura da sessão 7.
