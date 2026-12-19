@@ -28,3 +28,7 @@ A [RC-001 — Portabilidade das Pedras Iônicas](../governanca/atos/rc-001-porta
 ## Equipamentos de Aelar — 14/12/2026
 
 O [ato de homologação](../governanca/atos/homologacao-equipamento-aelar-2026-12-14.md) registra os recortes de fontes efetivamente conferidos e os limites de adoção para esta seleção, incluindo MIC pp.233–234, Dungeonscape p.34, Orbe de Energia e varinhas eternas. O arco energético tem base em reprodução do artigo original indisponível; é adaptação particular expressamente delimitada. Gema da Visão usa o SRD 3.5 inglês para resolver a divergência de tradução. As especificações personalizadas não são preços oficiais nem norma geral de aquisição.
+
+## Experiência desde a sessão 5
+
+[RC-002 — Experiência integral por aventura](../governanca/atos/rc-002-experiencia-integral.md), aprovada em 18/12/2026. Uma recompensa pode liberar vários níveis sem perda do excedente. Na Ficha 2.0, informar a campanha também nos parâmetros da recompensa.

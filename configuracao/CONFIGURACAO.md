@@ -49,3 +49,7 @@ A [ordem de armazenamento de 06/12/2026](../governanca/direcao/DELIBERACAO-ARMAZ
 ## Equipamento planejado de Aelar — 14/12/2026
 
 [Ato de homologação do conjunto de equipamentos](../governanca/atos/homologacao-equipamento-aelar-2026-12-14.md) fixa a especificação e o orçamento de referência de 2.705.112 PO, sem compras, encomendas, saldo concedido, efeitos mecânicos ou reconstrução da ficha. Aplicar somente aos itens efetivamente adquiridos, conforme as regras, fontes e decisões do jogador. Aljava de Ehlonna existente confirmada na revisão 112; RC-001 e comércio oficial preservados.
+
+## Experiência desde a sessão 5
+
+[RC-002 — Experiência integral por aventura](../governanca/atos/rc-002-experiencia-integral.md), aprovada em 18/12/2026. Uma recompensa pode liberar vários níveis sem perda do excedente. Na Ficha 2.0, informar a campanha também nos parâmetros da recompensa.

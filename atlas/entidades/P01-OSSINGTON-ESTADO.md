@@ -448,3 +448,19 @@ Thorek e Thilvara deixaram as montarias que possuíam em [Águas Profundas](../.
 **Alcance pessoal em 23 de Uktar.** Na [apuração e guarda](../../nucleos/processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-04), Lethra e Arven puderam comparar as notas. Os Observadores receberam a orientação local de acesso. Os soldados continuam com a incumbência do posto. Uma instrução de guarda não lhes dá o conteúdo das notas. Yellis e Zarn conhecem os relatos que colheram. Vesley conhece só os acessos que pôde observar. Meron sabe do cereal, das alternativas procuradas para o pescado e da situação de Murdows. Não recebeu resposta de Nab por meio dos viajantes até o corte.
 
 **Companhia.** A fala de Aelar a Thorek e a aceitação de Tae têm os limites dos [compromissos de viagem](../../aventuras/primarias/P05.md#motivos-e-serviços). A conversa particular de Aelar e Thilvara na pousada fica entre os dois. A conversa em voz baixa no mosteiro alcançou também Tae. O que se passou junto de cada monge depende da posição dos ouvintes. Os projetos pessoais e a restituição a critério de Thilvara não produziram pagamento ou escolha por Aelar. Preservar integralmente as fichas e a progressão já conciliadas acima. [Revisão do CP11](../../historico/SES-000004/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Sessão 05 · Experiência e condições da companhia
+
+[CP5 aprovado](../../historico/SES-000005/CONCILIACAO-FICHA-CP5.md) · [RC-002](../../governanca/atos/rc-002-experiencia-integral.md). Créditos concedidos no encerramento. Não os somar outra vez.
+
+| Participante | XP apurados | Saldo integral após o CP5 | Nível demonstrável |
+|---|---:|---:|---:|
+| Thilvara | 13.727 | ≥ 25.119 | ≥ 7 |
+| Thorek | 15.637 | 19.783 | 6 |
+| Tae | 14.065 | ≥ 20.065 | ≥ 6 |
+| Gastar | 11.165 | ≥ 17.165 | ≥ 6 |
+| Aberith | 12.375 | ≥ 12.375 | 5 |
+
+Thorek passa de Combatente 3 a 6 e Thilvara de Feiticeira 5 a pelo menos 7. Os valores com ≥ são pisos. Os guias e Tae conservam seus vínculos temporários. Não projetar esses avanços sobre os encontros já resolvidos. Antes de nova arbitragem dependente, completar as escolhas de progressão e recalcular os blocos com as perdas abaixo.
+
+Preservar o dano de Constituição de Thilvara (1), Tae (2), Gastar (1) e Thorek (3), inclusive as perdas omitidas no último quadro de PV. Conferir linhas 8877–8886, 10834, 11148, 12789–12790 e 16221–16222 do original. Cura ordinária de PV não repara esse dano. Thilvara usou 17 cargas de Mísseis Mágicos e uma de Velocidade, restando 33 e 49. Sem descanso presumido, alteração de tempo ou quitação da dívida.

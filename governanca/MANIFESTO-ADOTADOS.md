@@ -41,3 +41,7 @@ Na estrutura gerada há fotografias de origem geral da [Fundação](../instrumen
 ## Homologação particular de equipamentos — 14/12/2026
 
 - [Conjunto planejado de Aelar Valethor](atos/homologacao-equipamento-aelar-2026-12-14.md): seleção aprovada e homologada no âmbito documental, com recortes de MIC, Dungeonscape e adaptação específica do arco energético, combinações e preços particulares descritos no ato. Não constitui adoção integral de suplementos, nova regra geral, compra ou alteração de ficha. Método V7.2 e RC-001 inalterados.
+
+## Experiência desde a sessão 5
+
+[RC-002 — Experiência integral por aventura](atos/rc-002-experiencia-integral.md), aprovada em 18/12/2026. Uma recompensa pode liberar vários níveis sem perda do excedente. Na Ficha 2.0, informar a campanha também nos parâmetros da recompensa.
