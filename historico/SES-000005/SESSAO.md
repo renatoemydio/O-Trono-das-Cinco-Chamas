@@ -79,4 +79,10 @@ Em 19/12/2026, a [auditoria das provas e dependências](AUDITORIA-CP8.md) confir
 
 **Noite do regresso, pequena elevação nos arredores de Iversham.** Unnis Mavin pediu a confirmação de que os ataques terminaram, conteve os dois homens armados e fez referência a Udalaag. [Aelar ainda não respondeu](OCORRENCIAS.md#i-000355). O diálogo tem [cobertura para a continuidade imediata](MARCO-RETOMADA-CP9.md#cobertura-para-a-continuidade-imediata).
 
-[Marco, compromissos e pendências](MARCO-RETOMADA-CP9.md) · [Recibo documental do CP9](../../controle/operacoes/recibos/dd6abf6f58aef3ee398b07dc6b60ac1067e8e5e8d56ce9a92abfb9028b9cf103.json). **Sessão em encerramento, aguardando aceite do CP9 para a proposta do CP10.**
+[Marco, compromissos e pendências](MARCO-RETOMADA-CP9.md) · [Recibo documental do CP9](../../controle/operacoes/recibos/dd6abf6f58aef3ee398b07dc6b60ac1067e8e5e8d56ce9a92abfb9028b9cf103.json). **CP9 aprovado em 19/12/2026.** Renato respondeu “Aprovado” à apresentação do marco de retomada.
+
+## CP10 — Proposta de recibo
+
+**Sessão em encerramento, aguardando aceite final.** A [proposta](PROPOSTA-RECIBO-CP10.md) mantém o corte antes da resposta a Unnis Mavin. A leitura de 19/12/2026 confirmou a revisão 233 da ficha de Aelar. Os dois avanços vinculados à sessão já foram registrados após a revisão 227. Aelar está no 7º nível, Guerreiro 1 e Mago 6, com 27.323 XP. Preservar os créditos e escolhas.
+
+[Recibo documental da proposta](../../controle/operacoes/recibos/4557788610ade4d8c0e5e47b51bddf0a986c1fd07399cd92326592d229b09c70.json). O fechamento efetivo depende do aceite final, da gravação e da releitura. O CP11 exige autorização própria posterior.
