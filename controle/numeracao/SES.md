@@ -4,11 +4,11 @@
 ```json
 {
   "Classe": "Sessões",
-  "Conferência": "SES-000006/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+  "Conferência": "SES-000007/abertura; emissão documental conjunta, sem efeitos mecânicos.",
   "Prefixo": "SES",
-  "Próximo disponível": "7",
+  "Próximo disponível": "8",
   "Situação": "Livre",
-  "Último emitido": "6"
+  "Último emitido": "7"
 }
 ```
 <!-- /estado-operacional-atual -->
