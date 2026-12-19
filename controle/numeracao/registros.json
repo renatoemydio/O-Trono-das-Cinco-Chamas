@@ -655,11 +655,11 @@
       "ordinal": 13,
       "properties": {
         "Classe": "Mensagens",
-        "Conferência": "SES-000005/encerramento/cp2/posicoes-000457-000514; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000006/encerramento/cp2/posicoes-000001-000054; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "T",
-        "Próximo disponível": "2083",
+        "Próximo disponível": "2137",
         "Situação": "Livre",
-        "Último emitido": "2082"
+        "Último emitido": "2136"
       },
       "raw_values": null,
       "property_values": {},
@@ -1238,6 +1238,28 @@
             "Próximo disponível": "2083",
             "Situação": "Livre",
             "Último emitido": "2082"
+          }
+        },
+        {
+          "cause": "SES-000006/encerramento/cp2/posicoes-000001-000054",
+          "author": "Mestre",
+          "authorization": "Renato, 19/12/2026 — Aprovado. Pode prosseguir para o CP2.",
+          "expected_commit": "fca1225ab69f61925fc03e805f47b75a61e745e2",
+          "before": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000005/encerramento/cp2/posicoes-000457-000514; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "2083",
+            "Situação": "Livre",
+            "Último emitido": "2082"
+          },
+          "after": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000006/encerramento/cp2/posicoes-000001-000054; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "2137",
+            "Situação": "Livre",
+            "Último emitido": "2136"
           }
         }
       ]

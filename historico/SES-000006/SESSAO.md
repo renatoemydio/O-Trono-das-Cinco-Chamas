@@ -27,8 +27,12 @@ Os dois hashes foram recalculados sobre o retorno vigente e coincidem com CP10; 
 
 ## CP1 — Recepção da transcrição em 19/12/2026
 
-Renato pediu “Encerre a sessão 6”. [Exportação integral recebida](transcricoes/cp1-01/original.md) e [metadados de origem](transcricoes/cp1-01/importacao.json). [Regime adotado](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md). Aguardando aceite de CP1. Sem efeitos mecânicos ou avanço de tempo.
+Renato pediu “Encerre a sessão 6”. [Exportação integral recebida](transcricoes/cp1-01/original.md) e [metadados de origem](transcricoes/cp1-01/importacao.json). [Regime adotado](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md). CP1 aprovado por Renato após a [conferência](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/fca1225ab69f61925fc03e805f47b75a61e745e2). Aceite expresso em 19/12/2026 — “Aprovado. Pode prosseguir para o CP2.” Sem efeitos mecânicos ou avanço de tempo.
 
 O arquivo Sessão 6-20261219-1437.md, exportado às 14h37min41s, contém 100.192 bytes em UTF-8. SHA-256 bfa1307b2b3ee2a82df2b8466fcc572cd2cd5485eae35fbab75c6561e8704e87. O cabeçalho indica Anonymous. A atribuição a jogador e Mestre decorre dos marcadores, da entrega por Renato e da continuidade com a abertura em Iversham. São 54 pares Prompt/Response desde “Inicie nova sessão” até a resposta das 14h11min29s. Preservados os blocos técnicos. Sem variantes explícitas, anexos referenciados ou sinal de corte da exportação no trecho entregue. O arquivo não comprova ramos externos.
 
 Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho Verde permanece proposta. A frase sobre transporte termina incompleta e o Mestre pede esclarecimento. Permanecem para conferência as pedras iônicas e o grimório. Nenhuma compra ou partida inferida desse diálogo.
+
+## CP2 — Identificação das mensagens
+
+Primeiro lote registrado, posições 1 a 54, T-002083 a T-002136. Faltam as posições 55 a 108.
