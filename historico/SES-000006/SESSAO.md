@@ -45,4 +45,8 @@ Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho
 
 ## CP4 — Ficha e recursos
 
-[Conferência da revisão 237](CONFERENCIA-FICHA-CP4.md) a partir da 233. Inventário com 93 registros ativos positivos em peso e valor. Ressalvas financeiras, documentais e de recursos descritas na conferência. Nenhuma alteração mecânica. Aguardando aceite do CP4.
+[Conferência da revisão 237](CONFERENCIA-FICHA-CP4.md) a partir da 233. Inventário com 93 registros ativos positivos em peso e valor. Ressalvas financeiras, documentais e de recursos descritas na conferência. Nenhuma alteração mecânica. CP4 aprovado por Renato em 19/12/2026. “Aprovado. Pode prosseguir para o CP5.”
+
+## CP5 — Experiência e companheiros
+
+[Conciliação e prova da revisão 238](CONCILIACAO-FICHA-CP5.md). Recompensa aplicada uma vez. Avanço de Aelar reservado ao jogador. Aguardando aceite do CP5.

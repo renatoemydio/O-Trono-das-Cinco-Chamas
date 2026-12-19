@@ -470,3 +470,21 @@ Preservar o dano de Constituição de Thilvara (1), Tae (2), Gastar (1) e Thorek
 Thilvara leu a crônica, participou da verificação da ponte e recebeu de volta a vassoura. Thorek recuperou o machado. A conversa íntima de Thilvara e Aelar sobre a lira e a vigília pertence aos dois. A conversa de Tae com Aelar no acampamento não equivale a consentimento de Thilvara nem a conversa já ocorrida entre as duas. Tae continua à espera de notícias do pai. As curas não eliminam as perdas registradas no CP5. Não repetir créditos ou resolver escolhas de Aelar.
 
 [Consequências e fontes](../../historico/SES-000005/CONSEQUENCIAS-CP6.md) · [Última ocorrência](../../historico/SES-000005/OCORRENCIAS.md#i-000355)
+
+## Sessão 06 · Experiência e recursos
+
+[CP5 e apuração](../../historico/SES-000006/CONCILIACAO-FICHA-CP5.md). Créditos já incorporados abaixo. Preservar as parcelas anteriores desconhecidas.
+
+| Companheiro | Crédito novo | Saldo de experiência | Nível demonstrável |
+|---|---:|---:|---:|
+| Thilvara | 150 | ≥ 25.269 | ≥ 7 |
+| Thorek | Sem crédito | 19.783 | 6 |
+| Tae | 900 | ≥ 20.965 | ≥ 6 |
+| Gastar | Sem crédito | ≥ 17.165 | ≥ 6 |
+| Aberith | Sem crédito | ≥ 12.375 | 5 |
+
+Nenhum limiar adicional demonstrado. O piso de Tae está 35 pontos abaixo de 21.000. Não declarar que lhe faltam exatamente 35 sem saldo de origem completo.
+
+[Repouso e desjejum](../../historico/SES-000006/OCORRENCIAS.md#i-000358), T-002097 a T-002102. A noite sem incidentes e o relato de Thilvara sustentam uma noite ordinária para os três companheiros que desceram dos quartos. Pelo Livro do Jogador 3.5, Cura de Dano de Habilidade, recuperação de um ponto por oito horas de descanso. Após essa noite Thilvara recupera o ponto de Constituição e restam perdas de 1 para Tae e 2 para Thorek. Os três dias seguintes permitem recuperação, mas não há discriminação dos repousos posteriores. Não perpetuar nem apagar essas perdas sem conferir o intervalo quando relevante. Para Gastar, último dano documentado de 1 sem repouso individual confirmado. Não confundir com cura de ferimentos.
+
+[Partilha e reencontro](../../historico/SES-000006/OCORRENCIAS.md#i-000376). Acréscimos da divisão em PO, sem inferir saldo anterior. Thilvara e Thorek recebem 8.215,88 cada, Tae recebe 8.215,89 e, depois, 20 safiras estreladas de 5.000 cada. As seis unidades no depósito reservado a Tae não comprovam entrega. Thilvara recebeu a vassoura de volta, escolheu o Anel do Poder do Camaleão e a Varinha de Despedaçar com 19 cargas, sem prova de equipagem ou uso. Preservar as 33 cargas de Mísseis Mágicos e 49 de Velocidade sem nova baixa demonstrada. Thorek preferiu ouro. Gastar e Aberith receberam 6 PO cada e encerraram o contrato. Não pagar novamente.
