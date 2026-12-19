@@ -73,4 +73,10 @@ Renato aprovou o CP6 em 18/12/2026. [SES-000005-CP7-f3e8955.zip](https://drive.g
 
 Em 19/12/2026, a [auditoria das provas e dependências](AUDITORIA-CP8.md) confirmou o corte antes da resposta de Aelar a Unnis Mavin. A [conciliação da ficha](CONCILIACAO-FICHA-CP5.md) permanece válida no alcance comprovado da revisão 227. Preservar as [ressalvas para a retomada](AUDITORIA-CP8.md#ressalvas-para-a-retomada). Sem novo efeito ou avanço de tempo.
 
-[Recibo documental do CP8](../../controle/operacoes/recibos/095e098fbe614336b5d4aef585bb02132ff7d6f0195605a117ad4702a8cb310c.json). **Sessão em encerramento, aguardando aceite do CP8 antes do CP9.**
+[Recibo documental do CP8](../../controle/operacoes/recibos/095e098fbe614336b5d4aef585bb02132ff7d6f0195605a117ad4702a8cb310c.json). **CP8 aprovado em 19/12/2026.** Renato respondeu “Aprovado. Pode prosseguir para o CP9.”
+
+## CP9 — Marco de retomada
+
+**Noite do regresso, pequena elevação nos arredores de Iversham.** Unnis Mavin pediu a confirmação de que os ataques terminaram, conteve os dois homens armados e fez referência a Udalaag. [Aelar ainda não respondeu](OCORRENCIAS.md#i-000355). O diálogo tem [cobertura para a continuidade imediata](MARCO-RETOMADA-CP9.md#cobertura-para-a-continuidade-imediata).
+
+[Marco, compromissos e pendências](MARCO-RETOMADA-CP9.md) · [Recibo documental do CP9](../../controle/operacoes/recibos/dd6abf6f58aef3ee398b07dc6b60ac1067e8e5e8d56ce9a92abfb9028b9cf103.json). **Sessão em encerramento, aguardando aceite do CP9 para a proposta do CP10.**
