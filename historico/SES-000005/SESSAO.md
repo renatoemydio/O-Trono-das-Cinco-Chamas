@@ -1,6 +1,8 @@
 # SES-000005 — Quinta sessão
 
-**Sessão aberta em 16/12/2026.** Renato, jogador único e árbitro humano, solicitou “Vamos iniciar a sessão 5.” O jogador controla Aelar Valethor. O Mestre interpreta o mundo e os demais personagens.
+**Sessão encerrada em 19/12/2026.** [Recibo de encerramento](RECIBO-ENCERRAMENTO-CP10.md) · [Continuidade temporal](#cp11--continuidade-temporal)
+
+A sessão começou em 16/12/2026. Renato, jogador único e árbitro humano, solicitou “Vamos iniciar a sessão 5.” O jogador controla Aelar Valethor. O Mestre interpreta o mundo e os demais personagens.
 
 O Trono das Cinco Chamas · `1f5b0631-cee3-42a1-aa4a-b7fb67453163` · D&D 3.5 · Forgotten Realms · [Identidade da sessão](../../controle/identidades/SES-000005.md) · [Recibo de abertura](../../controle/operacoes/recibos/bf1795e838d15219fa7fc1d0ce7b4c8f0e66191a2d70c8760f693337cb84a993.json)
 
@@ -63,7 +65,7 @@ A conferência partiu da revisão 178. A prévia foi calculada sobre a 219 e os 
 
 ## CP6 — Consequências e pendências
 
-Renato aprovou o CP5 e autorizou o CP6 em 18/12/2026. [Registro das consequências](CONSEQUENCIAS-CP6.md) · [Recibo documental](../../controle/operacoes/recibos/e3b0b487af4f212fba9f2884fe37bbab9771636f00a2acc3d73de74df369c9e0.json). Sessão em encerramento, aguardando aceite do CP6. A resposta a Unnis continua com o jogador.
+Renato aprovou o CP5 e autorizou o CP6 em 18/12/2026. [Registro das consequências](CONSEQUENCIAS-CP6.md) · [Recibo documental](../../controle/operacoes/recibos/e3b0b487af4f212fba9f2884fe37bbab9771636f00a2acc3d73de74df369c9e0.json). O aceite do CP6 consta do CP7. A resposta a Unnis continua com o jogador.
 
 ## CP7 — Cópia do corte e da trilha
 
@@ -81,8 +83,14 @@ Em 19/12/2026, a [auditoria das provas e dependências](AUDITORIA-CP8.md) confir
 
 [Marco, compromissos e pendências](MARCO-RETOMADA-CP9.md) · [Recibo documental do CP9](../../controle/operacoes/recibos/dd6abf6f58aef3ee398b07dc6b60ac1067e8e5e8d56ce9a92abfb9028b9cf103.json). **CP9 aprovado em 19/12/2026.** Renato respondeu “Aprovado” à apresentação do marco de retomada.
 
-## CP10 — Proposta de recibo
+## CP10 — Encerramento efetivo
 
-**Sessão em encerramento, aguardando aceite final.** A [proposta](PROPOSTA-RECIBO-CP10.md) mantém o corte antes da resposta a Unnis Mavin. A leitura de 19/12/2026 confirmou a revisão 233 da ficha de Aelar. Os dois avanços vinculados à sessão já foram registrados após a revisão 227. Aelar está no 7º nível, Guerreiro 1 e Mago 6, com 27.323 XP. Preservar os créditos e escolhas.
+Em 19/12/2026, Renato respondeu “Aprovado” à apresentação da [proposta do CP10](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/eafb23d04c16e853e4bde0361a2bca784c773861/historico/SES-000005/PROPOSTA-RECIBO-CP10.md) e ao pedido de autorização para encerrar definitivamente a sessão 5.
 
-[Recibo documental da proposta](../../controle/operacoes/recibos/4557788610ade4d8c0e5e47b51bddf0a986c1fd07399cd92326592d229b09c70.json). O fechamento efetivo depende do aceite final, da gravação e da releitura. O CP11 exige autorização própria posterior.
+- **Retomada.** Noite do regresso, pequena elevação nos arredores de Iversham. Unnis Mavin aguarda a resposta de Aelar. [Última ocorrência](OCORRENCIAS.md#i-000355) · [Marco aprovado](MARCO-RETOMADA-CP9.md)
+- **Ficha.** A releitura após o aceite confirmou a revisão 233 de Aelar Valethor, Guerreiro 1 e Mago 6, com 27.323 XP. O crédito único e os dois avanços já constam da sessão. [Consolidação do vínculo](RECIBO-ENCERRAMENTO-CP10.md#consolidação-de-aelar-valethor-no-corte) · [Ressalvas](RECIBO-ENCERRAMENTO-CP10.md#continuidade-e-ressalvas)
+- **Provas.** [Recibo documental da proposta](../../controle/operacoes/recibos/4557788610ade4d8c0e5e47b51bddf0a986c1fd07399cd92326592d229b09c70.json) · [Recibo de encerramento](RECIBO-ENCERRAMENTO-CP10.md) · [Recibo documental da efetivação](../../controle/operacoes/recibos/3255087a01a47ed200fdce34cbdf3cd5953c191b15a89b40176e69ce631dd76f.json)
+
+## CP11 — Continuidade temporal
+
+**Pendente de autorização própria após o encerramento.** A revisão deverá conciliar os efeitos do [CP6](CONSEQUENCIAS-CP6.md) até o corte registrado, sem reaplicá-los.
