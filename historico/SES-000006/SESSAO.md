@@ -24,3 +24,11 @@ Leitura autenticada somente para conferência em 19/12/2026, no mesmo vínculo d
 | Descomprimido | 5.948.142 bytes · SHA-256 9129d2c8424739281c4e434745c2298a5173d59e365efe905c254dd67838ae0c |
 
 Os dois hashes foram recalculados sobre o retorno vigente e coincidem com CP10; 32 recibos disponíveis. Aelar mantém 27.323 XP, Guerreiro 1/Mago 6, sem reaplicação de créditos ou avanços. Revisão do aplicativo 99 é a última observada pelo CP10, não uma nova leitura de versão. A base de consolidação é a revisão 233; os efeitos seguintes deverão ser vinculados ao episódio conforme o procedimento vigente. A abertura é ato documental, sem efeitos mecânicos nem avanço ficcional.
+
+## CP1 — Recepção da transcrição em 19/12/2026
+
+Renato pediu “Encerre a sessão 6”. [Exportação integral recebida](transcricoes/cp1-01/original.md) e [metadados de origem](transcricoes/cp1-01/importacao.json). [Regime adotado](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md). Aguardando aceite de CP1. Sem efeitos mecânicos ou avanço de tempo.
+
+O arquivo Sessão 6-20261219-1437.md, exportado às 14h37min41s, contém 100.192 bytes em UTF-8. SHA-256 bfa1307b2b3ee2a82df2b8466fcc572cd2cd5485eae35fbab75c6561e8704e87. O cabeçalho indica Anonymous. A atribuição a jogador e Mestre decorre dos marcadores, da entrega por Renato e da continuidade com a abertura em Iversham. São 54 pares Prompt/Response desde “Inicie nova sessão” até a resposta das 14h11min29s. Preservados os blocos técnicos. Sem variantes explícitas, anexos referenciados ou sinal de corte da exportação no trecho entregue. O arquivo não comprova ramos externos.
+
+Corte em Waterdeep. A proposta de ficar mais uma semana e depois seguir ao Ninho Verde permanece proposta. A frase sobre transporte termina incompleta e o Mestre pede esclarecimento. Permanecem para conferência as pedras iônicas e o grimório. Nenhuma compra ou partida inferida desse diálogo.
