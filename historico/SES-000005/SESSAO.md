@@ -67,4 +67,10 @@ Renato aprovou o CP5 e autorizou o CP6 em 18/12/2026. [Registro das consequênci
 
 ## CP7 — Cópia do corte e da trilha
 
-Renato aprovou o CP6 em 18/12/2026. [SES-000005-CP7-f3e8955.zip](https://drive.google.com/file/d/18rvPK-X0lkbCtW5f1piphkPebMpSalFP/view?usp=drivesdk) preserva o corte f3e8955. [Conferência](COPIA-CP7.md) · [Recibo](../../controle/operacoes/recibos/2b304973d787d014a59a40627d4d1b501463412e43f034da1c47bb8cebf4dbf8.json). Aguardando aceite do CP7 antes da auditoria do CP8.
+Renato aprovou o CP6 em 18/12/2026. [SES-000005-CP7-f3e8955.zip](https://drive.google.com/file/d/18rvPK-X0lkbCtW5f1piphkPebMpSalFP/view?usp=drivesdk) preserva o corte f3e8955. [Conferência](COPIA-CP7.md) · [Recibo](../../controle/operacoes/recibos/2b304973d787d014a59a40627d4d1b501463412e43f034da1c47bb8cebf4dbf8.json). **CP7 aprovado em 18/12/2026.** Renato respondeu “Aprovado” após a apresentação da cópia conferida.
+
+## CP8 — Auditoria do encerramento
+
+Em 19/12/2026, a [auditoria das provas e dependências](AUDITORIA-CP8.md) confirmou o corte antes da resposta de Aelar a Unnis Mavin. A [conciliação da ficha](CONCILIACAO-FICHA-CP5.md) permanece válida no alcance comprovado da revisão 227. Preservar as [ressalvas para a retomada](AUDITORIA-CP8.md#ressalvas-para-a-retomada). Sem novo efeito ou avanço de tempo.
+
+[Recibo documental do CP8](../../controle/operacoes/recibos/095e098fbe614336b5d4aef585bb02132ff7d6f0195605a117ad4702a8cb310c.json). **Sessão em encerramento, aguardando aceite do CP8 antes do CP9.**
