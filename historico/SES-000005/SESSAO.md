@@ -43,3 +43,6 @@ Ordem física da [cópia autorizada](transcricoes/cp1-01/transcricao.md). Cada r
 - [Posições 229–304](../../controle/operacoes/recibos/8de9edf2342e288ab012ab0b44e50f56ece67beb385c01fb725d2af158026bc4.json) · [T-001797](../../controle/identidades/T-001797.md) a [T-001872](../../controle/identidades/T-001872.md)
 - [Posições 305–380](../../controle/operacoes/recibos/bca74affd2184e2a5110b2f3e4849390f58ab1ca9ce5d47ceb860b132c8b992c.json) · [T-001873](../../controle/identidades/T-001873.md) a [T-001948](../../controle/identidades/T-001948.md)
 - [Posições 381–456](../../controle/operacoes/recibos/94d672821fdd865a71f45645a129c3ed8fddc6497374549249e89ba8e8b89695.json) · [T-001949](../../controle/identidades/T-001949.md) a [T-002024](../../controle/identidades/T-002024.md)
+- [Posições 457–514](../../controle/operacoes/recibos/5df9a5a05fd9934d00aa4ef11f9a11f0260cc3dbf568c512309eaad3784f4216.json) · [T-002025](../../controle/identidades/T-002025.md) a [T-002082](../../controle/identidades/T-002082.md)
+
+514 blocos, 258 do jogador e 256 do Mestre. O último termina na linha 16343, antes do rodapé. A sequência preserva correções e mensagens consecutivas do mesmo papel. CP2 submetido a aceite.
