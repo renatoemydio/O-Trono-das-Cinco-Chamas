@@ -38,6 +38,8 @@ Na estrutura gerada há fotografias de origem geral da [Fundação](../instrumen
 
 - [RC-001 — Portabilidade das Pedras Iônicas](atos/rc-001-portabilidade-pedras-ionicas.md), versão 1, aprovada expressamente por Renato em 13/12/2026, aplicável igualmente a personagens do jogador e do Mestre. O ato contém o texto integral e o alcance da aprovação. O método V7.2 e as demais regras oficiais permanecem preservados.
 
+- [RC-003 — Aquisição extraordinária de talentos por Desejo](atos/rc-003-aquisicao-talentos-por-desejo.md), versão 1, aprovada expressamente por Renato em 20/12/2026. Um Desejo por talento permanente adicional; pré-requisitos satisfeitos e duas semanas de treinamento especializado. Ato integral aplicável ao jogador e ao Mestre; sem efeito mecânico pela publicação.
+
 ## Homologação particular de equipamentos — 14/12/2026
 
 - [Conjunto planejado de Aelar Valethor](atos/homologacao-equipamento-aelar-2026-12-14.md): seleção aprovada e homologada no âmbito documental, com recortes de MIC, Dungeonscape e adaptação específica do arco energético, combinações e preços particulares descritos no ato. Não constitui adoção integral de suplementos, nova regra geral, compra ou alteração de ficha. Método V7.2 e RC-001 inalterados.

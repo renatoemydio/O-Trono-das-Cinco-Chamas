@@ -32,3 +32,9 @@ O [ato de homologação](../governanca/atos/homologacao-equipamento-aelar-2026-1
 ## Experiência desde a sessão 5
 
 [RC-002 — Experiência integral por aventura](../governanca/atos/rc-002-experiencia-integral.md), aprovada em 18/12/2026. Uma recompensa pode liberar vários níveis sem perda do excedente. Na Ficha 2.0, informar a campanha também nos parâmetros da recompensa.
+
+## Aquisição extraordinária de talentos — 20/12/2026
+
+[RC-003 — Aquisição extraordinária de talentos por Desejo](../governanca/atos/rc-003-aquisicao-talentos-por-desejo.md), aprovada em 20/12/2026: um Desejo pode conceder um talento permanente adicional, mediante pré-requisitos satisfeitos e duas semanas de treinamento especializado. Consultar o ato integral antes de executar; a publicação não confere talento nem consome recurso.
+
+Fontes efetivamente consultadas nos PDFs do Projeto: Livro do Jogador 3.5, pp. 73 e 192; Livro do Mestre 3.5, pp. 197, 226, 232–233, 257 e 282; Dungeon Master's Guide II, p. 282 (precedente, sem adoção integral). SRD 3.5, verbete [Wish](https://www.d20srd.org/srd/spells/wish.htm), cotejado. A extensão é particular, não efeito garantido na lista original de Desejo.

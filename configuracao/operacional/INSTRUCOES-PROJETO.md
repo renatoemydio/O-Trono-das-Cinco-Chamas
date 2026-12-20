@@ -51,3 +51,7 @@ Aplicar SV-2.0 e [interfaces visuais](../../preparacao/INTERFACES-VISUAIS.md) co
 ## Experiência desde a sessão 5
 
 [RC-002 — Experiência integral por aventura](../../governanca/atos/rc-002-experiencia-integral.md), aprovada em 18/12/2026. Uma recompensa pode liberar vários níveis sem perda do excedente. Na Ficha 2.0, informar a campanha também nos parâmetros da recompensa.
+
+## Aquisição de talentos por Desejo — 20/12/2026
+
+[RC-003 — Aquisição extraordinária de talentos por Desejo](../../governanca/atos/rc-003-aquisicao-talentos-por-desejo.md), aprovada em 20/12/2026: um Desejo pode conceder um talento permanente adicional, mediante pré-requisitos satisfeitos e duas semanas de treinamento especializado. Consultar o ato integral antes de executar; a publicação não confere talento nem consome recurso.

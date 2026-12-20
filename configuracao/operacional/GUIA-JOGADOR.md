@@ -43,3 +43,7 @@ Quando o regime CP1–CP10 estiver efetivamente adotado, “Finalize a sessão�
 A estética escolhida é realismo cinematográfico. A aparência de Aelar é sua decisão. Imagens e mapas ajudam, mas a ausência de arte não impede ações suficientemente descritas; imagens não alteram medidas, fatos ou regras. Produção visual é separada de jogo e preparo. Os arquivos da campanha, do Mestre e do jogador, são guardados normalmente na pasta oficial, organizados por finalidade; não se exige ocultação dos arquivos ou mudança de acesso. O sigilo é daquilo que o Mestre mostra ou revela a Aelar durante a partida.
 
 Este guia não libera a primeira sessão. A abertura depende da autorização da direção.
+
+## Aquisição de talentos por Desejo — 20/12/2026
+
+[RC-003 — Aquisição extraordinária de talentos por Desejo](../../governanca/atos/rc-003-aquisicao-talentos-por-desejo.md), aprovada em 20/12/2026: um Desejo pode conceder um talento permanente adicional, mediante pré-requisitos satisfeitos e duas semanas de treinamento especializado. Consultar o ato integral antes de executar; a publicação não confere talento nem consome recurso.
