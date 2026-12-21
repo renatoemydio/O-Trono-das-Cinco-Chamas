@@ -38,3 +38,6 @@ Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · D&D 3.5 · 1372 CV. Publicaçã
 30 unidades iniciais preservadas, das quais 28 com CAP incorporado e S07/S08 sem novo adendo. Nenhuma é obrigação de percurso. Episódios, situações, serviços e encontros futuros não aumentam automaticamente o estoque de 30. Faixas indicativas: B01–06 1–3; B2 4–7; B3 8–11; B4 12–14; S01–12 altas, conforme ND real e fontes. O Mestre consulta oportunidade próxima conforme estado, local, informação, riscos, meios e agência. Não declarar 30 ofertas disponíveis ao mesmo tempo.
 
 As plantas AP vigentes e suas condições de uso estão no [catálogo do Atlas](../atlas/ACERVO-VISUAL.json), sob `por_proprietario`.
+
+### Complemento de continuidade SES-000007
+[S11 — complemento situado](secundarias/S11.md#complemento-localizado-ses-000007--condições-materiais-da-investigação), [registro P1–P5](../preparacao/CICLO-CONTINUIDADE-SES-000007.md). Não altera a contagem das trinta secundárias, não libera S11f, não registra efeito de jogo.

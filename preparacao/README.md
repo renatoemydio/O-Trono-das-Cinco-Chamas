@@ -82,3 +82,6 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ## Publicação documental IV-INT-R07
 
 [Condução adaptativa](CONDUCAO-ADAPTATIVA.md) e [interfaces visuais](INTERFACES-VISUAIS.md) complementam o horizonte. [Registro da reserva](producao/integracoes/IV-INT-R07/REGISTRO.md).
+
+### Continuidade localizada — SES-000007
+[Registro integrado P1–P5](CICLO-CONTINUIDADE-SES-000007.md), [mandato](producao/PROMPT-SES-000007.md) e [corte do Horizonte](HORIZONTE.md#corte-de-preparação-ses-000007). Recuperar na sessão original; sem nova abertura ou narração.
