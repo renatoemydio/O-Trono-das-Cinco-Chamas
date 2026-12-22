@@ -699,11 +699,11 @@
       "ordinal": 13,
       "properties": {
         "Classe": "Mensagens",
-        "Conferência": "SES-000007/encerramento/cp2/posicoes-000001-000076; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000007/encerramento/cp2/posicoes-000077-000152; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "T",
-        "Próximo disponível": "2267",
+        "Próximo disponível": "2343",
         "Situação": "Livre",
-        "Último emitido": "2266"
+        "Último emitido": "2342"
       },
       "raw_values": null,
       "property_values": {},
@@ -1348,6 +1348,28 @@
             "Próximo disponível": "2267",
             "Situação": "Livre",
             "Último emitido": "2266"
+          }
+        },
+        {
+          "cause": "SES-000007/encerramento/cp2/posicoes-000077-000152",
+          "author": "Mestre",
+          "authorization": "Renato, 22/12/2026 — “Aprovo o CP1. Pode prosseguir para o CP2 da Sessão 7.”",
+          "expected_commit": "9976c08e3c410b72a9ffd187ec69b6fa9c6db407",
+          "before": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000007/encerramento/cp2/posicoes-000001-000076; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "2267",
+            "Situação": "Livre",
+            "Último emitido": "2266"
+          },
+          "after": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000007/encerramento/cp2/posicoes-000077-000152; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "2343",
+            "Situação": "Livre",
+            "Último emitido": "2342"
           }
         }
       ]

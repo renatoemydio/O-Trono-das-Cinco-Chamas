@@ -39,3 +39,5 @@ Corte narrativo explícito: 23 de Nightal de 1372 CV, 8h; grupo em viagem para o
 Emissão documental iniciada em lotes sucessivos autorizados; não é aceite do CP2.
 
 Lote de posições 1 a 76: T-002191 a T-002266.
+
+Lote de posições 77 a 152: T-002267 a T-002342.
