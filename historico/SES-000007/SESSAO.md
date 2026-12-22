@@ -47,3 +47,8 @@ Lote de posições 153 a 228: T-002343 a T-002418.
 Lote de posições 229 a 304: T-002419 a T-002494.
 
 Lote de posições 305 a 380: T-002495 a T-002570.
+
+Lote de posições 381 a 425: T-002571 a T-002615.
+
+
+Total confirmado no pacote final: 425 blocos em ordem física, de [T-002191](../../controle/identidades/T-002191.md) a [T-002615](../../controle/identidades/T-002615.md), com 213 mensagens do jogador e 212 do Mestre. Cada posição registra marcador, data, função, intervalo em linhas e bytes (fim exclusivo) e SHA-256 do bloco original até o último caractere não separador. Cabeçalho, separadores externos, rodapé e aceite desta conversa não são mensagens da sessão. Blocos técnicos internos preservados. Dois prompts consecutivos quase idênticos preservados como mensagens distintas, sem inferir duas ações. Inversões de relógio preservadas na sequência física. Nenhum efeito, alteração de ficha ou tempo. Aguardando aceite expresso do CP2.
