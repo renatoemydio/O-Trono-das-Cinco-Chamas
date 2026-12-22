@@ -1,0 +1,158 @@
+# Ficha 2.0 — Registro de decisões visuais, auditoria do motor e plano de correção
+
+**Projeto:** O Trono das Cinco Chamas — campanha `1f5b0631-cee3-42a1-aa4a-b7fb67453163`  
+**Personagem de referência:** Aelar Valethor — `3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a`  
+**Data do registro:** 22/12/2026  
+**Origem:** deliberações e investigações conduzidas em conversa do Projeto ChatGPT nesta data, com referências a conversas anteriores sobre inventário, revisão 98 e revisão 99.  
+**Proprietário dos dados mecânicos:** coleção **Ficha 2.0**, vinculada a `https://gerador-de-fichas-2.renatoemydio.chatgpt.site`. Este arquivo é **documento de acompanhamento**, não ficha substituta, regra da casa, autorização de modificação mecânica, adoção de suplemento ou homologação do motor.  
+**Repositório documental:** `renatoemydio/O-Trono-das-Cinco-Chamas`, ramo `main`.  
+**Estado geral:** desenho do Bloco 1 aprovado com ressalva de alinhamento; etapa 1 (auditoria) ainda incompleta; nenhuma correção de código ou ficha aprovada para execução como efeito deste documento.
+
+## 1. Finalidade e limites
+
+Preservar decisões, análises, resultados relatados, pendências, provas exigidas e a sequência de trabalho, evitando perda de continuidade. **Não confundir**: (A) pedido ou decisão expressa do jogador, (B) observação extraída de print/exportação, (C) resultado relatado em auditoria anterior, (D) hipótese a verificar, (E) correção implementada e demonstrada. Registros do tipo C precisam ser reexecutados ou confrontados com o código exato antes de serem tratados como prova definitiva.
+
+Fontes utilizadas ao longo da conversa: ZIP do código-fonte enviado pelo jogador; exportação da ficha enviada pelo jogador; prints do site indicando **revisão 99** e imagens de discussão do Bloco 1; livros D&D 3.5 disponibilizados no Projeto, especialmente *Livro do Jogador*, *Livro do Mestre* e *Livro Completo do Guerreiro*. Esta operação documental **não contém um hash comprovado do ZIP nem da exportação** e não comprova correspondência do ZIP com a revisão 99 publicada. Reobter identificadores e hashes quando as fontes forem novamente acessíveis. A imagem final de referência foi aprovada pelo usuário na conversa; seu caminho de sessão/local não é uma URL GitHub nem significa que tenha sido publicada neste repositório.
+
+As normas de referência são D&D 3.5 e fontes autorizadas, ressalvadas as Regras da Casa efetivamente adotadas em `governanca/atos/` e `governanca/MANIFESTO-ADOTADOS.md`. Nenhuma diferença em relação ao livro autoriza mudança retroativa de ficha, gasto, escolha de progressão ou consumo de recurso sem análise e autorização próprias.
+
+## 2. Decisões expressamente aprovadas — Bloco 1
+
+**Terminologia:** o conjunto inferior de quadros chama-se **Bloco 1**. O **cabeçalho** é a área superior com nome do personagem, idade, altura, botões e dados de identificação. Não voltar a chamar o Bloco 1 de cabeçalho.
+
+**Geometria invariável:** manter a dimensão total — **largura e altura externas** — do Bloco 1 na instalação efetiva. Não adotar uma altura especulativa de 176 ou 180 px: foi observado/relatado que os cartões do CSS têm altura mínima, mas não foi provada a altura real final em todas as condições. Medir no código e na renderização relevante, considerando configurações de tamanho de fonte, responsividade e dimensões do contêiner. Não ampliar o Bloco 1 para acomodar alterações.
+
+**Hierarquia visual:** preservar a identidade do sistema (cores, bordas, tipografia, estilo dos botões), com tamanho tipográfico **de referência ligeiramente menor**, ajustável pelas configurações existentes; tamanhos de fonte equivalentes para dados equivalentes; mesma altura de botões comparáveis; espaçamentos reduzidos sem comprometer leitura, clique e acesso. Distinguir valores estáticos e clicáveis. Não eliminar ferramentas existentes.
+
+**Distribuição aprovada, da esquerda para a direita:**
+1. **Atributos**, em seis miniquadros (duas linhas de três), com valor do atributo e dois modificadores clicáveis por atributo;
+2. **Estado físico** sobre **Resistências**, ambos na mesma coluna, com alturas proporcionais ao conteúdo;
+3. **Combate**, mais estreito e com labels aproximados dos respectivos valores;
+4. **Estatísticas**, também mais estreito e com labels aproximados dos respectivos valores;
+5. **Carga** sobre **Tesouro**, em uma coluna compacta.
+
+**Atributos:** utilizar terminologia clara para dois valores distintos, **Mod.** (modificador derivado do atributo, para cálculos que o utilizem) e **Teste** (bônus total aplicável especificamente ao teste de atributo, incluindo bônus compatíveis). Cada número deverá ser clicável para executar sua própria rolagem, explicando a composição. Não chamar indiscriminadamente o primeiro de “natural”, pois bônus inerentes e de aprimoramento podem integrar o valor do atributo. **Não transferir automaticamente** bônus de teste para dano, CA ou outras grandezas derivadas. Os exemplos numéricos exibidos nas imagens dependem de auditoria.
+
+**Estado físico:** três linhas compactas — pontos de vida (valor atual/máximo), pontos temporários e dano não letal — com acesso ao detalhe ao clicar no respectivo valor. Preservar campo **Quantidade**, ações **Curar** e **Dano**, comandos **Condições** e **Proteções** e suas operações atuais. Alinhar os controles de forma econômica; não criar controles falsos nem retirar comportamentos.
+
+**Resistências:** uma só linha horizontal, sempre com cada nome e seu botão **lado a lado**: `Fortitude [+valor]` — espaçamento — `Reflexos [+valor]` — espaçamento — `Vontade [+valor]`. Não posicionar os modificadores abaixo dos títulos. **Ressalva expressa da aprovação:** a imagem final continha margens laterais assimétricas, sinalizadas a vermelho pelo jogador. Na implementação, margens esquerda e direita devem ser equivalentes, grupos com espaçamento regular e botões/linhas alinhados. Os nomes e botões mantêm funcionalidade de rolagem e detalhamento conforme os controles reais.
+
+**Combate:** manter Classe de Armadura, CA de toque, CA surpreso, Iniciativa, Deslocamento e Alcance Natural. Aproximar valores dos respectivos rótulos; **Iniciativa continua botão de rolagem**. Não substituir um campo conhecido por travessão por causa da imagem ilustrativa. O quadro pode ser mais estreito para liberar largura à coluna Estado físico/Resistências.
+
+**Estatísticas:** manter Bônus Base de Ataque, Nível de Conjurador, Agarrar, Resistência à Magia, Redução de Dano e Resistências Elementais. Aproximar valor do texto, reduzir largura da coluna. Preservar ações, detalhes e regras do campo. Os números desenhados não são prova matemática.
+
+**Carga:** no quadro fechado, exibir **somente** `Peso transportado` e `Faixa` (leve/média/pesada etc.). **Ao clicar, abrir o painel de detalhes existente**, com todos os dados que já apresenta. **Não** acrescentar barras, limites, capacidade máxima ou indicadores extras à face do quadro.
+
+**Tesouro:** compacto: `Moedas` e `Gemas e bens`, preservando o painel de detalhes e a funcionalidade vigentes. Não tratar números fictícios da imagem de rascunho como saldo autorizado.
+
+**Responsividade/testes de interface:** garantir mesma altura total na largura de referência aprovada; testar dimensões reduzidas, zoom e configurações de tamanho de fonte sem corte, transbordamento, sobreposição, perda de interação ou alteração indevida do cabeçalho. A restrição dimensional diz respeito à referência efetiva, não autoriza esconder elementos no modo estreito.
+
+**Estado:** imagem vetorial de referência **aprovada**, condicionada à simetria do quadro de Resistências; **não implementada**. O jogador rejeitou protótipo funcional precoce e imagens generativas por imprecisão; o processo aprovado é **referência visual estática com geometria controlada**, revisão por imagem, implementação somente depois.
+
+## 3. Registro técnico de achados e questões — não corrigidos
+
+### A-001 — Progressão de conjuração da classe Lâmina Arcana
+- **Relato factual do usuário:** Aelar (Guerreiro 1 / Mago 6 / Lâmina Arcana 1) não consegue preparar/utilizar magias do **4º círculo** no site.
+- **Resultado anteriormente relatado da exportação/motor:** nível efetivo de mago **6**, nível de conjurador **7**, círculo máximo **3º**; interface mostra NC 7. A **Pedra Iônica — Prisma Alaranjado** estaria cadastrada com bônus +1 de NC e ativa.
+- **Hipótese de defeito:** progressão de conjuração de Lâmina Arcana 1 não integrada. **Atenção:** um parecer anterior desta conversa afirmou equivocadamente que o 1º nível de Lâmina Arcana não progride conjuração; essa afirmação foi expressamente corrigida depois e não deve ser reutilizada.
+- **Referência a reconferir:** *Livro Completo do Guerreiro* (3.5), classe Spellsword/Lâmina Arcana, tabela e texto da progressão. Esperado para Lâmina Arcana 1: **+1 nível de classe arcana existente para magias por dia e magias conhecidas conforme aplicável**. Se todos os vínculos e a pedra estiverem comprovados, **mago efetivo 7** e **NC 8**. Recalcular com especialização, itens e demais condições reais; não alterar somente o número exibido.
+- **Estado:** alta prioridade; diferença confirmada pela experiência do usuário e pelos resultados anteriormente relatados, **causa de código ainda por demonstrar na versão publicada**.
+
+### A-002 — Pré-requisitos de ingresso em Lâmina Arcana
+- **Relato factual do usuário:** o Gerador permitiu adquirir Lâmina Arcana com apenas **2 graduações** de Conhecimento (arcano); o usuário afirma que havia espaço para distribuir **6**, se a exigência tivesse sido informada.
+- **Requisito anteriormente relatado:** 6 graduações de Conhecimento (arcano); BBA +4; conjuração arcana de 2º círculo; proficiências; condição especial (derrotar inimigo só com armas, sem conjurar). **Revalidar cada requisito diretamente na edição e na descrição da classe efetivamente adotada**, distinguindo graduações de bônus total da perícia e verificando o momento histórico de ingresso.
+- **Módulos anteriormente inspecionados:** `prestigio.py`, `progressao.py` e catálogos; mecanismos genéricos de requisitos teriam sido localizados, mas Lâmina Arcana não apareceu nos três catálogos examinados. **Não concluir que a classe inexiste no código só por buscas locais vazias.**
+- **Correção futura:** assegurar catálogo correto, requisitos por classe, verificação antes da concessão, mensagens claras e teste de casos inválidos. **Retificação de graduações** depende de validação de pontos, níveis/custos de perícia e autorização do jogador; **não remover automaticamente a classe**, não inventar pontos, não compensar por alteração silenciosa.
+- **Estado:** erro de aceitação relatado pelo jogador; investigação da causa pendente.
+
+### A-003 — Atributo usado nas magias adicionais
+- **Resultado anteriormente relatado:** o motor teria usado INT **23** ao contar magias diárias, ao passo que a interface exibiria INT **29**.
+- **Risco:** ignorar aprimoramentos aplicáveis, usar atributo-base em contexto que exige atributo efetivo ou confundir valor permanente/temporário. Validar a origem e o tipo de cada bônus, o momento de preparação e o contrato da conjuração.
+- **Valores de referência previamente apresentados, ainda não homologados:** para mago efetivo 7 e antes de especialização/outros efeitos, bases por círculos 0–4: **4/4/3/2/1**; com INT 23, exemplos 4/6/5/3/2; com INT 29, exemplos 4/7/5/4/3. Recalcular pela tabela oficial e pelo estado válido; não incorporar como verdade da ficha.
+- **Estado:** suspeita relevante, sem causa comprovada.
+
+### A-004 — Canais residuais de progressão
+- **Resultado anteriormente relatado:** canal de `Ranger` residual teria produzido erro na inspeção do motor.
+- **Ação:** verificar histórico de classes, migração, canais ativos e inativos, preservar dados históricos, não suprimir por mera aparência de obsolescência.
+- **Estado:** sob investigação.
+
+### A-005 — CA de toque e CA surpreso
+- **Resultado anteriormente relatado do motor:** CA total **34**, toque **22**, surpreso **28**. Imagem de referência visual continha travessões nos dois últimos campos.
+- **Ação:** distinguir ausência de valor na interface de ausência de cálculo; conferir todos os bônus por tipo, máximo de Destreza, condição de surpresa/toque e exceções. Registrar expectativa de mostrar os valores efetivamente calculados, se suportados.
+- **Decomposição anteriormente apresentada:** base 10, Destreza limitada +6, armadura +7, natural +5, deflexão +5, outros +1 = 34; toque 10+6+5+1=22; surpreso 10+7+5+5+1=28. **Aritmética fecha, legitimidade dos bônus permanece por auditar.**
+- **Estado:** conferência aritmética parcial; possível problema de exibição a verificar.
+
+### A-006 — Resistências e iniciativa
+- **Resultados anteriormente relatados:** Fortitude **+19**, Reflexos **+18**, Vontade **+21**, Iniciativa **+12**.
+- **Decomposição relatada:** Resistências, bases [6,2,7], atributos [6,9,7], resistência +5, competência +1 e sorte +1 em cada; iniciativa Destreza +9, competência +2, sorte +1.
+- **Ação:** conferir fontes concretas, bônus tipados e acumulação, cobertura por tipo e situação; o fato de a soma fechar **não homologa** a regra.
+- **Estado:** aritmética parcial.
+
+### A-007 — Composição dos modificadores de atributos
+- **Questão de design e regra:** diferenciar modificador derivado do valor do atributo do bônus final **somente para teste de atributo**.
+- **Exemplo relatado da Força 25:** modificador +7, eventual teste +9 com competência +1 e sorte +1 **se** os itens e efeitos estiverem ativos/aplicáveis. Proibir herança indiscriminada desses +2 por dano, ataque, carga etc.; conferir condição e bônus real.
+- **Estado:** comportamento visual aprovado; cálculo e aplicação ainda por testar.
+
+### A-008 — Demais controles e mecânicas pendentes
+Auditar: progressão de todas as classes básicas e de prestígio; escolha de classe; pré-requisitos de talentos; perícias (graduações/custos/máximos por nível); pontos de vida; BBA e ataques iterativos; combate com duas armas, mão inábil, efeitos temporários; dano e críticos; bônus mágicos e suas categorias; resistência à magia, redução de dano e resistências elementais; capacidade de carga (força, porte, pesos e recipientes); disponibilidade de magia, preparo, slots, círculos e efeitos; XP e RC-002; RC-001 para pedras iônicas; RC-003 para talentos via Desejo **apenas no escopo adotado**; integridade dos inventários e sem alterações históricas retroativas. Não interpretar uma análise de item como prova de compra, nem requisitos de fabricação como fabricação ocorrida.
+
+## 4. Fotografia de resultados anteriormente relatados — comparação, não saldo paralelo
+
+A execução do motor em rodada anterior foi **relatada**, mas os hashes do ZIP/exportação e a trilha de execução não foram preservados neste documento. Valores indicativos da exportação daquela rodada: nível 8, Guerreiro 1/Mago 6/Lâmina Arcana 1, XP 28.298, PV 90/90, BBA +5, CA 34, CA toque 22, CA surpreso 28, Fort +19, Ref +18, Von +21, Iniciativa +12, peso 50,11 kg. **Não congelar esses valores; a Ficha 2.0 viva é autoridade.**
+
+Outro histórico de trabalho: inventário e descrições de itens auditados até revisão de ficha 182; gerador versão 98 teria sido publicado após testes, com correções descritivas e sem mudança de efeitos; print posterior informou motor **revisão 99**. Essa informação é **histórica e ainda carece de reconciliação de SHA, revisão corrente e código correspondente**, não prova de que todas as mudanças estejam vigentes no momento de corrigir.
+
+## 5. Histórico das decisões do diálogo — ordem de ocorrência
+
+1. Usuário pediu revisar itens, preencher descrição, uso, procedência, propriedades e mudanças mágicas sem inventar histórias de fabricação nem efeitos.
+2. Foi autorizada publicação da melhoria da revisão 98 após testes; resultado histórico informado como publicado e ficha descritiva atualizada; verificar o estado vivo antes de qualquer retomada.
+3. Usuário disponibilizou código ZIP e cópia exportada da ficha; print mostrou revisão 99. Foi iniciada auditoria matemática sem autorizar alterações.
+4. Foram discutidos espaço desperdiçado em Carga, Tesouro, Resistências, Estado Físico, Combate e Estatísticas.
+5. Usuário **rejeitou** ampliar informações na face de Carga e preferiu apenas Peso transportado/Faixa com painel existente ao clique.
+6. Usuário exigiu **Bloco 1** como denominação, dimensões totais preservadas, menor tipografia de referência, botões uniformes e nenhuma perda de funcionalidade.
+7. Foi discutida apresentação dupla de **Mod.** e **Teste** por atributo, ambos clicáveis, distinguindo cálculo do atributo de teste contextual.
+8. Foram propostas duas disposições verticais de Resistências, **rejeitadas**; decisão final: **Fortitude, Reflexos, Vontade, cada qual com botão ao lado, em uma única linha**, abaixo do Estado Físico.
+9. Usuário recusou protótipo funcional prematuro e imagens generativas; adotou imagens estáticas de desenho controlado como base para aceite.
+10. Usuário marcou em vermelho **assimetria das margens** do quadro Resistências na imagem final e aprovou o Bloco 1 **desde que a implementação corrija a assimetria**.
+11. Usuário determinou executar a sequência, começando pela auditoria matemática (etapa 1); confirmou que quarto círculo está indisponível e que ingressou em Lâmina Arcana com apenas duas graduações de Conhecimento (arcano).
+12. Usuário pediu **documentação imediata e integral no GitHub antes de continuar a auditoria**. Este documento materializa essa autorização documental, sem autorizar implantação.
+
+## 6. Sequência aprovada de trabalho
+
+1. **Auditoria integral do motor e da ficha de referência**, com evidências reproduzíveis, confronto com D&D 3.5 e regras da casa vigentes. **Em andamento; ainda não concluída.**
+2. **Parecer de erros e correções propostas:** distinguir defeito do motor, cadastro/ficha, divergência normativa, UX e migração.
+3. **Deliberações pontuais do jogador** apenas onde forem necessárias para regras, redistribuição de perícias, progressão, design adicional ou efeitos.
+4. **Implementação coordenada** das correções aprovadas e do Bloco 1, sem alteração de ficha viva não autorizada.
+5. **Testes funcionais, matemáticos, de regressão, de responsividade e de acessibilidade**, com comparação antes/depois e tolerância zero para perda de dados/efeitos.
+6. **Auditoria adversarial** da versão candidata, correção de falhas e reexecução dos testes.
+7. **Homologação e publicação** somente após autorização expressa, com conferência da revisão realmente implantada.
+
+**Critérios da etapa 1:** registrar versão de código e exportação, reproduzir cálculos, provar valores esperados pelas fontes 3.5, identificar condições/itens, testar casos positivos e negativos e manter matriz de evidência. Não declarar conclusão enquanto ataques, talentos, perícias, HP, carga, bônus e progressão permanecerem sem cobertura.
+
+## 7. Matriz de rastreabilidade e estados
+
+| ID | Assunto | Natureza | Estado inicial | Prova necessária |
+|---|---|---|---|---|
+| V-001 | Layout e geometria Bloco 1 | Decisão do jogador | **Aprovado com ressalva**; não implementado | screenshot de implementação com mesma dimensão e margens simétricas |
+| V-002 | Mod./Teste por atributo | Decisão do jogador | **Aprovado**; não implementado | cliques, rolagens, explicação e regra de bônus |
+| V-003 | Carga/Tesouro compactos | Decisão do jogador | **Aprovado**; não implementado | face e painéis de detalhes |
+| M-001 | Progressão Lâmina Arcana | Divergência mecânica relatada | **Alta prioridade / investigação técnica** | teste de progressão 6→7 e NC com pedra |
+| M-002 | Pré-requisitos de classe de prestígio | Validação reportada como falha | **Alta prioridade / investigação técnica** | tentativa com 2 e 6 graduações, demais exigências |
+| M-003 | Inteligência e magias extras | Suspeita | **A investigar** | decomposição e tabela oficial |
+| M-004 | Ranger residual | Suspeita | **A investigar** | rastreio de canal/histórico |
+| M-005 | CA toque/surpreso | Matemática parcial/interface | **A investigar** | cálculo tipado e render |
+| M-006 | Resistências/iniciativa | Matemática parcial | **A investigar** | bônus, fontes e condições |
+| M-007 | Demais cálculos | Cobertura pendente | **Não auditado integralmente** | bateria reproduzível |
+| I-001 | Correspondência ZIP↔revisão 99 | Integridade | **Não comprovada** | SHA/commit/revisão e bundle vigente |
+
+Os estados futuros permitidos são: **identificado**, **em investigação**, **confirmado**, **correção proposta**, **correção aprovada**, **implementado**, **testado**, **homologado**. Nunca marcar como corrigido algo apenas desenhado, sugerido ou verbalmente aceito.
+
+## 8. Próximo ato e requisitos de continuidade
+
+Recuperar este documento na `main` e continuar **a etapa 1 somente**. Obter o ZIP exato e a exportação da ficha da conversa ou nova versão autorizada; conferir hashes, código e revisão 99; inspecionar efetivamente implementação da classe Lâmina Arcana, progresso arcano, requisitos e pontos de perícias; reproduzir testes de 0º–4º círculo e de ingresso na classe de prestígio; prosseguir ataques, dano, HP, talentos, itens e carga. Atualizar **este mesmo caminho** com resultados, fontes, estados e evidências, sem duplicar registros ou criar uma segunda ficha. Guardar histórico da revisão via commits.
+
+**Não há autorização neste documento para alterar a ficha, seu inventário, classes, graduações, despesas, XP, magias ou para publicar o Gerador.** Isso exigirá fase competente e autorização do jogador. Não avançar a narrativa da campanha. Preservar direitos de uso dos livros, sem reproduzir textos protegidos integralmente.
+
+## 9. Registro de publicação
+
+Este arquivo representa **a consolidação documental autorizada em 22/12/2026**, não a íntegra literal linha a linha da conversa. O histórico literal permanece na conversa de origem. O commit e a releitura da versão efetivamente publicada são a prova de persistência; não presumir sucesso antes da confirmação do conector.
