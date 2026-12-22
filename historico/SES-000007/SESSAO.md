@@ -58,4 +58,6 @@ Total confirmado no pacote final: 425 blocos em ordem física, de [T-002191](../
 
 CP2 aprovado expressamente em 22/12/2026 — “Aprovo o CP2. Pode prosseguir para o CP3 da Sessão 7.”
 
-Lote 01: 29 ocorrências (I-000389 a I-000417), consolidação CP3 em curso. Não é conclusão nem aceite.
+Lotes 01 (I-000389 a I-000417) e 02 (I-000418 a I-000447), emissão conjunta por unidade lógica.
+
+59 ocorrências documentadas, de [I-000389](../../controle/identidades/I-000389.md) a [I-000447](../../controle/identidades/I-000447.md), com vínculo às mensagens T-002191 a T-002615 em [OCORRENCIAS.md](OCORRENCIAS.md). As ocorrências são distintas dos efeitos mecânicos; CP3 não modifica a Ficha 2.0, não altera tempo ou inicia CP4. Aguardando aceite expresso do CP3.
