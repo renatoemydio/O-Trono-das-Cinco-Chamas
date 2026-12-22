@@ -1,0 +1,31 @@
+{
+  "schema_version": "2.0",
+  "kind": "rpg.document_receipt",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "cause": "SES-000007/encerramento/cp1/importacao-01",
+  "author": "Mestre",
+  "authorization": "Renato, 22/12/2026 — Execute o encerramento formal da Sessão 7, respeitando os aceites sequenciais.",
+  "request_sha256": "c92fd694820db8f0bae5fb628180dae592438fbdfcb05bb49c6732429cc55377",
+  "base_commit": "f2ff351bb3bcc088e76318f2ef71e4191c2e5e96",
+  "effect_execution": false,
+  "files": [
+    {
+      "path": "historico/SES-000007/SESSAO.md",
+      "sha256": "cdb3e5b23868bef6034007750533b189e7894009ea3cead6d875ef6b7c354214",
+      "git_blob": "c95aba085ca93a31d815621d8aa0db41e7ee85ff",
+      "size_bytes": 4979
+    },
+    {
+      "path": "historico/SES-000007/transcricoes/cp1-01/importacao.json",
+      "sha256": "fdad00bef3427bc480b61f562a7f297344beb19cb7496786260438e59c50f34a",
+      "git_blob": "07b50d182e87f537f9f2c477720404179ed66ffb",
+      "size_bytes": 921
+    },
+    {
+      "path": "historico/SES-000007/transcricoes/cp1-01/original.md",
+      "sha256": "59a433811c9e286ce898abf2eb0426e07a8c6a26d7dc5e2308121fbdd5d5b0ca",
+      "git_blob": "cafda0dff239b4bc37d1cda057043785bf0ca0c4",
+      "size_bytes": 363846
+    }
+  ]
+}
