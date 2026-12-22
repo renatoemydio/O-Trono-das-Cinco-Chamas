@@ -27,8 +27,15 @@ Provas e 32 recibos conforme CP10. Aelar mantém 28.298 XP, 8º nível, Guerreir
 
 ## CP1 — Recepção da transcrição em 22/12/2026
 
-Renato autorizou o encerramento formal da SES-000007 e determinou os aceites sequenciais, sem CP11 ou nova sessão. [Exportação original](transcricoes/cp1-01/original.md) e [metadados de importação](transcricoes/cp1-01/importacao.json). [Regime adotado](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md). CP1 aguardando aceite expresso; sessão permanece aberta documentalmente, sem narração nem avanço de tempo.
+Renato autorizou o encerramento formal da SES-000007 e determinou os aceites sequenciais, sem CP11 ou nova sessão. [Exportação original](transcricoes/cp1-01/original.md) e [metadados de importação](transcricoes/cp1-01/importacao.json). [Regime adotado](../../governanca/atos/decisao-calendario-encerramento-2026-12-07.md). CP1 aprovado expressamente em 22/12/2026 — “Aprovo o CP1. Pode prosseguir para o CP2 da Sessão 7.”; sessão permanece aberta documentalmente, sem narração nem avanço de tempo.
 
 Arquivo Sessão 07-20261222-1356.md, exportado em 22/12/2026 às 13h56min35s, UTF-8, 363.846 bytes, SHA-256 59a433811c9e286ce898abf2eb0426e07a8c6a26d7dc5e2308121fbdd5d5b0ca. Cabeçalho Anonymous; atribuição funcional por marcadores Prompt/Response, entrega pelo árbitro e correspondência com o marco de abertura. Encontrados 425 blocos (213 Prompt, 212 Response), com dois prompts consecutivos quase idênticos às 21h30min29s e 21h32min04s de 21/12, mantidos sem inferir execução duplicada. Ordem física preservada; 22 inversões adjacentes de timestamp, sem reordenar. Cabeçalho e rodapé presentes, primeira mensagem de abertura e última resposta correspondentes à sessão; nenhum truncamento textual ostensivo. O original contém 19 referências de imagem (14 de anexos), não os respectivos bytes; a completude da mídia ou de ramificações externas não foi demonstrada. Blocos técnicos preservados.
 
 Corte narrativo explícito: 23 de Nightal de 1372 CV, 8h; grupo em viagem para o sul, após deixar a Casa de Acolhimento de Ilmater, descansado e com magias renovadas. O estudo de Âncora Dimensional permanece iniciado, não concluído. O débito de 900 PO explicitamente pendente será conferido em CP4, sem lançamento neste ato. Nenhuma ficha alterada, efeito executado ou CP seguinte iniciado.
+
+
+## CP2 — Identificação das mensagens
+
+Emissão documental iniciada em lotes sucessivos autorizados; não é aceite do CP2.
+
+Lote de posições 1 a 76: T-002191 a T-002266.
