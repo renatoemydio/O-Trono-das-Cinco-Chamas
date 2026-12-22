@@ -41,3 +41,5 @@ Emissão documental iniciada em lotes sucessivos autorizados; não é aceite do 
 Lote de posições 1 a 76: T-002191 a T-002266.
 
 Lote de posições 77 a 152: T-002267 a T-002342.
+
+Lote de posições 153 a 228: T-002343 a T-002418.
