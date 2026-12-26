@@ -248,6 +248,14 @@ Aprovar integralmente a seção 23. CP11 sincroniza causal e temporalmente o mun
 
 Aprovar integralmente a estrutura comum, especificações individuais, 76 operações-tipo preliminares dos CP1–CP11, critérios objetivos e estados operacionais da seção 24. Preservar identidade, corte, causa, autoria, autorização, fontes/revisões, proprietários, pré-condições, limites, saídas, persistência, validação, dependências e retomada. Aceites por checkpoint, não por microtarefa interna; CP10 aceite final antes da gravação e CP11 autorização própria posterior. Subdividir conforme volume e dependências, sem perda de cobertura ou duplicação. Quantidade não fixa de execuções, viabilidade no Instant ainda por homologar. Preservar DEL-013–024, XP ganho sem cálculo obrigatório de progressão, entrega incremental sem aplicação, autonomia do jogador e corte temporal. P033–P034 resolvidas no escopo de proposta. D02 tratará contexto, persistência e avaliação da publicação administrativa; DEL-012 não se generaliza por esta aprovação. Não alterar protocolo vigente, ficha ou estado ficcional.
 
+### DEL-026 — Contexto e persistência (D02)
+
+**Estado:** aprovado pelo jogador; implementação e homologação pendentes.
+**Data:** 26/12/2026.
+**Origem:** seção 25 de DIAGNOSTICO.md, commit 1fe2eff25cdde0bb60d613656abd5c45b97ae021; aceite expresso “Aprovo a D02. Registre a deliberação e conclua a D02.”
+
+Aprovar integralmente a seção 25: recuperação seletiva em quatro camadas, N0–N3, lotes com cobertura e conciliação causal, extração seletiva da ficha e verificações determinísticas reais; calibrar capacidade na homologação sem presumir limites ou reset automático. Persistir resultados verificáveis por unidade/lote, preferir referências aos proprietários, marco compacto e estrutura operacional candidata na sessão existente, sem registros concorrentes. Gravar e reler resultado antes de avançar marco, reconciliar interrupções e retornos incertos sem duplicação. Preservar originais, provas, bloco cumulativo, aceites e distinção entre apuração e aplicação. Aprovar classificação I administrativa ordinária (publicação direta individual com autorização, revisão, concorrência, releitura e prova), II substantiva (contratos do proprietário), III protegida (procedimento específico); não separar operações conjuntas protegidas. A simplificação geral é aprovada como proposta para implementação/homologação, não como adoção vigente; DEL-012 permanece limitada à frente administrativa atual. P035–P037 resolvidas no escopo de especificação. Não criar pasta operacional real, alterar ficha, normas ou estado ficcional nesta deliberação.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
@@ -257,9 +265,9 @@ Permanecem sujeitas a investigação e aprovação:
 - Contratos individuais de execução.
 - Formato do pacote de alterações mecânicas.
 - Funcionalidades de importação e exportação da ficha.
-- Procedimento simplificado de publicação administrativa em caráter geral, ressalvada a exceção da DEL-012.
+- Implementação, homologação e adoção do procedimento simplificado aprovado na DEL-026; DEL-012 permanece excepcional.
 - Eventual execução local do preparador documental.
-- Mecanismos de persistência intermediária.
+- Implementação e homologação dos mecanismos de persistência intermediária aprovados na DEL-026.
 - Alterações nos instrumentos operacionais.
 - Critérios técnicos específicos de homologação.
 
