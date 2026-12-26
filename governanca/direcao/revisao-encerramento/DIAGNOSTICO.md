@@ -274,3 +274,15 @@ CP2: indexar mensagens comprovadas com identidade T estável, autoria, posição
 Sessão 7: 425 mensagens, 22 inversões de timestamp, dois prompts semelhantes; simulações de 25/50/100 mensagens por lote resultam em 17/9/5 lotes, respectivamente, sem medir desempenho. Calibrar por bytes, complexidade e capacidade observada; não adotar tamanho fixo agora. Preservar aceites sequenciais CP1 e CP2 e competências vigentes; subdivisões internas não autorizam avanço de checkpoint. Contratos e implementação em etapas próprias.
 
 P014–P015 aguardam deliberação do jogador sobre esta proposta. Próxima operação: registrar aceite ou revisão expressa, depois B02. Nenhuma mudança normativa, ficha ou sessão executada.
+
+## 14. B02 — Proposta de redesenho do CP3 (26/12/2026)
+
+Estado: proposta para deliberação, P016. Fontes: ENCERRAMENTO-CP1-CP10.md blob 546f9cf747cab33af6cd337872935dda4ac573fa; SES-000007/OCORRENCIAS.md blob 16dbceb193ae627dd42864512e6298643f6f8042; DEL-013 e DEL-014.
+
+Preservar ocorrência I seletiva, distinta da mensagem T, com evidências e vínculos. Critério de relevância: consequências efetivas ou potenciais mecânicas, narrativas, relacionais, de conhecimento, temporais e causais. Categorias candidatas, não taxonomia fechada. Distinguir fato jogado, percepção, relato, hipótese, intenção, decisão, compromisso e efeito; oferta não é aquisição, relato de lançamento não é prova mecânica. Uma ocorrência pode envolver múltiplas mensagens e categorias; uma mensagem pode fundamentar múltiplas ocorrências sem duplicar efeito.
+
+Microtarefas candidatas: CP3.1 examinar segmentos e identificar candidatos; CP3.2 conciliar acontecimentos transversais e relações causais; CP3.3 consolidar identidades, evidências, classificação e encaminhamentos; CP3.4 auditar cobertura, duplicidades e pendências e apresentar para aceite. Manter registro intermediário de candidatos abertos, referências T, limites examinados, dúvidas, dependências e próximo intervalo. Recuperar contexto causal necessário, não apenas segmento isolado; não fechar ocorrência artificialmente na fronteira. Reutilizar identidades existentes e conciliar antes de emitir novas. Preservar ordem documental e distinguir cronologia narrada. Verificar cobertura de todos os segmentos, inclusive os sem ocorrência relevante, e evidências de cada I. Não transformar candidato ou hipótese em fato.
+
+Registro candidato: identidade I, descrição factual, natureza e estado epistêmico, local/tempo quando comprovados, referências T, agentes/entidades pertinentes, relações causais e encaminhamentos aos proprietários e checkpoints competentes. Exemplo I-000392, aquisição de Aureon, 10.000 PO e 200 PP, referências T do registro original; não comprova aplicação mecânica. Encaminhar a CP4, CP5, CP6 conforme escopo, sem antecipar arbitragem, XP, escrita mecânica ou consequências. Preservar sigilo na apresentação. CP3 fornece evidências para pacote incremental DEL-013, não o aplica.
+
+Dimensionamento e contratos definitivos em etapas próprias; nenhuma implementação ou mudança normativa. P016 aguarda aceite expresso. Próxima operação: registrar deliberação ou revisão; depois B03.
