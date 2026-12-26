@@ -93,3 +93,9 @@ CP6 registrado, aguardando aceite. A sessão continua em encerramento no corte I
 À pergunta “Você aprova essa revisão de XP para ficar somente anotada?”, Renato respondeu **“Aprovado”**. Aceite específico da [revisão do grupo](CONCILIACAO-FICHA-CP5.md) após a ressalva do CP6. ND 17, cinco participantes, uma vitória. Aelar: 5.760 XP pelo encontro e os mesmos 300 de história, **6.060 XP aprovados para anotação**, em substituição aos 3.180 estimados. A projeção de 34.358 XP no 8º nível não é saldo de ficha. Não somar as versões nem aplicar só a diferença.
 
 [Bloco de notas permanente](../BLOCO-DE-NOTAS-FICHA.md): 07-X01, 07-A03 e 07-C01–04 continuam no mesmo documento para a próxima sessão. Nenhuma edição de ficha, lançamento, progressão, consulta mecânica ou execução de efeitos. Exigir autorização própria de edição, distinta do aceite documental. A ressalva de XP foi tratada. [CP6](CONSEQUENCIAS-CP6.md) continua aguardando aceite. Sem CP7, CP11, avanço do relógio ou abertura de sessão.
+
+## Aceite do CP6 e CP7 documental
+
+Em 26/12/2026, à pergunta “Você aprova o CP6 e autoriza prosseguir para o CP7 apenas com a documentação, sem alterar fichas?”, Renato respondeu **“Aprovado”**. Aceite de [CP6](CONSEQUENCIAS-CP6.md), posterior ao aceite específico de 07-X01. Mantidos o corte I-000447, os registros de consequências e todas as ressalvas não resolvidas. Nenhum efeito reaplicado.
+
+[Cópia e prova de conferência do CP7](COPIA-CP7.md). A cópia preserva o corte anterior a esta resposta, incluindo o aceite de 07-X01. O [mesmo bloco](../BLOCO-DE-NOTAS-FICHA.md) segue acumulando anotações para a retomada e durante a próxima sessão, sem escrita nas fichas até ordem expressa e específica de edição. CP7 aguarda aceite de Renato. Sem CP8, fechamento definitivo, avanço temporal, CP11 ou nova sessão.
