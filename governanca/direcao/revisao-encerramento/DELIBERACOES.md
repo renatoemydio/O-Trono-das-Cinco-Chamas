@@ -300,6 +300,12 @@ Aprovar os seis instrumentos publicados e relidos em candidatos/ e o mapa de int
 
 ### DEL-032 — Redimensionamento da E03 (26/12/2026). Por determinação expressa do jogador, prevalente sobre DEL-027/030/031 no escopo técnico: E03 limita-se à consolidação documental das alterações mecânicas CP4/CP5, XP adquirido sem progressão obrigatória, identificação de alterações aplicadas, não aplicadas e pendentes, continuidade cumulativa e entrega de documento recuperável ao jogador. Não definir formato de intercâmbio, estudar interface, desenvolver produtor, importador, exportador, motor ou testar integração. Toda importação/exportação, inclusive estudo dos arquivos existentes e recepção pelo motor de arquivo exportado com alterações parciais, fica diferida à frente própria. Código Python, testes e contrato anteriores são experimentais, não adotados, não executar e não constituem requisito ou bloqueio de E03–E05. Preservar histórico, ficha e normas vigentes. P047 permanece aberta apenas para consolidação documental e verificação dos candidatos; P012–P013 diferidas.
 
+### DEL-033 — Consolidação documental mecânica (E03)
+
+**Data:** 26/12/2026. **Estado:** aprovada pelo jogador no escopo documental candidato. **Origem:** seção 33 de DIAGNOSTICO.md, commit 8d506e85d8a6071573c89cb8217ef552beae690d; registro candidato d074f0cbdda5877cb3421f84a582093677f9c072; aceite expresso “Aprovo a E03. Registre a deliberação e conclua a E03.”
+
+Aprovar o registro humano recuperável em Markdown das alterações apuradas CP4/CP5, entregue no CP10, com causas, provas, XP adquirido sem cálculo obrigatório de progressão, quatro estados de aplicação/apuração e continuidade cumulativa por referências, sem saldo paralelo ou duplicação. P047 resolvida no escopo documental redimensionado. DEL-032 prevalece: nenhum formato de intercâmbio, produtor, importador, exportador, interface ou teste técnico de integração integra E03–E05; materiais experimentais preservados sem adoção. Exemplo fictício verificado documentalmente, não prova de execução real. E04/P048–049 testará retrospectivamente o protocolo candidato no Instant, com evidências observáveis e retomada independente efetivamente demonstrada, sem efeitos reais, sem reexecutar ou modificar a Sessão 7. E05/P050–052 auditará e submeterá homologação; normalização final permanece necessária. Não alterar ficha, Gerador, instrumentos vigentes ou tempo. E04 aguarda comando.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
