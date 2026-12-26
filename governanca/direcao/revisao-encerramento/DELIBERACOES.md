@@ -192,6 +192,14 @@ Aprovar a proposta B04 integralmente: apurar XP por desafio efetivamente superad
 
 Aprovar integralmente a proposta B05: registrar consequências comprovadas nos proprietários pertinentes, recuperar seletivamente registros atingidos e dependências, preservar causas, conhecimento situado, sigilo na apresentação, autonomia do jogador e corte temporal. Não duplicar efeitos, cadastros ou despesas. CP6 trata consequências jogadas; CP11 trata continuidade temporal devida, inventário de Núcleos ativos/suspensos e conciliação dos efeitos já resolvidos, após CP10 efetivo e autorização própria. Preservar pendências anteriores, encaminhar divergências mecânicas à revisão competente sem reaplicar efeitos. Microtarefas candidatas, contratos e dimensionamento posteriores. P019 resolvida no escopo de proposta, sem homologação técnica. Não alterar protocolo vigente, ficha, Gerador ou sessão.
 
+### DEL-019 — Redesenho do CP7 e CP8
+
+**Estado:** aprovado pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** B06, seção 18 de DIAGNOSTICO.md, commit 7c1e77c98d92b75fa0f3741075bb063fa99ab5d1; aceite expresso “Aprovo a B06. Registre a deliberação e conclua a B06.”
+
+Aprovar integralmente a proposta B06: CP7 produz cópia finita verificável do corte e trilha, com manifesto, versões, hashes, armazenamento na estrutura existente e releitura. Preservar cópias históricas e complementos pertinentes; distinguir cópia documental, backup integral e exportação restaurável de ficha. CP8 reutiliza provas anteriores e verifica independentemente controles críticos, integridade, cobertura, vínculos, autorizações, dependências e sigilo na apresentação, sem repetir interpretação integral ou efeitos. Divergências reabrem somente escopos atingidos e dependências. Preservar verificação independente da cópia, sem substituir integridade completa por amostragem. Automatização, contratos, dimensionamento e homologação posteriores. P020–P021 resolvidas no escopo de proposta. Não alterar protocolo vigente, ficha, Gerador ou sessão.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
