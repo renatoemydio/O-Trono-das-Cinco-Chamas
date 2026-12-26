@@ -308,3 +308,321 @@ A prova com duas espadas usou o talento ativo e verificado, não uma suposição
 **M-019.** Teste de entrada dos 65 talentos épicos suplementares: barreira de nível 20, passagem da barreira específica aos 21, sem atribuir os demais requisitos por isso. Para 189.999/190.000/209.999/210.000 XP o maior nível devolvido foi 19/20/20/20. Não confundir catálogo épico com progressão executável acima de 20. No teste de espaço, Acelerar Magia elevou 5→9, sem elevar a CD pelo mero consumo do espaço; 6→10 e repetição foram recusados. Manter a decisão sobre exceções verificáveis e não extrapolar progressões de classe.
 
 **Comparação de resultados.** Os números anteriores são evidências de ensaio, não certificados de correção. A matriz e os limites de alcance da auditoria substituem as estimativas de cobertura das rodadas preliminares. A alternativa A permanece aprovada e não implementada por esta auditoria.
+
+## 33. Etapa 1 — parecer consolidado, falhas e limites de prova · 26/12/2026
+
+**Resultado: motor reprovado nos casos discriminados; homologação não concedida.** A pauta técnica dos oito eixos foi executada, com resultados positivos, negativos e inconclusivos. Não se confunde “consegui executar o teste” com “o programa passou” nem com “o cadastro reproduz integralmente o livro”. O critério de cobertura do §6 foi atingido para os mecanismos ali enumerados. A conferência normativa individual integral pedida no §31 não ficou demonstrada. Por isso não se dá baixa integral na etapa 1. Este é o parecer consolidado de auditoria, não uma nova pauta de desenvolvimento.
+
+### 33.1 Identidade, compilação e resultados que podem ser reutilizados
+
+A seção 32 foi gravada em fcf26870f113d038bda2f86f42f304041ed37511 e relida. O ZIP da §21 (SHA-256 7c59788ff78a301d98fb9d82e4feaee13fef8bd4f1fdf7c6ccb6b3f0d45f415c) não é a distribuição publicada. Na retomada final foi possível obter novamente a árvore diretamente da fonte do Sites, sem push, em 6a11c4df2cf11a77a2e5d6bc820f4ad97760ab74. I-001: **divergência de versões determinada**, não igualdade. A identidade é a da fonte vinculada à publicação, não uma declaração de igualdade binária entre um ZIP r89 e a resposta HTTP de todos os clientes. O recorte da exportação é o da §32, não uma leitura atualizada da coleção. Não confundir o manifesto do gerador de campanhas com o da integração.
+
+* Ambiente isolado, compilação com `npm run build`, Node v24.24.0, Python 3.12.16. Resultado da recompilação: Identidades verificadas 3290 entradas principais, 2014 referências; Registros de suplementos validados e integrados 1285. Árvore Git da cópia sem modificações rastreadas ao fim. Para montar somente o motor de ensaio, usar a rotina de inicialização de tests/homologacao.py sobre dist, extraindo regras.zip e aplicando os módulos da mesma revisão. Diretório de trabalho temporário próprio, sem conexão com salvamento real. Scripts em processos separados, saídas por lote e verificação dos códigos de término. Não somar novamente resultados que se sobrepõem.
+* Os 16 PDFs disponíveis foram comparados por SHA-256, um a um, com os 16 registros de livros do índice complementar desta revisão: **16 coincidências**. Isso prova a identidade das fontes acessíveis, não sua incorporação integral. A pasta não contém o Complete Mage, citado no cadastro de Armamento Somático (p. 47). Um índice interno não substitui a conferência de uma fonte ausente. Nenhum original, conteúdo de jogo integral, segredo, JSON pessoal ou estado sintético incorporado à documentação.
+* A seção 25 continua válida. M-022: o teste de Bestiário R87 passou depois da transformação correta. Não é o motivo da reprovação atual. A distinção entre os números históricos §§20–25 e a base nova é obrigatória.
+
+### 33.2 Regressão da publicação e suplementos
+
+**38 scripts Python na revisão 99.** Em 32 há resultado favorável no escopo executado. Cinco retornaram falha e um não conseguiu abrir o navegador. Na contraprova, os mesmos cinco retornaram código 1, e o sexto terminou antes das asserções visuais. Não se atribuem os seis ao motor matemático. Nesta tabela, trocar um dado no procedimento de diagnóstico não equivale a aprovar o programa original.
+
+|Procedimento|Resultado e delimitação|
+|---|---|
+|auditoria_r78, auditoria_r79|Controles históricos: 3.287 registros e 606 magias; compilado: 3.292 e 611. Na R79, 19→20 magias de círculo zero; confronto das chaves antigas distingue inclusão de perda. A sonda derivada da R78 com contagens atualizadas prosseguiu nas três rodadas. Os arquivos originais continuam reprovados nessa base.|
+|regras_personagem|Interrompe em Bordão sem valor unitário positivo. Uma valoração exclusivamente em memória deixa o controle prosseguir, inclusive preparo e metamágica. Não constitui preço oficial, não aplicar à ficha.|
+|suplementos_r86|Reprodução: Cinto de Muitos Bolsos sem peso unitário explícito. Divergência entre o cenário histórico de aquisição e o contrato r99. Não é evidência de reprovação de todos os suplementos.|
+|auditoria_pesos|Cenário antigo de peso zero diverge da política de estimativas e dados obrigatórios. Em vez de dispensar o teste, lote independente com 12 processos: 2.173 identidades, 1.990 sem divergência nesse controle, 179 estimativas para modelo com peso zero (76 × 0,01; 15 × 0,05; 88 × 0,10 kg), quatro impedimentos de valor: clava, funda, bordão e azevinho e visco. 1.990 + 179 + 4 = 2.173. Estimativa não equivale a peso real.|
+|tipografia_inventario|O inicializador Chromium devolve 127: não encontrou /usr/lib/chromium/chromium. O Python saiu com 1. Falha de ambiente anterior à medição CSS, não diagnóstico de regra. Usar Playwright com binário Chromium compatível provisionado, sem substituir a interface nem inferir aprovação.|
+|homologacao|Execução normal favorável. Na reabertura histórica adicional, r98 compatível no controle usado; r89 diverge no comparador estrito de inventário. Quatro itens; seis campos de peso estimado, agrupamentos, ícones e efeitos pessoais. Não equivale a demonstrar perda monetária nem a aprovar migração.|
+|suplementos_r83 e suplementos_r84, modos --all|Concluídos em ambiente compilado: R83, 214 talentos, 131 itens, 43 propriedades, 58 opções e 158 modelos; R84, 35 relíquias, 14 controles diários, 23 cajados e 79 custos, além das 29 escolhas de bruxo. A verificação de 391 condições de fronteira não deve ser somada como novos talentos. R82, R85 e R86 não têm o mesmo seletor ampliado.|
+|Preços e cargas|No agrupamento de preços compilados: 1.908 modelos + 265 suplementares; 4 declarados, 1.851 publicados, 57 adquiridos e 4 edições; zero erro nesse verificador. O resultado histórico de pesos compilados não valida pesos da r99. Inventário r95 e unidades r97 passaram nos modos A e B, sem relação com a alternativa A de talentos.|
+
+**Reprodução mínima:** na fonte fixa, compilar antes dos ensaios. Usar um diretório temporário por processo, com argumento posicional nos scripts que o exigem. Executar `python tests/suplementos_r83.py DIR --all`, R84 análogo, `python tests/auditoria_precos.py DIR --built` e o controle equivalente de pesos, `python tests/auditoria_r78.py DIR N` para N em 1, 2, 3 e `python tests/homologacao.py DIR` com cada revisão histórica separadamente quando aplicável. Isolar posição do primeiro erro de dados; não editar os testes originais, nem inventar preço ou peso para obter verde. Os códigos e resultados consolidados são o registro; saídas brutas e cópias de execução não são artefatos permanentes desta rodada.
+
+### 33.3 Classes — M-001, M-002, M-004, M-016, M-017
+
+Censo por identidade, não por nome: 31 básicas/de personagem ou PdM (11 do Jogador e 20 adicionais) e 146 de prestígio (16 do Mestre, 130 suplementares). Os dois arquivos de cadastro de classes básicas têm 13 + 18 entradas. Há 177 IDs distintos, mas nomes semelhantes e IDs internos diferentes não são intercambiáveis. Perfis de ataque bom/médio/ruim: 70/64/43. Em todos os 1.884 pares classe–nível, recalculados 1.884 bônus base de ataque (BBA) e 5.652 resistências. Usando respectivamente n, piso(3n/4), piso(n/2), e para cada resistência boa 2+piso(n/2) ou baixa piso(n/3), os resultados internos coincidem. Somam-se as parcelas de cada classe **já arredondadas**. O controle de 190 pares de níveis positivos até soma 20 conferiu ataque e as três resistências, inclusive o +2 inicial duplicado onde aplicável. Ver Livro do Jogador, capítulo 3 e multiclasse; Livro do Mestre, capítulos 4 e 6. Não tomar a fórmula usada no cadastro como fonte independente para escolher o perfil da classe.
+
+Segunda leitura: texto com posições preservadas dos PDFs. Buscar, em janela de duas páginas de cada lado da referência, nome normalizado e sequência de nível, BBA (primeiro ataque), Fortitude, Reflexos e Vontade. Ajustar páginas impressas versus arquivo (em particular +4 no núcleo do Mestre); ignorar caracteres de ordenação e ataques iterativos no campo do BBA. O primeiro rastreio de 110 tabelas/1.219 linhas foi **ampliado**, não somado: 1.529 posições numéricas compatíveis, 138 perfis com âncora e sequência completa (1.479 níveis); outros 50 níveis compatíveis em sequências incompletas. Faltam 355 posições inequívocas nesse leitor. Um perfil vizinho pode ter o mesmo padrão; os números são de triagem, não aprovação de poderes, DV, restrições, exceções de salvamento, custos de classe ou texto. A extração do Jogador para Faerûn é particularmente ruidosa: 25 perfis/205 linhas sem sequência aceita. Não imputar 205 erros a esse suplemento.
+
+**Ingresso e conjuração.** Guerreiro humano novo, nível 1 padrão da suíte, sem habilidades de campanha: chamar a verificação de requisitos no primeiro nível de cada uma das 146 classes de prestígio e, para cada condição, enviar a confirmação vazia e depois contendo a chave da condição. Em 272 condições houve 3 verdadeiras, 135 falsas e 134 manuais. As 544 tentativas isoladas confirmaram a distinção: confirmação não supera falso; só o manual depende de atestado. Das 138 automáticas, 60 de BBA e 28 de graduações testadas também imediatamente abaixo e no mínimo: 176 respostas esperadas. Em 73 classes toda a admissão se reduz à confirmação. Nos 146 controles com nível da classe já positivo, a função devolve lista vazia por construção: isso **não** autoriza concluir que uma entrada passada foi legal. Não aplicar uma revalidação retroativa à ficha.
+
+Os 11 cadastros centrais com configuração de conjuração se repartem em dois de progressão própria, seis de avanço simples, um de avanço dual, um de nível de conjurador e um de espaços bônus. Não confundir esses casos. Nas 130 classes suplementares não há configuração equivalente. O texto de habilidades não cria por si o vínculo com um canal. Não se trata de declarar 130 erros nem de negar que existam efeitos implementados fora do registro. A matriz individual no fim desta seção documenta a incidência.
+
+**Achado novo M-023 — falha de ingresso reproduzível, prioridade alta.** Em `dist/motor/prestigio.py:155–175`, o caminho de identificação por referência de catálogo devolve o booleano verdadeiro; o chamador trata esse retorno como uma lista de parâmetros. Consequência observada: `TypeError: 'bool' object is not iterable`. A confirmação manual não resolve uma exceção que ocorre antes de haver resultado.
+
+1. Controle: criar guerreiro humano de primeiro nível com o construtor de testes. Invocar a avaliação inicial das 146 classes, uma por vez: nenhuma exceção nesse estado.
+2. Adquirir Ataque Poderoso pelo próprio comando de catálogo, com confirmação, na cópia de teste. Repetir para Algoz: exceção. Inativar apenas esse talento na cópia: o requisito consultado isoladamente retorna falso. Testar o mesmo nome sem vínculo não é o mesmo caso.
+3. Varredura isolada das 20 cláusulas de talento direto: para cada uma, inserir na cópia um talento ativo com referência canônica correspondente; em seguida testar o outro espaço de nomes e o controle com referência e nome não coincidentes. Cada um dos dois vínculos provocou 20 exceções; os 20 controles negativos retornaram falso. São **20 cláusulas**, não 40 defeitos nem 20 classes.
+4. Dez exposições: Algoz, Anão Protetor, Andarilho do Horizonte, Arqueiro Arcano, Arquimago, Dançarino das Sombras, Duelista, Mago Vermelho, Mestre do Conhecimento e Taumaturgista. Reproduzido por aquisição real em cópia para sete delas com Ataque Poderoso, Tolerância, Vitalidade, Foco em Perícia, Foco em Arma e Foco em Magia, em estados independentes. Não se afirmou que a personagem satisfazia todos os demais requisitos. A falha interfere na avaliação antes dessa conclusão. Aceite futuro: ausência, presença, inatividade, especialização certa/errada, quantidade de escolhas distintas e entrada já adquirida, sem quebrar a lista de progressão.
+
+### 33.4 Talentos — pré-requisitos, aquisição, efeitos e alternativa A
+
+**Universo e método.** Unir por identidade os registros de talento do índice principal, livros básicos, expansão e revisão 89. Resolver cada referência pelo mesmo catálogo que o comando usa. São 579 entradas (113 + 2 + 452 + 12), incluindo um molde editorial, não 579 talentos de jogo válidos. Os 570 identificadores do validador existem no catálogo. Há 948 cláusulas, 9 de conferência manual e 939 executáveis. Entre estas há 350 vínculos a talentos, com 99 destinos distintos e nenhuma referência órfã no controle por chave. Um vínculo resolvido não prova que seu efeito funcione.
+
+**Prova individual de predicados.** No processo separado, para cada chave, guardar a lista de regras, testar uma condição isolada e restaurar a lista em memória em bloco de saída garantida. Testar mínimo menos um/mínimo, graduação real, domínio, alinhamento, escolha compatível, mesma arma/escola, classe, lista de talentos válidos e ausência, conforme o tipo. Em 939 pares o resultado foi pendência no negativo e nenhuma pendência no positivo (1.878 respostas); valida limites **codificados**, não a transcrição do livro. No ensaio do conjunto, incluindo todos os requisitos, o guerreiro de referência não apresentou pendência automática em 143 de 579 consultas com opção de controle. Não confundir essa consulta com aquisição.
+
+**Fluxo completo, sem trocar as rotinas.** Reiniciar a partir do mesmo guerreiro humano 1, duas escolhas gerais abertas. Usar primeira opção cadastrada, escola Evocação ou parâmetro textual de controle quando exigido. Enviar o comando de aquisição com referência do catálogo e confirmação, primeiro com motivo de ensaio e depois sem motivo, sempre em cópia nova. Foram 579 + 579 operações; comparar o estado de entrada com cópia profunda após cada retorno. Para os 513 com pré-requisito textual, ainda executar sem confirmação: 511 pedidos de conferência, um bloqueio pelo requisito e um molde inválido. O teste inicial sem parâmetros de nove entradas foi substituído pelo ensaio parametrizado; não inflar o total.
+
+|Saída por fluxo confirmado|Com motivo|Sem motivo|
+|---|---:|---:|
+|Registrado|141|141|
+|Recusado por pré-requisito|436|436|
+|Molde “Nome do Talento” recusado|1|1|
+|Mente Aberta encaminhada à Progressão|1|1|
+|Escolhas iniciais após cada sucesso, partindo de 2|2|1|
+
+**M-014/015/021.** O campo motivo preserva a escolha inicial, mas não libera o requisito. Sem motivo consome a escolha. Nas 141 admissões foi comparado o conjunto de projeções numéricas comuns antes/depois. Dez produziram variação observável nesse estado. Vitalidade: PV 11→14; Iniciativa Aprimorada: 1→5; Fortitude Maior: 3→5; Reflexos Rápidos: 1→3; Vontade de Ferro: 2→4. Nos outros casos há efeitos de deslocamento, resistência ou PV e regras de magia; não há equivalência entre alterar a projeção genérica, ser útil numa situação e ter efeito durante uma ação. Nove dos 141 tinham regras mágicas associadas e um registrou efeito direto nesse recorte. Não classificar os demais como defeituosos por subtração.
+
+**Caso positivo de bloqueio, caso de verificação manual e cadeia.** Fúria Adicional (Livro Completo do Guerreiro, PDF 104) exige fúria ou similar. Guerreiro 1 sem fúria: sem confirmação houve recusa; após confirmação entrou, uma nova ocorrência foi admitida, mas o controle de indisponibilidade ficou vazio. Em sentido inverso, o teste de Aleijar (BBA +4 e ataque furtivo) detectou o BBA insuficiente, mas o requisito de ataque furtivo não aparece nesse vetor. Dos 513 com requisito textual, 47 não têm predicado não vazio. Um é o molde recusado; **os 46 restantes entraram após confirmação**. Misturam obrigações narrativas, situacionais e requisitos mecânicos; não são 46 erros automaticamente. Exemplos: Foco em Tatuagem, Telling Blow (Player’s Handbook II, PDF 83) e Fúria Adicional. O nome “Foco em Tatuagem” tem condição regional e de especialização, não um teste numérico único. Nove identidades nem sequer têm entrada no dicionário: molde, Foco em Tatuagem e sete talentos de monstros. A lacuna de 47 inclui entradas com listas vazias; as nove ausências não se somam a ela.
+
+Na cópia, registrar Ataque Poderoso e depois Trespassar. Com um avaliador que só altera a Força consultada na recomposição, **13→12→13** gera respectivamente zero, duas e zero indisponibilidades. A segunda é transitiva. Não remover nem reconstruir a ficha em decorrência do teste. Para Armamento Somático (sup-10331), manter Identificar Magia em 5 e testar Concentração em 4/5: negativa/positiva. O efeito consta em previa.py no exame do componente gestual e não dispensa materiais ou foco. A regra do livro não fornecido continua distinta da prova de execução. Repetição: Fúria Adicional aceita a segunda concessão; Iniciativa Aprimorada e Fortitude Maior a rejeitam. No suplemento, 47 entradas parametrizadas, 52 repetíveis e 20 com usos. Não inferir passividade de todo benefício.
+
+**Alternativa A, decisão final da §30, não revisitada.** Reprovação funcional do caminho extraordinário atual: negar antes do registro ou retirar automaticamente o efeito não é o comportamento aprovado; permitir por confirmação indiscriminada e sem sinalizar a pendência também não é. O aceite é adquirir separadamente **com efeitos e advertência consultável**, sem narrativa obrigatória, nível novo ou débito da escolha ordinária. Manter o método ordinário separado e não tornar elegível por engano todo derivado de uma exceção. Não se prescreve perda de talento, gasto de desejo, preço ou retificação histórica. Nada foi implementado.
+
+<details><summary>46 chaves com pré-requisito textual, sem predicado automático, aceitas na sonda confirmada</summary>
+
+tattoo-focus; sup-383; sup-384; sup-385; sup-386; sup-387; sup-404; sup-5770; sup-5774; sup-5785; sup-5792; sup-5806; sup-5117; sup-5123; sup-5127; sup-5134; sup-5142; sup-5148; sup-5170; sup-5131; sup-5466; sup-6254; sup-6255; sup-6258; sup-6266; sup-6278; sup-6286; sup-6796; sup-6797; sup-6885; sup-9353; sup-9362; sup-9971; sup-9978; sup-10000; sup-10010; sup-10018; sup-10026; sup-6262; ref-4768; ref-4771; ref-4775; ref-4777; ref-4778; ref-4779; ref-4780
+
+</details>
+
+**Resultados por nome.** Mudança em projeção escalar: Fortitude Maior; Iniciativa Aprimorada; Reflexos Rápidos; Vitalidade; Vontade de Ferro; Ligeiro; Reflexos Visionários; Pés Ligeiros; Resoluto; Improved Toughness. Regra de magia registrada: Acelerar Magia; Ampliar Magia; Aumentar Magia; Elevar Magia; Estender Magia; Magia sem Gestos; Magia Silenciosa; Maximizar Magia; Potencializar Magia. A admissão, o registro de uma regra e a aplicação em situação pertinente são provas distintas.
+
+### 33.5 Conferências matemáticas complementares — esperado, observado e limite
+
+Foram obtidas duas saídas independentes, 10.895 e 2.092 comparações sem diferença frente aos oráculos descritos abaixo. Mais 16 relativas a acúmulo e 18 de concentração. **São asserções, não personagens distintos nem 13.021 regras homologadas.** Incluem as 7.536 comparações de classes e os 176 limites de ingresso já descritos. As funções aritméticas de ficha35.matematica foram avaliadas separadamente das chamadas integradas de projeção. O fato de a soma elementar passar não inocenta o seletor de efeitos a montante.
+
+|Área|Entradas e referência de controle|Saída e significado|
+|---|---|---|
+|Progressão e perícias (M-007/008/016)|Níveis 1–20; tetos n+3 e metade exata; custos 1/2 segundo a classe que recebe o ponto. INT −5 a +15; bases 2/4/6/8, humano sim/não, inicial sim/não. Graduações 0, ½, 1, (n+3)/2 e n+3, com e sem treino exigido.|40 tetos, 336 orçamentos e 200 testes de uso. No 8º: 11 e 5½; meia graduação não concede +1 nem habilita sozinha uma perícia que exige treino. O teto de multiclasse e o preço do nível corrente não se confundem. Na exportação, 32+7×8=88; a sequência conhecida do tomo não é prova completa da atribuição de cada compra. Nenhuma redistribuição.|
+|Atributos, PV e resistências (M-005/006/007/011)|Valores 1–50; PV com 10, seis vezes 4 e 8; CON −2 a +7; rejeitar 5 em d4. Bases 1–20, modificador −5 a +10. Bônus 2 no teste de resistência.|50 modificadores, 10 somas de PV, 320 resistências, 320 iniciativas; total de PV entre 26 e 98, 90 com +6. Há também controles de teto, não homologação de qualquer correção histórica.|
+|Ataque, dano, defesa e bônus (M-005/006/009/010)|BBA 0–20; 21 listas iterativas. 320 ataques, tamanho médio, outro +2 e distância −4. FOR −5 a +15 com três empunhaduras, leve/não; crítico ×2, ×3, dois ×2 e ×2 com ×3, parcela adicional 5 fora do multiplicador. CA: DES −4…+9, teto 6, toque/sem DES; segunda série, DES −2 e armadura de 1 a 30.|126 controles de força, quatro de crítico e 116 de CA; DES negativa não desaparece no desprevenido. Em 16 combinações de +1 e +2 nos tipos melhoria, competência, deflexão, resistência, sorte, esquiva, sem tipo e moral, fonte igual/diferente: +2 nos tipados usuais, +3 nas exceções de fontes distintas. CA e resistência da §32 dependem da elegibilidade dos itens. Não generalizar a regra a toda circunstância ou à mesma origem repetida.|
+|Redução de dano, resistência, carga e recipientes (M-013/020)|Dano 0…20, resistências 0/5/10/30 e imunidade; redução 5/– e 10 com duas propriedades, operadores “todas” e “alguma”. FOR 1…39: exatamente em cada um dos três cortes e 0,01 kg acima.|168 mitigações e 168 reduções. Prevalece a maior redução aplicável, não a soma; após superar a maior resta a menor. 234 fronteiras de carga. FOR 25: leve até 133 kg, média até 266,5, pesada até 400. No fluxo real, contentor limitado a 10 kg e conteúdo de 9,999/10/10,001: aceitou, aceitou, recusou. Na sonda isolada de excesso antigo, 2→1 e 2→2 passaram; 2→3 foi recusado. A carga conhecida não prova que um peso desconhecido seja zero.|
+|Magias (M-003/004/012/019)|Modificador −5…+15 e círculos 0…9; atributo 8…21. Separar espaço adicional, possibilidade de conjurar (10+círculo), nível efetivo, custo e dificuldade. Concentração defensiva e com 3 de dano, círculos 1 a 9.|210 bônus, 140 limites de atributo, 220 combinações de círculo, elevação e custo, 18 dificuldades. CD defensiva 15+círculo; com dano 10+dano+círculo. Ver §32 para os canais reais. Espaço não é preparo, seleção no grimório, lançamento, nível de conjurador ou recarga.|
+|Limites|Consultas de experiência mínima, BBA, resistência e sequência iterativa em 21; DV fora da faixa.|Cinco recusas controladas, não falhas do processo. Não estender progressões comuns além do livro nem confundir a capacidade de importar um estado com a de adquiri-lo por nível.|
+
+**Condição de medo, M-018.** Livro do Mestre, PDF 299 e 304, “Apavorado”: a condição inclui medo anterior e restrição de agir, com fuga e efeitos quando encurralado. No recorte em memória, ataque normal +12; abalado e assustado +10; apavorado mantém +12. Fortitude +19→+17 nos três. O motor distingue a lista de impedimentos e o conjunto de penalidades. A inconsistência verificável é permitir a consulta sem representar todas as consequências do medo. Não inventar uma jogada quando a fuga for obrigatória; se uma exceção permite atacar, verificar separadamente a penalidade aplicável. Não converter a ausência de −2 na consulta numa autorização para atacar.
+
+**Conjuração e metamágica.** Oito ensaios de Acelerar Magia: uma ação padrão e uma rodada aceitas na via preparada; duas rodadas e um minuto não; quatro recusas no canal espontâneo genérico. É coerente com a restrição geral do Livro do Jogador (PDF 78, 81 e seção de metamágica), mas não prova tratamento de exceções. Metamagic Specialist em Player’s Handbook II, PDF 61, exige distinguir a alternativa efetivamente escolhida de um feiticeiro genérico. Conferir também as condições próprias de Metamagia Divina (Livro Completo do Divino, PDF 88). Manter diferentes a elevação real do círculo e o simples custo de espaço; não ativar automaticamente exceções sem registro. O motor distingue tempo curto, rodada, longo e desconhecido, bloqueia repetição e espaço final acima de 9. A falta de um caminho para espaços aprimorados constitui limite de cobertura.
+
+**Progressão épica, M-019 e RC-002.** Regra de campanha preservada. Com personagem sintético de nível 1 e sem penalidade, recompensas 999, 1.000 e 2.999 foram integralmente creditadas no fluxo comum e no da campanha. Para 3.000 e 210.000, o comum creditou 2.999 nos dois; o identificador autorizado creditou integralmente 3.000 e 210.000. Mesmo com 210.000, o serviço de progressão não oferece 21. A regra de XP não implementa o restante da progressão.
+
+Aplicação independente da barreira de aquisição a 452 entradas nos níveis 1, 2, 20 e 21: 1.808 resultados segundo categoria e restrição inicial. Outros 63 controles com opções previstas, 14 fora da lista, 18 de segunda escolha regional. No conjunto épico, os 65 pares 20/21 satisfazem somente a expectativa do filtro de nível. Referência: Livro do Mestre PDF 210; capítulos épicos de Guerreiro e Arcano citados na §31. No 21º, XP mínimo 210.000, bônus épico de ataque +1, resistência épica +0; no 22º, +1/+1. Não aumentar o BBA ordinário, criar novo ataque iterativo pelo bônus épico ou extrapolar automaticamente tabelas de prestígio. Não há homologação da campanha acima de 20. A continuidade de dados de vida, perícias, talentos, conjuração e avanços próprios continua sendo parte da diferença entre a regra e o teto encontrado.
+
+### 33.6 Revisão transversal e consequência das decisões vigentes
+
+|Onde|Situação observada|Critério de auditoria; não é uma implementação|
+|---|---|---|
+|Progressão, histórico, PV e perícias|Validações de avanço, reconciliação inicial, custos, limite, justificativa de edição e disponibilidade de escolhas.|Distinguir o orçamento ordinário de uma divergência histórica registrável. Preservar documento, ordem dos avanços, rolagens, INT na aquisição e CON atual. Não creditar ou retirar pontos.|
+|Ingresso e suplemento|Falso, atestado e verdadeiro são diferentes; o filtro de entrada é omitido depois do ingresso. Existência de texto não implica cálculo. M-023 lança exceção.|Decisão do Mestre para o que for narrativo. Uma exceção de software não é uma advertência de regra; conferir as entradas automáticas e as recuperadas.|
+|Talentos comuns e extras|Indisponibilidade transitiva, atestado sem medição em parte do catálogo, motivo obrigatório quando esgotadas as escolhas, restrições de quantidade, repetição, regional e iniciado.|Aplicar a leitura da §30 à via extraordinária. Ressalvar parâmetros incompletos que tornem o efeito indeterminado e repetições que a regra define de modo próprio. Não remover a proteção de chave, registro ou referência válidos.|
+|Inventário, aquisição, carga e órbita|Preço e peso unitário positivos, ciclo, capacidade, modo de uso e posse não são a mesma coisa. A compra histórica pode ficar impossível antes da projeção de combate.|Preservar ciclo proibido, identidade, não duplicação, saldo real e tipo de dado. Excesso físico e desvios registráveis devem preservar o valor e acusar a divergência conforme §19. Distinguir estimativa, zero expresso, ausência e item sem preço comercial. Não equipar ou pôr em órbita por inferência.|
+|Perfis, condições e recursos|A consulta de opções verifica a arma e a combinação em cópia descartável; escolha de mãos, munição, condição, usos, vínculo e reposição modificam o resultado.|Rejeitar referência inexistente ou repetição do mesmo exemplar incompatível com a estrutura. Um cálculo disponível não prova que a ação seja legal. Não duplicar gasto ou efeito; não reduzir a situação narrativa à matemática.|
+|Conjuração, importação e XP|Estado de círculo, componentes, tradição, classe ligada, canal inativo e diferença de revisão influenciam a projeção. Entradas antigas devem ser distinguidas de nova aquisição.|Manter estados representáveis e preservação do original. Separar advertência consultável da proteção contra contrato inválido, versão defasada ou resultado incalculável. RC-001 e RC-002, §§2, 15, 19, 29 e 30 não são revogadas. Não equiparar autorização de registrar a ato ficcional, retificação do histórico ou autorização de publicar.|
+
+### 33.7 Fontes, rastreabilidade e ponto de parada
+
+**Fontes por assunto.** Livro do Jogador 3.5: capítulos 1, 3–5 e 8–10, tabelas de progressão, perícias, talentos, carga e combate com duas armas (PDF 124–126, 143–144 conforme o assunto); Livro do Mestre 3.5: classes de PdM e de prestígio, progressão épica, bônus, itens e resumo de condições. Livro Completo do Guerreiro PDF 69–70 e 104; Livro Completo do Aventureiro PDF 111; Jogador II PDF 61, 80 e 83. Abrir a página do PDF, não presumir que coincida com o fólio. Livro dos Monstros e volumes suplementares: confrontar o tipo de criatura, a ficha-base e os requisitos próprios; os resultados do Bestiário não constituem validação de todas as formas como personagens jogadores.
+
+**Como repetir os dois casos de maior risco.** Na revisão indicada, a partir da raiz compilada e com o diretório de ensaio já inicializado por tests/homologacao.py, criar uma folha de ensaio e usar o comando de catálogo. O roteiro é especificação de entrada e saída, não código de mudança:
+
+1. Partir de guerreiro 1 padrão, anotar suas duas escolhas. Referência do catálogo de Ataque Poderoso, confirmação verdadeira, motivo de ensaio → escolha preservada. Consultar o ingresso de Algoz com a calculadora recalculada para a nova cópia e nível atual de prestígio 0 → M-023. No controle com o talento desativado, o predicado específico devolve falso; não esperar elegibilidade geral.
+2. Em cópia inicial independente, Fúria Adicional sem confirmação → pedido de confirmação; com confirmação → entrada sem diagnóstico automático. Comparar com Aleijar e com o contrafactual de §32.3. Registrar escolha inicial, efeito e pendência separadamente. A mudança de política extraordinária já foi decidida, não é pergunta ao jogador.
+3. Para teste de regressão futuro, a ausência de erros de execução não bastará: sucesso ordinário mantém o consumo de uma escolha; o extraordinário deve preservar a escolha, manter os efeitos e sinalizar as divergências. M-023 precisa devolver resultados tipados mesmo com referência canônica e escola/arma explicitada.
+
+**Rastreabilidade de talentos por fonte.** Formato: identidades auditadas / com âncora lexical na janela curta da página de referência, em índice do catálogo. Nome traduzido ou original com pontuação e acentos normalizados; recorte ±2, com ajuste de paginação. 01 92/86; 02 109/107; 03 14/1; 04 13/12; 05 67/62; 06 65/62; 07 47/44; 08 6/6; 10 47/13; 13 2/2; 14 5/5; 15 4/4; 16 105/105; fora do índice 3/0. Total 579/509. A busca ampla anterior achou 560 nomes no conjunto dos livros, inclusive menções em listas. A janela mais rigorosa não torna as outras 70 entradas automaticamente inválidas. Familiar Aprimorado, o molde Nome do Talento e Armamento Somático estão fora das 16 chaves bibliográficas nesse campo. Os livros 09, 11 e 12 não contribuíram com registros de talento por esse campo de origem, não foram declarados vazios ou desautorizados.
+
+**Situação dos oito pedidos.** (1) I-001 respondido com distinção das bases. (2) Lotes ampliados concluídos e causas limitantes identificadas. (3) Todas as classes percorridas, com M-023 e falha de avanço; reconciliação normativa parcial. (4) Todos os IDs consultados e submetidos aos dois fluxos, limites por regra e efeitos observáveis; pendência de comprovação por situação e fonte. (5) XP, talento épico e metamágica testados, lacunas de suporte. (6) Alternativa A preservada e divergência demonstrada. (7) Cálculos, itens e contraprovas §§10–28 e 32–33. (8) Registro único no caminho autorizado. Não reabrir o mesmo teste de carga sem mudança pertinente e não registrar o desenvolvimento de solução como se fosse ensaio realizado.
+
+**Impedimento objetivo e solução operacional.** A procura adicional na Biblioteca por Complete Mage, CompleteMage e Mago Completo não devolveu exemplar identificado. O cadastro local não contém a fonte normativa integral de todas as entradas. A versão publicada e os dezesseis livros fornecidos não são equivalentes a uma coleção completa de todos os suplementos citados. A exigência de prova individual não pode ser satisfeita renomeando uma regra manual como automatizada. Para completar a parte documental: vincular à coleção existente o exemplar autorizado de Complete Mage, conferir no original o talento somático e as exceções correspondentes; usar diretamente as imagens das páginas das 39 tabelas sem leitura completa, com atenção a Faerûn; conferir linha a linha requisitos, efeitos condicionais e progressão de magia, identificando página e resultado por ID. Para CSS, disponibilizar o executável Chromium da instalação isolada e repetir apenas o verificador afetado. Não é necessário recuperar novamente o ZIP r89 para esses controles. Correção de produto, regressão depois da correção e homologação pertencem a atos posteriores, e não são condições fictícias para aceitar um achado negativo da auditoria.
+
+### 33.8 Matriz individual das classes na revisão 99
+
+Código da fonte segundo o índice dos PDFs: 01 Guerreiro; 02 Jogador; 03 Mestre; 05 Arcano; 06 Aventureiro; 07 Divino; 10 Jogador para Faerûn; 16 Player’s Handbook II. Linhas são as coincidências numéricas da varredura da §33.3, não uma nota. Em ingresso, o primeiro número é o total de verificações e o segundo, quantas exigem declaração. A última coluna marca o caminho direto exposto ao M-023, não uma reprovação geral da classe. Incluem-se classes de PdM porque estão no cadastro.
+
+<details><summary>177 identidades · 1.884 níveis · 146 classes de prestígio</summary>
+
+|Classes por fonte e nome no cadastro|Linhas compatíveis / níveis|Entrada: regras / manuais|Exige talento direto|
+|---|--:|--:|---|
+|01 · Assassino do Oculto (ref-45)|5/5|4/1|—|
+|01 · Batedor Halfling (ref-62)|0/10|2/1|—|
+|01 · Bárbaro Frenético (ref-54)|10/10|2/1|—|
+|01 · Cavaleiro (ref-106)|10/10|2/1|—|
+|01 · Cavaleiro Protetor (ref-130)|10/10|2/1|—|
+|01 · Cavaleiro de Thay (ref-140)|5/5|2/1|—|
+|01 · Cavaleiro do Cálice (ref-118)|10/10|2/1|—|
+|01 · Cavaleiro do Dragão Púrpura (Guerreiro) (ref-122)|5/5|2/1|—|
+|01 · Caçador Sombrio (ref-100)|5/5|2/1|—|
+|01 · Caçador da Floresta Sombria (ref-76)|10/10|2/1|—|
+|01 · Caçador dos Mortos (ref-84)|10/10|2/1|—|
+|01 · Chantre de Guerra (ref-148)|10/10|2/1|—|
+|01 · Dervixe (ref-157)|10/10|2/1|—|
+|01 · Destruidor (ref-172)|10/10|2/1|—|
+|01 · Duelista (classe básica) (ref-1)|20/20|—|—|
+|01 · Esmagador (ref-177)|5/5|2/1|—|
+|01 · Espião Mental (ref-185)|5/5|2/1|—|
+|01 · Gigante Atirador (ref-195)|3/3|2/1|—|
+|01 · Gnomo Matador de Gigantes (ref-200)|10/10|2/1|—|
+|01 · Guerreiro Urso (ref-216)|10/10|2/1|—|
+|01 · Guerreiro da Natureza (ref-212)|5/5|2/1|—|
+|01 · Iniciado da Ordem do Arco (ref-230)|10/10|2/1|—|
+|01 · Justiciar (ref-232)|10/10|2/1|—|
+|01 · Kensai (ref-246)|10/10|2/1|—|
+|01 · Lâmina Arcana (ref-253)|10/10|2/1|—|
+|01 · Lâmina Invisível (ref-264)|5/5|1/1|—|
+|01 · Lâmina Maldita (ref-5)|20/20|—|—|
+|01 · Mago da Fúria (ref-271)|10/10|2/1|—|
+|01 · Mestre Bêbado (ref-288)|2/10|1/1|—|
+|01 · Mestre da Mão Invisível (ref-300)|5/5|1/1|—|
+|01 · Mestre do Arremesso (ref-281)|5/5|2/1|—|
+|01 · Mestre em Armas Exóticas (ref-278)|3/3|2/1|—|
+|01 · Metamorfo de Guerra (ref-310)|5/5|2/1|—|
+|01 · Monge Tatuado (ref-319)|10/10|2/1|—|
+|01 · Olho de Gruumsh (ref-321)|10/10|2/1|—|
+|01 · Ronin (ref-328)|10/10|2/1|—|
+|01 · Samurai (ref-19)|20/20|—|—|
+|01 · Senhor das Rochas (ref-331)|10/10|2/1|—|
+|01 · Trovador da Espada (ref-348)|2/10|2/1|—|
+|02 · Bardo (bardo)|20/20|—|—|
+|02 · Bárbaro (barbaro)|20/20|—|—|
+|02 · Clérigo (clerigo)|20/20|—|—|
+|02 · Druida (druida)|20/20|—|—|
+|02 · Feiticeiro (feiticeiro)|20/20|—|—|
+|02 · Guerreiro (guerreiro)|20/20|—|—|
+|02 · Ladino (ladino)|20/20|—|—|
+|02 · Mago (mago)|20/20|—|—|
+|02 · Monge (monge)|20/20|—|—|
+|02 · Paladino (paladino)|20/20|—|—|
+|02 · Ranger (ranger)|20/20|—|—|
+|03 · Adepto (ref-2383)|2/20|—|—|
+|03 · Algoz (blackguard)|10/10|8/1|sim|
+|03 · Andarilho do Horizonte (horizon-walker)|10/10|2/0|sim|
+|03 · Anão Protetor (dwarven-defender)|10/10|6/0|sim|
+|03 · Aristocrata (ref-2387)|0/20|—|—|
+|03 · Arqueiro Arcano (arcane-archer)|10/10|6/0|sim|
+|03 · Arquimago (archmage)|5/5|6/0|sim|
+|03 · Assassino (assassin)|10/10|5/1|—|
+|03 · Cavaleiro Arcano (eldritch-knight)|10/10|2/0|—|
+|03 · Combatente (combatente)|15/20|—|—|
+|03 · Dançarino das Sombras (shadowdancer)|10/10|6/0|sim|
+|03 · Discípulo do Dragão (dragon-disciple)|4/10|4/0|—|
+|03 · Duelista (duelist)|10/10|6/0|sim|
+|03 · Hierofante (hierophant)|5/5|3/0|—|
+|03 · Mago Vermelho (red-wizard)|10/10|8/2|sim|
+|03 · Mestre do Conhecimento (loremaster)|10/10|4/0|sim|
+|03 · Plebeu (ref-2393)|0/20|—|—|
+|03 · Taumaturgista (thaumaturgist)|5/5|2/0|sim|
+|03 · Teurgista Místico (mystic-theurge)|10/10|4/0|—|
+|03 · Trapaceiro Arcano (arcane-trickster)|10/10|8/0|—|
+|05 · Acorde Sublime (ref-4939)|10/10|1/1|—|
+|05 · Acólito da Pele (ref-4928)|10/10|1/1|—|
+|05 · Arcanamaca de Suel (ref-4942)|10/10|2/1|—|
+|05 · Bruxo (bruxo)|20/20|—|—|
+|05 · Discípulo da Estrela Verde (ref-4957)|10/10|2/1|—|
+|05 · Dominador (ref-4969)|10/10|1/1|—|
+|05 · Espiral do Destino (ref-4977)|5/5|1/1|—|
+|05 · Exobiólogo (ref-4987)|10/10|1/1|—|
+|05 · Geômetra (ref-5007)|5/5|5/1|—|
+|05 · Guia dos Viajantes (ref-5013)|3/3|1/1|—|
+|05 · Iniciado dos Sete Véus (ref-5019)|7/7|1/1|—|
+|05 · Mago Selvagem (ref-5031)|1/10|1/1|—|
+|05 · Mago da Guerra (ref-4916)|20/20|—|—|
+|05 · Mago da Ordem Arcana (ref-5027)|10/10|1/1|—|
+|05 · Mestre Transmogrificador (ref-5043)|10/10|1/1|—|
+|05 · Mestre das Efígies (ref-5038)|5/5|1/1|—|
+|05 · Peregrino da Canção (ref-5056)|10/10|1/1|—|
+|05 · Punho Iluminado (ref-5070)|10/10|1/1|—|
+|05 · Sábio Elemental (ref-5076)|10/10|1/1|—|
+|05 · Sábio de Prata (ref-5088)|5/5|1/1|—|
+|05 · Taumaturgo (ref-5094)|10/10|1/1|—|
+|05 · Wu Jen (ref-4920)|20/20|—|—|
+|06 · Batedor (ref-5476)|20/20|—|—|
+|06 · Cavaleiro das Planícies (ref-5549)|3/3|1/1|—|
+|06 · Caçador da Luz (ref-5524)|10/10|1/1|—|
+|06 · Cão de Caça (ref-5530)|10/10|2/1|—|
+|06 · Executor Noturno (ref-5558)|10/10|2/1|—|
+|06 · Exemplar (ref-5565)|10/10|1/1|—|
+|06 · Explorador de Masmorras (ref-5583)|10/10|1/1|—|
+|06 · Fantasma Homicida (ref-5592)|10/10|2/1|—|
+|06 · Infiltrador Noturno (ref-5596)|10/10|1/1|—|
+|06 · Inquisidor da Luz (ref-5606)|10/10|2/1|—|
+|06 · Ladino Mental (ref-5615)|10/10|1/1|—|
+|06 · Ladrão Acrobata (ref-5618)|5/5|1/1|—|
+|06 · Ladrão Arcano (ref-5488)|0/20|—|—|
+|06 · Lirista Fochlucano (ref-5624)|10/10|1/1|—|
+|06 · Maestro (ref-5629)|5/5|1/1|—|
+|06 · Mago das Adagas Místicas (ref-5638)|10/10|1/1|—|
+|06 · Mestre da Espionagem (ref-5647)|7/7|1/1|—|
+|06 · Mestre das Feras (ref-5658)|10/10|1/1|—|
+|06 · Mestre das Muitas Formas (ref-5663)|10/10|1/1|—|
+|06 · Metamorfo das Adagas Místicas (ref-5673)|10/10|1/1|—|
+|06 · Ninja (ref-5503)|20/20|—|—|
+|06 · Ollam (ref-5679)|5/5|1/1|—|
+|06 · Pirata Temível (ref-5683)|10/10|2/1|—|
+|06 · Predador das Montanhas (ref-5693)|10/10|2/1|—|
+|06 · Senhor dos Animais (ref-5696)|10/10|1/1|—|
+|06 · Valentão (ref-5709)|5/5|1/1|—|
+|06 · Vendaval (ref-5714)|5/5|1/1|—|
+|06 · Vigilante (ref-5718)|10/10|2/1|—|
+|06 · Virtuoso (ref-5728)|10/10|1/1|—|
+|07 · Contemplativo (ref-6056)|2/10|1/1|—|
+|07 · Corruptor (ref-6065)|10/10|2/1|—|
+|07 · Cruzado Divino (ref-6071)|10/10|2/1|—|
+|07 · Devoto da Guerra (ref-6078)|10/10|2/1|—|
+|07 · Discípulo do Vácuo (ref-6091)|13/13|1/1|—|
+|07 · Entropomante (ref-6099)|10/10|1/1|—|
+|07 · Evangelista (ref-6108)|5/5|1/1|—|
+|07 · Exorcista Sagrado (ref-6122)|10/10|1/1|—|
+|07 · Fanático da Chama Negra (ref-6129)|10/10|1/1|—|
+|07 · Geomante (ref-6140)|10/10|1/1|—|
+|07 · Hospitalário (ref-6144)|10/10|2/1|—|
+|07 · Inquisidor da Igreja (ref-6148)|10/10|1/1|—|
+|07 · Libertador Sagrado (ref-6167)|10/10|2/1|—|
+|07 · Lâmina Reluzente de Heironeous (ref-6162)|10/10|2/1|—|
+|07 · Oráculo Divino (ref-6172)|4/10|1/1|—|
+|07 · Peregrino da Ilha das Brumas (ref-6183)|10/10|1/1|—|
+|07 · Perseguidor Consagrado (ref-6192)|10/10|2/1|—|
+|07 · Privilegiado (ref-6026)|20/20|—|—|
+|07 · Punho Sagrado (ref-6201)|9/10|1/1|—|
+|07 · Sacerdote Ur (ref-6213)|10/10|1/1|—|
+|07 · Saqueador de Templos de Olidammara (ref-6223)|10/10|2/1|—|
+|07 · Senhor das Tempestades (ref-6226)|10/10|1/1|—|
+|07 · Serviçal do Arco-Íris (ref-6233)|10/10|1/1|—|
+|07 · Servo Radiante de Pelor (ref-6237)|10/10|1/1|—|
+|07 · Shugenja (ref-6032)|20/20|—|—|
+|07 · Templário Piedoso (ref-6244)|10/10|2/1|—|
+|07 · Xamã Espiritual (ref-6036)|9/20|—|—|
+|10 · Adepto das Sombras (ref-7861)|0/10|1/1|—|
+|10 · Agente Divino (ref-7863)|0/5|1/1|—|
+|10 · Agente Harpista (ref-7864)|0/5|1/1|—|
+|10 · Campeão Divino (ref-7866)|0/5|2/1|—|
+|10 · Campeão Martirizado de Ilmater (ref-8177)|0/10|1/1|—|
+|10 · Cavaleiro do Dragão Púrpura (ref-7867)|0/5|2/1|—|
+|10 · Caçador do Sangue Negro (ref-8174)|0/10|1/1|—|
+|10 · Caçador do Shaar (ref-7865)|0/10|2/1|—|
+|10 · Celebrante de Sharess (ref-8178)|0/10|1/1|—|
+|10 · Conjurador de Runas (ref-7868)|0/10|1/1|—|
+|10 · Devoto Arcano (ref-7869)|0/5|1/1|—|
+|10 · Discípulo Divino (ref-7870)|0/5|1/1|—|
+|10 · Donzela da Dor (ref-8179)|0/10|1/1|—|
+|10 · Encantatriz (ref-7871)|0/10|1/1|—|
+|10 · Guarda Mágico de Lua Argêntea (ref-7873)|0/5|1/1|—|
+|10 · Guardião das Tumbas de Evereska (ref-7874)|0/5|2/1|—|
+|10 · Hathran (ref-7875)|0/10|1/1|—|
+|10 · Ladrão Infiltrador (ref-8168)|0/10|1/1|—|
+|10 · Ladrão das Sombras de Amn (ref-7877)|0/5|1/1|—|
+|10 · Martelo de Moradin (ref-7878)|0/10|2/1|—|
+|10 · Monge da Morte Ampla (ref-7879)|0/10|1/1|—|
+|10 · Olho de Hórus-Re (ref-7880)|0/10|1/1|—|
+|10 · Senhor da Alvorada de Lathander (ref-7881)|0/10|1/1|—|
+|10 · Supra-Harpista (ref-8181)|0/10|1/1|—|
+|10 · Yathrinshee (ref-8182)|0/10|1/1|—|
+|16 · Beguiler (ref-9874)|20/20|—|—|
+|16 · Dragon Shaman (ref-9880)|20/20|—|—|
+|16 · Duskblade (ref-9900)|20/20|—|—|
+|16 · Knight (ref-9905)|20/20|—|—|
+
+</details>
+
+**Verificação de integridade do ensaio.** Objetos Git da fonte Sites na retomada: árvore do motor 68ce1d13f4bd433ffc09e214aff619b3902aa8d7, árvore de testes 8e0fd27e8977d6838190cca83c3dc410ddd78066. Os testes adicionais de ingresso, aquisição, contrafactuais, carga e XP foram realizados em estados sintéticos ou cópias descartáveis, sem gravar dados na coleção. A matriz de resultados e instruções documenta a reprodução, não substitui os logs integrais de cada execução.
+
+**Custódia final.** Evidência incorporada a este documento, não a uma ficha ou repositório auxiliar. O original é recuperável pela revisão indicada na §32 e toda a cadeia anterior. Mantidos os resultados históricos com seu escopo. Sem correção, mudança de estado oficial, alteração da coleção, publicação, nova versão ou passagem à etapa 4.
