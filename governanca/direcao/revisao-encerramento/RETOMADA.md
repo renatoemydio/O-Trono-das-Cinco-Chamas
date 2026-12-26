@@ -66,9 +66,9 @@ Evidências anteriores:
 
 **Fontes indispensáveis à C01:** CP11-CONTINUIDADE-TEMPORAL.md, Continuidade-Temporal-V7.2.md, Núcleos e índices pertinentes, planejamento, DEL-018 e DEL-020.
 
-**Limites:** B07 aprovada; DEL-020 em c44e0e328c372f85038912a03e389aa425569a66, pendências em ea704bf6913767c222aa8c030b595ea2108b3ae3. C01 ainda não executada; elaborar proposta sem implementar, executar CP11, alterar ficha, regularizar CP10 da Sessão 7 ou avançar tempo. Preservar DEL-013–020.
+**Limites:** B07 aprovada; DEL-020 em c44e0e328c372f85038912a03e389aa425569a66, pendências em ea704bf6913767c222aa8c030b595ea2108b3ae3. C01 proposta publicada e relida na seção 20 de DIAGNOSTICO.md, commit ddf5aad53985221f97407ef117480935dc711e64. P024–P025 aguardam aceite expresso antes de C02. Não implementar, executar CP11, alterar ficha ou avançar tempo. Preservar DEL-013–020.
 
-**Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
+**Bloqueios:** nenhum para publicação da proposta C01; importador incremental futuro permanece dependência de integração. Correção factual: CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente, conforme seção 20; não reexecutar nem presumir nova auditoria integral.
 
 Este estado consolida a etapa B após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
 
