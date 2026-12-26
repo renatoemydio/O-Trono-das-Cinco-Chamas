@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à D02:** PLANEJAMENTO.md, DIAGNOSTICO.md (gargalos e seção 24), DELIBERACOES.md (DEL-012–025), PENDENCIAS.md, Arquitetura V2.2, Contratos Operacionais V2, PROCEDIMENTOS.md e provas pertinentes de publicação/retomada.
 
-**Limites:** DEL-025 em 950b9b201f7f517331cc6d8e4ab2d044d5c2a6a2; pendências em 2e028ba1003f6e7cd4f2a5c0d30a1c0b4fb293a7; proposta em 58c2e8d770eca1e24e39b3856442adf3e3146874. D02 aguarda comando de prosseguimento. Preservar DEL-013–025 e correção factual da seção 20 sobre SES-000007; não generalizar DEL-012, implementar, alterar ficha, executar CP11 ou avançar tempo.
+**Limites:** DEL-025 em 950b9b201f7f517331cc6d8e4ab2d044d5c2a6a2; pendências em 2e028ba1003f6e7cd4f2a5c0d30a1c0b4fb293a7; proposta em 58c2e8d770eca1e24e39b3856442adf3e3146874. D02 proposta publicada e relida na seção 25 de DIAGNOSTICO.md, commit 1fe2eff25cdde0bb60d613656abd5c45b97ae021; P035–P037 aguardam aceite antes de D03. Preservar DEL-013–025 e correção factual da seção 20 sobre SES-000007; não generalizar DEL-012, implementar, alterar ficha, executar CP11 ou avançar tempo.
 
 **Bloqueios:** nenhum na conclusão documental D01; importador incremental e homologação no Instant permanecem dependências futuras.
 
