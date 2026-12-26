@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à E02:** seção 29 e referências incorporadas de DIAGNOSTICO.md, DELIBERACOES.md (DEL-013–030), PLANEJAMENTO.md, PENDENCIAS.md, manifesto de adoção, procedimentos CP1–CP11, Arquitetura V2.2, Contratos Operacionais V2 e instrumentos afetados na revisão real.
 
-**Limites:** DEL-030 em 34d6293a6c6a70c7e2d61a5eaa10025fdd765a3a; pendências em f6741f6acb9c85680981d137607fbb018221c421; especificação em ff9900a129283a7e1a2d66f5f8a0d8bb3604977d. E02 aguarda comando. Preparar versões candidatas separadas das adotadas, sem adoção antecipada; preservar DEL-013–030 e correção factual da seção 20. Não alterar Gerador ou ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; DEL-026 ainda não adotada.
+**Limites:** DEL-030 em 34d6293a6c6a70c7e2d61a5eaa10025fdd765a3a; pendências em f6741f6acb9c85680981d137607fbb018221c421; especificação em ff9900a129283a7e1a2d66f5f8a0d8bb3604977d. E02 candidatos publicados e relidos; mapa e evidências na seção 30 de DIAGNOSTICO.md, commit f6ff1544c7685825ab9795650bbfa3815760021f; P046 aguarda aceite antes de E03. Preparar versões candidatas separadas das adotadas, sem adoção antecipada; preservar DEL-013–030 e correção factual da seção 20. Não alterar Gerador ou ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; DEL-026 ainda não adotada.
 
 **Bloqueios:** nenhum na conclusão documental E01; importador incremental (P012–P013 diferidas) e homologação no Instant permanecem dependências futuras.
 
