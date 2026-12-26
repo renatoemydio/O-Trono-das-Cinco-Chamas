@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à D05:** PLANEJAMENTO.md, DIAGNOSTICO.md (A02/A03, B07, D01–D04), DELIBERACOES.md (DEL-012–028), PENDENCIAS.md, PROCEDIMENTOS.md, procedimentos CP1–CP11, Arquitetura V2.2 e Contratos Operacionais V2; marcos e provas pertinentes.
 
-**Limites:** DEL-028 relida no blob 4d6a985811c29488f7d832c41a8b2dc79ce7d1e8; pendências em 94e32adfc225a4e358c04f8ff24dcc17a58b5633; proposta em 64fda7c90802dca5d7431c088a2819df8bd91bb0. D05 aguarda comando de prosseguimento. Preservar DEL-013–028 e correção factual da seção 20 sobre SES-000007. Não implementar, alterar ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; DEL-026 ainda não adotada.
+**Limites:** DEL-028 relida no blob 4d6a985811c29488f7d832c41a8b2dc79ce7d1e8; pendências em 94e32adfc225a4e358c04f8ff24dcc17a58b5633; proposta em 64fda7c90802dca5d7431c088a2819df8bd91bb0. D05 proposta publicada e relida na seção 28 de DIAGNOSTICO.md, commit a87a5f52aab42f544d2129ed89d0d13f64f542d3; P044 aguarda aceite antes da consolidação da etapa D. Preservar DEL-013–028 e correção factual da seção 20 sobre SES-000007. Não implementar, alterar ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; DEL-026 ainda não adotada.
 
 **Bloqueios:** nenhum na conclusão documental D04; importador incremental e homologação no Instant permanecem dependências futuras.
 
