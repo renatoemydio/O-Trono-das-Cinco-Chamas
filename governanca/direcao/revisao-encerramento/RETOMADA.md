@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P047 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P048–P052 abertas. Etapa D concluída no escopo de proposta (D01–D05); E01–E03 concluídas nos respectivos escopos.
+**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P047 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P048 e P050–P052 abertas; P049 resolvida no escopo documental. Etapa D concluída no escopo de proposta (D01–D05); E01–E03 concluídas nos respectivos escopos.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -60,13 +60,15 @@ Evidências anteriores:
 
 **Última microtarefa:** E03 — aprovada, DEL-033; seção 33 de DIAGNOSTICO.md e registro candidato d074f0cbdda5877cb3421f84a582093677f9c072.
 
-**Próxima microtarefa:** E04 parcial — lote 16 verificado cb26ff6e006efcc47993295a8682c884c77381d2. Executar P049 em novo chat do mesmo Projeto conforme instrução no relatório candidato; P048 permanece aberta para avaliação das lacunas consolidadas.
+**Última microtarefa verificada:** E04 lote 17 — P049, prova de continuidade documental em conversa distinta, publicada e relida em 971561e6a6657ce494a668e144990e4bd74107fd; pendências atualizadas e relidas em c59c4c2326ae7b0b75371bdc4a2dee19a4acf396. Contexto automático declarado; não certifica isolamento absoluto nem modelo/esforço.
 
-**Pendências pertinentes à E04:** P048–P049.
+**Próxima microtarefa:** E04/P048 — avaliação competente das lacunas consolidadas no lote 16 e alcance necessário para conclusão. Não avançar E05 sem deliberação competente.
+
+**Pendência pertinente à E04:** P048; P049 resolvida no escopo documental.
 
 **Fontes indispensáveis à E04:** PLANEJAMENTO.md, DELIBERACOES.md (DEL-013–033), DIAGNOSTICO.md seções 24–30 e 32–33, candidatos pertinentes, evidências históricas da Sessão 7 e contratos na revisão real.
 
-**Limites:** DEL-033 em 6e3599e3fc6e9d6af6177aa7dfa0957bea8c95f5; pendências em fce4b9142e733ea3c1bdd318f4e450ba32ddcc23; E04 autorizada e em execução. Teste retrospectivo em leitura ou dados fictícios, sem reexecutar sessão histórica, CP11 real ou alterar ficha, Gerador, normas vigentes ou tempo. Demonstrar cobertura, persistência, retomada independente e falhas com provas reais; não presumir capacidade. DEL-032 exclui integralmente integração técnica e código experimental. DEL-012 excepcional; DEL-026 ainda não adotada.
+**Limites:** DEL-033 em 6e3599e3fc6e9d6af6177aa7dfa0957bea8c95f5; pendências em c59c4c2326ae7b0b75371bdc4a2dee19a4acf396; E04 autorizada e em execução. Teste retrospectivo em leitura ou dados fictícios, sem reexecutar sessão histórica, CP11 real ou alterar ficha, Gerador, normas vigentes ou tempo. Demonstrar cobertura, persistência, retomada independente e falhas com provas reais; não presumir capacidade. DEL-032 exclui integralmente integração técnica e código experimental. DEL-012 excepcional; DEL-026 ainda não adotada.
 
 **Bloqueios:** nenhum na conclusão documental E03; normalização final e homologação no Instant permanecem pendentes.
 
