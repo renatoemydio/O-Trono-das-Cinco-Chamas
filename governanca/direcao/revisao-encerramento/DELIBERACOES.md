@@ -282,6 +282,14 @@ Aprovar integralmente a seção 28: retomadas narrativa, operacional e administr
 
 **Consolidação da etapa D:** D01 DEL-025 (P033–P034, contratos e 76 operações-tipo preliminares); D02 DEL-026 (P035–P037, contexto, persistência e publicação); D03 DEL-027 (P038–P041, integração incremental); D04 DEL-028 (P042–P043, autorizações e falhas); D05 DEL-029 (P044, retomada). Cinco de cinco microtarefas aprovadas; P033–P044 resolvidas no escopo de proposta. A–D encerradas nos respectivos escopos. E01/P045 é a próxima operação, especificação definitiva das decisões; E02–E05 e P045–P052 permanecem abertas. P012–P013 diferidas à frente própria do Gerador. Não confundir conclusão conceitual com implementação, homologação ou adoção; DEL-012 permanece excepcional. Preservar DEL-013–028, ficha e estado ficcional. Não iniciar E01 sem comando.
 
+### DEL-030 — Especificação definitiva do protocolo de encerramento (E01)
+
+**Estado:** aprovado pelo jogador; implementação, homologação e adoção pendentes.
+**Data:** 26/12/2026.
+**Origem:** seção 29 de DIAGNOSTICO.md, commit ff9900a129283a7e1a2d66f5f8a0d8bb3604977d; aceite expresso “Aprovo a E01. Registre a deliberação e conclua a E01.”
+
+Aprovar integralmente a especificação consolidada da seção 29, sua matriz de rastreabilidade CP1–CP11, 76 operações-tipo preliminares e incorporação integral por referência das seções 13–28 e DEL-013–029, com as precisões prevalentes. Preservar contratos, contexto seletivo, persistência, autorizações, recuperação de falhas, retomada, corte e proprietários. CP5 apura XP ganho, CP10 entrega incremental sem aplicação, CP11 posterior próprio e sem duplicar CP6. Aprovar delimitação E03 conforme DEL-013/027: produtor incremental e interface nesta frente, importador e alterações do Gerador na frente própria; P012–P013 diferidas. Preservar correção factual da Sessão 7; retrospectivo sem efeitos reais. E02 prepara instrumentos candidatos separados dos adotados; E04 testa no Instant e em conversa independente com provas reais; E05 audita e submete homologação, sem adoção antecipada. Dependência externa não comprovada impede homologação integral da integração. P045 resolvida no escopo de especificação; P046–P052 abertas. DEL-012 permanece excepcional. Não alterar instrumentos vigentes, ficha ou estado ficcional; E02 aguarda comando.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
