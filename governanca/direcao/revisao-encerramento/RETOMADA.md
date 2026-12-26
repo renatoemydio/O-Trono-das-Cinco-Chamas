@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à D03:** PLANEJAMENTO.md, DIAGNOSTICO.md (A04, CP4/CP5/CP10 e D01–D02), DELIBERACOES.md (DEL-013–026), PENDENCIAS.md, contratos adotados da Ficha 2.0, Consolidação da Ficha por Sessão e documentação pertinente do Gerador; recuperar somente escopo necessário.
 
-**Limites:** DEL-026 em c0df45808b3c087b0663f3b917d0b963c38c8bdc; pendências em ec697d9a2d971b97baeae40ef0e37c283c28e1b1; proposta em 1fe2eff25cdde0bb60d613656abd5c45b97ae021. D03 aguarda comando de prosseguimento. Preservar DEL-013–026 e correção factual da seção 20 sobre SES-000007. Não implementar importador, aplicar efeitos, alterar ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; simplificação DEL-026 ainda não adotada.
+**Limites:** DEL-026 em c0df45808b3c087b0663f3b917d0b963c38c8bdc; pendências em ec697d9a2d971b97baeae40ef0e37c283c28e1b1; proposta em 1fe2eff25cdde0bb60d613656abd5c45b97ae021. D03 proposta publicada e relida na seção 26 de DIAGNOSTICO.md, commit 211a35faaee1085b8f1818413e0d16184d09cda9; P038–P041 aguardam aceite antes de D04. Preservar DEL-013–026 e correção factual da seção 20 sobre SES-000007. Não implementar importador, aplicar efeitos, alterar ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; simplificação DEL-026 ainda não adotada.
 
 **Bloqueios:** nenhum na conclusão documental D02; importador incremental e homologação no Instant permanecem dependências futuras.
 
