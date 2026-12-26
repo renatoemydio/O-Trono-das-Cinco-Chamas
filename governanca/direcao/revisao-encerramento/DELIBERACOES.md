@@ -134,6 +134,18 @@ Cada publicação deverá preservar os demais arquivos, utilizar o ramo main sem
 
 A autorização não altera o procedimento geral de publicação nem os instrumentos operacionais da campanha. A simplificação geral permanece sujeita à investigação e deliberação.
 
+### DEL-013 — Separação do pacote incremental e da implementação na Ficha 2.0
+
+**Estado:** diretriz aprovada pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** A04; delimita DEL-007.
+
+A revisão do encerramento deve contemplar a produção e exportação de um arquivo contendo somente alterações mecânicas apuradas e consolidadas da sessão, sem sobrescrever campos não atingidos. Exemplos: XP, inclusão e retirada de itens, débitos de moedas. Preservar causas, identidade, escopo, revisão e prevenção de duplicidade; formato e contrato definitivos ainda sujeitos a deliberação.
+
+O desenvolvimento da importação e exportação integral da ficha e da importação incremental pertence à frente separada de auditoria e alterações do Gerador de Fichas 2.0, a ser tratada posteriormente pelo jogador. A importação incremental deverá apresentar as alterações propostas em tela de conferência e exigir aprovação antes de aplicar, mantendo o restante da ficha inalterado. A revisão do encerramento assume essa capacidade futura como dependência, sem declará-la disponível ou homologada.
+
+A eventual exportação integral anexada à conversa de abertura como retrato da ficha é apenas ideia futura, não investigar nem implementar agora. Não alterar ficha, Gerador ou protocolo vigente. A04 fica delimitada ao diagnóstico já realizado e ao requisito de exportação incremental do encerramento; aprofundamento técnico da importação/exportação integral fica diferido. Preservar a ordem vigente de apenas anotar alterações até autorização expressa.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
