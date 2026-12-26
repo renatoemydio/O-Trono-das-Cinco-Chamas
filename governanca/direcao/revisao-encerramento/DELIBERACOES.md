@@ -272,6 +272,16 @@ Aprovar integralmente a seção 26: pacote incremental JSON versionado, identida
 
 Aprovar integralmente a seção 27: modalidades e escopos de autorização, autonomia interna por checkpoint sem novos aceites por microtarefa, aceites sequenciais expressos, CP10 efetivo após aceite/gravação/releitura e CP11 com autorização posterior própria. Continue/Retome não substitui aceite pendente. Registrar prova e escopo; revalidar alterações materiais e obter novo aceite apenas quando necessário. Aprovar classificação de falhas, contenção localizada, preservação de resultados válidos, recuperação seletiva, conciliação de retorno incerto e publicação parcial antes de repetir, tratamento de concorrência sem sobrescrita, retentativas fundamentadas e comunicação objetiva de impedimentos. Chat padrão; Work somente bloqueio técnico localizado. Preservar contratos protegidos, DEL-013–027, autoridade do jogador e distinção entre apuração e aplicação mecânica. P042–P043 resolvidas no escopo de especificação; testes e adoção posteriores. Não alterar protocolo vigente, ficha ou estado ficcional.
 
+### DEL-029 — Continuidade entre conversas (D05) e conclusão da etapa D
+
+**Estado:** aprovado pelo jogador; implementação e homologação pendentes.
+**Data:** 26/12/2026.
+**Origem:** seção 28 de DIAGNOSTICO.md, commit a87a5f52aab42f544d2129ed89d0d13f64f542d3; aceite expresso “Aprovo a D05. Registre a deliberação, conclua a D05 e consolide a conclusão da etapa D.”
+
+Aprovar integralmente a seção 28: retomadas narrativa, operacional e administrativa distintas; marco compacto referencial, recuperação da identidade e governança reais, prova de autorizações e resultados, conciliação de gravações incertas e parciais, recuperação seletiva N0–N3, execução da próxima operação autorizada e persistência verificada. Comandos naturais de retomada não substituem aceites nem ampliam autorização. Preservar corte, proprietários, base mecânica válida, bloco cumulativo e distinção CP9/CP10/CP11; não presumir acesso à conversa anterior, captura automática, reset de contexto ou trabalho em segundo plano. Aprovar critérios de homologação em nova conversa e no Instant, sem efeitos reais. P044 resolvida no escopo de especificação.
+
+**Consolidação da etapa D:** D01 DEL-025 (P033–P034, contratos e 76 operações-tipo preliminares); D02 DEL-026 (P035–P037, contexto, persistência e publicação); D03 DEL-027 (P038–P041, integração incremental); D04 DEL-028 (P042–P043, autorizações e falhas); D05 DEL-029 (P044, retomada). Cinco de cinco microtarefas aprovadas; P033–P044 resolvidas no escopo de proposta. A–D encerradas nos respectivos escopos. E01/P045 é a próxima operação, especificação definitiva das decisões; E02–E05 e P045–P052 permanecem abertas. P012–P013 diferidas à frente própria do Gerador. Não confundir conclusão conceitual com implementação, homologação ou adoção; DEL-012 permanece excepcional. Preservar DEL-013–028, ficha e estado ficcional. Não iniciar E01 sem comando.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
