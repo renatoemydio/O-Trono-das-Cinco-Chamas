@@ -136,7 +136,9 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P045|Resolvida|DEL-030; especificação definitiva aprovada, implementação e homologação pendentes.|
 |P046|Resolvida no escopo documental candidato|DEL-031; seis instrumentos verificados; normalização, homologação e adoção pendentes.|
 |P047|Resolvida no escopo documental|DEL-033; registro candidato verificado, integração técnica excluída.|
-|P048–P052|Abertas|Próxima E04; preservar DEL-032/033.|
+|P048|Aberta|E04 lote 16: avaliar lacunas de cobertura e alcance.|
+|P049|Resolvida no escopo de continuidade documental|Prova em conversa distinta, registro E04 lote 17 publicado e relido em 971561e6a6657ce494a668e144990e4bd74107fd; contexto automático declarado, sem certificação de isolamento absoluto ou modelo.|
+|P050–P052|Abertas|E05 aguarda deliberação competente.|
 
 Evidências das publicações já verificadas:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
