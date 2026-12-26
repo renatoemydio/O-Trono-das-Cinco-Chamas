@@ -87,3 +87,9 @@ CP6 registrado, aguardando aceite. A sessão continua em encerramento no corte I
 ### 07-X01 · Revisão específica da experiência pedida após o CP6
 
 “Revise o XP a partir do ND17. Lembre-se que o combate foi realizado em grupo.” [Cálculo do grupo](CONCILIACAO-FICHA-CP5.md) · [ressalva de origem](CONSEQUENCIAS-CP6.md) · [anotações que acompanham a retomada](../BLOCO-DE-NOTAS-FICHA.md). A conta revista substitui o exemplo de ND 13, mantém o divisor cinco e preserva o prêmio individual de história sem repetição. Aelar: **5.760 + 300 = 6.060 XP propostos**, revisão 280 como última prova do corte, não como nova leitura. Os 3.180 XP não se somam. Aguardar decisão do árbitro sobre a arbitragem excepcional. O pedido não é aceite do CP6, ordem de lançamento ou autorização de CP7. Continuam o corte I-000447 e a suspensão de escrita inclusive na próxima sessão. Sem alteração mecânica ou passagem de tempo.
+
+### Aceite de 07-X01 · registro sem aplicação
+
+À pergunta “Você aprova essa revisão de XP para ficar somente anotada?”, Renato respondeu **“Aprovado”**. Aceite específico da [revisão do grupo](CONCILIACAO-FICHA-CP5.md) após a ressalva do CP6. ND 17, cinco participantes, uma vitória. Aelar: 5.760 XP pelo encontro e os mesmos 300 de história, **6.060 XP aprovados para anotação**, em substituição aos 3.180 estimados. A projeção de 34.358 XP no 8º nível não é saldo de ficha. Não somar as versões nem aplicar só a diferença.
+
+[Bloco de notas permanente](../BLOCO-DE-NOTAS-FICHA.md): 07-X01, 07-A03 e 07-C01–04 continuam no mesmo documento para a próxima sessão. Nenhuma edição de ficha, lançamento, progressão, consulta mecânica ou execução de efeitos. Exigir autorização própria de edição, distinta do aceite documental. A ressalva de XP foi tratada. [CP6](CONSEQUENCIAS-CP6.md) continua aguardando aceite. Sem CP7, CP11, avanço do relógio ou abertura de sessão.

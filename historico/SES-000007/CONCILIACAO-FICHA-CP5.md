@@ -1,8 +1,8 @@
 # Sessão 7 · CP5 · Experiência, progressão e companheiros
 
-**Revisão 07-X01 · ND 17 · cinco participantes.** Renato pediu: “Revise o XP a partir do ND17. Lembre-se que o combate foi realizado em grupo.” A conta abaixo substitui a proposta do encontro, sem alterar o combate ou a aceitação das demais parcelas. **Aguardar decisão do árbitro. Nada aplicado.** Preservar a [versão aceita antes da ressalva](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/19ecf2655c10d21a96c634d074b1ca849688beb8/historico/SES-000007/CONCILIACAO-FICHA-CP5.md) e o registro da [divergência no CP6](CONSEQUENCIAS-CP6.md).
+**Revisão 07-X01 · ND 17 · cinco participantes.** Renato pediu: “Revise o XP a partir do ND17. Lembre-se que o combate foi realizado em grupo.” A conta abaixo substitui a proposta do encontro, sem alterar o combate ou a aceitação das demais parcelas. **Renato aprovou a revisão 07-X01 para anotação. Nenhum XP lançado.** Preservar a [versão aceita antes da ressalva](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/19ecf2655c10d21a96c634d074b1ca849688beb8/historico/SES-000007/CONCILIACAO-FICHA-CP5.md) e o registro da [divergência no CP6](CONSEQUENCIAS-CP6.md).
 
-**Apuração documental para aceite. Nenhum lançamento em ficha.** [Sessão](SESSAO.md) · [Ocorrências](OCORRENCIAS.md) · [Transcrição](transcricoes/cp1-01/original.md) · [Bloco de notas permanente](../BLOCO-DE-NOTAS-FICHA.md)
+**Apuração de XP aprovada apenas para anotação. Nenhum lançamento em ficha.** [Sessão](SESSAO.md) · [Ocorrências](OCORRENCIAS.md) · [Transcrição](transcricoes/cp1-01/original.md) · [Bloco de notas permanente](../BLOCO-DE-NOTAS-FICHA.md)
 
 Renato aprovou o [CP4 com as ressalvas](CONFERENCIA-FICHA-CP4.md) e determinou que todas as mudanças de ficha sejam apenas anotadas, inclusive na retomada e durante a próxima sessão. O aceite sequencial libera a conferência, não a escrita mecânica. A decisão posterior não desfaz o que já havia sido confirmado no [commit do CP4](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/c387ebd227c63911e08e41a8841a8d7eb8968ef3).
 
@@ -35,7 +35,7 @@ Na tabela 2–6, p. 38, a célula de ND 17 é numérica para Marda e traz **dois
 
 **Arbitragem deste encontro, não regra geral.** Mantenho o adversário em ND 17. Para os quatro casos sem valor tabelado, proponho o maior valor explícito de cada linha individual. A escolha se justifica pela investigação, pela neutralização prévia do meio de retorno, pelo risco enfrentado e pelo plano coletivo que funcionou: as proteções impediram a retaliação e a companhia de fato concluiu o combate. Não extrapolo a curva para um prêmio integral sem base, não reduzo o mérito porque o plano deu certo e não multiplico pelos objetos ou etapas. A contribuição da clériga entra no divisor; não a excluo por ser aliada local nem aplico outro desconto automático. Para ela, uso diretamente a coluna ND 17.
 
-| Participante no encontro | XP antes | Base usada na linha | Cálculo | Encontro | História | Proposta única | Projeção documental |
+| Participante no encontro | XP antes | Base usada na linha | Cálculo | Encontro | História | XP aprovados | Projeção documental |
 |---|---:|---|---:|---:|---:|---:|---:|
 | Aelar, 8º | 28.298 | Teto 15 | 28.800 ÷ 5 | 5.760 | 300 | **6.060** | 34.358 |
 | Thilvara, 7º | ≥ 25.269 | Teto 14 | 25.200 ÷ 5 | 5.040 | — | **5.040** | ≥ 30.309 |
@@ -43,7 +43,7 @@ Na tabela 2–6, p. 38, a célula de ND 17 é numérica para Marda e traz **dois
 | Tae, 6º | ≥ 20.965 | Teto 13 | 21.600 ÷ 5 | 4.320 | — | **4.320** | ≥ 25.285 |
 | Marda, 16º | Não apurado | Direta 17 | 7.200 ÷ 5 | 1.440 | — | **1.440** | Não projetar saldo |
 
-“Teto” indica a última coluna preenchida na linha, não o ND real do inimigo. A escolha por esse limite é proposta de arbitragem, não valor obrigatório de ND 17. “Direta” é a célula de ND 17 da linha 16. Não há valor zero onde faltou prova. O símbolo ≥ indica piso documental. Não há penalidade de experiência demonstrada para Aelar. Conferir os níveis pelo [Atlas](../../atlas/entidades/P01-OSSINGTON-ESTADO.md), pela transcrição e pelo [CP5 da sessão 6](../SES-000006/CONCILIACAO-FICHA-CP5.md).
+“Teto” indica a última coluna preenchida na linha, não o ND real do inimigo. A escolha por esse limite é arbitragem aceita neste encontro, não valor obrigatório de ND 17. “Direta” é a célula de ND 17 da linha 16. Não há valor zero onde faltou prova. O símbolo ≥ indica piso documental. Não há penalidade de experiência demonstrada para Aelar. Conferir os níveis pelo [Atlas](../../atlas/entidades/P01-OSSINGTON-ESTADO.md), pela transcrição e pelo [CP5 da sessão 6](../SES-000006/CONCILIACAO-FICHA-CP5.md).
 
 **História individual, 300 XP já aceitos para Aelar.** [Oferta de proteção](OCORRENCIAS.md#i-000409) e [acolhimento efetivo de Tavin](OCORRENCIAS.md#i-000443), T-002602–2605. Aelar levou Tavin ao Solar com seu consentimento e garantiu-lhe abrigo. É um resultado independente da destruição do adversário. Foi adotada a referência da [sessão 5](../SES-000005/PREVIA-CP5.md) para auxílio pessoal com resultado próprio. Não é uma recompensa por teletransporte, dinheiro ou cada conversa. A transferência da custódia dos corpos e da documentação não gera parcela adicional pelo mesmo caso.
 
@@ -66,4 +66,4 @@ Livro do Mestre 3.5, pp. 36–42, tabela 2–6 e prêmios de história; Livro do
 
 ## Resultado e parada
 
-Revisão documental de XP solicitada depois da ressalva de CP6. O CP5 histórico foi aceito; a nova arbitragem depende de apreciação própria. [Bloco de notas](../BLOCO-DE-NOTAS-FICHA.md) 07-X01, 07-A03 e 07-C01–04. **Continuar anotando, sem alterar ficha nem bloco mecânico, inclusive na próxima sessão.** Mesmo a aprovação desta revisão não autoriza lançamento. Não há novo crédito, leitura de ficha, execução de efeitos, passagem de tempo ou checkpoint seguinte. CP6 continua aguardando aceite.
+Revisão documental de XP solicitada depois da ressalva de CP6. Renato respondeu “Aprovado” à pergunta específica sobre manter a revisão apenas anotada. A arbitragem de ND 17 substitui a estimativa anterior para os cinco participantes. Os 300 XP individuais estão incluídos uma única vez nos 6.060 de Aelar. O aceite não contempla o CP6 nem autoriza editar fichas. [Bloco de notas](../BLOCO-DE-NOTAS-FICHA.md) 07-X01, 07-A03 e 07-C01–04. **Continuar anotando, sem alterar ficha nem bloco mecânico, inclusive na próxima sessão.** Mesmo a aprovação desta revisão não autoriza lançamento. Não há novo crédito, leitura de ficha, execução de efeitos, passagem de tempo ou checkpoint seguinte. CP6 continua aguardando aceite.
