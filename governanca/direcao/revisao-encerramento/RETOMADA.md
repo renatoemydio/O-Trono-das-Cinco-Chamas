@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P032 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P033–P052 abertas.
+**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P034 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P035–P052 abertas. D01 aprovada no escopo de proposta.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -58,20 +58,20 @@ Evidências anteriores:
 
 
 
-**Última microtarefa:** C04 — aprovada, DEL-024, seção 23 de DIAGNOSTICO.md. Etapa C concluída no escopo de proposta: C01/DEL-021 (inventário), C02/DEL-022 (evolução causal e temporal), C03/DEL-023 (contratos e acontecimentos), C04/DEL-024 (integração CP11).
+**Última microtarefa:** D01 — aprovada, DEL-025, seção 24 de DIAGNOSTICO.md; contratos e critérios objetivos, 76 operações-tipo preliminares, sem homologação de capacidade.
 
-**Próxima microtarefa:** D01 — contratos das microtarefas; especificações individuais e critérios objetivos de conclusão.
+**Próxima microtarefa:** D02 — contexto e persistência; recuperação seletiva, resultados intermediários e avaliação da simplificação administrativa.
 
-**Pendências pertinentes à D01:** P033–P034.
+**Pendências pertinentes à D02:** P035–P037.
 
-**Fontes indispensáveis à D01:** PLANEJAMENTO.md, DIAGNOSTICO.md (propostas B e C), DELIBERACOES.md (DEL-013–024), PENDENCIAS.md, Arquitetura V2.2 e Contratos Operacionais V2 adotados, procedimentos CP1–CP11 pertinentes. Recuperação seletiva por contrato.
+**Fontes indispensáveis à D02:** PLANEJAMENTO.md, DIAGNOSTICO.md (gargalos e seção 24), DELIBERACOES.md (DEL-012–025), PENDENCIAS.md, Arquitetura V2.2, Contratos Operacionais V2, PROCEDIMENTOS.md e provas pertinentes de publicação/retomada.
 
-**Limites:** C04 aprovada; DEL-024 em d4f025625cb18e6909fa38814987538e472cfbcf, pendências em a51a3f7d370357b101c94e97327cd64bc42b174d. Proposta publicada em 113b7b9e198f02ed7d64631017c3f8b495dd15ad. D01 proposta publicada e relida na seção 24 de DIAGNOSTICO.md, commit 58c2e8d770eca1e24e39b3856442adf3e3146874; P033–P034 aguardam aceite antes de D02. Não implementar ou adotar novo protocolo. Preservar DEL-013–024 e correção factual da seção 20 sobre SES-000007. Não executar CP11, alterar ficha ou avançar tempo.
+**Limites:** DEL-025 em 950b9b201f7f517331cc6d8e4ab2d044d5c2a6a2; pendências em 2e028ba1003f6e7cd4f2a5c0d30a1c0b4fb293a7; proposta em 58c2e8d770eca1e24e39b3856442adf3e3146874. D02 aguarda comando de prosseguimento. Preservar DEL-013–025 e correção factual da seção 20 sobre SES-000007; não generalizar DEL-012, implementar, alterar ficha, executar CP11 ou avançar tempo.
 
-**Bloqueios:** nenhum na conclusão documental da etapa C; importador incremental futuro permanece dependência de integração. CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente; não reexecutar nem presumir nova auditoria integral.
+**Bloqueios:** nenhum na conclusão documental D01; importador incremental e homologação no Instant permanecem dependências futuras.
 
 
-Este estado consolida as etapas B e C após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
+Este estado consolida as etapas B e C e a D01 após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
 
 ## 5. Autorizações vigentes
 
