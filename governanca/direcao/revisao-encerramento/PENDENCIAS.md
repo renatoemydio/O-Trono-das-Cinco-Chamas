@@ -111,14 +111,16 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P005|Resolvida|Releitura conjunta dos cinco arquivos e comparação com a revisão inicial confirmadas em 517725f67ac652965a143a9b978c12ba66e33bcb.|
 |P006|Resolvida|Inventário CP1–CP11 documentado na seção 9 do DIAGNOSTICO.md; conclusão condicionada à publicação e releitura conjunta da A01.|
 |P007|Resolvida|Revisões adotadas e atualização normativa de 17/12/2026 identificadas e comprovadas na seção 9 do DIAGNOSTICO.md; conclusão condicionada à publicação e releitura conjunta da A01.|
-|P008–P052|Abertas|Não investigadas nem implementadas nesta A01.|
+|P008|Resolvida|Diagnóstico retrospectivo da Sessão 7, DIAGNOSTICO.md seção 10; publicação e releitura exigidas.|
+|P009|Resolvida|Oito dificuldades e redundâncias identificadas na seção 10; publicação e releitura exigidas.|
+|P010–P052|Abertas|Não investigadas nem implementadas nesta A02.|
 
 Evidências das publicações já verificadas:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
 - DIAGNOSTICO.md: a2621b47b42cd23b90f262e4c35480adce1da0b6.
 - DELIBERACOES.md: 8a5a95c4df3093fa629be8b0a2f392ea61d213e7.
 
-P003–P005 resolvidas e A00 concluída após conferência conjunta na revisão 517725f67ac652965a143a9b978c12ba66e33bcb. A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou exclusivamente os cinco arquivos adicionados, sem alterações preexistentes. A01 investigada, com P006 e P007 resolvidas após publicação e releitura dos três documentos de consolidação. Próxima microtarefa A02 (P008 e P009), ainda não executada.
+P003–P005 resolvidas e A00 concluída após conferência conjunta na revisão 517725f67ac652965a143a9b978c12ba66e33bcb. A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou exclusivamente os cinco arquivos adicionados, sem alterações preexistentes. A01 investigada, com P006 e P007 resolvidas após publicação e releitura dos três documentos de consolidação. A02 investigada; P008 e P009 resolvidas após publicação e releitura. Próxima microtarefa A03 (P010 e P011), ainda não executada.
 
 ## 8. Critérios de resolução
 
