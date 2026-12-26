@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à C04:** CP11-CONTINUIDADE-TEMPORAL.md, Continuidade-Temporal-V7.2.md, PROCEDIMENTOS.md, CONDUCAO-ADAPTATIVA.md, HORIZONTE.md, deliberação de condução adaptativa, registros pertinentes CP6/CP9/CP11, planejamento e DEL-018,020–023.
 
-**Limites:** C03 aprovada; DEL-023 em 04d9dc69e929649becff098c8ecb05a8c90d63cb, pendências em 66f46e178eee572bc93a450533a3c48a0b1dbb10. Proposta publicada em 37de5bfe9588714dae19aee35cd1b90deae2ac1c. C04 aguarda comando de prosseguimento; elaborar proposta sem implementar, executar CP11, alterar ficha ou avançar tempo. Preservar DEL-013–023 e correção factual da seção 20 sobre SES-000007.
+**Limites:** C03 aprovada; DEL-023 em 04d9dc69e929649becff098c8ecb05a8c90d63cb, pendências em 66f46e178eee572bc93a450533a3c48a0b1dbb10. Proposta publicada em 37de5bfe9588714dae19aee35cd1b90deae2ac1c. C04 proposta publicada e relida na seção 23 de DIAGNOSTICO.md, commit 113b7b9e198f02ed7d64631017c3f8b495dd15ad; P030–P032 aguardam aceite expresso antes de consolidar etapa C e passar a D01. Não implementar, executar CP11, alterar ficha ou avançar tempo. Preservar DEL-013–023 e correção factual da seção 20 sobre SES-000007.
 
 **Bloqueios:** nenhum na conclusão documental C03; importador incremental futuro permanece dependência de integração. CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente, conforme seção 20; não reexecutar nem presumir nova auditoria integral.
 
