@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à B03:** CP4 vigente, Consolidação-da-Ficha-por-Sessao.md, diagnóstico A01–A04, DEL-013 e DEL-015, provas pertinentes de CP4 da Sessão 7.
 
-**Limites:** B02 aprovada expressamente; DEL-015 em cc18a143c9022d54b370420aa2dfba79251f4f98, pendências em 6814226d42b578e7bbc91d86c01bef8ea1395217. B03 ainda não executada; elaborar proposta, preservar ordem de apenas anotar alterações e suficiência informacional transversal. Sem implementação, alteração de ficha, regularização CP10 ou avanço temporal.
+**Limites:** B02 aprovada expressamente; DEL-015 em cc18a143c9022d54b370420aa2dfba79251f4f98, pendências em 6814226d42b578e7bbc91d86c01bef8ea1395217. B03 proposta publicada e relida na seção 15 de DIAGNOSTICO.md, commit 35b6df5eeaabac249df1effe7ee06555cfabf44a. P017 aguarda deliberação expressa; registrar aceite ou revisão antes de B04. Preservar ordem de apenas anotar alterações e suficiência informacional transversal. Sem implementação, alteração de ficha, regularização CP10 ou avanço temporal.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
