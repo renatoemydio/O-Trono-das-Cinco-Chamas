@@ -118,7 +118,8 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P012|Diferida|Inspeção preliminar registrada na seção 12 de DIAGNOSTICO.md; aprofundamento na frente do Gerador, DEL-013.|
 |P013|Diferida|Importação integral/incremental e tela de aprovação na frente do Gerador, DEL-013; não homologadas.|
 |P014–P015|Resolvidas no escopo de proposta|DEL-014, aceite expresso; implementação e homologação pendentes.|
-|P016–P052|Abertas|Próxima B02. Preservar requisito de pacote incremental e dependência externa do importador.|
+|P016|Resolvida no escopo de proposta|DEL-015, suficiência informacional; implementação e homologação pendentes.|
+|P017–P052|Abertas|Próxima B03. Preservar DEL-013 e diretriz transversal DEL-015.|
 
 Evidências das publicações já verificadas:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
