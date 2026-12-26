@@ -166,6 +166,14 @@ CP3 registra identidade I, descrição objetiva, entidades e vínculos, local/te
 
 P016 resolvida no escopo de proposta. Contratos, dimensionamento, implementação e homologação em etapas próprias. Não alterar protocolo vigente, ficha, Gerador ou sessão.
 
+### DEL-016 — Redesenho do CP4
+
+**Estado:** aprovado pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** B03, seção 15 de DIAGNOSTICO.md, commit 35b6df5eeaabac249df1effe7ee06555cfabf44a; aceite expresso “Aprovo a B03. Registre a deliberação e conclua a B03.”
+
+Aprovar a proposta B03: conciliar base válida, vínculo, escopo, revisão e corte com efeitos comprovados e estado canônico; recuperar seletivamente evidências, preservar ordem causal e distinguir já aplicado, pendente de aplicação e pendente de apuração. Diferença matemática não autoriza ajuste. Preservar verificação de peso e valor positivos de todos os itens ativos, sem inventar dados. Processar categorias em lotes com dependências e causas compartilhadas; XP, progressão e companheiros permanecem CP5. Preservar bloco de notas entre sessões e ordem de apenas anotar, sem saldo paralelo. Somente efeitos apurados ainda não aplicados elegíveis ao futuro pacote incremental, conforme DEL-013; suficiência informacional DEL-015. Microtarefas candidatas, contratos e dimensionamento sujeitos às etapas próprias. P017 resolvida no escopo de proposta, sem homologação técnica. Não alterar ficha, Gerador, protocolo vigente ou sessão.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
