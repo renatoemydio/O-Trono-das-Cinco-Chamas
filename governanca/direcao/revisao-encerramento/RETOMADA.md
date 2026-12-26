@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à C03:** CP11-CONTINUIDADE-TEMPORAL.md, Continuidade-Temporal-V7.2.md, MODELO-PROCESSO.md, registros pertinentes de contratos, compromissos e eventos externos, planejamento e DEL-018,020–022.
 
-**Limites:** C02 aprovada; DEL-022 em 04acf7da3ebefc127b1ecb3491c4249a53762032, pendências em 03be6db3781e0121982e06c701e4e94e8f25bb38. Proposta publicada em 632b7d5afc6e6ee7daf4f9e6786b36c64d10dc35. C03 aguarda comando de prosseguimento; elaborar proposta sem implementar, executar CP11, alterar ficha ou avançar tempo. Preservar DEL-013–022 e correção factual da seção 20 sobre SES-000007.
+**Limites:** C02 aprovada; DEL-022 em 04acf7da3ebefc127b1ecb3491c4249a53762032, pendências em 03be6db3781e0121982e06c701e4e94e8f25bb38. Proposta publicada em 632b7d5afc6e6ee7daf4f9e6786b36c64d10dc35. C03 proposta publicada e relida na seção 22 de DIAGNOSTICO.md, commit 37de5bfe9588714dae19aee35cd1b90deae2ac1c; P028–P029 aguardam aceite expresso antes de C04. Não implementar, executar CP11, alterar ficha ou avançar tempo. Preservar DEL-013–022 e correção factual da seção 20 sobre SES-000007.
 
 **Bloqueios:** nenhum na conclusão documental C02; importador incremental futuro permanece dependência de integração. CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente, conforme seção 20; não reexecutar nem presumir nova auditoria integral.
 
