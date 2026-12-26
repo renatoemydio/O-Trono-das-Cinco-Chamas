@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; B01–B05 aprovadas no escopo de proposta; P001, P003–P011 e P014–P019 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P020–P052 abertas.
+**Estado consolidado da frente:** A00–A04 encerradas; B01–B06 aprovadas no escopo de proposta; P001, P003–P011 e P014–P021 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P022–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -58,15 +58,15 @@ Evidências anteriores:
 
 
 
-**Última microtarefa:** B05 — aprovada, DEL-018, proposta seção 17 de DIAGNOSTICO.md.
+**Última microtarefa:** B06 — aprovada, DEL-019, proposta seção 18 de DIAGNOSTICO.md.
 
-**Próxima microtarefa:** B06 — redesenho do CP7 e CP8, cópia finita e auditoria.
+**Próxima microtarefa:** B07 — redesenho do CP9 e CP10, retomada e encerramento formal.
 
-**Pendências pertinentes à B06:** P020–P021, conferir planejamento.
+**Pendências pertinentes à B07:** P022–P023.
 
-**Fontes indispensáveis à B06:** CP7/CP8 vigentes, provas COPIA-CP7.md e AUDITORIA-CP8.md da Sessão 7, diagnóstico A01–A03, planejamento e DEL-015–018.
+**Fontes indispensáveis à B07:** CP9/CP10 vigentes, Consolidação-da-Ficha-por-Sessao.md, MARCO-RETOMADA-CP9.md e PROPOSTA-RECIBO-CP10.md da Sessão 7, planejamento, diagnóstico A02 e DEL-013–019.
 
-**Limites:** B05 aprovada expressamente; DEL-018 em 54e7d760d51c5085fa80b2d46fe81609f17f427e, pendências em f8bdb6c94780371b8f1155debbeea640a483c4e9. Precisão DEL-017 em e3dafe6f7610d2e8239de36a00cf77fcc50ed9fc preservada. B06 proposta publicada e relida na seção 18 de DIAGNOSTICO.md, commit 7c1e77c98d92b75fa0f3741075bb063fa99ab5d1. P020–P021 aguardam deliberação expressa; registrar aceite ou revisão antes de B07. Sem implementação, alteração de ficha, regularização CP10 ou avanço temporal.
+**Limites:** B06 aprovada expressamente; DEL-019 em 7092ce839dee2f8e312dacbcba55bcdb81e15ccb, pendências em 583d088da3753f73ebfb3476c4ef8959bb4aca58. B07 ainda não executada; elaborar proposta sem implementação, alteração de ficha, regularização CP10 da Sessão 7 ou avanço temporal. Preservar precisão DEL-017 e ordem de apenas anotar alterações.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
