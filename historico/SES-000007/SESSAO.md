@@ -121,3 +121,11 @@ Em 26/12/2026, à pergunta “Você aprova o CP9 e autoriza a apresentação da 
 **CP9 aceito. [Proposta do CP10](PROPOSTA-RECIBO-CP10.md) aguarda aceite final expresso.** Corte I-000447 / T-002615, 23 de Nightal de 1372 CV, 8h. Único vínculo individual: Aelar. A revisão 280 é prova documental do corte, não nova leitura, certificação do saldo atual ou lançamento. Aplicam-se as ressalvas de CP4, CP5 e CP8. 07-X01 continua somente no [bloco cumulativo](../BLOCO-DE-NOTAS-FICHA.md), a ler e continuar na retomada e durante a próxima sessão. A ordem de não alterar fichas permanece independente de todos os aceites.
 
 [Recibo da publicação desta proposta](../../controle/operacoes/recibos/505c6fb5513118115035194e841ff5fb1dca8a49edb64ddcf824c0c1985f19e7.json). A sessão 7 permanece em encerramento. Não há recibo efetivo, gravação mecânica, CP11, passagem de tempo ou abertura de nova sessão. O aceite final deverá ser uma nova manifestação sobre esta proposta e suas ressalvas.
+
+## Aceite final e encerramento efetivo · CP10
+
+**Sessão encerrada com ressalvas em 26/12/2026.** Renato respondeu **“Aprovado”** ao pedido de aceite final da [proposta do CP10](PROPOSTA-RECIBO-CP10.md), autorizando gravar e reler o encerramento e emitir o [recibo efetivo](RECIBO-ENCERRAMENTO-CP10.md). A [proposta publicada](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/dfff5f769ee031801653091f6e6e81c415e22a41) e o histórico anterior documentam as etapas já superadas. Prevalece este estado final.
+
+Corte [I-000447](OCORRENCIAS.md#i-000447) / T-002615, 23 de Nightal de 1372 CV, 8h. Preservado o [marco do CP9](MARCO-RETOMADA-CP9.md). Aelar é o único vínculo individual. Consolidação documental parcial, revisão 280 como prova do corte, sem certificar saldo atual. Mantidas as ressalvas de CP4, CP5 e CP8. A revisão 07-X01 não foi lançada. Ler e continuar o [mesmo bloco de notas](../BLOCO-DE-NOTAS-FICHA.md) na retomada e durante a próxima sessão, sem transferir nada às fichas até ordem específica.
+
+[Recibo da operação documental](../../controle/operacoes/recibos/965efbebb61686ccbbf05f7e907dbcfd603f5ff37cd35dbe86e0d9135c9906db.json). **CP11 pendente de autorização própria posterior.** Sem reaplicar consequências, avançar o relógio ou abrir a Sessão 8.
