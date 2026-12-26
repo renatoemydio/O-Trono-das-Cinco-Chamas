@@ -81,3 +81,23 @@ Original cafda0dff239b4bc37d1cda057043785bf0ca0c4: leitura integral T2294, T2296
 
 ## Lote 15 — conferência I414–417 e divergências I419/I423
 Base original cafda0dff239b4bc37d1cda057043785bf0ca0c4 e ocorrências 16dbceb193ae627dd42864512e6298643f6f8042. Recortes T2331–2374 (até 1600 caracteres por mensagem, sem linhas de citação) e leitura integral T2392, T2404, T2448, T2450. I414: 27/30 Furtividade, Ouvir 16, +5 à CD; segundo esquife corroborado retrospectivamente por T2360 e T2366, não abertura de ambos. I415: Procurar 24/29, portas 1 e 3 trancadas, 2 destrancada com atividade não identificada. I416: T2356 Procurar 28 e folheamento identifica natureza comercial, datas/remessas/pagamentos, não finalidade; corrige formulação excessiva do lote 14 sobre ausência de leitura: posse T2362 não implica leitura integral, mas houve folheamento anterior. T2360 pagamento observado de uma PO e nomes Edran/Oren; T2362 posse. I417: T2364 Furtividade 32, T2374 Observar 26; T2368 sem treinamento religião, suspeita não identificação; T2370 aparência verdadeira, não espécie. I419: T2392 escada já visível; T2404 busca 32 não revela passagem, divergência confirmada no resumo. I423: T2448/2450 Operar Mecanismo 11+10=21 CD20, ferramenta improvisada, abertura sem dano; resumo 'força' impreciso, não arrombamento. Encaminhar ambas divergências para avaliação documental E05, sem editar Histórico nesta prova. Imagens não verificadas; resultados textuais não homologam bônus independentes. Cobertura por recortes não equivale à leitura semântica integral. Próximo: consolidar matriz de cobertura, lacunas remanescentes e preparar prova independente P049.
+
+## Lote 16 — matriz consolidada e passagem para prova independente
+| Dimensão | Evidência | Estado |
+|---|---|---|
+| Identidade e autorização | governança recuperada, DEL-012/033, marco | demonstrada nesta frente |
+| CP1/2 | 425 mensagens, 425 IDs consecutivos, 431 referências, original preservado | cobertura estrutural demonstrada; hash original não recalculado |
+| CP3 | 59/59 ocorrências confrontadas por excertos; lotes 4–15 | cobertura inicial completa, semântica integral não demonstrada; I419/I423 divergências |
+| CP4/5 | revisão 279→280, oito correções, 07-X01 6060 XP substitui 3180 | precedência e não duplicação demonstradas documentalmente; não nova auditoria mecânica |
+| CP6 | consequências históricas e correção localizada | prova histórica recuperada, não reexecução |
+| CP7/8 | 818 entradas, 2210 refs, hashes Drive coincidentes | prova histórica reutilizada DEL-019; sem nova extração |
+| CP9/10/11 | corte I447/T2615, recibo efetivo e autorização posterior | distinção demonstrada documentalmente; sem reexecução |
+| Persistência | gravações individuais e releituras dos lotes | demonstrada nesta frente excepcional |
+| Falhas | 12 cenários manuais lote 13 | coerência documental, não teste de serviço |
+| Continuidade | retomadas entre turnos | P049 conversa independente ainda não executada |
+
+Lacunas: não houve leitura semântica integral das 425 mensagens, verificação dos bytes das imagens, recálculo do hash do original, nova extração ZIP ou execução integral do encerramento sob os contratos candidatos. Não confundir cobertura estrutural e confronto parcial com homologação. P048 permanece aberta até avaliação competente do alcance necessário; P049 aberta. Nenhum novo requisito técnico de integração da ficha. Não reexecutar efeitos históricos para suprir lacunas. 
+
+### Prova P049 — instrução para novo chat do mesmo Projeto
+Comando: “Retome a revisão do protocolo de encerramento das sessões e execute a prova independente P049 conforme o marco real do GitHub.”
+O novo chat deve recuperar governança e marco sem depender do resumo deste chat; localizar relatório E04, DEL-012/032/033 e P048/049, verificar a revisão do resultado e do marco, identificar o próximo ato autorizado e os limites, e publicar neste relatório um registro P049 com fontes/revisões efetivamente recuperadas, decisão de continuidade e releitura. Não repetir lotes, não alterar Histórico, ficha ou normas, não declarar P048 resolvida. Atualizar RETOMADA somente após prova publicada e relida. Se contexto anterior for disponibilizado automaticamente, declarar essa condição e demonstrar que as conclusões são sustentadas pelas fontes recuperadas; não alegar isolamento absoluto. Não avançar E05 sem deliberação competente. Este chat não pode criar outro chat autonomamente; a abertura pelo jogador é necessária. 
