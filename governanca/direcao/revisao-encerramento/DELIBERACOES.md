@@ -1,0 +1,177 @@
+# Registro de deliberações — Revisão do encerramento das sessões
+
+**Projeto:** O Trono das Cinco Chamas
+**Data:** 26/12/2026
+**Versão:** 1.0
+**Autoridade deliberativa:** jogador e árbitro humano.
+
+## 1. Deliberações aprovadas
+
+### DEL-001 — Ambiente de execução
+
+**Estado:** aprovada.
+
+A revisão e o futuro procedimento de encerramento deverão ser concebidos para execução no GPT-6.2 Instant, sem dependência deliberada de modalidades que consumam a franquia compartilhada do ChatGPT.
+
+Dificuldades operacionais deverão ser enfrentadas prioritariamente mediante decomposição das tarefas, recuperação seletiva de contexto e simplificação tecnicamente fundamentada dos procedimentos.
+
+### DEL-002 — Arquitetura de microtarefas
+
+**Estado:** aprovada.
+
+O procedimento de encerramento deverá ser dividido em microtarefas de responsabilidade delimitada.
+
+A quantidade de microtarefas não será determinada antecipadamente. Deverá decorrer da complexidade efetiva de cada operação.
+
+A decomposição não poderá eliminar responsabilidades necessárias ao encerramento nem reduzir seu rigor.
+
+### DEL-003 — Aplicação da metodologia à própria revisão
+
+**Estado:** aprovada.
+
+A investigação, discussão, deliberação, implementação e homologação do novo encerramento deverão seguir a mesma arquitetura de microtarefas pretendida para o procedimento definitivo.
+
+Cada microtarefa deverá possuir objeto delimitado, fontes pertinentes, entrega verificável e registro de continuidade.
+
+### DEL-004 — Persistência documental
+
+**Estado:** aprovada.
+
+O GitHub permanecerá como repositório documental da frente de revisão.
+
+As decisões, os resultados e os marcos de continuidade deverão ser preservados de modo que a execução possa ser retomada em novas conversas sem depender integralmente do contexto anterior.
+
+### DEL-005 — Infraestrutura documental
+
+**Estado:** aprovada.
+
+A frente de revisão será constituída inicialmente pelos seguintes documentos:
+
+- PLANEJAMENTO.md
+- DIAGNOSTICO.md
+- DELIBERACOES.md
+- PENDENCIAS.md
+- RETOMADA.md
+
+A localização operacional selecionada é:
+
+governanca/direcao/revisao-encerramento/
+
+A publicação deverá respeitar a governança documental vigente.
+
+### DEL-006 — Planejamento da revisão
+
+**Estado:** aprovado.
+
+A revisão será organizada nas seguintes etapas:
+
+- A00 — Constituição da infraestrutura documental.
+- A — Diagnóstico.
+- B — Redesenho dos CP1–CP10.
+- C — Continuidade temporal do mundo e CP11.
+- D — Arquitetura operacional.
+- E — Implementação e homologação.
+
+O planejamento detalhado encontra-se no PLANEJAMENTO.md.
+
+### DEL-007 — Integração com a Ficha 2.0
+
+**Estado:** direção de investigação aprovada.
+
+A revisão deverá investigar a utilização da exportação da ficha como base mecânica do encerramento e a possibilidade de importar posteriormente as alterações consolidadas.
+
+A Ficha 2.0 permanecerá como autoridade mecânica.
+
+O formato definitivo dos arquivos, os mecanismos de validação e as funcionalidades de importação e exportação ainda deverão ser investigados e deliberados.
+
+Esta decisão não autoriza implementação antecipada.
+
+### DEL-008 — Preservação da finalidade do CP11
+
+**Estado:** diretriz expressamente estabelecida pelo jogador.
+
+O CP11 deverá preservar sua finalidade de continuidade temporal autônoma do mundo.
+
+Não deverá ser confundido com a atualização da ficha nem reduzido ao acompanhamento dos compromissos particulares de Aelar.
+
+Sua revisão deverá considerar a evolução dos agentes, organizações, processos, contratos e acontecimentos relevantes durante o intervalo narrativo transcorrido.
+
+Deverá ser investigada sua integração com a preparação e a própria narração, evitando que consequências relevantes sejam arbitrariamente postergadas para o encerramento.
+
+### DEL-009 — Decomposição da A00
+
+**Estado:** aprovada.
+
+A constituição da infraestrutura documental será executada mediante nove microtarefas, conforme o PLANEJAMENTO.md.
+
+A produção textual dos documentos poderá ocorrer separadamente, preservando a publicação transacional conjunta exigida pelo procedimento vigente.
+
+### DEL-010 — Separação entre revisão e implementação
+
+**Estado:** aprovada.
+
+A constituição da frente de revisão não modifica o protocolo vigente de encerramento, não altera a Inteligência Dramática V7.2 e não autoriza modificações na Ficha 2.0.
+
+A implementação das soluções dependerá das deliberações correspondentes.
+
+### DEL-011 — Diagnóstico inicial
+
+**Estado:** aprovado.
+
+O DIAGNOSTICO.md é aceito como documento preliminar de orientação da revisão.
+
+Suas hipóteses técnicas não constituem conclusões definitivas nem homologação antecipada das soluções propostas.
+
+### DEL-012 — Publicação administrativa da A00
+
+**Estado:** aprovada.
+**Data:** 26/12/2026.
+**Origem:** A00.7–A00.9.
+
+O jogador autorizou a publicação direta pelo conector GitHub, excepcionalmente para esta frente administrativa, sem dependência do preparador Python. Diante das interrupções observadas, determinou posteriormente a gravação de um arquivo de cada vez, com confirmação individual.
+
+Cada publicação deverá preservar os demais arquivos, utilizar o ramo main sem atualização forçada e ser seguida de releitura e verificação. A conclusão da A00 depende da verificação dos cinco documentos.
+
+A autorização não altera o procedimento geral de publicação nem os instrumentos operacionais da campanha. A simplificação geral permanece sujeita à investigação e deliberação.
+
+## 2. Matérias ainda não deliberadas
+
+Permanecem sujeitas a investigação e aprovação:
+
+- Quantidade definitiva de microtarefas do encerramento.
+- Redistribuição das responsabilidades dos CP1–CP11.
+- Contratos individuais de execução.
+- Formato do pacote de alterações mecânicas.
+- Funcionalidades de importação e exportação da ficha.
+- Procedimento simplificado de publicação administrativa em caráter geral, ressalvada a exceção da DEL-012.
+- Eventual execução local do preparador documental.
+- Mecanismos de persistência intermediária.
+- Alterações nos instrumentos operacionais.
+- Critérios técnicos específicos de homologação.
+
+## 3. Regime de novas deliberações
+
+Cada nova decisão deverá registrar:
+
+1. Identificador único.
+2. Data.
+3. Microtarefa de origem.
+4. Objeto da decisão.
+5. Fundamentação.
+6. Decisão expressa do jogador.
+7. Limites da autorização.
+8. Documentos e procedimentos afetados.
+9. Estado de implementação.
+10. Evidência documental.
+
+## 4. Preservação das decisões
+
+Uma deliberação aprovada não deverá ser reaberta automaticamente em razão da mudança de conversa, da recuperação parcial de contexto ou da substituição do modelo de inteligência artificial.
+
+Sua revisão dependerá de nova evidência relevante, incompatibilidade demonstrada ou determinação expressa do jogador.
+
+A aprovação de uma proposta de investigação não equivale à aprovação de sua implementação.
+
+## 5. Vigência
+
+Este registro documenta as decisões da frente de revisão. Não substitui os instrumentos normativos vigentes da campanha nem constitui, por si só, adoção de um novo procedimento de encerramento.
