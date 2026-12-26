@@ -487,3 +487,25 @@ DEL-025: cada unidade/lote tem identidade, causa, autoria, autorização, entrad
 
 ### Entregas e dependências da etapa E
 E02/P046: mapear instrumentos afetados e produzir versões candidatas coerentes (procedimentos CP1–10, CP11, consolidação da ficha, publicação, comandos/retomada, instruções e interfaces pertinentes); preservar versões adotadas e publicar proposta separada até autorização de adoção; identificar necessidade real de alterações de código e controles protegidos, sem presumir capacidade. E03/P047: especificar/validar produtor incremental JSON e interface conforme seção 26, exemplos fictícios, hash/canonicalização, IDs causais, precondições e recibo; verificar capacidade real do Gerador somente no escopo autorizado, encaminhar dependência externa sem alterar Gerador. E04/P048–049: retrospectivo controlado no Instant, cópias de leitura ou dados fictícios, medir entradas/saídas/chamadas/erros/cobertura, testar retomada em conversa independente, interrupções e retorno incerto; não alegar teste em nova conversa sem execução real. E05/P050–052: auditoria narrativa, mecânica, documental e viabilidade integral, matriz de requisitos/provas/ressalvas; submeter ao jogador, não adotar antes de ato competente. Dependência externa não comprovada impede homologação integral da integração; pode emitir parecer delimitado sem declarar sucesso global. Nenhum teto de tokens ou capacidade presumidos. P045 aguarda aceite da consolidação; P046–052 abertas. Não alterar instrumentos vigentes, ficha ou estado ficcional nesta microtarefa.
+
+
+## 30. E02 — Documentação operacional candidata (26/12/2026)
+
+P046. DEL-030, base fc18fdadcbf918d78428ee20554568d5e9539eaf. Seis instrumentos publicados separadamente em governanca/direcao/revisao-encerramento/candidatos/ e relidos integralmente:
+- ENCERRAMENTO-CP1-CP10.md — cddd0cd0a6f950de4b489eeeb22e8b837e6402d7
+- CP11-CONTINUIDADE-TEMPORAL.md — d4858a1d98d01007a862206defb7dd5bc81baf2b
+- CONTRATOS-MICROTAREFAS.md — 78f07aaefcf57e8dad2ca40c51ea6ef5590810d4
+- INTEGRACAO-FICHA.md — 70146dfeb2de11659daf050e88915fb7eea00bfc
+- PUBLICACAO-PERSISTENCIA.md — 96c180977e539bac4bb0bc27492647ee9438d22f
+- COMANDOS-RETOMADA.md — b9a29ba0747ab22b8ec7dd3a4b1bf3d0d77f1cce
+
+Mapa de interfaces para futura adoção (não alterar agora):
+- ENCERRAMENTO-CP1-CP10.md vigente (546f9cf747cab33af6cd337872935dda4ac573fa): candidato homônimo e contratos; preservar original, T/I, aceites e recibos.
+- CP11-CONTINUIDADE-TEMPORAL.md (101837828f54b7499c25561787d467623bdae2ff) e Continuidade-Temporal-V7.2.md (514e57de96b0fc2056f617dca2e2f3fab7de4a9e): candidato CP11, corte e autorização própria.
+- Consolidacao-da-Ficha-por-Sessao.md (536e64b7e4598096cb26f335dcd8280f4a01a66a) e Integracao-Ficha-2.0.md (f5c9296c627bcd7f129879caada44748d2462e33): candidato integração; preservar technical_id, scope, seq e vínculo; produtor E03, importador externo.
+- PUBLICACAO-GITHUB.md (64d104d0fe602f62bf0d139ee539fdbc8510560a): candidato publicação; classes I–III, não dispensar contratos protegidos.
+- PROCEDIMENTOS.md (5181ad31d3b88040975eeff0660c7e02cdb83e70), INSTRUCOES-PROJETO.md (d20de543f96e47a0e1c70ff63712ae1257870f1f), GUIA-JOGADOR.md (5fe5f4f80cd1e5aaa81faaa2c54fb9e4752f865e), Dicionario-Tecnico-V7.2.md (130afd2abda10307faf1b86dc6ccca3b0902ad51): remeter aos candidatos de encerramento, CP11 e comandos/retomada; preservar demais comandos e regras.
+- Arquitetura V2.2 (f34aed0f0d51466bdd53925e66c8a2b47499e487), Contratos V2 (404c6d96b0063d07ca1686cbd698a3d43dcf8b77), Protocolo V7.2 (022a095864d8e03b8c7a30c1421abac8761e92ce): extensão específica da campanha, não alterar instrumentos gerais unilateralmente.
+- Entrada, CONFIGURACAO, VINCULACAO-E-FONTES e MANIFESTO-ADOTADOS: atualizar referências somente no ato competente de adoção.
+
+Os candidatos incorporam literalmente seções 13–28 por agrupamento e seção 29 como precedência comum; linguagem histórica de proposta não constitui novo aceite pendente das decisões anteriores. Verificação documental: seis arquivos relidos e presença de base comum confirmada; não é teste funcional. Necessidades técnicas: indexação determinística T, emissão protegida de IDs, manifesto/hash e cópia integral verificável, produtor JSON e validação, persistência por lote e recuperação; capacidade de ferramentas e eventual alteração de código a demonstrar E03/E04, não presumida. Não alterar código, normas vigentes, ficha, sessão ou tempo. P046 aguarda aceite; E03–E05 abertas. Limitação: documentos candidatos ainda contêm texto histórico e seção comum repetida; antes de adoção, normalizar redação operacional e referências sem perder requisitos, validar em E04/E05. Nenhum arquivo temporário criado.
