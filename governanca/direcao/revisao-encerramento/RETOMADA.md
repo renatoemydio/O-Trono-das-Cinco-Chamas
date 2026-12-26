@@ -42,9 +42,9 @@ Esses documentos constituem a memória operacional da frente de revisão.
 |A00.8|Concluída: cinco documentos publicados|
 |A00.9|Concluída: cinco documentos relidos e conferidos conjuntamente|
 
-**Último marco comprovado:** A00.9 — conferência conjunta dos cinco documentos na revisão 517725f67ac652965a143a9b978c12ba66e33bcb.
+**Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00 concluída; A01 concluída após gravação e releitura dos registros de diagnóstico, pendências e retomada; P001, P003–P007 resolvidas, P002 superada exclusivamente nesta frente; P008–P052 abertas.
+**Estado consolidado da frente:** A00 e A01 concluídas; A02 concluída após publicação e releitura dos três registros; P001, P003–P009 resolvidas, P002 superada exclusivamente nesta frente; P010–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -55,17 +55,19 @@ Evidências anteriores:
 
 **Última microtarefa investigada:** A01 — inventário dos CP1–CP11 e revisão dos instrumentos adotados, com a alteração normativa de 17/12/2026 atribuída ao commit fc61af57cf1e9f344243d7db3f85d26a43c29335 e ao recibo controle/operacoes/recibos/26cbd63b6fb0d0890f5f5f756e95139cb15b60eadbd8ec082b6d1049d34a49b7.json. Resultado publicado na seção 9 de DIAGNOSTICO.md.
 
-**Próxima microtarefa:** A02 — examinar o encerramento real da Sessão 7 e identificar dificuldades, redundâncias e falhas de execução.
+**Última microtarefa:** A02 — diagnóstico retrospectivo, DIAGNOSTICO.md seção 10, publicado e relido em 641e0352d2e112222d1b3b7eeda1f1b7d53c27fd; pendências publicadas e relidas em 6678185444e939eacd7fcb9626c8b7907f2d1c21. CP10 efetivo da Sessão 7 não comprovado; regularização separada, sem reexecução de efeitos.
 
-**Pendências pertinentes à A02:** P008 e P009. P006 e P007 permanecem como evidências históricas resolvidas.
+**Próxima microtarefa:** A03 — identificar gargalos de contexto e processamento e critérios de dimensionamento das microtarefas.
 
-**Fontes indispensáveis à A02:** Histórico documental da Sessão 7, transcrição original e seus cortes, checkpoints, aceites e comprovantes efetivamente disponíveis; instrumentos de CP1–CP11 e consolidação por sessão apenas nos recortes necessários. Recuperar as revisões reais antes de afirmar que houve ou faltou gravação.
+**Pendências pertinentes à A03:** P010 e P011. P006–P009 permanecem como evidências históricas resolvidas.
 
-**Limites:** A02 ainda não executada; não modificar o protocolo vigente, a ficha ou o tempo ficcional; não reexecutar efeitos nem reabrir decisões aprovadas.
+**Fontes indispensáveis à A03:** seções 9–10 de DIAGNOSTICO.md, recortes pertinentes de PLANEJAMENTO.md e DELIBERACOES.md, provas de volume e processamento da Sessão 7 quando necessárias; distinguir medições de estimativas.
 
-**Bloqueios:** nenhum identificado na investigação normativa da A01. A02 depende de conferência dirigida do Histórico e das provas reais.
+**Limites:** A03 ainda não executada; não implementar propostas, alterar ficha, regularizar CP10 ou avançar tempo.
 
-Este estado é atualizado com o resultado documental da A01. Sua conclusão efetiva exige publicação e releitura verificadas desta atualização, DIAGNOSTICO.md e PENDENCIAS.md.
+**Bloqueios:** nenhum para publicação do diagnóstico A02; fechamento efetivo da Sessão 7 não comprovado, questão separada.
+
+Este estado é atualizado com o resultado documental da A02. Sua conclusão efetiva exige publicação e releitura verificadas desta atualização, DIAGNOSTICO.md e PENDENCIAS.md.
 
 ## 5. Autorizações vigentes
 
