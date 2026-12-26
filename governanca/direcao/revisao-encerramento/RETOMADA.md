@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P045 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P046–P052 abertas. Etapa D concluída no escopo de proposta (D01–D05); E01 concluída.
+**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P046 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P047–P052 abertas. Etapa D concluída no escopo de proposta (D01–D05); E01–E02 concluídas nos respectivos escopos.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -58,20 +58,20 @@ Evidências anteriores:
 
 
 
-**Última microtarefa:** E01 — aprovada, DEL-030, seção 29 de DIAGNOSTICO.md; especificação definitiva consolidada.
+**Última microtarefa:** E02 — aprovada, DEL-031, seção 30 de DIAGNOSTICO.md; seis instrumentos candidatos e mapa de interfaces publicados e verificados.
 
-**Próxima microtarefa:** E02 — documentação operacional; mapear instrumentos afetados e preparar versões candidatas.
+**Próxima microtarefa:** E03 — produtor incremental e validação da interface da Ficha 2.0.
 
-**Pendência pertinente à E02:** P046.
+**Pendência pertinente à E03:** P047, delimitada por DEL-013/027/030.
 
-**Fontes indispensáveis à E02:** seção 29 e referências incorporadas de DIAGNOSTICO.md, DELIBERACOES.md (DEL-013–030), PLANEJAMENTO.md, PENDENCIAS.md, manifesto de adoção, procedimentos CP1–CP11, Arquitetura V2.2, Contratos Operacionais V2 e instrumentos afetados na revisão real.
+**Fontes indispensáveis à E03:** DIAGNOSTICO.md seções 26, 29 e 30, DELIBERACOES.md (DEL-013–031), PENDENCIAS.md, candidatos/INTEGRACAO-FICHA.md, Consolidação da Ficha por Sessão, Integração Ficha 2.0 e contratos pertinentes na revisão real.
 
-**Limites:** DEL-030 em 34d6293a6c6a70c7e2d61a5eaa10025fdd765a3a; pendências em f6741f6acb9c85680981d137607fbb018221c421; especificação em ff9900a129283a7e1a2d66f5f8a0d8bb3604977d. E02 candidatos publicados e relidos; mapa e evidências na seção 30 de DIAGNOSTICO.md, commit f6ff1544c7685825ab9795650bbfa3815760021f; P046 aguarda aceite antes de E03. Preparar versões candidatas separadas das adotadas, sem adoção antecipada; preservar DEL-013–030 e correção factual da seção 20. Não alterar Gerador ou ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; DEL-026 ainda não adotada.
+**Limites:** DEL-031 em f0585717e0d40cdd065f50b6aaeb4c049c1ed511; pendências em d49fc9d4feacb28e4536753e567fb5893746b0ec; evidências E02 em f6ff1544c7685825ab9795650bbfa3815760021f. E03 aguarda comando. Não alterar Gerador ou ficha; testar com dados fictícios. Preservar normalização dos candidatos antes da adoção, DEL-013–031 e correção factual da seção 20. Não executar CP11 ou avançar tempo. DEL-012 permanece excepcional; DEL-026 ainda não adotada.
 
-**Bloqueios:** nenhum na conclusão documental E01; importador incremental (P012–P013 diferidas) e homologação no Instant permanecem dependências futuras.
+**Bloqueios:** nenhum na conclusão documental E02; importador incremental externo, normalização final e homologação no Instant permanecem dependências futuras.
 
 
-Este estado consolida as etapas B, C e D e E01 após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
+Este estado consolida as etapas B, C e D e E01–E02 após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
 
 ## 5. Autorizações vigentes
 
