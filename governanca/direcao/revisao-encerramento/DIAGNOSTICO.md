@@ -518,3 +518,8 @@ P047 aberta. Base DEL-031 e cf0c8b08d7a1a8b617623d9eace320f0a4ae5eb1. Publicados
 ### E03 — revisão estática complementar
 
 Corrigidos ID causal baseado em identidade técnica, aliases duplicados e dependências externas que apontam para efeitos internos; produtor e70f50b4f1b151292d3bb353482e045dcc8c153f, testes b55d3f6c3bffe7f43f380f9eb67ee9b537538d84, contrato 88ae807eb4675e8cd57b5eb0cf091787dec66d14. Treze casos preparados. Bloqueio localizado: conector GitHub não executa Python nem transfere diretamente blobs privados ao runtime; execução exata dos blobs não demonstrada. Não declarar testes aprovados. Próximo: execução em ambiente Python com acesso aos blobs e verificação externa; P047 aberta.
+
+
+## 32. Redimensionamento E03
+
+DEL-032 — Redimensionamento da E03 (26/12/2026). Por determinação expressa do jogador, prevalente sobre DEL-027/030/031 no escopo técnico: E03 limita-se à consolidação documental das alterações mecânicas CP4/CP5, XP adquirido sem progressão obrigatória, identificação de alterações aplicadas, não aplicadas e pendentes, continuidade cumulativa e entrega de documento recuperável ao jogador. Não definir formato de intercâmbio, estudar interface, desenvolver produtor, importador, exportador, motor ou testar integração. Toda importação/exportação, inclusive estudo dos arquivos existentes e recepção pelo motor de arquivo exportado com alterações parciais, fica diferida à frente própria. Código Python, testes e contrato anteriores são experimentais, não adotados, não executar e não constituem requisito ou bloqueio de E03–E05. Preservar histórico, ficha e normas vigentes. P047 permanece aberta apenas para consolidação documental e verificação dos candidatos; P012–P013 diferidas.
