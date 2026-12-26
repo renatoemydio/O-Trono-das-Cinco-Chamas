@@ -240,6 +240,14 @@ Aprovar integralmente a seção 22: acompanhar contratos e compromissos segundo 
 
 Aprovar integralmente a seção 23. CP11 sincroniza causal e temporalmente o mundo até o corte alcançado, após CP10 efetivo e autorização própria; concilia CP6 e jogo, processa somente efeitos restantes e regulariza registros sem repetir arbitragem. Integrar preparação, narração, arbitragem e encerramento sem antecipar fatos ou decisões. Examinar processos necessários durante o jogo, oportunidades perceptíveis antes de transições e consequências irreversíveis; preservar autonomia dos agentes e do jogador, conhecimento situado, sinais legítimos e possibilidade de intervenção. Submeter omissão indevida ao árbitro humano sem revisão retroativa unilateral. Avaliar proporcionalmente horizonte, cobertura e desafios conforme condução adaptativa, sem cálculo obrigatório de progressão ou consulta rotineira de ficha. Encaminhar preparação necessária separadamente, com aviso sem spoiler, sem execução automática; distinguir estados CP11 e preparação, preservar CP9, bloco cumulativo, provas e cópia complementar quando exigida. Reutilizar C01–C03, conter apenas dependências impeditivas, verificar gravações e não duplicar efeitos. Sete operações candidatas sujeitas à etapa D. P030–P032 resolvidas no escopo de proposta. Etapa C concluída conceitualmente pelas DEL-021–024; contratos, dimensionamento, implementação e homologação pendentes. Não alterar normas vigentes, ficha ou estado ficcional, nem executar CP11.
 
+### DEL-025 — Contratos das microtarefas (D01)
+
+**Estado:** aprovado pelo jogador; implementação e homologação pendentes.
+**Data:** 26/12/2026.
+**Origem:** seção 24 de DIAGNOSTICO.md, commit 58c2e8d770eca1e24e39b3856442adf3e3146874; aceite expresso “Aprovo a D01. Registre a deliberação e conclua a D01.”
+
+Aprovar integralmente a estrutura comum, especificações individuais, 76 operações-tipo preliminares dos CP1–CP11, critérios objetivos e estados operacionais da seção 24. Preservar identidade, corte, causa, autoria, autorização, fontes/revisões, proprietários, pré-condições, limites, saídas, persistência, validação, dependências e retomada. Aceites por checkpoint, não por microtarefa interna; CP10 aceite final antes da gravação e CP11 autorização própria posterior. Subdividir conforme volume e dependências, sem perda de cobertura ou duplicação. Quantidade não fixa de execuções, viabilidade no Instant ainda por homologar. Preservar DEL-013–024, XP ganho sem cálculo obrigatório de progressão, entrega incremental sem aplicação, autonomia do jogador e corte temporal. P033–P034 resolvidas no escopo de proposta. D02 tratará contexto, persistência e avaliação da publicação administrativa; DEL-012 não se generaliza por esta aprovação. Não alterar protocolo vigente, ficha ou estado ficcional.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
