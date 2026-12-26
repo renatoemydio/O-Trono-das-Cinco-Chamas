@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; C01 aprovada; P001, P003–P011 e P014–P025 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P026–P052 abertas.
+**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; C01–C02 aprovadas; P001, P003–P011 e P014–P027 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P028–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -58,17 +58,18 @@ Evidências anteriores:
 
 
 
-**Última microtarefa:** C01 — aprovada, DEL-021, seção 20 de DIAGNOSTICO.md.
+**Última microtarefa:** C02 — aprovada, DEL-022, seção 21 de DIAGNOSTICO.md.
 
-**Próxima microtarefa:** C02 — evolução causal e temporal, proposta de arbitragem temporal.
+**Próxima microtarefa:** C03 — contratos e acontecimentos; proposta de tratamento das obrigações e eventos externos.
 
-**Pendências pertinentes à C02:** P026–P027.
+**Pendências pertinentes à C03:** P028–P029.
 
-**Fontes indispensáveis à C02:** CP11-CONTINUIDADE-TEMPORAL.md, Continuidade-Temporal-V7.2.md, MODELO-PROCESSO.md, registros pertinentes, planejamento e DEL-018,020,021.
+**Fontes indispensáveis à C03:** CP11-CONTINUIDADE-TEMPORAL.md, Continuidade-Temporal-V7.2.md, MODELO-PROCESSO.md, registros pertinentes de contratos, compromissos e eventos externos, planejamento e DEL-018,020–022.
 
-**Limites:** C01 aprovada; DEL-021 em 7975c6bc2f1074b91c94c9472ae202ea347063a1, pendências em 465bc9b0bb00de06c006933c5b2d86dd8c808d59. C02 ainda não executada; elaborar proposta sem implementar, executar CP11, alterar ficha ou avançar tempo. Preservar DEL-013–021 e correção factual da seção 20 sobre SES-000007.
+**Limites:** C02 aprovada; DEL-022 em 04acf7da3ebefc127b1ecb3491c4249a53762032, pendências em 03be6db3781e0121982e06c701e4e94e8f25bb38. Proposta publicada em 632b7d5afc6e6ee7daf4f9e6786b36c64d10dc35. C03 aguarda comando de prosseguimento; elaborar proposta sem implementar, executar CP11, alterar ficha ou avançar tempo. Preservar DEL-013–022 e correção factual da seção 20 sobre SES-000007.
 
-**Bloqueios:** nenhum para publicação da proposta C01; importador incremental futuro permanece dependência de integração. Correção factual: CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente, conforme seção 20; não reexecutar nem presumir nova auditoria integral.
+**Bloqueios:** nenhum na conclusão documental C02; importador incremental futuro permanece dependência de integração. CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente, conforme seção 20; não reexecutar nem presumir nova auditoria integral.
+
 
 Este estado consolida a etapa B após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
 
