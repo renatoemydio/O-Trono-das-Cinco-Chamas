@@ -224,6 +224,14 @@ Aprovar integralmente C01: inventariar todos os Núcleos ativos e suspensos, cru
 
 Aprovar integralmente C02: arbitragem individual por causas, tempo ficcional, agentes, conhecimento, meios, recursos, impedimentos e dependências; recuperação seletiva e ordenação cronológica. Distinguir avanço, permanência fundamentada, conclusão, interrupção, fracasso e pendência operacional. Não presumir progresso pelo tempo nem congelar agentes pela ausência de Aelar. Preservar regras oficiais, autonomia do jogador, corte temporal, sigilo na apresentação, conciliação de jogo/CP6 e registro no proprietário competente sem duplicidade. Sete operações candidatas; contratos, dimensionamento e homologação posteriores. P026–P027 resolvidas no escopo de proposta. Não executar CP11, alterar ficha, protocolo vigente ou avançar tempo.
 
+### DEL-023 — Contratos e acontecimentos externos (C03)
+
+**Estado:** aprovado pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** C03, seção 22 de DIAGNOSTICO.md, commit 37de5bfe9588714dae19aee35cd1b90deae2ac1c; aceite expresso “Aprovo a C03. Registre a deliberação e conclua a C03.”
+
+Aprovar integralmente a seção 22: acompanhar contratos e compromissos segundo identidade, partes, objeto, condições, prazo, recursos, estado e comunicação, distinguindo celebração, execução, conclusão, aviso, entrega e quitação. Estados candidatos podem coexistir em dimensões distintas; não presumir cumprimento, renegociação, pagamento ou obrigação nova de Aelar. Respeitar delegação expressa, meios reais e fluxo mecânico autorizado. Examinar acontecimentos externos pertinentes independentemente da presença ou interesse imediato do personagem, sem simulação exaustiva de Faerûn; distinguir cânone temporal aplicável, preparação, hipótese e fato arbitrado, ocorrência, testemunho, transmissão e conhecimento. Preservar causas, regras, corte, oportunidade de intervenção, sigilo na apresentação e proprietários documentais; não duplicar CP6, criar cadastro concorrente ou promover automaticamente tarefa a Núcleo. Reutilizar C01/C02; conter dependências indispensáveis sem bloquear trabalho independente. Sete operações candidatas, dimensionamento, integração e homologação posteriores. P028–P029 resolvidas no escopo de proposta. Não executar CP11, alterar ficha ou norma vigente, nem avançar tempo.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
