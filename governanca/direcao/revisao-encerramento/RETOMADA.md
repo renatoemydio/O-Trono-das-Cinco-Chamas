@@ -60,11 +60,11 @@ Evidências anteriores:
 
 **Última microtarefa:** E03 — aprovada, DEL-033; seção 33 de DIAGNOSTICO.md e registro candidato d074f0cbdda5877cb3421f84a582093677f9c072.
 
-**Última microtarefa verificada:** E04 lote 17 — P049, prova de continuidade documental em conversa distinta, publicada e relida em 971561e6a6657ce494a668e144990e4bd74107fd; pendências atualizadas e relidas em c59c4c2326ae7b0b75371bdc4a2dee19a4acf396. Contexto automático declarado; não certifica isolamento absoluto nem modelo/esforço.
+**Última microtarefa verificada:** E04 lote 18 — avaliação delimitada da P048, publicada e relida em a14a8513fd73c4fa35e804fabbe452542952b8e7; PENDENCIAS.md atualizado e relido em 8d992ec7ebbf606f6f20af0c3a6d9c05c3f5e981. P049 já resolvida pelo lote 17; sem repetição. A inspeção localizada reforçou cobertura estrutural, mas não demonstrou execução integral do novo procedimento no Instant.
 
-**Próxima microtarefa:** E04/P048 — avaliação competente das lacunas consolidadas no lote 16 e alcance necessário para conclusão. Não avançar E05 sem deliberação competente.
+**Próxima microtarefa:** deliberação competente sobre a suficiência funcional exigível para encerrar E04/P048. Preservar achados I419/I423, limites de semântica e mídia, normalização candidata e reuso de provas válidas. E05 não liberada; não executar testes técnicos de integração, Histórico, ficha, tempo ou CP11.
 
-**Pendência pertinente à E04:** P048; P049 resolvida no escopo documental.
+**Pendência pertinente à E04:** P048 em análise com parecer delimitado, ainda não resolvida; P049 resolvida no escopo documental.
 
 **Fontes indispensáveis à E04:** PLANEJAMENTO.md, DELIBERACOES.md (DEL-013–033), DIAGNOSTICO.md seções 24–30 e 32–33, candidatos pertinentes, evidências históricas da Sessão 7 e contratos na revisão real.
 
