@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; C01–C02 aprovadas; P001, P003–P011 e P014–P027 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P028–P052 abertas.
+**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; C01–C03 aprovadas; P001, P003–P011 e P014–P029 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P030–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -58,17 +58,17 @@ Evidências anteriores:
 
 
 
-**Última microtarefa:** C02 — aprovada, DEL-022, seção 21 de DIAGNOSTICO.md.
+**Última microtarefa:** C03 — aprovada, DEL-023, seção 22 de DIAGNOSTICO.md.
 
-**Próxima microtarefa:** C03 — contratos e acontecimentos; proposta de tratamento das obrigações e eventos externos.
+**Próxima microtarefa:** C04 — integração do CP11; articulação entre preparação, narração e encerramento.
 
-**Pendências pertinentes à C03:** P028–P029.
+**Pendências pertinentes à C04:** P030–P032 (não duplicar consequências CP6/CP11, integrar continuidade à preparação e narração, preservar oportunidades de intervenção).
 
-**Fontes indispensáveis à C03:** CP11-CONTINUIDADE-TEMPORAL.md, Continuidade-Temporal-V7.2.md, MODELO-PROCESSO.md, registros pertinentes de contratos, compromissos e eventos externos, planejamento e DEL-018,020–022.
+**Fontes indispensáveis à C04:** CP11-CONTINUIDADE-TEMPORAL.md, Continuidade-Temporal-V7.2.md, PROCEDIMENTOS.md, CONDUCAO-ADAPTATIVA.md, HORIZONTE.md, deliberação de condução adaptativa, registros pertinentes CP6/CP9/CP11, planejamento e DEL-018,020–023.
 
-**Limites:** C02 aprovada; DEL-022 em 04acf7da3ebefc127b1ecb3491c4249a53762032, pendências em 03be6db3781e0121982e06c701e4e94e8f25bb38. Proposta publicada em 632b7d5afc6e6ee7daf4f9e6786b36c64d10dc35. C03 proposta publicada e relida na seção 22 de DIAGNOSTICO.md, commit 37de5bfe9588714dae19aee35cd1b90deae2ac1c; P028–P029 aguardam aceite expresso antes de C04. Não implementar, executar CP11, alterar ficha ou avançar tempo. Preservar DEL-013–022 e correção factual da seção 20 sobre SES-000007.
+**Limites:** C03 aprovada; DEL-023 em 04d9dc69e929649becff098c8ecb05a8c90d63cb, pendências em 66f46e178eee572bc93a450533a3c48a0b1dbb10. Proposta publicada em 37de5bfe9588714dae19aee35cd1b90deae2ac1c. C04 aguarda comando de prosseguimento; elaborar proposta sem implementar, executar CP11, alterar ficha ou avançar tempo. Preservar DEL-013–023 e correção factual da seção 20 sobre SES-000007.
 
-**Bloqueios:** nenhum na conclusão documental C02; importador incremental futuro permanece dependência de integração. CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente, conforme seção 20; não reexecutar nem presumir nova auditoria integral.
+**Bloqueios:** nenhum na conclusão documental C03; importador incremental futuro permanece dependência de integração. CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente, conforme seção 20; não reexecutar nem presumir nova auditoria integral.
 
 
 Este estado consolida a etapa B após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
