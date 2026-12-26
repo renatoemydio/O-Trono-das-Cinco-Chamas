@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à B05:** CP6 vigente, distinção CP6/CP11, instrumentos adotados pertinentes, provas CP6 da Sessão 7, planejamento e DEL-015–017.
 
-**Limites:** B04 aprovada expressamente; DEL-017 em a6b0a6dd2c78fd13eaa799b91f8c59e6a770e807, pendências em 6502de49c31ebf4da5e5db7f372ca7d3e2690b20. B05 ainda não executada; elaborar proposta sem implementação, alteração de ficha, regularização CP10 ou avanço temporal. Preservar ordem de apenas anotar alterações.
+**Limites:** B04 aprovada expressamente; DEL-017 em a6b0a6dd2c78fd13eaa799b91f8c59e6a770e807, pendências em 6502de49c31ebf4da5e5db7f372ca7d3e2690b20. Precisão DEL-017 registrada em e3dafe6f7610d2e8239de36a00cf77fcc50ed9fc: CP5 apura XP, sem cálculo obrigatório de progressão. B05 proposta publicada e relida na seção 17 de DIAGNOSTICO.md, commit c9d305b848d078b34c58e86643a4453a0f9b73b7. P019 aguarda deliberação expressa; registrar aceite ou revisão antes de B06. Sem implementação, alteração de ficha, regularização CP10 ou avanço temporal. Preservar ordem de apenas anotar alterações.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
