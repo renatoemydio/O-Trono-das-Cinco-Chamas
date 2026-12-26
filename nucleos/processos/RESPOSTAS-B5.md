@@ -27,3 +27,11 @@ Sem atribuição da ameaça a um alvo e sem ordem, R1, R2 e R3 permanecem condic
 NUC-000002 · respostas condicionadas. Conferidos os destinatários do relato de Iversham, o relato local do reconhecimento em A1 e a audiência na Torre. Unnis conhece o serviço prestado. Mondath recebeu informação de terreno. Khelben recebeu o relato da expedição. Nenhum desses canais entregou ao comando adversário uma identificação da companhia como ameaça nem ordem de perseguição. R1, R2 e R3 não dispõem do gatilho. Não destacar efetivo ou pagar intermediários. Reexaminar quando um destinatário competente receber informação utilizável.
 
 [Registro da revisão temporal](../../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 07
+
+**NUC-000002 · respostas condicionadas até T+144.** A decisão de Mondath sobre volumes e vigias ficou entre os responsáveis presentes. Não identificou a companhia. A orientação de Khelben e a entrega da pedra não forneceram ao comando acesso à conversa. O sinal de Aelar aos companheiros durante a incursão foi local. O transportador recebeu comprovante e pagamento antes da derrota de Zeth; não assistiu à luta. O circuito de esclarecimentos ficou com os responsáveis locais, sem portador desse informe para o comando.
+
+O comando conservou os meios em uso nas frentes locais. Nenhuma ordem R1, R2 ou R3, designação de perseguidor ou custo de intervenção. Não converter a guarda habitual em reação à companhia. Reavaliar quando houver fato identificável recebido por quem possa decidir, distinguindo decisão, transmissão, deslocamento e execução.
+
+[CP11 · intervalo, provas e limites](../../historico/SES-000007/CONTINUIDADE-TEMPORAL-CP11.md)

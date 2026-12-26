@@ -41,3 +41,11 @@ NUC-000003 · prospecção. Os responsáveis pela medição prepararam em separa
 O piloto não mobilizou trabalhadores de fundação. A demonstração de água continua a exigir acesso e observações em dias próprios. Sem evidência de autorização ou de série de aferições, nenhum volume entrou na capacidade disponível. Não renovar os 65.000 PO da prospecção nem imputar nova saída de caixa. Reexaminar o compromisso de transporte e o acesso à água separadamente.
 
 [Registro da revisão temporal](../../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 07
+
+**NUC-000003 · prospecção, sem mobilização até T+144.** Na primeira parte do intervalo, a administração devolveu para cotação apenas a condução do lote de teste. Ao examinar a divisão do risco, a associação manteve o limite na saída da pedreira. Não assumiu com os seus homens a guarda da pedra em trânsito. Sem responsável pelo trecho, a administração retirou o frete em escala da rodada corrente e conservou o pedido de veículo para um só lote. A relação de medição ficou em branco: não há partida, descarga ou perdas a descontar.
+
+O pessoal encarregado da água separou a verificação do consumo já atendido da vazão que poderia sobrar para o piloto. Sem permissão de captação e série de medições, a água continua fora da capacidade demonstrada. Nem o transporte particular em quatro grifos nem a orientação recebida em Waterdeep põem equipamento à disposição da obra. Manter a reserva de prospecção já constituída, sem novo recebimento, despesa ou crédito. O prazo perdido não se recupera contando os dias da viagem como trabalho útil. Próxima decisão: aceitar ou rejeitar a responsabilidade por um trecho medível, independentemente do ensaio de água.
+
+[CP11 · intervalo, provas e limites](../../historico/SES-000007/CONTINUIDADE-TEMPORAL-CP11.md)

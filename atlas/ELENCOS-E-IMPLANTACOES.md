@@ -407,3 +407,13 @@ Mulas 2, MM280: 3d8+9, 22PV, CA13/toque10/desprevenida12, Inic+1, 9m, BBA+2/agar
 | Elsbeth | Recebeu Tavin em casa, ofereceu o posto e recebeu de Aelar o complemento da reserva em privado. Não lhe atribuir a leitura do dossiê, ciência das demais conversas ou comunicação a terceiros. |
 
 O relato de Marda e os documentos chegaram ao acolhimento. Não há prova de circulação geral da notícia, comunicação automática a Khelben ou ciência do endereço de Tavin pelos fornecedores. Cotejar [custódia e processos](../nucleos/PROCESSOS-DA-CAMPANHA.md), [Solar](AGUAS-PROFUNDAS.md) e [companhia](entidades/P01-OSSINGTON-ESTADO.md).
+
+## Revisão temporal da Sessão 07
+
+**Mestre · entre a última revisão e as 8h, sem ciência automática da companhia.**
+
+- **Templo.** Com os livros de consulta já separados, Strubben e Freton passaram duas tardes da primeira dezena de Nightal lendo em voz alta para Udalaag os títulos e os começos dos textos em melhor estado. Savisoll manteve os outros protegidos. Udalaag pediu que lhe indicassem o lugar do leitor pela voz antes de trocar de banco. A rotina permitiu uma segunda consulta sem mover o restante. Não é escola aberta, restituição da vista, transcrição dos livros ou visita cumprida.
+- **Depois da entrega dos esquifes em 22.** Marda priorizou a conservação e o atendimento dos enfermos. No tempo entre a entrega e o repouso, separou os apontamentos por remessa. Pediu a Oren, diante de Rahm, que indicasse em que campo registrava o recebimento. Ele indicou a coluna dos sinais de carga, não atestou a identidade dos mortos. Rahm conservou os dois apontamentos separados. A diligência não exigiu abrir a oficina, deslocar pacientes ou usar magia. Não há reconhecimento familiar, sepultura definitiva, transmissão à cidade, acerto do aluguel ou decisão de culpa. Permanece com Marda a procura pelos parentes.
+- **Limites.** Distinguir a informação de quem recebeu o carregamento daquela de quem viu a luta. A viagem de Tavin não foi feita pela estrada. Os fornecedores não viram o destino do deslocamento mágico. Não lhes atribuir o endereço do Solar. Acolhimento e emprego no Solar não significam acesso aos documentos locais. [Busca e custódia](../aventuras/secundarias/S11.md#revisão-temporal-da-sessão-07).
+
+[CP11 · intervalo, provas e limites](../historico/SES-000007/CONTINUIDADE-TEMPORAL-CP11.md)

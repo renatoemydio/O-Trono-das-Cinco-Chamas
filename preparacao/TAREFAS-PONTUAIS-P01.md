@@ -116,3 +116,11 @@ Baixar como cumpridas, sem nova execução, a entrega da carta, o acolhimento do
 Para Meron, separar o controle de disponibilidade em Secomber do movimento em Iversham. Para o grifo e as despesas da casa, usar o Atlas urbano. Sem novo registro de posse, cobrança ou entrega independente nestas tarefas.
 
 [Registro da revisão temporal](../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 07
+
+**Depois da companhia deixar a sala.** A [remessa local](../nucleos/processos/P01-OSSINGTON.md#revisão-temporal-da-sessão-07) resolveu o transporte pequeno examinado na revisão anterior. Meron tem notícia de recebimento, não uma encomenda nova de Nab. O relatório oral não é outra carta do carreteiro. Verificar o que efetivamente restar antes de prometer nova carga. Não repetir a audiência, o pagamento do serviço ou o retorno de papéis. Os livros sob guarda não foram enviados ao Solar.
+
+A nova residência substituiu a antiga como endereço para avisos, não como local de guarda das provas da aldeia. [Oficinas e salários](../atlas/AGUAS-PROFUNDAS.md#revisão-temporal-da-sessão-07) já revistos. Khelben orientou Aelar; não o comprometeu com o memorial, a tarefa de Lethra ou nova tentativa de adivinhação. Não atribuir envio a quem recebeu um meio de contato. A visita prometida permanece sem data. Os cavalos continuam na conta separada de [P05](../aventuras/primarias/P05.md#revisão-temporal-da-sessão-07); a presença dos grifos não quita a guarda.
+
+[CP11 · intervalo, provas e limites](../historico/SES-000007/CONTINUIDADE-TEMPORAL-CP11.md)

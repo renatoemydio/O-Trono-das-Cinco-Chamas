@@ -129,3 +129,9 @@ Em 26/12/2026, à pergunta “Você aprova o CP9 e autoriza a apresentação da 
 Corte [I-000447](OCORRENCIAS.md#i-000447) / T-002615, 23 de Nightal de 1372 CV, 8h. Preservado o [marco do CP9](MARCO-RETOMADA-CP9.md). Aelar é o único vínculo individual. Consolidação documental parcial, revisão 280 como prova do corte, sem certificar saldo atual. Mantidas as ressalvas de CP4, CP5 e CP8. A revisão 07-X01 não foi lançada. Ler e continuar o [mesmo bloco de notas](../BLOCO-DE-NOTAS-FICHA.md) na retomada e durante a próxima sessão, sem transferir nada às fichas até ordem específica.
 
 [Recibo da operação documental](../../controle/operacoes/recibos/965efbebb61686ccbbf05f7e907dbcfd603f5ff37cd35dbe86e0d9135c9906db.json). **CP11 pendente de autorização própria posterior.** Sem reaplicar consequências, avançar o relógio ou abrir a Sessão 8.
+
+## CP11 · Continuidade temporal
+
+**Sessão encerrada com as ressalvas do [CP10](RECIBO-ENCERRAMENTO-CP10.md) e [CP11 concluído](CONTINUIDADE-TEMPORAL-CP11.md).** Após o aceite final, a publicação e a releitura do recibo efetivo, Renato declarou **“CP11 está autorizado”**. Essa manifestação posterior é a autorização própria. Preservar a indicação anterior como histórico, não como estado vigente.
+
+Mantido o [marco do CP9](MARCO-RETOMADA-CP9.md) · I-000447 / T-002615. 23 de Nightal de 1372 CV, 8h. Nenhum efeito do CP6 repetido. Fichas sem escrita e [bloco permanente](../BLOCO-DE-NOTAS-FICHA.md) a continuar na próxima sessão até ordem própria de correção. Revisão registrada, [preparação localizada](../../preparacao/ENCAMINHAMENTO-CONTINUIDADE-SES-000007.md) pendente. Nenhum preparo executado por este ato, nenhum minuto adicional e nenhuma abertura da Sessão 8. [Recibo documental](../../controle/operacoes/recibos/02b50039c9e6f13f2b1ef648e49083993ea6a83912f4f8d70b8c80665f043280.json).

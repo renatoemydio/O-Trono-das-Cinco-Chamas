@@ -156,3 +156,17 @@ O salário de 63 PO da competência iniciada em 21 Uktar foi conferido e quitado
 Na conversa privada, Elsbeth confirmou as 100 PO intactas. Recebeu mais 900 PO de Aelar para a reserva doméstica de **1.000 PO**. Este é o resultado da entrega, não renda mensal, segunda transferência nem saldo das moedas de Aelar. O débito de 900 PO consta da [operação anterior](../historico/SES-000007/CONFERENCIA-FICHA-CP4.md). Não descontar a mesma causa de novo. O contato para avisos das oficinas continua sendo Elsbeth.
 
 Escopo: complementa a quinzena registrada acima. Não mexe no título, nos pagamentos, no contrato dos anéis ou no estado de produção da estatueta. Comunicação ou entrega posterior exige ato efetivo.
+
+## Revisão temporal da Sessão 07
+
+**Prazos independentes até 23 de Nightal, 8h.** Passou um dia intercalar depois de 30 de Uktar. O prazo dos anéis já descontava a parte da quinzena posterior ao aceite. Entre o balanço da véspera da partida em 13 e a manhã de 23 há onze viradas de data, não outra quinzena. Conferir o contrato e o [CP6](../historico/SES-000007/CONSEQUENCIAS-CP6.md) antes de considerar aviso, entrega ou pagamento.
+
+| Responsável | Trabalho no intervalo | Estado no corte |
+|---|---|---|
+| Faeron | Durante a ausência da companhia, reservou janelas de bancada separadas para os quatro exemplares. Mandou referir os avisos ao Solar, não ao imóvel vendido. | Dos cerca de 108 dias ao fim da quinzena restam aproximadamente 97 de referência. Não transformar a estimativa em dias produtivos comprovados. Nenhuma peça entregue ou etapa mecânica concedida; 100.000 PO só na entrega. |
+| Artífice da segunda estatueta | Manteve a peça na sequência de trabalho anterior. Não a substituiu por um dos animais adquiridos. | Do sinal de 21 de Uktar ao corte: 9 viradas até 30, uma para a Festa da Lua e 23 até hoje. São 33 de 94 dias estimados, cerca de 61 por correr. Sem reinício, aviso de conclusão ou saldo de 47.000 PO vencido. |
+| Elsbeth | Durante a viagem, tirou o endereço antigo da relação usada para os avisos e separou os registros da casa dos papéis pessoais. Na tarde de 22 mostrou a Tavin onde organizar os recados de serviço, sem lhe entregar as chaves ou a reserva. | A disponibilização de trabalho não fixa salário. A folha dos quatro primeiros empregados, iniciada em 21 de Uktar, foi paga, assim como o primeiro mês dos dois tratadores. Não venceu outra mensalidade entre esses fatos e o corte. A reserva conferida em 22 não constitui fonte automática de pagamento. |
+
+As duas oficinas são independentes. Não presumir que Aelar recebeu informe por estar em contato com a Torre. Não acrescentar despesa, salário, alteração de inventário nem mensagem retroativa. A antiga relação de moradores não equivale à folha de pagamento. A via de Mhaere para Maith continuou disponível durante a mudança; a Guarda não teve identificação suficiente para convocá-la. A conferência dos manuscritos com Khelben não forneceu notícia da intervenção distante. O sinal dado aos companheiros em Boareskyr não é uma mensagem recebida na Torre.
+
+[CP11 · intervalo, provas e limites](../historico/SES-000007/CONTINUIDADE-TEMPORAL-CP11.md)

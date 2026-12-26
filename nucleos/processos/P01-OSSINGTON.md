@@ -145,3 +145,11 @@ Meron manteve a prioridade do alimento para o primeiro transporte pequeno. Pediu
 Yellis e Zarn isolaram para nova conferência as afirmações sem testemunha direta, preservando os originais. Selarn conservou o posto e Arven a proteção dos moradores. A separação dos bens de Murdows não equivale a decisão sobre Henwen. A ausência de identificação do vrock na audiência é compatível com a vigia de Vesley e a evasão do Cuco. A conversa em casa não chegou a Lethra, aos Observadores ou ao hobyah. Nenhum motivo novo para procurar Saithnar.
 
 [Registro da revisão temporal](../../historico/SES-000006/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Revisão temporal da Sessão 07
+
+**NUC-000003 · C09, depois da ordem de separar as promessas do disponível.** Meron utilizou a capacidade pequena já em exame para um carregamento de mantimento que tinha em mãos. Em 3 de Nightal o portador saiu de Secomber com alimento, sem carga de obra ou correspondência da companhia. Distribuiu os cerca de 50 km por três dias de marcha e chegou no dia 5. Arven recebeu o lote e reservou a parte de uso imediato antes de chamar gente para reparos. O portador regressou de 6 a 8 e disse a Meron que a entrega fora aceita. A distância e as três jornadas por sentido vêm do [percurso conferido](#revisão-temporal-da-sessão-04). O portador seguiu com o pequeno volume que ele mesmo podia carregar, sem retirar um dos quatro guardas da torre. Arbitragem fora de cena; não atribuir quantidade, preço, venda ou crédito novo. Foi uma remessa, não uma linha regular. O posto não pode mais prometer a mesma carga.
+
+Yellis e Zarn concluíram a separação do material de segunda mão. Selarn reteve os nomes sem dupla confirmação em vez de remetê-los como autores identificados. Arven não dispôs dos bens separados. Lethra manteve a guarda dos textos. Vesley submeteu as voltas dos seus à conferência no posto. O Cuco evitou o trecho observado; sem encontro, captura ou retomada da operação de Dyson. A notícia de recebimento chegou ao remetente, não a Waterdeep ou à expedição. Rever pelo consumo local, novo carregamento ou testemunha independente. [Tarefas](../../preparacao/TAREFAS-PONTUAIS-P01.md#revisão-temporal-da-sessão-07).
+
+[CP11 · intervalo, provas e limites](../../historico/SES-000007/CONTINUIDADE-TEMPORAL-CP11.md)
