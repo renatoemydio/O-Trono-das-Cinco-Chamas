@@ -80,7 +80,7 @@
 |---|---|---|
 |P045|Consolidar as deliberações aprovadas|E01|
 |P046|Identificar e atualizar os instrumentos operacionais afetados|E02|
-|P047|Implementar as funcionalidades autorizadas na Ficha 2.0|E03|
+|P047|Consolidar registro documental das alterações mecânicas e entrega ao jogador, sem interface técnica|E03|
 |P048|Executar teste retrospectivo de encerramento no Instant|E04|
 |P049|Verificar a continuidade entre conversas independentes|E04|
 |P050|Auditar a integridade narrativa, mecânica e documental|E05|
@@ -135,7 +135,7 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P044|Resolvida no escopo de proposta|DEL-029; implementação e homologação pendentes.|
 |P045|Resolvida|DEL-030; especificação definitiva aprovada, implementação e homologação pendentes.|
 |P046|Resolvida no escopo documental candidato|DEL-031; seis instrumentos verificados; normalização, homologação e adoção pendentes.|
-|P047–P052|Abertas|Próxima E03. Preservar DEL-013–031.|
+|P047–P052|Abertas|E03 redimensionada por DEL-032; integração técnica diferida.|
 
 Evidências das publicações já verificadas:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
@@ -179,3 +179,6 @@ O RETOMADA.md deverá indicar a próxima microtarefa e referenciar somente as pe
 Este documento não constitui autorização de implementação nem altera os procedimentos vigentes da campanha.
 
 B01 aprovada expressamente e registrada na DEL-014, commit cf6f873908ace4f3cda12acf9ec33808f7666bc3. P014 e P015 resolvidas no escopo de proposta.
+
+
+DEL-032 — Redimensionamento da E03 (26/12/2026). Por determinação expressa do jogador, prevalente sobre DEL-027/030/031 no escopo técnico: E03 limita-se à consolidação documental das alterações mecânicas CP4/CP5, XP adquirido sem progressão obrigatória, identificação de alterações aplicadas, não aplicadas e pendentes, continuidade cumulativa e entrega de documento recuperável ao jogador. Não definir formato de intercâmbio, estudar interface, desenvolver produtor, importador, exportador, motor ou testar integração. Toda importação/exportação, inclusive estudo dos arquivos existentes e recepção pelo motor de arquivo exportado com alterações parciais, fica diferida à frente própria. Código Python, testes e contrato anteriores são experimentais, não adotados, não executar e não constituem requisito ou bloqueio de E03–E05. Preservar histórico, ficha e normas vigentes. P047 permanece aberta apenas para consolidação documental e verificação dos candidatos; P012–P013 diferidas.
