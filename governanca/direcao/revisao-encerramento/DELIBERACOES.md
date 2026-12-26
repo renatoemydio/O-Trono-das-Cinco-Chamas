@@ -146,6 +146,14 @@ O desenvolvimento da importação e exportação integral da ficha e da importa�
 
 A eventual exportação integral anexada à conversa de abertura como retrato da ficha é apenas ideia futura, não investigar nem implementar agora. Não alterar ficha, Gerador ou protocolo vigente. A04 fica delimitada ao diagnóstico já realizado e ao requisito de exportação incremental do encerramento; aprofundamento técnico da importação/exportação integral fica diferido. Preservar a ordem vigente de apenas anotar alterações até autorização expressa.
 
+### DEL-014 — Redesenho de CP1 e CP2
+
+**Estado:** aprovado pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** B01, seção 13 de DIAGNOSTICO.md, commit 89993dff925bfea45fdde89c5e824d98c36ae983; aceite expresso “Está aprovado.”
+
+Preservar CP1 como importação e preservação do original imutável, CP2 como identificação T das mensagens e CP3 como identificação I dos acontecimentos relevantes. A aprovação altera o método proposto, não a natureza dos registros. Adotar como direção de redesenho indexação predominantemente determinística, processamento segmentado, cobertura verificável, preservação da ordem física e autoria, conciliação de reimportações e tratamento explícito de anomalias. CP3 conserva interpretação narrativa e causal. Preservar aceites sequenciais. Quantidade definitiva de microtarefas, dimensionamento, contratos e implementação dependem das etapas próprias. P014 e P015 resolvidas no escopo de proposta; não homologadas tecnicamente. Não alterar protocolo vigente, ficha ou sessão.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
