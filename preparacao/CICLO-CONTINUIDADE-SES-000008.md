@@ -55,3 +55,11 @@ A [composição no corte](../atlas/entidades/P01-OSSINGTON-ESTADO.md) permite co
 ## P4.1 — Implantação e reentrada
 
 [Suporte físico no Atlas](../atlas/regioes/SUL.md#continuidade-da-sessão-07--referência-para-o-voo). Casa, ponte, margem, orientação prévia, duas faces do curso, alternativa de retorno e orientação no destino conciliadas com IV-09/01–03 e IV-11/02,04,05. Base cartográfica regional não mede automaticamente a diagonal. O ponto de retorno local deriva da transcrição; o setor tático novo é adaptação condicional. A companhia tem como objetivo Ninho Verde, não uma escala contratada. Não localizar por decreto o pai de Tae, o aliado de Iversham ou qualquer pista sob a projeção do voo. Sem revisão do marco ou adjudicação.
+
+### Conferência do P4.1
+
+[revisão b87521f94](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/b87521f947958aa5391287b33239b322fb2fe0e9) e [recibo](../controle/operacoes/recibos/ee083595eab7fab556fee3ebb82af8d8bed08e14bb135c532519b26323ac2d71.json), pai, árvore, documentos e recibo relidos sem divergência. Os quatro centros testados estão dentro do recorte e separados. A frente do voo e as margens não dependem de ter atravessado a ponte. A linha de escala está condicionada à recuperação de marcos, não é um atalho.
+
+## P4.2 — Trânsito contextual e causas
+
+[Repertório por exposição](../aventuras/ENCONTROS-CONTEXTUAIS.md#ap-após-a-sessão-07--viagem-aérea-no-sul-e-pousos) integrado ao §2 original. Causalidade primeiro. Coluna aérea para a atividade efetiva, solo nas paradas, sem dupla incidência ou encontro marcado. Os resultados têm contrainteresse, forma de aproximação, limite de conhecimento e possibilidade de indiferença. Não são uma substituição de notícia causal ou uma nova secundária. Em pouso urbano efetivo, a pessoa disponível pode ser o responsável pela carga, quem organiza o trânsito ou alguém à procura de local de descanso, não a autoridade certa por construção. Antes de assumir risco hostil consultar o bloco e o espaço. Fontes: LM3.5 pp. 20, 93–98, MM3.5 Grifo e Hipogrifo e [pedido de ritmo](../historico/SES-000007/transcricoes/cp1-01/original.md#L3843-L3848). Teste de separação: um vigia elevado pode ver deslocamento sem ouvir fala; sob nuvem sem visada, gesto no solo não se transmite. Hipogrifo isolado, se existir, não é a repetição da ação da revoada.
