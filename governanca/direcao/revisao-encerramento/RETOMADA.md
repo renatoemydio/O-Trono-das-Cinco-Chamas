@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à B04:** CP5 vigente, Consolidação-da-Ficha-por-Sessao.md, DEL-013, DEL-015, DEL-016, provas pertinentes CP5 e revisão XP da Sessão 7, regras oficiais e RC adotadas pertinentes.
 
-**Limites:** B03 aprovada expressamente; DEL-016 em 69934e28d9bf786e8164497d59ca66b6a29dff44, pendências em 1e91d34a7277bb0fc1d1d5f9424031f41d0286cc. B04 ainda não executada; elaborar proposta, sem implementação, alteração de ficha, regularização CP10 ou avanço temporal. Preservar ordem de apenas anotar alterações.
+**Limites:** B03 aprovada expressamente; DEL-016 em 69934e28d9bf786e8164497d59ca66b6a29dff44, pendências em 1e91d34a7277bb0fc1d1d5f9424031f41d0286cc. B04 proposta publicada e relida na seção 16 de DIAGNOSTICO.md, commit 24c877db5c8b1b1d5eb1f7976ad5b9368385f0b8. P018 aguarda deliberação expressa; registrar aceite ou revisão antes de B05. Sem implementação, alteração de ficha, regularização CP10 ou avanço temporal. Preservar ordem de apenas anotar alterações.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
