@@ -75,3 +75,11 @@ Renato aprovou o CP4 com as ressalvas e determinou o registro de todas as altera
 **Na retomada:** ler e continuar o [mesmo bloco de notas](../BLOCO-DE-NOTAS-FICHA.md) antes de qualquer decisão mecânica pertinente. Levar a referência e os IDs em aberto para o marco de continuidade, o recibo e a abertura futura, quando esses atos forem autorizados. A suspensão persiste até ordem própria de correção. Não publicar efeitos em ficha nem lançar XP, mesmo com aceite de uma etapa documental.
 
 [CP5 · apuração para aceite](CONCILIACAO-FICHA-CP5.md). Proposta de 3.180 XP para Aelar, incluindo referência de ND sujeita a validação; não aplicada. Companheiros e recursos anotados, sem edição de ficha ou bloco mecânico. A sessão permanece aberta para encerramento no corte I-000447 / T-002615. Aguarda aceite expresso do CP5. CP6 não iniciado. Sem nova sessão, CP11 ou passagem de tempo.
+
+## Aceite do CP5 e CP6 documental
+
+Renato respondeu **“Aprovado”** à apresentação do CP5 com ressalva e ao pedido de autorização do CP6 sem alterar fichas. Aceite registrado na sequência do CP4. [Consequências e proprietários](CONSEQUENCIAS-CP6.md) · [bloco permanente](../BLOCO-DE-NOTAS-FICHA.md) · [prova do intervalo](OCORRENCIAS.md).
+
+O CP6 cobre I-000389–447. A conferência no registro próprio do encontro identificou ND 17, em lugar do ND 13 usado como referência substituível no [CP5 aceito](CONCILIACAO-FICHA-CP5.md). A proposta de 3.180 XP e os demais resultados dependentes não são aplicáveis sem nova arbitragem da parcela de encontro. Preservar separadamente a parcela de história aceita, sem crédito. Ver 07-X01. Nenhuma ficha ou bloco estatístico alterado; revisão 280 como última prova mecânica, não como nova leitura. A regra de somente anotar continua na próxima sessão até autorização específica para corrigir.
+
+CP6 registrado, aguardando aceite. A sessão continua em encerramento no corte I-000447 / T-002615, 23 de Nightal de 1372 CV, 8h. A referência anterior de preparação foi ultrapassada na própria transcrição. Sem CP7, sem CP11, sem abertura de outra sessão ou avanço de tempo.
