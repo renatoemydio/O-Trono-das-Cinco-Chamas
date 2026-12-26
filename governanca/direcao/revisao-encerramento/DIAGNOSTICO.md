@@ -208,3 +208,30 @@ O recibo `controle/operacoes/recibos/26cbd63b6fb0d0890f5f5f756e95139cb15b60eadbd
 - **Próxima microtarefa após publicação verificada:** A02 — examinar o encerramento real da Sessão 7 (P008–P009), recuperar somente Histórico, provas e normas pertinentes, distinguir o que foi efetivamente escrito e relido do que permanece pendente, sem reexecutar efeitos ou iniciar sessão.
 
 **Referências recuperáveis:** `governanca/atos/decisao-calendario-encerramento-2026-12-07.md`; `governanca/MANIFESTO-ADOTADOS.md`; quatro instrumentos listados acima; commit `fc61af57cf1e9f344243d7db3f85d26a43c29335`; recibo de 17/12/2026 citado; registros desta frente em `governanca/direcao/revisao-encerramento/`. A publicação e a releitura deste diagnóstico constituem a prova documental de conclusão da A01.
+
+## 10. Resultado da A02 — Diagnóstico retrospectivo da Sessão 7 (26/12/2026)
+
+Escopo: P008 e P009. Investigação documental, sem reexecutar checkpoints ou efeitos. Base examinada: ff2f1d06022b99ef09301f3f952b00b24444e66b.
+
+### 10.1. Evidências e estado
+Fontes: historico/SES-000007/SESSAO.md, CONFERENCIA-FICHA-CP4.md, CONCILIACAO-FICHA-CP5.md, CONSEQUENCIAS-CP6.md, COPIA-CP7.md, AUDITORIA-CP8.md, MARCO-RETOMADA-CP9.md, PROPOSTA-RECIBO-CP10.md e árvore integral de main sem truncamento. As métricas abaixo são registradas nessas fontes; não representam uma nova auditoria byte a byte do original ou do ZIP.
+- CP1–CP9 executados e aceitos, com ressalvas registradas. CP4: oito correções em uma operação 279 → 280, anterior à ordem de somente anotar. Não repetir ou desfazer.
+- CP10: proposta publicada, registro oficial ainda em encerramento. A árvore integral não apresenta o recibo definitivo no caminho esperado; não se comprovou fechamento efetivo. Aceites de chat não substituem gravação e releitura. Tratar eventual regularização em ato separado, não nesta revisão.
+- CP11: não comprovado nem autorizado nesta frente; não iniciar sessão seguinte.
+- Original: 363.846 bytes; 425 mensagens (213 jogador, 212 Mestre); 59 ocorrências; 431 referências T; 485 páginas de identidade incluindo sessão. 22 inversões adjacentes de timestamp e dois prompts semelhantes preservados sem duplicar ações. 19 referências a imagens, 14 de anexos; bytes externos não demonstrados.
+- CP7: ZIP de 1.445.172 bytes, 818 entradas (816 arquivos de origem, guia e manifesto), 15 atos e 2.210 referências. CP8: 16 atos, 818 caminhos distintos auditados. A cópia tem corte finito, não contém atos posteriores nem restaura ficha.
+- Ficha: base 254 descomprimida 6.231.011 bytes; revisão 280 descomprimida 6.401.417 bytes; 98 registros ativos conferidos. Provas históricas, não saldo atual.
+
+### 10.2. Dificuldades e redundâncias
+1. Volume de transcrição e identidades: candidato a processamento segmentado, preservando ordem física, hashes, vínculos e causalidade.
+2. CP7 e CP8 repetem verificações de integridade, identidades, referências e ZIP. A sobreposição é demonstrada; não se presume dispensável a auditoria independente. Investigar reutilização de provas e verificações determinísticas.
+3. CP5 usou referência ND 13 em vez do ND 17 da unidade do encontro. CP6 detectou a divergência; revisão 07-X01 aprovada para anotação: 6.060 XP (5.760 encontro em grupo de cinco, 300 história), substituindo 3.180. Nada lançado; não somar nem aplicar diferença. Arbitragem excepcional não é regra geral. Recuperar fonte primária antes de calcular.
+4. Apuração, validação, autorização e aplicação mecânica devem ser distinguíveis. Ordem do jogador de somente anotar permanece inclusive na próxima sessão; bloco historico/BLOCO-DE-NOTAS-FICHA.md não constitui ficha paralela.
+5. Recuperação cumulativa de fontes em CP posteriores: risco de contexto; não há medição de tokens ou tempo nesta A02. Reutilização seletiva a investigar na A03.
+6. Transição aceite/gravação/releitura: CP10 proposto não é fechamento efetivo. Preservar aceites e prova de publicação.
+7. Preservação de mídia: integridade do Markdown não comprova bytes de anexos; registrar alcance sem inventar completude.
+8. Estados mecânicos extensos: investigar leitura seletiva e processamento externo determinístico, sem alterar autoridade da Ficha 2.0.
+
+### 10.3. Conclusão e limites
+Prioridades diagnósticas: segmentação, resultados intermediários verificáveis, separação de apuração e aplicação, automatização de verificações determinísticas e persistência imediata. Preservar auditoria independente, aceites, gravação e releitura, sigilo narrativo e separação CP6/CP11. Complexidade qualitativa: CP1, CP6 e CP7 alta; CP2–CP5 e CP8 muito alta; CP9–CP10 moderada; CP11 não avaliada nesta sessão. Não são medições de desempenho nem propostas aprovadas.
+P008 e P009 investigadas; resolução condicionada à publicação e releitura. Próxima A03 (P010–P011): gargalos de contexto/processamento e critérios de dimensionamento, usando evidências A01/A02 e testes delimitados quando pertinentes. Não iniciar A04, implementar mudanças, regularizar CP10, alterar ficha ou avançar tempo.
