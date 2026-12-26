@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à D04:** PLANEJAMENTO.md, DIAGNOSTICO.md (B07, D01–D03), DELIBERACOES.md (DEL-012–027), PENDENCIAS.md, PROCEDIMENTOS.md, ENCERRAMENTO-CP1-CP10.md, CP11-CONTINUIDADE-TEMPORAL.md, Arquitetura V2.2 e Contratos Operacionais V2, provas pertinentes de falhas e aceites.
 
-**Limites:** DEL-027 em ac0ace266a7091821cdf591de061e750d4a1c44c; pendências em 38dcf8155c4b4a1f7d0797b96cd687ed7f678aa2; proposta em 211a35faaee1085b8f1818413e0d16184d09cda9. D04 aguarda comando de prosseguimento. Preservar DEL-013–027 e correção factual da seção 20 sobre SES-000007. Não implementar importador, aplicar efeitos, alterar ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; simplificação DEL-026 ainda não adotada.
+**Limites:** DEL-027 em ac0ace266a7091821cdf591de061e750d4a1c44c; pendências em 38dcf8155c4b4a1f7d0797b96cd687ed7f678aa2; proposta em 211a35faaee1085b8f1818413e0d16184d09cda9. D04 proposta publicada e relida na seção 27 de DIAGNOSTICO.md, commit 64fda7c90802dca5d7431c088a2819df8bd91bb0; P042–P043 aguardam aceite antes de D05. Preservar DEL-013–027 e correção factual da seção 20 sobre SES-000007. Não implementar importador, aplicar efeitos, alterar ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; simplificação DEL-026 ainda não adotada.
 
 **Bloqueios:** nenhum na conclusão documental D03; importador incremental (P012–P013 diferidas) e homologação no Instant permanecem dependências futuras.
 
