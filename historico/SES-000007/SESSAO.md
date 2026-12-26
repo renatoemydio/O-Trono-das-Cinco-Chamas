@@ -105,3 +105,11 @@ Em 26/12/2026, à pergunta “Você aprova o CP6 e autoriza prosseguir para o CP
 Em 26/12/2026, à pergunta “Você aprova o CP7 e autoriza o CP8, para auditar as provas, as dependências e o sigilo do encerramento, sem alterar fichas?”, Renato respondeu **“Aprovado”**. Aceite do [CP7 documental](COPIA-CP7.md) e autorização do CP8, sem edição mecânica. O corte da cópia não muda.
 
 [CP8 · auditoria](AUDITORIA-CP8.md) conferida com ressalvas documentais. Preservados I-000447 / T-002615, 23 de Nightal de 1372 CV, 8h, e o [bloco cumulativo](../BLOCO-DE-NOTAS-FICHA.md) para a próxima sessão. A revisão 280 é prova do corte, não uma nova consulta. A ordem de apenas anotar permanece até autorização própria de edição, inclusive na retomada e durante a próxima sessão. Sem aplicação de 07-X01, repetição de correções, avanço do tempo ou abertura de sessão. **CP7 aceito; CP8 aguarda aceite.** Sem CP9, recibo efetivo ou CP11.
+
+## Aceite do CP8 e marco documental do CP9
+
+Em 26/12/2026, à pergunta “Você aprova o CP8 e autoriza o CP9 para registrar o ponto de retomada, a continuidade e as pendências, sem alterar fichas, avançar o tempo ou iniciar a Sessão 8?”, Renato respondeu **“Aprovado”**. [CP8 aceito com suas ressalvas](AUDITORIA-CP8.md) · [prova da publicação do CP8](../../controle/operacoes/recibos/98e7599338d3f8ea000aca7be7ec4858d85739b856d8016f013d5386b2cb90c2.json) · [marco do CP9](MARCO-RETOMADA-CP9.md) · [recibo de publicação do CP9](../../controle/operacoes/recibos/ba7e17fea426b64f10ce3434f5cd36ad2beaf14629b36bda35386bea8801bc0f.json).
+
+**Corte preservado:** I-000447 / T-002615. 23 de Nightal de 1372 CV, 8h. Voo já iniciado. A última cena prevalece sobre o repasse de preparação de 21 de Nightal. Nenhum tempo adicional, destino imposto ou efeito executado. O [Horizonte](../../preparacao/HORIZONTE.md#sessão-07--continuidade-do-cp9) remete a este corte. Na retomada e durante a próxima sessão, manter e continuar o [mesmo bloco de notas](../BLOCO-DE-NOTAS-FICHA.md). A revisão 280 é prova histórica; 07-X01 é somente anotação. Sem nova leitura, lançamento, edição de ficha ou de bloco mecânico.
+
+**CP8 aceito; CP9 aguarda aceite.** Não houve fechamento efetivo. A próxima etapa, se autorizada, é a proposta de recibo do CP10. Sem CP11, preparação nova ou abertura de outra sessão.

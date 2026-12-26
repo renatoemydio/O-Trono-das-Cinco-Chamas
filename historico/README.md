@@ -14,4 +14,4 @@ Sessões, transcrições importadas e referências aos acontecimentos comprovado
 | [SES-000004](SES-000004/SESSAO.md) | Encerrada, com CP11 concluído |
 | [SES-000005](SES-000005/SESSAO.md) | [Encerrada](SES-000005/RECIBO-ENCERRAMENTO-CP10.md), com CP11 concluído |
 | [SES-000006](SES-000006/SESSAO.md) | [Encerrada](SES-000006/RECIBO-ENCERRAMENTO-CP10.md), com [CP11 concluído](SES-000006/CONTINUIDADE-TEMPORAL-CP11.md) |
-| [SES-000007](SES-000007/SESSAO.md) | [CP7 documental](SES-000007/COPIA-CP7.md) aceito · [CP8](SES-000007/AUDITORIA-CP8.md) aguarda aceite |
+| [SES-000007](SES-000007/SESSAO.md) | [CP8](SES-000007/AUDITORIA-CP8.md) aceito com ressalvas · [CP9](SES-000007/MARCO-RETOMADA-CP9.md) aguarda aceite |
