@@ -60,13 +60,13 @@ Evidências anteriores:
 
 **Última microtarefa:** E03 — aprovada, DEL-033; seção 33 de DIAGNOSTICO.md e registro candidato d074f0cbdda5877cb3421f84a582093677f9c072.
 
-**Próxima microtarefa:** E04 — teste retrospectivo controlado do protocolo candidato no Instant.
+**Próxima microtarefa:** E04 parcial — lotes 1–2 publicados e relidos em candidatos/E04-TESTE-RETROSPECTIVO.md, commit 4273f4924f4ae6bac8d839d66b116ac3c89f0348. Retomar lote 3: cobertura causal e conciliação CP4–11; casos adversariais e P049 independente ainda pendentes.
 
 **Pendências pertinentes à E04:** P048–P049.
 
 **Fontes indispensáveis à E04:** PLANEJAMENTO.md, DELIBERACOES.md (DEL-013–033), DIAGNOSTICO.md seções 24–30 e 32–33, candidatos pertinentes, evidências históricas da Sessão 7 e contratos na revisão real.
 
-**Limites:** DEL-033 em 6e3599e3fc6e9d6af6177aa7dfa0957bea8c95f5; pendências em fce4b9142e733ea3c1bdd318f4e450ba32ddcc23; E04 aguarda comando. Teste retrospectivo em leitura ou dados fictícios, sem reexecutar sessão histórica, CP11 real ou alterar ficha, Gerador, normas vigentes ou tempo. Demonstrar cobertura, persistência, retomada independente e falhas com provas reais; não presumir capacidade. DEL-032 exclui integralmente integração técnica e código experimental. DEL-012 excepcional; DEL-026 ainda não adotada.
+**Limites:** DEL-033 em 6e3599e3fc6e9d6af6177aa7dfa0957bea8c95f5; pendências em fce4b9142e733ea3c1bdd318f4e450ba32ddcc23; E04 autorizada e em execução. Teste retrospectivo em leitura ou dados fictícios, sem reexecutar sessão histórica, CP11 real ou alterar ficha, Gerador, normas vigentes ou tempo. Demonstrar cobertura, persistência, retomada independente e falhas com provas reais; não presumir capacidade. DEL-032 exclui integralmente integração técnica e código experimental. DEL-012 excepcional; DEL-026 ainda não adotada.
 
 **Bloqueios:** nenhum na conclusão documental E03; normalização final e homologação no Instant permanecem pendentes.
 
