@@ -67,7 +67,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à B02:** CP3 do instrumento vigente, diagnóstico, DEL-014, planejamento e provas pertinentes de ocorrências da Sessão 7.
 
-**Limites:** B01 aprovada expressamente; DEL-014 em cf6f873908ace4f3cda12acf9ec33808f7666bc3, pendências em 22b221a414043d2b63c87654b6215f3c047e93e2. B02 ainda não executada; elaborar proposta, sem implementação, alteração de ficha, regularização CP10 ou avanço temporal.
+**Limites:** B01 aprovada expressamente; DEL-014 em cf6f873908ace4f3cda12acf9ec33808f7666bc3, pendências em 22b221a414043d2b63c87654b6215f3c047e93e2. B02 proposta publicada e relida na seção 14 de DIAGNOSTICO.md, commit 98dbeaa0d32a23b3db207242aee9590e35865d10. P016 aguarda deliberação expressa; próxima operação é registrar aceite ou revisão antes de B03. Sem implementação, alteração de ficha, regularização CP10 ou avanço temporal.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
