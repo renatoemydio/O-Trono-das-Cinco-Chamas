@@ -60,7 +60,7 @@ Evidências anteriores:
 
 **Última microtarefa:** E03 — aprovada, DEL-033; seção 33 de DIAGNOSTICO.md e registro candidato d074f0cbdda5877cb3421f84a582093677f9c072.
 
-**Próxima microtarefa:** E04 parcial — lote 13 verificado f05f77be67bca2670ad1963df9db70d7ef62d541. Completar lacunas semânticas e prova independente P049; ensaio manual 12 cenários concluído, sem homologação de serviço.
+**Próxima microtarefa:** E04 parcial — lote 14 verificado d7dcfcac68a2d1f782c4aa3e341045819ed79df7. Completar recortes I414–417 e divergências I419/I423, consolidar cobertura e executar prova independente P049.
 
 **Pendências pertinentes à E04:** P048–P049.
 
