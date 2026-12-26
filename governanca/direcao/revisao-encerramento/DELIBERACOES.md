@@ -216,6 +216,14 @@ Aprovar integralmente B07: marco CP9 suficiente e recuperação seletiva, preser
 
 Aprovar integralmente C01: inventariar todos os Núcleos ativos e suspensos, cruzar identidades, manifestos e proprietários, incluir tarefas pontuais e eventos externos pertinentes sem promoção automática a Núcleo. Separar inventário leve e recuperação aprofundada; examinar cada ativo, verificar gatilhos dos suspensos, preservar último marco, intervalo, fontes, dependências e incerteza temporal. Prazo alcançado exige avaliação, não comprova conclusão. Conciliar jogo e CP6 sem repetir efeitos; não reabrir encerrados sem causa. Fila referencial sem cadastro concorrente; preservar cobertura e sigilo na apresentação. P024–P025 resolvidas no escopo de proposta. Preservar correção factual da seção 20 sobre CP10 e CP11 da Sessão 7. Contratos, dimensionamento, implementação e homologação posteriores. Não executar CP11, alterar ficha ou avançar tempo.
 
+### DEL-022 — Evolução causal e temporal (C02)
+
+**Estado:** aprovado pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** C02, seção 21 de DIAGNOSTICO.md, commit 632b7d5afc6e6ee7daf4f9e6786b36c64d10dc35; aceite expresso “Aprovo a C02. Registre a deliberação e conclua a C02.”
+
+Aprovar integralmente C02: arbitragem individual por causas, tempo ficcional, agentes, conhecimento, meios, recursos, impedimentos e dependências; recuperação seletiva e ordenação cronológica. Distinguir avanço, permanência fundamentada, conclusão, interrupção, fracasso e pendência operacional. Não presumir progresso pelo tempo nem congelar agentes pela ausência de Aelar. Preservar regras oficiais, autonomia do jogador, corte temporal, sigilo na apresentação, conciliação de jogo/CP6 e registro no proprietário competente sem duplicidade. Sete operações candidatas; contratos, dimensionamento e homologação posteriores. P026–P027 resolvidas no escopo de proposta. Não executar CP11, alterar ficha, protocolo vigente ou avançar tempo.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
