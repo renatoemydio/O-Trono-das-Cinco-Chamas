@@ -115,14 +115,16 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P009|Resolvida|Oito dificuldades e redundâncias identificadas na seção 10; publicação e releitura exigidas.|
 |P010|Resolvida|Mapa de gargalos na seção 11 de DIAGNOSTICO.md, publicado e relido em b51b48117b14772221171ebbc9ce9e988457dfd6.|
 |P011|Resolvida|Critérios diagnósticos de dimensionamento na seção 11; calibração e homologação futuras, sem adoção antecipada.|
-|P012–P052|Abertas|Não investigadas nesta A03.|
+|P012|Diferida|Inspeção preliminar registrada na seção 12 de DIAGNOSTICO.md; aprofundamento na frente do Gerador, DEL-013.|
+|P013|Diferida|Importação integral/incremental e tela de aprovação na frente do Gerador, DEL-013; não homologadas.|
+|P014–P052|Abertas|Próxima B01. Preservar requisito de pacote incremental do encerramento e dependência externa do importador.|
 
 Evidências das publicações já verificadas:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
 - DIAGNOSTICO.md: a2621b47b42cd23b90f262e4c35480adce1da0b6.
 - DELIBERACOES.md: 8a5a95c4df3093fa629be8b0a2f392ea61d213e7.
 
-P003–P005 resolvidas e A00 concluída após conferência conjunta na revisão 517725f67ac652965a143a9b978c12ba66e33bcb. A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou exclusivamente os cinco arquivos adicionados, sem alterações preexistentes. A01 investigada, com P006 e P007 resolvidas após publicação e releitura dos três documentos de consolidação. A02 investigada; P008 e P009 resolvidas após publicação e releitura. A03 investigada e diagnóstico publicado e relido; P010 e P011 resolvidas no escopo diagnóstico. Próxima A04, após atualização verificada da retomada.
+P003–P005 resolvidas e A00 concluída após conferência conjunta na revisão 517725f67ac652965a143a9b978c12ba66e33bcb. A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou exclusivamente os cinco arquivos adicionados, sem alterações preexistentes. A01 investigada, com P006 e P007 resolvidas após publicação e releitura dos três documentos de consolidação. A02 investigada; P008 e P009 resolvidas após publicação e releitura. A03 investigada e diagnóstico publicado e relido; P010 e P011 resolvidas no escopo diagnóstico. A04 encerrada por delimitação expressa DEL-013; diagnóstico publicado e relido em 64eaded5dffa323441f00e33428aeca434154191. P012 e P013 diferidas, não resolvidas tecnicamente. Próxima B01 (P014 e P015), após atualização verificada da retomada.
 
 ## 8. Critérios de resolução
 
