@@ -182,6 +182,8 @@ Aprovar a proposta B03: conciliar base válida, vínculo, escopo, revisão e cor
 
 Aprovar a proposta B04 integralmente: apurar XP por desafio efetivamente superado, conferir fontes, ND, participantes, níveis e regras antes do cálculo individual; justificar arbitragens excepcionais e evitar duplicidade com prêmios de história. Preservar RC-002, crédito integral, limiares e pré-requisitos, escolhas de evolução de Aelar exclusivamente do jogador. Conciliar companheiros por vínculo, proprietário e efeitos comprovados, com recuperação seletiva. Preservar distinção entre esperado, já aplicado, pendente de aplicação e pendente de apuração; pacote incremental conforme DEL-013, suficiência informacional DEL-015 e conciliação DEL-016. Manter bloco de notas e ordem de não alterar ficha. Preservar verificação de inventário após escritas autorizadas. Microtarefas candidatas, contratos e dimensionamento posteriores. P018 resolvida no escopo de proposta, sem homologação técnica. Não alterar ficha, Gerador, protocolo vigente ou sessão.
 
+**Precisão posterior aprovada pelo jogador (26/12/2026):** o CP5 apura o XP adquirido na sessão e concilia sua aplicação, sem obrigação de calcular níveis alcançáveis ou conduzir evolução. O Gerador de Fichas 2.0 calcula a progressão ao receber o crédito incremental; preservar RC-002 e escolhas do jogador. A responsabilidade candidata CP5.4 fica limitada a sinalizar dependências de progressão quando indispensáveis, sem cálculo obrigatório. Esta precisão prevalece sobre a seção 16 da proposta; B04 permanece aprovada. Autoriza prosseguir B05.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
