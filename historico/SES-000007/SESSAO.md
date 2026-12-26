@@ -113,3 +113,11 @@ Em 26/12/2026, à pergunta “Você aprova o CP8 e autoriza o CP9 para registrar
 **Corte preservado:** I-000447 / T-002615. 23 de Nightal de 1372 CV, 8h. Voo já iniciado. A última cena prevalece sobre o repasse de preparação de 21 de Nightal. Nenhum tempo adicional, destino imposto ou efeito executado. O [Horizonte](../../preparacao/HORIZONTE.md#sessão-07--continuidade-do-cp9) remete a este corte. Na retomada e durante a próxima sessão, manter e continuar o [mesmo bloco de notas](../BLOCO-DE-NOTAS-FICHA.md). A revisão 280 é prova histórica; 07-X01 é somente anotação. Sem nova leitura, lançamento, edição de ficha ou de bloco mecânico.
 
 **CP8 aceito; CP9 aguarda aceite.** Não houve fechamento efetivo. A próxima etapa, se autorizada, é a proposta de recibo do CP10. Sem CP11, preparação nova ou abertura de outra sessão.
+
+## Aceite do CP9 e apresentação documental do CP10
+
+Em 26/12/2026, à pergunta “Você aprova o CP9 e autoriza a apresentação da proposta de recibo do CP10?”, Renato respondeu **“Aprovado”**. Aceite do [marco do CP9](MARCO-RETOMADA-CP9.md) gravado e relido na [revisão de origem](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/2e68d4179755f91a5b10f91c4a0a5f73e4447ad3) · [recibo do CP9](../../controle/operacoes/recibos/ba7e17fea426b64f10ce3434f5cd36ad2beaf14629b36bda35386bea8801bc0f.json).
+
+**CP9 aceito. [Proposta do CP10](PROPOSTA-RECIBO-CP10.md) aguarda aceite final expresso.** Corte I-000447 / T-002615, 23 de Nightal de 1372 CV, 8h. Único vínculo individual: Aelar. A revisão 280 é prova documental do corte, não nova leitura, certificação do saldo atual ou lançamento. Aplicam-se as ressalvas de CP4, CP5 e CP8. 07-X01 continua somente no [bloco cumulativo](../BLOCO-DE-NOTAS-FICHA.md), a ler e continuar na retomada e durante a próxima sessão. A ordem de não alterar fichas permanece independente de todos os aceites.
+
+[Recibo da publicação desta proposta](../../controle/operacoes/recibos/505c6fb5513118115035194e841ff5fb1dca8a49edb64ddcf824c0c1985f19e7.json). A sessão 7 permanece em encerramento. Não há recibo efetivo, gravação mecânica, CP11, passagem de tempo ou abertura de nova sessão. O aceite final deverá ser uma nova manifestação sobre esta proposta e suas ressalvas.
