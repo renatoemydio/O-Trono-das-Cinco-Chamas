@@ -200,6 +200,14 @@ Aprovar integralmente a proposta B05: registrar consequências comprovadas nos p
 
 Aprovar integralmente a proposta B06: CP7 produz cópia finita verificável do corte e trilha, com manifesto, versões, hashes, armazenamento na estrutura existente e releitura. Preservar cópias históricas e complementos pertinentes; distinguir cópia documental, backup integral e exportação restaurável de ficha. CP8 reutiliza provas anteriores e verifica independentemente controles críticos, integridade, cobertura, vínculos, autorizações, dependências e sigilo na apresentação, sem repetir interpretação integral ou efeitos. Divergências reabrem somente escopos atingidos e dependências. Preservar verificação independente da cópia, sem substituir integridade completa por amostragem. Automatização, contratos, dimensionamento e homologação posteriores. P020–P021 resolvidas no escopo de proposta. Não alterar protocolo vigente, ficha, Gerador ou sessão.
 
+### DEL-020 — Redesenho do CP9 e CP10 e conclusão da etapa B
+
+**Estado:** aprovado pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** B07, seção 19 de DIAGNOSTICO.md, commit d88000dbcfad65a207bb177ac5ec14684d5568b6; aceite expresso do jogador.
+
+Aprovar integralmente B07: marco CP9 suficiente e recuperação seletiva, preservar corte, escolhas, fontes, cobertura e bloco cumulativo. CP10 reúne provas, produz e verifica pacote incremental conforme DEL-013 e precisão DEL-017, apresenta proposta e ressalvas, exige aceite final expresso, revalida dependências atingidas, grava, relê e emite recibo efetivo e entrega resultados. Distinguir aprovação, publicação, aplicação mecânica e consolidação técnica; preservar última base válida por escopo, pendências e prevenção de duplicidade. CP11 somente após recibo efetivo e autorização própria. P022–P023 resolvidas no escopo de proposta. Etapa B concluída nesse escopo mediante DEL-014–020, preservadas DEL-013 e precisão DEL-017. Contratos, dimensionamento, implementação e homologação posteriores. Não alterar protocolo vigente, ficha, Gerador ou sessão; não regularizar CP10 da Sessão 7 nesta frente.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
