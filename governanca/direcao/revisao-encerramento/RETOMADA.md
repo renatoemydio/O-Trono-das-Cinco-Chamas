@@ -60,7 +60,7 @@ Evidências anteriores:
 
 **Última microtarefa:** E03 — aprovada, DEL-033; seção 33 de DIAGNOSTICO.md e registro candidato d074f0cbdda5877cb3421f84a582093677f9c072.
 
-**Próxima microtarefa:** E04 parcial — lotes 1–2 publicados e relidos em candidatos/E04-TESTE-RETROSPECTIVO.md, commit 4273f4924f4ae6bac8d839d66b116ac3c89f0348. Retomar lote 3: cobertura causal e conciliação CP4–11; casos adversariais e P049 independente ainda pendentes.
+**Próxima microtarefa:** E04 parcial — lotes 1–3 publicados e relidos em candidatos/E04-TESTE-RETROSPECTIVO.md, commit fe7a6ccc18ff7dee103277a378dfefef8c622f31. Próximo: cobertura semântica segmentada, prova de cópia, testes adversariais e P049 independente.
 
 **Pendências pertinentes à E04:** P048–P049.
 
