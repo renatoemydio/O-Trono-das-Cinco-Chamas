@@ -99,3 +99,9 @@ CP6 registrado, aguardando aceite. A sessão continua em encerramento no corte I
 Em 26/12/2026, à pergunta “Você aprova o CP6 e autoriza prosseguir para o CP7 apenas com a documentação, sem alterar fichas?”, Renato respondeu **“Aprovado”**. Aceite de [CP6](CONSEQUENCIAS-CP6.md), posterior ao aceite específico de 07-X01. Mantidos o corte I-000447, os registros de consequências e todas as ressalvas não resolvidas. Nenhum efeito reaplicado.
 
 [Cópia e prova de conferência do CP7](COPIA-CP7.md). A cópia preserva o corte anterior a esta resposta, incluindo o aceite de 07-X01. O [mesmo bloco](../BLOCO-DE-NOTAS-FICHA.md) segue acumulando anotações para a retomada e durante a próxima sessão, sem escrita nas fichas até ordem expressa e específica de edição. CP7 aguarda aceite de Renato. Sem CP8, fechamento definitivo, avanço temporal, CP11 ou nova sessão.
+
+## Aceite do CP7 e auditoria documental do CP8
+
+Em 26/12/2026, à pergunta “Você aprova o CP7 e autoriza o CP8, para auditar as provas, as dependências e o sigilo do encerramento, sem alterar fichas?”, Renato respondeu **“Aprovado”**. Aceite do [CP7 documental](COPIA-CP7.md) e autorização do CP8, sem edição mecânica. O corte da cópia não muda.
+
+[CP8 · auditoria](AUDITORIA-CP8.md) conferida com ressalvas documentais. Preservados I-000447 / T-002615, 23 de Nightal de 1372 CV, 8h, e o [bloco cumulativo](../BLOCO-DE-NOTAS-FICHA.md) para a próxima sessão. A revisão 280 é prova do corte, não uma nova consulta. A ordem de apenas anotar permanece até autorização própria de edição, inclusive na retomada e durante a próxima sessão. Sem aplicação de 07-X01, repetição de correções, avanço do tempo ou abertura de sessão. **CP7 aceito; CP8 aguarda aceite.** Sem CP9, recibo efetivo ou CP11.
