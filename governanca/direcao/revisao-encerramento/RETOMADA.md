@@ -60,7 +60,7 @@ Evidências anteriores:
 
 **Última microtarefa:** E03 — aprovada, DEL-033; seção 33 de DIAGNOSTICO.md e registro candidato d074f0cbdda5877cb3421f84a582093677f9c072.
 
-**Próxima microtarefa:** E04 parcial — lote 15 verificado b0b3cb8055e8a17fbeddd46554dbed1de01f40ec. Consolidar matriz de cobertura e lacunas remanescentes, preparar prova independente P049.
+**Próxima microtarefa:** E04 parcial — lote 16 verificado cb26ff6e006efcc47993295a8682c884c77381d2. Executar P049 em novo chat do mesmo Projeto conforme instrução no relatório candidato; P048 permanece aberta para avaliação das lacunas consolidadas.
 
 **Pendências pertinentes à E04:** P048–P049.
 
