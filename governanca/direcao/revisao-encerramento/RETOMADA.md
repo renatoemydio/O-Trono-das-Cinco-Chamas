@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P046 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P047–P052 abertas. Etapa D concluída no escopo de proposta (D01–D05); E01–E02 concluídas nos respectivos escopos.
+**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P047 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P048–P052 abertas. Etapa D concluída no escopo de proposta (D01–D05); E01–E03 concluídas nos respectivos escopos.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -58,20 +58,20 @@ Evidências anteriores:
 
 
 
-**Última microtarefa:** E02 — aprovada, DEL-031, seção 30 de DIAGNOSTICO.md; seis instrumentos candidatos e mapa de interfaces publicados e verificados.
+**Última microtarefa:** E03 — aprovada, DEL-033; seção 33 de DIAGNOSTICO.md e registro candidato d074f0cbdda5877cb3421f84a582093677f9c072.
 
-**Próxima microtarefa:** E03 — resultado documental publicado e relido, seção 33 de DIAGNOSTICO.md; aguarda aceite P047 antes de E04.
+**Próxima microtarefa:** E04 — teste retrospectivo controlado do protocolo candidato no Instant.
 
-**Pendência pertinente à E03:** P047 redimensionada; registro candidato em d074f0cbdda5877cb3421f84a582093677f9c072; integração excluída.
+**Pendências pertinentes à E04:** P048–P049.
 
-**Fontes indispensáveis à E03:** DEL-032, CP4/CP5/CP10 candidatos e registros cumulativos pertinentes.
+**Fontes indispensáveis à E04:** PLANEJAMENTO.md, DELIBERACOES.md (DEL-013–033), DIAGNOSTICO.md seções 24–30 e 32–33, candidatos pertinentes, evidências históricas da Sessão 7 e contratos na revisão real.
 
-**Limites:** DEL-032 — Redimensionamento da E03 (26/12/2026). Por determinação expressa do jogador, prevalente sobre DEL-027/030/031 no escopo técnico: E03 limita-se à consolidação documental das alterações mecânicas CP4/CP5, XP adquirido sem progressão obrigatória, identificação de alterações aplicadas, não aplicadas e pendentes, continuidade cumulativa e entrega de documento recuperável ao jogador. Não definir formato de intercâmbio, estudar interface, desenvolver produtor, importador, exportador, motor ou testar integração. Toda importação/exportação, inclusive estudo dos arquivos existentes e recepção pelo motor de arquivo exportado com alterações parciais, fica diferida à frente própria. Código Python, testes e contrato anteriores são experimentais, não adotados, não executar e não constituem requisito ou bloqueio de E03–E05. Preservar histórico, ficha e normas vigentes. P047 permanece aberta apenas para consolidação documental e verificação dos candidatos; P012–P013 diferidas.
+**Limites:** DEL-033 em 6e3599e3fc6e9d6af6177aa7dfa0957bea8c95f5; pendências em fce4b9142e733ea3c1bdd318f4e450ba32ddcc23; E04 aguarda comando. Teste retrospectivo em leitura ou dados fictícios, sem reexecutar sessão histórica, CP11 real ou alterar ficha, Gerador, normas vigentes ou tempo. Demonstrar cobertura, persistência, retomada independente e falhas com provas reais; não presumir capacidade. DEL-032 exclui integralmente integração técnica e código experimental. DEL-012 excepcional; DEL-026 ainda não adotada.
 
-**Bloqueios:** nenhum relativo à integração; normalização e homologação documental no Instant permanecem futuras.
+**Bloqueios:** nenhum na conclusão documental E03; normalização final e homologação no Instant permanecem pendentes.
 
 
-Este estado consolida as etapas B, C e D e E01–E02 após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
+Este estado consolida as etapas B, C e D e E01–E03 após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
 
 ## 5. Autorizações vigentes
 
