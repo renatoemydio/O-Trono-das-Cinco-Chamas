@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A02 concluídas; A03 concluída após publicação e releitura dos três registros; P001, P003–P011 resolvidas, P002 superada exclusivamente nesta frente; P012–P052 abertas.
+**Estado consolidado da frente:** A00–A03 concluídas; A04 encerrada por delimitação expressa DEL-013; P001, P003–P011 resolvidas, P002 superada exclusivamente nesta frente; P012–P013 diferidas à frente do Gerador, P014–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -59,17 +59,19 @@ Evidências anteriores:
 
 **Última microtarefa:** A03 — diagnóstico de gargalos e critérios de dimensionamento, seção 11 de DIAGNOSTICO.md, publicado e relido em b51b48117b14772221171ebbc9ce9e988457dfd6; pendências em 94306a909a16f041e6a8d0a8e108fea2273c2fcc.
 
-**Próxima microtarefa:** A04 — investigar importação/exportação e consolidação da Ficha 2.0.
+**Última microtarefa:** A04 — diagnóstico preliminar e delimitação DEL-013 (a5538a0e7a95423c1b97658cb0f22d6dfc2e44c6); diagnóstico seção 12 publicado e relido em 64eaded5dffa323441f00e33428aeca434154191; pendências em adfb4586eb07a4a8c3da9f32f64823fb9bc7b191. Requisito obrigatório: exportação de pacote incremental pelo encerramento; importador e aprovação na frente do Gerador, dependência futura.
 
-**Pendências pertinentes à A04:** P012 e P013, conforme planejamento. P006–P011 resolvidas no escopo diagnóstico.
+**Próxima microtarefa:** B01 — redesenho de CP1 e CP2, processamento segmentado de transcrições e preservação de identidades e ordem.
 
-**Fontes indispensáveis à A04:** planejamento e pendências pertinentes, contrato e provas de importação/exportação da Ficha 2.0, instrumento de consolidação por sessão e fontes técnicas necessárias, somente leitura.
+**Pendências pertinentes à B01:** P014 e P015. P012 e P013 diferidas, não homologadas.
 
-**Limites:** A04 ainda não executada; não implementar propostas, alterar ficha, regularizar CP10 ou avançar tempo.
+**Fontes indispensáveis à B01:** recortes CP1 e CP2 de configuracao/operacional/ENCERRAMENTO-CP1-CP10.md, planejamento, deliberações, diagnóstico A01–A03, provas de transcrição e identidade da Sessão 7 conforme necessário.
 
-**Bloqueios:** nenhum para publicação do diagnóstico A03; fechamento efetivo da Sessão 7 não comprovado, questão separada.
+**Limites:** B01 ainda não executada; elaborar proposta, não implementar nem alterar ficha, regularizar CP10 ou avançar tempo.
 
-Este estado é atualizado com o resultado documental da A03. Sua conclusão efetiva exige publicação e releitura verificadas desta atualização, DIAGNOSTICO.md e PENDENCIAS.md.
+**Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
+
+Este estado é atualizado com o resultado documental da A04. Sua conclusão efetiva exige publicação e releitura verificadas desta atualização, DIAGNOSTICO.md e PENDENCIAS.md.
 
 ## 5. Autorizações vigentes
 
