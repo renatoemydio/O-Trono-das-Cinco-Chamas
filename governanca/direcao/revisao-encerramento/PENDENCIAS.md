@@ -136,7 +136,7 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P045|Resolvida|DEL-030; especificação definitiva aprovada, implementação e homologação pendentes.|
 |P046|Resolvida no escopo documental candidato|DEL-031; seis instrumentos verificados; normalização, homologação e adoção pendentes.|
 |P047|Resolvida no escopo documental|DEL-033; registro candidato verificado, integração técnica excluída.|
-|P048|Aberta|E04 lote 16: avaliar lacunas de cobertura e alcance.|
+|P048|Em análise — parecer delimitado|E04 lote 18 publicado e relido em a14a8513fd73c4fa35e804fabbe452542952b8e7; cobertura documental demonstrada no alcance, execução integral no Instant não demonstrada; exige decisão competente sobre suficiência funcional antes de E05.|
 |P049|Resolvida no escopo de continuidade documental|Prova em conversa distinta, registro E04 lote 17 publicado e relido em 971561e6a6657ce494a668e144990e4bd74107fd; contexto automático declarado, sem certificação de isolamento absoluto ou modelo.|
 |P050–P052|Abertas|E05 aguarda deliberação competente.|
 
