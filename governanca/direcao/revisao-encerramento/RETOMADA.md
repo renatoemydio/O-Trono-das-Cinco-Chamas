@@ -60,9 +60,9 @@ Evidências anteriores:
 
 **Última microtarefa:** E02 — aprovada, DEL-031, seção 30 de DIAGNOSTICO.md; seis instrumentos candidatos e mapa de interfaces publicados e verificados.
 
-**Próxima microtarefa:** E03 — consolidação documental mecânica, conforme DEL-032.
+**Próxima microtarefa:** E03 — resultado documental publicado e relido, seção 33 de DIAGNOSTICO.md; aguarda aceite P047 antes de E04.
 
-**Pendência pertinente à E03:** P047 redimensionada; integração excluída.
+**Pendência pertinente à E03:** P047 redimensionada; registro candidato em d074f0cbdda5877cb3421f84a582093677f9c072; integração excluída.
 
 **Fontes indispensáveis à E03:** DEL-032, CP4/CP5/CP10 candidatos e registros cumulativos pertinentes.
 
