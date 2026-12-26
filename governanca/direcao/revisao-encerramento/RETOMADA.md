@@ -60,7 +60,7 @@ Evidências anteriores:
 
 **Última microtarefa:** E03 — aprovada, DEL-033; seção 33 de DIAGNOSTICO.md e registro candidato d074f0cbdda5877cb3421f84a582093677f9c072.
 
-**Próxima microtarefa:** E04 parcial — lote 5 publicado e relido, commit 1d02e1084a831abe16da4edae12e770f755e6810. Revisão semântica parcial I389–403; próximo I404–447 e completar cobertura, ZIP interno, testes adversariais e P049 independente.
+**Próxima microtarefa:** E04 parcial — lote 6 publicado e relido, commit bcae805d0486baeb3af5c11b11cb09e74ab60a19. Revisão parcial I389–410; próximo I411–447, completar cobertura, ZIP interno, adversariais e P049.
 
 **Pendências pertinentes à E04:** P048–P049.
 
