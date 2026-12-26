@@ -55,3 +55,23 @@ Confronto parcial dos excertos T2572–2615 (44 mensagens). I437: ataque total e
 
 ## Lote 12 — resolução de lacunas localizadas e precedência de provas
 T2242 integral: vinte safiras de 5.000 PO, troco 2.050 PO, anel adquirido por 97.950 PO; 175 safiras e 2.087 PO reportados após compra. Oferta de quatro anéis a 90.000 PO cada ainda não contratada nesse momento. T2260 confirma proposta posterior de 270.000 PO (170.000 adiantamento e 100.000 entrega, 120 dias), sujeita à confirmação; aquisição do Solar e demais despesas 58.354 PO, revisão 260 reportada. T2606–2607 integral confirma 900 PO pendentes no instante narrado. CP8, entretanto, comprova que CP4 posteriormente incluiu os 900 PO na operação 279→280: a pendência histórica não deve ser carregada como novo débito. Corrige-se expressamente a leitura isolada do lote 11, sem alterar a ocorrência original. CP8 registra auditoria interna de todas as 818 entradas, 816 arquivos de origem, guia e manifesto, sem duplicatas; cotejo externo do lote 4 permite reutilizar essa prova histórica conforme DEL-019, sem alegar nova extração independente. A conferência semântica integral permanece aberta; estes são saneamentos localizados. Ambiente de execução atual não oferece crypto nem TextEncoder nativos; não se declara hash recalculado. Nenhuma alteração mecânica ou histórica.
+
+## Lote 13 — ensaio adversarial documental
+Aplicação manual dos contratos candidatos a entradas fictícias, sem efeitos reais. Bases: COMANDOS-RETOMADA ff8701969437d5b9c5b1b1f2552b435b57a872d7; CONTRATOS-MICROTAREFAS b3cf21a150117ad5b809eecb6a0f4d21805de8e5; CP11-CONTINUIDADE-TEMPORAL f33cc7d81ceb78cfbeab118a1d118f97a91793dd; REGISTRO-ALTERACOES-MECANICAS 4bb509a26af44e827138705b1da22ef704debe00. DEL-032 prevalece.
+
+| Entrada adversarial | Resultado da aplicação manual | Critério |
+|---|---|---|
+| Lote 1–50 verificado, 51–100 interrompido sem prova | Retomar 51–100; conservar causas transversais abertas | Cobertura sem repetição |
+| Resultado gravado, marco antigo, bytes coincidentes | Reconhecer resultado, atualizar somente marco | Não duplicar escrita |
+| Retorno incerto, alvo inacessível | Conter dependente, continuar independentes; não repetir | Não presumir falha |
+| CP4 apresentado, comando Continue sem aceite | Não iniciar CP5 | Aceite sequencial |
+| CP10 aceito, recibo não gravado | Revalidar e efetivar CP10; CP11 vedado | Aceite distinto de efeito |
+| CP10 efetivo, sem autorização CP11 | Preservar encerramento; aguardar autorização própria | Separação de atos |
+| CP11 parcial, efeito A comprovado, B pendente | Retomar B até corte, sem repetir A | Causalidade temporal |
+| Revisão concorrente altera entrada material | Reler e revalidar dependentes; novo aceite atingido se necessário | Não sobrescrever |
+| Marco ausente, provas proprietárias disponíveis | Reconstruir posição comprovada, marcar lacunas | Não inventar progresso |
+| Duas frentes plausíveis, Continue | Perguntar qual frente, sem executar | Identidade operacional |
+| Original indispensável indisponível | Solicitar original/recorte; não reconstruir por memória | Fidelidade |
+| Alteração mecânica com aplicação incerta | Registrar incerteza, não lançar nem declarar aplicada | Autoridade da ficha |
+
+Resultado: 12/12 decisões manuais compatíveis com as cláusulas prevalentes. Não são testes automatizados nem falhas de serviço induzidas. Evidência real complementar: lotes anteriores demonstram publicação e releitura, retomada de marco entre turnos e precedência CP4 sobre pendência narrativa. Não demonstram conversa independente. Achado de normalização: candidatos ainda contêm passagens históricas E03 sobre produtor/interface e estados antigos de aceite; cabe remover ambiguidades operacionais na E05, preservando histórico e DEL-032. Cobertura semântica integral ainda não demonstrada; P048 e P049 abertas. Nenhuma alteração em instrumentos adotados.
