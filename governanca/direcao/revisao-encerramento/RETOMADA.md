@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P034 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P035–P052 abertas. D01 aprovada no escopo de proposta.
+**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P037 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P038–P052 abertas. D01–D02 aprovadas no escopo de proposta.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -58,20 +58,20 @@ Evidências anteriores:
 
 
 
-**Última microtarefa:** D01 — aprovada, DEL-025, seção 24 de DIAGNOSTICO.md; contratos e critérios objetivos, 76 operações-tipo preliminares, sem homologação de capacidade.
+**Última microtarefa:** D02 — aprovada, DEL-026, seção 25 de DIAGNOSTICO.md; recuperação seletiva, persistência intermediária e classificação de publicação.
 
-**Próxima microtarefa:** D02 — contexto e persistência; recuperação seletiva, resultados intermediários e avaliação da simplificação administrativa.
+**Próxima microtarefa:** D03 — integração da ficha; especificação do pacote incremental, validação, pré-visualização, aprovação, prevenção de duplicações e conflitos, comprovantes e conciliação.
 
-**Pendências pertinentes à D02:** P035–P037.
+**Pendências pertinentes à D03:** P038–P041.
 
-**Fontes indispensáveis à D02:** PLANEJAMENTO.md, DIAGNOSTICO.md (gargalos e seção 24), DELIBERACOES.md (DEL-012–025), PENDENCIAS.md, Arquitetura V2.2, Contratos Operacionais V2, PROCEDIMENTOS.md e provas pertinentes de publicação/retomada.
+**Fontes indispensáveis à D03:** PLANEJAMENTO.md, DIAGNOSTICO.md (A04, CP4/CP5/CP10 e D01–D02), DELIBERACOES.md (DEL-013–026), PENDENCIAS.md, contratos adotados da Ficha 2.0, Consolidação da Ficha por Sessão e documentação pertinente do Gerador; recuperar somente escopo necessário.
 
-**Limites:** DEL-025 em 950b9b201f7f517331cc6d8e4ab2d044d5c2a6a2; pendências em 2e028ba1003f6e7cd4f2a5c0d30a1c0b4fb293a7; proposta em 58c2e8d770eca1e24e39b3856442adf3e3146874. D02 proposta publicada e relida na seção 25 de DIAGNOSTICO.md, commit 1fe2eff25cdde0bb60d613656abd5c45b97ae021; P035–P037 aguardam aceite antes de D03. Preservar DEL-013–025 e correção factual da seção 20 sobre SES-000007; não generalizar DEL-012, implementar, alterar ficha, executar CP11 ou avançar tempo.
+**Limites:** DEL-026 em c0df45808b3c087b0663f3b917d0b963c38c8bdc; pendências em ec697d9a2d971b97baeae40ef0e37c283c28e1b1; proposta em 1fe2eff25cdde0bb60d613656abd5c45b97ae021. D03 aguarda comando de prosseguimento. Preservar DEL-013–026 e correção factual da seção 20 sobre SES-000007. Não implementar importador, aplicar efeitos, alterar ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; simplificação DEL-026 ainda não adotada.
 
-**Bloqueios:** nenhum na conclusão documental D01; importador incremental e homologação no Instant permanecem dependências futuras.
+**Bloqueios:** nenhum na conclusão documental D02; importador incremental e homologação no Instant permanecem dependências futuras.
 
 
-Este estado consolida as etapas B e C e a D01 após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
+Este estado consolida as etapas B e C e as D01–D02 após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
 
 ## 5. Autorizações vigentes
 
@@ -79,7 +79,7 @@ Está autorizada a constituição da infraestrutura documental da revisão e a p
 
 Está aprovada a metodologia de decomposição em microtarefas.
 
-A DEL-012 autoriza excepcionalmente a publicação direta pelo conector GitHub, sem dependência do preparador Python nesta frente administrativa, mediante gravação individual e verificação de cada arquivo, conforme determinação posterior do jogador. A simplificação geral permanece não deliberada.
+A DEL-012 autoriza excepcionalmente a publicação direta pelo conector GitHub, sem dependência do preparador Python nesta frente administrativa, mediante gravação individual e verificação de cada arquivo, conforme determinação posterior do jogador. A simplificação geral foi aprovada como proposta na DEL-026, mas permanece pendente de implementação, homologação e adoção.
 
 Não estão autorizadas:
 
