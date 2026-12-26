@@ -123,7 +123,8 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P018|Resolvida no escopo de proposta|DEL-017; implementação e homologação pendentes.|
 |P019|Resolvida no escopo de proposta|DEL-018; implementação e homologação pendentes.|
 |P020–P021|Resolvidas no escopo de proposta|DEL-019; implementação e homologação pendentes.|
-|P022–P052|Abertas|Próxima B07. Preservar DEL-013 e DEL-015–019.|
+|P022–P023|Resolvidas no escopo de proposta|DEL-020; etapa B concluída nesse escopo.|
+|P024–P052|Abertas|Próxima C01. Preservar DEL-013–020.|
 
 Evidências das publicações já verificadas:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
