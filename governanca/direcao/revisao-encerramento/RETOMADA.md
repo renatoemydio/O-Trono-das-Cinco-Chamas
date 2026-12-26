@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à E01:** PLANEJAMENTO.md, DIAGNOSTICO.md, DELIBERACOES.md (DEL-013–029), PENDENCIAS.md, procedimentos CP1–CP11, Arquitetura V2.2 e Contratos Operacionais V2; recuperar escopo pertinente e preservar correção factual da seção 20.
 
-**Limites:** DEL-029 em 449ff4011abad3e6c245f046ba83164000973435; pendências em 21ba2583c7a088b2c7092bd24da18f2e3410dd4a; proposta em a87a5f52aab42f544d2129ed89d0d13f64f542d3. E01 aguarda comando de prosseguimento. A–D concluídas nos respectivos escopos; E01–E05 abertas. Não antecipar implementação ou adoção, alterar ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; DEL-026 ainda não adotada.
+**Limites:** DEL-029 em 449ff4011abad3e6c245f046ba83164000973435; pendências em 21ba2583c7a088b2c7092bd24da18f2e3410dd4a; proposta em a87a5f52aab42f544d2129ed89d0d13f64f542d3. E01 especificação consolidada publicada e relida na seção 29 de DIAGNOSTICO.md, commit ff9900a129283a7e1a2d66f5f8a0d8bb3604977d; P045 aguarda aceite antes de E02. A–D concluídas nos respectivos escopos; E01–E05 abertas. Não antecipar implementação ou adoção, alterar ficha, executar CP11 ou avançar tempo. DEL-012 permanece excepcional; DEL-026 ainda não adotada.
 
 **Bloqueios:** nenhum na conclusão documental D05 e D; importador incremental (P012–P013 diferidas) e homologação no Instant permanecem dependências futuras.
 
