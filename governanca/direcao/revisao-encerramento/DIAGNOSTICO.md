@@ -152,3 +152,59 @@ A quantidade definitiva de microtarefas deverá decorrer da complexidade real da
 O objetivo é preservar ou elevar a qualidade do encerramento, reduzindo a complexidade de cada operação, sem depender deliberadamente do consumo da franquia compartilhada.
 
 Nenhuma alteração do protocolo vigente decorre automaticamente deste diagnóstico.
+
+## 9. Resultado da A01 — Inventário normativo e revisões efetivamente adotadas (26/12/2026)
+
+**Escopo:** A01, pendências P006 e P007. Diagnóstico documental, sem reforma normativa, alteração mecânica ou execução de checkpoint de sessão.
+
+### 9.1. Identidade, autoridade e ato de adoção
+
+- Campanha: O Trono das Cinco Chamas, UUID `1f5b0631-cee3-42a1-aa4a-b7fb67453163`, GitHub `renatoemydio/O-Trono-das-Cinco-Chamas`, ramo `main`.
+- Ato competente: `governanca/atos/decisao-calendario-encerramento-2026-12-07.md`, aprovado expressamente pelo jogador em 07/12/2026. O ato adotou CP1–CP10, consolidação por sessão e CP11 posterior com autorização própria, fixando fontes e blobs. Não autorizou o jogo nem os aceites futuros dos CP.
+- Método Inteligência Dramática V7.2: adoção registrada em `governanca/MANIFESTO-ADOTADOS.md` e entrada operacional. Não inferir adoção de outros instrumentos apenas por existência de cópia.
+- O fluxo V5 inclui aceite expresso em mensagem distinta por checkpoint; “Finalize a sessão” libera somente CP1. CP10 exige aceite final seguido de gravação e releitura. CP11 depende de autorização independente, posterior ao CP10 efetivo.
+
+### 9.2. Inventário de responsabilidades
+
+|Checkpoint|Função preservada|
+|---|---|
+|CP1|Receber Markdown original exportado pelo jogador; conferir campanha, sessão, corte, autoria, ordem, variantes, truncamento, anexos; preservar bytes, origem, nome, tamanho e SHA-256; importar e reler literalmente.|
+|CP2|Atribuir identidades T por mensagem comprovada e posição na transcrição, sem duplicar ocorrências ou emitir códigos fictícios.|
+|CP3|Registrar seletivamente ocorrências I com evidências, mensagens e vínculos.|
+|CP4|Conferir ficha, recursos e alterações desde base de abertura contra a Ficha 2.0 no corte; verificar peso e valor unitários positivos nos itens ativos conforme atualização particular de 17/12/2026.|
+|CP5|Conciliar XP, progressão e companheiros; comprovar e reler escritas devidas; revalidar inventário após cada gravação e registrar pendências sem zeros, conforme atualização de 17/12/2026.|
+|CP6|Registrar consequências, agentes, processos e pendências nos proprietários pertinentes, sem impor decisões do jogador.|
+|CP7|Produzir e conferir cópia finita do corte e trilha; restauração/exportação de ficha depende de capacidade e autorização próprias.|
+|CP8|Auditar provas, dependências e sigilo sem repetir auditoria geral da narração.|
+|CP9|Registrar marco de retomada, cobertura, continuidade e pendências; não gerar aventura automaticamente.|
+|CP10|Apresentar recibo proposto; após aceite expresso, gravar e reler fechamento e emitir recibo efetivo com consolidações e ressalvas por vínculo de ficha.|
+|CP11|Depois do CP10 efetivo e autorização independente, inventariar Núcleos ativos e suspensos, tarefas e eventos externos; arbitrar continuidade causal no tempo transcorrido, conciliar CP6 sem duplicar efeitos, verificar fontes, proprietários, sigilo e encaminhar preparação apenas se necessária.|
+
+### 9.3. Instrumentos e blobs adotados em 07/12/2026
+
+|Documento|Blob fixado no ato|Comparação com `main` na A01|
+|---|---|---|
+|`configuracao/operacional/ENCERRAMENTO-CP1-CP10.md` — V5|`baaf12afa95b9136596e1b6cf1ed8925bfca1090`|Revisão posterior documentada: `546f9cf747cab33af6cd337872935dda4ac573fa`.|
+|`instrumentos/documentacao/Consolidacao-da-Ficha-por-Sessao.md`|`536e64b7e4598096cb26f335dcd8280f4a01a66a`|Idêntico.|
+|`configuracao/operacional/CP11-CONTINUIDADE-TEMPORAL.md`|`101837828f54b7499c25561787d467623bdae2ff`|Idêntico.|
+|`instrumentos/documentacao/Continuidade-Temporal-V7.2.md`|`514e57de96b0fc2056f617dca2e2f3fab7de4a9e`|Idêntico.|
+
+A consolidação por sessão parte da última consolidação válida da Ficha 2.0, reconciliada com alterações comprovadas do intervalo e com o vínculo técnico/escopo da abertura. CP4, CP5 e CP10 registram prova de base, revisão, corte e pendências, sem manter saldo mecânico paralelo. Retorno incerto deve ser conciliado antes de tentar reaplicar efeitos. CP11 não avança tempo além do corte nem substitui resolução causal que já é devida durante a sessão.
+
+### 9.4. Investigação da alteração normativa posterior
+
+A consulta ao histórico do próprio caminho `configuracao/operacional/ENCERRAMENTO-CP1-CP10.md` identificou o commit `fc61af57cf1e9f344243d7db3f85d26a43c29335`, datado de 17/12/2026, com a mensagem “Inventário • exigir peso e valor positivos também no encerramento de sessão”. O diff confirma duas adições pontuais no quadro V5: verificação de peso e valor unitários positivos no CP4, e revalidação do inventário após escritas no CP5, sem zeros. Atualizou-se também `configuracao/operacional/PROCEDIMENTOS.md`.
+
+O recibo `controle/operacoes/recibos/26cbd63b6fb0d0890f5f5f756e95139cb15b60eadbd8ec082b6d1049d34a49b7.json` registra causa `2026-12-17-inventario-unidades-positivas-encerramento`, autorização expressa do jogador, caminhos, hashes, blobs e `effect_execution: false` para o ato documental. Registra ainda que a correção na Ficha 2.0 já havia sido aplicada e relida na revisão 179 e não deve ser reaplicada.
+
+**Conclusão normativa:** a divergência não indica um instrumento substituto não adotado; é atualização particular posterior, com origem, autoridade, alcance e prova documental identificados. Para a A01, preservar o fluxo V5 com a atualização particular no CP4 e CP5. Não realizar nova correção de inventário por este diagnóstico. Não confundir valor unitário do item com preço efetivamente pago, nem peso próprio com contribuição à carga; campos desconhecidos requerem base fundamentada ou pendência, não zero.
+
+### 9.5. Resultado, limites e próxima microtarefa
+
+- **P006:** objeto investigado e inventário produzido; apto a resolução após publicação e releitura deste documento.
+- **P007:** quatro instrumentos e revisões comparados; origem, autoridade e prova da divergência de 17/12/2026 identificadas; apto a resolução após publicação e releitura.
+- Hipóteses de redesign, arquitetura de microtarefas, importação/exportação da ficha e simplificação administrativa geral continuam sujeitos às etapas previstas e a deliberações próprias.
+- Não executado: nenhum CP1–CP11, alteração de regra, ficha, narração, avanço temporal ou A02.
+- **Próxima microtarefa após publicação verificada:** A02 — examinar o encerramento real da Sessão 7 (P008–P009), recuperar somente Histórico, provas e normas pertinentes, distinguir o que foi efetivamente escrito e relido do que permanece pendente, sem reexecutar efeitos ou iniciar sessão.
+
+**Referências recuperáveis:** `governanca/atos/decisao-calendario-encerramento-2026-12-07.md`; `governanca/MANIFESTO-ADOTADOS.md`; quatro instrumentos listados acima; commit `fc61af57cf1e9f344243d7db3f85d26a43c29335`; recibo de 17/12/2026 citado; registros desta frente em `governanca/direcao/revisao-encerramento/`. A publicação e a releitura deste diagnóstico constituem a prova documental de conclusão da A01.

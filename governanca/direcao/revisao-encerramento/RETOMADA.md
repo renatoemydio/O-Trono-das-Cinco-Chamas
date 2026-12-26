@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Último marco comprovado:** A00.9 — conferência conjunta dos cinco documentos na revisão 517725f67ac652965a143a9b978c12ba66e33bcb.
 
-**Estado:** A00 concluída. P001 e P003–P005 resolvidas; P002 superada exclusivamente nesta frente; P006–P052 abertas.
+**Estado consolidado da frente:** A00 concluída; A01 concluída após gravação e releitura dos registros de diagnóstico, pendências e retomada; P001, P003–P007 resolvidas, P002 superada exclusivamente nesta frente; P008–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -53,17 +53,19 @@ Evidências anteriores:
 - DIAGNOSTICO.md: a2621b47b42cd23b90f262e4c35480adce1da0b6.
 - DELIBERACOES.md: 8a5a95c4df3093fa629be8b0a2f392ea61d213e7.
 
-**Próxima microtarefa:** A01 — inventariar as normas vigentes dos CP1–CP11 e verificar as revisões efetivamente adotadas dos instrumentos.
+**Última microtarefa investigada:** A01 — inventário dos CP1–CP11 e revisão dos instrumentos adotados, com a alteração normativa de 17/12/2026 atribuída ao commit fc61af57cf1e9f344243d7db3f85d26a43c29335 e ao recibo controle/operacoes/recibos/26cbd63b6fb0d0890f5f5f756e95139cb15b60eadbd8ec082b6d1049d34a49b7.json. Resultado publicado na seção 9 de DIAGNOSTICO.md.
 
-**Pendências pertinentes à A01:** P006 e P007.
+**Próxima microtarefa:** A02 — examinar o encerramento real da Sessão 7 e identificar dificuldades, redundâncias e falhas de execução.
 
-**Fontes indispensáveis à A01:** governança vigente, manifesto de instrumentos adotados e fontes normativas efetivamente aplicáveis aos CP1–CP11, recuperadas na revisão real do GitHub.
+**Pendências pertinentes à A02:** P008 e P009. P006 e P007 permanecem como evidências históricas resolvidas.
 
-**Limites:** A01 ainda não executada; não implementar alterações normativas ou mecânicas.
+**Fontes indispensáveis à A02:** Histórico documental da Sessão 7, transcrição original e seus cortes, checkpoints, aceites e comprovantes efetivamente disponíveis; instrumentos de CP1–CP11 e consolidação por sessão apenas nos recortes necessários. Recuperar as revisões reais antes de afirmar que houve ou faltou gravação.
 
-**Bloqueios:** nenhum identificado nas cinco publicações e na conferência conjunta.
+**Limites:** A02 ainda não executada; não modificar o protocolo vigente, a ficha ou o tempo ficcional; não reexecutar efeitos nem reabrir decisões aprovadas.
 
-Este estado consolida as operações comprovadas na revisão indicada. A publicação desta atualização deverá ser relida e verificada.
+**Bloqueios:** nenhum identificado na investigação normativa da A01. A02 depende de conferência dirigida do Histórico e das provas reais.
+
+Este estado é atualizado com o resultado documental da A01. Sua conclusão efetiva exige publicação e releitura verificadas desta atualização, DIAGNOSTICO.md e PENDENCIAS.md.
 
 ## 5. Autorizações vigentes
 
