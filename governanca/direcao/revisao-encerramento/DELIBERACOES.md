@@ -154,6 +154,18 @@ A eventual exportação integral anexada à conversa de abertura como retrato da
 
 Preservar CP1 como importação e preservação do original imutável, CP2 como identificação T das mensagens e CP3 como identificação I dos acontecimentos relevantes. A aprovação altera o método proposto, não a natureza dos registros. Adotar como direção de redesenho indexação predominantemente determinística, processamento segmentado, cobertura verificável, preservação da ordem física e autoria, conciliação de reimportações e tratamento explícito de anomalias. CP3 conserva interpretação narrativa e causal. Preservar aceites sequenciais. Quantidade definitiva de microtarefas, dimensionamento, contratos e implementação dependem das etapas próprias. P014 e P015 resolvidas no escopo de proposta; não homologadas tecnicamente. Não alterar protocolo vigente, ficha ou sessão.
 
+### DEL-015 — Redesenho do CP3 e suficiência informacional
+
+**Estado:** aprovado pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** B02, seção 14 de DIAGNOSTICO.md, commit 98dbeaa0d32a23b3db207242aee9590e35865d10; discussão subsequente e aceite expresso “Aprovado”.
+
+Aprovar registro seletivo de ocorrências I, processamento segmentado com conciliação causal, evidências T, cobertura e prevenção de duplicidade, conforme B02, com a seguinte precisão prevalente: o registro do acontecimento não constitui cadastro da entidade. Registrar informação nova, referenciar informação existente e recuperar complementos somente quando a operação exigir. Esta suficiência informacional é diretriz transversal do redesenho, preservando proprietários documentais e vínculos inequívocos.
+
+CP3 registra identidade I, descrição objetiva, entidades e vínculos, local/tempo pertinentes, condições, valores e compromissos do acontecimento, evidências T e encaminhamentos necessários. Caracterizar entidade apenas na medida indispensável à compreensão, desambiguação ou encaminhamento; não reproduzir ficha ou cadastro existente. Se faltar registro próprio, sinalizar necessidade ao proprietário competente, sem transformar CP3 em atualização integral do Atlas. Exemplo: aquisição de Aureon, grifo, por 10.000 PO e 200 PP; detalhes da criatura recuperados do registro próprio quando necessários; relato não comprova aplicação mecânica. Preservar distinção entre fato, relato, intenção e efeito, aceites sequenciais e competências posteriores.
+
+P016 resolvida no escopo de proposta. Contratos, dimensionamento, implementação e homologação em etapas próprias. Não alterar protocolo vigente, ficha, Gerador ou sessão.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
