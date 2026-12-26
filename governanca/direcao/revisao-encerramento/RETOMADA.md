@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à B07:** CP9/CP10 vigentes, Consolidação-da-Ficha-por-Sessao.md, MARCO-RETOMADA-CP9.md e PROPOSTA-RECIBO-CP10.md da Sessão 7, planejamento, diagnóstico A02 e DEL-013–019.
 
-**Limites:** B06 aprovada expressamente; DEL-019 em 7092ce839dee2f8e312dacbcba55bcdb81e15ccb, pendências em 583d088da3753f73ebfb3476c4ef8959bb4aca58. B07 ainda não executada; elaborar proposta sem implementação, alteração de ficha, regularização CP10 da Sessão 7 ou avanço temporal. Preservar precisão DEL-017 e ordem de apenas anotar alterações.
+**Limites:** B06 aprovada expressamente; DEL-019 em 7092ce839dee2f8e312dacbcba55bcdb81e15ccb, pendências em 583d088da3753f73ebfb3476c4ef8959bb4aca58. B07 proposta publicada e relida na seção 19 de DIAGNOSTICO.md, commit d88000dbcfad65a207bb177ac5ec14684d5568b6. P022–P023 aguardam deliberação expressa; registrar aceite ou revisão antes de concluir etapa B. Sem implementação, alteração de ficha, regularização CP10 da Sessão 7 ou avanço temporal. Preservar precisão DEL-017 e ordem de apenas anotar alterações.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
