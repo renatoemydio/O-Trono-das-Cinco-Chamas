@@ -3,7 +3,7 @@
 **Projeto:** O Trono das Cinco Chamas
 **Data:** 26/12/2026
 **Versão:** 1.0
-**Estado:** registro inicial atualizado durante a publicação da A00.
+**Estado:** A00 concluída; registro atualizado após conferência conjunta.
 
 ## 1. Infraestrutura documental
 
@@ -104,11 +104,11 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 
 |ID|Estado|Evidência ou condição|
 |---|---|---|
-|P001|Resolvida quanto à produção textual|Documento RETOMADA.md integral fornecido pelo jogador em 26/12/2026; publicação e releitura abrangidas por P004 e P005.|
+|P001|Resolvida|Documento produzido, publicado e relido no commit 517725f67ac652965a143a9b978c12ba66e33bcb.|
 |P002|Superada exclusivamente na A00|DEL-012, registrada no commit 8a5a95c4df3093fa629be8b0a2f392ea61d213e7. Não equivale à validação do preparador nem à simplificação geral.|
-|P003|Em implementação|Preparação individual autorizada pela DEL-012; resolução condicionada à preparação validada dos cinco documentos.|
-|P004|Em implementação|PLANEJAMENTO.md, DIAGNOSTICO.md e DELIBERACOES.md publicados; resolução condicionada à publicação dos cinco documentos.|
-|P005|Em implementação|Os três primeiros arquivos foram relidos e conferidos; resolução condicionada à releitura e verificação dos cinco documentos.|
+|P003|Resolvida|Cinco documentos preparados e conferidos conforme DEL-012.|
+|P004|Resolvida|Cinco documentos publicados na revisão 517725f67ac652965a143a9b978c12ba66e33bcb.|
+|P005|Resolvida|Releitura conjunta dos cinco arquivos e comparação com a revisão inicial confirmadas em 517725f67ac652965a143a9b978c12ba66e33bcb.|
 |P006–P052|Abertas|Nenhuma investigação ou implementação antecipada.|
 
 Evidências das publicações já verificadas:
@@ -116,7 +116,7 @@ Evidências das publicações já verificadas:
 - DIAGNOSTICO.md: a2621b47b42cd23b90f262e4c35480adce1da0b6.
 - DELIBERACOES.md: 8a5a95c4df3093fa629be8b0a2f392ea61d213e7.
 
-A conclusão de P003–P005 e da A00 deverá ser registrada após a comprovação das respectivas condições, sem antecipar resultados.
+P003–P005 resolvidas e A00 concluída após conferência conjunta na revisão 517725f67ac652965a143a9b978c12ba66e33bcb. A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou exclusivamente os cinco arquivos adicionados, sem alterações preexistentes. Próxima microtarefa: A01 (P006 e P007), não executada.
 
 ## 8. Critérios de resolução
 

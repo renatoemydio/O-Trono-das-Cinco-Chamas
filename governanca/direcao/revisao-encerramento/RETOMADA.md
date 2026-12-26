@@ -28,7 +28,7 @@ Preservar as responsabilidades narrativas, mecânicas, documentais e temporais d
 
 Esses documentos constituem a memória operacional da frente de revisão.
 
-## 4. Estado inicial e atualização da A00
+## 4. Estado consolidado da A00
 
 |Microtarefa|Estado|
 |---|---|
@@ -37,31 +37,33 @@ Esses documentos constituem a memória operacional da frente de revisão.
 |A00.3|Diagnóstico inicial produzido, aprovado, publicado e verificado|
 |A00.4|Deliberações produzidas, aprovadas, publicadas e verificadas|
 |A00.5|Pendências produzidas, aprovadas, publicadas e verificadas|
-|A00.6|Documento de retomada produzido e publicação autorizada pelo jogador|
-|A00.7|Preparação individual conforme DEL-012; conclusão condicionada à validação dos cinco documentos|
-|A00.8|Quatro documentos publicados; conclusão condicionada à publicação deste documento|
-|A00.9|Quatro documentos relidos; conclusão condicionada à conferência conjunta dos cinco documentos|
+|A00.6|Documento de retomada produzido, autorizado, publicado e verificado|
+|A00.7|Concluída: cinco documentos preparados e validados conforme DEL-012|
+|A00.8|Concluída: cinco documentos publicados|
+|A00.9|Concluída: cinco documentos relidos e conferidos conjuntamente|
 
-**Último marco comprovado antes desta publicação:** PENDENCIAS.md, commit 6b1453381f4f8515059d29b1e57bb83c24a2e59f.
+**Último marco comprovado:** A00.9 — conferência conjunta dos cinco documentos na revisão 517725f67ac652965a143a9b978c12ba66e33bcb.
+
+**Estado:** A00 concluída. P001 e P003–P005 resolvidas; P002 superada exclusivamente nesta frente; P006–P052 abertas.
+
+A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
 Evidências anteriores:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
 - DIAGNOSTICO.md: a2621b47b42cd23b90f262e4c35480adce1da0b6.
 - DELIBERACOES.md: 8a5a95c4df3093fa629be8b0a2f392ea61d213e7.
 
-**Próxima operação:** concluir A00.8 e A00.9, mediante publicação deste documento, releitura, conferência conjunta e consolidação dos estados P003–P005.
-
-**Próxima microtarefa após a conclusão comprovada da A00:** A01 — inventariar as normas vigentes dos CP1–CP11 e verificar as revisões efetivamente adotadas dos instrumentos.
+**Próxima microtarefa:** A01 — inventariar as normas vigentes dos CP1–CP11 e verificar as revisões efetivamente adotadas dos instrumentos.
 
 **Pendências pertinentes à A01:** P006 e P007.
 
 **Fontes indispensáveis à A01:** governança vigente, manifesto de instrumentos adotados e fontes normativas efetivamente aplicáveis aos CP1–CP11, recuperadas na revisão real do GitHub.
 
-**Limites:** não executar A01 antes da conclusão da A00; não implementar alterações normativas ou mecânicas.
+**Limites:** A01 ainda não executada; não implementar alterações normativas ou mecânicas.
 
-**Bloqueios:** nenhum identificado nas quatro publicações anteriores.
+**Bloqueios:** nenhum identificado nas cinco publicações e na conferência conjunta.
 
-Este estado corresponde ao momento de preparação deste documento. Deverá ser atualizado durante a publicação e a conferência, sem declarar antecipadamente operações ainda não comprovadas.
+Este estado consolida as operações comprovadas na revisão indicada. A publicação desta atualização deverá ser relida e verificada.
 
 ## 5. Autorizações vigentes
 
@@ -137,6 +139,6 @@ Retome a revisão do protocolo de encerramento das sessões de O Trono das Cinco
 
 Este documento somente constituirá um marco independente de retomada após sua publicação e releitura verificadas no GitHub.
 
-Até esse momento, sua versão textual permanece vinculada à conversa de origem.
+A versão inicial foi publicada e relida na revisão 517725f67ac652965a143a9b978c12ba66e33bcb. Esta atualização consolida a evidência correspondente.
 
 O protocolo vigente da campanha permanece integralmente preservado.
