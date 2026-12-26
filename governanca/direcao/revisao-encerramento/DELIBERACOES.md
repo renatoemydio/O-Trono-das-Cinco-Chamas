@@ -174,6 +174,14 @@ P016 resolvida no escopo de proposta. Contratos, dimensionamento, implementaçã
 
 Aprovar a proposta B03: conciliar base válida, vínculo, escopo, revisão e corte com efeitos comprovados e estado canônico; recuperar seletivamente evidências, preservar ordem causal e distinguir já aplicado, pendente de aplicação e pendente de apuração. Diferença matemática não autoriza ajuste. Preservar verificação de peso e valor positivos de todos os itens ativos, sem inventar dados. Processar categorias em lotes com dependências e causas compartilhadas; XP, progressão e companheiros permanecem CP5. Preservar bloco de notas entre sessões e ordem de apenas anotar, sem saldo paralelo. Somente efeitos apurados ainda não aplicados elegíveis ao futuro pacote incremental, conforme DEL-013; suficiência informacional DEL-015. Microtarefas candidatas, contratos e dimensionamento sujeitos às etapas próprias. P017 resolvida no escopo de proposta, sem homologação técnica. Não alterar ficha, Gerador, protocolo vigente ou sessão.
 
+### DEL-017 — Redesenho do CP5
+
+**Estado:** aprovado pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** B04, seção 16 de DIAGNOSTICO.md, commit 24c877db5c8b1b1d5eb1f7976ad5b9368385f0b8; aceite expresso “Aprovo a B04. Registre a deliberação e conclua a B04.”
+
+Aprovar a proposta B04 integralmente: apurar XP por desafio efetivamente superado, conferir fontes, ND, participantes, níveis e regras antes do cálculo individual; justificar arbitragens excepcionais e evitar duplicidade com prêmios de história. Preservar RC-002, crédito integral, limiares e pré-requisitos, escolhas de evolução de Aelar exclusivamente do jogador. Conciliar companheiros por vínculo, proprietário e efeitos comprovados, com recuperação seletiva. Preservar distinção entre esperado, já aplicado, pendente de aplicação e pendente de apuração; pacote incremental conforme DEL-013, suficiência informacional DEL-015 e conciliação DEL-016. Manter bloco de notas e ordem de não alterar ficha. Preservar verificação de inventário após escritas autorizadas. Microtarefas candidatas, contratos e dimensionamento posteriores. P018 resolvida no escopo de proposta, sem homologação técnica. Não alterar ficha, Gerador, protocolo vigente ou sessão.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
