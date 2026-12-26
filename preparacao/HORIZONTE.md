@@ -221,3 +221,7 @@ Na futura retomada, ler e continuar o [bloco cumulativo de notas](../historico/B
 **[Preparação localizada pendente](ENCAMINHAMENTO-CONTINUIDADE-SES-000007.md).** A cobertura já consumida não serve como posição inicial. Cumprir o encaminhamento antes da primeira resolução que dele dependa. Não é autorização de preparação, aprovação P1–P5, escolha de percurso ou abertura de sessão.
 
 [CP11 · intervalo, provas e limites](../historico/SES-000007/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## Preparação de continuidade após a Sessão 7
+
+**[P1–P5 concluídos para o recorte solicitado](CICLO-CONTINUIDADE-SES-000008.md).** A pendência acima descreve o estado na entrega do [CP11](ENCAMINHAMENTO-CONTINUIDADE-SES-000007.md); o novo ciclo atende ao encaminhamento sem refazer o encerramento. Mantém-se o corte das 8h, com os quatro já em voo. Nenhum percurso novo foi realizado. Recuperar o ciclo, o [Atlas](../atlas/regioes/SUL.md) e os [contextos de viagem](../aventuras/ENCONTROS-CONTEXTUAIS.md) antes de resolver o trecho. Usar o [mesmo bloco de anotações](../historico/BLOCO-DE-NOTAS-FICHA.md) desde a retomada e continuar nele, sem aplicar nada nas fichas. Conferir lacunas no ponto de dependência. Não constitui abertura de sessão, homologação, decisão de itinerário ou avanço temporal.

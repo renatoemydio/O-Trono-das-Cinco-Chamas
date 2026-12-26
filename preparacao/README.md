@@ -85,3 +85,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 
 ### Continuidade localizada — SES-000007
 [Registro integrado P1–P5](CICLO-CONTINUIDADE-SES-000007.md), [mandato](producao/PROMPT-SES-000007.md) e [corte do Horizonte](HORIZONTE.md#corte-de-preparação-ses-000007). Recuperar na sessão original; sem nova abertura ou narração.
+
+### Continuidade após SES-000007
+
+[Preparação localizada concluída · P1–P5](CICLO-CONTINUIDADE-SES-000008.md) a partir do [encaminhamento do CP11](ENCAMINHAMENTO-CONTINUIDADE-SES-000007.md). Para a próxima abertura, recuperar o [horizonte](HORIZONTE.md#preparação-de-continuidade-após-a-sessão-7), o marco e o [bloco de notas vigente](../historico/BLOCO-DE-NOTAS-FICHA.md). A saída já foi jogada. Não reaplicar a preparação anterior, avançar o relógio ou escrever nas fichas. A referência a SES-000008 identifica o destino do trabalho, não uma sessão aberta.
