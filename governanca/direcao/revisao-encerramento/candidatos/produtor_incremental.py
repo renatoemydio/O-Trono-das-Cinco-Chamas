@@ -28,13 +28,14 @@ def integer(x): return type(x) is int
 def positive(x): return integer(x) and x>0
 def decimal(x): return isinstance(x,str) and re.fullmatch(r"(0|[1-9][0-9]*)(\.[0-9]+)?",x) is not None
 def causal(p,e):
-    return digest([p["campaign"],p["session"],e["occurrence"],e["slot"],e["target"]])
+    t=p["targets"][e["target"]]
+    return digest([p["campaign"],p["session"],e["occurrence"],e["slot"],t["service"],t["scope"],t["technical_id"]])
 def semantic(e):
-    return digest({k:v for k,v in e.items() if k not in ("order","proof")})
+    return digest({k:v for k,v in e.items() if k not in ("order","proof","target")})
 def validate(p, expected=None, prior=None):
     keys(p,"schema package_id campaign session cutoff author authorization binding_commit targets sources cp10_ref package_dependencies external_effects effects empty_proof hash")
     require(p["schema"]=="1.0-candidate","versão")
-    UUID(p["campaign"])
+    require(str(UUID(p["campaign"]))==p["campaign"],"UUID não canônico")
     require(all(string(p[k]) for k in ("package_id","session","cutoff","author","authorization","cp10_ref")),"identidade")
     require(re.fullmatch("[0-9a-f]{40}",p["binding_commit"]) is not None,"commit")
     require(p["hash"]==digest({k:v for k,v in p.items() if k!="hash"}),"hash")
@@ -46,10 +47,12 @@ def validate(p, expected=None, prior=None):
         keys(t,"character technical_id service scope base_revision")
         require(all(string(v) for v in t.values()),"base ou vínculo pendente")
         require(t["scope"]==p["campaign"],"escopo")
+    require(unique([(t["service"],t["scope"],t["technical_id"]) for t in p["targets"].values()]),"alvo duplicado")
     for k in ("package_dependencies","external_effects"):
         require(type(p[k]) is list and all(string(v) for v in p[k]) and unique(p[k]),"dependências")
     require(type(p["effects"]) is list,"efeitos")
     require(bool(p["effects"]) or string(p["empty_proof"]),"vazio sem prova")
+    require(not set(p["external_effects"]) & {e["id"] for e in p["effects"]},"dependência externa interna")
     seen=set(); prior=prior or {}; statuses={}
     for i,e in enumerate(p["effects"],1):
         keys(e,"id occurrence slot proof order dependencies target category operation params preconditions rule authorization state")
@@ -77,7 +80,7 @@ def validate(p, expected=None, prior=None):
         elif op==("characteristic","delta"):
             keys(a,"attribute amount"); require(a["attribute"] in ("STR","DEX","CON","INT","WIS","CHA") and integer(a["amount"]) and a["amount"]!=0,"atributo")
         else: raise ValueError("operação não admitida")
-        key=(e["target"],e["id"])
+        key=e["id"]
         if key in prior:
             require(prior[key]==semantic(e),"causa divergente")
             statuses[e["id"]]="referencia_ja_conhecida"
