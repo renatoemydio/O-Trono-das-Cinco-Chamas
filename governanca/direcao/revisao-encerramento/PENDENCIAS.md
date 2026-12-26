@@ -121,7 +121,8 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P016|Resolvida no escopo de proposta|DEL-015, suficiência informacional; implementação e homologação pendentes.|
 |P017|Resolvida no escopo de proposta|DEL-016; implementação e homologação pendentes.|
 |P018|Resolvida no escopo de proposta|DEL-017; implementação e homologação pendentes.|
-|P019–P052|Abertas|Próxima B05. Preservar DEL-013, DEL-015, DEL-016 e DEL-017.|
+|P019|Resolvida no escopo de proposta|DEL-018; implementação e homologação pendentes.|
+|P020–P052|Abertas|Próxima B06. Preservar DEL-013 e DEL-015–018.|
 
 Evidências das publicações já verificadas:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
