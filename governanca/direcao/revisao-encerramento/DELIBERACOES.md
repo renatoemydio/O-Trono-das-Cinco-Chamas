@@ -290,6 +290,14 @@ Aprovar integralmente a seção 28: retomadas narrativa, operacional e administr
 
 Aprovar integralmente a especificação consolidada da seção 29, sua matriz de rastreabilidade CP1–CP11, 76 operações-tipo preliminares e incorporação integral por referência das seções 13–28 e DEL-013–029, com as precisões prevalentes. Preservar contratos, contexto seletivo, persistência, autorizações, recuperação de falhas, retomada, corte e proprietários. CP5 apura XP ganho, CP10 entrega incremental sem aplicação, CP11 posterior próprio e sem duplicar CP6. Aprovar delimitação E03 conforme DEL-013/027: produtor incremental e interface nesta frente, importador e alterações do Gerador na frente própria; P012–P013 diferidas. Preservar correção factual da Sessão 7; retrospectivo sem efeitos reais. E02 prepara instrumentos candidatos separados dos adotados; E04 testa no Instant e em conversa independente com provas reais; E05 audita e submete homologação, sem adoção antecipada. Dependência externa não comprovada impede homologação integral da integração. P045 resolvida no escopo de especificação; P046–P052 abertas. DEL-012 permanece excepcional. Não alterar instrumentos vigentes, ficha ou estado ficcional; E02 aguarda comando.
 
+### DEL-031 — Documentação operacional candidata (E02)
+
+**Estado:** aprovado pelo jogador no escopo documental candidato; normalização final, homologação e adoção pendentes.
+**Data:** 26/12/2026.
+**Origem:** seção 30 de DIAGNOSTICO.md, commit f6ff1544c7685825ab9795650bbfa3815760021f; aceite expresso “Aprovo a E02. Registre a deliberação e conclua a E02.”
+
+Aprovar os seis instrumentos publicados e relidos em candidatos/ e o mapa de interfaces da seção 30, preservando integralmente DEL-013–030. P046 resolvida no escopo de documentação candidata. Antes de adoção, normalizar passagens históricas e referências repetidas sem perda de requisitos e verificar coerência e funcionalidade em E04/E05. Não substituir instrumentos vigentes nem generalizar DEL-012. E03/P047 limitada ao produtor incremental e validação da interface conforme DEL-013/027/030; importador e alterações do Gerador permanecem na frente própria. P012–P013 diferidas; P047–P052 abertas. Não alterar ficha, estado ficcional ou executar CP11. E03 aguarda comando.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
