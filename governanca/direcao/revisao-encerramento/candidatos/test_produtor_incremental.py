@@ -20,7 +20,7 @@ class Tests(unittest.TestCase):
         e=effect();e["dependencies"]=["missing"]
         with self.assertRaises(ValueError): produce(env(),[e])
     def test_prior(self):
-        p=produce(env(),[effect()]);e=p["effects"][0]; prior={("T",e["id"]):semantic(e)}
+        p=produce(env(),[effect()]);e=p["effects"][0]; prior={e["id"]:semantic(e)}
         self.assertEqual(validate(p,prior=prior)[e["id"]],"referencia_ja_conhecida")
         q=produce(env(),[effect(params={"amount":200,"unit":"XP"})])
         with self.assertRaises(ValueError): validate(q,prior=prior)
@@ -28,4 +28,16 @@ class Tests(unittest.TestCase):
         with self.assertRaises(ValueError): produce(env(),[effect("patch","replace")])
     def test_zero_weight(self):
         with self.assertRaises(ValueError): produce(env(),[effect("inventory","add",{"item_id":"TEST","quantity":1,"weight_lb":"0","value_po":"10"})])
+    def test_alias_stable(self):
+        p=produce(env(),[effect()]); a=env(); a["targets"]["OTHER"]=a["targets"].pop("T")
+        e=effect(); e["target"]="OTHER"
+        q=produce(a,[e])
+        self.assertEqual(p["effects"][0]["id"],q["effects"][0]["id"])
+        self.assertEqual(semantic(p["effects"][0]),semantic(q["effects"][0]))
+    def test_alias_duplicate(self):
+        a=env(); a["targets"]["OTHER"]=copy.deepcopy(a["targets"]["T"])
+        with self.assertRaises(ValueError): produce(a,[effect()])
+    def test_external_internal(self):
+        p=produce(env(),[effect()]); a=env(); a["external_effects"]=[p["effects"][0]["id"]]
+        with self.assertRaises(ValueError): produce(a,[effect()])
 if __name__=="__main__": unittest.main()
