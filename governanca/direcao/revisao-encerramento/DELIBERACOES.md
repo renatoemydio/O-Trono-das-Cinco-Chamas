@@ -184,6 +184,14 @@ Aprovar a proposta B04 integralmente: apurar XP por desafio efetivamente superad
 
 **Precisão posterior aprovada pelo jogador (26/12/2026):** o CP5 apura o XP adquirido na sessão e concilia sua aplicação, sem obrigação de calcular níveis alcançáveis ou conduzir evolução. O Gerador de Fichas 2.0 calcula a progressão ao receber o crédito incremental; preservar RC-002 e escolhas do jogador. A responsabilidade candidata CP5.4 fica limitada a sinalizar dependências de progressão quando indispensáveis, sem cálculo obrigatório. Esta precisão prevalece sobre a seção 16 da proposta; B04 permanece aprovada. Autoriza prosseguir B05.
 
+### DEL-018 — Redesenho do CP6
+
+**Estado:** aprovado pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** B05, seção 17 de DIAGNOSTICO.md, commit c9d305b848d078b34c58e86643a4453a0f9b73b7; aceite expresso “Aprovo a B05. Registre a deliberação e conclua a B05.”
+
+Aprovar integralmente a proposta B05: registrar consequências comprovadas nos proprietários pertinentes, recuperar seletivamente registros atingidos e dependências, preservar causas, conhecimento situado, sigilo na apresentação, autonomia do jogador e corte temporal. Não duplicar efeitos, cadastros ou despesas. CP6 trata consequências jogadas; CP11 trata continuidade temporal devida, inventário de Núcleos ativos/suspensos e conciliação dos efeitos já resolvidos, após CP10 efetivo e autorização própria. Preservar pendências anteriores, encaminhar divergências mecânicas à revisão competente sem reaplicar efeitos. Microtarefas candidatas, contratos e dimensionamento posteriores. P019 resolvida no escopo de proposta, sem homologação técnica. Não alterar protocolo vigente, ficha, Gerador ou sessão.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
