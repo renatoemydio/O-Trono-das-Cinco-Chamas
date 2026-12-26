@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; C01–C03 aprovadas; P001, P003–P011 e P014–P029 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P030–P052 abertas.
+**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta; etapa C concluída no escopo de proposta (C01–C04); P001, P003–P011 e P014–P032 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P033–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -58,20 +58,20 @@ Evidências anteriores:
 
 
 
-**Última microtarefa:** C03 — aprovada, DEL-023, seção 22 de DIAGNOSTICO.md.
+**Última microtarefa:** C04 — aprovada, DEL-024, seção 23 de DIAGNOSTICO.md. Etapa C concluída no escopo de proposta: C01/DEL-021 (inventário), C02/DEL-022 (evolução causal e temporal), C03/DEL-023 (contratos e acontecimentos), C04/DEL-024 (integração CP11).
 
-**Próxima microtarefa:** C04 — integração do CP11; articulação entre preparação, narração e encerramento.
+**Próxima microtarefa:** D01 — contratos das microtarefas; especificações individuais e critérios objetivos de conclusão.
 
-**Pendências pertinentes à C04:** P030–P032 (não duplicar consequências CP6/CP11, integrar continuidade à preparação e narração, preservar oportunidades de intervenção).
+**Pendências pertinentes à D01:** P033–P034.
 
-**Fontes indispensáveis à C04:** CP11-CONTINUIDADE-TEMPORAL.md, Continuidade-Temporal-V7.2.md, PROCEDIMENTOS.md, CONDUCAO-ADAPTATIVA.md, HORIZONTE.md, deliberação de condução adaptativa, registros pertinentes CP6/CP9/CP11, planejamento e DEL-018,020–023.
+**Fontes indispensáveis à D01:** PLANEJAMENTO.md, DIAGNOSTICO.md (propostas B e C), DELIBERACOES.md (DEL-013–024), PENDENCIAS.md, Arquitetura V2.2 e Contratos Operacionais V2 adotados, procedimentos CP1–CP11 pertinentes. Recuperação seletiva por contrato.
 
-**Limites:** C03 aprovada; DEL-023 em 04d9dc69e929649becff098c8ecb05a8c90d63cb, pendências em 66f46e178eee572bc93a450533a3c48a0b1dbb10. Proposta publicada em 37de5bfe9588714dae19aee35cd1b90deae2ac1c. C04 proposta publicada e relida na seção 23 de DIAGNOSTICO.md, commit 113b7b9e198f02ed7d64631017c3f8b495dd15ad; P030–P032 aguardam aceite expresso antes de consolidar etapa C e passar a D01. Não implementar, executar CP11, alterar ficha ou avançar tempo. Preservar DEL-013–023 e correção factual da seção 20 sobre SES-000007.
+**Limites:** C04 aprovada; DEL-024 em d4f025625cb18e6909fa38814987538e472cfbcf, pendências em a51a3f7d370357b101c94e97327cd64bc42b174d. Proposta publicada em 113b7b9e198f02ed7d64631017c3f8b495dd15ad. D01 aguarda comando de prosseguimento; elaborar especificações sem implementar ou adotar novo protocolo. Preservar DEL-013–024 e correção factual da seção 20 sobre SES-000007. Não executar CP11, alterar ficha ou avançar tempo.
 
-**Bloqueios:** nenhum na conclusão documental C03; importador incremental futuro permanece dependência de integração. CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente, conforme seção 20; não reexecutar nem presumir nova auditoria integral.
+**Bloqueios:** nenhum na conclusão documental da etapa C; importador incremental futuro permanece dependência de integração. CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente; não reexecutar nem presumir nova auditoria integral.
 
 
-Este estado consolida a etapa B após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
+Este estado consolida as etapas B e C após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
 
 ## 5. Autorizações vigentes
 
