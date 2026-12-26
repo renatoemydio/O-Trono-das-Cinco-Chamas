@@ -67,7 +67,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à B01:** recortes CP1 e CP2 de configuracao/operacional/ENCERRAMENTO-CP1-CP10.md, planejamento, deliberações, diagnóstico A01–A03, provas de transcrição e identidade da Sessão 7 conforme necessário.
 
-**Limites:** B01 ainda não executada; elaborar proposta, não implementar nem alterar ficha, regularizar CP10 ou avançar tempo.
+**Limites:** B01 proposta publicada e relida na seção 13 de DIAGNOSTICO.md, commit 89993dff925bfea45fdde89c5e824d98c36ae983. P014 e P015 aguardam deliberação expressa; próxima operação é registrar aceite ou revisão, não avançar B02 antes disso. Não implementar nem alterar ficha, regularizar CP10 ou avançar tempo.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
