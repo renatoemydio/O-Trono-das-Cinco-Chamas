@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; B01–B06 aprovadas no escopo de proposta; P001, P003–P011 e P014–P021 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P022–P052 abertas.
+**Estado consolidado da frente:** A00–A04 encerradas; etapa B concluída no escopo de proposta, B01–B07 aprovadas; P001, P003–P011 e P014–P023 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P024–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -58,19 +58,19 @@ Evidências anteriores:
 
 
 
-**Última microtarefa:** B06 — aprovada, DEL-019, proposta seção 18 de DIAGNOSTICO.md.
+**Última microtarefa:** B07 — aprovada, DEL-020, seção 19 de DIAGNOSTICO.md; etapa B concluída.
 
-**Próxima microtarefa:** B07 — redesenho do CP9 e CP10, retomada e encerramento formal.
+**Próxima microtarefa:** C01 — inventário dos processos, recuperação dos Núcleos ativos e suspensos.
 
-**Pendências pertinentes à B07:** P022–P023.
+**Pendências pertinentes à C01:** P024–P025.
 
-**Fontes indispensáveis à B07:** CP9/CP10 vigentes, Consolidação-da-Ficha-por-Sessao.md, MARCO-RETOMADA-CP9.md e PROPOSTA-RECIBO-CP10.md da Sessão 7, planejamento, diagnóstico A02 e DEL-013–019.
+**Fontes indispensáveis à C01:** CP11-CONTINUIDADE-TEMPORAL.md, Continuidade-Temporal-V7.2.md, Núcleos e índices pertinentes, planejamento, DEL-018 e DEL-020.
 
-**Limites:** B06 aprovada expressamente; DEL-019 em 7092ce839dee2f8e312dacbcba55bcdb81e15ccb, pendências em 583d088da3753f73ebfb3476c4ef8959bb4aca58. B07 proposta publicada e relida na seção 19 de DIAGNOSTICO.md, commit d88000dbcfad65a207bb177ac5ec14684d5568b6. P022–P023 aguardam deliberação expressa; registrar aceite ou revisão antes de concluir etapa B. Sem implementação, alteração de ficha, regularização CP10 da Sessão 7 ou avanço temporal. Preservar precisão DEL-017 e ordem de apenas anotar alterações.
+**Limites:** B07 aprovada; DEL-020 em c44e0e328c372f85038912a03e389aa425569a66, pendências em ea704bf6913767c222aa8c030b595ea2108b3ae3. C01 ainda não executada; elaborar proposta sem implementar, executar CP11, alterar ficha, regularizar CP10 da Sessão 7 ou avançar tempo. Preservar DEL-013–020.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
-Este estado é atualizado com o resultado documental da A04. Sua conclusão efetiva exige publicação e releitura verificadas desta atualização, DIAGNOSTICO.md e PENDENCIAS.md.
+Este estado consolida a etapa B após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
 
 ## 5. Autorizações vigentes
 
