@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; B01–B02 aprovadas e concluídas no escopo de proposta; P001, P003–P011 e P014–P016 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P017–P052 abertas.
+**Estado consolidado da frente:** A00–A04 encerradas; B01–B03 aprovadas no escopo de proposta; P001, P003–P011 e P014–P017 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P018–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -58,15 +58,15 @@ Evidências anteriores:
 
 
 
-**Última microtarefa:** B02 — aprovada, DEL-015, proposta seção 14 de DIAGNOSTICO.md.
+**Última microtarefa:** B03 — aprovada, DEL-016, proposta seção 15 de DIAGNOSTICO.md.
 
-**Próxima microtarefa:** B03 — redesenho do CP4, consolidação da ficha e recursos.
+**Próxima microtarefa:** B04 — redesenho do CP5, experiência, progressão e companheiros.
 
-**Pendências pertinentes à B03:** P017.
+**Pendências pertinentes à B04:** P018.
 
-**Fontes indispensáveis à B03:** CP4 vigente, Consolidação-da-Ficha-por-Sessao.md, diagnóstico A01–A04, DEL-013 e DEL-015, provas pertinentes de CP4 da Sessão 7.
+**Fontes indispensáveis à B04:** CP5 vigente, Consolidação-da-Ficha-por-Sessao.md, DEL-013, DEL-015, DEL-016, provas pertinentes CP5 e revisão XP da Sessão 7, regras oficiais e RC adotadas pertinentes.
 
-**Limites:** B02 aprovada expressamente; DEL-015 em cc18a143c9022d54b370420aa2dfba79251f4f98, pendências em 6814226d42b578e7bbc91d86c01bef8ea1395217. B03 proposta publicada e relida na seção 15 de DIAGNOSTICO.md, commit 35b6df5eeaabac249df1effe7ee06555cfabf44a. P017 aguarda deliberação expressa; registrar aceite ou revisão antes de B04. Preservar ordem de apenas anotar alterações e suficiência informacional transversal. Sem implementação, alteração de ficha, regularização CP10 ou avanço temporal.
+**Limites:** B03 aprovada expressamente; DEL-016 em 69934e28d9bf786e8164497d59ca66b6a29dff44, pendências em 1e91d34a7277bb0fc1d1d5f9424031f41d0286cc. B04 ainda não executada; elaborar proposta, sem implementação, alteração de ficha, regularização CP10 ou avanço temporal. Preservar ordem de apenas anotar alterações.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
