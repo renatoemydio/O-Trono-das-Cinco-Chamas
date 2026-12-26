@@ -264,6 +264,14 @@ Aprovar integralmente a seção 25: recuperação seletiva em quatro camadas, N0
 
 Aprovar integralmente a seção 26: pacote incremental JSON versionado, identidade de campanha/sessão/ficha/escopo, revisão, integridade, causas estáveis, operações semânticas tipadas, provas e dependências. Exportar exclusivamente efeitos apurados não aplicados, preservar campos não atingidos, bloco cumulativo referencial e ordem causal; XP ganho sem cálculo obrigatório de progressão pelo Mestre. Importador futuro valida e simula sem gravar, apresenta diferenças e derivados pertinentes, exige aprovação expressa vinculada ao conjunto e revisão, revalida conflitos e aplica somente sob comando do jogador, preservando grupos causalmente indivisíveis. Deduplicar por causa e alvo; conciliar revisão, dependências e retorno incerto antes de repetir; não inferir aplicação por saldo coincidente. Comprovante recuperável com provas, revisões e estados por efeito; conciliar no Histórico/Controle sem saldo paralelo nem reabrir CP10 ou repetir CP11. Preservar última base válida por escopo. Aprovar critérios de homologação com dados fictícios inicialmente. P038–P041 resolvidas no escopo de especificação; P012–P013 continuam diferidas à frente própria do Gerador conforme DEL-013. Não implementar importador, alterar ficha, Gerador, normas vigentes ou estado ficcional. Preservar DEL-013–026.
 
+### DEL-028 — Autorizações e falhas (D04)
+
+**Estado:** aprovado pelo jogador; implementação e homologação pendentes.
+**Data:** 26/12/2026.
+**Origem:** seção 27 de DIAGNOSTICO.md, commit 64fda7c90802dca5d7431c088a2819df8bd91bb0; aceite expresso “Aprovo a D04. Registre a deliberação e conclua a D04.”
+
+Aprovar integralmente a seção 27: modalidades e escopos de autorização, autonomia interna por checkpoint sem novos aceites por microtarefa, aceites sequenciais expressos, CP10 efetivo após aceite/gravação/releitura e CP11 com autorização posterior própria. Continue/Retome não substitui aceite pendente. Registrar prova e escopo; revalidar alterações materiais e obter novo aceite apenas quando necessário. Aprovar classificação de falhas, contenção localizada, preservação de resultados válidos, recuperação seletiva, conciliação de retorno incerto e publicação parcial antes de repetir, tratamento de concorrência sem sobrescrita, retentativas fundamentadas e comunicação objetiva de impedimentos. Chat padrão; Work somente bloqueio técnico localizado. Preservar contratos protegidos, DEL-013–027, autoridade do jogador e distinção entre apuração e aplicação mecânica. P042–P043 resolvidas no escopo de especificação; testes e adoção posteriores. Não alterar protocolo vigente, ficha ou estado ficcional.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
