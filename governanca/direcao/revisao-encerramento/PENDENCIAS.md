@@ -134,7 +134,8 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P042–P043|Resolvidas no escopo de proposta|DEL-028; implementação e homologação pendentes.|
 |P044|Resolvida no escopo de proposta|DEL-029; implementação e homologação pendentes.|
 |P045|Resolvida|DEL-030; especificação definitiva aprovada, implementação e homologação pendentes.|
-|P046–P052|Abertas|Próxima E02. Preservar DEL-013–030.|
+|P046|Resolvida no escopo documental candidato|DEL-031; seis instrumentos verificados; normalização, homologação e adoção pendentes.|
+|P047–P052|Abertas|Próxima E03. Preservar DEL-013–031.|
 
 Evidências das publicações já verificadas:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
