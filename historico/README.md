@@ -2,6 +2,10 @@
 
 Sessões, transcrições importadas e referências aos acontecimentos comprovados. Cada sessão reúne sua identidade, corte, estado, provas e pendências. O Markdown original, os derivados e os aceites possuem registros próprios. [Modelo de sessão](MODELO-SESSAO.md)
 
+**Ficha em somente leitura por decisão de Renato.** Na retomada e no início de cada sessão, ler e continuar o [bloco de notas da ficha](BLOCO-DE-NOTAS-FICHA.md). Manter as diferenças aqui no Histórico até autorização específica para corrigir. Não transferir anotações para a ficha.
+
+**Ficha em somente leitura por decisão de Renato.** Na retomada e no início de cada sessão, ler e continuar o [bloco de notas da ficha](BLOCO-DE-NOTAS-FICHA.md). Registrar as diferenças no Histórico até autorização específica para corrigir. Não transferir anotações para a ficha.
+
 | Sessão | Estado |
 | --- | --- |
 | [SES-000001](SES-000001/SESSAO.md) | Encerrada, com CP11 concluído |
@@ -10,4 +14,4 @@ Sessões, transcrições importadas e referências aos acontecimentos comprovado
 | [SES-000004](SES-000004/SESSAO.md) | Encerrada, com CP11 concluído |
 | [SES-000005](SES-000005/SESSAO.md) | [Encerrada](SES-000005/RECIBO-ENCERRAMENTO-CP10.md), com CP11 concluído |
 | [SES-000006](SES-000006/SESSAO.md) | [Encerrada](SES-000006/RECIBO-ENCERRAMENTO-CP10.md), com [CP11 concluído](SES-000006/CONTINUIDADE-TEMPORAL-CP11.md) |
-| [SES-000007](SES-000007/SESSAO.md) | Aberta |
+| [SES-000007](SES-000007/SESSAO.md) | CP4 aceito · [CP5 documental](SES-000007/CONCILIACAO-FICHA-CP5.md) aguarda aceite |

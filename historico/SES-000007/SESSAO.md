@@ -67,3 +67,11 @@ Lotes 01 (I-000389 a I-000417) e 02 (I-000418 a I-000447), emissão conjunta por
 Aceite expresso do CP3 por Renato: “Aprovo o CP3. Pode prosseguir para o CP4 da Sessão 7.” Retomada autorizada: “Continue com o encerramento.”
 
 [Conferência por vínculo](CONFERENCIA-FICHA-CP4.md) · abertura 254, leitura 279 e revisão 280 confirmada e relida. Oito correções em uma única operação. Verificação dos 98 registros ativos, com ressalvas delimitadas no relatório. Não repetir a operação. Pendente o aceite expresso do CP4. A sessão permanece aberta documentalmente; CP5 não iniciado.
+
+## Aceite do CP4 e CP5 documental
+
+Renato aprovou o CP4 com as ressalvas e determinou o registro de todas as alterações necessárias **sem inserir nada na ficha**, inclusive na próxima sessão. A ordem de continuar permite a apuração documental. Os oito ajustes anteriores da revisão 280 estão confirmados; não os repetir nem reverter.
+
+**Na retomada:** ler e continuar o [mesmo bloco de notas](../BLOCO-DE-NOTAS-FICHA.md) antes de qualquer decisão mecânica pertinente. Levar a referência e os IDs em aberto para o marco de continuidade, o recibo e a abertura futura, quando esses atos forem autorizados. A suspensão persiste até ordem própria de correção. Não publicar efeitos em ficha nem lançar XP, mesmo com aceite de uma etapa documental.
+
+[CP5 · apuração para aceite](CONCILIACAO-FICHA-CP5.md). Proposta de 3.180 XP para Aelar, incluindo referência de ND sujeita a validação; não aplicada. Companheiros e recursos anotados, sem edição de ficha ou bloco mecânico. A sessão permanece aberta para encerramento no corte I-000447 / T-002615. Aguarda aceite expresso do CP5. CP6 não iniciado. Sem nova sessão, CP11 ou passagem de tempo.
