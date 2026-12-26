@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A03 concluídas; A04 encerrada por delimitação expressa DEL-013; P001, P003–P011 resolvidas, P002 superada exclusivamente nesta frente; P012–P013 diferidas à frente do Gerador, P014–P052 abertas.
+**Estado consolidado da frente:** A00–A04 encerradas; B01 aprovada e concluída no escopo de proposta; P001, P003–P011 e P014–P015 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P016–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -61,13 +61,13 @@ Evidências anteriores:
 
 **Última microtarefa:** A04 — diagnóstico preliminar e delimitação DEL-013 (a5538a0e7a95423c1b97658cb0f22d6dfc2e44c6); diagnóstico seção 12 publicado e relido em 64eaded5dffa323441f00e33428aeca434154191; pendências em adfb4586eb07a4a8c3da9f32f64823fb9bc7b191. Requisito obrigatório: exportação de pacote incremental pelo encerramento; importador e aprovação na frente do Gerador, dependência futura.
 
-**Próxima microtarefa:** B01 — redesenho de CP1 e CP2, processamento segmentado de transcrições e preservação de identidades e ordem.
+**Próxima microtarefa:** B02 — redesenho do CP3, registro de ocorrências relevantes.
 
-**Pendências pertinentes à B01:** P014 e P015. P012 e P013 diferidas, não homologadas.
+**Pendências pertinentes à B02:** consultar PENDENCIAS.md para o escopo B02.
 
-**Fontes indispensáveis à B01:** recortes CP1 e CP2 de configuracao/operacional/ENCERRAMENTO-CP1-CP10.md, planejamento, deliberações, diagnóstico A01–A03, provas de transcrição e identidade da Sessão 7 conforme necessário.
+**Fontes indispensáveis à B02:** CP3 do instrumento vigente, diagnóstico, DEL-014, planejamento e provas pertinentes de ocorrências da Sessão 7.
 
-**Limites:** B01 proposta publicada e relida na seção 13 de DIAGNOSTICO.md, commit 89993dff925bfea45fdde89c5e824d98c36ae983. P014 e P015 aguardam deliberação expressa; próxima operação é registrar aceite ou revisão, não avançar B02 antes disso. Não implementar nem alterar ficha, regularizar CP10 ou avançar tempo.
+**Limites:** B01 aprovada expressamente; DEL-014 em cf6f873908ace4f3cda12acf9ec33808f7666bc3, pendências em 22b221a414043d2b63c87654b6215f3c047e93e2. B02 ainda não executada; elaborar proposta, sem implementação, alteração de ficha, regularização CP10 ou avanço temporal.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
