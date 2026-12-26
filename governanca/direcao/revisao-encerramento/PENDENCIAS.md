@@ -117,7 +117,8 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P011|Resolvida|Critérios diagnósticos de dimensionamento na seção 11; calibração e homologação futuras, sem adoção antecipada.|
 |P012|Diferida|Inspeção preliminar registrada na seção 12 de DIAGNOSTICO.md; aprofundamento na frente do Gerador, DEL-013.|
 |P013|Diferida|Importação integral/incremental e tela de aprovação na frente do Gerador, DEL-013; não homologadas.|
-|P014–P052|Abertas|Próxima B01. Preservar requisito de pacote incremental do encerramento e dependência externa do importador.|
+|P014–P015|Resolvidas no escopo de proposta|DEL-014, aceite expresso; implementação e homologação pendentes.|
+|P016–P052|Abertas|Próxima B02. Preservar requisito de pacote incremental e dependência externa do importador.|
 
 Evidências das publicações já verificadas:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
@@ -159,3 +160,5 @@ Pendências resolvidas permanecerão registradas para preservar a rastreabilidad
 O RETOMADA.md deverá indicar a próxima microtarefa e referenciar somente as pendências necessárias à sua execução.
 
 Este documento não constitui autorização de implementação nem altera os procedimentos vigentes da campanha.
+
+B01 aprovada expressamente e registrada na DEL-014, commit cf6f873908ace4f3cda12acf9ec33808f7666bc3. P014 e P015 resolvidas no escopo de proposta.
