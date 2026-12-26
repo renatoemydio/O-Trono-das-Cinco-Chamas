@@ -1,0 +1,153 @@
+# Registro de pendências — Revisão do encerramento das sessões
+
+**Projeto:** O Trono das Cinco Chamas
+**Data:** 26/12/2026
+**Versão:** 1.0
+**Estado:** registro inicial atualizado durante a publicação da A00.
+
+## 1. Infraestrutura documental
+
+|ID|Pendência|Responsável|
+|---|---|---|
+|P001|Produzir o documento de retomada|A00.6|
+|P002|Validar a execução do preparador documental no Instant|A00.7|
+|P003|Preparar o pacote documental|A00.7|
+|P004|Publicar os cinco documentos no GitHub|A00.8|
+|P005|Reler e verificar os documentos publicados|A00.9|
+
+## 2. Diagnóstico do procedimento vigente
+
+|ID|Pendência|Responsável|
+|---|---|---|
+|P006|Inventariar as normas vigentes dos CP1–CP11|A01|
+|P007|Verificar as revisões efetivamente adotadas dos instrumentos|A01|
+|P008|Examinar o encerramento real da Sessão 7|A02|
+|P009|Identificar dificuldades, redundâncias e falhas de execução|A02|
+|P010|Identificar os gargalos de contexto e processamento|A03|
+|P011|Determinar os critérios de dimensionamento das microtarefas|A03|
+|P012|Examinar o formato atual de exportação da Ficha 2.0|A04|
+|P013|Examinar as capacidades atuais de importação da ficha|A04|
+
+## 3. Redesenho dos CP1–CP10
+
+|ID|Pendência|Responsável|
+|---|---|---|
+|P014|Definir o processamento segmentado das transcrições|B01|
+|P015|Preservar a identificação e a ordem das mensagens|B01|
+|P016|Definir o tratamento das ocorrências relevantes|B02|
+|P017|Decompor a consolidação da ficha e dos recursos|B03|
+|P018|Decompor a experiência, progressão e companheiros|B04|
+|P019|Decompor consequências, agentes e processos|B05|
+|P020|Redesenhar a preservação documental|B06|
+|P021|Distribuir as responsabilidades de auditoria|B06|
+|P022|Redesenhar a preparação da retomada|B07|
+|P023|Definir o conteúdo e as condições do encerramento formal|B07|
+
+## 4. Continuidade temporal do mundo — CP11
+
+|ID|Pendência|Responsável|
+|---|---|---|
+|P024|Definir a recuperação dos Núcleos ativos e suspensos|C01|
+|P025|Definir critérios de relevância e vencimento temporal|C01|
+|P026|Estabelecer a decomposição da arbitragem causal|C02|
+|P027|Definir o tratamento da evolução e da permanência dos processos|C02|
+|P028|Definir o acompanhamento de contratos e compromissos|C03|
+|P029|Definir o tratamento dos acontecimentos externos|C03|
+|P030|Impedir a duplicação de consequências entre CP6 e CP11|C04|
+|P031|Integrar a continuidade temporal à preparação e à narração|C04|
+|P032|Preservar as oportunidades de intervenção do jogador|C04|
+
+## 5. Arquitetura operacional
+
+|ID|Pendência|Responsável|
+|---|---|---|
+|P033|Elaborar os contratos individuais das microtarefas|D01|
+|P034|Definir critérios objetivos de conclusão|D01|
+|P035|Definir a recuperação seletiva de contexto|D02|
+|P036|Definir a persistência dos resultados intermediários|D02|
+|P037|Avaliar a necessidade de simplificação da publicação administrativa|D02|
+|P038|Especificar o pacote incremental de alterações da ficha|D03|
+|P039|Definir validação, pré-visualização e aprovação das alterações|D03|
+|P040|Impedir duplicações e conflitos de revisão da ficha|D03|
+|P041|Definir comprovantes de aplicação e conciliação mecânica|D03|
+|P042|Definir autorizações e aceites|D04|
+|P043|Definir recuperação de falhas e interrupções|D04|
+|P044|Definir o protocolo permanente de retomada|D05|
+
+## 6. Implementação e homologação
+
+|ID|Pendência|Responsável|
+|---|---|---|
+|P045|Consolidar as deliberações aprovadas|E01|
+|P046|Identificar e atualizar os instrumentos operacionais afetados|E02|
+|P047|Implementar as funcionalidades autorizadas na Ficha 2.0|E03|
+|P048|Executar teste retrospectivo de encerramento no Instant|E04|
+|P049|Verificar a continuidade entre conversas independentes|E04|
+|P050|Auditar a integridade narrativa, mecânica e documental|E05|
+|P051|Verificar a viabilidade operacional integral no Instant|E05|
+|P052|Submeter o novo procedimento à homologação do jogador|E05|
+
+## 7. Estados das pendências
+
+Cada pendência poderá assumir um dos seguintes estados:
+
+- Aberta: ainda não investigada ou resolvida.
+- Em análise: investigação iniciada.
+- Aguardando deliberação: solução apresentada ao jogador.
+- Aprovada: solução autorizada, mas ainda não implementada.
+- Em implementação: execução autorizada em andamento.
+- Resolvida: resultado produzido e verificado.
+- Bloqueada: impedimento identificado e documentado.
+- Superada: questão tornada desnecessária por decisão posterior fundamentada.
+
+Todas as pendências deste registro inicial permaneciam abertas na sua produção textual. Atualização durante a A00:
+
+|ID|Estado|Evidência ou condição|
+|---|---|---|
+|P001|Resolvida quanto à produção textual|Documento RETOMADA.md integral fornecido pelo jogador em 26/12/2026; publicação e releitura abrangidas por P004 e P005.|
+|P002|Superada exclusivamente na A00|DEL-012, registrada no commit 8a5a95c4df3093fa629be8b0a2f392ea61d213e7. Não equivale à validação do preparador nem à simplificação geral.|
+|P003|Em implementação|Preparação individual autorizada pela DEL-012; resolução condicionada à preparação validada dos cinco documentos.|
+|P004|Em implementação|PLANEJAMENTO.md, DIAGNOSTICO.md e DELIBERACOES.md publicados; resolução condicionada à publicação dos cinco documentos.|
+|P005|Em implementação|Os três primeiros arquivos foram relidos e conferidos; resolução condicionada à releitura e verificação dos cinco documentos.|
+|P006–P052|Abertas|Nenhuma investigação ou implementação antecipada.|
+
+Evidências das publicações já verificadas:
+- PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
+- DIAGNOSTICO.md: a2621b47b42cd23b90f262e4c35480adce1da0b6.
+- DELIBERACOES.md: 8a5a95c4df3093fa629be8b0a2f392ea61d213e7.
+
+A conclusão de P003–P005 e da A00 deverá ser registrada após a comprovação das respectivas condições, sem antecipar resultados.
+
+## 8. Critérios de resolução
+
+Uma pendência somente poderá ser considerada resolvida quando houver:
+
+1. Resultado correspondente ao seu objeto.
+2. Atendimento aos critérios de conclusão.
+3. Aprovação do jogador, quando necessária.
+4. Evidência documental verificável.
+5. Identificação da revisão em que o resultado foi registrado.
+
+Uma proposta de solução não equivale à resolução da pendência.
+
+## 9. Dependências e bloqueios
+
+A conclusão da A00 precede o início da A01.
+
+As etapas de diagnóstico fundamentam as propostas de redesenho. As propostas aprovadas fundamentam a arquitetura operacional. A implementação depende da autorização das soluções correspondentes.
+
+A existência de um bloqueio localizado não deverá impedir atividades independentes, desde que sua execução não viole dependências ou autorizações.
+
+Nenhum bloqueio deverá ser ocultado, nem considerado resolvido mediante simples mudança de conversa.
+
+## 10. Manutenção do registro
+
+O registro deverá ser atualizado ao término das microtarefas pertinentes.
+
+Novas pendências receberão identificadores sequenciais, sem reutilização dos anteriores.
+
+Pendências resolvidas permanecerão registradas para preservar a rastreabilidade histórica.
+
+O RETOMADA.md deverá indicar a próxima microtarefa e referenciar somente as pendências necessárias à sua execução.
+
+Este documento não constitui autorização de implementação nem altera os procedimentos vigentes da campanha.
