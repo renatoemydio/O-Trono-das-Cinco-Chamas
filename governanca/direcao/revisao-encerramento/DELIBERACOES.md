@@ -208,6 +208,14 @@ Aprovar integralmente a proposta B06: CP7 produz cópia finita verificável do c
 
 Aprovar integralmente B07: marco CP9 suficiente e recuperação seletiva, preservar corte, escolhas, fontes, cobertura e bloco cumulativo. CP10 reúne provas, produz e verifica pacote incremental conforme DEL-013 e precisão DEL-017, apresenta proposta e ressalvas, exige aceite final expresso, revalida dependências atingidas, grava, relê e emite recibo efetivo e entrega resultados. Distinguir aprovação, publicação, aplicação mecânica e consolidação técnica; preservar última base válida por escopo, pendências e prevenção de duplicidade. CP11 somente após recibo efetivo e autorização própria. P022–P023 resolvidas no escopo de proposta. Etapa B concluída nesse escopo mediante DEL-014–020, preservadas DEL-013 e precisão DEL-017. Contratos, dimensionamento, implementação e homologação posteriores. Não alterar protocolo vigente, ficha, Gerador ou sessão; não regularizar CP10 da Sessão 7 nesta frente.
 
+### DEL-021 — Inventário dos processos (C01)
+
+**Estado:** aprovado pelo jogador; implementação pendente.
+**Data:** 26/12/2026.
+**Origem:** C01, seção 20 de DIAGNOSTICO.md, commit ddf5aad53985221f97407ef117480935dc711e64; aceite expresso do jogador.
+
+Aprovar integralmente C01: inventariar todos os Núcleos ativos e suspensos, cruzar identidades, manifestos e proprietários, incluir tarefas pontuais e eventos externos pertinentes sem promoção automática a Núcleo. Separar inventário leve e recuperação aprofundada; examinar cada ativo, verificar gatilhos dos suspensos, preservar último marco, intervalo, fontes, dependências e incerteza temporal. Prazo alcançado exige avaliação, não comprova conclusão. Conciliar jogo e CP6 sem repetir efeitos; não reabrir encerrados sem causa. Fila referencial sem cadastro concorrente; preservar cobertura e sigilo na apresentação. P024–P025 resolvidas no escopo de proposta. Preservar correção factual da seção 20 sobre CP10 e CP11 da Sessão 7. Contratos, dimensionamento, implementação e homologação posteriores. Não executar CP11, alterar ficha ou avançar tempo.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
