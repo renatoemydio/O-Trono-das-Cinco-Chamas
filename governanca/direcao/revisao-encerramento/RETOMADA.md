@@ -66,7 +66,7 @@ Evidências anteriores:
 
 **Fontes indispensáveis à D01:** PLANEJAMENTO.md, DIAGNOSTICO.md (propostas B e C), DELIBERACOES.md (DEL-013–024), PENDENCIAS.md, Arquitetura V2.2 e Contratos Operacionais V2 adotados, procedimentos CP1–CP11 pertinentes. Recuperação seletiva por contrato.
 
-**Limites:** C04 aprovada; DEL-024 em d4f025625cb18e6909fa38814987538e472cfbcf, pendências em a51a3f7d370357b101c94e97327cd64bc42b174d. Proposta publicada em 113b7b9e198f02ed7d64631017c3f8b495dd15ad. D01 aguarda comando de prosseguimento; elaborar especificações sem implementar ou adotar novo protocolo. Preservar DEL-013–024 e correção factual da seção 20 sobre SES-000007. Não executar CP11, alterar ficha ou avançar tempo.
+**Limites:** C04 aprovada; DEL-024 em d4f025625cb18e6909fa38814987538e472cfbcf, pendências em a51a3f7d370357b101c94e97327cd64bc42b174d. Proposta publicada em 113b7b9e198f02ed7d64631017c3f8b495dd15ad. D01 proposta publicada e relida na seção 24 de DIAGNOSTICO.md, commit 58c2e8d770eca1e24e39b3856442adf3e3146874; P033–P034 aguardam aceite antes de D02. Não implementar ou adotar novo protocolo. Preservar DEL-013–024 e correção factual da seção 20 sobre SES-000007. Não executar CP11, alterar ficha ou avançar tempo.
 
 **Bloqueios:** nenhum na conclusão documental da etapa C; importador incremental futuro permanece dependência de integração. CP10 efetivo e CP11 concluído da Sessão 7 localizados e relidos no alcance pertinente; não reexecutar nem presumir nova auditoria integral.
 
