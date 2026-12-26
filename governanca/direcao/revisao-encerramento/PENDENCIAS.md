@@ -119,7 +119,8 @@ Todas as pendências deste registro inicial permaneciam abertas na sua produçã
 |P013|Diferida|Importação integral/incremental e tela de aprovação na frente do Gerador, DEL-013; não homologadas.|
 |P014–P015|Resolvidas no escopo de proposta|DEL-014, aceite expresso; implementação e homologação pendentes.|
 |P016|Resolvida no escopo de proposta|DEL-015, suficiência informacional; implementação e homologação pendentes.|
-|P017–P052|Abertas|Próxima B03. Preservar DEL-013 e diretriz transversal DEL-015.|
+|P017|Resolvida no escopo de proposta|DEL-016; implementação e homologação pendentes.|
+|P018–P052|Abertas|Próxima B04. Preservar DEL-013, DEL-015 e DEL-016.|
 
 Evidências das publicações já verificadas:
 - PLANEJAMENTO.md: 42c407b5631c63f553027d8e6c75b16c4def921a.
