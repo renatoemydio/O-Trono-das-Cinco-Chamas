@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00 e A01 concluídas; A02 concluída após publicação e releitura dos três registros; P001, P003–P009 resolvidas, P002 superada exclusivamente nesta frente; P010–P052 abertas.
+**Estado consolidado da frente:** A00–A02 concluídas; A03 concluída após publicação e releitura dos três registros; P001, P003–P011 resolvidas, P002 superada exclusivamente nesta frente; P012–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -57,17 +57,19 @@ Evidências anteriores:
 
 **Última microtarefa:** A02 — diagnóstico retrospectivo, DIAGNOSTICO.md seção 10, publicado e relido em 641e0352d2e112222d1b3b7eeda1f1b7d53c27fd; pendências publicadas e relidas em 6678185444e939eacd7fcb9626c8b7907f2d1c21. CP10 efetivo da Sessão 7 não comprovado; regularização separada, sem reexecução de efeitos.
 
-**Próxima microtarefa:** A03 — identificar gargalos de contexto e processamento e critérios de dimensionamento das microtarefas.
+**Última microtarefa:** A03 — diagnóstico de gargalos e critérios de dimensionamento, seção 11 de DIAGNOSTICO.md, publicado e relido em b51b48117b14772221171ebbc9ce9e988457dfd6; pendências em 94306a909a16f041e6a8d0a8e108fea2273c2fcc.
 
-**Pendências pertinentes à A03:** P010 e P011. P006–P009 permanecem como evidências históricas resolvidas.
+**Próxima microtarefa:** A04 — investigar importação/exportação e consolidação da Ficha 2.0.
 
-**Fontes indispensáveis à A03:** seções 9–10 de DIAGNOSTICO.md, recortes pertinentes de PLANEJAMENTO.md e DELIBERACOES.md, provas de volume e processamento da Sessão 7 quando necessárias; distinguir medições de estimativas.
+**Pendências pertinentes à A04:** P012 e P013, conforme planejamento. P006–P011 resolvidas no escopo diagnóstico.
 
-**Limites:** A03 ainda não executada; não implementar propostas, alterar ficha, regularizar CP10 ou avançar tempo.
+**Fontes indispensáveis à A04:** planejamento e pendências pertinentes, contrato e provas de importação/exportação da Ficha 2.0, instrumento de consolidação por sessão e fontes técnicas necessárias, somente leitura.
 
-**Bloqueios:** nenhum para publicação do diagnóstico A02; fechamento efetivo da Sessão 7 não comprovado, questão separada.
+**Limites:** A04 ainda não executada; não implementar propostas, alterar ficha, regularizar CP10 ou avançar tempo.
 
-Este estado é atualizado com o resultado documental da A02. Sua conclusão efetiva exige publicação e releitura verificadas desta atualização, DIAGNOSTICO.md e PENDENCIAS.md.
+**Bloqueios:** nenhum para publicação do diagnóstico A03; fechamento efetivo da Sessão 7 não comprovado, questão separada.
+
+Este estado é atualizado com o resultado documental da A03. Sua conclusão efetiva exige publicação e releitura verificadas desta atualização, DIAGNOSTICO.md e PENDENCIAS.md.
 
 ## 5. Autorizações vigentes
 
