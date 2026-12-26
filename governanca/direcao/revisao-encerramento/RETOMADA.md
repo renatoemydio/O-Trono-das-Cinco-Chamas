@@ -44,7 +44,7 @@ Esses documentos constituem a memória operacional da frente de revisão.
 
 **Marco anterior comprovado:** A01 — publicação e releitura na revisão 2a2fe3270da7f607cc4dd75a95b4447b12b8b9f6.
 
-**Estado consolidado da frente:** A00–A04 encerradas; B01 aprovada e concluída no escopo de proposta; P001, P003–P011 e P014–P015 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P016–P052 abertas.
+**Estado consolidado da frente:** A00–A04 encerradas; B01–B02 aprovadas e concluídas no escopo de proposta; P001, P003–P011 e P014–P016 resolvidas nos respectivos escopos; P002 superada nesta frente; P012–P013 diferidas; P017–P052 abertas.
 
 A comparação com dfff5f769ee031801653091f6e6e81c415e22a41 confirmou cinco arquivos adicionados e nenhum arquivo preexistente alterado ou excluído.
 
@@ -55,19 +55,18 @@ Evidências anteriores:
 
 **Última microtarefa investigada:** A01 — inventário dos CP1–CP11 e revisão dos instrumentos adotados, com a alteração normativa de 17/12/2026 atribuída ao commit fc61af57cf1e9f344243d7db3f85d26a43c29335 e ao recibo controle/operacoes/recibos/26cbd63b6fb0d0890f5f5f756e95139cb15b60eadbd8ec082b6d1049d34a49b7.json. Resultado publicado na seção 9 de DIAGNOSTICO.md.
 
-**Última microtarefa:** A02 — diagnóstico retrospectivo, DIAGNOSTICO.md seção 10, publicado e relido em 641e0352d2e112222d1b3b7eeda1f1b7d53c27fd; pendências publicadas e relidas em 6678185444e939eacd7fcb9626c8b7907f2d1c21. CP10 efetivo da Sessão 7 não comprovado; regularização separada, sem reexecução de efeitos.
 
-**Última microtarefa:** A03 — diagnóstico de gargalos e critérios de dimensionamento, seção 11 de DIAGNOSTICO.md, publicado e relido em b51b48117b14772221171ebbc9ce9e988457dfd6; pendências em 94306a909a16f041e6a8d0a8e108fea2273c2fcc.
 
-**Última microtarefa:** A04 — diagnóstico preliminar e delimitação DEL-013 (a5538a0e7a95423c1b97658cb0f22d6dfc2e44c6); diagnóstico seção 12 publicado e relido em 64eaded5dffa323441f00e33428aeca434154191; pendências em adfb4586eb07a4a8c3da9f32f64823fb9bc7b191. Requisito obrigatório: exportação de pacote incremental pelo encerramento; importador e aprovação na frente do Gerador, dependência futura.
 
-**Próxima microtarefa:** B02 — redesenho do CP3, registro de ocorrências relevantes.
+**Última microtarefa:** B02 — aprovada, DEL-015, proposta seção 14 de DIAGNOSTICO.md.
 
-**Pendências pertinentes à B02:** consultar PENDENCIAS.md para o escopo B02.
+**Próxima microtarefa:** B03 — redesenho do CP4, consolidação da ficha e recursos.
 
-**Fontes indispensáveis à B02:** CP3 do instrumento vigente, diagnóstico, DEL-014, planejamento e provas pertinentes de ocorrências da Sessão 7.
+**Pendências pertinentes à B03:** P017.
 
-**Limites:** B01 aprovada expressamente; DEL-014 em cf6f873908ace4f3cda12acf9ec33808f7666bc3, pendências em 22b221a414043d2b63c87654b6215f3c047e93e2. B02 proposta publicada e relida na seção 14 de DIAGNOSTICO.md, commit 98dbeaa0d32a23b3db207242aee9590e35865d10. P016 aguarda deliberação expressa; próxima operação é registrar aceite ou revisão antes de B03. Sem implementação, alteração de ficha, regularização CP10 ou avanço temporal.
+**Fontes indispensáveis à B03:** CP4 vigente, Consolidação-da-Ficha-por-Sessao.md, diagnóstico A01–A04, DEL-013 e DEL-015, provas pertinentes de CP4 da Sessão 7.
+
+**Limites:** B02 aprovada expressamente; DEL-015 em cc18a143c9022d54b370420aa2dfba79251f4f98, pendências em 6814226d42b578e7bbc91d86c01bef8ea1395217. B03 ainda não executada; elaborar proposta, preservar ordem de apenas anotar alterações e suficiência informacional transversal. Sem implementação, alteração de ficha, regularização CP10 ou avanço temporal.
 
 **Bloqueios:** nenhum para publicação do diagnóstico A04; importador incremental futuro é dependência de integração, não impede redesenho; fechamento efetivo da Sessão 7 não comprovado, questão separada.
 
