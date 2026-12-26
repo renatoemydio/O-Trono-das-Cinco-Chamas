@@ -60,15 +60,15 @@ Evidências anteriores:
 
 **Última microtarefa:** E02 — aprovada, DEL-031, seção 30 de DIAGNOSTICO.md; seis instrumentos candidatos e mapa de interfaces publicados e verificados.
 
-**Próxima microtarefa:** E03 — produtor incremental e validação da interface da Ficha 2.0.
+**Próxima microtarefa:** E03 — consolidação documental mecânica, conforme DEL-032.
 
-**Pendência pertinente à E03:** P047, delimitada por DEL-013/027/030.
+**Pendência pertinente à E03:** P047 redimensionada; integração excluída.
 
-**Fontes indispensáveis à E03:** DIAGNOSTICO.md seções 26, 29 e 30, DELIBERACOES.md (DEL-013–031), PENDENCIAS.md, candidatos/INTEGRACAO-FICHA.md, Consolidação da Ficha por Sessão, Integração Ficha 2.0 e contratos pertinentes na revisão real.
+**Fontes indispensáveis à E03:** DEL-032, CP4/CP5/CP10 candidatos e registros cumulativos pertinentes.
 
-**Limites:** DEL-031 em f0585717e0d40cdd065f50b6aaeb4c049c1ed511; pendências em d49fc9d4feacb28e4536753e567fb5893746b0ec; evidências E02 em f6ff1544c7685825ab9795650bbfa3815760021f. E03 parcial: produtor corrigido, treze testes e contrato atualizado publicados e relidos; seção 31 de DIAGNOSTICO.md. Próxima operação autorizada: executar testes Python dos blobs publicados, corrigir e ampliar cobertura, verificar interface externa em leitura. P047 aberta; não avançar E04. Não alterar Gerador ou ficha; testar com dados fictícios. Preservar normalização dos candidatos antes da adoção, DEL-013–031 e correção factual da seção 20. Não executar CP11 ou avançar tempo. DEL-012 permanece excepcional; DEL-026 ainda não adotada.
+**Limites:** DEL-032 — Redimensionamento da E03 (26/12/2026). Por determinação expressa do jogador, prevalente sobre DEL-027/030/031 no escopo técnico: E03 limita-se à consolidação documental das alterações mecânicas CP4/CP5, XP adquirido sem progressão obrigatória, identificação de alterações aplicadas, não aplicadas e pendentes, continuidade cumulativa e entrega de documento recuperável ao jogador. Não definir formato de intercâmbio, estudar interface, desenvolver produtor, importador, exportador, motor ou testar integração. Toda importação/exportação, inclusive estudo dos arquivos existentes e recepção pelo motor de arquivo exportado com alterações parciais, fica diferida à frente própria. Código Python, testes e contrato anteriores são experimentais, não adotados, não executar e não constituem requisito ou bloqueio de E03–E05. Preservar histórico, ficha e normas vigentes. P047 permanece aberta apenas para consolidação documental e verificação dos candidatos; P012–P013 diferidas.
 
-**Bloqueios:** nenhum na conclusão documental E02; importador incremental externo, normalização final e homologação no Instant permanecem dependências futuras.
+**Bloqueios:** nenhum relativo à integração; normalização e homologação documental no Instant permanecem futuras.
 
 
 Este estado consolida as etapas B, C e D e E01–E02 após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
