@@ -514,3 +514,7 @@ Os candidatos incorporam literalmente seções 13–28 por agrupamento e seção
 ## 31. E03 — implementação parcial do produtor (26/12/2026)
 
 P047 aberta. Base DEL-031 e cf0c8b08d7a1a8b617623d9eace320f0a4ae5eb1. Publicados e relidos candidatos/producer (nome real produtor_incremental.py, commit bd3040cf701e190513b267d33895070fd835f8c1), test_produtor_incremental.py (ef53264727dd7b7c4e1c8b79f1fddb17a62bfa69) e CONTRATO-PACOTE-INCREMENTAL.md (a00174bf77885f319b2c959766f90f80ceddbc73). Produtor e dez métodos de teste fictício escritos, não executados nesta operação; não declarar aprovação de testes. Próximo: executar exatamente os blobs publicados em Python, corrigir defeitos, ampliar casos e registrar evidência; verificar interface externa em leitura. Limites e revisão técnica no contrato. Sem ficha, Gerador, CP11 ou tempo alterados. E03 parcial, não solicitar aceite final ainda.
+
+### E03 — revisão estática complementar
+
+Corrigidos ID causal baseado em identidade técnica, aliases duplicados e dependências externas que apontam para efeitos internos; produtor e70f50b4f1b151292d3bb353482e045dcc8c153f, testes b55d3f6c3bffe7f43f380f9eb67ee9b537538d84, contrato 88ae807eb4675e8cd57b5eb0cf091787dec66d14. Treze casos preparados. Bloqueio localizado: conector GitHub não executa Python nem transfere diretamente blobs privados ao runtime; execução exata dos blobs não demonstrada. Não declarar testes aprovados. Próximo: execução em ambiente Python com acesso aos blobs e verificação externa; P047 aberta.
