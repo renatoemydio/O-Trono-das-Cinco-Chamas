@@ -66,11 +66,62 @@ def main():
     require(b"".join(raw[x["byte_start"]:x["byte_end_exclusive"]] for x in intervals)==raw[matches[0].start():end], "Cobertura divergente")
     index = dict(session=session, source=source, sha256=digest(raw), preamble=[0,matches[0].start()], footer=[end,len(raw)], messages=intervals)
     request = dict(campaign_id=req["campaign_id"], cause=f"{session}/encerramento/cp2/posicoes-000001-{len(records):06d}", author="Mestre", authorization=req["authorization"], expected_commit=head, actions=[dict(kind="identity-create", prefix="T", expected_next=first, expected_queue_sha256=digest(qpath.read_bytes()), queue_page_expected_sha256=digest((ROOT/q["record_page"]["path"]).read_bytes()), records=records),dict(kind="document", path=f"historico/{session}/transcricoes/cp1-01/indice-cp2.json", expected_sha256=None, content=json.dumps(index,ensure_ascii=False,indent=2)+"\n")])
+    import shutil
+    import sys
     out = Path(os.environ["RUNNER_TEMP"])/"cp2"
-    package = write_package(ROOT,request,out)
-    require(bool(package["files"]), "Pacote vazio ou conciliacao pendente")
-    for f in package["files"]:
-        require(digest((out/f["path"]).read_bytes())==f["sha256"], "Hash do pacote divergente")
-    print("Pacote preparado; publicacao e releitura ainda necessarias.")
+    out.mkdir()
+    # Preparar lotes em checkout descartavel, sem alterar o checkout original.
+    work = out.parent / "cp2-work"
+    subprocess.check_call(["git","clone","--quiet","--no-hardlinks",str(ROOT),str(work)])
+    def wg(*args):
+        return subprocess.check_output(["git",*args],cwd=work).decode().strip()
+    wg("checkout","--detach",head)
+    wg("config","user.name","CP2 executor")
+    wg("config","user.email","cp2@users.noreply.github.com")
+    pos = 0
+    size = 40
+    batches = []
+    while pos < len(records):
+        n = min(size,len(records)-pos)
+        base = wg("rev-parse","HEAD")
+        qraw = (work/"controle/numeracao/registros.json").read_bytes()
+        qrow, = [x for x in json.loads(qraw)["records"] if x["properties"]["Prefixo"]=="T"]
+        action = dict(request["actions"][0], records=records[pos:pos+n], expected_next=first+pos, expected_queue_sha256=digest(qraw), queue_page_expected_sha256=digest((work/qrow["record_page"]["path"]).read_bytes()))
+        require(int(qrow["properties"]["Próximo disponível"])==first+pos,"Fila divergente")
+        actions = [action]
+        if pos+n == len(records):
+            for j,x in enumerate(index["messages"]):
+                x["code"] = f"T-{first+j:06d}"
+            actions.append(dict(request["actions"][1],content=json.dumps(index,ensure_ascii=False,indent=2)+"\n"))
+        sub = dict(request,expected_commit=base,cause=f"{session}/encerramento/cp2/posicoes-{pos+1:06d}-{pos+n:06d}",actions=actions)
+        dest = out/f"lote-{pos+1:06d}"
+        try:
+            package = write_package(work,sub,dest)
+        except ValueError as exc:
+            if "Recibo excede" not in str(exc) or n==1:
+                raise
+            if dest.exists(): shutil.rmtree(dest)
+            size = max(1,n//2)
+            continue
+        require(bool(package["files"]),"Pacote vazio")
+        for f in package["files"]:
+            data = (dest/f["path"]).read_bytes()
+            require(digest(data)==f["sha256"],"Hash divergente")
+            target = work/f["path"]
+            target.parent.mkdir(parents=True,exist_ok=True)
+            target.write_bytes(data)
+        subprocess.check_call([sys.executable,str(work/"ferramentas/validar-registro-ids.py"),"--repo",str(work)],cwd=work)
+        wg("add","--all")
+        wg("commit","-m",sub["cause"])
+        batches.append(dict(start=pos+1,end=pos+n,base=base,commit=wg("rev-parse","HEAD"),receipt=package["receipt_path"]))
+        pos += n
+    final = wg("rev-parse","HEAD")
+    rows = [r for r in Registry(work).export()["records"] if r.get("association",{}).get("session")==session and r["properties"]["Código"].startswith("T-")]
+    require(len(rows)==len(records),"Contagem final divergente")
+    require(sorted(r["association"]["position"] for r in rows)==list(range(1,len(records)+1)),"Posicoes divergentes")
+    wg("bundle","create",str(out/"cp2.bundle"),f"{head}..{final}","HEAD")
+    (out/"resultado.json").write_text(json.dumps(dict(base=head,final=final,batches=batches,session=session,count=len(rows),published=False),indent=2)+"\n")
+    shutil.rmtree(work)
+    print("Lotes preparados e validados localmente; publicacao ainda necessaria.")
 if __name__ == "__main__":
     main()
