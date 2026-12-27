@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'historico/SES-000008/cp3/aceites/lote-01-aceite.json'
+      - '.github/workflows/cp3-verificar-aceite.yml'
 permissions:
   contents: read
 jobs:
@@ -41,6 +42,8 @@ jobs:
               original=subprocess.check_output(['git','show','d737d5e3ae6cb851594c5e59125988d98ff017dd:historico/SES-000008/cp3/controle-lotes.json']).decode()
               actions.append(dict(kind='document',path='historico/SES-000008/cp3/controle-lotes.json',expected_sha256=None,content=original))
               payload=dict(campaign_id=q['campaign_id'],cause=q['cause'],author=q['author'],authorization=q['authorization']['reference'],expected_commit='7f0b25e849bcfaf58f8882f8f9101052bee2e419',actions=[build_identity_action(records,root=Path(tmp))]+actions)
+          require(a.get('transaction_payload_pending') is False and a.get('transaction_payload') == payload,'Prova incorporada diverge da reconstrução')
+          require(semantic_request(a['transaction_payload'])==receipt['request_sha256'],'Impressão digital do aceite divergente')
           require(semantic_request(payload)==receipt['request_sha256'],'Impressão digital divergente')
           require(verify_control_receipt(Path.cwd(),lot,payload)['recorded_commit']==a['recorded_commit'],'Recibo divergente')
           require(len(state['lots'])==1 and lot['state']=='approved' and not lot['effect_keys'] and receipt['effect_execution'] is False,'Estado divergente')
