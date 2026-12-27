@@ -1334,3 +1334,17 @@ L02 · 27/12/2026 · r99 da §41, após 47b0d6e. Reconstituída a matriz após r
 **Continue** pela E1-F03. Restam a validação semântica das listas, proficiências, concessões por nível, requisitos e exceções por identidade, incluindo os 124 nomes sem correspondência local. Não registrar essas tarefas abertas como indisponibilidade dos livros.
 
 - [Classes e progressão](AUDITORIA-GERADOR-FICHAS-BLOCO-1-E-MOTOR-2026-12-22-CLASSES.md) · 02d8911b727d4803265a7bb7e4f380be235b2a57 · blob 29ac19e0b1ea01b68b0dbd9a62c3708928febebc.
+
+## 43. E1-F03 · Magias e interações
+
+L03 · 27/12/2026 · mesma r99 da §41. Marco anterior e65712b07c9fc019b058f483f366afcdd11d54bf. Complemento de proficiências das 31 básicas gravado e relido em de79e2b55af52422fc41709268b8dd6b625056df. O anexo da §42 agora discrimina armas, armaduras e escudos. A soma nominal de talentos da §33.4 fica retificada pela §41. Os dois registros básicos se sobrepõem ao índice e a revisão 89 tem 14 chaves.
+
+**Magias.** União por ID, 611 do índice, das quais sete também nos básicos, mais 55 da expansão. Recuperados 604 arquivos individuais e 62 registros completos nos agregados. As 470 entradas de consulta ficam fora dos 666 processados. Ensaios em memória das funções da revisão com dependências mínimas e normalização equivalente. effective_spell, time_class, eligible e casting_review, agarrado, nível de teste 3, sem armadura. Foram 623 bloqueios na condição, duas durações de execução não classificadas (Lendas e Histórias e Muralha de Areia) e cinco componentes tratados como incertos (Milagre, Portal, Refúgio Seguro de Leomund e os dois Padrões abaixo). As 666 negativas para acelerar em via espontânea comum e 666 para dispensar voz de bardo passaram. As 87 permissões declaradas nos 55 suplementos passaram com a combinação indicada e falharam no círculo artificial 99. Falta provar exclusividade em círculos vizinhos. Faerûn PDF 104–106 e 116, conferidos Entender Mecanismo, Escudo Maior de Lathander, Espada e Martelo Maior e Possuir Animais, respectivamente 3, 7, 6 e 3.
+
+**M-024 · Não conforme, média.** Livro do Jogador PDF 229, Componentes de Padrão Hipnótico e Padrão Prismático. Voz exclusiva do bardo. O cadastro preserva a condição, mas eligible em metamagia_basica.py 79–98 interpreta V isolado e habilita retirada de voz para Mago nos dois casos. Reproduzir também com Feiticeiro. O ensaio comprova a resposta do predicado, sem inferir consumo de espaço ou falha efetiva de lançamento.
+
+**Talentos.** 2.260 respostas de acquisition nos 452 suplementos. 366 passaram os cinco controles, três apenas na primeira e quinta sondas, 18 regionais apenas na primeira e 65 épicos apenas no 21º. Reaproveitados 939 pares e a cadeia 13→12→13 da §33.4, além dos 1.158 fluxos da §41. M-014/015/021, §30, permanece falha de política extraordinária. Roubo de Magia Aprimorado e Aleijar demonstram cobertura insuficiente dos requisitos estruturados. As nove cláusulas manuais não são as nove identidades ausentes do dicionário.
+
+**Continue** pela consolidação F04. Não há prova universal dos efeitos, das exceções de metamágica nem da recarga de todos os itens.
+
+- [Magias e interações](AUDITORIA-GERADOR-FICHAS-BLOCO-1-E-MOTOR-2026-12-22-MAGIAS.md) · 0c9c914ed2f4bdd0a48814d675a13c7c2bdb144b · blob b77c1a8fc23a0f687ccacb5311385e77d77f2cef.
