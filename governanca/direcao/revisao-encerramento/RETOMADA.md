@@ -372,3 +372,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP4 — lote 02: regras e estados
 
 [CP04-LOTE-02.md](P051/CP04-LOTE-02.md) publicado e relido, commit 5c80730a24d9413a960b1af1962d4d46ec938753, blob 1b8fa5e8383506660495ecfe790adb8b475c63fd. Fontes normativas, cálculos, quatro estados e lacunas analisados; CP04 conclusivo ainda pendente. Próximo ato CP04.md. Sem efeitos mecânicos nem CP5.
+
+### P051 CP4 — consolidação submetida a aceite
+
+[CP04.md](P051/CP04.md) publicado e relido, commit 6e54c85511952af8e76d5876bfbfd3bd1fe78a5c, blob 610c7ddb697faa0ec6c80a217e9d07c8c8712e03. Dois lotes do CP4 relidos, quatro estados classificados, oito operações históricas conciliadas e ressalvas de fonte primária e ficha explicitadas. **Aguardando aceite humano específico do CP4. CP5 não iniciado.** Sem escrita na ficha/Histórico ou adoção E05.
