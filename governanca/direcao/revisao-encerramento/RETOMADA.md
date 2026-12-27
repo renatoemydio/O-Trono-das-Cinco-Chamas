@@ -402,3 +402,8 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 [CP07.md](P051/CP07.md) publicado e relido; commit 9607a1735f7ecbc11792bed850c826c2d48f3979, blob 969bfba1bddadb9e7b87488b3e7212aa5bc2f982 (versão final, limpeza verificada). Drive: RPG/O Trono das Cinco Chamas/Sessões/P051, arquivo `P051-CP7-EVIDENCIAS-20261227.zip`, ID `1Kf29Sw2PM5CIhGJa3kEnPhkV1Aqqbnap`. 44 documentos P051 + ZIP oficial anterior, 47 entradas; 1.333.364 bytes e SHA-256 `49c03a8bcefcdb72a11ffb36518656df4973e4934319ba0b84e80cee166db051`; download Drive integral e comparação binária exata, 817 arquivos do manifesto histórico validados. **Aguardando aceite humano CP7; CP8 não iniciado.** Sem alterações oficiais.
 
 Verificação final CP7: três intermediários movidos à Lixeira; subpasta Drive `_Temporários` vazia; `Sessões/P051` contém apenas a cópia finita; temporários locais eliminados. CP07.md atualizado e relido no commit 7f56e5d97a82000747ee9635a7af3c23f679c6c1. Aguardando aceite; sem CP8.
+
+
+### P051 — aceite CP7 e CP8 submetido a aceite
+
+CP07-ACEITE.md blob 2ca4de2f48ea25a8de4401bd528142496ebb095b relido. [CP08.md](P051/CP08.md) publicado e relido, commit 3f6b8f0831a9d657f52e825be135d93ba5bf30c3, blob 59bccb61f265fc42258c13202f415428afcc8d0e. Auditoria documental cruzada e verificação independente de 45/45 itens externos, 44/44 blobs, 817/817 itens históricos e 816/816 blobs históricos declarados. Ressalvas de escopo preservadas. Aguardando aceite humano específico CP8; CP9 não iniciado. P051 aberta, E05 não adotada, sem efeitos oficiais.
