@@ -21,7 +21,7 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 15 | 14 | Publicação — disponibilizar commits e artefatos verificáveis | Concluída e aprovada |
 | 16 | 15 | Testes positivos — casos válidos e lotes vazios | Concluída e aprovada |
 | 17 | 16 | Testes negativos — rejeitar fontes e autorizações inválidas | Concluída e aprovada |
-| 18 | 17 | Testes de recuperação — conflitos, falhas e reexecução | Primeira bateria publicada; execução pendente |
+| 18 | 17 | Testes de recuperação — conflitos, falhas e reexecução | Testes de recuperação concluídos; aguarda aceite humano |
 | 19 | 18 | Execução real controlada — testar e corrigir sem efeitos oficiais | Pendente |
 | 20 | 19 | Homologação — comprovar execução e prontidão do Lote 01 | Pendente |
 
@@ -93,3 +93,5 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - MT17 aprovada pelo jogador; MT18 autorizada. Primeira bateria de recuperação: interrupção anterior à publicação, preparação repetida, aplicação parcial, publicação atômica sintética, retorno perdido, recibo, reexecução, conflito de causa, revisão obsoleta e recuperação após commit posterior; cenários com e sem identidade. Regressão positiva e negativa no workflow existente. Resultado pendente.
 
 - MT18 primeira bateria: commit 2666db98bd069cdf1886458d8709ddd57bdfc9ef, execução 52188530266, job 161382504335, success, 6 testes em 2,454 s, incluindo regressões. Segunda bateria acrescenta recibo parcial efetivamente commitado, conflito concorrente, ausência de arquivos em reexecução e recibo alterado. Resultado pendente.
+
+- MT18 segunda bateria: commit `f66e9725144d50eb29472b7e9b6ac03e5cd3bf0b`, execução `52188654823`, job `161382899111`, success, 6 testes em 3,267 s, zero falhas. Aprovadas as asserções de recuperação em cenários com e sem emissão sintética, interrupção, repetição de preparação, aplicação parcial inclusive commitada, retorno perdido, conciliação, reexecução sem arquivos novos, conflito de causa, escritor com base obsoleta, commit posterior e recibo alterado. Quatro testes positivos e um negativo agregado de regressão aprovados. Escopo sintético concluído; não comprova publicação remota real nem todas as falhas possíveis. Aviso não bloqueante Node20. MT19 não iniciada; nenhuma execução CP3 Sessão 8, emissão oficial ou efeito mecânico.
