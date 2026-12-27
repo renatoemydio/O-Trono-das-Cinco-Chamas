@@ -371,3 +371,8 @@ A aprovação de uma proposta de investigação não equivale à aprovação de 
 ## 5. Vigência
 
 Este registro documenta as decisões da frente de revisão. Não substitui os instrumentos normativos vigentes da campanha nem constitui, por si só, adoção de um novo procedimento de encerramento.
+
+
+## 27/12/2026 — DEL-036
+
+DEL-036 — decisão expressa de adoção E05 e suficiência administrativa P051 registrada em [ato](P051/DEL-036-ADOCAO.md), commit eaf3424190f52c3ba2b5dbb9029c43a25e247a74, blob 3ec8aa96fa45101a5429419dca95b2a2f5772807. Autorizada, implantação protegida pendente; sem vigência antecipada.
