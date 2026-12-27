@@ -156,3 +156,11 @@ Este documento somente constituirá um marco independente de retomada após sua 
 A versão inicial foi publicada e relida na revisão 517725f67ac652965a143a9b978c12ba66e33bcb. Esta atualização consolida a evidência correspondente.
 
 O protocolo vigente da campanha permanece integralmente preservado.
+
+## 11. E05 — marco intermediário P050.1 (27/12/2026)
+
+**Autorização:** pedido expresso do jogador de executar integralmente E05, reiterado como “Execute” e “@GitHub tente novamente”. Ato administrativo de revisão somente; sem adoção, sem efeitos da campanha. Identidade, proprietário autenticado (renatoemydio), ramo main e leitura/escrita conferidos; HEAD inicial 9c4baa849ae36762a15c9260478bc5cd9e1da0a1. E04, P048 e P049 mantêm os estados e provas acima.
+
+**Unidade P050.1 concluída:** candidato [E05-PROTOCOLO-COMUM-DEFINITIVO.md](candidatos/E05-PROTOCOLO-COMUM-DEFINITIVO.md) criado e relido em 219859351dc6c3e301d8d86503ce7f0255001f5a, blob d3e90822efede247e63f93af4e38c6fd33997f56; comparação do texto integral idêntica. Consolidado contrato transversal único com prevalência DEL-032/033/034, CP1–10/11, aceites, N0–N3, publicação, autorizações, separação documental/funcional/Instant. Os seis arquivos E02 históricos não foram sobrescritos, pois contêm transcrições de propostas e disposições técnicas superadas que precisam permanecer rastreáveis. Não há certificação do Instant.
+
+**Próxima unidade autorizada:** P050.2 — publicar instrumentos operacionais depurados CP1–10, CP11 e contratos por checkpoint; verificar cada arquivo e atualizar este marco. Em seguida registro mecânico, publicação/comandos; auditoria adversarial/matriz P050, teste de viabilidade P051 e submissão P052. Respeitar limite: nenhuma integração técnica da ficha, Gerador, Historical ou norma vigente. Se houver interrupção, reler o candidato P050.1 e conferir publicação antes de repetir qualquer escrita.
