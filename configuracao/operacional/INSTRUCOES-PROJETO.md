@@ -1,5 +1,10 @@
 # Instruções do Projeto — O Trono das Cinco Chamas
 
+## Norma particular E05 — DEL-036/037
+
+Após o recibo final verificado, prevalece o [índice normativo E05](PROTOCOLO-ENCERRAMENTO-E05.md). Recuperar o índice E05 e fontes pertinentes antes de fechamento ou continuidade CP11. Aplicar aceites sequenciais, registro mecânico Markdown, prova de CP10 e autorização posterior CP11. Não confundir adoção com execução.
+
+
 Texto operacional particular. Aplicar à instância existente após publicação e autorização da direção; não constitui homologação, abertura, instalação ou permissão técnica.
 
 ## Identidade, ingresso e autoridade
