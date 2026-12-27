@@ -18,8 +18,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 12 | 11 | Recibos — implementar idempotência e conciliação | Concluída e aprovada |
 | 13 | 12 | Commits — preparar pacote validado sem alterar main | Concluída e aprovada |
 | 14 | 13 | Workflow — criar GitHub Actions com concorrência controlada | Concluída e aprovada |
-| 15 | 14 | Publicação — disponibilizar commits e artefatos verificáveis | Publicação sujeita a releitura e aceite |
-| 16 | 15 | Testes positivos — casos válidos e lotes vazios | Pendente |
+| 15 | 14 | Publicação — disponibilizar commits e artefatos verificáveis | Concluída e aprovada |
+| 16 | 15 | Testes positivos — casos válidos e lotes vazios | Testes iniciais publicados; execução e cobertura integral pendentes |
 | 17 | 16 | Testes negativos — rejeitar fontes e autorizações inválidas | Pendente |
 | 18 | 17 | Testes de recuperação — conflitos, falhas e reexecução | Pendente |
 | 19 | 18 | Execução real controlada — testar e corrigir sem efeitos oficiais | Pendente |
@@ -68,3 +68,6 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 
 - MT14: commit `b385532a9937719accb473f638704b6a73dd66e1`, releitura e aceite humano.
 - MT15: publicação de ref exclusiva cp3-preparado, verificação bundle/hash/pai/ponta remota e releitura; workflow com permissão de escrita para essa ref. Módulo cp3.provas implementado com atos JSON independentes em historico/<sessão>/cp3/aceites, vínculo ao acionamento e recibo oficial. Formato proposto requer validação de governança e atos reais competentes; não foram fabricados aceites. Testes devem comprovar autenticidade dos atos (inclusive autoria e integridade histórica), compatibilidade do índice, associações, reexecução e proteção de main. Nenhum disparo ou emissão real. Pendências anteriores preservadas.
+
+- MT15: commit `fa530d882db8eb8c2a20ae2f31574b06f309116d`, releitura e aceite humano.
+- MT16: ensaios iniciais sintéticos de cobertura, candidatos, documentos e controle, com workflow separado somente leitura. Provas de autorização real, integração integral do motor I, recibo e bundle ainda exigem ensaio específico; não declarar MT16 concluída antes de resultados. Nenhuma execução CP3 real autorizada.
