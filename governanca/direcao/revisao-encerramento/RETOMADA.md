@@ -431,3 +431,8 @@ Autorização própria [CP11-AUTORIZACAO.md](P051/CP11-AUTORIZACAO.md) commit 6b
 
 ### P051 — parecer global publicado; decisão de adoção pendente
 CP11 aceite expresso commit 7e77475088cea4671f8145b72ce686cbb2b13b6c, blob b7d53aced4bdb89ff607989b264ebab42de767ec. Onze pares relidos, vínculos 11/11. [Parecer global](P051/PARECER-CONCLUSIVO.md) commit f1250c91b41440888d08cc2dc9c4bef1fb5fcae3, blob 72e8d4b0407347f12ee27906518ff614abcf485f; [proposta](P051/PROPOSTA-ADOCAO.md) commit 4e3ae7fbdbc9d6ff45729b80557daca733d2dc68, blob c7b7c418a6e6c900b9fa0821f97db6ef13214050. Publicados e relidos. Ensaio CP1–CP11 concluído; P051 literal não comprovada; baixa administrativa e adoção dependem de decisão expressa posterior. PENDENCIAS §15 atualizado. Próximo ato: aguardar decisão; se autorizada, recuperar matriz P050 §6, sete candidatos, proposta, governança e revisões oficiais; executar adoção e verificação no alcance aprovado. DEL-012 excepcional, DEL-032/033 e DEL-035 preservadas. Sem efeitos oficiais, nenhuma alteração da sessão vigente. Limite de chamadas contornado por dois lotes de releitura; sem certificação Instant.
+
+
+## 27/12/2026 — DEL-036
+
+DEL-036 publicada e relida: [ato](P051/DEL-036-ADOCAO.md), commit eaf3424190f52c3ba2b5dbb9029c43a25e247a74, blob 3ec8aa96fa45101a5429419dca95b2a2f5772807. P051 baixa administrativa aprovada; sete fontes relidas e congeladas. P053 implantação autorizada mas bloqueada pelo contrato protegido vigente: config-update não admite campo E05, document recusa entrada e instrumentos/, method-adopt não pertinente. Próximo ato: solucionar publicação protegida específica sem alterar V7.2; autorização de adoção não precisa ser repetida. Não iniciar vigência, não modificar sessão/ficha. PENDENCIAS e DELIBERACOES atualizados.
