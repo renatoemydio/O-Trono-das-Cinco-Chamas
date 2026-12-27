@@ -316,3 +316,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP3 — lote semântico 14
 
 [CP03-LOTE-14.md](P051/CP03-LOTE-14.md) publicado e relido, commit 9227c23b863970a5021676f111b74909c3b06701, blob caf0352236d19020ea9d0813cd7272039bb90fc0. Posições 163–184, I-000416–417. Próxima posição 185. Sem efeitos oficiais.
+
+### P051 CP3 — lote semântico 15
+
+[CP03-LOTE-15.md](P051/CP03-LOTE-15.md) publicado e relido, commit 5d1f1464a04ae82c38e5c6f8ac57c010241c20a0, blob f408d89fbf793fa255d39abafb43b712004d8021. Posições 185–202, I-000418 em curso. Próxima posição 203. Sem efeitos oficiais.
