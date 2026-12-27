@@ -73,3 +73,5 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - MT16: ensaios iniciais sintéticos de cobertura, candidatos, documentos e controle, com workflow separado somente leitura. Provas de autorização real, integração integral do motor I, recibo e bundle ainda exigem ensaio específico; não declarar MT16 concluída antes de resultados. Nenhuma execução CP3 real autorizada.
 
 - MT16: execução 52183652890, job 161366759755, 27 testes aprovados (26 registro existente, 1 CP3 com dois cenários). Segunda bateria adiciona motor I sintético, recibo, conciliação e bundle. Autorização independente e orquestração integral ainda pendentes; não homologar.
+
+- MT16 segunda bateria: execução 52183736335, job 161367035837, commit a8b90190265beedd1dd30ba535dbda970e08b856; dois testes aprovados, incluindo motor I, recibos, conciliação e dois bundles sintéticos. Terceira bateria: atos independentes em Git temporário, identidade do acionador simulada; não constitui prova de autoria humana real. Orquestração integral permanece pendente.

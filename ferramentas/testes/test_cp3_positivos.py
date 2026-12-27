@@ -77,5 +77,36 @@ class CP3TransactionPositive(unittest.TestCase):
                 finally:
                     fixture.tearDown()
 
+class CP3AuthorizationPositive(unittest.TestCase):
+    def test_independent_committed_acts(self):
+        from unittest.mock import patch
+        from cp3 import provas
+        from cp3.validacao import CAMPAIGN
+        import os
+        fixture=fixtures.RegistryTests()
+        fixture.setUp()
+        try:
+            root=fixture.root
+            session="SES-999999"
+            prefix=f"historico/{session}/cp3/aceites/"
+            auth=prefix+"authorization.json"
+            cp2ref=prefix+"cp2.json"
+            lot=dict(number=1,kind="analysis",start=1,end=2,previous_approval=None)
+            fixture.start_history()
+            cp2=dict(approved_commit=fixture.request["expected_commit"],approval_reference=cp2ref,index_sha256="a"*64,source_sha256="b"*64)
+            request=dict(session=session,campaign_id=CAMPAIGN,lot=lot,cause="synthetic",cp2=cp2,authorization=dict(reference=auth,approved_by="renatoemydio"))
+            for path,row in [(auth,dict(kind="cp3-lot-authorization",lot=lot,cause="synthetic",cp2=cp2,plan=[["analysis",1,2]])),(cp2ref,dict(kind="cp2-approval",**cp2))]:
+                target=root/path
+                target.parent.mkdir(parents=True,exist_ok=True)
+                target.write_text(json.dumps(dict(row,session=session,campaign_id=CAMPAIGN,approved_by="renatoemydio")))
+            fixture.commit("atos sintéticos")
+            request["expected_commit"]=fixture.request["expected_commit"]
+            with patch.object(provas,"ROOT",root),patch.dict(os.environ,{"GITHUB_ACTOR":"renatoemydio","GITHUB_EVENT_NAME":"workflow_dispatch"}):
+                self.assertTrue(provas.authorization_verifier(request,request["expected_commit"]))
+                self.assertTrue(provas.proof_verifier(request,None))
+                self.assertEqual(provas.plan_verifier(request,{}),[["analysis",1,2]])
+        finally:
+            fixture.tearDown()
+
 if __name__=="__main__":
     unittest.main()
