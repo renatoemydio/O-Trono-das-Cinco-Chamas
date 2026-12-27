@@ -244,3 +244,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP2 — lote 4
 
 [CP02-LOTE-04.md](P051/CP02-LOTE-04.md) publicado e relido, commit 6c2859d19d9bb4baa886345fcacdbce943d0e309, blob f6a9b4b2df1c36fd9ea8c08efe241914f464a3bb; posições 211–285; próxima unidade lote 5.
+
+### P051 CP2 — lote 5
+
+[CP02-LOTE-05.md](P051/CP02-LOTE-05.md) publicado e relido, commit 85653f8d2ea6e0aee05a4adf3ebce59f0d01d6e0, blob ae30015fd311067586044c02ae5d0f653444d3cf; posições 286–360; próxima unidade lote 6.
