@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "session": "SES-000008",
+  "lots": [
+    {
+      "number": 1,
+      "kind": "analysis",
+      "state": "pending_approval",
+      "dependencies": [],
+      "document": "historico/SES-000008/cp3/LOTE-01.md",
+      "receipt_reference": "controle/operacoes/recibos/04cd8f6e4c6e5820df27b07c3988b31fdf0fc89fca20955a14d436cf169e955b.json",
+      "approval_reference": null,
+      "covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "context": [],
+      "occurrence_keys": [
+        "s8-l1-acampamento",
+        "s8-l1-aproximacao",
+        "s8-l1-arredores",
+        "s8-l1-figura",
+        "s8-l1-jornada",
+        "s8-l1-marco",
+        "s8-l1-pouso",
+        "s8-l1-pouso-decisao",
+        "s8-l1-pouso-proposta",
+        "s8-l1-reconhecimento",
+        "s8-l1-rio",
+        "s8-l1-rumo",
+        "s8-l1-voo"
+      ],
+      "effect_keys": [],
+      "candidates": [
+        {
+          "key": "s8-l1-invisibilidade",
+          "status": "open",
+          "description": "Verificar resolução do uso do anel e reconhecimento em lote posterior; não lançar efeito nem presumir duração ou consumo.",
+          "evidence": [
+            "T-002630"
+          ],
+          "resolution": null
+        }
+      ]
+    }
+  ]
+}
