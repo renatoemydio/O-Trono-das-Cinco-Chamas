@@ -1,0 +1,8 @@
+# P051 CP3 — lote semântico 06
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; SES-000007; main. Fonte original cafda0dff239b4bc37d1cda057043785bf0ca0c4, L2567–3015, posições 63–70, T-002253–T-002260. Comparação OCORRENCIAS.md 16dbceb193ae627dd42864512e6298643f6f8042.
+
+- I-000398 (T-002253–2256): Aelar solicita opções de magia e escolhe estudar Golpe da Aparição. Recomendação do Mestre, descrição de regra, CD 17 e preço de 150 PO não constituem aquisição neste intervalo. Divergência de vagas de quarto círculo apontada pelo Mestre, encaminhar CP4 sem presumir correção. Histórico e planejamento.
+- I-000399 (T-002257–2260): em Waterdeep, ofertas de alojamento a 2 PO/dia por grifo, propriedades A/B por 32.000/58.000 PO e instrutores por 100 PO cada. Aelar escolhe B; compra narrada como concluída, Elsbeth recebe chaves e inicia mudança; Thilvara e Tae nomeiam Solar das Asas da Aurora. Estudo e inscrição de Golpe da Aparição narrados como concluídos, com arbitragem de sucesso pelo modificador +19 contra CD17; treinamentos iniciados, não concluídos. Despesas narradas: 58.000 + 150 + 200 + 4 = 58.354 PO, pagamento com 12 safiras estreladas e troco; atualização revisão 260 relatada, conciliar CP4 sem reaplicar. Segundo dia: oferta de 8.500 PO pela antiga casa, adaptações 240 PO, dois tratadores a 20 PO mensais cada mais alimentação; ainda não aceitos. Faeron comunica aceitação comercial de quatro anéis por 270.000 PO, 170.000 antecipados e 100.000 na entrega em 120 dias; confirmação de Aelar pendente. Dois desejos intactos. Destinos: Histórico, Atlas, Núcleos, CP4. Fronteira T-002260 a recuperar para I-000400 em diante.
+
+Oito mensagens completas, duas ocorrências conciliadas. Acumulado 70/425 mensagens, 11/59 I. Nenhum efeito oficial. Próxima posição 71.
