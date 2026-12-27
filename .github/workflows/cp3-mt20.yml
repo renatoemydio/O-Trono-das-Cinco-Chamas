@@ -1,0 +1,28 @@
+name: CP3 MT20 auditoria somente leitura
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cp3-mt20.yml'
+      - 'ferramentas/testes/auditoria_cp3_mt20.py'
+      - 'ferramentas/publicar-preparado-cp3.py'
+      - 'ferramentas/cp3/**'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Regressao
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 -m unittest discover -s ferramentas/testes -p 'test_cp3_*.py' -v
+      - name: Inspecao das fontes oficiais sem executar CP3
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 ferramentas/testes/auditoria_cp3_mt20.py

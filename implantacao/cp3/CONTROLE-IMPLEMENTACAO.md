@@ -22,8 +22,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 16 | 15 | Testes positivos — casos válidos e lotes vazios | Concluída e aprovada |
 | 17 | 16 | Testes negativos — rejeitar fontes e autorizações inválidas | Concluída e aprovada |
 | 18 | 17 | Testes de recuperação — conflitos, falhas e reexecução | Concluída e aprovada |
-| 19 | 18 | Execução real controlada — testar e corrigir sem efeitos oficiais | Ensaio operacional concluído; aguarda aceite humano |
-| 20 | 19 | Homologação — comprovar execução e prontidão do Lote 01 | Pendente |
+| 19 | 18 | Execução real controlada — testar e corrigir sem efeitos oficiais | Concluída e aprovada |
+| 20 | 19 | Homologação — comprovar execução e prontidão do Lote 01 | Auditoria em andamento |
 
 Cada etapa exige commit, releitura, testes pertinentes, registro de pendências e aceite humano antes da próxima. Não executar CP3 real, CP4, efeitos mecânicos ou sessão nova. Usar motor oficial; não editar numeração diretamente. Testes isolados; preservar main em falhas de preparação. Retornos incertos devem ser conciliados antes de repetir. Nenhum aceite automático. A homologação depende de evidência real do Actions.
 
@@ -103,3 +103,5 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - MT19: modo manual ensaio no workflow operacional, entrada prepare_trial no executor efetivo e publicação pelo publicador efetivo com base sintética, ref cp3-ensaio, zero emissão e efeitos. Acionamento manual pelo jogador necessário; resultado pendente. Workflow anterior deixa de disparar por push.
 
 - MT19 execução manual definitiva: revisão 44f0c63333c43f81ae075c7b90d76cd7601d51a7, run 52189129228, job 161384421438, success, workflow_dispatch, ator renatoemydio. Seis regressões em 2,659 s e ensaio integrado em 0,451 s, zero falhas. Executor prepare_trial e publicador efetivo executados; caminho operacional oficial ignorado. Ref cp3-ensaio/MT19-52189129228-1 confirmada independentemente pela API, base sintética 1a8f0bb9c89c080e02a57b1aa6e136d5e3b92db3, final 0a14f040c2b534c24a3287fa2def5bbac2c47a99. Main preservada durante ensaio e confirmada antes deste registro: 44f0c63333c43f81ae075c7b90d76cd7601d51a7. Recibo conciliado no checkout sintético e relido na ref remota, zero emitted_codes, effect_execution false. Artefato 18007382566, 9 arquivos, 94897 bytes, SHA256 9f1665b2d4388b1033daf678cd65c2f39c741a0fc3299dfc938ad42bef5b82ec. Avisos não bloqueantes Node20 e APIs Node. Ensaio manual real com dados sintéticos concluído; não comprova aceite documental oficial do Lote 01 nem execução em modo operacional. Preservar refs e artefatos como evidências. MT20 não iniciada; nenhum CP3 Sessão 8, emissão oficial ou efeito mecânico.
+
+- MT19 aprovada pelo jogador. MT20: revisão de publicador substitui assert por verificações obrigatórias, restringe contexto e modo e exige criação de ref inexistente por lease. Auditoria somente leitura das fontes oficiais e 132 referências T no Actions, sem pedido, sem preparação de lote. Ausência de atos JSON CP2/CP3 na pasta da sessão confirmada por listagem; adoção do formato e registro fiel do aceite CP2 devem ser reconciliados antes da prontidão. Autorização futura do Lote 01 não será fabricada. Resultado pendente.
