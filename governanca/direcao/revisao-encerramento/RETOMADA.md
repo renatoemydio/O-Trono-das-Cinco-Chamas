@@ -364,3 +364,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 — aceite CP3 e autorização CP4
 
 [CP03-ACEITE.md](P051/CP03-ACEITE.md) publicado e relido, commit b2ed5417d7ca82f920fe9724377f67dfa98b2bf2, blob 16234001a8617b35cc97df311aec0e40bc4d8ede. CP3 aceito com ressalvas; CP4 autorizado. Próxima operação: vínculo e base mecânica histórica, somente leitura e registro Markdown isolado.
+
+### P051 CP4 — lote 01
+
+[CP04-LOTE-01.md](P051/CP04-LOTE-01.md) publicado e relido, commit 3689285a96ea08f43ee8684d0fc3c69fe1832b36, blob 4772908c91ac37430f9f029bd1b5d103ac7fe061. Base histórica 254/279/280 e oito ajustes conciliados documentalmente. Próxima operação: fontes de regras, estados e registro consolidado CP4. Sem escrita mecânica ou oficial.
