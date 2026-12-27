@@ -214,3 +214,9 @@ CP1–CP11 aceitos, 11/11 vínculos relidos. CP11-ACEITE blob b7d53aced4bdb89ff6
 ## 27/12/2026 — DEL-036
 
 P051 resolvida administrativamente com ressalvas pela DEL-036; certificação integral Instant não demonstrada. P053 — implantação normativa autorizada, bloqueio localizado: contrato V2 não admite atualização de entrada para E05 nem documentos em instrumentos/ pelo preparador. Solução específica de publicação protegida necessária; não substituir método V7.2. Validação real futura, P012–P013 diferidas.
+
+
+## 27/12/2026 — E05 efetivada
+
+P053 resolvida: implantação normativa E05 concluída e verificada. P051 resolvida administrativamente com ressalvas, P052 documental resolvida. P012–P013 diferidas. Validação operacional no primeiro encerramento real autorizado, sem certificação integral Instant. Frente de revisão encerrada no alcance autorizado.
+[Recibo final](P051/RECIBO-ADOCAO.md), commit 2d313b070a01e5fe5a791227fc4d788617029bf5, blob 20173d74e42f11bf43160093124ca5a713bed131, publicado e relido.
