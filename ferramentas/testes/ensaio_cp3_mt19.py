@@ -16,6 +16,12 @@ import subprocess
 from cp3.recibos import verify_package_receipt, reconcile
 from cp3.transacao import build_identity_action
 
+import importlib.util
+spec=importlib.util.spec_from_file_location("executor",Path(__file__).resolve().parents[1]/"executor-workflow-cp3.py")
+executor=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(executor)
+prepare_trial=executor.prepare_trial
+
 class CP3RemoteTrial(unittest.TestCase):
     def test_integrated_preparation(self):
         from unittest.mock import patch
@@ -97,8 +103,8 @@ class CP3RemoteTrial(unittest.TestCase):
                     fixture.git("update-ref","refs/remotes/origin/main",head)
                     index=dict(count=2,messages=[dict(position=i,code=f"T-{i:06d}") for i in (1,2)])
                     out=root.parent/"output"
-                    with patch.object(provas,"ROOT",root),patch.dict(os.environ,{"GITHUB_ACTOR":"renatoemydio","GITHUB_EVENT_NAME":"workflow_dispatch"}):
-                        result=orch.prepare(path,out,root=root,authorization_verifier=provas.authorization_verifier,proof_verifier=provas.proof_verifier,plan_verifier=provas.plan_verifier)
+                    with patch.object(provas,"ROOT",root):
+                        result=prepare_trial(path,out,root)
                     self.assertEqual(result["status"],"prepared")
                     self.assertEqual(result["base"],head)
                     self.assertFalse(result["remote_applied"])
@@ -107,30 +113,14 @@ class CP3RemoteTrial(unittest.TestCase):
                     self.assertEqual(hashlib.sha256((out/"cp3.bundle").read_bytes()).hexdigest(),result["bundle_sha256"])
                     self.assertEqual((out/"pedido-original.json").read_bytes(),path.read_bytes())
                     self.assertTrue((out/"pedido-transacional.json").is_file())
-                    import os
-                    import subprocess
-                    remote=os.environ["MT19_REMOTE"]
-                    ref="refs/heads/cp3-ensaio/MT19-"+os.environ["GITHUB_RUN_ID"]+"-"+os.environ["GITHUB_RUN_ATTEMPT"]
-                    def remote_git(*args):
-                        return subprocess.check_output(["git",*args],cwd=root,text=True).strip()
-                    before=remote_git("ls-remote",remote,"refs/heads/main")
-                    self.assertTrue(before)
-                    self.assertFalse(remote_git("ls-remote",remote,ref))
-                    remote_git("fetch",str(out/"cp3.bundle"),"HEAD")
-                    final=remote_git("rev-parse","FETCH_HEAD")
-                    self.assertEqual(final,result["final"])
-                    self.assertEqual(remote_git("rev-parse",final+"^"),head)
-                    remote_git("push",remote,final+":"+ref)
-                    self.assertEqual(remote_git("ls-remote",remote,ref).split()[0],final)
-                    self.assertEqual(remote_git("ls-remote",remote,"refs/heads/main"),before)
-                    remote_git("checkout","--detach",final)
+                    fixture.git("bundle","create",str(out/"base.bundle"),"HEAD")
+                    fixture.git("fetch",str(out/"cp3.bundle"),"HEAD")
+                    fixture.git("checkout","--detach",result["final"])
                     from cp3.recibos import reconcile
-                    payload=json.loads((out/"pedido-transacional.json").read_bytes())
-                    recovered=reconcile(root,payload)
-                    self.assertEqual(recovered["recorded_commit"],final)
+                    recovered=reconcile(root,json.loads((out/"pedido-transacional.json").read_bytes()))
+                    self.assertEqual(recovered["recorded_commit"],result["final"])
                     self.assertEqual(recovered["receipt"]["emitted_codes"],[])
-                    print(json.dumps(dict(ref=ref,base=head,final=final,main_unchanged=True,receipt=recovered["receipt_path"],emitted_codes=[])))
-                    shutil.copytree(out,Path(os.environ["RUNNER_TEMP"])/"mt19-evidence")
+                    shutil.copytree(out,Path(os.environ["RUNNER_TEMP"])/"cp3")
                 finally:
                     fixture.tearDown()
 

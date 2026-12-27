@@ -2,13 +2,18 @@ name: CP3 - preparacao transacional
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: Modo operacional ou ensaio isolado MT19
+        type: choice
+        options: [ensaio, operacional]
+        default: ensaio
       request_path:
         description: Caminho do pedido CP3 publicado
-        required: true
+        required: false
         type: string
       expected_head:
         description: SHA da revisao autorizada
-        required: true
+        required: false
         type: string
 permissions:
   contents: write
@@ -25,7 +30,16 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: true
+      - name: Ensaio isolado MT19
+        if: inputs.mode == 'ensaio'
+        env:
+          CP3_MODE: ensaio
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python3 -m unittest discover -s ferramentas/testes -p 'test_cp3_*.py' -v
+          python3 -m unittest discover -s ferramentas/testes -p 'ensaio_cp3_mt19.py' -v
       - name: Confirmar revisao remota e preparar
+        if: inputs.mode == 'operacional'
         env:
           CP3_REQUEST: ${{ inputs.request_path }}
           CP3_HEAD: ${{ inputs.expected_head }}
@@ -40,6 +54,7 @@ jobs:
           if-no-files-found: error
       - name: Disponibilizar commit preparado sem alterar main
         env:
+          CP3_MODE: ${{ inputs.mode }}
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 ferramentas/publicar-preparado-cp3.py

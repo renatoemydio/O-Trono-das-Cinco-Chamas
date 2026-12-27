@@ -8,6 +8,15 @@ from cp3.contratos import ROOT
 from cp3.validacao import require, git
 from cp3.orquestrador import prepare
 
+def prepare_trial(path,output,root):
+    require(os.environ.get("GITHUB_EVENT_NAME")=="workflow_dispatch" and os.environ.get("GITHUB_ACTOR")=="renatoemydio","Ensaio não autorizado")
+    require(os.environ.get("CP3_MODE")=="ensaio" and "SES-999999" in str(path),"Escopo sintético obrigatório")
+    request=json.loads(Path(path).read_bytes())
+    require(request["session"]=="SES-999999" and not request["occurrences"],"Ensaio sem emissão obrigatório")
+    from cp3 import provas
+    require(provas.ROOT==root,"Raiz sintética divergente")
+    return prepare(path,output,root=root,authorization_verifier=provas.authorization_verifier,proof_verifier=provas.proof_verifier,plan_verifier=provas.plan_verifier)
+
 def main():
     require(os.environ.get("GITHUB_REPOSITORY")=="renatoemydio/O-Trono-das-Cinco-Chamas","Repositório divergente")
     require(os.environ.get("GITHUB_REF")=="refs/heads/main" and os.environ.get("GITHUB_ACTOR")=="renatoemydio","Acionamento não autorizado")

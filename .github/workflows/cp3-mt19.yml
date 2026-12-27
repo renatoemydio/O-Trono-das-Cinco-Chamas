@@ -1,10 +1,6 @@
 name: CP3 MT19 ensaio remoto isolado
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/cp3-mt19.yml'
-      - 'ferramentas/testes/ensaio_cp3_mt19.py'
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:
@@ -26,7 +22,7 @@ jobs:
       - name: Ensaio remoto isolado
         env:
           PYTHONDONTWRITEBYTECODE: '1'
-          MT19_REMOTE: https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas.git
+          CP3_MODE: ensaio
           GH_TOKEN: ${{ github.token }}
         run: |
           gh auth setup-git
