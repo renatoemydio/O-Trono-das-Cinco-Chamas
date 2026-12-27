@@ -1,0 +1,7 @@
+# P051 CP3 — lote semântico 03
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; SES-000007; main. Fonte original blob cafda0dff239b4bc37d1cda057043785bf0ca0c4, L1290–1643, posições 47–50, T-002237–T-002240. Comparação OCORRENCIAS.md blob 16dbceb193ae627dd42864512e6298643f6f8042.
+
+I-000395: em Waterdeep, Aelar propõe visitar a Ordem Vigilante dos Magistas e Protetores e depois Dorrin. Grupo chega à Ordem, recebido por Mestre Faeron. Oferta de par de pedras por 1.400 PO; descrição de uma mensagem de até 25 palavras por pedra por dia, atribuída ao vendedor. Thilvara propõe rateio, Tae e Thorek concordam; Aelar aceita e a aquisição é narrada como concluída, quatro contribuições de 350 PO. Uma pedra fica com Aelar; Thilvara oferece entregar outra a Khelben, entrega ainda não comprovada neste intervalo. Registro na ficha e desconto de 350 PO relatados pelo Mestre, saldo de 37 PO e 123 PP além de outras moedas e gemas; conciliar em CP4, sem reaplicar. Referência ao Magic Item Compendium p.184 é relato de arbitragem, não nova validação de regra. Destinos: Histórico, Atlas, CP4.
+
+Fronteira I-000396: Aelar manifesta interesse em cinco anéis; Faeron oferece um disponível com três rubis intactos, 97.950 PO por unidade, e consulta futura para outros quatro. Nenhuma compra de anel concluída neste intervalo. Recuperar T-002239–240 ao analisar próximo lote. Visita a Dorrin ainda intenção. Quatro mensagens completas, uma ocorrência conciliada com entrega posterior a conferir. Acumulado 50/425 mensagens, 7/59 I existentes. Nenhum efeito oficial.
