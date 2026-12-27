@@ -205,3 +205,7 @@ DEL-032 — Redimensionamento da E03 (26/12/2026). Por determinação expressa d
 ## 14. P052 — homologação exclusivamente documental aprovada (27/12/2026)
 
 **P052 resolvida no alcance exclusivamente documental**, por decisão expressa do jogador registrada em [DEL-035](DELIBERACOES.md), commit 31edae1dbfd7527f33e010562fa80c73fc7492bb, blob 6cec7c3101e3df982fdc3d959c39e7111ee45b87, publicado e relido. Sete instrumentos E05 homologados documentalmente com as ressalvas da submissão original. **P051 permanece aberta, não comprovada no Instant.** P048/P049/P050 preservadas nos respectivos alcances. E05 homologada documentalmente, não funcionalmente nem adotada. Nenhuma autorização para implantação ou alteração de instrumentos vigentes.
+
+
+## 15. P051 — ensaio concluído e parecer global (27/12/2026)
+CP1–CP11 aceitos, 11/11 vínculos relidos. CP11-ACEITE blob b7d53aced4bdb89ff607989b264ebab42de767ec. [Parecer conclusivo](P051/PARECER-CONCLUSIVO.md) commit f1250c91b41440888d08cc2dc9c4bef1fb5fcae3, blob 72e8d4b0407347f12ee27906518ff614abcf485f; [proposta de adoção](P051/PROPOSTA-ADOCAO.md) commit 4e3ae7fbdbc9d6ff45729b80557daca733d2dc68, blob c7b7c418a6e6c900b9fa0821f97db6ef13214050, publicados e relidos. P051: ensaio encerrado no alcance aceito; requisito integral Instant não comprovado, baixa administrativa aguarda deliberação expressa de suficiência. P052 documental resolvida, P048–P050 preservadas. P012–P013 diferidas. Adoção não autorizada; validação operacional futura proposta, não executada.
