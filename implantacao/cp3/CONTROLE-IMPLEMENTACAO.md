@@ -16,8 +16,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 10 | 09 | Documentos — gerar ocorrências no Histórico | Concluída e aprovada |
 | 11 | 10 | Controle dos lotes — persistir cobertura e estado | Concluída e aprovada |
 | 12 | 11 | Recibos — implementar idempotência e conciliação | Concluída e aprovada |
-| 13 | 12 | Commits — preparar pacote validado sem alterar main | Publicação sujeita a releitura e aceite |
-| 14 | 13 | Workflow — criar GitHub Actions com concorrência controlada | Pendente |
+| 13 | 12 | Commits — preparar pacote validado sem alterar main | Concluída e aprovada |
+| 14 | 13 | Workflow — criar GitHub Actions com concorrência controlada | Publicação sujeita a releitura e aceite |
 | 15 | 14 | Publicação — disponibilizar commits e artefatos verificáveis | Pendente |
 | 16 | 15 | Testes positivos — casos válidos e lotes vazios | Pendente |
 | 17 | 16 | Testes negativos — rejeitar fontes e autorizações inválidas | Pendente |
@@ -62,3 +62,6 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 
 - MT12: commit `46332eb499bd489942113d1e4cfbdef882a0c1e0`, releitura e aceite humano.
 - MT13: orquestrador integra validações, controle, documentos, recibo, arquivo original e payload transacional, clone isolado, validador oficial, commit filho e bundle verificado. Não publica refs. Verificadores concretos de prova humana e documental continuam pendentes (interfaces obrigatórias); confirmação remota efetiva, recuperação de payload em reexecução e CLI operacional dependem integração posterior. Testes pendentes; nenhuma execução real. Pendências anteriores preservadas.
+
+- MT13: commit `111563e98bb7a2df787257f152ab52880b3d99f0`, releitura e aceite humano.
+- MT14: workflow manual, ator e ramo restritos, concorrência serial, permissões somente leitura, checkout integral, confirmação remota via API antes/depois, entrada do orquestrador e upload de artefatos. Bloqueio explícito: módulo cp3.provas ainda inexistente; autorização específica, aceites e provas documentais não podem ser substituídos pela identidade do acionador. Resolver antes de teste real/homologação. Sem disparo, sem publicação automática em main. Testes e demais pendências preservados.

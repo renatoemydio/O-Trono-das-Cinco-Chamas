@@ -1,0 +1,40 @@
+name: CP3 - preparacao transacional
+on:
+  workflow_dispatch:
+    inputs:
+      request_path:
+        description: Caminho do pedido CP3 publicado
+        required: true
+        type: string
+      expected_head:
+        description: SHA da revisao autorizada
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: cp3-preparacao
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main' && github.actor == 'renatoemydio'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Confirmar revisao remota e preparar
+        env:
+          CP3_REQUEST: ${{ inputs.request_path }}
+          CP3_HEAD: ${{ inputs.expected_head }}
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python3 ferramentas/executor-workflow-cp3.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pacote-cp3
+          path: ${{ runner.temp }}/cp3/
+          if-no-files-found: error
