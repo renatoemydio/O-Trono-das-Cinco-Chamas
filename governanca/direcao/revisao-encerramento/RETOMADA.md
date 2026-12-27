@@ -412,3 +412,8 @@ CP07-ACEITE.md blob 2ca4de2f48ea25a8de4401bd528142496ebb095b relido. [CP08.md](P
 ### P051 — aceite CP8 e CP9 submetido a aceite
 
 [CP08-ACEITE.md](P051/CP08-ACEITE.md) publicado e relido, commit ca84ddfafb55a04b9bdb57b21193f7a388355e68, blob 9f326526f44ff29674c799e88733bab3eb9ae18b. [CP09.md](P051/CP09.md) publicado e relido, commit 3fab72de80ba2cc69fc5eacb452a57c9d64a2fc9, blob 949dc09a13685190aa33769c73353054d6cbd57b. Marco narrativo retrospectivo I-000447/T-002615, 23 Nightal 1372 CV, 8h; grupo já em voo ao sul. Dependências, conhecimento e pendências preservados por referência, sem efeitos oficiais. Aguardando aceite humano específico CP9; CP10 não iniciado. P051 aberta, E05 não adotada.
+
+
+### P051 — aceite CP9 e proposta CP10 para aceite final
+
+CP09-ACEITE.md commit 2aad14d8673f6acaa23ede1575ca56d2a3c4b9e1, blob 6a4f2cf4f2970669a68e8fd5338413f1986caa54, relido. Nove pares CP1–9 conferidos. [Registro mecânico](P051/CP10-REGISTRO-MECANICO.md) commit 2df75e86033ae15ccf0c4ebe64d97488d485827e, blob 4f05878bfde4972f05fb36994da3a1b338b06d94; [proposta CP10](P051/CP10-PROPOSTA.md) commit 09300c5e4fb9d141ba749143807138d939e12c93, blob 578b624d87474f4bc040cac126e1c0e92118b655; ambos publicados e relidos. Aguardando aceite final humano específico antes de efetivação e recibo. CP10 não efetivo; CP11 não iniciado. P051 aberta, E05 não adotada; sem efeitos oficiais.
