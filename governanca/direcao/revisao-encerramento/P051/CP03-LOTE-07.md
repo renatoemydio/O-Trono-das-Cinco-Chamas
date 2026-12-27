@@ -1,0 +1,11 @@
+# P051 CP3 — lote semântico 07
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; SES-000007; main. Original cafda0dff239b4bc37d1cda057043785bf0ca0c4, posições 71–78, T-002261–2268, L3017–3725. Contexto T-002260 do lote 06; comparação com OCORRENCIAS.md.
+
+- I-000400 (2261–2262): confirmação geral do jogador seguida de conclusão da quinzena em Waterdeep. Mudança efetivada, quatro grifos alojados, dois tratadores, Elsbeth coordena seis empregados. Venda 8.500 PO; despesas agregadas 460 PO; saldo narrado 11.773 PO, revisão 261 relatada. Histórico, Atlas e CP4.
+- I-000401 (2261–2262): treinamento concluído; dois desejos empregados em Golpe Arcano e Ignorar Componentes Materiais, um restante. Recuperação diária e preservação das magias nas pedras narradas. Conciliar discrepância com lote 06 (dois desejos intactos versus três antes do consumo); não corrigir por inferência nem reaplicar. CP4.
+- I-000402 (2261–2262): Thorek investe 64.800 PO próprios, cinco itens, 48 PV e CA27 com escudo; Tae investe 80.500 PO, quatro magias (Queda Suave, Reflexos, Resistir a Energia, Velocidade), Con15 Int20 PV29; Thilvara adquire pergaminho Proteção contra Energia. Formação aérea, sinais, aterrissagem e combate praticados. Atualização Atlas relatada. Histórico e Atlas.
+- I-000403 (2261–2262): quatro anéis contratados, 170.000 PO adiantados, 100.000 restantes conforme proposta anterior, aproximadamente 108 dias até entrega; segunda estatueta em fabricação. Khelben recebe pedra e oferece duas ocasiões de estudo realizadas; Dorrin interessado, montagem externa e especialistas necessários, sem contrato de construção. Núcleos, Atlas, Histórico e CP4.
+- I-000404 (2263–2268): Aelar propõe abastecimento mágico; quatro colheres e uma garrafa oferecidas por 30.600 PO; ponto isolado não é aceite, confirmação explícita em 2267, compra e desconto narrados em 2268. Analogia de três rações por grifo é arbitragem contextual, não regra nova. Diferença entre saldo em moedas narrado e custo exige conciliação da forma de pagamento, sem presumir déficit nem inventar conversão. Grupo pronto para partir, itinerário ainda solicitado. Histórico e CP4.
+
+Oito mensagens completas; cinco ocorrências conciliadas; acumulado 78/425 mensagens e 16/59 ocorrências. Registros de aplicação mecânica são relatos, não prova autônoma de gravação. Nenhum efeito oficial. Próxima posição 79.
