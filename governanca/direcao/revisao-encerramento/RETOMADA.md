@@ -224,3 +224,7 @@ DEL-035 publicada e relida em 31edae1dbfd7527f33e010562fa80c73fc7492bb (blob 6ce
 ## 21. P051 — ensaio operacional retrospectivo CP1 (27/12/2026)
 
 Autorização expressa do jogador para ensaio isolado SES-000007, com declaração humana de seleção Instant, sem certificação independente. Destino novo `P051/` nesta revisão, conferida inexistência de pasta específica na listagem anterior. CP1 recepção textual publicada e relida: [CP01](P051/CP01.md), commit d7a60c37127ed344560e8cb8018cc6b935b47a09, blob d3e7cb0f3f2e943da7491bff81ae09254c3c4074. Fonte original confirmada: 363846 bytes, 9216 linhas, 425 mensagens; referências de imagem inventariadas quantitativamente, bytes de anexos não verificados. Próximo ato: aguardar aceite humano CP1; depois CP2 por lotes completos, com persistência e releitura. Preservar P048–P050 e P052; P051 aberta. Sem efeitos oficiais, adoção ou integração.
+
+## 22. P051 — aceite CP1 e autorização CP2
+
+[Aceite humano](P051/CP01-ACEITE.md) publicado e relido, commit fdce0ba63dd41967393df796a2e59c0f3fef84c0, blob 7dd1a738b5cf4b64d327df6afa61373737731875. Próxima unidade: CP2, conciliar índices T-002191–T-002615 com original por lotes completos; sem emitir IDs oficiais.
