@@ -1,5 +1,10 @@
 # Consolidação da ficha por sessão
 
+## Remissão particular E05 — DEL-036/037
+
+Após recibo final verificado, aplicar [índice normativo E05](../../configuracao/operacional/PROTOCOLO-ENCERRAMENTO-E05.md). Na campanha identificada, CP4/5 apuram e CP10 entrega registro Markdown cumulativo conforme MEC, quatro estados, causa e XP adquirido conforme RC-002. Não aplicar automaticamente, não criar saldo paralelo. Consulta e aplicação da ficha somente quando autorizadas e necessárias. O contrato geral abaixo permanece para operações próprias da ficha, não impõe integração técnica ao encerramento.
+
+
 A conferência ordinária começa na **última consolidação válida** da ficha e cobre somente o que mudou desde aquele corte. Em condições normais, a consolidação da sessão anterior fornece a base da próxima. O log da ficha auxilia a identificar e provar as alterações do intervalo atual. A reconstrução de sessões já consolidadas depende de uma divergência comprovada que alcance aquele intervalo ou de uma auditoria específica autorizada.
 
 ## 1. Abertura e retomada
