@@ -1,0 +1,7 @@
+# P051 CP3 — lote semântico 04
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; SES-000007; main. Fonte original blob cafda0dff239b4bc37d1cda057043785bf0ca0c4, L1645–2013, posições 51–56, T-002241–246. Comparação OCORRENCIAS.md blob 16dbceb193ae627dd42864512e6298643f6f8042.
+
+I-000396: Aelar compra o primeiro Anel dos Três Desejos por 97.950 PO, entregando 20 safiras estreladas de 5.000 PO e recebendo 2.050 PO de troco. Três desejos intactos; Mestre relata ficha atualizada, 175 safiras restantes e 2.087 PO. Conferir em CP4, sem reaplicar. Faeron propõe consultar artífices por 90.000 PO/unidade (360.000 total); jogador contrapõe desconto de 30%, equivalente a 68.565 por unidade e 274.260 total. Faeron relata última venda pessoal há quase dois anos, também sob encomenda, e solicita antecipação condicional de metade. Aelar oferece 270.000 PO totais, 170.000 na contratação e 100.000 na entrega. Faeron aceita apresentar proposta, não confirma contrato; resposta prometida em dois dias, sem desembolso imediato. Nenhuma entrega adicional. Destinos: Histórico, Atlas, Núcleos, CP4. Registros de ferramentas na transcrição são relatos de operação, não verificação independente da ficha. Sem referências de imagem neste intervalo.
+
+Seis mensagens completas, uma ocorrência conciliada. Acumulado 56/425 mensagens, 8/59 ocorrências. Próxima posição 57, I-000397, preparativos; nenhuma alteração oficial.
