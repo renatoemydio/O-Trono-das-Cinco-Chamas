@@ -380,3 +380,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 — aceite CP4 e autorização CP5
 
 [CP04-ACEITE.md](P051/CP04-ACEITE.md) publicado e relido, commit d83482ea5797c80ff49c6c67d46df2a780c3a7e4, blob 2f59a3ffa4bdac34b477ba497f5da562eaeeb71e. CP5 documental autorizado; próximo ato apurar XP e companheiros. Sem CP6 ou escrita mecânica.
+
+### P051 CP5 — consolidação submetida a aceite
+
+[CP05.md](P051/CP05.md) publicado e relido, commit fe77c8bfff04f37b4ce3ce6e654d618906d679ad, blob 5e6c39032de61d5a58695b4c8951aaab5373576a. ND17, cinco participantes, tabela primária conferida, 07-X01 conciliada sem duplicação; Aelar 6.060 XP não lançados. Ressalvas documentadas. Aguardando aceite humano específico CP5; CP6 não iniciado. Sem efeitos oficiais.
