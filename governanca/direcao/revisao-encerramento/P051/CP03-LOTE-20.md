@@ -1,0 +1,19 @@
+# P051 CP3 — lote semântico 20
+
+Projeto `1f5b0631-cee3-42a1-aa4a-b7fb67453163`, SES-000007, `main`. Fonte original `historico/SES-000007/transcricoes/cp1-01/original.md`, blob `cafda0dff239b4bc37d1cda057043785bf0ca0c4`. Posições **285–312**, T-002475–2502, linhas 6709–7152. Verificação com `historico/SES-000007/OCORRENCIAS.md` e as fronteiras I-000425 em diante; não aplicar efeitos.
+
+## Retorno ao refúgio e exame de provas (T-002475–2485)
+- Aelar observa hospedaria a 60 m à noite: Observar 20+13=33 e Ouvir 15+12=27, sem indício de emboscada perceptível. Desativa invisibilidade fora do campo visual, retorna às 18h35. **Não afirmar inexistência absoluta de vigias.**
+- Em sala privada com Rahm, Thorek, Thilvara, Tae e, posteriormente, Marda e Tavin, relata a investigação e apresenta objeto envolto em chumbo. Thilvara formula **hipótese** de lich e filactério, ainda não confirmação. Tavin reconhece marcas e lançamentos. Grupo lê materiais: registros demonstram entregas/pagamentos, correspondências ligam remessas à oficina, pesquisa trata de experimentos em restos mortais; teor completo do grimório continua não identificado, autoria não provada e destino dos demais cadáveres permanece desconhecido. Marda remove chumbo e revela uma pequena caixa, **sem destruição**.
+- Conhecimento (Arcano) 20+13=33 sustenta fortemente a hipótese de filactério; Mestre expõe como conhecimento mecânico da criatura os parâmetros convencionais de lich/filactério, sem afirmar automaticamente equivalência do item específico. Jogador cobra avaliação mágica já incluída na ordem anterior; Mestre corrige a condução e narra verificação de **aura intensa**, reforçando hipótese, ainda sem confirmação absoluta das propriedades individuais.
+
+## Discussão e primeiro ataque ao possível filactério (T-002486–2499)
+- Grupo debate dano físico, desintegrar e disjunção, dureza 20, 40 PV e CD40 convencionais; diferentes energias e efeitos sobre objetos são explicações **de regra alegadas pelo Mestre**, não auditoria externa concluída neste CP3. Não se deve reclassificar como regra adotada nem presumir disponibilidade das magias.
+- Aelar escolhe golpear com espada nas duas mãos e Golpe Arcano; fornece ataque +16, dano 1d8+10, Força +7, Bola de Fogo de 3º círculo. Mestre propõe **1d8+3d4+13** e golpe automático contra objeto imóvel. Jogador fornece 8 e 12 para dados; resultado narrado **33 bruto −20 dureza = 13 efetivos**, deixando a caixa em **27/40 PV**. Golpe Arcano consumiu uma Bola de Fogo preparada segundo a narração; recurso a reconciliar no CP4, sem alterar ficha.
+- Jogador esclarece não possuir Ataque Poderoso. Mestre calcula alternativa de golpes simples de apenas 1 PV com d8 máximo e estima 216 golpes/22 minutos para concluir, **mera possibilidade**, não tempo decorrido nem ação executada.
+- Na posição 312, Aelar **declara intenção** de realizar dois novos golpes com Golpe Arcano sacrificando duas magias restantes de 3º círculo. Não estão resolvidos neste lote: não consumir nem contabilizar esses dois ataques até ler as próximas respostas.
+
+## Fronteira de autoridade e encaminhamento
+O artefato é chamado de filactério no diálogo e pelo Mestre a partir de evidências fortes, mas sua natureza específica foi inicialmente qualificada. Não atribuir propriedade definitiva nem destruição antes do resultado narrado. Distinguir testes e dano efetivamente declarados, capacidades fornecidas pelo jogador, hipóteses, revisão corretiva de condução e valores mecânicos a conferir nos livros/ficha apenas no escopo competente. Histórico, Atlas, preparações e CP4/CP5 conforme contratos, sem escrita oficial.
+
+28 mensagens completas, acumulado **312/425**; classificação por ocorrência do índice a conciliar integralmente ao fechamento do CP3, sem inflar números ou efeitos. Nenhuma atualização da ficha ou História oficial. Próxima posição **313**.
