@@ -1,5 +1,10 @@
 # Encerramento de sessão — modelo V5
 
+## Norma particular E05 — DEL-036/037
+
+Após o recibo final verificado, prevalece o [índice normativo E05](PROTOCOLO-ENCERRAMENTO-E05.md). CP1–CP10: aplicar integralmente ENC, COM, CON, MEC, PUB e RET. O fluxo V5 abaixo permanece como registro anterior, não como procedimento concorrente. CP1 por comando; CP2–9 por aceite anterior; CP10 proposta e aceite final, revalidação, recibo e releitura; CP11 separado. CP4/5 apuram e CP10 entrega registro Markdown cumulativo, sem aplicação automática.
+
+
 Este fluxo é proposto para a campanha que o adotar. A adoção, a identidade da sessão e o proprietário de cada efeito devem ser comprovados. “Finalize a sessão” autoriza somente CP1. Cada etapa informa resultado, prova, pendência e próxima etapa e **para**; aceite expresso em nova mensagem libera apenas a seguinte. Não solicitar aceite por lote de texto nem transformar silêncio ou passagem de tempo em aprovação.
 
 Para cada vínculo de ficha pertinente, aplicar a [consolidação por sessão](../../instrumentos/documentacao/Consolidacao-da-Ficha-por-Sessao.md) a partir do par personagem e ficha, do escopo registrado na abertura e dos efeitos comprovados do intervalo.
