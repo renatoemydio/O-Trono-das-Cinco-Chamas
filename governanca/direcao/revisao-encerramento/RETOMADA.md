@@ -360,3 +360,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP3 — consolidação submetida a aceite
 
 [CP03.md](P051/CP03.md) publicado e relido, commit 33ee549b1891f00540916b5e3905f690037547a7, blob a65e6507df3f037339cc86146700caeeb4b03d93. 24 blobs conciliados, 425/425 mensagens, 59 ocorrências, 431 referências e 425 distintas; ressalvas de independência e divergências registradas. Aguardando aceite humano específico do CP3; CP4 não iniciado. P051 aberta, E05 não adotada. Sem efeitos oficiais.
+
+### P051 — aceite CP3 e autorização CP4
+
+[CP03-ACEITE.md](P051/CP03-ACEITE.md) publicado e relido, commit b2ed5417d7ca82f920fe9724377f67dfa98b2bf2, blob 16234001a8617b35cc97df311aec0e40bc4d8ede. CP3 aceito com ressalvas; CP4 autorizado. Próxima operação: vínculo e base mecânica histórica, somente leitura e registro Markdown isolado.
