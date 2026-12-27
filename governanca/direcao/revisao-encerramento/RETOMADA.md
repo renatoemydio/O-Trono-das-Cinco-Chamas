@@ -436,3 +436,9 @@ CP11 aceite expresso commit 7e77475088cea4671f8145b72ce686cbb2b13b6c, blob b7d53
 ## 27/12/2026 — DEL-036
 
 DEL-036 publicada e relida: [ato](P051/DEL-036-ADOCAO.md), commit eaf3424190f52c3ba2b5dbb9029c43a25e247a74, blob 3ec8aa96fa45101a5429419dca95b2a2f5772807. P051 baixa administrativa aprovada; sete fontes relidas e congeladas. P053 implantação autorizada mas bloqueada pelo contrato protegido vigente: config-update não admite campo E05, document recusa entrada e instrumentos/, method-adopt não pertinente. Próximo ato: solucionar publicação protegida específica sem alterar V7.2; autorização de adoção não precisa ser repetida. Não iniciar vigência, não modificar sessão/ficha. PENDENCIAS e DELIBERACOES atualizados.
+
+
+## 27/12/2026 — E05 efetivada
+
+Frente de revisão concluída. E05 vigente após publicação e releitura integral do recibo. Sete fontes congeladas, 13 alvos oficiais e índice normativo conferidos. P053 resolvida, P051 baixa administrativa. Próximo ato apenas quando solicitado: primeiro encerramento real autorizado, aplicar E05 e registrar validação operacional. Não repetir ensaios, não iniciar CP1/CP11 agora. V7.2, ficha e sessão vigente preservadas.
+[Recibo final](P051/RECIBO-ADOCAO.md), commit 2d313b070a01e5fe5a791227fc4d788617029bf5, blob 20173d74e42f11bf43160093124ca5a713bed131, publicado e relido.
