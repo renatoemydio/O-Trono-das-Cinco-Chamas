@@ -7,8 +7,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 01 | Autorização | Controle persistente — publicar e reler este documento | Concluída e aprovada |
 | 02 | 01 | Contrato JSON — definir campos, esquema e exemplos | Concluída e aprovada |
 | 03 | 02 | Estrutura inicial — executor importável e entrada CLI | Concluída e aprovada |
-| 04 | 03 | Identidade e autorização — rejeitar vínculos inválidos | Publicação sujeita a releitura e aceite |
-| 05 | 04 | Original CP1 — verificar SHA-256 e revisão | Pendente |
+| 04 | 03 | Identidade e autorização — rejeitar vínculos inválidos | Concluída e aprovada |
+| 05 | 04 | Original CP1 — verificar SHA-256 e revisão | Publicação sujeita a releitura e aceite |
 | 06 | 05 | Índice CP2 — conferir referências T e integridade | Pendente |
 | 07 | 06 | Cobertura — verificar intervalos e aceites anteriores | Pendente |
 | 08 | 07 | Ocorrências — validar categorias, duplicidades e candidatos | Pendente |
@@ -35,3 +35,6 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 
 - MT03: commit `6cd155806f4791104a3daaae9b3b2e027dd4186d`, releitura confirmada e aceite humano.
 - MT04: validação de identidade, sessão, autoria, revisão e interface de verificação independente de autorização. Falha fechada até integração de prova persistente; não confia em declaração do pedido. CLI de precondições não habilita execução. Testes pendentes.
+
+- MT04: commit `c14c8923762ebbe7a12d81654ab1adbdb927256d`, releitura e aceite humano; integração do verificador independente de autorização permanece obrigatória antes da homologação.
+- MT05: validação binária do original CP1, caminho oficial cp1-01, SHA-256, comparação com revisão CP2 aprovada e HEAD; CLI somente de inspeção. Contrato v1.0 usa revisão CP2 aprovada como âncora do original; não comprova isoladamente aceite CP1. Testes executáveis pendentes.

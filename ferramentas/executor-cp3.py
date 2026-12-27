@@ -3,6 +3,7 @@ import argparse
 import json
 import subprocess
 from cp3.validacao import validate_preconditions
+from cp3.fontes import validate_original
 from cp3.contratos import load_schema, load_request
 
 def main(argv=None):
@@ -11,11 +12,16 @@ def main(argv=None):
     group.add_argument("--schema", action="store_true")
     group.add_argument("--inspect", metavar="PEDIDO")
     group.add_argument("--check-preconditions", metavar="PEDIDO")
+    group.add_argument("--check-original", metavar="PEDIDO")
     args = parser.parse_args(argv)
     try:
         schema = load_schema()
         if args.schema:
             print(json.dumps(schema, ensure_ascii=False, indent=2))
+            return 0
+        if args.check_original:
+            result = validate_original(load_request(args.check_original))
+            print(json.dumps(dict(result, status="original_only", execution_enabled=False), ensure_ascii=False))
             return 0
         if args.check_preconditions:
             request = load_request(args.check_preconditions)
