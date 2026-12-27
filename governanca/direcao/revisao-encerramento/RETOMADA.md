@@ -256,3 +256,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP2 — auditoria consolidada
 
 [CP02.md](P051/CP02.md) publicado e relido, commit c4b9c6638403ba87fbbeeb77fc492fa764eafadf, blob 4b20a9946eed970bf56f85156219e2297dd45292. 425/425 mensagens, zero divergências nos campos testados, ressalvas criptográficas e de mídia preservadas. Próximo ato: aguardar aceite humano CP2; CP3 não iniciado.
+
+## 23. P051 — aceite CP2 e autorização CP3
+
+[CP02-ACEITE.md](P051/CP02-ACEITE.md) publicado e relido, commit 5ed6bf4d6b7c17da8abeec67ce24d2043136b60a, blob 53bb9190d5dc086b81c3153ce8bfa92d14705085. Próxima unidade: CP3, análise semântica integral por lotes, conciliação com I oficiais, sem efeitos. Fonte de comparação OCORRENCIAS.md blob 16dbceb193ae627dd42864512e6298643f6f8042.
