@@ -1,5 +1,7 @@
 # Ficha 2.0 — Registro de decisões visuais, auditoria do motor e plano de correção
 
+> **Atualização de 26/12/2026 — [§35](#35-pendências-da-etapa-1-e-decisão-sobre-xp--26122026).** Pendências por tipo de conferência e deliberação de XP. A r100 é candidata de trabalho, não publicação. A ordem nova substitui a instrução de especializar o cálculo de XP por campanha.
+
 **Projeto:** O Trono das Cinco Chamas — campanha `1f5b0631-cee3-42a1-aa4a-b7fb67453163`  
 **Personagem de referência:** Aelar Valethor — `3ad564a8-ebff-41eb-8cb2-a8e7c1d6f70a`  
 **Data do registro:** 22/12/2026  
@@ -668,3 +670,50 @@ O vínculo oficial da campanha na entrada operacional aponta para a mesma URL qu
 | Verificação final por mudança | Para cada item: ID, fonte e decisão aplicável, caso mínimo, esperado, obtido antes/depois, controle negativo, impacto e revisão. Usar cópias descartáveis e testar exportação/reimportação, interface, integridade e regressão. Distinguir as cinco falhas históricas do impedimento de navegador. Antes de qualquer entrega autorizada, repetir prova de origem e de produção na candidata correta e conferir ausência de perda de dados. |
 
 **Ponto de parada:** pronta a base para trabalhar, não homologado o produto. A §33.7 permanece válida quanto à conferência individual, às 39 tabelas e à fonte normativa não disponível. O verificador visual continua pendente: existe um lançador `chromium`, mas não o binário esperado; a tentativa de provisionamento isolado do Playwright retornou HTTP 403. Executar o teste original em ambiente com Chromium disponível e no PATH, sem modificar suas asserções. Mantidas a etapa 1 aberta nos limites já indicados e as deliberações das etapas 2 e 3. Sem etapa 4, publicação, mudança no personagem, gravação de dados da ficha no GitHub ou ativação de nova instância.
+
+## 35. Pendências da etapa 1 e decisão sobre XP — 26/12/2026
+
+**Escopo.** A §35 prevalece sobre a orientação de implantação de RC-002 nas §§33.5, 33.6 e 34.2–3. A ordem posterior do jogador autorizou mudar apenas a entrada de experiência. Nenhuma outra correção da auditoria, avanço geral da etapa 4, publicação, migração, retroação de créditos ou alteração de personagem. Esta seção não declara encerrada a etapa 1.
+
+### 35.1 O que ainda exige auditoria
+
+Não refazer a varredura dos 177 IDs de classe, os 1.884 pares classe–nível ou as duas passagens pelas 579 entradas de talentos sem uma mudança pertinente. A prova numérica de §33 não substitui a prova do efeito em jogo. Usar as duas filas abaixo; a divisão diz respeito ao trabalho, não à qualidade do parecer.
+
+| Frente | Chat instantâneo: verificações com resposta objetiva | Raciocínio maior: conferência e parecer |
+|---|---|---|
+| Classes e suplementos | Abrir as imagens das 39 tabelas incompletas. Marcar página, linha e coluna das 355 posições sem leitura inequívoca, com prioridade para Faerûn. Separar lacuna de extração de divergência confirmada. | Resolver sequência ambígua e exceções. Comparar dado de vida, perícias, requisitos, poderes, conjuração, progressão vinculada e combinações de classes básicas e de prestígio, por ID e nível. |
+| Talentos | Rastrear as 70 entradas sem confirmação na janela curta, mantendo traduções, modelos e homônimos separados. Reproduzir os contraexemplos da §33.7, marcando a escolha antes e depois, a advertência e o resultado. | Decidir por situação se um requisito é impedimento técnico, advertência ou escolha. Conferir as 9 cláusulas manuais e os efeitos condicionais, não só a variação de números. Na alternativa A, aquisição extraordinária **e efeitos** com advertência vermelha consultável, sem exigir motivo ou consumir uma vaga normal. |
+| Progressão, magia e interações | Reproduzir limites 20/21, saldos, círculos, custos de espaços, tempos e controles negativos já especificados; registrar fonte e saída exatas de cada novo caso. | Aplicar as regras de avanço épico, metamágica e suas exceções, combinações de classe, talentos, itens e canais; conferir a repercussão das falhas de ingresso (M-023) e avanço. Crédito de XP não é implementação de níveis épicos. |
+| Falhas e homologação | Distinguir os dois controles históricos de contagem, o preço do bordão, o peso do cinto e a auditoria de pesos conforme §33.2. Repetir apenas os casos afetados pela mudança respectiva e a verificação visual quando houver navegador. | Decidir o que é erro de regra, cadastro incompleto ou teste defasado. Validar bloqueios versus avisos, acúmulo, reconstrução, importação e preservação do histórico nas combinações relevantes. |
+
+**Recursos faltantes, não problemas de raciocínio.** Para a comprovação de Armamento Somático falta o exemplar autorizado de *Complete Mage* (p. 47) ou as páginas pertinentes com contexto. A referência do cadastro não é prova da regra. Para `tipografia_inventario`, um ambiente com o executável Chromium acessível deve rodar as mesmas asserções. Não confundir com as cinco falhas Python reproduzidas. Não marcar como corrigido um achado só por ter encerrado seu diagnóstico.
+
+### 35.2 XP: o que pertence à ficha e o que não pertence
+
+A narração determina a concessão antes do registro. **A ficha registra o valor final informado.** Não selecionar regra por identidade da campanha. Não limitar o crédito por sessão, aventura, nível atual, níveis pendentes ou combinação de classes. Não exigir fracionamento, sessão, comentário, autorização especial de XP ou que o jogador escolha níveis para poder lançar mais. Vínculo de acesso à ficha e controle de duplicidade são questões diferentes da pontuação.
+
+A ficha registra o novo saldo e aponta as opções de progressão. O jogador continua decidindo cada escolha. Não expandir o suporte para o 21º nível por inferência, não rever XP histórico, não editar o saldo oficial. O formulário distingue crédito de ajuste; o segundo permite descontar. Inteiros exatos (até 2⁵³−1), saldo não negativo, conferência do saldo e integridade do histórico são proteções de dados, não limites de prêmio. Se preenchida, a referência de sessão fica como metadado. Nenhuma instrução à narração foi incorporada na ficha. Ver [deliberação e alcance atual](../governanca/atos/rc-002-experiencia-integral.md).
+
+### 35.3 Origem, contraprova e controles
+
+- **Produção reconferida sem dados de personagem:** instalação r99 / publicação 44, árvore `f6797a24e7e7cfefe91194472514fbeb37ceba61` idêntica à da [fonte r99](https://github.com/renatoemydio/Gerador-de-Campanha/tree/ea66fa73522a06647e676f69004dc1e9d9275c23/integracoes/ficha-2.0/site) no ramo `main` do Gerador em `ea66fa73522a06647e676f69004dc1e9d9275c23`. A exceção por campanha e o teto geral descritos na §33.5 continuam nessa publicação. Uma recompensa integral autorizada na mesa não tornava neutro o programa.
+- **[Candidata de XP](https://github.com/renatoemydio/Gerador-de-Campanha/tree/c4ae1dc9de2f6f6f200ff62f04d4a14c15413a3c/integracoes/ficha-2.0/site)**: ramo de trabalho `ajuste/ficha-xp-integral-r100`, fonte `b2caf7a165ebf258842462b1b9ba12a96ce15062`, manifesto e controles `c4ae1dc9de2f6f6f200ff62f04d4a14c15413a3c`; árvore da ficha `df99c7e816b93f3ee330be393f7dd5c612cfc85b`. Revisão interna 100, assinatura compilada `5b28813aee9c198c637fb472e5bb01f0dfef669285ba68916d280e7c0bfca6f5`. Os dois repositórios não hospedam duas fichas concorrentes. Nenhum envio ao Sites. O manifesto no ramo aponta a candidata; a última publicação confirmada permanece v44/r99. A referência para o usuário continua sendo a instalação publicada, não o número maior.
+- **Comparação controlada:** mesma entrada e mesmo personagem sintético (mago de nível 1, sem vínculo especial), com prévia, aplicação e leitura do histórico. A origem veio da árvore confirmada da publicação, não de um ZIP antigo. Ensaios fora da instalação, sem dados do personagem oficial.
+
+| XP concedido | r99 comum: crédito | r100 candidata: crédito | Níveis disponíveis na candidata | Nível gravado em ambas |
+|---:|---:|---:|---:|---:|
+| 2.999 | 2.999 | 2.999 | 1 | 1 |
+| 3.000 | 2.999 | 3.000 | 2 | 1 |
+| 14.027 | 2.999 | 14.027 | 4 | 1 |
+| 210.000 | 2.999 | 210.000 | 19 | 1 |
+
+**Regressão sobre a candidata.** Os controles novos de crédito comum e multiclasse falharam contra o motor r99 e passaram contra a r100. Compilação em Node 24, sintaxe dos dois arquivos JavaScript e paridade das três rotinas Python e dois arquivos JS no pacote confirmadas. Ensaios concluídos com código 0:
+
+| Ensaio | Evidência e alcance |
+|---|---|
+| `tests/progressao.py`, `tests/livros_basicos.py` | Sem campanha, campanha diferente, parâmetros antigos e multiclasse; dois lançamentos de 2.000.000 e 1 XP na mesma sessão, mais um crédito sem sessão; correção, anulação, valor maior que um bilhão, via antiga, histórico com corte anterior preservado. Controle negativo de saldo concorrente, fração e saldo negativo. |
+| `tests/operacao_campanha.py`, `tests/reconstrucao.py` | Consulta, confirmação, reabertura dos 14.027 XP sem sessão, sem mudança de nível; reconstruções, escolhas e saldos anteriores. |
+| `tests/xp_integral.mjs`, `tests/acervo_r89.mjs` | Formulário real com controles simulados: sessão e comentário opcionais, conferência antes da mutação, edição e ausência de parâmetro de campanha no comando. Identidade da compilação e ensaio de catálogo. Não é homologação visual. |
+| Verificações do Gerador | Sincronização e integridade local da base, seis testes da coleção aprovados, inclusive isolamento entre contas sem retirar as verificações dos identificadores. Teste de compatibilidade de atualização com a fonte r99 preservou as configurações da instalação na cópia descartável. O comprovante r99 foi recusado como prova de publicação da r100, como exigido. |
+
+**Antes de qualquer entrega pública autorizada:** reler a identidade e a implantação, conferir a origem outra vez, incluir apenas a mudança revisada na fonte correta e executar ensaio completo do fluxo em navegador e exportação/reimportação em cópia. Não promover, publicar, editar a ficha, abrir nova conta ou duplicar a coleção por este registro. Manter as demais decisões das etapas 2 e 3, inclusive a alternativa A.
