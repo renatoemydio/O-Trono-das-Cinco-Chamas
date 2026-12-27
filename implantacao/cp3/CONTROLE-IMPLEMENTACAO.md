@@ -13,8 +13,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 07 | 06 | Cobertura — verificar intervalos e aceites anteriores | Concluída e aprovada |
 | 08 | 07 | Ocorrências — validar categorias, duplicidades e candidatos | Concluída e aprovada |
 | 09 | 08 | Identidades I — integrar identity-create oficial | Concluída e aprovada |
-| 10 | 09 | Documentos — gerar ocorrências no Histórico | Publicação sujeita a releitura e aceite |
-| 11 | 10 | Controle dos lotes — persistir cobertura e estado | Pendente |
+| 10 | 09 | Documentos — gerar ocorrências no Histórico | Concluída e aprovada |
+| 11 | 10 | Controle dos lotes — persistir cobertura e estado | Publicação sujeita a releitura e aceite |
 | 12 | 11 | Recibos — implementar idempotência e conciliação | Pendente |
 | 13 | 12 | Commits — preparar pacote validado sem alterar main | Pendente |
 | 14 | 13 | Workflow — criar GitHub Actions com concorrência controlada | Pendente |
@@ -53,3 +53,6 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 
 - MT09: commit `a0ecfa13fa5549bfc1755970889534b0459a9099`, releitura e aceite humano.
 - MT10: geração em memória de documentos LOTE-NN.md no Histórico, âncoras estáveis derivadas da chave (não números I), vínculos T, metadados epistemológicos, candidatos e cobertura; integração com prepare_identity_package. Estado Confirmado refere-se ao registro da ocorrência, não à verdade de relato/hipótese. Recusa sobrescrita; conciliação MT12. Compatibilidade das associações e âncoras com motor oficial e testes funcionais pendentes; verificadores independentes obrigatórios. Nenhum documento real de lote produzido, nenhuma identidade emitida. Pendências anteriores preservadas.
+
+- MT10: commit `21e1a52eabf4addb4702c3d19f79a1d608778803`, releitura e aceite humano.
+- MT11: projeção controle-lotes.json, recuperação de cobertura/chaves/candidatos, dependências, estados pendente/aprovado, ações documentais com hash esperado e adaptadores de histórico/aceites para MT07/08. Provas independentes de documentos, recibos, identidades e aceites ainda exigem implementação concreta; referência do recibo e integração da ação ao pacote dependem MT12/13. Não cria saldo nem numeração paralela. Testes pendentes; nenhuma execução real. Pendências anteriores preservadas.
