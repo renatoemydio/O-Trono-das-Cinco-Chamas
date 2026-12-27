@@ -47,3 +47,8 @@ Na estrutura gerada há fotografias de origem geral da [Fundação](../instrumen
 ## Experiência desde a sessão 5
 
 [RC-002 — Experiência integral por aventura](atos/rc-002-experiencia-integral.md), aprovada em 18/12/2026. Uma recompensa pode liberar vários níveis sem perda do excedente. Na Ficha 2.0, informar a campanha também nos parâmetros da recompensa.
+
+
+## Protocolo particular de encerramento E05 — 27/12/2026
+
+Autoridade: Renato, jogador e árbitro humano. [DEL-036](direcao/revisao-encerramento/P051/DEL-036-ADOCAO.md) blob 3ec8aa96fa45101a5429419dca95b2a2f5772807 e [DEL-037](direcao/revisao-encerramento/P051/DEL-037-PUBLICACAO.md) blob 8db940525d7af19c2f657986d3d995e51d55d3dc. Versão E05, sete fontes integrais adotadas por referência e revisão no [índice normativo](../configuracao/operacional/PROTOCOLO-ENCERRAMENTO-E05.md) blob f16854e94ad27d88ca4f073f17c0899e580d92f2. Vigência condicionada ao [recibo final](direcao/revisao-encerramento/P051/RECIBO-ADOCAO.md) verificado. Substitui rotinas incompatíveis de fechamento e CP11, não o método V7.2 nem Contratos V2 gerais. P051 resolvida administrativamente com ressalvas; validação operacional no primeiro encerramento real autorizado. Sem certificação integral Instant, integração técnica ou efeitos retroativos. DEL-037 excepcional apenas nesta implantação.
