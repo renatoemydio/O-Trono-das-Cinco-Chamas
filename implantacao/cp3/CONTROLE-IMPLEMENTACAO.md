@@ -6,8 +6,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 |---|---|---|---|
 | 01 | Autorização | Controle persistente — publicar e reler este documento | Concluída e aprovada |
 | 02 | 01 | Contrato JSON — definir campos, esquema e exemplos | Concluída e aprovada |
-| 03 | 02 | Estrutura inicial — executor importável e entrada CLI | Publicação sujeita a releitura e aceite |
-| 04 | 03 | Identidade e autorização — rejeitar vínculos inválidos | Pendente |
+| 03 | 02 | Estrutura inicial — executor importável e entrada CLI | Concluída e aprovada |
+| 04 | 03 | Identidade e autorização — rejeitar vínculos inválidos | Publicação sujeita a releitura e aceite |
 | 05 | 04 | Original CP1 — verificar SHA-256 e revisão | Pendente |
 | 06 | 05 | Índice CP2 — conferir referências T e integridade | Pendente |
 | 07 | 06 | Cobertura — verificar intervalos e aceites anteriores | Pendente |
@@ -32,3 +32,6 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - MT01: commit `25651d8df7d5f8b84e8ab5ead90411d8c8fcb9f6`, releitura confirmada, aceite humano.
 - MT02: commit `2518d571e62edd34f8d0ef39dbd935bb60ae14d3`, releitura confirmada, aceite humano.
 - MT03: estrutura modular e CLI somente de inspeção; execução transacional indisponível. Testes executáveis ainda pendentes; aceite humano obrigatório.
+
+- MT03: commit `6cd155806f4791104a3daaae9b3b2e027dd4186d`, releitura confirmada e aceite humano.
+- MT04: validação de identidade, sessão, autoria, revisão e interface de verificação independente de autorização. Falha fechada até integração de prova persistente; não confia em declaração do pedido. CLI de precondições não habilita execução. Testes pendentes.
