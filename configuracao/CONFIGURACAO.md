@@ -1,5 +1,10 @@
 # Configuração da campanha
 
+## Remissão particular E05 — DEL-036/037
+
+Após recibo final verificado, aplicar [índice normativo E05](operacional/PROTOCOLO-ENCERRAMENTO-E05.md). E05 adotada por DEL-036/037 após recibo final; método V7.2, identidade, ficha e sessão vigente preservados. Validação operacional no primeiro encerramento real autorizado.
+
+
 **Estado documental em 06/12/2026:** configuração particular estabelecida pelo mandato; V7.2 adotada em 01B.07. Repositório, capacidade de mídia, Projeto, coleção e Aelar vinculados e verificados. Preparação narrativa P4 publicada e recebida em IV-INT-R07/IV-15 (66 alvos e 59 identidades novas, recibos conferidos e condições locais preservadas). Não equivale a P5, prontidão, homologação geral ou autorização de jogo. Não há sessão ou efeitos mecânicos. A entrada protegida mantém seu estado técnico até atualização competente; não inferir dela inexistência da matéria documental.
 
 ## Identidade, autoridade e proposta
