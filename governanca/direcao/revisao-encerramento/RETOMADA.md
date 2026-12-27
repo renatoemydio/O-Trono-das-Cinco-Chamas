@@ -228,3 +228,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ## 22. P051 — aceite CP1 e autorização CP2
 
 [Aceite humano](P051/CP01-ACEITE.md) publicado e relido, commit fdce0ba63dd41967393df796a2e59c0f3fef84c0, blob 7dd1a738b5cf4b64d327df6afa61373737731875. Próxima unidade: CP2, conciliar índices T-002191–T-002615 com original por lotes completos; sem emitir IDs oficiais.
+
+### P051 CP2 — lote 1
+
+[CP02-LOTE-01.md](P051/CP02-LOTE-01.md) publicado e relido, commit 4815714e284aeb4af12acf3be6a8d7def05c18ea, blob 49f5246196db2d28f0d8be6a0709d68c75913f18; posições 1–60; próxima unidade lote 2.
