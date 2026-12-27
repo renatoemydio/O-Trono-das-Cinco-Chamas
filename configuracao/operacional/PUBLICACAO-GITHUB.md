@@ -1,5 +1,10 @@
 # Publicação documental no GitHub
 
+## Norma particular E05 — DEL-036/037
+
+Após o recibo final verificado, prevalece o [índice normativo E05](PROTOCOLO-ENCERRAMENTO-E05.md). Aplicar PUB e COM ao encerramento E05: N0–N3, lotes, revisão, prova, conciliação e releitura. A publicação direta DEL-037 é exclusiva da implantação E05; não generalizar DEL-026. Os contratos protegidos e procedimento abaixo permanecem para operações que os exigem.
+
+
 O Mestre executa leitura, preparação, publicação e conferência no Chat com a conexão GitHub da campanha. O preparador recebe os arquivos do corte conferido e trabalha localmente sem Git, rede ou credencial. O GitHub permanece o proprietário documental. Use o ramo operacional para jogo e um ramo isolado expressamente autorizado para ensaio.
 
 ## Preparar pelo conector
