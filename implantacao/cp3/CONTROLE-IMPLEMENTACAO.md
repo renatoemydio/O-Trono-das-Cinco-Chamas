@@ -109,3 +109,5 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - MT20 primeira bateria: ea0fc15738c6b213d5d2ed2d18fabb5d6eb19d24, run 52189385685, job 161385253449, success, 6 regressões em 3,456 s; original e índice CP2 oficiais verificados contra revisão 28c83925f6f2b8ba617942fe4fbc83b478899a9d, 132/132 referências T, 3275 registros, sem execução oficial. Reconciliação retrospectiva do aceite CP2 expresso pelo jogador em 27/12/2026, registrada em historico/SES-000008/cp3/aceites/cp2.json; não constitui assinatura Git nem autorização nova do Lote 01. Publicador corrigido requer novo ensaio manual na revisão atual. Homologação pendente.
 
 - MT20 ensaio final manual aprovado, run 52189535132, job 161385733628; evidências e limites em [HOMOLOGACAO.md](HOMOLOGACAO.md). Lote 01 não executado.
+
+- MT20 e homologação aprovadas pelo jogador. Autorizado exclusivamente CP3 SES-000008 Lote 01, preparação e apresentação antes de consolidação.
