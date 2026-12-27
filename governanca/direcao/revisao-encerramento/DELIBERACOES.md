@@ -318,6 +318,18 @@ Aprovar o registro humano recuperável em Markdown das alterações apuradas CP4
 
 **Estado:** decisão aprovada para registro administrativo; sem implementação operacional. Registrar a revisão desta deliberação nos marcos seguintes após releitura.
 
+### DEL-035 — Homologação exclusivamente documental da E05 (27/12/2026)
+
+**Origem:** P052, submissão E05-SUBMISSAO-P052.md, blob 3e42bfb8b65c6e7acd9eb4f7290419db5078dcbc, commit a04212254ce9bd6fcbdec6faa3554d5c9d1a226a. Campanha UUID 1f5b0631-cee3-42a1-aa4a-b7fb67453163.
+
+**Decisão expressa do jogador:** “Aprovo a homologação exclusivamente documental da E05, com as ressalvas identificadas. Registre a decisão P052 no GitHub, sem adotar o protocolo e sem considerar P051 comprovada.”
+
+**Fundamentação e alcance:** sete instrumentos candidatos identificados na submissão e matriz P050, com auditoria documental e ressalvas preservadas. P052 resolvida exclusivamente quanto à homologação documental. P051 permanece aberta, sem comprovação integral no Instant; P048/P049/P050 conservam seus alcances anteriores. Não há homologação funcional integral, adoção, implantação ou autorização de jogo decorrente deste ato.
+
+**Documentos afetados:** somente DELIBERACOES, PENDENCIAS e RETOMADA desta revisão, por publicação administrativa DEL-012. Preservar a submissão original e instrumentos candidatos como prova. Nenhuma alteração de normas vigentes, manifesto de adoção, ficha, Gerador, Histórico, CP11 ou tempo ficcional. Adoção futura exige ato próprio.
+
+**Estado:** decisão humana aprovada; registro administrativo sujeito à releitura. 
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
