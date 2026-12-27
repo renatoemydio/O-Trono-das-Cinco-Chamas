@@ -6,7 +6,7 @@ on:
       - 'historico/**/pedidos-cp2/*.json'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: cp2-preparacao
   cancel-in-progress: false
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           fetch-depth: 0
-          persist-credentials: false
+          persist-credentials: true
       - name: Preparar pedido autorizado
         env:
           PYTHONDONTWRITEBYTECODE: '1'
@@ -29,3 +29,18 @@ jobs:
           name: pacote-cp2
           path: ${{ runner.temp }}/cp2/
           if-no-files-found: error
+      - name: Disponibilizar commits validados para publicação pelo conector
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          p=Path(os.environ["RUNNER_TEMP"])/"cp2"
+          r=json.loads((p/"resultado.json").read_text())
+          assert r["base"]==os.environ["GITHUB_SHA"] and r["session"]=="SES-000008" and r["count"]==132
+          subprocess.check_call(["git","bundle","verify",str(p/"cp2.bundle")])
+          subprocess.check_call(["git","fetch",str(p/"cp2.bundle"),"HEAD"])
+          assert subprocess.check_output(["git","rev-parse","FETCH_HEAD"]).decode().strip()==r["final"]
+          subprocess.check_call(["git","merge-base","--is-ancestor",r["base"],r["final"]])
+          subprocess.check_call(["git","push","origin",r["final"]+":refs/heads/cp2-preparado/SES-000008-"+os.environ["GITHUB_RUN_ID"]])
+          print("Commits preparados disponibilizados; main permanece intacto.")
+          PY
