@@ -1,5 +1,10 @@
 # Procedimentos de preparação, jogo e continuidade — O Trono das Cinco Chamas
 
+## Norma particular E05 — DEL-036/037
+
+Após o recibo final verificado, prevalece o [índice normativo E05](PROTOCOLO-ENCERRAMENTO-E05.md). Para encerramento e retomada aplicar os sete instrumentos E05; substituem instruções incompatíveis abaixo somente nesse escopo. Não exigir ficha por rotina; CP4/5 quando pertinente, registro cumulativo Markdown, CP10 sem aplicação automática. Instant padrão pretendido; Work somente bloqueio localizado.
+
+
 Instância 1f5b0631-cee3-42a1-aa4a-b7fb67453163, D&D 3.5, Forgotten Realms 1372 CV, solo, V7.2 adotada. Aplicar [Configuração](../CONFIGURACAO.md), [Vinculação](VINCULACAO-E-FONTES.md), [instruções particulares](INSTRUCOES-PROJETO.md) e deliberações vigentes. Não confundir procedimento adotado, proposta ou operação executada.
 
 ## Constituir a direção visual e os plugins
