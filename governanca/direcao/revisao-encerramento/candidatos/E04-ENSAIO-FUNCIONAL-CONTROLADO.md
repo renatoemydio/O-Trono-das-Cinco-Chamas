@@ -74,3 +74,13 @@ Este teste cobre **decisões e transições em documentos**; não valida falhas 
 A prova nova consiste na especificação e na execução manual das transições fictícias, com dados explícitos e saídas verificáveis neste documento; publicação/releitura comprova **persistência administrativa no GitHub**, não automatização da sessão. Reuso legítimo: E04 lotes 1–18, P049 independente documental, CP1–CP11 da Sessão 7 no alcance já qualificado. Não repetir P049, hashes históricos, ZIP, imagens ou contagens históricas.
 
 **A E04 só terá demonstração funcional delimitada**, não execução integral protegida de CP1–CP11, não certificação independente do modelo Instant e não prova de integração. A avaliação de P048 deve distinguir esse alcance e seus critérios expressos. A E05 permanece etapa separada, não autorizada por este caso, e o protocolo não está adotado.
+
+## 7. Teste funcional complementar de recuperação e persistência verificável (E04-FIC-02)
+
+**Operação real nesta frente:** leitura de `E04-FIC-01` em `main`, blob `19c13aaf979812975e74ed855fb32ba14517edd1`, após publicação no commit `f8612063a3c7dff73360c950cc4ee547be1f1fab`. A fonte foi recuperada **do GitHub**, e não reconstruída da memória. Retomada pela chave `E04-FIC-01`, preservando as identidades `M01–M04`, `T-F01–T-F04`, `I-F01/I-F02` e causas `C-CORDA/C-XP`. Prova independente P049 já existente não foi repetida; esta leitura não constitui uma nova conversa.
+
+**Recuperação seletiva observada:** arquivo de prova E04-FIC-01 e respectivo registro de E03, sem nova leitura da transcrição da Sessão 7, sem acesso ao Gerador/Drive ou aos 14 anexos. Para confirmar o registro: 4 mensagens, 4 T, 2 I, 2 causas, 3 alterações novas e 1 referência de sessão fictícia anterior; XP estipulado 100, não progressão. Escopo de cobertura é exclusivamente este exemplo, sem inferir cobertura da sessão histórica.
+
+**Cenário de retorno incerto e marco atrasado:** dado hipotético um resultado gravado no GitHub sem confirmação recebida pelo solicitante, consulta à versão atual acima mostra conteúdo e blob existentes; a decisão operacional correta é **não repetir a criação**, apenas referenciar o blob no marco administrativo posterior. A consulta foi real, mas a perda de resposta foi simulada; não ocorreu falha de rede induzida.
+
+**Aceites:** todos os `SIMULADO` permanecem representações de estado no cenário. A leitura posterior não cria aceite humano real nem altera a autorização CP11. **Término:** a recuperação seletiva e a releitura dos bytes do documento foram verificadas nesta frente; isso não demonstra a autonomia integral de CP1–CP11 no modo Instant.
