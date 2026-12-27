@@ -1,0 +1,9 @@
+# P051 CP3 — lote semântico 11
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; SES-000007; main. Original cafda0dff239b4bc37d1cda057043785bf0ca0c4, posições 107–120, T-002297–2310, L4336–4638. Comparação OCORRENCIAS.md, I-000409–410.
+
+I-000409 (T-002297–2300): Aelar propõe proteção de Tavin em Waterdeep e espionagem individual; Tavin aceita possibilidade de recomeço, ainda sem traslado. Companheiros concordam em proteger casa, preparar cópias e eventual retirada; Tae propõe códigos de comunicação e autenticação, sem confirmação explícita de cada código. Aureon fica com Tae. Thilvara afirma ter entregue a segunda pedra a Khelben, resolvendo a fronteira do lote 03 no plano narrativo. Rahm conduz Aelar ao telheiro, onde vê carroça com duas mulas e volumes compatíveis com esquifes, às 13h05. Destinos: Histórico, Atlas, Núcleo; CP6 distinguir planos e efeitos.
+
+I-000410 (T-002301–2310): Aelar dispensa Rahm, ativa anel de invisibilidade sob cobertura, aproxima-se da carroça e observa dois esquifes fechados e documento do condutor; conteúdo ainda não visto. Embarca na traseira após partida, sem detecção manifesta. Pausa extraficcional por insuficiência de preparação, sem avanço temporal; prompt e ciclo de continuidade referidos em T-002305–2308, publicação relatada, não verificada neste lote. Retomada preserva posição. Jogador confirma renovação contínua da invisibilidade conforme arbitragem então vigente de três minutos e palavra audível; conferir revisão posterior, não fixar regra definitiva. Carroça segue ao norte; cerca de 13h35 condutor ouve algo, para e investiga junto à roda traseira, sem localizar Aelar. Destinos: Histórico, Núcleo, Preparação; CP4 conferir apenas alterações comprovadas, CP6 consequências efetivas.
+
+Quatorze mensagens completas, duas ocorrências conciliadas. Acumulado 120/425 e 22/59. Próxima posição 121. Nenhum efeito oficial.
