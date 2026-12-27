@@ -4,6 +4,7 @@ import json
 import subprocess
 from cp3.validacao import validate_preconditions
 from cp3.fontes import validate_original
+from cp3.indice import validate_index
 from cp3.contratos import load_schema, load_request
 
 def main(argv=None):
@@ -13,11 +14,17 @@ def main(argv=None):
     group.add_argument("--inspect", metavar="PEDIDO")
     group.add_argument("--check-preconditions", metavar="PEDIDO")
     group.add_argument("--check-original", metavar="PEDIDO")
+    group.add_argument("--check-index", metavar="PEDIDO")
     args = parser.parse_args(argv)
     try:
         schema = load_schema()
         if args.schema:
             print(json.dumps(schema, ensure_ascii=False, indent=2))
+            return 0
+        if args.check_index:
+            result = validate_index(load_request(args.check_index))
+            result.pop("messages")
+            print(json.dumps(dict(result, status="index_only", execution_enabled=False), ensure_ascii=False))
             return 0
         if args.check_original:
             result = validate_original(load_request(args.check_original))

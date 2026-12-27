@@ -8,8 +8,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 02 | 01 | Contrato JSON — definir campos, esquema e exemplos | Concluída e aprovada |
 | 03 | 02 | Estrutura inicial — executor importável e entrada CLI | Concluída e aprovada |
 | 04 | 03 | Identidade e autorização — rejeitar vínculos inválidos | Concluída e aprovada |
-| 05 | 04 | Original CP1 — verificar SHA-256 e revisão | Publicação sujeita a releitura e aceite |
-| 06 | 05 | Índice CP2 — conferir referências T e integridade | Pendente |
+| 05 | 04 | Original CP1 — verificar SHA-256 e revisão | Concluída e aprovada |
+| 06 | 05 | Índice CP2 — conferir referências T e integridade | Publicação sujeita a releitura e aceite |
 | 07 | 06 | Cobertura — verificar intervalos e aceites anteriores | Pendente |
 | 08 | 07 | Ocorrências — validar categorias, duplicidades e candidatos | Pendente |
 | 09 | 08 | Identidades I — integrar identity-create oficial | Pendente |
@@ -38,3 +38,6 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 
 - MT04: commit `c14c8923762ebbe7a12d81654ab1adbdb927256d`, releitura e aceite humano; integração do verificador independente de autorização permanece obrigatória antes da homologação.
 - MT05: validação binária do original CP1, caminho oficial cp1-01, SHA-256, comparação com revisão CP2 aprovada e HEAD; CLI somente de inspeção. Contrato v1.0 usa revisão CP2 aprovada como âncora do original; não comprova isoladamente aceite CP1. Testes executáveis pendentes.
+
+- MT05: commit `07c27d33e9fb94a0274b4762bae96b7b3fe1a516`, releitura e aceite humano.
+- MT06: validação binária do índice CP2, reconstrução dos intervalos CP1, comparação de metadados e hashes com Registry oficial, referências T do pedido. CLI somente inspeção; testes executáveis pendentes. Cobertura integral do lote pertence à MT07. Pendências anteriores preservadas.
