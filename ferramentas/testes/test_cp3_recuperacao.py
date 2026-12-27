@@ -59,6 +59,13 @@ class CP3Recovery(unittest.TestCase):
                         reconcile(root,payload)
                     (root/rp).unlink()
                     self.assertEqual(fixture.git("status","--porcelain"),"")
+                    # A committed receipt without its inventory is not a successful operation.
+                    fixtures.apply(root,{rp:(out/rp).read_bytes()})
+                    fixture.commit("partial synthetic publication")
+                    with self.assertRaises(op.ReconciliationPending):
+                        reconcile(root,payload)
+                    fixture.git("reset","--hard",base)
+                    fixture.request["expected_commit"]=base
                     # Publish atomically in the synthetic repository, then lose the response.
                     fixtures.apply(root,{row["path"]:(out/row["path"]).read_bytes() for row in package["files"]})
                     fixture.commit("CP3 sintético")
@@ -77,10 +84,23 @@ class CP3Recovery(unittest.TestCase):
                         reconcile(root,changed)
                     with self.assertRaises(ValueError):
                         op.write_package(root,payload,root.parent/"stale")
+                    self.assertEqual(repeated.get("files",[]),[])
+                    # A conflicting writer cannot publish against the stale base.
+                    competing=deepcopy(payload)
+                    competing["cause"]="competing synthetic cause"
+                    with self.assertRaises(ValueError):
+                        op.write_package(root,competing,root.parent/"competing")
                     # Later unrelated commit must not change the recovered revision.
                     fixtures.apply(root,{"historico/SES-999999/fixture.md":b"# Later\n"})
                     fixture.commit("later")
                     self.assertEqual(reconcile(root,payload)["recorded_commit"],final)
                     self.assertEqual(fixture.git("status","--porcelain"),"")
+                    # An altered receipt must not authorize a replay.
+                    damaged=json.loads((root/rp).read_bytes())
+                    damaged["request_sha256"]="0"*64
+                    (root/rp).write_bytes(ri.dumps(damaged))
+                    fixture.commit("damaged synthetic receipt")
+                    with self.assertRaises(ValueError):
+                        reconcile(root,payload)
                 finally:
                     fixture.tearDown()
