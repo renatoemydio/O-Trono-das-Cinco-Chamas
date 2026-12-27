@@ -422,3 +422,8 @@ CP09-ACEITE.md commit 2aad14d8673f6acaa23ede1575ca56d2a3c4b9e1, blob 6a4f2cf4f29
 ### P051 — encerramento documental CP1–CP10 efetivado
 
 [CP10-ACEITE.md](P051/CP10-ACEITE.md) commit b36af453004fa9baf4dfad356ea2ec219dd7356d, blob 1135c2920945d5d7baaa3c83a5e5cd0bc42ab335, publicado e relido. Dependências materiais revalidadas: nove pares relatório/aceite, registro mecânico e dois contratos sem mudança. [CP10-RECIBO.md](P051/CP10-RECIBO.md) commit 46c5aa9228b17973782236452c08ff5c9c1ff59d, blob f87e61e6064f2415b8223d0f08a45b9b802666f7, publicado e relido com igualdade integral. **CP1–CP10 encerrados documentalmente no ensaio, com ressalvas aceitas.** CP11 não iniciado e sem autorização; P051 global não declarada resolvida, E05 não adotada. Próximo ato somente por ordem competente. Nenhum efeito oficial.
+
+
+### P051 — CP11 retrospectivo submetido a aceite
+
+Autorização própria [CP11-AUTORIZACAO.md](P051/CP11-AUTORIZACAO.md) commit 6b15bdc97f0c54c72001d3fd5cb38fe3a4a95bfe, blob a5cb7d16c9e59317ae47f56a6cd69ee1f671e756; [CP11.md](P051/CP11.md) commit fd9f75d8ffdd9368b28cfd61785450c4b14839da, blob b3fce0686fd1280976c6cf7311116c27b4cbcb10; ambos publicados e relidos. A–D conciliadas no alcance documental, sem nova arbitragem integral, efeitos oficiais ou avanço temporal. CP10 permanece efetivo. Aguardando aceite CP11 e posterior parecer global P051; E05 não adotada.
