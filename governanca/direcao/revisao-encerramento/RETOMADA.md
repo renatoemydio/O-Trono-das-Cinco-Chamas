@@ -214,3 +214,9 @@ P051 registrada em [PENDENCIAS.md](PENDENCIAS.md), commit 85f2d6fc21232b46a11420
 **Marco de E05:** P050 resolvida estritamente no alcance de conformidade documental candidata, com ressalvas funcionais; P051 examinada e permanece em análise, **não comprovada** quanto à execução integral no GPT-6.2 Instant; P052 submetida e **aguardando deliberação expressa do jogador**. P048 com ressalva DEL-034 e P049 no alcance documental preservadas. Não anunciar homologação ou adoção. Os sete instrumentos não passaram a normas vigentes; nenhum efeito da Sessão 7, ficha, Gerador, Histórico, mundo ficcional, tempo, CP11 ou governança geral foi aplicado.
 
 **Próxima ação:** aguardar decisão humana P052 quanto a homologação documental limitada, não homologação integral até prova Instant ou correção material. A eventual adoção exigirá autorização normativa separada, verificação de revisão e atualização precisa dos documentos oficiais indicados na matriz; não presumir adoção de instrumentos por publicação. Se a P051 for retomada, usar parecer e prova documental anterior sem repetição indevida, buscar somente evidência técnica que faltou; não estudar integração de ficha por causa desse exame.
+
+## 20. P052 — decisão humana registrada (27/12/2026)
+
+DEL-035 publicada e relida em 31edae1dbfd7527f33e010562fa80c73fc7492bb (blob 6cec7c3101e3df982fdc3d959c39e7111ee45b87). PENDENCIAS atualizado e relido em fa83c8d07266ece62756da3a8a7f6f1fc9db439a (blob 44878b858e8322303511626217c053c05a1d3889). **P052 resolvida: E05 homologada exclusivamente documentalmente, com ressalvas. P051 aberta e não comprovada.** P048/P049/P050 preservadas. Nenhuma adoção ou implantação autorizada. Submissão original e sete instrumentos preservados; normas vigentes, ficha, Histórico e mundo inalterados.
+
+**Próxima ação:** aguardar ordem expressa do jogador para prova complementar P051 ou ato futuro de adoção, conforme alcance competente. Não executar automaticamente nenhum deles.
