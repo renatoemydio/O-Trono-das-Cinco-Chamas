@@ -1264,3 +1264,10 @@ As 579 identidades do universo da §33.4 tiveram **509 âncoras lexicais curtas*
 - **Limite dos totais:** 39 tabelas de progressão tiveram agora localização e inspeção visual; as **355 posições antes indeterminadas por extração textual** receberam caminho e cotejo da tabela, e não há motivo para lançá-las como `355 erros`. **A auditoria normativa ainda não está pronta para homologação total:** faltam confrontos de requisitos/efeitos/exceções por classe e a identificação com comprovação individual dos 70 talentos; também não foi obtido o exemplar `Complete Mage` mencionado na §33.7. A situação final é *conferência numérica de progressão complementar concluída no recorte dos PDFs disponíveis; auditoria normativa integral pendente*.
 
 **Integridade e custódia:** referências e tabelas consolidadas **no documento de auditoria existente**; nenhuma imagem ou material integral dos livros é republicado. As páginas originais são mantidas no acervo do Projeto. Nenhum patch no Gerador, migração, operação mecânica, implantação de r100, atualização de manifesto, publicação ou alteração de ficha foi autorizado ou executado neste ato.
+
+
+## 39. Homologação técnica r100 — checkpoint de execução CI
+
+27/12/2026. Candidata de referência: `c4ae1dc9de2f6f6f200ff62f04d4a14c15413a3c`, ramo `ajuste/ficha-xp-integral-r100`; execução auxiliar no ramo `homologacao/r100-ci`. Evidência: https://github.com/renatoemydio/Gerador-de-Campanha/actions/runs/52117091673, job 161153117014.
+
+Estado observado: revisão, compilação, XP integral, operação de campanha, progressão e instalação Chromium concluídos com sucesso segundo os estados dos passos do GitHub Actions. Tipografia em execução. A recuperação do log integral retornou 404 BlobNotFound; não se atribui aprovação individual além da evidência disponível. Permanecem pendentes a comprovação do formulário completo em navegador real, migração r99/r100, exportação/reimportação, isolamento e verificação final de identidade da distribuição. Homologação parcial, sem liberação do próximo prompt. Nenhuma publicação ou alteração da ficha oficial autorizada. Preservar as seções anteriores e a execução como prova.
