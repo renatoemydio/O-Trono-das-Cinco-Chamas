@@ -1513,3 +1513,46 @@ Após 6613c5dc4c256fcc6ac1565f0b5e3653c515507a, mesma base. Confronto novo da co
 |ref-6032 · Shugenja|07/15|1|
 
 **Continue** por essas linhas e pelas tabelas restantes (ref-140, ref-288, ref-348, monge, dwarven-defender, thaumaturgist, mystic-theurge, ref-5031, ref-5638, ref-5647, ref-5663, ref-5683, ref-5696, ref-6056, ref-6172, ref-6026, ref-6201, ref-6237, ref-6244, ref-6036, ref-7861, ref-7863, ref-7864, ref-7866, ref-8177, ref-7867, ref-8174, ref-7865, ref-8178, ref-7868, ref-7869, ref-7870, ref-8179, ref-7871, ref-7873, ref-7874, ref-7875, ref-8168, ref-7877, ref-7878, ref-7879, ref-7880, ref-7881, ref-8181, ref-8182). Para ref-7861 aproveitar §45. Manter a distinção entre campo ausente, efeito automatizado e cobertura não comprovada. Fila de correção somente documental. Parecer C mantido.
+
+## 48. E1-F02/F04 · L08 · resolução das 109 linhas e canais próprios
+
+27/12/2026 · após 9c2d07b3ab1d5a1913a2e7bdbf36741bbb427446 · r99 da §41. Confronto individual das linhas da §47 com features. Notação abaixo usa sufixo de ref- seguido do nível. Cada posição ocorre uma vez. O resultado é de fidelidade da descrição por nível. É preciso verificar separadamente se outra função executa o benefício.
+
+- **O · 63 não conformes**. Uma concessão, restrição ou efeito adicional na mesma linha desaparece do registro. Inclui a falta de Ordem em Serviçal 7, que já estava identificada. 177/1, 177/3, 185/1, 232/3, 264/1, 264/3, 319/1, 321/1, 4928/1, 4928/5, 4942/1, 4957/1, 4969/2, 4969/6, 4977/4, 4987/1, 5013/1, 5019/1, 5019/2, 5019/6, 4916/1, 5027/1, 5043/1, 5070/1, 5076/1, 5094/1, 4920/1, 5530/2, 5530/3, 5530/4, 5530/5, 5530/6, 5565/8, 5583/1, 5596/1, 5596/4, 5596/6, 5596/7, 5606/1, 5606/2, 5606/7, 5618/1, 5618/2, 5618/3, 5618/4, 5624/1, 5658/1, 5673/1, 5673/2, 5709/3, 5714/3, 6078/1, 6091/12, 6099/5, 6140/2, 6140/6, 6167/1, 6167/4, 6226/1, 6226/6, 6226/9, 6233/7, 6032/1.
+- **Q · 41 não conformes**. Nome interrompido, variante, graduação, alcance, quantidade ou frequência perdidos. Entre os casos estão Samurai 11/16 e Mestre das Feras 4/7, cujos rótulos atuais não distinguem o avanço. 45/2, 45/4, 122/4, 76/4, 76/5, 76/7, 148/1, 195/1, 232/2, 300/2, 281/1, 310/1, 19/11, 19/16, 4957/2, 4969/8, 5530/9, 5565/1, 5565/2, 5565/4, 5583/3, 5592/6, 5592/7, 5596/5, 5596/8, 5596/9, 5658/4, 5658/7, 5693/4, 5693/6, 5693/8, 5728/1, 6065/3, 6065/4, 6065/5, 6065/6, 6065/8, 6065/9, 6091/9, 6108/1, 6108/3.
+- **M · 2 não conformes na coluna Especial**. 5056/1, 5056/4. Peregrino da Canção, 05 PDF 61. No primeiro falta a música de peregrino, no quarto falta o bônus de +2 nas resistências. A canção específica aparece em outra coluna.
+- **X · 3 não aplicáveis à comparação de Especial**. 5056/2, 5056/5, 5056/7. A sobra pertence integralmente à coluna Música de Peregrino. Retirar estas três suspeitas da contagem de truncamento. A auditoria de aquisições dessa coluna permanece necessária.
+
+Portanto 106 divergências de descrição, três falsos positivos na busca por prefixo. Não somar esses números aos problemas agrupados da §44. Casos mais sensíveis envolvem habilidades perdidas, como metamagia de Wu Jen, forma selvagem e bônus de deslocamento. Para efeito de prioridade, tratar O e M como alta quando a aquisição depende da linha, Q como média até comprovar impacto numérico. A observação não autoriza transcrever em massa o texto dos livros.
+
+### 48.1 Conjuração própria · ampliação de I1
+
+Confrontadas 21 tabelas com progressão própria, abrangendo 310 níveis de classe, inclusive níveis sem espaços. Nenhum desses IDs figura entre as nove chaves BOOK_CASTING de edicao.py 524–533. As classes básicas dependem de casting, as de prestígio com canal nativo estão limitadas aos dois mapeamentos de progressao.class_planning. Nenhum dos 21 contém casting. **Implementação ausente no planejamento automático**. O achado não implica que todos os níveis concedam espaço nem exclui uma ficha com canal manual. Estes IDs são distintos dos 40 da §42. Adepto, Duskblade e Arcanamaca já estavam diagnosticados e estão dentro dos 21.
+
+|ID|Classe|Livro/PDF da tabela|Níveis examinados no perfil|
+|---|---|---|---:|
+|ref-118|Cavaleiro do Cálice|01/37|10|
+|ref-84|Caçador dos Mortos|01/31|10|
+|ref-5|Lâmina Maldita|01/13|20|
+|ref-2383|Adepto|03/111|20|
+|ref-4939|Acorde Sublime|05/26|10|
+|ref-4942|Arcanamaca de Suel|05/28|10|
+|ref-4916|Mago da Guerra|05/15|20|
+|ref-4920|Wu Jen|05/20|20|
+|ref-5488|Ladrão Arcano|06/18|20|
+|ref-5718|Vigilante|06/94|10|
+|ref-6065|Corruptor|07/27|10|
+|ref-6071|Cruzado Divino|07/30|10|
+|ref-6167|Libertador Sagrado|07/56|10|
+|ref-6192|Perseguidor Consagrado|07/63|10|
+|ref-6213|Sacerdote Ur|07/67|10|
+|ref-6223|Saqueador de Templos de Olidammara|07/70|10|
+|ref-6032|Shugenja|07/15|20|
+|ref-9874|Beguiler|16/7|20|
+|ref-9900|Duskblade|16/21|20|
+|ref-6026|Privilegiado|07/10|20|
+|ref-6036|Xamã Espiritual|07/19|20|
+
+Em 07 PDF 15 a tabela 1–3 de Shugenja tem círculos 0–9 e base 5/3 no primeiro nível. Em 07 PDF 10 a tabela 1–1 de Privilegiado inicia em 5/3. Em 07 PDF 19 a tabela 1–5 do Xamã Espiritual inicia em 3/2. As duas últimas tabelas estavam fora das 132 do leitor estrito. Para Acorde Sublime preservar a numeração própria de círculos. A comparação com a inexistência de canal determina a lacuna de integração, sem certificar todas as células de magia de cada livro.
+
+**Continue** pela conferência das demais colunas e das 45 tabelas da §47 com reaproveitamento das leituras já resolvidas. Permanecem pendentes efeitos e circunstâncias de uso, inclusive controles integrados das §§44–46. Parecer C. Nenhuma publicação de aplicativo ou alteração mecânica.
