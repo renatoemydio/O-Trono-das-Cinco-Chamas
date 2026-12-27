@@ -111,3 +111,12 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - MT20 ensaio final manual aprovado, run 52189535132, job 161385733628; evidências e limites em [HOMOLOGACAO.md](HOMOLOGACAO.md). Lote 01 não executado.
 
 - MT20 e homologação aprovadas pelo jogador. Autorizado exclusivamente CP3 SES-000008 Lote 01, preparação e apresentação antes de consolidação.
+
+### Encerramento operacional — SES-000008 / Lote 01
+
+- Aceite humano expresso e formalizado; pacote consolidado `d737d5e3ae6cb851594c5e59125988d98ff017dd`.
+- Prova incorporada em `2307a0e86a721fde59f108ec3a98c88a58050873`; verificador corrigido em `d2bb1df0fcd90329da2e6a6d694c14e7bef527d2`.
+- Execução final [52191320625](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/actions/runs/52191320625), job `161391473476`, sucesso: igualdade integral do payload persistido e reconstruído, impressão digital semântica e recibo confirmados; 3288 registros distintos, 0 emissões pela validação.
+- Artefato `18006949561`, 4682 bytes, SHA-256 informado pelo log `9450f2da490a7d8c4370461879df743df2887f347988c139946333efe651b8da`; não baixado independentemente nesta conferência.
+- Lote 01 encerrado: I-000448 a I-000460, candidato preservado, sem efeitos mecânicos. Lote 02 e CP4 não iniciados.
+- Aviso não impeditivo: depreciação Node.js 20 nas ações fixadas.
