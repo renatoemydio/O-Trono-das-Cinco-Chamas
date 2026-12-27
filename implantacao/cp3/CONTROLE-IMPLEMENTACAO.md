@@ -23,7 +23,7 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 17 | 16 | Testes negativos — rejeitar fontes e autorizações inválidas | Concluída e aprovada |
 | 18 | 17 | Testes de recuperação — conflitos, falhas e reexecução | Concluída e aprovada |
 | 19 | 18 | Execução real controlada — testar e corrigir sem efeitos oficiais | Concluída e aprovada |
-| 20 | 19 | Homologação — comprovar execução e prontidão do Lote 01 | Auditoria em andamento |
+| 20 | 19 | Homologação — comprovar execução e prontidão do Lote 01 | Homologação técnica concluída; aguarda aceite humano |
 
 Cada etapa exige commit, releitura, testes pertinentes, registro de pendências e aceite humano antes da próxima. Não executar CP3 real, CP4, efeitos mecânicos ou sessão nova. Usar motor oficial; não editar numeração diretamente. Testes isolados; preservar main em falhas de preparação. Retornos incertos devem ser conciliados antes de repetir. Nenhum aceite automático. A homologação depende de evidência real do Actions.
 
@@ -107,3 +107,5 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - MT19 aprovada pelo jogador. MT20: revisão de publicador substitui assert por verificações obrigatórias, restringe contexto e modo e exige criação de ref inexistente por lease. Auditoria somente leitura das fontes oficiais e 132 referências T no Actions, sem pedido, sem preparação de lote. Ausência de atos JSON CP2/CP3 na pasta da sessão confirmada por listagem; adoção do formato e registro fiel do aceite CP2 devem ser reconciliados antes da prontidão. Autorização futura do Lote 01 não será fabricada. Resultado pendente.
 
 - MT20 primeira bateria: ea0fc15738c6b213d5d2ed2d18fabb5d6eb19d24, run 52189385685, job 161385253449, success, 6 regressões em 3,456 s; original e índice CP2 oficiais verificados contra revisão 28c83925f6f2b8ba617942fe4fbc83b478899a9d, 132/132 referências T, 3275 registros, sem execução oficial. Reconciliação retrospectiva do aceite CP2 expresso pelo jogador em 27/12/2026, registrada em historico/SES-000008/cp3/aceites/cp2.json; não constitui assinatura Git nem autorização nova do Lote 01. Publicador corrigido requer novo ensaio manual na revisão atual. Homologação pendente.
+
+- MT20 ensaio final manual aprovado, run 52189535132, job 161385733628; evidências e limites em [HOMOLOGACAO.md](HOMOLOGACAO.md). Lote 01 não executado.
