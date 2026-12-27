@@ -417,3 +417,8 @@ CP07-ACEITE.md blob 2ca4de2f48ea25a8de4401bd528142496ebb095b relido. [CP08.md](P
 ### P051 — aceite CP9 e proposta CP10 para aceite final
 
 CP09-ACEITE.md commit 2aad14d8673f6acaa23ede1575ca56d2a3c4b9e1, blob 6a4f2cf4f2970669a68e8fd5338413f1986caa54, relido. Nove pares CP1–9 conferidos. [Registro mecânico](P051/CP10-REGISTRO-MECANICO.md) commit 2df75e86033ae15ccf0c4ebe64d97488d485827e, blob 4f05878bfde4972f05fb36994da3a1b338b06d94; [proposta CP10](P051/CP10-PROPOSTA.md) commit 09300c5e4fb9d141ba749143807138d939e12c93, blob 578b624d87474f4bc040cac126e1c0e92118b655; ambos publicados e relidos. Aguardando aceite final humano específico antes de efetivação e recibo. CP10 não efetivo; CP11 não iniciado. P051 aberta, E05 não adotada; sem efeitos oficiais.
+
+
+### P051 — encerramento documental CP1–CP10 efetivado
+
+[CP10-ACEITE.md](P051/CP10-ACEITE.md) commit b36af453004fa9baf4dfad356ea2ec219dd7356d, blob 1135c2920945d5d7baaa3c83a5e5cd0bc42ab335, publicado e relido. Dependências materiais revalidadas: nove pares relatório/aceite, registro mecânico e dois contratos sem mudança. [CP10-RECIBO.md](P051/CP10-RECIBO.md) commit 46c5aa9228b17973782236452c08ff5c9c1ff59d, blob f87e61e6064f2415b8223d0f08a45b9b802666f7, publicado e relido com igualdade integral. **CP1–CP10 encerrados documentalmente no ensaio, com ressalvas aceitas.** CP11 não iniciado e sem autorização; P051 global não declarada resolvida, E05 não adotada. Próximo ato somente por ordem competente. Nenhum efeito oficial.
