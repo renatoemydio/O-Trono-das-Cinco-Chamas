@@ -1,0 +1,54 @@
+name: CP3 verificação pós-consolidação
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'historico/SES-000008/cp3/aceites/lote-01-aceite.json'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 ferramentas/validar-registro-ids.py --repo .
+      - name: Reconstruir e conferir prova transacional
+        run: |
+          python3 - <<'PY'
+          import sys,json,subprocess,tempfile
+          from pathlib import Path
+          sys.path.insert(0,'ferramentas')
+          from cp3.documentos import build_documents
+          from cp3.transacao import build_identity_action
+          from cp3.recibos import verify_control_receipt
+          from operar_registro import semantic_request
+          from cp3.validacao import require
+          p=Path('historico/SES-000008')
+          q=json.loads((p/'pedidos-cp3/lote-01.json').read_bytes())
+          state=json.loads((p/'cp3/controle-lotes.json').read_bytes())
+          lot=state['lots'][0]
+          a=json.loads(Path(lot['approval_reference']).read_bytes())
+          receipt=json.loads(Path(lot['receipt_reference']).read_bytes())
+          with tempfile.TemporaryDirectory() as tmp:
+              subprocess.run(['git','clone','--quiet','--no-local','.',tmp],check=True)
+              subprocess.run(['git','-C',tmp,'checkout','--quiet','--detach','7f0b25e849bcfaf58f8882f8f9101052bee2e419'],check=True)
+              records,actions=build_documents(q,root=Path(tmp),verified_context=lambda x:x==q)
+              original=subprocess.check_output(['git','show','d737d5e3ae6cb851594c5e59125988d98ff017dd:historico/SES-000008/cp3/controle-lotes.json']).decode()
+              actions.append(dict(kind='document',path='historico/SES-000008/cp3/controle-lotes.json',expected_sha256=None,content=original))
+              payload=dict(campaign_id=q['campaign_id'],cause=q['cause'],author=q['author'],authorization=q['authorization']['reference'],expected_commit='7f0b25e849bcfaf58f8882f8f9101052bee2e419',actions=[build_identity_action(records,root=Path(tmp))]+actions)
+          require(semantic_request(payload)==receipt['request_sha256'],'Impressão digital divergente')
+          require(verify_control_receipt(Path.cwd(),lot,payload)['recorded_commit']==a['recorded_commit'],'Recibo divergente')
+          require(len(state['lots'])==1 and lot['state']=='approved' and not lot['effect_keys'] and receipt['effect_execution'] is False,'Estado divergente')
+          require(receipt['emitted_codes']==[f'I-{n:06d}' for n in range(448,461)],'Códigos divergentes')
+          Path('/tmp/cp3-payload.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n')
+          print('Aceite, recibo, 13 identidades e ausência de efeitos verificados.')
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cp3-lote01-payload-verificado
+          path: /tmp/cp3-payload.json
