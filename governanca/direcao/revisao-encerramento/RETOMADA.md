@@ -60,17 +60,17 @@ Evidências anteriores:
 
 **Última microtarefa:** E03 — aprovada, DEL-033; seção 33 de DIAGNOSTICO.md e registro candidato d074f0cbdda5877cb3421f84a582093677f9c072.
 
-**Última microtarefa verificada:** E04 lote 18 — avaliação delimitada da P048, publicada e relida em a14a8513fd73c4fa35e804fabbe452542952b8e7; PENDENCIAS.md atualizado e relido em 8d992ec7ebbf606f6f20af0c3a6d9c05c3f5e981. P049 já resolvida pelo lote 17; sem repetição. A inspeção localizada reforçou cobertura estrutural, mas não demonstrou execução integral do novo procedimento no Instant.
+**Última microtarefa verificada:** E04 — ensaio controlado fictício CP1–CP11 publicado em f8612063a3c7dff73360c950cc4ee547be1f1fab, releitura, recuperação seletiva e complemento em 3b5d02494e13c7dd9e853d3169d6d7ab1f677fc1. Seis instrumentos candidatos receberam normalização de precedência DEL-032/033 em commits a6354faf, 17af4e6c, 5bbe2864, dba1f54a, 7fb692a1 e 29a13449, individualmente relidos. Parecer delimitado publicado/relido em d22a6a66666f729aa39775ce9a31c8cb99aed7a4; PENDENCIAS atualizado/relido em ec76db6137db6d5bb10a6a4fcb5da60bc98c2761. P049 permanece resolvida documentalmente (lote 17), sem repetição. CP1–CP11 fictícios, aceites simulados e registro de XP adquiridos sem progressão foram documentados; **execução protegida integral e certificação do modo Instant NÃO demonstradas**.
 
-**Próxima microtarefa:** deliberação competente sobre a suficiência funcional exigível para encerrar E04/P048. Preservar achados I419/I423, limites de semântica e mídia, normalização candidata e reuso de provas válidas. E05 não liberada; não executar testes técnicos de integração, Histórico, ficha, tempo ou CP11.
+**Próxima microtarefa:** E04 — resolver lacuna de prova funcional de P048 **somente mediante evidência adicional real compatível com zero efeitos ou decisão competente expressa sobre suficiência de prova delimitada**. O ensaio documental está encerrado, P048 continua em análise e não pode ser baixada como execução integral no Instant. Preservar I419/I423, provas históricas válidas, P049 concluída e normalização candidata. E05 não liberada; não executar testes técnicos de integração, alterar Histórico/ficha/tempo ou CP11 real.
 
-**Pendência pertinente à E04:** P048 em análise com parecer delimitado, ainda não resolvida; P049 resolvida no escopo documental.
+**Pendência pertinente à E04:** P048 em análise após ensaio controlado — decisão manual e persistência administrativa demonstradas; execução integral no Instant não comprovada, parecer em candidatos/E04-PARECER-FUNCIONAL.md. P049 resolvida documentalmente, sem repetição. P050–P052 abertas, E05 não iniciada.
 
 **Fontes indispensáveis à E04:** PLANEJAMENTO.md, DELIBERACOES.md (DEL-013–033), DIAGNOSTICO.md seções 24–30 e 32–33, candidatos pertinentes, evidências históricas da Sessão 7 e contratos na revisão real.
 
 **Limites:** DEL-033 em 6e3599e3fc6e9d6af6177aa7dfa0957bea8c95f5; pendências em c59c4c2326ae7b0b75371bdc4a2dee19a4acf396; E04 autorizada e em execução. Teste retrospectivo em leitura ou dados fictícios, sem reexecutar sessão histórica, CP11 real ou alterar ficha, Gerador, normas vigentes ou tempo. Demonstrar cobertura, persistência, retomada independente e falhas com provas reais; não presumir capacidade. DEL-032 exclui integralmente integração técnica e código experimental. DEL-012 excepcional; DEL-026 ainda não adotada.
 
-**Bloqueios:** nenhum na conclusão documental E03; normalização final e homologação no Instant permanecem pendentes.
+**Bloqueios e limites:** nenhum para leitura/escrita administrativa no GitHub (comprovadas e relidas). A execução simulada não testa operações protegidas, CP7/8 reais, serviço externo, concorrência verdadeira nem certifica o modelo Instant. Pela ordem de zero efeitos reais, não é lícito substituir essa prova por execução real sem autorização específica. Permanecem pendentes consistência editorial integral dos candidatos, suficiência funcional de P048 e eventual futura E05, sem avançar.
 
 
 Este estado consolida as etapas B, C e D e E01–E03 após publicação e releitura individual das deliberações, pendências e marco de retomada; implementação e homologação permanecem posteriores.
