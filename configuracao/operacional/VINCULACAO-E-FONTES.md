@@ -1,5 +1,10 @@
 # Vinculação e Fontes — O Trono das Cinco Chamas
 
+## Remissão particular E05 — DEL-036/037
+
+Após recibo final verificado, aplicar [índice normativo E05](PROTOCOLO-ENCERRAMENTO-E05.md). Para fechamento, recuperar as sete fontes congeladas no índice, manifesto, entrada e recibo final. Não confundir fotografias anteriores com norma particular vigente.
+
+
 Atualização documental particular da etapa 19, 06/12/2026; configuração protegida publicada em [2a5cbb3](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/commit/2a5cbb36b7b300129589517282269599489a36e5). [Configuração](../CONFIGURACAO.md), [entrada operacional](../entrada-operacional.json), [manifesto adotado](../../governanca/MANIFESTO-ADOTADOS.md), [fontes](../../referencias/FONTES.md), [acervo](../../referencias/ACERVO-E-COPIAS.md) e [procedimentos](PROCEDIMENTOS.md).
 
 1. Identidade: UUID `1f5b0631-cee3-42a1-aa4a-b7fb67453163`, repositório público `renatoemydio/O-Trono-das-Cinco-Chamas`, main, ID 1483862643. Conector get_repo confirmou leitura/escrita e visibilidade. Conferir ponta a cada operação; preservar UUID e método. A entrada operacional registra o repositório como publicado no ramo main.
