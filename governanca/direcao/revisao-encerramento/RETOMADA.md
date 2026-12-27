@@ -344,3 +344,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP3 — lote semântico 21
 
 [CP03-LOTE-21.md](P051/CP03-LOTE-21.md) publicado e relido, commit d701f18e4c9ec60053a660c13f86b77d82953044, blob 17f84defc77967cb34e1aa1f3e68a8fab195c3d9. Posições 313–340; receptáculo destruído conforme narração, plano não executado. Próxima posição 341. Sem efeitos oficiais.
+
+### P051 CP3 — lote semântico 22
+
+[CP03-LOTE-22.md](P051/CP03-LOTE-22.md) publicado e relido, commit 10fd7a5873c02806f4b92984b02644db57ba0146, blob e7a55902cec339b2f96a407d788de64aa013e872. Posições 341–365; emboscada iniciada, ataque ainda não resolvido. Próxima posição 366. Sem efeitos oficiais.
