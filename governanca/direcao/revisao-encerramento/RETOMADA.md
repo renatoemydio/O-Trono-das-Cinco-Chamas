@@ -292,3 +292,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP3 — lote semântico 08
 
 [CP03-LOTE-08.md](P051/CP03-LOTE-08.md) publicado e relido, commit b8305722598abf3b6444d1f19ff7204bac7757d5, blob 102f25caf05b633c01e4b2cd5d74cbc1910ce00a. Posições 79–86, I-000405. Próxima posição 87. Sem efeitos oficiais.
+
+### P051 CP3 — lote semântico 09
+
+[CP03-LOTE-09.md](P051/CP03-LOTE-09.md) publicado e relido, commit 9f90b51cbb47bcd522175173c89b21026c58f24a, blob b3e033c21acdbde38fa6af14562096dd8c3bc8c9. Posições 87–92, I-000406. Próxima posição 93. Sem efeitos oficiais.
