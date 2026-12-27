@@ -6,6 +6,7 @@ from cp3.validacao import validate_preconditions
 from cp3.fontes import validate_original
 from cp3.indice import validate_index
 from cp3.cobertura import validate_coverage
+from cp3.ocorrencias import validate_occurrences
 from cp3.contratos import load_schema, load_request
 
 def main(argv=None):
@@ -17,11 +18,19 @@ def main(argv=None):
     group.add_argument("--check-original", metavar="PEDIDO")
     group.add_argument("--check-index", metavar="PEDIDO")
     group.add_argument("--check-coverage", metavar="PEDIDO")
+    group.add_argument("--check-occurrences", metavar="PEDIDO")
     args = parser.parse_args(argv)
     try:
         schema = load_schema()
         if args.schema:
             print(json.dumps(schema, ensure_ascii=False, indent=2))
+            return 0
+        if args.check_occurrences:
+            request = load_request(args.check_occurrences)
+            index = validate_index(request)
+            coverage = validate_coverage(request, index)
+            result = validate_occurrences(request, index, coverage)
+            print(json.dumps(result, ensure_ascii=False))
             return 0
         if args.check_coverage:
             request = load_request(args.check_coverage)
