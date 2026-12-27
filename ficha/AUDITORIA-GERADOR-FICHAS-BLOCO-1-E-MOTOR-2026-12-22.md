@@ -1407,3 +1407,31 @@ Cinco conformes, seis não conformes, três implementações ausentes, zero nova
 **ref-9900 · Duskblade · 16 PDF 19–21, tabela 1–3.** C em d8, dez perícias, 2 + INT, escudos exceto corpo. NC alta na proficiência. A classe permite todas as armaduras, mas o cadastro limita a leves e médias. A dispensa de falha só vale para suas próprias magias, com armadura e escudo leves no 1º, armadura média no 4º e escudo pesado no 7º. Falta Armored Mage no 1º em features. No 13º o 6 anexado ao nome da canalização é o número de espaços de círculo zero. Demais marcos presentes como rótulos. Sintonia no 1º, Combat Casting no 2º, canalização no 3º e ataque total no 13º, aceleração 1–4/dia em 5/10/15/20 e poder +2 a +5 em 6/11/16/18. Sem concessão especial nova em 8/9/12/14/17/19. IA no canal arcano espontâneo por INT nos vinte níveis. Conhece inicialmente dois truques mais bônus de INT e duas de primeiro, acrescenta uma por nível subsequente, troca facultativa nos ímpares desde o 5º. Base diária 3/2 até 6/10/10/10/8/6, novos círculos em 5/9/13/17.
 
 **Retomada**. Acrescentar as duas divergências de cadastro à fila de §44, sem duplicar a falta de canal. Prosseguir com 1B–1F, preservar as 173 demais identidades para confronto semântico e as interações não ensaiadas acima.
+
+## 46. E1-F03/F04 · L06 · combate, condições e recursos
+
+27/12/2026 · r99 ea66fa7 · após 4a5247297facf9e87ebbb15aaf98f14621d9da2a. Ensaios isolados em memória com as funções da revisão. Dependências externas substituídas por valores controlados. Nenhuma escrita na ficha. Delimitação importante para 1F, pois as saídas provam os contratos locais, sem persistência no servidor.
+
+**1B/1C · M-018 · retificação de gravidade para alta.** Livro do Mestre PDF 299 e 304. Apavorado só admite fuga e, sem saída, encolher-se. O erro relevante é deixar uma sequência ordinária utilizável na projeção. Aplicar apenas −2 não resolve. Em condicoes.active_conditions, blocked_action e attack_context, sujeito vivo, 10 PV e zero dano não letal, três sequências iniciais +12/+7 para espada, besta leve e arco. Seis estados, 18 saídas. Sem condição as três foram conservadas. Caído produziu +8/+3, +12/+7 e bloqueado, respectivamente. Aterrorizado e paralisado bloquearam as três. Apavorado deixou as três intactas. Assustado manteve o vetor recebido nesta função, que recebe a penalidade do cálculo anterior (§33.5). A sonda não testa a execução de ataques reais. A interface ficha.js mostra ameaça, multiplicador e efeitos de crítico. Continua faltando comprovar o fluxo inteiro da rolagem até a confirmação.
+
+**1D · consumables.exhausted e inventario_carga.Mass.** Entradas de saldo (1,1), (0,1), (0,0), quantidade igual ao primeiro valor. Varinha comum e cajado sem expiração não foram retirados pelo predicado. Varinha marcada para esgotar e poção esgotaram nas duas últimas situações. Pergaminho de duas inscrições só esgotou na última. São quinze resultados de elegibilidade, sem provar reposição diária nem aposentadoria persistida. Massa conhecida de 5/2 mais parcela desconhecida multiplicada por 0 ou 1 resultou em 5/2 ou total desconhecido. C no tratamento desses dois limites.
+
+**1E · 55 suplementos.** Ampliado o controle C5, sem somar as sondas do lote anterior. Para cada uma das 87 vias de suplementos.permitted, círculos 0 a 9 com e sem classe válida, domínio ou concessão. 1.740 respostas, 87 permissões e 1.653 recusas, zero diferenças em relação à tabela codificada. A comparação incluiu a eventual permissão independente de clérigo. C no roteamento interno.
+
+**1D/1E · nove modelos com spellStorage.** specifications, storage_rule, validate_contents, spell_cost e spell_row sobre data.equipment do acervo. Por modelo, dez círculos isolados e cem pares ordenados de 0 a 9. Custo mínimo codificado 1. Confronto com quantidade, círculo mínimo e capacidade da regra usada na carga. Total 990, zero discrepâncias nesse recorte. Livro do Mestre PDF 228, 233–235 e 266. Capacidades 3/5/10 dos anéis e limite de uma magia de 1º–6º no anel de contramágica conferidos.
+
+|Modelo|Aceita|Recusa|Diferença|
+|---|---:|---:|---:|
+|Cordas de Armazenar Magia|25|85|0|
+|Ring of Greater Counterspells|6|104|0|
+|Faervian|4|106|0|
+|Pedra-Manto de Vhyridaan|12|98|0|
+|Anel de contramágica|6|104|0|
+|Anel de armazenar magias (menor)|12|98|0|
+|Anel de armazenar magias|25|85|0|
+|Anel de armazenar magias (maior)|74|36|0|
+|Pedra iônica, prisma roxo brilhante|12|98|0|
+
+**M-025 · alta · controle incompleto da arma.** Faervian, Jogador para Faerûn PDF 122, propriedade Armazenar Magias. O Livro do Mestre PDF 228 exige execução de uma ação e liberação opcional após golpe que cause dano. No comando isolado, Abençoar Água, círculo 1, NC 1, tempo de um minuto no cadastro, foi aceita com confirmed verdadeiro. A entrada só representa nome, círculo e NC. A liberação com triggerConfirmed falso também retirou a magia. O ramo counter rejeita falso nos dois anéis de contramágica. Nos nove modelos houve descarga com verdadeiro e rejeição da reaplicação da mesma chave. Mock de disponibilidade positiva, cópia de estado, registro de atividade inerte e validação limitada a validate_contents. A interface envia verdadeiro na liberação e exibe aviso. Não se comprovou uso indevido pela interface. Distinguir atestado de mesa, advertência da §30 e validação do evento. A hipótese de conflito de capacidade com regra dupla artificial foi descartada para os nove modelos reais.
+
+**1F · Continue.** Conservar C. A lista da §44 é histórica. Acrescentar as divergências da §45 e M-025 e reclassificar M-018 sem contar novamente. Restam as demais classes, os benefícios individuais, testes de interface, persistência, duração, tesouro e reposição. Não houve modificação do motor ou da instalação.
