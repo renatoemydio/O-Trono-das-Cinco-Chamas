@@ -12,8 +12,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 06 | 05 | Índice CP2 — conferir referências T e integridade | Concluída e aprovada |
 | 07 | 06 | Cobertura — verificar intervalos e aceites anteriores | Concluída e aprovada |
 | 08 | 07 | Ocorrências — validar categorias, duplicidades e candidatos | Concluída e aprovada |
-| 09 | 08 | Identidades I — integrar identity-create oficial | Publicação sujeita a releitura e aceite |
-| 10 | 09 | Documentos — gerar ocorrências no Histórico | Pendente |
+| 09 | 08 | Identidades I — integrar identity-create oficial | Concluída e aprovada |
+| 10 | 09 | Documentos — gerar ocorrências no Histórico | Publicação sujeita a releitura e aceite |
 | 11 | 10 | Controle dos lotes — persistir cobertura e estado | Pendente |
 | 12 | 11 | Recibos — implementar idempotência e conciliação | Pendente |
 | 13 | 12 | Commits — preparar pacote validado sem alterar main | Pendente |
@@ -50,3 +50,6 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 
 - MT08: commit `80c1d87fd41c7de1e550dde79933f177aee67b9d`, releitura e aceite humano.
 - MT09: adaptador identity-create e write_package, fila I oficial, hashes, revisão esperada, recibo e verificação dos arquivos preparados. Sem chamada CLI de emissão, sem execução real. Documentos proprietários MT10, integração dos verificadores, conciliação MT12 e testes permanecem obrigatórios. Todas as pendências anteriores preservadas.
+
+- MT09: commit `a0ecfa13fa5549bfc1755970889534b0459a9099`, releitura e aceite humano.
+- MT10: geração em memória de documentos LOTE-NN.md no Histórico, âncoras estáveis derivadas da chave (não números I), vínculos T, metadados epistemológicos, candidatos e cobertura; integração com prepare_identity_package. Estado Confirmado refere-se ao registro da ocorrência, não à verdade de relato/hipótese. Recusa sobrescrita; conciliação MT12. Compatibilidade das associações e âncoras com motor oficial e testes funcionais pendentes; verificadores independentes obrigatórios. Nenhum documento real de lote produzido, nenhuma identidade emitida. Pendências anteriores preservadas.
