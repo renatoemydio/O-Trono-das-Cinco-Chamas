@@ -1,0 +1,24 @@
+"""Entrada CLI CP3. MT03: inspeção somente; execução bloqueada."""
+import argparse
+import json
+from cp3.contratos import load_schema, load_request
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--schema", action="store_true")
+    group.add_argument("--inspect", metavar="PEDIDO")
+    args = parser.parse_args(argv)
+    try:
+        schema = load_schema()
+        if args.schema:
+            print(json.dumps(schema, ensure_ascii=False, indent=2))
+            return 0
+        request = load_request(args.inspect)
+        print(json.dumps({"status": "inspection_only", "validated": False, "execution_enabled": False, "fields": sorted(request)}, ensure_ascii=False))
+        return 0
+    except (OSError, ValueError, IndexError) as exc:
+        parser.exit(2, f"Erro: {exc}\n")
+
+if __name__ == "__main__":
+    raise SystemExit(main())

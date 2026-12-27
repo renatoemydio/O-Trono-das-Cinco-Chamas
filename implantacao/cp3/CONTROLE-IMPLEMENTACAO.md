@@ -4,9 +4,9 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 
 | MT | Dependência | Entrega e critério de aceite | Estado |
 |---|---|---|---|
-| 01 | Autorização | Controle persistente — publicar e reler este documento | Publicação sujeita a releitura e aceite |
-| 02 | 01 | Contrato JSON — definir campos, esquema e exemplos | Pendente |
-| 03 | 02 | Estrutura inicial — executor importável e entrada CLI | Pendente |
+| 01 | Autorização | Controle persistente — publicar e reler este documento | Concluída e aprovada |
+| 02 | 01 | Contrato JSON — definir campos, esquema e exemplos | Concluída e aprovada |
+| 03 | 02 | Estrutura inicial — executor importável e entrada CLI | Publicação sujeita a releitura e aceite |
 | 04 | 03 | Identidade e autorização — rejeitar vínculos inválidos | Pendente |
 | 05 | 04 | Original CP1 — verificar SHA-256 e revisão | Pendente |
 | 06 | 05 | Índice CP2 — conferir referências T e integridade | Pendente |
@@ -26,3 +26,9 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 20 | 19 | Homologação — comprovar execução e prontidão do Lote 01 | Pendente |
 
 Cada etapa exige commit, releitura, testes pertinentes, registro de pendências e aceite humano antes da próxima. Não executar CP3 real, CP4, efeitos mecânicos ou sessão nova. Usar motor oficial; não editar numeração diretamente. Testes isolados; preservar main em falhas de preparação. Retornos incertos devem ser conciliados antes de repetir. Nenhum aceite automático. A homologação depende de evidência real do Actions.
+
+## Evidências MT01–03
+
+- MT01: commit `25651d8df7d5f8b84e8ab5ead90411d8c8fcb9f6`, releitura confirmada, aceite humano.
+- MT02: commit `2518d571e62edd34f8d0ef39dbd935bb60ae14d3`, releitura confirmada, aceite humano.
+- MT03: estrutura modular e CLI somente de inspeção; execução transacional indisponível. Testes executáveis ainda pendentes; aceite humano obrigatório.
