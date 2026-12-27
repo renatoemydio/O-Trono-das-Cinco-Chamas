@@ -376,3 +376,9 @@ Este registro documenta as decisões da frente de revisão. Não substitui os in
 ## 27/12/2026 — DEL-036
 
 DEL-036 — decisão expressa de adoção E05 e suficiência administrativa P051 registrada em [ato](P051/DEL-036-ADOCAO.md), commit eaf3424190f52c3ba2b5dbb9029c43a25e247a74, blob 3ec8aa96fa45101a5429419dca95b2a2f5772807. Autorizada, implantação protegida pendente; sem vigência antecipada.
+
+
+## 27/12/2026 — E05 efetivada
+
+DEL-037 — exceção de publicação específica registrada em [ato](P051/DEL-037-PUBLICACAO.md), blob 8db940525d7af19c2f657986d3d995e51d55d3dc. DEL-036 efetivada pelo recibo final abaixo; não generalizar exceção.
+[Recibo final](P051/RECIBO-ADOCAO.md), commit 2d313b070a01e5fe5a791227fc4d788617029bf5, blob 20173d74e42f11bf43160093124ca5a713bed131, publicado e relido.
