@@ -209,3 +209,8 @@ DEL-032 — Redimensionamento da E03 (26/12/2026). Por determinação expressa d
 
 ## 15. P051 — ensaio concluído e parecer global (27/12/2026)
 CP1–CP11 aceitos, 11/11 vínculos relidos. CP11-ACEITE blob b7d53aced4bdb89ff607989b264ebab42de767ec. [Parecer conclusivo](P051/PARECER-CONCLUSIVO.md) commit f1250c91b41440888d08cc2dc9c4bef1fb5fcae3, blob 72e8d4b0407347f12ee27906518ff614abcf485f; [proposta de adoção](P051/PROPOSTA-ADOCAO.md) commit 4e3ae7fbdbc9d6ff45729b80557daca733d2dc68, blob c7b7c418a6e6c900b9fa0821f97db6ef13214050, publicados e relidos. P051: ensaio encerrado no alcance aceito; requisito integral Instant não comprovado, baixa administrativa aguarda deliberação expressa de suficiência. P052 documental resolvida, P048–P050 preservadas. P012–P013 diferidas. Adoção não autorizada; validação operacional futura proposta, não executada.
+
+
+## 27/12/2026 — DEL-036
+
+P051 resolvida administrativamente com ressalvas pela DEL-036; certificação integral Instant não demonstrada. P053 — implantação normativa autorizada, bloqueio localizado: contrato V2 não admite atualização de entrada para E05 nem documentos em instrumentos/ pelo preparador. Solução específica de publicação protegida necessária; não substituir método V7.2. Validação real futura, P012–P013 diferidas.
