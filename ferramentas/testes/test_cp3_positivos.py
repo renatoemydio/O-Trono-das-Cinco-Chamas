@@ -8,7 +8,13 @@ from cp3.cobertura import validate_coverage
 from cp3.ocorrencias import validate_occurrences
 from cp3.documentos import build_documents
 from cp3.controle import prepare_control_action
-from test_registro_ids import RegistryTests
+import test_registro_ids as fixtures
+import registro_ids as ri
+import operar_registro as op
+import json
+import subprocess
+from cp3.recibos import verify_package_receipt, reconcile
+from cp3.transacao import build_identity_action
 
 class CP3Positive(unittest.TestCase):
     def test_lots(self):
@@ -31,6 +37,45 @@ class CP3Positive(unittest.TestCase):
                 control=prepare_control_action(request,previous,coverage,validated,receipt_reference="fixture")
                 self.assertIn("pending_approval",control["content"])
                 self.assertFalse(list(Path(tmp).iterdir()))
+
+class CP3TransactionPositive(unittest.TestCase):
+    def test_official_engine_and_bundle(self):
+        for populated in (True,False):
+            with self.subTest(populated=populated):
+                fixture=fixtures.RegistryTests()
+                fixture.setUp()
+                try:
+                    root=fixture.root
+                    bank=fixtures.bank_fixture()
+                    for row in bank["records"]:
+                        row["properties"].update({"Código":f"I-{row['ordinal']:06d}","Classe":"Ocorrência","Proprietário":"Histórico"})
+                        row["record_page"]["path"]=f"controle/identidades/I-{row['ordinal']:06d}.md"
+                    fixture.write_bank(bank)
+                    fixture.queue()
+                    qpath=root/"controle/numeracao/registros.json"
+                    q=json.loads(qpath.read_bytes())
+                    q["records"][0]["properties"].update({"Prefixo":"I","Classe":"Ocorrência"})
+                    qpath.write_bytes(ri.dumps(q))
+                    fixture.start_history()
+                    base=fixture.request["expected_commit"]
+                    path="historico/SES-999999/cp3/LOTE-01.md"
+                    records=[dict(properties={"Classe":"Ocorrência","Estado":"Confirmado","Proprietário":"Histórico","ID físico":path+"#fixture","URL físico":"","Origem":"fixture","Prova":"T-000001"},page_content="# Fixture")] if populated else []
+                    action=build_identity_action(records,root=root)
+                    payload=dict(fixture.request,actions=([action] if action else [])+[dict(kind="document",path=path,expected_sha256=None,content="# Fixture\n")])
+                    out=root.parent/"package"
+                    package=op.write_package(root,payload,out)
+                    receipt=verify_package_receipt(package,payload,out)
+                    self.assertEqual(len(receipt["emitted_codes"]),int(populated))
+                    fixtures.apply(root,{row["path"]:(out/row["path"]).read_bytes() for row in package["files"]})
+                    fixture.commit("CP3 sintético")
+                    final=fixture.request["expected_commit"]
+                    self.assertEqual(reconcile(root,payload)["recorded_commit"],final)
+                    bundle=root.parent/"cp3.bundle"
+                    fixture.git("bundle","create",str(bundle),base+".."+final,"HEAD")
+                    fixture.git("bundle","verify",str(bundle))
+                    self.assertTrue(bundle.is_file())
+                finally:
+                    fixture.tearDown()
 
 if __name__=="__main__":
     unittest.main()
