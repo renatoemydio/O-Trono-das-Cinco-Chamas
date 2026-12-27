@@ -356,3 +356,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP3 — lote semântico 24
 
 [CP03-LOTE-24.md](P051/CP03-LOTE-24.md) publicado e relido, commit d13aa259379d15f658b097f5b8043bd2ecc13905, blob 745bc20d46da55809c33bdb8d75e8bb913e85f95. Posições 391–425; corpus textual integral coberto (425/425). Próximo ato: consolidação/auditoria CP3, sem iniciar CP4. Sem efeitos oficiais.
+
+### P051 CP3 — consolidação submetida a aceite
+
+[CP03.md](P051/CP03.md) publicado e relido, commit 33ee549b1891f00540916b5e3905f690037547a7, blob a65e6507df3f037339cc86146700caeeb4b03d93. 24 blobs conciliados, 425/425 mensagens, 59 ocorrências, 431 referências e 425 distintas; ressalvas de independência e divergências registradas. Aguardando aceite humano específico do CP3; CP4 não iniciado. P051 aberta, E05 não adotada. Sem efeitos oficiais.
