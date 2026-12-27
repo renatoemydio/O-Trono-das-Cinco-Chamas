@@ -306,6 +306,18 @@ Aprovar os seis instrumentos publicados e relidos em candidatos/ e o mapa de int
 
 Aprovar o registro humano recuperável em Markdown das alterações apuradas CP4/CP5, entregue no CP10, com causas, provas, XP adquirido sem cálculo obrigatório de progressão, quatro estados de aplicação/apuração e continuidade cumulativa por referências, sem saldo paralelo ou duplicação. P047 resolvida no escopo documental redimensionado. DEL-032 prevalece: nenhum formato de intercâmbio, produtor, importador, exportador, interface ou teste técnico de integração integra E03–E05; materiais experimentais preservados sem adoção. Exemplo fictício verificado documentalmente, não prova de execução real. E04/P048–049 testará retrospectivamente o protocolo candidato no Instant, com evidências observáveis e retomada independente efetivamente demonstrada, sem efeitos reais, sem reexecutar ou modificar a Sessão 7. E05/P050–052 auditará e submeterá homologação; normalização final permanece necessária. Não alterar ficha, Gerador, instrumentos vigentes ou tempo. E04 aguarda comando.
 
+### DEL-034 — Aceite com ressalva da prova retrospectiva (E04/P048)
+
+**Data:** 27/12/2026. **Origem:** decisão do jogador após a publicação e releitura do ensaio F02, marco c0b0f25c68fe3f0a824d2026ab80e9f520e3397f de main. **Decisão expressa:** “Aceito a prova com ressalva.”
+
+**Objeto e fundamento.** O jogador aceitou a prova funcional delimitada para decidir P048, ciente de que o ambiente não permite certificar a execução no GPT-6.2 Instant. O [parecer F02](candidatos/E04-F02-PARECER.md) (blob 1feecceedf6e06b572a07e519a07fd6c3d3e8877) e o [caderno de provas](candidatos/E04-F02-PROVAS.md) (blob 512411439c834718216d82e60a84b95320a16def) sustentam o percurso fictício CP1–CP11, persistência, verificação de cópia, controles de falha e retomada. O parecer anterior ao aceite permanece intacto como registro do estado de prova então disponível.
+
+**Decisão e alcance.** Reconhecer a suficiência desse conjunto exclusivamente para o teste retrospectivo de P048. Resolver P048 com ressalva, preservar P049 no alcance documental do lote 17 e concluir E04 nesse recorte. A deliberação supre a condição de suficiência para esta baixa administrativa, não a prova técnica do modelo. Não afirmar que o Instant foi usado ou que deixou de ser usado. O aceite é da evidência, não dos checkpoints de uma sessão.
+
+**Limites e documentos afetados.** Registrar a decisão em DELIBERACOES, PENDENCIAS e RETOMADA desta revisão. Manter o objetivo de viabilidade integral no Instant para P051, sem antecipar juízo sobre ele. P050–P052 abertas. E05 não autorizada nem iniciada. Nenhuma homologação global, adoção, implantação ou integração; DEL-012 e DEL-032/033 preservadas. Nenhuma alteração em ficha, Histórico, normas vigentes ou tempo da campanha.
+
+**Estado:** decisão aprovada para registro administrativo; sem implementação operacional. Registrar a revisão desta deliberação nos marcos seguintes após releitura.
+
 ## 2. Matérias ainda não deliberadas
 
 Permanecem sujeitas a investigação e aprovação:
