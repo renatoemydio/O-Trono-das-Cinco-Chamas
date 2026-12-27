@@ -1348,3 +1348,48 @@ L03 · 27/12/2026 · mesma r99 da §41. Marco anterior e65712b07c9fc019b058f483f
 **Continue** pela consolidação F04. Não há prova universal dos efeitos, das exceções de metamágica nem da recarga de todos os itens.
 
 - [Magias e interações](AUDITORIA-GERADOR-FICHAS-BLOCO-1-E-MOTOR-2026-12-22-MAGIAS.md) · 0c9c914ed2f4bdd0a48814d675a13c7c2bdb144b · blob b77c1a8fc23a0f687ccacb5311385e77d77f2cef.
+
+## 44. E1-F04 · Parecer C e marco de retomada
+
+27/12/2026 · L04 · base r99 da §41. Registros centrais anteriores 47b0d6e, e65712b e 5146f33. Releitura integral em main dos três anexos e do central antes deste acréscimo. Classes em f93fd659b03200f42c30ac322850c5b16ee93801 após detalhamento das proficiências. Talentos e Magias conservam os blobs das §§41 e 43. Originais preservados. Ambiente reiniciado, pasta temporária anterior ausente, reconstrução final em memória. Nenhuma operação de mudança na coleção, personagem, implantação ou governança.
+
+### 44.1 Escopo e revisão adversarial
+
+|Bloco|Evidência reaproveitada e nova|Limite de encerramento|
+|---|---|---|
+|1A|§§32.2, 33.3, 38, 42. 177 classes, 1.884 níveis, 190 combinações, 40 tabelas com 280 avanços identificados|Classificação normativa parcial. Validar especializações, requisitos regionais, religiosos e raciais, proficiências e 1.340 ocorrências de habilidades inclusive exceções. Não inferir que as demais classes dispensam avanço.|
+|1B|§§27–28, 32.2–3, 33.5. 21 listas iterativas, 320 ataques, 126 variações de força, quatro críticos. M-010 reproduzido|Faltam confirmação integrada do crítico, modificadores condicionais, munição e rolagem em cada configuração de mãos.|
+|1C|§§10, 32, 33.5, 42. 50 modificadores, 10 cenários de PV, 116 de CA, 320 de iniciativa e 320 de resistência, 168 mitigações e 168 reduções|Distinguir deslocamento sob carga e condições, imunidade, duração, expiração e aplicação no comando. Rever medo e exceções.|
+|1D|§§32–33. 234 limites, recipientes, órbita, preços e 16 combinações de bônus|Fechar ocupação de espaços, tesouro, transferência, consumíveis, saldos e reabertura conjunta. Quatro cenários tipográficos da §39.3 têm suporte indireto para r99.|
+|1E|§§33, 41–43. 579 registros de talento, 666 magias, nove canais próprios, 87 permissões|Distinguir benefícios efetivos de elegibilidade. Restam origem dos efeitos por ID, nove predicados manuais, exceções dos PDFs 16 p.61 e 07 p.88, domínios vizinhos, recarga diária e gasto de pergaminho, varinha, cajado e armazenamento.|
+|1F|§§33–39, 41–44. Identidade, versão, integridade e cobertura reconciliadas até este lote|Diagnóstico aberto. Verificador integral da publicação e fechamento das lacunas acima pendentes.|
+
+O script de tipografia, index.html e sete folhas de estilo têm os mesmos blobs entre ea66fa7 e c4ae1dc. ficha.js diverge, mas a marca exigida pelo teste está nos dois. A prova de CI vale para o recorte de tipografia. Chromium local continuou sem binário. A certificação por histórico Git continua separada. O resultado anterior de 34 scripts da r89 não substitui 32 favoráveis, cinco falhas Python e uma execução local impedida entre 38 da r99. As duas contagens desatualizadas, Bordão, Cinto de Muitos Bolsos e peso zero (§33.2) requerem testes alinhados aos contratos atuais. M-022 resolvido. Um teto de XP eliminado na candidata não constitui publicação ou suporte épico. Não há fundamento para reabrir as decisões de XP ou de talentos. A hipótese de Ranger residual concedendo espaços permanece sem prova. Os 124 nomes sem ocorrência local são associações, não 124 classes ou erros.
+
+### 44.2 Contagem por controle e fila consolidada
+
+A unidade abaixo é o controle agrupado identificado, sem somar exposições, entradas, níveis e execuções. São 17 controles classificados. Permanecem fora da contagem os aspectos ainda sem conclusão da §44.1. Não há total definitivo por objeto.
+
+|ID|Classificação|Resultado, gravidade e dependência|
+|---|---|---|
+|C1|Conforme|Somas e arredondamento internos §33.3|
+|C2|Conforme|Custo e limite nas duas fronteiras §42|
+|C3|Conforme|Espaços e bônus sobre tabelas declaradas §42|
+|C4|Conforme|Integridade de referência e processamento de 666 magias §43|
+|C5|Conforme|87 pares nas listas suplementares §43|
+|N1|Não conforme|Alta, M-023, tipo incorreto no ingresso. Prioridade 1 antes de validar combinações.|
+|N2|Não conforme|Alta, M-010, duas espadas +12 em vez de +14 sob condições da §32.3. Prioridade 1.|
+|N3|Não conforme|Alta, M-014/015/021, motivo, bloqueio e efeitos da aquisição extraordinária §30. Prioridade 1.|
+|N4|Não conforme|Alta, M-019, teto residual na r99 fora da exceção de campanha, §35. Não duplicar trabalho da candidata. Prioridade 1.|
+|N5|Não conforme|Média, M-018, projeção de apavorado §33.5. Prioridade 2.|
+|N6|Não conforme|Média, M-024, voz por classe §43. Prioridade 2.|
+|I1|Implementação ausente|Alta, M-001/017 e canais próprios §42. Prioridade 1 antes de reavaliar INT e NC.|
+|I2|Implementação ausente|Alta, M-002, verificação individual do ingresso da Lâmina §32.2. Preservar atestados narrativos. Prioridade 1.|
+|I3|Implementação ausente|Alta, M-019, avanço ao 21º §33.5, independente do crédito. Prioridade 2.|
+|D1|Limitação documental|Complete Mage p.47, Armamento Somático, falta original autorizado com contexto.|
+|T1|Limitação técnica|Verificação histórica integral §34.2, recuperar checkout completo no ambiente habilitado.|
+|T2|Limitação técnica|Reexecução local do Chromium, evidência indireta delimitada acima.|
+
+Cinco conformes, seis não conformes, três implementações ausentes, zero novas decisões mecânicas, uma limitação documental, duas técnicas e zero não aplicáveis nesta amostra de controles. Sete problemas de gravidade alta e dois média. A fila N1–N6 e I1–I3 cobre somente os controles classificados. M-003, M-009, M-012 e talento adicional de Lâmina 2 exigem confronto integrado, sem excluir as demais entradas anteriores. O parecer C decorre da cobertura incompleta. A existência de defeitos por si só permitiria concluir o diagnóstico.
+
+**Continue** pela primeira lacuna da §44.1, usando os anexos por ID e a revisão confirmada, sem repetir o censo. Em 1A começar por ref-253, ref-7861, ref-2383 e ref-9900. Confrontar as condições e concessões nível a nível, separar o caso de conflito texto/tabela, registrar novas provas e seguir 1B–1F. Conservar a etapa 1 aberta. Nenhuma aprovação, implementação ou autorização para etapa 2 decorre deste parecer.
