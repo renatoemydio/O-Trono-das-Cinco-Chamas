@@ -108,5 +108,61 @@ class CP3AuthorizationPositive(unittest.TestCase):
         finally:
             fixture.tearDown()
 
+class CP3OrchestratorPositive(unittest.TestCase):
+    def test_integrated_preparation(self):
+        from unittest.mock import patch
+        from cp3 import orquestrador as orch
+        from cp3 import provas
+        import hashlib
+        import os
+        import shutil
+        for populated in (True,False):
+            with self.subTest(populated=populated):
+                fixture=fixtures.RegistryTests()
+                fixture.setUp()
+                try:
+                    root=fixture.root
+                    session="SES-999999"
+                    bank=fixtures.bank_fixture()
+                    for row in bank["records"]:
+                        row["properties"].update({"Código":f"I-{row['ordinal']:06d}","Classe":"Ocorrência","Proprietário":"Histórico"})
+                        row["record_page"]["path"]=f"controle/identidades/I-{row['ordinal']:06d}.md"
+                    fixture.write_bank(bank)
+                    fixture.queue()
+                    qpath=root/"controle/numeracao/registros.json"
+                    q=json.loads(qpath.read_bytes())
+                    q["records"][0]["properties"].update({"Prefixo":"I","Classe":"Ocorrência"})
+                    qpath.write_bytes(ri.dumps(q))
+                    # Use the real validator in the isolated checkout.
+                    shutil.copytree(Path(__file__).resolve().parents[1],root/"ferramentas",ignore=shutil.ignore_patterns("__pycache__"))
+                    fixture.start_history()
+                    fixture.git("branch","-M","main")
+                    head=fixture.request["expected_commit"]
+                    request=dict(session=session,campaign_id=fixtures.FIXTURE_CAMPAIGN,cause="fixture-orchestrator",author="Mestre",authorization={"reference":"fixture","approved_by":"fixture"},cp2={"approved_commit":head},lot=dict(number=1,kind="analysis",start=1,end=2,previous_approval=None),coverage=[dict(position=1,t="T-000001",disposition="occurrence" if populated else "no_occurrence",reason="fixture"),dict(position=2,t="T-000002",disposition="no_occurrence",reason="fixture")],occurrences=[],candidates=[])
+                    if populated:
+                        request["occurrences"]=[dict(key="fixture-1",title="Ensaio",category="fato",epistemic_state="observado",agent="fixture",time=None,location=None,description="Fato sintético",cause="fixture",destination="Histórico",effect_key=None,evidence=["T-000001"])]
+                    path=root/f"historico/{session}/pedidos-cp3/fixture.json"
+                    path.parent.mkdir(parents=True)
+                    path.write_text(json.dumps(request))
+                    fixture.commit("pedido sintético")
+                    head=fixture.request["expected_commit"]
+                    fixture.git("update-ref","refs/remotes/origin/main",head)
+                    index=dict(count=2,messages=[dict(position=i,code=f"T-{i:06d}") for i in (1,2)])
+                    out=root.parent/"output"
+                    # Source and authorization boundary adapters are simulated here;
+                    # their separate tests do not establish real human authorship.
+                    with patch.object(orch,"validate_preconditions",return_value={"head":head}),patch.object(orch,"validate_index",return_value=index):
+                        result=orch.prepare(path,out,root=root,authorization_verifier=lambda q,h:True,proof_verifier=lambda q,l:l is None,plan_verifier=lambda q,i:[("analysis",1,2)])
+                    self.assertEqual(result["status"],"prepared")
+                    self.assertEqual(result["base"],head)
+                    self.assertFalse(result["remote_applied"])
+                    self.assertEqual(fixture.git("rev-parse","HEAD"),head)
+                    self.assertEqual(fixture.git("status","--porcelain"),"")
+                    self.assertEqual(hashlib.sha256((out/"cp3.bundle").read_bytes()).hexdigest(),result["bundle_sha256"])
+                    self.assertEqual((out/"pedido-original.json").read_bytes(),path.read_bytes())
+                    self.assertTrue((out/"pedido-transacional.json").is_file())
+                finally:
+                    fixture.tearDown()
+
 if __name__=="__main__":
     unittest.main()
