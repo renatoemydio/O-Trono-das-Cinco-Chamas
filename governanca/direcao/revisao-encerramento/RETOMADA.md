@@ -264,3 +264,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP3 — lote semântico 01
 
 [CP03-LOTE-01.md](P051/CP03-LOTE-01.md) publicado e relido, commit a082336476f96ab29e97c6cb0181425cda2a9180, blob 3dc4861d1497018c94624718b3de86801c8070f0. Posições 1–24, I-000389–392; fronteira chegada à Torre aberta. Próxima unidade posição 25, recuperar contexto T-002214. Sem efeitos oficiais.
+
+### P051 CP3 — lote semântico 02
+
+[CP03-LOTE-02.md](P051/CP03-LOTE-02.md) publicado e relido, commit fe8a9059653cec6bd83262b0684e4d8ef7fe772d, blob 8b47f23ec884be5c60154a8e4b243a79ab71302c. Posições 25–46, I-000393–394; próxima unidade posição 47, aquisição das pedras. Sem efeitos oficiais.
