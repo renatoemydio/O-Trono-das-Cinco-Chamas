@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.0",
+  "kind": "rpg.identity_registry",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "database_id": "fixture",
+  "row_count": 5,
+  "max_ordinal": 5,
+  "metadata": {
+    "schema_version": "1.0",
+    "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+    "database_id": "fixture",
+    "columns": [
+      "Código",
+      "Classe",
+      "Estado",
+      "ID físico",
+      "Número",
+      "Origem",
+      "Proprietário",
+      "Prova",
+      "URL físico"
+    ],
+    "row_count": 5,
+    "unknown_root": {
+      "x": [
+        null,
+        2
+      ]
+    }
+  },
+  "limits": {
+    "data_bytes": 262144,
+    "index_bytes": 65536
+  },
+  "partition_policy": {
+    "numeric_window": 25,
+    "overflow": "local_split"
+  },
+  "legacy": {
+    "path": "arquivo-legado/fixture.json",
+    "sha256": "fixture",
+    "git_blob": "fixture"
+  },
+  "prefixes": [
+    {
+      "path": "controle/identidades/manifestos/I.json",
+      "size_bytes": 338,
+      "sha256": "dd8fc1f0727d6ec1ca3085a211bd36acf108aa466b6f54bcec9b0cf6ef4947ca",
+      "prefix": "I",
+      "rows": 3
+    },
+    {
+      "path": "controle/identidades/manifestos/T.json",
+      "size_bytes": 338,
+      "sha256": "f96d704b333ac6359d8d81304b1b0f2d3ac7ed4cd547f567319d095289d19a6b",
+      "prefix": "T",
+      "rows": 2
+    }
+  ]
+}

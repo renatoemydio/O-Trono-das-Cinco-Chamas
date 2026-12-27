@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.0",
+  "kind": "rpg.identity_shard",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "database_id": "fixture",
+  "prefix": "T",
+  "start": 1,
+  "end": 25,
+  "records": [
+    {
+      "ordinal": 4,
+      "properties": {
+        "Código": "T-000001",
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "ID físico": "ensaio",
+        "Número": "1",
+        "Origem": "sintético",
+        "Proprietário": "Histórico",
+        "Prova": "prova",
+        "URL físico": ""
+      },
+      "raw_values": [
+        "á",
+        "\r\n"
+      ],
+      "property_values": {
+        "histórico": {
+          "x": null
+        }
+      },
+      "record_page": {
+        "source_key": "synthetic-T-1",
+        "path": "controle/identidades/T-000001.md"
+      },
+      "association": {
+        "session": "SES-999999",
+        "import_id": "cp1-01",
+        "position": 1,
+        "role": "jogador",
+        "source_path": "historico/SES-999999/transcricoes/cp1-01/original.md",
+        "line_start": 1,
+        "line_end": 3,
+        "byte_start": 0,
+        "byte_end_exclusive": 44,
+        "message_sha256": "20bdf3ac25245b4cbba5812f261c5bb43cfadd9af600eabe1b976004dded5b02",
+        "export_timestamp": "27/12/2026, 10:00:00",
+        "original_byte_start": 0,
+        "original_byte_end_exclusive": 44,
+        "original_message_sha256": "20bdf3ac25245b4cbba5812f261c5bb43cfadd9af600eabe1b976004dded5b02"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "unknown_field": {
+        "unicode": "é",
+        "null": null,
+        "array": [
+          1,
+          false
+        ]
+      }
+    },
+    {
+      "ordinal": 5,
+      "properties": {
+        "Código": "T-000002",
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "ID físico": "ensaio",
+        "Número": "2",
+        "Origem": "sintético",
+        "Proprietário": "Histórico",
+        "Prova": "prova",
+        "URL físico": ""
+      },
+      "raw_values": [
+        "á",
+        "\r\n"
+      ],
+      "property_values": {
+        "histórico": {
+          "x": null
+        }
+      },
+      "record_page": {
+        "source_key": "synthetic-T-2",
+        "path": "controle/identidades/T-000002.md"
+      },
+      "association": {
+        "session": "SES-999999",
+        "import_id": "cp1-01",
+        "position": 2,
+        "role": "mestre",
+        "source_path": "historico/SES-999999/transcricoes/cp1-01/original.md",
+        "line_start": 4,
+        "line_end": 6,
+        "byte_start": 44,
+        "byte_end_exclusive": 90,
+        "message_sha256": "e330d6fac2c6e37d26f267c7791397472224c51294871470ed99b824a27c2a1c",
+        "export_timestamp": "27/12/2026, 10:00:01",
+        "original_byte_start": 44,
+        "original_byte_end_exclusive": 90,
+        "original_message_sha256": "e330d6fac2c6e37d26f267c7791397472224c51294871470ed99b824a27c2a1c"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "unknown_field": {
+        "unicode": "é",
+        "null": null,
+        "array": [
+          1,
+          false
+        ]
+      }
+    }
+  ]
+}
