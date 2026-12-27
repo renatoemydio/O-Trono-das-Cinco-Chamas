@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000008",
+  "cause": "SES-000008-CP3-LOTE-02",
+  "author": "Mestre",
+  "authorization": {
+    "reference": "historico/SES-000008/cp3/aceites/lote-02-autorizacao.json",
+    "approved_by": "renatoemydio"
+  },
+  "expected_commit": "8d96e49ded97e5cb360086bdcf15e6bef3d71b3d",
+  "cp2": {
+    "approved_commit": "28c83925f6f2b8ba617942fe4fbc83b478899a9d",
+    "approval_reference": "historico/SES-000008/cp3/aceites/cp2.json",
+    "source_path": "historico/SES-000008/transcricoes/cp1-01/original.md",
+    "source_sha256": "97167c93e24068b5548d0593b91c940f57312a5530e156ba6f1a01cf1344b357",
+    "index_path": "historico/SES-000008/transcricoes/cp1-01/indice-cp2.json",
+    "index_sha256": "6d7621ff993143df89f980a2ab653555a0e958c19774418d2737deb55129a55a"
+  },
+  "lot": {
+    "number": 2,
+    "kind": "analysis",
+    "start": 16,
+    "end": 30,
+    "previous_approval": "historico/SES-000008/cp3/aceites/lote-01-aceite.json"
+  },
+  "coverage": [
+    {
+      "position": 15,
+      "t": "T-002630",
+      "disposition": "context_only",
+      "reason": "Declaração anterior de uso do anel; prova do candidato."
+    },
+    {
+      "position": 16,
+      "t": "T-002631",
+      "disposition": "occurrence",
+      "reason": "Preparativos do acampamento; Ativação narrada do anel"
+    },
+    {
+      "position": 17,
+      "t": "T-002632",
+      "disposition": "occurrence",
+      "reason": "Teste inicial de furtividade"
+    },
+    {
+      "position": 18,
+      "t": "T-002633",
+      "disposition": "occurrence",
+      "reason": "Teste inicial de furtividade"
+    },
+    {
+      "position": 19,
+      "t": "T-002634",
+      "disposition": "occurrence",
+      "reason": "Escolha do setor leste"
+    },
+    {
+      "position": 20,
+      "t": "T-002635",
+      "disposition": "occurrence",
+      "reason": "Aproximação oriental"
+    },
+    {
+      "position": 21,
+      "t": "T-002636",
+      "disposition": "occurrence",
+      "reason": "Testes de percepção no leste"
+    },
+    {
+      "position": 22,
+      "t": "T-002637",
+      "disposition": "occurrence",
+      "reason": "Ativação narrada do anel; Testes de percepção no leste; Sinais percebidos no leste"
+    },
+    {
+      "position": 23,
+      "t": "T-002638",
+      "disposition": "occurrence",
+      "reason": "Escolha do setor sul"
+    },
+    {
+      "position": 24,
+      "t": "T-002639",
+      "disposition": "occurrence",
+      "reason": "Aproximação meridional"
+    },
+    {
+      "position": 25,
+      "t": "T-002640",
+      "disposition": "occurrence",
+      "reason": "Testes no sul"
+    },
+    {
+      "position": 26,
+      "t": "T-002641",
+      "disposition": "occurrence",
+      "reason": "Testes no sul; Riacho e sinais meridionais"
+    },
+    {
+      "position": 27,
+      "t": "T-002642",
+      "disposition": "occurrence",
+      "reason": "Reconhecimento dos setores restantes"
+    },
+    {
+      "position": 28,
+      "t": "T-002643",
+      "disposition": "occurrence",
+      "reason": "Percurso ocidental e setentrional"
+    },
+    {
+      "position": 29,
+      "t": "T-002644",
+      "disposition": "occurrence",
+      "reason": "Testes finais do reconhecimento"
+    },
+    {
+      "position": 30,
+      "t": "T-002645",
+      "disposition": "occurrence",
+      "reason": "Testes finais do reconhecimento; Resultado perceptivo do perímetro; Retorno ao acampamento"
+    }
+  ],
+  "occurrences": [
+    {
+      "key": "s8-l2-preparo",
+      "title": "Preparativos do acampamento",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Thorek, Tae e Thilvara",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Thorek retira arreios, Tae organiza preparativos e Thilvara observa os arredores.",
+      "cause": "Ordem de montar acampamento",
+      "evidence": [
+        "T-002631"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-invisibilidade",
+      "title": "Ativação narrada do anel",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Mestre confirma desaparecimento visual e permanência invisível durante reconhecimento oriental; ruído e marcas continuam possíveis. Sem lançamento mecânico.",
+      "cause": "Declaração anterior de uso do anel",
+      "evidence": [
+        "T-002631",
+        "T-002637"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-furtividade",
+      "title": "Teste inicial de furtividade",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Jogador informa 9 + 11; Mestre registra Mover-se em Silêncio 20.",
+      "cause": "Reconhecimento cauteloso",
+      "evidence": [
+        "T-002632",
+        "T-002633"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-leste-decisao",
+      "title": "Escolha do setor leste",
+      "category": "decisao",
+      "epistemic_state": "declaração expressa do jogador",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Aelar escolhe iniciar pelo leste.",
+      "cause": "Reconhecimento do perímetro",
+      "evidence": [
+        "T-002634"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-leste-terreno",
+      "title": "Aproximação oriental",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Avança até terreno declinante a cerca de 40 m do acampamento, com arbustos densos, raízes e solo úmido; visão limitada.",
+      "cause": "Escolha do setor leste",
+      "evidence": [
+        "T-002635"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-leste-testes",
+      "title": "Testes de percepção no leste",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Observar 15+13=28; Ouvir 11+11=22.",
+      "cause": "Exame oriental",
+      "evidence": [
+        "T-002636",
+        "T-002637"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-leste-percepcao",
+      "title": "Sinais percebidos no leste",
+      "category": "percepcao",
+      "epistemic_state": "percepção narrada, limitada aos sentidos",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Pegadas pequenas de animais, folhas, pássaros e ruídos do acampamento; sem marcas recentes de botas, criaturas grandes ou ameaça imediata percebida.",
+      "cause": "Testes orientais",
+      "evidence": [
+        "T-002637"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-sul-decisao",
+      "title": "Escolha do setor sul",
+      "category": "decisao",
+      "epistemic_state": "declaração expressa do jogador",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Declara retorno e reconhecimento do sul.",
+      "cause": "Continuidade do reconhecimento",
+      "evidence": [
+        "T-002638"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-sul-terreno",
+      "title": "Aproximação meridional",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Retorna e contorna acampamento; encosta desce cerca de 80 m até baixada com árvores; continua invisível.",
+      "cause": "Escolha do setor sul",
+      "evidence": [
+        "T-002639"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-sul-testes",
+      "title": "Testes no sul",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Mover-se em Silêncio 17+11=28, Observar 15+13=28, Ouvir 20+11=31.",
+      "cause": "Reconhecimento meridional",
+      "evidence": [
+        "T-002640",
+        "T-002641"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-riacho",
+      "title": "Riacho e sinais meridionais",
+      "category": "percepcao",
+      "epistemic_state": "percepção narrada, limitada aos sentidos",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Identifica riacho de cerca de 1 m, de leste a oeste, vestígios animais e cobertura marginal; não percebe ocupação recente, vozes ou passos humanoides.",
+      "cause": "Testes meridionais",
+      "evidence": [
+        "T-002641"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-oeste-norte-decisao",
+      "title": "Reconhecimento dos setores restantes",
+      "category": "decisao",
+      "epistemic_state": "declaração expressa do jogador",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Declara retorno e exame dos dois setores faltantes.",
+      "cause": "Continuidade do reconhecimento",
+      "evidence": [
+        "T-002642"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-oeste-norte-terreno",
+      "title": "Percurso ocidental e setentrional",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Examina campo aberto a oeste e elevações e depressões ao norte, mantendo invisibilidade.",
+      "cause": "Escolha dos setores restantes",
+      "evidence": [
+        "T-002643"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-oeste-norte-testes",
+      "title": "Testes finais do reconhecimento",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Dados 10,10,10; resultados Mover-se em Silêncio 21, Observar 23, Ouvir 21.",
+      "cause": "Reconhecimento final",
+      "evidence": [
+        "T-002644",
+        "T-002645"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-oeste-norte-percepcao",
+      "title": "Resultado perceptivo do perímetro",
+      "category": "percepcao",
+      "epistemic_state": "percepção narrada, limitada aos sentidos",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Não identifica movimentação suspeita a oeste nem sinais recentes de ocupação humana ou criaturas grandes ao norte; passagem natural protegida do vento. Nenhum dos quatro setores revela perigo imediato, sem garantia de segurança noturna.",
+      "cause": "Conclusão do reconhecimento",
+      "evidence": [
+        "T-002645"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l2-retorno",
+      "title": "Retorno ao acampamento",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "23 de Nightal de 1372 CV, entardecer",
+      "location": "Elevação do acampamento, trajeto para Ninho Verde",
+      "description": "Ao pôr do sol Aelar retorna; Thorek e Tae concluíram acampamento, quatro grifos repousam e Thilvara vigia encosta. Thorek pergunta se encontrou algo.",
+      "cause": "Conclusão do reconhecimento",
+      "evidence": [
+        "T-002645"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    }
+  ],
+  "candidates": [
+    {
+      "key": "s8-l1-invisibilidade",
+      "status": "resolved",
+      "description": "Verificar resolução do uso do anel e reconhecimento em lote posterior; não lançar efeito nem presumir duração ou consumo.",
+      "evidence": [
+        "T-002630",
+        "T-002631",
+        "T-002637",
+        "T-002639",
+        "T-002643",
+        "T-002645"
+      ],
+      "resolution": "Ativação e invisibilidade narradas; reconhecimento concluído. Duração e consumo não estabelecidos; nenhum efeito mecânico lançado."
+    }
+  ]
+}
