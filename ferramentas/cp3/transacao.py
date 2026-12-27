@@ -5,6 +5,7 @@ from pathlib import Path
 from operar_registro import write_package
 from .validacao import require, git
 from .contratos import ROOT
+from .recibos import reconcile, verify_package_receipt
 
 def digest(raw):
     return hashlib.sha256(raw).hexdigest()
@@ -52,7 +53,13 @@ def prepare_identity_package(request, records, destination, *, root=ROOT,
     payload = dict(campaign_id=request["campaign_id"],cause=request["cause"],
                    author=request["author"],authorization=request["authorization"]["reference"],
                    expected_commit=head,actions=actions)
+    prior = reconcile(root,payload)
+    if prior['status'] == 'already_recorded':
+        return prior
     package = write_package(root,payload,destination)
+    if package.get('status') != 'prepared':
+        raise ValueError('Conciliação obrigatória; não repetir: '+str(package.get('status')))
+    verify_package_receipt(package,payload,destination)
     require(package.get("expected_commit")==head, "Base do pacote divergente")
     require(bool(package.get("files")) and bool(package.get("receipt_path")), "Pacote ou recibo ausente; conciliar antes de repetir")
     for row in package["files"]:
