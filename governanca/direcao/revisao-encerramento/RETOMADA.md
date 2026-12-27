@@ -352,3 +352,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP3 — lote semântico 23
 
 [CP03-LOTE-23.md](P051/CP03-LOTE-23.md) publicado e relido, commit 5c9c8e59b8f516e24008ee5834efc31ebc2ddd5b, blob d9ccb8d0264c7b32947947124f0b4f19b91b9129. Posições 366–390; Zeth destruído, Oren rendido, busca pendente. Próxima posição 391. Sem efeitos oficiais.
+
+### P051 CP3 — lote semântico 24
+
+[CP03-LOTE-24.md](P051/CP03-LOTE-24.md) publicado e relido, commit d13aa259379d15f658b097f5b8043bd2ecc13905, blob 745bc20d46da55809c33bdb8d75e8bb913e85f95. Posições 391–425; corpus textual integral coberto (425/425). Próximo ato: consolidação/auditoria CP3, sem iniciar CP4. Sem efeitos oficiais.
