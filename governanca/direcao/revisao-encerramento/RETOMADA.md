@@ -368,3 +368,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP4 — lote 01
 
 [CP04-LOTE-01.md](P051/CP04-LOTE-01.md) publicado e relido, commit 3689285a96ea08f43ee8684d0fc3c69fe1832b36, blob 4772908c91ac37430f9f029bd1b5d103ac7fe061. Base histórica 254/279/280 e oito ajustes conciliados documentalmente. Próxima operação: fontes de regras, estados e registro consolidado CP4. Sem escrita mecânica ou oficial.
+
+### P051 CP4 — lote 02: regras e estados
+
+[CP04-LOTE-02.md](P051/CP04-LOTE-02.md) publicado e relido, commit 5c80730a24d9413a960b1af1962d4d46ec938753, blob 1b8fa5e8383506660495ecfe790adb8b475c63fd. Fontes normativas, cálculos, quatro estados e lacunas analisados; CP04 conclusivo ainda pendente. Próximo ato CP04.md. Sem efeitos mecânicos nem CP5.
