@@ -20,7 +20,7 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 14 | 13 | Workflow — criar GitHub Actions com concorrência controlada | Concluída e aprovada |
 | 15 | 14 | Publicação — disponibilizar commits e artefatos verificáveis | Concluída e aprovada |
 | 16 | 15 | Testes positivos — casos válidos e lotes vazios | Concluída e aprovada |
-| 17 | 16 | Testes negativos — rejeitar fontes e autorizações inválidas | Testes negativos publicados; execução pendente |
+| 17 | 16 | Testes negativos — rejeitar fontes e autorizações inválidas | Testes negativos concluídos; aguarda aceite humano |
 | 18 | 17 | Testes de recuperação — conflitos, falhas e reexecução | Pendente |
 | 19 | 18 | Execução real controlada — testar e corrigir sem efeitos oficiais | Pendente |
 | 20 | 19 | Homologação — comprovar execução e prontidão do Lote 01 | Pendente |
@@ -87,3 +87,5 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - MT16 aprovada pelo jogador; evidência 8ec21013f94fd2daeaa6bf60cde04fb14020f1f1. MT17: bateria sintética de rejeição de hashes, revisão, campanha, acionador, cobertura, duplicidade de ocorrência, sequência e recibo com efeitos. Workflow somente leitura executa também regressão positiva. Resultado ainda não comprovado.
 
 - MT17 primeira bateria: commit 855a4840debe32475669e79a4e2205976bd86dfc, execução 52187687235, job 161379808144, 5 testes aprovados em 1,195 s (1 negativo agregado, 4 positivos). Segunda bateria amplia caminhos, escopo de atos, CP2, cobertura, evidência, categoria, efeitos, ausência de prova e vínculo de recibo. Aguardar resultado.
+
+- MT17 segunda bateria: commit `aa5ee4ff8f900ff8f8de0f38c15ff9720299fb92`, execução `52188284442`, job `161381747292`, success, 5 testes em 1,142 s, zero falhas. Rejeições sintéticas de fontes, índices, autorizações, aceite CP2, cobertura, ocorrências, dependências, recibos e revisões comprovadas pelas asserções agregadas; quatro testes positivos de regressão aprovados. Escopo de testes negativos concluído, sem alegação de exaustividade de todas as entradas possíveis. Recuperação e ensaio real reservados às MT18–20. Nenhuma execução da Sessão 8, emissão oficial ou efeito mecânico. Aviso não bloqueante de depreciação Node20 no checkout. MT18 não iniciada.
