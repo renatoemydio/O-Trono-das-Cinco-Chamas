@@ -77,3 +77,5 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - MT16 segunda bateria: execução 52183736335, job 161367035837, commit a8b90190265beedd1dd30ba535dbda970e08b856; dois testes aprovados, incluindo motor I, recibos, conciliação e dois bundles sintéticos. Terceira bateria: atos independentes em Git temporário, identidade do acionador simulada; não constitui prova de autoria humana real. Orquestração integral permanece pendente.
 
 - MT16 terceira bateria: execução 52183909911, job 161367588315, commit 469964cf25404fc52922080e5542dbe3734ca9fb; 3 testes aprovados. Quarta bateria chama orquestrador real com motor, controle, validador e bundle em checkout sintético; fronteiras de fonte e autorização simuladas explicitamente. Ainda não comprova integração integral dessas fronteiras. Aguardar execução e corrigir defeitos.
+
+- MT16 quarta bateria: execução 52184004701, job 161367890595, 4 testes, 2 erros em subcenários do orquestrador por ausência do manifesto de catálogos sintético. Correção: inicializar catálogo, descritor de entrada e índices com funções oficiais. Validador preservado. Ensaio sem simulação de fontes ainda pendente.

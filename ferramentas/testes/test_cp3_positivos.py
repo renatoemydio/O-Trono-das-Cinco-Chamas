@@ -133,6 +133,17 @@ class CP3OrchestratorPositive(unittest.TestCase):
                     q=json.loads(qpath.read_bytes())
                     q["records"][0]["properties"].update({"Prefixo":"I","Classe":"Ocorrência"})
                     qpath.write_bytes(ri.dumps(q))
+                    from indices_particionados import build_index, project_identity_index
+                    catalog=ri.catalogs(bank)
+                    fixtures.apply(root,catalog)
+                    descriptor=dict(database_id=bank["database_id"],path=ri.ROOT,rows=len(bank["records"]),pages=sorted(catalog))
+                    fixtures.apply(root,{"controle/catalogos/manifesto.json":ri.dumps({"banks":[descriptor]})})
+                    entry=root/"configuracao/entrada-operacional.json"
+                    config=json.loads(entry.read_bytes())
+                    config["control_banks"]=[descriptor]
+                    entry.write_bytes(ri.dumps(config))
+                    for name,obj in [("identidades-logicas.json",project_identity_index(bank)),("identidades-por-ordinal.json",ri.identity_locators(bank,"ordinal")),("identidades-por-origem.json",ri.identity_locators(bank,"source_key")),("identidades-declaradas.json",{"entries":{}})]:
+                        fixtures.apply(root,build_index(name,obj))
                     # Use the real validator in the isolated checkout.
                     shutil.copytree(Path(__file__).resolve().parents[1],root/"ferramentas",ignore=shutil.ignore_patterns("__pycache__"))
                     fixture.start_history()
