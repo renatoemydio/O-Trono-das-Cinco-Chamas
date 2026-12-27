@@ -1,0 +1,9 @@
+# P051 CP3 — lote semântico 10
+
+Campanha 1f5b0631-cee3-42a1-aa4a-b7fb67453163; SES-000007; main. Original cafda0dff239b4bc37d1cda057043785bf0ca0c4, posições 93–106, T-002283–2296, L3950–4335. Comparação OCORRENCIAS.md, I-000407–408.
+
+I-000407 (T-002283–2290): em 21 Nightal 1372 CV, 12h30, grupo chega à Ponte de Boareskyr. Aelar decide pousar após sinal de Rahm, sacerdote de Ilmater. Rahm relata ameaças à casa de acolhimento, seis enfermos, dois sem mobilidade, busca de transporte e perseguição a Tavin. Não conhece mandante nem número de perseguidores. Aelar levanta hipótese de criminalidade de Tavin; companheiros distinguem responsabilidade eventual e proteção dos enfermos. Nenhuma acusação formal apresentada. Destinos: Histórico, Atlas, Núcleo da investigação.
+
+I-000408 (T-002291–2296): grupo chega à casa às 12h45, conhece Marda e ouve Tavin. Escriba admite participação remunerada no transporte de documentos e cadáveres para Zeth; relata descoberta de destinação necromântica e ocultação, sem testemunhar assassinatos. Apresenta carta com selo e instruções de recolhimento, pagamento e ocultação; autenticidade ainda não comprovada. Oferece testemunho e cópia ou entrega da carta, pede sigilo do paradeiro. Relata telheiro de cargas, dois esquifes em remessa contratada, recibo com transportador e memória de três lançamentos; partida e destino ainda desconhecidos. Não conhece residência exata de Zeth, braço direito ou outros necromantes. Aelar promete proteção; Marda oferece meios de copiar carta e Rahm indica telheiro a cerca de 300 m. Thorek sugere vigilância, não executada neste intervalo. Orientação do jogador T-002293: relatos completos sem fragmentação artificial ou contradições; encaminhar à condução, não regra mecânica. Destinos: Histórico, Atlas, Núcleo, Preparação; CP6 somente consequências efetivas.
+
+Quatorze mensagens completas, duas ocorrências conciliadas. Acumulado 106/425 e 20/59. Próxima posição 107. Nenhum efeito oficial.
