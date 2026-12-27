@@ -340,3 +340,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP3 — lote semântico 20
 
 [CP03-LOTE-20.md](P051/CP03-LOTE-20.md) publicado e relido, commit 8f0ed1f2735b8fcd0e701a498a7d780a6f8807eb, blob fb4ee0808f31138b856615d57b33dd23941376fe. Posições 285–312; investigação de filactério e um golpe efetivo, dois golpes apenas declarados na fronteira. Próxima posição 313. Sem efeitos oficiais.
+
+### P051 CP3 — lote semântico 21
+
+[CP03-LOTE-21.md](P051/CP03-LOTE-21.md) publicado e relido, commit d701f18e4c9ec60053a660c13f86b77d82953044, blob 17f84defc77967cb34e1aa1f3e68a8fab195c3d9. Posições 313–340; receptáculo destruído conforme narração, plano não executado. Próxima posição 341. Sem efeitos oficiais.
