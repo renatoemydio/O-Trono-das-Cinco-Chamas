@@ -127,11 +127,33 @@ class CP3OrchestratorPositive(unittest.TestCase):
                     for row in bank["records"]:
                         row["properties"].update({"Código":f"I-{row['ordinal']:06d}","Classe":"Ocorrência","Proprietário":"Histórico"})
                         row["record_page"]["path"]=f"controle/identidades/I-{row['ordinal']:06d}.md"
+                    from cp3.validacao import CAMPAIGN, REPOSITORY
+                    source=f"historico/{session}/transcricoes/cp1-01/original.md"
+                    index_path=source.replace("original.md","indice-cp2.json")
+                    blocks=[b"## Prompt:\n27/12/2026, 10:00:00\nSynthetic A\n",b"## Response:\n27/12/2026, 10:00:01\nSynthetic B\n"]
+                    raw=b"".join(blocks)
+                    messages=[]
+                    offset=0
+                    for n,block in enumerate(blocks,1):
+                        digest=hashlib.sha256(block).hexdigest()
+                        lo=raw[:offset].count(b"\n")+1
+                        assoc=dict(session=session,import_id="cp1-01",position=n,role="jogador" if n==1 else "mestre",source_path=source,line_start=lo,line_end=lo+block.rstrip(b"\r\n").count(b"\n"),byte_start=offset,byte_end_exclusive=offset+len(block),message_sha256=digest,export_timestamp=f"27/12/2026, 10:00:0{n-1}",original_byte_start=offset,original_byte_end_exclusive=offset+len(block),original_message_sha256=digest)
+                        code=f"T-{n:06d}"
+                        row=fixtures.bank_fixture(1)["records"][0]
+                        row.update(ordinal=3+n,association=assoc,record_page=dict(source_key=f"synthetic-T-{n}",path=f"controle/identidades/{code}.md"))
+                        row["properties"].update({"Código":code,"Número":str(n),"Classe":"Mensagem","Proprietário":"Histórico"})
+                        bank["records"].append(row)
+                        messages.append(dict(assoc,code=code))
+                        offset+=len(block)
+                    bank.update(row_count=len(bank["records"]),campaign_id=CAMPAIGN)
+                    index_raw=ri.dumps(dict(session=session,source=source,sha256=hashlib.sha256(raw).hexdigest(),preamble=[0,0],footer=[len(raw),len(raw)],messages=messages))
+                    fixtures.apply(root,{source:raw,index_path:index_raw})
                     fixture.write_bank(bank)
                     fixture.queue()
                     qpath=root/"controle/numeracao/registros.json"
                     q=json.loads(qpath.read_bytes())
                     q["records"][0]["properties"].update({"Prefixo":"I","Classe":"Ocorrência"})
+                    q["campaign_id"]=CAMPAIGN
                     qpath.write_bytes(ri.dumps(q))
                     from indices_particionados import build_index, project_identity_index
                     catalog=ri.catalogs(bank)
@@ -140,7 +162,7 @@ class CP3OrchestratorPositive(unittest.TestCase):
                     fixtures.apply(root,{"controle/catalogos/manifesto.json":ri.dumps({"banks":[descriptor]})})
                     entry=root/"configuracao/entrada-operacional.json"
                     config=json.loads(entry.read_bytes())
-                    config["control_banks"]=[descriptor]
+                    config.update(campaign_id=CAMPAIGN,repository=dict(full_name=REPOSITORY,operational_branch="main"),control_banks=[descriptor])
                     entry.write_bytes(ri.dumps(config))
                     for name,obj in [("identidades-logicas.json",project_identity_index(bank)),("identidades-por-ordinal.json",ri.identity_locators(bank,"ordinal")),("identidades-por-origem.json",ri.identity_locators(bank,"source_key")),("identidades-declaradas.json",{"entries":{}})]:
                         fixtures.apply(root,build_index(name,obj))
@@ -149,9 +171,16 @@ class CP3OrchestratorPositive(unittest.TestCase):
                     fixture.start_history()
                     fixture.git("branch","-M","main")
                     head=fixture.request["expected_commit"]
-                    request=dict(session=session,campaign_id=fixtures.FIXTURE_CAMPAIGN,cause="fixture-orchestrator",author="Mestre",authorization={"reference":"fixture","approved_by":"fixture"},cp2={"approved_commit":head},lot=dict(number=1,kind="analysis",start=1,end=2,previous_approval=None),coverage=[dict(position=1,t="T-000001",disposition="occurrence" if populated else "no_occurrence",reason="fixture"),dict(position=2,t="T-000002",disposition="no_occurrence",reason="fixture")],occurrences=[],candidates=[])
+                    request=dict(session=session,campaign_id=CAMPAIGN,schema_version="1.0",cause="fixture-orchestrator",author="Mestre",authorization={"reference":"fixture","approved_by":"fixture"},cp2={"approved_commit":head},lot=dict(number=1,kind="analysis",start=1,end=2,previous_approval=None),coverage=[dict(position=1,t="T-000001",disposition="occurrence" if populated else "no_occurrence",reason="fixture"),dict(position=2,t="T-000002",disposition="no_occurrence",reason="fixture")],occurrences=[],candidates=[])
                     if populated:
                         request["occurrences"]=[dict(key="fixture-1",title="Ensaio",category="fato",epistemic_state="observado",agent="fixture",time=None,location=None,description="Fato sintético",cause="fixture",destination="Histórico",effect_key=None,evidence=["T-000001"])]
+                    prefix=f"historico/{session}/cp3/aceites/"
+                    request["cp2"].update(approval_reference=prefix+"cp2.json",source_path=source,source_sha256=hashlib.sha256(raw).hexdigest(),index_path=index_path,index_sha256=hashlib.sha256(index_raw).hexdigest())
+                    request["authorization"]=dict(reference=prefix+"authorization.json",approved_by="renatoemydio")
+                    for name,row in [("cp2.json",dict(kind="cp2-approval",**request["cp2"])),("authorization.json",dict(kind="cp3-lot-authorization",lot=request["lot"],cause=request["cause"],cp2=request["cp2"],plan=[["analysis",1,2]]))]:
+                        fixtures.apply(root,{prefix+name:ri.dumps(dict(row,session=session,campaign_id=CAMPAIGN,approved_by="renatoemydio"))})
+                    fixture.commit("atos independentes sintéticos")
+                    request["expected_commit"]=fixture.request["expected_commit"]
                     path=root/f"historico/{session}/pedidos-cp3/fixture.json"
                     path.parent.mkdir(parents=True)
                     path.write_text(json.dumps(request))
@@ -160,10 +189,8 @@ class CP3OrchestratorPositive(unittest.TestCase):
                     fixture.git("update-ref","refs/remotes/origin/main",head)
                     index=dict(count=2,messages=[dict(position=i,code=f"T-{i:06d}") for i in (1,2)])
                     out=root.parent/"output"
-                    # Source and authorization boundary adapters are simulated here;
-                    # their separate tests do not establish real human authorship.
-                    with patch.object(orch,"validate_preconditions",return_value={"head":head}),patch.object(orch,"validate_index",return_value=index):
-                        result=orch.prepare(path,out,root=root,authorization_verifier=lambda q,h:True,proof_verifier=lambda q,l:l is None,plan_verifier=lambda q,i:[("analysis",1,2)])
+                    with patch.object(provas,"ROOT",root),patch.dict(os.environ,{"GITHUB_ACTOR":"renatoemydio","GITHUB_EVENT_NAME":"workflow_dispatch"}):
+                        result=orch.prepare(path,out,root=root,authorization_verifier=provas.authorization_verifier,proof_verifier=provas.proof_verifier,plan_verifier=provas.plan_verifier)
                     self.assertEqual(result["status"],"prepared")
                     self.assertEqual(result["base"],head)
                     self.assertFalse(result["remote_applied"])
