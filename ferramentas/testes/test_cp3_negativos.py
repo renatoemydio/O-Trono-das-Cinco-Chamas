@@ -130,6 +130,35 @@ class CP3Negative(unittest.TestCase):
                         bad["lot"]["number"]=2
                         with self.assertRaises(ValueError):
                             recover(bad,root=root,proof_verifier=provas.proof_verifier)
+                        for field,value in [("source_path","invalid.md"),("index_path","invalid.json")]:
+                            bad=deepcopy(request)
+                            bad["cp2"][field]=value
+                            with self.subTest(field=field),self.assertRaises(ValueError):
+                                (validate_original if field=="source_path" else validate_index)(bad,root=root)
+                        for field,value in [("cause","different"),("authorization",dict(request["authorization"],approved_by="invalid"))]:
+                            with self.subTest(field=field),self.assertRaises(ValueError):
+                                provas.authorization_verifier(dict(request,**{field:value}),head)
+                        bad=deepcopy(request)
+                        bad["cp2"]["index_sha256"]="f"*64
+                        with self.assertRaises(ValueError):
+                            provas.proof_verifier(bad,None)
+                        for change in ("duplicate","wrong_t","context"):
+                            bad=deepcopy(request)
+                            if change=="duplicate": bad["coverage"].append(deepcopy(bad["coverage"][0]))
+                            elif change=="wrong_t": bad["coverage"][0]["t"]="T-000002"
+                            else: bad["coverage"][0]["disposition"]="context_only"
+                            with self.subTest(change=change),self.assertRaises(ValueError):
+                                validate_coverage(bad,idx,approval_verifier=lambda q,p:True,plan_verifier=provas.plan_verifier)
+                        for field,value in [("category","invalid"),("evidence",["T-999999"]),("effect_key","invalid")]:
+                            bad=deepcopy(request)
+                            bad["occurrences"][0][field]=value
+                            with self.subTest(field=field),self.assertRaises(ValueError):
+                                validate_occurrences(bad,idx,cov,history_verifier=lambda q:hist)
+                        with self.assertRaises(ValueError):
+                            recover(request,root=root,proof_verifier=None)
+                        from cp3.recibos import verify_control_receipt
+                        with self.assertRaises(ValueError):
+                            verify_control_receipt(root,{"receipt_reference":"invalid"},dict(cause=request["cause"],campaign_id=request["campaign_id"]))
                         result=orch.prepare(path,out,root=root,authorization_verifier=provas.authorization_verifier,proof_verifier=provas.proof_verifier,plan_verifier=provas.plan_verifier)
                         payload=json.loads((out/"pedido-transacional.json").read_bytes())
                         from cp3.recibos import reference
