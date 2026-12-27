@@ -9,8 +9,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 03 | 02 | Estrutura inicial — executor importável e entrada CLI | Concluída e aprovada |
 | 04 | 03 | Identidade e autorização — rejeitar vínculos inválidos | Concluída e aprovada |
 | 05 | 04 | Original CP1 — verificar SHA-256 e revisão | Concluída e aprovada |
-| 06 | 05 | Índice CP2 — conferir referências T e integridade | Publicação sujeita a releitura e aceite |
-| 07 | 06 | Cobertura — verificar intervalos e aceites anteriores | Pendente |
+| 06 | 05 | Índice CP2 — conferir referências T e integridade | Concluída e aprovada |
+| 07 | 06 | Cobertura — verificar intervalos e aceites anteriores | Publicação sujeita a releitura e aceite |
 | 08 | 07 | Ocorrências — validar categorias, duplicidades e candidatos | Pendente |
 | 09 | 08 | Identidades I — integrar identity-create oficial | Pendente |
 | 10 | 09 | Documentos — gerar ocorrências no Histórico | Pendente |
@@ -41,3 +41,6 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 
 - MT05: commit `07c27d33e9fb94a0274b4762bae96b7b3fe1a516`, releitura e aceite humano.
 - MT06: validação binária do índice CP2, reconstrução dos intervalos CP1, comparação de metadados e hashes com Registry oficial, referências T do pedido. CLI somente inspeção; testes executáveis pendentes. Cobertura integral do lote pertence à MT07. Pendências anteriores preservadas.
+
+- MT06: commit `d799e3d649c6a3cdcca9a92ffc542d6faf24d202`, releitura e aceite humano.
+- MT07: cobertura, plano específico SES-000008 (9 análises e 3 revisões), contexto separado, sequência e interface de comprovação de todos os aceites anteriores. Outras sessões e escopos referenciais de revisão exigem adaptador independente de plano/escopo. CLI falha fechada até integração dos verificadores; testes pendentes. Preservadas todas as pendências anteriores.
