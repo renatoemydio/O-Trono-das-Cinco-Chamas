@@ -1,0 +1,28 @@
+# Controle de implementação CP3
+
+Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemydio/O-Trono-das-Cinco-Chamas, main. Autorização: Renato, 27/12/2026, implementação modular em 20 microtarefas, somente MT01 nesta operação. Proprietário: implantação técnica. Norma: DEL-036/037, E05 e Contratos V2; preservar CP2 e registros oficiais.
+
+| MT | Dependência | Entrega e critério de aceite | Estado |
+|---|---|---|---|
+| 01 | Autorização | Controle persistente — publicar e reler este documento | Publicação sujeita a releitura e aceite |
+| 02 | 01 | Contrato JSON — definir campos, esquema e exemplos | Pendente |
+| 03 | 02 | Estrutura inicial — executor importável e entrada CLI | Pendente |
+| 04 | 03 | Identidade e autorização — rejeitar vínculos inválidos | Pendente |
+| 05 | 04 | Original CP1 — verificar SHA-256 e revisão | Pendente |
+| 06 | 05 | Índice CP2 — conferir referências T e integridade | Pendente |
+| 07 | 06 | Cobertura — verificar intervalos e aceites anteriores | Pendente |
+| 08 | 07 | Ocorrências — validar categorias, duplicidades e candidatos | Pendente |
+| 09 | 08 | Identidades I — integrar identity-create oficial | Pendente |
+| 10 | 09 | Documentos — gerar ocorrências no Histórico | Pendente |
+| 11 | 10 | Controle dos lotes — persistir cobertura e estado | Pendente |
+| 12 | 11 | Recibos — implementar idempotência e conciliação | Pendente |
+| 13 | 12 | Commits — preparar pacote validado sem alterar main | Pendente |
+| 14 | 13 | Workflow — criar GitHub Actions com concorrência controlada | Pendente |
+| 15 | 14 | Publicação — disponibilizar commits e artefatos verificáveis | Pendente |
+| 16 | 15 | Testes positivos — casos válidos e lotes vazios | Pendente |
+| 17 | 16 | Testes negativos — rejeitar fontes e autorizações inválidas | Pendente |
+| 18 | 17 | Testes de recuperação — conflitos, falhas e reexecução | Pendente |
+| 19 | 18 | Execução real controlada — testar e corrigir sem efeitos oficiais | Pendente |
+| 20 | 19 | Homologação — comprovar execução e prontidão do Lote 01 | Pendente |
+
+Cada etapa exige commit, releitura, testes pertinentes, registro de pendências e aceite humano antes da próxima. Não executar CP3 real, CP4, efeitos mecânicos ou sessão nova. Usar motor oficial; não editar numeração diretamente. Testes isolados; preservar main em falhas de preparação. Retornos incertos devem ser conciliados antes de repetir. Nenhum aceite automático. A homologação depende de evidência real do Actions.
