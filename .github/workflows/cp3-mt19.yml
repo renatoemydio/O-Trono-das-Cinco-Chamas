@@ -1,0 +1,38 @@
+name: CP3 MT19 ensaio remoto isolado
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cp3-mt19.yml'
+      - 'ferramentas/testes/ensaio_cp3_mt19.py'
+permissions:
+  contents: write
+concurrency:
+  group: cp3-mt19
+  cancel-in-progress: false
+jobs:
+  trial:
+    if: github.actor == 'renatoemydio'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Regressao
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 -m unittest discover -s ferramentas/testes -p 'test_cp3_*.py' -v
+      - name: Ensaio remoto isolado
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+          MT19_REMOTE: https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas.git
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          python3 -m unittest discover -s ferramentas/testes -p 'ensaio_cp3_mt19.py' -v
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: mt19-evidencias
+          path: ${{ runner.temp }}/mt19-evidence/
+          if-no-files-found: error
