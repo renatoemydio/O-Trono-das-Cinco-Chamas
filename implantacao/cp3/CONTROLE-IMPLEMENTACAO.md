@@ -15,8 +15,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 09 | 08 | Identidades I — integrar identity-create oficial | Concluída e aprovada |
 | 10 | 09 | Documentos — gerar ocorrências no Histórico | Concluída e aprovada |
 | 11 | 10 | Controle dos lotes — persistir cobertura e estado | Concluída e aprovada |
-| 12 | 11 | Recibos — implementar idempotência e conciliação | Publicação sujeita a releitura e aceite |
-| 13 | 12 | Commits — preparar pacote validado sem alterar main | Pendente |
+| 12 | 11 | Recibos — implementar idempotência e conciliação | Concluída e aprovada |
+| 13 | 12 | Commits — preparar pacote validado sem alterar main | Publicação sujeita a releitura e aceite |
 | 14 | 13 | Workflow — criar GitHub Actions com concorrência controlada | Pendente |
 | 15 | 14 | Publicação — disponibilizar commits e artefatos verificáveis | Pendente |
 | 16 | 15 | Testes positivos — casos válidos e lotes vazios | Pendente |
@@ -59,3 +59,6 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 
 - MT11: commit `52cd50f9e4a230501be3bad9535aa1b5a18e0560`, releitura e aceite humano.
 - MT12: reutilização de receipt_path, semantic_request e recover_receipt oficiais; verificação de inventário, SHA-256, blob Git, base e ausência de efeitos; vínculo de recibo ao controle; bloqueio de retorno incerto. Reconciliação exige payload original preservado (não reconstruir com fila nova) e ponta remota confirmada pelo orquestrador MT13–15; integração completa de prova humana e testes pendentes. Nenhuma execução real. Pendências anteriores preservadas.
+
+- MT12: commit `46332eb499bd489942113d1e4cfbdef882a0c1e0`, releitura e aceite humano.
+- MT13: orquestrador integra validações, controle, documentos, recibo, arquivo original e payload transacional, clone isolado, validador oficial, commit filho e bundle verificado. Não publica refs. Verificadores concretos de prova humana e documental continuam pendentes (interfaces obrigatórias); confirmação remota efetiva, recuperação de payload em reexecução e CLI operacional dependem integração posterior. Testes pendentes; nenhuma execução real. Pendências anteriores preservadas.

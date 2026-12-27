@@ -33,7 +33,7 @@ def build_identity_action(records, *, root=ROOT):
                 queue_page_expected_sha256=digest(page.read_bytes()),records=records)
 
 def prepare_identity_package(request, records, destination, *, root=ROOT,
-                             verified_context=None, document_actions=()):
+                             verified_context=None, document_actions=(), payload_archive=None):
     """Preparar somente em checkout descartável, após verificações integradas.
     MT10 fornecerá documentos proprietários e vínculos físicos.
     Não há chamada CLI de emissão nesta etapa.
@@ -53,6 +53,11 @@ def prepare_identity_package(request, records, destination, *, root=ROOT,
     payload = dict(campaign_id=request["campaign_id"],cause=request["cause"],
                    author=request["author"],authorization=request["authorization"]["reference"],
                    expected_commit=head,actions=actions)
+    if payload_archive is not None:
+        archive = Path(payload_archive).resolve()
+        require(not archive.is_relative_to(root) and not archive.exists(), 'Arquivo de pedido transacional inválido')
+        with archive.open('x', encoding='utf-8') as stream:
+            json.dump(payload,stream,ensure_ascii=False,indent=2)
     prior = reconcile(root,payload)
     if prior['status'] == 'already_recorded':
         return prior
