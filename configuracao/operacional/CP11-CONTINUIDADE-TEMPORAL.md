@@ -1,5 +1,10 @@
 # CP11 — continuidade temporal após o encerramento
 
+## Norma particular E05 — DEL-036/037
+
+Após o recibo final verificado, prevalece o [índice normativo E05](PROTOCOLO-ENCERRAMENTO-E05.md). Aplicar TEM, COM, CON, PUB e RET. O texto anterior abaixo é subsidiário apenas quando compatível. CP11.A–D exige recibo CP10 efetivo relido e autorização posterior própria; não repetir CP6 nem avançar tempo.
+
+
 Etapa proposta para a campanha que a adotar, posterior ao fechamento e recibo efetivos de CP10. Confirmar o ato de autorização exigido pela campanha antes de executá-la; não presumir aceite por silêncio. A sessão pode estar encerrada com CP11 pendente, em andamento/parcial ou concluído. Não abrir outra sessão nem avançar o tempo além do corte ficcional.
 
 Consultar e gravar os registros conforme as normas e decisões da campanha. As comunicações ao jogador preservam os fatos ainda não conhecidos por seu personagem.
