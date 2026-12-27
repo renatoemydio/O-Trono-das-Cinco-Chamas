@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000008",
+  "cause": "SES-000008-CP3-LOTE-01",
+  "author": "Mestre",
+  "authorization": {
+    "reference": "historico/SES-000008/cp3/aceites/lote-01-autorizacao.json",
+    "approved_by": "renatoemydio"
+  },
+  "expected_commit": "709b74a9f8d58dee1817671fd98503a4fffc510b",
+  "cp2": {
+    "approved_commit": "28c83925f6f2b8ba617942fe4fbc83b478899a9d",
+    "approval_reference": "historico/SES-000008/cp3/aceites/cp2.json",
+    "source_path": "historico/SES-000008/transcricoes/cp1-01/original.md",
+    "source_sha256": "97167c93e24068b5548d0593b91c940f57312a5530e156ba6f1a01cf1344b357",
+    "index_path": "historico/SES-000008/transcricoes/cp1-01/indice-cp2.json",
+    "index_sha256": "6d7621ff993143df89f980a2ab653555a0e958c19774418d2737deb55129a55a"
+  },
+  "lot": {
+    "number": 1,
+    "kind": "analysis",
+    "start": 1,
+    "end": 15,
+    "previous_approval": null
+  },
+  "coverage": [
+    {
+      "position": 1,
+      "t": "T-002616",
+      "disposition": "no_occurrence",
+      "reason": "Comando de abertura, não acontecimento ficcional."
+    },
+    {
+      "position": 2,
+      "t": "T-002617",
+      "disposition": "occurrence",
+      "reason": "Marco inicial; prólogo recapitula sessões anteriores, não novos acontecimentos."
+    },
+    {
+      "position": 3,
+      "t": "T-002618",
+      "disposition": "occurrence",
+      "reason": "Decisão de seguir viagem."
+    },
+    {
+      "position": 4,
+      "t": "T-002619",
+      "disposition": "occurrence",
+      "reason": "Voo narrado."
+    },
+    {
+      "position": 5,
+      "t": "T-002620",
+      "disposition": "occurrence",
+      "reason": "Reiteração da decisão de manter rumo."
+    },
+    {
+      "position": 6,
+      "t": "T-002621",
+      "disposition": "occurrence",
+      "reason": "Continuidade narrada; nota operacional não é fato ficcional."
+    },
+    {
+      "position": 7,
+      "t": "T-002622",
+      "disposition": "no_occurrence",
+      "reason": "Pedido operacional de recuperar preparação."
+    },
+    {
+      "position": 8,
+      "t": "T-002623",
+      "disposition": "occurrence",
+      "reason": "Travessia, observação, jornada e proposta; recapitulação anterior não duplicada."
+    },
+    {
+      "position": 9,
+      "t": "T-002624",
+      "disposition": "occurrence",
+      "reason": "Decisão e manobra declarada."
+    },
+    {
+      "position": 10,
+      "t": "T-002625",
+      "disposition": "occurrence",
+      "reason": "Aproximação narrada; suspensão operacional não resolve pouso."
+    },
+    {
+      "position": 11,
+      "t": "T-002626",
+      "disposition": "no_occurrence",
+      "reason": "Pedido operacional de acesso."
+    },
+    {
+      "position": 12,
+      "t": "T-002627",
+      "disposition": "no_occurrence",
+      "reason": "Confirmação operacional, sem novo acontecimento."
+    },
+    {
+      "position": 13,
+      "t": "T-002628",
+      "disposition": "no_occurrence",
+      "reason": "Manifestação extraficcional."
+    },
+    {
+      "position": 14,
+      "t": "T-002629",
+      "disposition": "occurrence",
+      "reason": "Pouso e proposta de reconhecimento."
+    },
+    {
+      "position": 15,
+      "t": "T-002630",
+      "disposition": "occurrence",
+      "reason": "Ordem de acampamento e ação declarada; candidato pendente."
+    }
+  ],
+  "occurrences": [
+    {
+      "key": "s8-l1-marco",
+      "title": "Marco inicial da sessão",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "23 de Nightal de 1372 CV, 8h",
+      "location": "Sul da Ponte de Boareskyr",
+      "description": "Aelar em Aureon, acompanhado por Thilvara, Thorek e Tae em quatro grifos, em voo para o sul. Ninho Verde é o objetivo; nenhuma ameaça imediata identificada.",
+      "cause": "Continuidade da Sessão 7",
+      "evidence": [
+        "T-002617",
+        "T-002623"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-rumo",
+      "title": "Manutenção do rumo",
+      "category": "decisao",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV",
+      "location": "Sul da Ponte de Boareskyr",
+      "description": "Aelar determina seguir com o grupo para Ninho Verde e conserva o rumo.",
+      "cause": "Deslocamento já escolhido",
+      "evidence": [
+        "T-002618",
+        "T-002620"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-voo",
+      "title": "Prosseguimento do voo",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "23 de Nightal de 1372 CV",
+      "location": "Sul da Ponte de Boareskyr",
+      "description": "Quatro grifos prosseguem sem escalas desnecessárias; Thilvara permanece próxima de Tae e Thorek acompanha.",
+      "cause": "Decisão de deslocamento",
+      "evidence": [
+        "T-002619",
+        "T-002621"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-rio",
+      "title": "Travessia do Rio Sinuoso",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "23 de Nightal de 1372 CV",
+      "location": "Rio Sinuoso",
+      "description": "Os grifos cruzam o rio e a estrada se afasta do rumo.",
+      "cause": "Voo para Ninho Verde",
+      "evidence": [
+        "T-002623"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-figura",
+      "title": "Figura solitária avistada",
+      "category": "percepcao",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Thilvara",
+      "time": "23 de Nightal de 1372 CV, perto do meio-dia",
+      "location": "Sul da Ponte de Boareskyr",
+      "description": "Thilvara aponta uma figura solitária em terreno aberto entre moitas; não se identifica a pessoa. Grupo conserva rumo.",
+      "cause": "Observação durante voo",
+      "evidence": [
+        "T-002623"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-jornada",
+      "title": "Oito horas de voo",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "23 de Nightal de 1372 CV, cerca de 16h",
+      "location": "Elevação no trajeto para Ninho Verde",
+      "description": "Percurso narrado de aproximadamente 96 km em oito horas; prolongar voo exigiria esforço extra das montarias, sem teste ou penalidade aplicada.",
+      "cause": "Deslocamento contínuo",
+      "evidence": [
+        "T-002623"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-pouso-proposta",
+      "title": "Proposta de examinar elevação",
+      "category": "intencao",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Thorek",
+      "time": "23 de Nightal de 1372 CV, cerca de 16h",
+      "location": "Elevação no trajeto para Ninho Verde",
+      "description": "Thorek propõe examinar o alto enquanto há luz, com alternativa de buscar outro local.",
+      "cause": "Fim do período de voo",
+      "evidence": [
+        "T-002623"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-pouso-decisao",
+      "title": "Decisão de pousar",
+      "category": "decisao",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, cerca de 16h",
+      "location": "Elevação no trajeto para Ninho Verde",
+      "description": "Aelar confirma a proposta com gesto e sinaliza ao grupo para pousar.",
+      "cause": "Proposta de Thorek",
+      "evidence": [
+        "T-002624"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-aproximacao",
+      "title": "Manobra de aproximação",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "23 de Nightal de 1372 CV, cerca de 16h",
+      "location": "Elevação no trajeto para Ninho Verde",
+      "description": "Aureon descreve arco sobre a elevação; demais grifos acompanham espaçados. Resolução inicialmente suspensa.",
+      "cause": "Sinal de Aelar",
+      "evidence": [
+        "T-002624",
+        "T-002625"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-pouso",
+      "title": "Pouso concluído",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "23 de Nightal de 1372 CV, fim da tarde",
+      "location": "Elevação no trajeto para Ninho Verde",
+      "description": "Encosta suave com capim baixo e arbustos, sem obstáculos aparentes. Aureon e os demais pousam sucessivamente; Thorek e Tae desmontam, Tae afrouxa arreios, Thilvara examina arredores.",
+      "cause": "Manobra de aproximação retomada",
+      "evidence": [
+        "T-002629"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-arredores",
+      "title": "Proposta de examinar arredores",
+      "category": "intencao",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Thilvara",
+      "time": "23 de Nightal de 1372 CV, fim da tarde",
+      "location": "Elevação no trajeto para Ninho Verde",
+      "description": "Thilvara propõe examinar arredores antes de estabelecer acampamento; ainda há luz.",
+      "cause": "Pouso concluído",
+      "evidence": [
+        "T-002629"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-acampamento",
+      "title": "Ordem de montar acampamento",
+      "category": "decisao",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, fim da tarde",
+      "location": "Elevação no trajeto para Ninho Verde",
+      "description": "Aelar pede ao grupo que comece a montar acampamento enquanto reconhece arredores.",
+      "cause": "Proposta de examinar arredores",
+      "evidence": [
+        "T-002630"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l1-reconhecimento",
+      "title": "Início do reconhecimento",
+      "category": "fato",
+      "epistemic_state": "ação declarada pelo jogador; resultado pendente",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV, fim da tarde",
+      "location": "Elevação no trajeto para Ninho Verde",
+      "description": "Jogador declara que Aelar fica invisível usando seu anel e começa reconhecimento cauteloso; resolução e duração não confirmadas pelo Mestre neste lote.",
+      "cause": "Decisão de reconhecimento",
+      "evidence": [
+        "T-002630"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    }
+  ],
+  "candidates": [
+    {
+      "key": "s8-l1-invisibilidade",
+      "status": "open",
+      "description": "Verificar resolução do uso do anel e reconhecimento em lote posterior; não lançar efeito nem presumir duração ou consumo.",
+      "evidence": [
+        "T-002630"
+      ],
+      "resolution": null
+    }
+  ]
+}
