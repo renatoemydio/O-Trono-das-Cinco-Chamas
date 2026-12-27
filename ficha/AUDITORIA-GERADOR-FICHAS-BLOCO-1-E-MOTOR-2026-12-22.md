@@ -1435,3 +1435,81 @@ Cinco conformes, seis não conformes, três implementações ausentes, zero nova
 **M-025 · alta · controle incompleto da arma.** Faervian, Jogador para Faerûn PDF 122, propriedade Armazenar Magias. O Livro do Mestre PDF 228 exige execução de uma ação e liberação opcional após golpe que cause dano. No comando isolado, Abençoar Água, círculo 1, NC 1, tempo de um minuto no cadastro, foi aceita com confirmed verdadeiro. A entrada só representa nome, círculo e NC. A liberação com triggerConfirmed falso também retirou a magia. O ramo counter rejeita falso nos dois anéis de contramágica. Nos nove modelos houve descarga com verdadeiro e rejeição da reaplicação da mesma chave. Mock de disponibilidade positiva, cópia de estado, registro de atividade inerte e validação limitada a validate_contents. A interface envia verdadeiro na liberação e exibe aviso. Não se comprovou uso indevido pela interface. Distinguir atestado de mesa, advertência da §30 e validação do evento. A hipótese de conflito de capacidade com regra dupla artificial foi descartada para os nove modelos reais.
 
 **1F · Continue.** Conservar C. A lista da §44 é histórica. Acrescentar as divergências da §45 e M-025 e reclassificar M-018 sem contar novamente. Restam as demais classes, os benefícios individuais, testes de interface, persistência, duração, tesouro e reposição. Não houve modificação do motor ou da instalação.
+
+## 47. E1-F02 · L07 · habilidades por nível e ingresso cruzado
+
+Após 6613c5dc4c256fcc6ac1565f0b5e3653c515507a, mesma base. Confronto novo da coluna Especial. O leitor exigiu título da classe e sequência completa dos níveis com quatro campos numéricos, sem recalcular BBA e resistências. Localizou 132 tabelas com 1.462 linhas. As demais 45 continuam com a prova aritmética anterior e precisam de leitura específica da coluna Especial. A janela de leitura por identidade do anexo CLASSES deve se estender à página da tabela indicada abaixo.
+
+**M-026 · NC alta · concessões ausentes de features**. 35 níveis com entrada nominal ausente em cinco perfis. Foram 32 níveis internos e três últimos níveis verificados separadamente, excluindo nomes capturados da prosa seguinte. O que se prova é a lacuna do quadro de habilidades por nível lido por class_planning e project_rules. Eventual efeito codificado por outro caminho exige contraprova própria.
+
+- ref-157, Dervixe, 01 PDF 47, tabela 2–14. Dez níveis vazios. Dança nos ímpares de 1 a 5 usos, evolução de CA em 1/5/9 e movimento em 2/5/8. Faltam também maestria e lâminas no 1º, Ataque em Movimento no 3º, dança da morte no 4º, reação no 6º, aparar no 7º, dança incansável no 9º e milhares de cortes no 10º. BBA +5 estruturado, talentos e perícias em atestado. A prosa de CA deixa dúvida sobre armadura leve ao descrever concessão e perda.
+- ref-5503, Ninja, 06 PDF 22–23, tabela 1–4. Vinte níveis vazios. Proficiências conferem. Sem armadura, observar SAB, carga e escudo. Bônus de CA em 5/10/15/20. Ataque súbito nos ímpares de 1d6 a 10d6. Nos pares de 2 a 20, respectivamente, passo invisível, salto, acrobacia e esquiva, ataque fantasma, passo etéreo, acrobacia e evasão, mente, visão, esquiva maior e caminhada. Acrescentar chi e armadilhas em 1, veneno em 3/9, escalada em 7.
+- ref-62, Batedor Halfling, 01 PDF 25. Faltam evasão em 7, ataque total montado em 8 e inversão montada em 10. Os níveis 6 e 9 sem poder nessa coluna são controles negativos.
+- ref-300, Mestre da Mão Invisível, 01 PDF 81. Faltam nível de conjurador aprimorado e telecinésia versátil em 1. Voo também não consta junto da melhoria no 4º.
+- ref-4942, Arcanamaca de Suel, 05 PDF 28. Falta Magias Prolongadas no 3º e a linha do 1º omite Magias Tenazes. Progressão própria com 1 espaço inicial e 4/4/3/3/2 no 10º. Sem canal em BOOK_CASTING.
+
+**M-027 · NC alta · Ninja e Trapaceiro Arcano**. 06 PDF 23, quadro Ataque Súbito e Ataque Furtivo. A equivalência para requisitos de dados é expressa. prestigio.requirement_state, condição sneakAttack de arcane-trickster, mínimo 2d6. Com lista de talentos vazia, simulador de base_classes e níveis 1/2/3/4, classe-ladino deu falso/falso/verdadeiro/verdadeiro. classe-ref-5503 e ref-5503 deram quatro falsos cada. Os dois formatos testam a identidade, não duplicam o defeito. A fórmula soma somente ladino, assassino, algoz e trapaceiro arcano antes de procurar habilidade de nome furtivo. A falha independe da lista vazia de features. Não presume cumprimento dos demais requisitos.
+
+**ref-6233 · controle de edição.** 07 PDF 74–75. Neste exemplar tanto a tabela 2–23 quanto a prosa de conjuração indicam avanço arcano em todos os níveis. Nenhum conflito demonstrado nesse ponto. A referência a servos de Pelor no parágrafo de proficiência exige cautela. O cadastro omite Ordem em 7 e detectar pensamentos em 10. Conhecimento genérico no registro exige testar o custo de especializações distintas de arcano e planos. O atestado não explicita o templo. Acesso às magias de clérigo no 10º não concede espaços adicionais.
+
+**Fila nominal de linhas parciais.** 109 casos em 55 identidades. Em níveis anteriores ao último, após excluir a progressão de magia reconhecível e partes numéricas, o texto cadastrado normalizado é prefixo da célula e sobram ao menos quatro caracteres. Essa condição também detecta qualificadores e colunas vizinhas. Não convertê-la em 109 defeitos. Exemplo confirmado, Wu Jen 1, 05 PDF 20, talento adicional ausente junto de espírito vigilante. Examinar cada indicação contra a prosa.
+
+|ID e classe|Livro/PDF|Níveis|
+|---|---|---|
+|ref-45 · Assassino do Oculto|01/20|2, 4|
+|ref-122 · Cavaleiro do Dragão Púrpura (Guerreiro)|01/39|4|
+|ref-76 · Caçador da Floresta Sombria|01/28|4, 5, 7|
+|ref-148 · Chantre de Guerra|01/44|1|
+|ref-177 · Esmagador|01/51|1, 3|
+|ref-185 · Espião Mental|01/53|1|
+|ref-195 · Gigante Atirador|01/54|1|
+|ref-232 · Justiciar|01/64|2, 3|
+|ref-264 · Lâmina Invisível|01/71|1, 3|
+|ref-300 · Mestre da Mão Invisível|01/81|2|
+|ref-281 · Mestre do Arremesso|01/77|1|
+|ref-310 · Metamorfo de Guerra|01/84|1|
+|ref-319 · Monge Tatuado|01/86|1|
+|ref-321 · Olho de Gruumsh|01/89|1|
+|ref-19 · Samurai|01/16|11, 16|
+|ref-4928 · Acólito da Pele|05/23|1, 5|
+|ref-4942 · Arcanamaca de Suel|05/28|1|
+|ref-4957 · Discípulo da Estrela Verde|05/30|1, 2|
+|ref-4969 · Dominador|05/33|2, 6, 8|
+|ref-4977 · Espiral do Destino|05/37|4|
+|ref-4987 · Exobiólogo|05/39|1|
+|ref-5013 · Guia dos Viajantes|05/43|1|
+|ref-5019 · Iniciado dos Sete Véus|05/47|1, 2, 6|
+|ref-4916 · Mago da Guerra|05/15|1|
+|ref-5027 · Mago da Ordem Arcana|05/52|1|
+|ref-5043 · Mestre Transmogrificador|05/58|1|
+|ref-5056 · Peregrino da Canção|05/61|1, 2, 4, 5, 7|
+|ref-5070 · Punho Iluminado|05/65|1|
+|ref-5076 · Sábio Elemental|05/68|1|
+|ref-5094 · Taumaturgo|05/71|1|
+|ref-4920 · Wu Jen|05/20|1|
+|ref-5530 · Cão de Caça|06/31|2, 3, 4, 5, 6, 9|
+|ref-5565 · Exemplar|06/39|1, 2, 4, 8|
+|ref-5583 · Explorador de Masmorras|06/41|1, 3|
+|ref-5592 · Fantasma Homicida|06/44|6, 7|
+|ref-5596 · Infiltrador Noturno|06/46|1, 4, 5, 6, 7, 8, 9|
+|ref-5606 · Inquisidor da Luz|06/49|1, 2, 7|
+|ref-5618 · Ladrão Acrobata|06/55|1, 2, 3, 4|
+|ref-5624 · Lirista Fochlucano|06/59|1|
+|ref-5658 · Mestre das Feras|06/71|1, 4, 7|
+|ref-5673 · Metamorfo das Adagas Místicas|06/74|1, 2|
+|ref-5693 · Predador das Montanhas|06/84|4, 6, 8|
+|ref-5709 · Valentão|06/89|3|
+|ref-5714 · Vendaval|06/91|3|
+|ref-5728 · Virtuoso|06/98|1|
+|ref-6065 · Corruptor|07/27|3, 4, 5, 6, 8, 9|
+|ref-6078 · Devoto da Guerra|07/33|1|
+|ref-6091 · Discípulo do Vácuo|07/34|9, 12|
+|ref-6099 · Entropomante|07/37|5|
+|ref-6108 · Evangelista|07/39|1, 3|
+|ref-6140 · Geomante|07/46|2, 6|
+|ref-6167 · Libertador Sagrado|07/56|1, 4|
+|ref-6226 · Senhor das Tempestades|07/73|1, 6, 9|
+|ref-6233 · Serviçal do Arco-Íris|07/74|7|
+|ref-6032 · Shugenja|07/15|1|
+
+**Continue** por essas linhas e pelas tabelas restantes (ref-140, ref-288, ref-348, monge, dwarven-defender, thaumaturgist, mystic-theurge, ref-5031, ref-5638, ref-5647, ref-5663, ref-5683, ref-5696, ref-6056, ref-6172, ref-6026, ref-6201, ref-6237, ref-6244, ref-6036, ref-7861, ref-7863, ref-7864, ref-7866, ref-8177, ref-7867, ref-8174, ref-7865, ref-8178, ref-7868, ref-7869, ref-7870, ref-8179, ref-7871, ref-7873, ref-7874, ref-7875, ref-8168, ref-7877, ref-7878, ref-7879, ref-7880, ref-7881, ref-8181, ref-8182). Para ref-7861 aproveitar §45. Manter a distinção entre campo ausente, efeito automatizado e cobertura não comprovada. Fila de correção somente documental. Parecer C mantido.
