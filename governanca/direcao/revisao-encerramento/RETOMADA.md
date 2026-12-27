@@ -396,3 +396,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 — aceite CP6 e autorização CP7
 
 [CP06-ACEITE.md](P051/CP06-ACEITE.md) publicado e relido, commit 53ed166d8ed4e9b759aeb30e7c7e48847389fa7f, blob bbef5d6eedf25c5b96eeac013245c38530396d5e. CP7 autorizado; próxima operação delimitar conjunto e destino Drive. Sem CP8.
+
+### P051 CP7 — cópia finita verificada, para aceite
+
+[CP07.md](P051/CP07.md) publicado e relido; commit 9607a1735f7ecbc11792bed850c826c2d48f3979, blob 98e63dbadc21eda8959ff1eec7c4789576a5b705. Drive: RPG/O Trono das Cinco Chamas/Sessões/P051, arquivo `P051-CP7-EVIDENCIAS-20261227.zip`, ID `1Kf29Sw2PM5CIhGJa3kEnPhkV1Aqqbnap`. 44 documentos P051 + ZIP oficial anterior, 47 entradas; 1.333.364 bytes e SHA-256 `49c03a8bcefcdb72a11ffb36518656df4973e4934319ba0b84e80cee166db051`; download Drive integral e comparação binária exata, 817 arquivos do manifesto histórico validados. **Aguardando aceite humano CP7; CP8 não iniciado.** Sem alterações oficiais.
