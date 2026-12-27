@@ -198,3 +198,8 @@ Corte 94ad4658f941263362c3d5f32693bf7dd0478716: [registro](../../preparacao/prod
 A direção e os lotes sequenciais autorizados atualizam este registro com o estado real, data, produtos, revisão/commit recuperável, pendências, decisão e próximo passo. Em trabalho paralelo, somente o integrador altera este ponto de entrada; produtores registram em caminhos/ramificações próprios. Preservar decisões anteriores no histórico Git. Não substituir relatório de execução por promessa de trabalho.
 
 Para restaurar a central de direção em outro Chat, peça: "Retome a direção de O Trono das Cinco Chamas a partir de governanca/direcao/RETOMADA.md no GitHub. Leia os documentos vinculados, confira a revisão mais recente e me entregue apenas os prompts do próximo lote autorizado, indicando as dependências e os que podem rodar em paralelo. Não inicie a narração."
+
+
+## 27/12/2026 — Encerramento E05
+
+DEL-036/037 autorizam adoção particular, com vigência após recibo final verificado. Recuperar [índice E05](../../configuracao/operacional/PROTOCOLO-ENCERRAMENTO-E05.md), [manifesto](../MANIFESTO-ADOTADOS.md) e [recibo](revisao-encerramento/P051/RECIBO-ADOCAO.md). P051 suficiente administrativamente; validação no primeiro encerramento real autorizado. Sessão vigente, método V7.2 e ficha preservados. Comandos particulares E05 complementam o Dicionário V7.2 sem alterar seu texto; Continuidade Temporal V7.2 permanece fonte geral. Não iniciar CP1 ou CP11 por esta adoção.
