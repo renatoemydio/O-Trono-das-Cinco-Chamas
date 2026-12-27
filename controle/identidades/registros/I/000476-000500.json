@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.0",
+  "kind": "rpg.identity_shard",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "database_id": "rpg:identidades:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "prefix": "I",
+  "start": 476,
+  "end": 500,
+  "records": [
+    {
+      "ordinal": 3304,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Ocorrência",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000008/cp3/LOTE-02.md#oc-ed4d4d271de2323d0cdba5a1d7bfb6f9ff5cc41fa7de22d17da6ea95869f2a90",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-02.md#oc-ed4d4d271de2323d0cdba5a1d7bfb6f9ff5cc41fa7de22d17da6ea95869f2a90",
+        "Origem": "SES-000008 / CP3",
+        "Prova": "T-002645",
+        "Código": "I-000476",
+        "Número": "476"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/I-000476.md",
+        "path": "controle/identidades/I-000476.md"
+      },
+      "association": {
+        "session": "SES-000008",
+        "lot": 2,
+        "occurrence_key": "s8-l2-retorno",
+        "category": "fato",
+        "effect_key": null,
+        "evidence": [
+          "T-002645"
+        ]
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000008-CP3-LOTE-02",
+          "author": "Mestre",
+          "authorization": "historico/SES-000008/cp3/aceites/lote-02-autorizacao.json",
+          "expected_commit": "52813cee3d7de0f31a17fa629bd4c6ead51798fe",
+          "before": null,
+          "after": {
+            "Classe": "Ocorrência",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000008/cp3/LOTE-02.md#oc-ed4d4d271de2323d0cdba5a1d7bfb6f9ff5cc41fa7de22d17da6ea95869f2a90",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-02.md#oc-ed4d4d271de2323d0cdba5a1d7bfb6f9ff5cc41fa7de22d17da6ea95869f2a90",
+            "Origem": "SES-000008 / CP3",
+            "Prova": "T-002645",
+            "Código": "I-000476",
+            "Número": "476"
+          }
+        }
+      ]
+    }
+  ]
+}
