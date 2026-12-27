@@ -3,7 +3,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'ferramentas/testes/test_cp3_positivos.py'
+      - 'ferramentas/testes/test_cp3_*.py'
+      - 'ferramentas/cp3/**'
       - '.github/workflows/cp3-testes-positivos.yml'
 permissions:
   contents: read
@@ -19,4 +20,4 @@ jobs:
         env:
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
-          python3 -m unittest discover -s ferramentas/testes -p test_cp3_positivos.py -v
+          python3 -m unittest discover -s ferramentas/testes -p 'test_cp3_*.py' -v

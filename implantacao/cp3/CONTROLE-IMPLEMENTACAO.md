@@ -19,8 +19,8 @@ Campanha: 1f5b0631-cee3-42a1-aa4a-b7fb67453163. Repositório oficial: renatoemyd
 | 13 | 12 | Commits — preparar pacote validado sem alterar main | Concluída e aprovada |
 | 14 | 13 | Workflow — criar GitHub Actions com concorrência controlada | Concluída e aprovada |
 | 15 | 14 | Publicação — disponibilizar commits e artefatos verificáveis | Concluída e aprovada |
-| 16 | 15 | Testes positivos — casos válidos e lotes vazios | Testes positivos concluídos; aguarda aceite humano |
-| 17 | 16 | Testes negativos — rejeitar fontes e autorizações inválidas | Pendente |
+| 16 | 15 | Testes positivos — casos válidos e lotes vazios | Concluída e aprovada |
+| 17 | 16 | Testes negativos — rejeitar fontes e autorizações inválidas | Testes negativos publicados; execução pendente |
 | 18 | 17 | Testes de recuperação — conflitos, falhas e reexecução | Pendente |
 | 19 | 18 | Execução real controlada — testar e corrigir sem efeitos oficiais | Pendente |
 | 20 | 19 | Homologação — comprovar execução e prontidão do Lote 01 | Pendente |
@@ -83,3 +83,5 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - MT16 quinta bateria: execução 52184099715, job 161368198377, commit 1bb3bfbf6f0597e45b1d52c007699e98cfdfb115, quatro testes aprovados. Validador oficial: 4 e 3 registros, bundles válidos, 26 e 3 arquivos alterados exclusivamente nos checkouts sintéticos. Sexta bateria substitui simulações documentais por original, índice, registros T e atos persistentes sintéticos; apenas identidade do acionador e raiz de prova são configuradas para o ambiente isolado. Resultado pendente.
 
 - MT16 sexta bateria: commit `452b041680896dda1c6de10cb3437374a3cf0a37`, execução `52187513475`, job `161379249733`, conclusão success, 4 testes aprovados em 1,370 s, zero falhas. Orquestrador com validação documental real de fontes sintéticas e atos persistentes; identidade do acionador configurada para teste, sem prova de autoria humana real. Cenário com ocorrência: 5→6 registros, 26 arquivos, bundle final `3c5742692ec3176211eeeef77c5fce9e9059b1f2`; cenário vazio: 5→5 registros, 3 arquivos, bundle final `06ca724d0012408273431dca69617a0ae9c46d3e`. Ambos validados pelo motor oficial, sem emissão pelo validador. Testes positivos concluídos no escopo sintético; preservadas pendências operacionais anteriores, testes negativos, recuperação e homologação real reservados às etapas seguintes. Nenhuma execução da Sessão 8, identidade oficial ou efeito mecânico. MT17 não autorizada.
+
+- MT16 aprovada pelo jogador; evidência 8ec21013f94fd2daeaa6bf60cde04fb14020f1f1. MT17: bateria sintética de rejeição de hashes, revisão, campanha, acionador, cobertura, duplicidade de ocorrência, sequência e recibo com efeitos. Workflow somente leitura executa também regressão positiva. Resultado ainda não comprovado.
