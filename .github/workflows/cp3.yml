@@ -11,7 +11,7 @@ on:
         required: true
         type: string
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: cp3-preparacao
   cancel-in-progress: false
@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           fetch-depth: 0
-          persist-credentials: false
+          persist-credentials: true
       - name: Confirmar revisao remota e preparar
         env:
           CP3_REQUEST: ${{ inputs.request_path }}
@@ -38,3 +38,8 @@ jobs:
           name: pacote-cp3
           path: ${{ runner.temp }}/cp3/
           if-no-files-found: error
+      - name: Disponibilizar commit preparado sem alterar main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 ferramentas/publicar-preparado-cp3.py
