@@ -1,6 +1,6 @@
 # E05 — Publicação, contexto e persistência (definitivo candidato)
 
-**Estado:** não adotado. DEL-012, 019, 025, 026, 028, 029, 032–034. Herda [contrato comum](E05-PROTOCOLO-COMUM-DEFINITIVO.md) e [contratos CP](E05-CONTRATOS-MICROTAREFAS.md). Não substitui [publicação vigente](../../../../configuracao/operacional/PUBLICACAO-GITHUB.md) antes de ato de adoção.
+**Estado:** não adotado. **Projeto:** O Trono das Cinco Chamas [RPG] · **UUID:** 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · ramo main. DEL-012, 019, 025, 026, 028, 029, 032–034. Herda [contrato comum](E05-PROTOCOLO-COMUM-DEFINITIVO.md) e [contratos CP](E05-CONTRATOS-MICROTAREFAS.md). Não substitui [publicação vigente](../../../../configuracao/operacional/PUBLICACAO-GITHUB.md) antes de ato de adoção.
 
 ## Recuperação seletiva e prova
 N0 identidade/escopo/autorizações; N1 contrato e deliberações aplicáveis; N2 saídas e provas verificadas das dependências; N3 originais e fontes primárias estritamente necessários. Mensagens e I processadas por lotes com intervalos documentados, fronteiras causais abertas e conciliação de sobreposições; a memória da conversa nunca substitui fonte. Se retorno vazio ou lacuna, verificar alcance antes de negar. Não postular limites de contexto ou benefícios de tokens que não tenham sido medidos. Quando existir ferramenta de fatias, recuperar fatias com IDs e revisão; caso contrário, admitir carga completa pontual e subdivisão posterior. Registrar duração, bytes, operações, erros e coberturas quando observáveis, sem chamar bytes de tokens.
