@@ -774,3 +774,493 @@ Na alternativa, usou-se Chrome gerenciado com Playwright, o HTML de ensaio extra
 Nenhuma autorização de implantação decorre deste registro. Sem publicação, segunda instalação, mudança de vínculo, alteração da ficha oficial ou retroação de XP. A produção continua em r99. Se houver autorização posterior de entrega, reconferir produção, main, ramo, fonte e distribuição antes de qualquer atualização. Preservar alterações supervenientes e não tratar a candidata como publicada.
 
 **Controle documental:** causa `homologacao-xp-r100-c4ae1dc9de2f`. O preparador de documentos operacionais no corte acima recusou o diretório técnico `ficha/` como proprietário não incluído em sua lista. Não se alterou o instrumento nem se deslocou o documento. Registro técnico no arquivo de auditoria já existente, autorizado diretamente, com comparação do original, revisão-pai, alteração unitária e releitura pelo conector. Sem efeito mecânico, recibo de jogo ou mudança de governança.
+
+## 38. Conferência documental complementar — 27/12/2026, recuperação do GitHub e leitura visual das tabelas
+
+**Escopo e causa:** pedido expresso de complementar a etapa 1, preservando as comparações de §33.3 e o histórico de §§33–37. Atividade **somente documental**, sem alteração do motor, publicação, campanha ou ficha. Esta seção foi integrada ao proprietário documental preexistente. São conservados os 177 IDs de §33.8, incluindo 31 classes básicas/PdM e 146 de prestígio; 1.884 pares classe–nível previamente calculados, 5.652 resistências e as 579 entradas de talentos anteriormente percorridas. Repetir esses testes não era necessário para localizar lacunas de leitura.
+
+### 38.1 Identidade da base e limites de autorização
+
+GitHub autenticado em `renatoemydio`; repositório documental `renatoemydio/O-Trono-das-Cinco-Chamas`, ramo `main`, e código em `renatoemydio/Gerador-de-Campanha`, `main`, HEAD observado `ea66fa73522a06647e676f69004dc1e9d9275c23`. Manifesto `integracoes/ficha-2.0/BASE-COLECAO.json`: versão 44, revisão 99, projeto `appgprj_6b12f3b1c5b081919b2becf8804d763f`, impressão digital `5f35dac1ed60aa642b0a0e3f3f85efa363ce838f76ce66993103fb2df676cbce`. Uma **leitura nova de `identificar_instalacao_ficha`** devolveu a mesma instalação, URL, revisão 99 e impressão digital. A conferência completa da implantação via Sites, navegador e `--verificar-publicacao`, que depende de recibos de produção novos, não foi executada nesta conferência: **identidade do código de origem corroborada, não transformar isso em homologação independente de publicação**. A candidata r100 da §37 permanece distinta, não publicada.
+
+No acervo de código vigente, os proprietários documentais dos perfis consultados são `classes_basicas.json` (13 entradas), `complementos.json` (18 básicas e 130 prestígios) e `prestigio.json` (16 prestígios); juntos, 177 identidades. Na extração de fichas/fontes, os nomes são associados exclusivamente ao ID — homônimos e variantes de tradução não se fundem.
+
+### 38.2 Censo das pendências originais e localização das páginas
+
+Da matriz original de §33.8 foram reconstruídas as **39 tabelas incompletas**: 405 níveis naquelas tabelas, 50 correspondências textuais históricas e **355 posições sem sequência inequívoca** na janela original. Distribuição: Guerreiro 3; Mestre 5; Arcano 1; Aventureiro 1; Divino 4; Jogador para Faerûn 25. As 25 de Faerûn envolvem **205 posições originais pendentes**, não 205 defeitos mecânicos.
+
+A coluna `reconhecidas/níveis` a seguir é do leitor textual anterior, **não da inspeção visual atual**. A coluna `PDF` é o número físico da página do exemplar carregado, **não necessariamente o número impresso nem a página genérica registrada no catálogo**. Foram abertas e renderizadas as páginas originais indicadas; cada uma contém a respectiva tabela. A sequência foi cotejada visualmente contra o perfil do código para BBA, Fortitude, Reflexos e Vontade, distinguindo a primeira parcela de ataques iterativos. As tabelas contêm todos os níveis de cada classe. O exame dessas quatro colunas mostrou correspondência com os perfis de cálculo cadastrados nas 39 tabelas **no escopo aritmético dessas colunas**; isso não homologa poderes, DV, requisitos, perícias, conjugação, bônus condicionais, exceções nem efeitos.
+
+| Livro | Classe (ID) | PDF físico / tabela | Texto anterior | Perfil no código (BBA; boas resistências) | Situação atual das quatro colunas |
+|---|---|---|---:|---|---|
+| Livro Completo do Guerreiro | Batedor Halfling (`ref-62`) | 25 | 0/10 | bom; R | Correspondência visual, níveis 1–10 |
+| Livro Completo do Guerreiro | Mestre Bêbado (`ref-288`) | 79 | 2/10 | medio; F+R | Correspondência visual, níveis 1–10 |
+| Livro Completo do Guerreiro | Trovador da Espada (`ref-348`) | 95 | 2/10 | bom; R+V | Correspondência visual, níveis 1–10 |
+| Livro do Mestre 3.5 | Adepto (`ref-2383`) | 111 | 2/20 | ruim; V | Correspondência visual, níveis 1–20 |
+| Livro do Mestre 3.5 | Aristocrata (`ref-2387`) | 112 | 0/20 | medio; V | Correspondência visual, níveis 1–20 |
+| Livro do Mestre 3.5 | Combatente (`combatente`) | 113 | 15/20 | bom; F | Correspondência visual, níveis 1–20 |
+| Livro do Mestre 3.5 | Discípulo do Dragão (`dragon-disciple`) | 192 | 4/10 | medio; F+V | Correspondência visual, níveis 1–10 |
+| Livro do Mestre 3.5 | Plebeu (`ref-2393`) | 113 | 0/20 | ruim; nenhuma | Correspondência visual, níveis 1–20 |
+| Livro Completo do Arcano | Mago Selvagem (`ref-5031`) | 53 | 1/10 | ruim; R | Correspondência visual, níveis 1–10 |
+| Livro Completo do Aventureiro | Ladrão Arcano (`ref-5488`) | 18 | 0/20 | medio; V | Correspondência visual, níveis 1–20 |
+| Livro Completo do Divino | Contemplativo (`ref-6056`) | 25 | 2/10 | ruim; V | Correspondência visual, níveis 1–10 |
+| Livro Completo do Divino | Oráculo Divino (`ref-6172`) | 59 | 4/10 | ruim; V | Correspondência visual, níveis 1–10 |
+| Livro Completo do Divino | Punho Sagrado (`ref-6201`) | 65 | 9/10 | bom; F+R | Correspondência visual, níveis 1–10 |
+| Livro Completo do Divino | Xamã Espiritual (`ref-6036`) | 19 | 9/20 | medio; F+V | Correspondência visual, níveis 1–20 |
+| Livro do Jogador para Faerûn | Adepto das Sombras (`ref-7861`) | 49 | 0/10 | ruim; V | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Agente Divino (`ref-7863`) | 51 | 0/5 | medio; R+V | Correspondência visual, níveis 1–5 |
+| Livro do Jogador para Faerûn | Agente Harpista (`ref-7864`) | 52 | 0/5 | medio; V | Correspondência visual, níveis 1–5 |
+| Livro do Jogador para Faerûn | Campeão Divino (`ref-7866`) | 54 | 0/5 | bom; F | Correspondência visual, níveis 1–5 |
+| Livro do Jogador para Faerûn | Campeão Martirizado de Ilmater (`ref-8177`) | 181 | 0/10 | medio; R | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Cavaleiro do Dragão Púrpura (`ref-7867`) | 57 | 0/5 | bom; F | Correspondência visual, níveis 1–5 |
+| Livro do Jogador para Faerûn | Caçador do Sangue Negro (`ref-8174`) | 179 | 0/10 | medio; F+R | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Caçador do Shaar (`ref-7865`) | 53 | 0/10 | bom; F+R | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Celebrante de Sharess (`ref-8178`) | 183 | 0/10 | ruim; V | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Conjurador de Runas (`ref-7868`) | 58 | 0/10 | medio; F+V | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Devoto Arcano (`ref-7869`) | 59 | 0/5 | ruim; V | Correspondência visual, níveis 1–5 |
+| Livro do Jogador para Faerûn | Discípulo Divino (`ref-7870`) | 60 | 0/5 | medio; F+V | Correspondência visual, níveis 1–5 |
+| Livro do Jogador para Faerûn | Donzela da Dor (`ref-8179`) | 185 | 0/10 | medio; R | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Encantatriz (`ref-7871`) | 63 | 0/10 | ruim; V | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Guarda Mágico de Lua Argêntea (`ref-7873`) | 66 | 0/5 | ruim; V | Correspondência visual, níveis 1–5 |
+| Livro do Jogador para Faerûn | Guardião das Tumbas de Evereska (`ref-7874`) | 68 | 0/5 | medio; R+V | Correspondência visual, níveis 1–5 |
+| Livro do Jogador para Faerûn | Hathran (`ref-7875`) | 70 | 0/10 | medio; F+V | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Ladrão Infiltrador (`ref-8168`) | 176 | 0/10 | ruim; V | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Ladrão das Sombras de Amn (`ref-7877`) | 72 | 0/5 | medio; R | Correspondência visual, níveis 1–5 |
+| Livro do Jogador para Faerûn | Martelo de Moradin (`ref-7878`) | 74 | 0/10 | bom; F+V | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Monge da Morte Ampla (`ref-7879`) | 75 | 0/10 | medio; R+V | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Olho de Hórus-Re (`ref-7880`) | 77 | 0/10 | medio; V | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Senhor da Alvorada de Lathander (`ref-7881`) | 79 | 0/10 | medio; F+V | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Supra-Harpista (`ref-8181`) | 188 | 0/10 | medio; R | Correspondência visual, níveis 1–10 |
+| Livro do Jogador para Faerûn | Yathrinshee (`ref-8182`) | 190 | 0/10 | ruim; V | Correspondência visual, níveis 1–10 |
+
+**Registro de proveniência:** as referências físicas por tabela, inclusive o deslocamento impresso↔PDF (por exemplo, Livro do Mestre, tabela do Discípulo do Dragão, fólio 188 no PDF físico 192), decorrem da leitura das páginas renderizadas dos exemplares anexados ao Projeto. No Guerreiro, Trovador da Espada aparece no PDF 95, apesar do apontamento de origem próximo a 94; no Aventureiro, Ladrão Arcano no PDF 18, embora seu perfil aponte para a descrição iniciada no PDF 13. Esta divergência é **de localização e extração**, não de ficha.
+
+### 38.3 Matriz de posições, fórmula e estado probatório
+
+Para permitir inspeção de cada célula sem repetir a execução antiga, abaixo estão as quatro posições numéricas **de cada um dos 405 níveis das 39 tabelas incompletas**, lidas no documento em relação ao perfil auditado. Uma célula de BBA apresenta o **primeiro valor do ataque**: a existência de ataques iterativos não modifica o BBA usado para a correspondência. Nível `n`: BBA bom `n`, médio `⌊3n/4⌋`, ruim `⌊n/2⌋`; resistência boa `2+⌊n/2⌋` e ruim `⌊n/3⌋`. A verificação aritmética por padrão **não substitui** leitura da tabela original para escolher qual progressão é aplicável — a escolha do perfil foi comparada na página nomeada em §38.2.
+
+Para classes que tinham `0/N`, as posições inteiras de 1 a N eram originalmente faltantes, e a conferência visual permite identificá-las. Para as demais, o relatório anterior preserva apenas a quantidade `k/N` de níveis textualmente reconhecidos; **não preserva a lista de quais `k` níveis foram reconhecidos**. Por isso a matriz abaixo não atribui retroativamente a determinados níveis um êxito de extração histórico. A melhoria documental é a identificação de **todas as linhas por nível e dos quatro valores visuais correspondentes**, não a reescrita do resultado bruto anterior.
+
+| Fonte/ID | Nível (linha) | BBA (primeiro ataque) | Fortitude | Reflexos | Vontade | Página física | Estado |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 01/`ref-62` | 1 | +1 | +0 | +2 | +0 | 25 | Visual compatível¹ |
+| 01/`ref-62` | 2 | +2 | +0 | +3 | +0 | 25 | Visual compatível¹ |
+| 01/`ref-62` | 3 | +3 | +1 | +3 | +1 | 25 | Visual compatível¹ |
+| 01/`ref-62` | 4 | +4 | +1 | +4 | +1 | 25 | Visual compatível¹ |
+| 01/`ref-62` | 5 | +5 | +1 | +4 | +1 | 25 | Visual compatível¹ |
+| 01/`ref-62` | 6 | +6 | +2 | +5 | +2 | 25 | Visual compatível¹ |
+| 01/`ref-62` | 7 | +7 | +2 | +5 | +2 | 25 | Visual compatível¹ |
+| 01/`ref-62` | 8 | +8 | +2 | +6 | +2 | 25 | Visual compatível¹ |
+| 01/`ref-62` | 9 | +9 | +3 | +6 | +3 | 25 | Visual compatível¹ |
+| 01/`ref-62` | 10 | +10 | +3 | +7 | +3 | 25 | Visual compatível¹ |
+| 01/`ref-288` | 1 | +0 | +2 | +2 | +0 | 79 | Visual compatível¹ |
+| 01/`ref-288` | 2 | +1 | +3 | +3 | +0 | 79 | Visual compatível¹ |
+| 01/`ref-288` | 3 | +2 | +3 | +3 | +1 | 79 | Visual compatível¹ |
+| 01/`ref-288` | 4 | +3 | +4 | +4 | +1 | 79 | Visual compatível¹ |
+| 01/`ref-288` | 5 | +3 | +4 | +4 | +1 | 79 | Visual compatível¹ |
+| 01/`ref-288` | 6 | +4 | +5 | +5 | +2 | 79 | Visual compatível¹ |
+| 01/`ref-288` | 7 | +5 | +5 | +5 | +2 | 79 | Visual compatível¹ |
+| 01/`ref-288` | 8 | +6 | +6 | +6 | +2 | 79 | Visual compatível¹ |
+| 01/`ref-288` | 9 | +6 | +6 | +6 | +3 | 79 | Visual compatível¹ |
+| 01/`ref-288` | 10 | +7 | +7 | +7 | +3 | 79 | Visual compatível¹ |
+| 01/`ref-348` | 1 | +1 | +0 | +2 | +2 | 95 | Visual compatível¹ |
+| 01/`ref-348` | 2 | +2 | +0 | +3 | +3 | 95 | Visual compatível¹ |
+| 01/`ref-348` | 3 | +3 | +1 | +3 | +3 | 95 | Visual compatível¹ |
+| 01/`ref-348` | 4 | +4 | +1 | +4 | +4 | 95 | Visual compatível¹ |
+| 01/`ref-348` | 5 | +5 | +1 | +4 | +4 | 95 | Visual compatível¹ |
+| 01/`ref-348` | 6 | +6 | +2 | +5 | +5 | 95 | Visual compatível¹ |
+| 01/`ref-348` | 7 | +7 | +2 | +5 | +5 | 95 | Visual compatível¹ |
+| 01/`ref-348` | 8 | +8 | +2 | +6 | +6 | 95 | Visual compatível¹ |
+| 01/`ref-348` | 9 | +9 | +3 | +6 | +6 | 95 | Visual compatível¹ |
+| 01/`ref-348` | 10 | +10 | +3 | +7 | +7 | 95 | Visual compatível¹ |
+| 03/`ref-2383` | 1 | +0 | +0 | +0 | +2 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 2 | +1 | +0 | +0 | +3 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 3 | +1 | +1 | +1 | +3 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 4 | +2 | +1 | +1 | +4 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 5 | +2 | +1 | +1 | +4 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 6 | +3 | +2 | +2 | +5 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 7 | +3 | +2 | +2 | +5 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 8 | +4 | +2 | +2 | +6 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 9 | +4 | +3 | +3 | +6 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 10 | +5 | +3 | +3 | +7 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 11 | +5 | +3 | +3 | +7 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 12 | +6 | +4 | +4 | +8 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 13 | +6 | +4 | +4 | +8 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 14 | +7 | +4 | +4 | +9 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 15 | +7 | +5 | +5 | +9 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 16 | +8 | +5 | +5 | +10 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 17 | +8 | +5 | +5 | +10 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 18 | +9 | +6 | +6 | +11 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 19 | +9 | +6 | +6 | +11 | 111 | Visual compatível¹ |
+| 03/`ref-2383` | 20 | +10 | +6 | +6 | +12 | 111 | Visual compatível¹ |
+| 03/`ref-2387` | 1 | +0 | +0 | +0 | +2 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 2 | +1 | +0 | +0 | +3 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 3 | +2 | +1 | +1 | +3 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 4 | +3 | +1 | +1 | +4 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 5 | +3 | +1 | +1 | +4 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 6 | +4 | +2 | +2 | +5 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 7 | +5 | +2 | +2 | +5 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 8 | +6 | +2 | +2 | +6 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 9 | +6 | +3 | +3 | +6 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 10 | +7 | +3 | +3 | +7 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 11 | +8 | +3 | +3 | +7 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 12 | +9 | +4 | +4 | +8 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 13 | +9 | +4 | +4 | +8 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 14 | +10 | +4 | +4 | +9 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 15 | +11 | +5 | +5 | +9 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 16 | +12 | +5 | +5 | +10 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 17 | +12 | +5 | +5 | +10 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 18 | +13 | +6 | +6 | +11 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 19 | +14 | +6 | +6 | +11 | 112 | Visual compatível¹ |
+| 03/`ref-2387` | 20 | +15 | +6 | +6 | +12 | 112 | Visual compatível¹ |
+| 03/`combatente` | 1 | +1 | +2 | +0 | +0 | 113 | Visual compatível¹ |
+| 03/`combatente` | 2 | +2 | +3 | +0 | +0 | 113 | Visual compatível¹ |
+| 03/`combatente` | 3 | +3 | +3 | +1 | +1 | 113 | Visual compatível¹ |
+| 03/`combatente` | 4 | +4 | +4 | +1 | +1 | 113 | Visual compatível¹ |
+| 03/`combatente` | 5 | +5 | +4 | +1 | +1 | 113 | Visual compatível¹ |
+| 03/`combatente` | 6 | +6 | +5 | +2 | +2 | 113 | Visual compatível¹ |
+| 03/`combatente` | 7 | +7 | +5 | +2 | +2 | 113 | Visual compatível¹ |
+| 03/`combatente` | 8 | +8 | +6 | +2 | +2 | 113 | Visual compatível¹ |
+| 03/`combatente` | 9 | +9 | +6 | +3 | +3 | 113 | Visual compatível¹ |
+| 03/`combatente` | 10 | +10 | +7 | +3 | +3 | 113 | Visual compatível¹ |
+| 03/`combatente` | 11 | +11 | +7 | +3 | +3 | 113 | Visual compatível¹ |
+| 03/`combatente` | 12 | +12 | +8 | +4 | +4 | 113 | Visual compatível¹ |
+| 03/`combatente` | 13 | +13 | +8 | +4 | +4 | 113 | Visual compatível¹ |
+| 03/`combatente` | 14 | +14 | +9 | +4 | +4 | 113 | Visual compatível¹ |
+| 03/`combatente` | 15 | +15 | +9 | +5 | +5 | 113 | Visual compatível¹ |
+| 03/`combatente` | 16 | +16 | +10 | +5 | +5 | 113 | Visual compatível¹ |
+| 03/`combatente` | 17 | +17 | +10 | +5 | +5 | 113 | Visual compatível¹ |
+| 03/`combatente` | 18 | +18 | +11 | +6 | +6 | 113 | Visual compatível¹ |
+| 03/`combatente` | 19 | +19 | +11 | +6 | +6 | 113 | Visual compatível¹ |
+| 03/`combatente` | 20 | +20 | +12 | +6 | +6 | 113 | Visual compatível¹ |
+| 03/`dragon-disciple` | 1 | +0 | +2 | +0 | +2 | 192 | Visual compatível¹ |
+| 03/`dragon-disciple` | 2 | +1 | +3 | +0 | +3 | 192 | Visual compatível¹ |
+| 03/`dragon-disciple` | 3 | +2 | +3 | +1 | +3 | 192 | Visual compatível¹ |
+| 03/`dragon-disciple` | 4 | +3 | +4 | +1 | +4 | 192 | Visual compatível¹ |
+| 03/`dragon-disciple` | 5 | +3 | +4 | +1 | +4 | 192 | Visual compatível¹ |
+| 03/`dragon-disciple` | 6 | +4 | +5 | +2 | +5 | 192 | Visual compatível¹ |
+| 03/`dragon-disciple` | 7 | +5 | +5 | +2 | +5 | 192 | Visual compatível¹ |
+| 03/`dragon-disciple` | 8 | +6 | +6 | +2 | +6 | 192 | Visual compatível¹ |
+| 03/`dragon-disciple` | 9 | +6 | +6 | +3 | +6 | 192 | Visual compatível¹ |
+| 03/`dragon-disciple` | 10 | +7 | +7 | +3 | +7 | 192 | Visual compatível¹ |
+| 03/`ref-2393` | 1 | +0 | +0 | +0 | +0 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 2 | +1 | +0 | +0 | +0 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 3 | +1 | +1 | +1 | +1 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 4 | +2 | +1 | +1 | +1 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 5 | +2 | +1 | +1 | +1 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 6 | +3 | +2 | +2 | +2 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 7 | +3 | +2 | +2 | +2 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 8 | +4 | +2 | +2 | +2 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 9 | +4 | +3 | +3 | +3 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 10 | +5 | +3 | +3 | +3 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 11 | +5 | +3 | +3 | +3 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 12 | +6 | +4 | +4 | +4 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 13 | +6 | +4 | +4 | +4 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 14 | +7 | +4 | +4 | +4 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 15 | +7 | +5 | +5 | +5 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 16 | +8 | +5 | +5 | +5 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 17 | +8 | +5 | +5 | +5 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 18 | +9 | +6 | +6 | +6 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 19 | +9 | +6 | +6 | +6 | 113 | Visual compatível¹ |
+| 03/`ref-2393` | 20 | +10 | +6 | +6 | +6 | 113 | Visual compatível¹ |
+| 05/`ref-5031` | 1 | +0 | +0 | +2 | +0 | 53 | Visual compatível¹ |
+| 05/`ref-5031` | 2 | +1 | +0 | +3 | +0 | 53 | Visual compatível¹ |
+| 05/`ref-5031` | 3 | +1 | +1 | +3 | +1 | 53 | Visual compatível¹ |
+| 05/`ref-5031` | 4 | +2 | +1 | +4 | +1 | 53 | Visual compatível¹ |
+| 05/`ref-5031` | 5 | +2 | +1 | +4 | +1 | 53 | Visual compatível¹ |
+| 05/`ref-5031` | 6 | +3 | +2 | +5 | +2 | 53 | Visual compatível¹ |
+| 05/`ref-5031` | 7 | +3 | +2 | +5 | +2 | 53 | Visual compatível¹ |
+| 05/`ref-5031` | 8 | +4 | +2 | +6 | +2 | 53 | Visual compatível¹ |
+| 05/`ref-5031` | 9 | +4 | +3 | +6 | +3 | 53 | Visual compatível¹ |
+| 05/`ref-5031` | 10 | +5 | +3 | +7 | +3 | 53 | Visual compatível¹ |
+| 06/`ref-5488` | 1 | +0 | +0 | +0 | +2 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 2 | +1 | +0 | +0 | +3 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 3 | +2 | +1 | +1 | +3 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 4 | +3 | +1 | +1 | +4 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 5 | +3 | +1 | +1 | +4 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 6 | +4 | +2 | +2 | +5 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 7 | +5 | +2 | +2 | +5 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 8 | +6 | +2 | +2 | +6 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 9 | +6 | +3 | +3 | +6 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 10 | +7 | +3 | +3 | +7 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 11 | +8 | +3 | +3 | +7 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 12 | +9 | +4 | +4 | +8 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 13 | +9 | +4 | +4 | +8 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 14 | +10 | +4 | +4 | +9 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 15 | +11 | +5 | +5 | +9 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 16 | +12 | +5 | +5 | +10 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 17 | +12 | +5 | +5 | +10 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 18 | +13 | +6 | +6 | +11 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 19 | +14 | +6 | +6 | +11 | 18 | Visual compatível¹ |
+| 06/`ref-5488` | 20 | +15 | +6 | +6 | +12 | 18 | Visual compatível¹ |
+| 07/`ref-6056` | 1 | +0 | +0 | +0 | +2 | 25 | Visual compatível¹ |
+| 07/`ref-6056` | 2 | +1 | +0 | +0 | +3 | 25 | Visual compatível¹ |
+| 07/`ref-6056` | 3 | +1 | +1 | +1 | +3 | 25 | Visual compatível¹ |
+| 07/`ref-6056` | 4 | +2 | +1 | +1 | +4 | 25 | Visual compatível¹ |
+| 07/`ref-6056` | 5 | +2 | +1 | +1 | +4 | 25 | Visual compatível¹ |
+| 07/`ref-6056` | 6 | +3 | +2 | +2 | +5 | 25 | Visual compatível¹ |
+| 07/`ref-6056` | 7 | +3 | +2 | +2 | +5 | 25 | Visual compatível¹ |
+| 07/`ref-6056` | 8 | +4 | +2 | +2 | +6 | 25 | Visual compatível¹ |
+| 07/`ref-6056` | 9 | +4 | +3 | +3 | +6 | 25 | Visual compatível¹ |
+| 07/`ref-6056` | 10 | +5 | +3 | +3 | +7 | 25 | Visual compatível¹ |
+| 07/`ref-6172` | 1 | +0 | +0 | +0 | +2 | 59 | Visual compatível¹ |
+| 07/`ref-6172` | 2 | +1 | +0 | +0 | +3 | 59 | Visual compatível¹ |
+| 07/`ref-6172` | 3 | +1 | +1 | +1 | +3 | 59 | Visual compatível¹ |
+| 07/`ref-6172` | 4 | +2 | +1 | +1 | +4 | 59 | Visual compatível¹ |
+| 07/`ref-6172` | 5 | +2 | +1 | +1 | +4 | 59 | Visual compatível¹ |
+| 07/`ref-6172` | 6 | +3 | +2 | +2 | +5 | 59 | Visual compatível¹ |
+| 07/`ref-6172` | 7 | +3 | +2 | +2 | +5 | 59 | Visual compatível¹ |
+| 07/`ref-6172` | 8 | +4 | +2 | +2 | +6 | 59 | Visual compatível¹ |
+| 07/`ref-6172` | 9 | +4 | +3 | +3 | +6 | 59 | Visual compatível¹ |
+| 07/`ref-6172` | 10 | +5 | +3 | +3 | +7 | 59 | Visual compatível¹ |
+| 07/`ref-6201` | 1 | +1 | +2 | +2 | +0 | 65 | Visual compatível¹ |
+| 07/`ref-6201` | 2 | +2 | +3 | +3 | +0 | 65 | Visual compatível¹ |
+| 07/`ref-6201` | 3 | +3 | +3 | +3 | +1 | 65 | Visual compatível¹ |
+| 07/`ref-6201` | 4 | +4 | +4 | +4 | +1 | 65 | Visual compatível¹ |
+| 07/`ref-6201` | 5 | +5 | +4 | +4 | +1 | 65 | Visual compatível¹ |
+| 07/`ref-6201` | 6 | +6 | +5 | +5 | +2 | 65 | Visual compatível¹ |
+| 07/`ref-6201` | 7 | +7 | +5 | +5 | +2 | 65 | Visual compatível¹ |
+| 07/`ref-6201` | 8 | +8 | +6 | +6 | +2 | 65 | Visual compatível¹ |
+| 07/`ref-6201` | 9 | +9 | +6 | +6 | +3 | 65 | Visual compatível¹ |
+| 07/`ref-6201` | 10 | +10 | +7 | +7 | +3 | 65 | Visual compatível¹ |
+| 07/`ref-6036` | 1 | +0 | +2 | +0 | +2 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 2 | +1 | +3 | +0 | +3 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 3 | +2 | +3 | +1 | +3 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 4 | +3 | +4 | +1 | +4 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 5 | +3 | +4 | +1 | +4 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 6 | +4 | +5 | +2 | +5 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 7 | +5 | +5 | +2 | +5 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 8 | +6 | +6 | +2 | +6 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 9 | +6 | +6 | +3 | +6 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 10 | +7 | +7 | +3 | +7 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 11 | +8 | +7 | +3 | +7 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 12 | +9 | +8 | +4 | +8 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 13 | +9 | +8 | +4 | +8 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 14 | +10 | +9 | +4 | +9 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 15 | +11 | +9 | +5 | +9 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 16 | +12 | +10 | +5 | +10 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 17 | +12 | +10 | +5 | +10 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 18 | +13 | +11 | +6 | +11 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 19 | +14 | +11 | +6 | +11 | 19 | Visual compatível¹ |
+| 07/`ref-6036` | 20 | +15 | +12 | +6 | +12 | 19 | Visual compatível¹ |
+| 10/`ref-7861` | 1 | +0 | +0 | +0 | +2 | 49 | Visual compatível¹ |
+| 10/`ref-7861` | 2 | +1 | +0 | +0 | +3 | 49 | Visual compatível¹ |
+| 10/`ref-7861` | 3 | +1 | +1 | +1 | +3 | 49 | Visual compatível¹ |
+| 10/`ref-7861` | 4 | +2 | +1 | +1 | +4 | 49 | Visual compatível¹ |
+| 10/`ref-7861` | 5 | +2 | +1 | +1 | +4 | 49 | Visual compatível¹ |
+| 10/`ref-7861` | 6 | +3 | +2 | +2 | +5 | 49 | Visual compatível¹ |
+| 10/`ref-7861` | 7 | +3 | +2 | +2 | +5 | 49 | Visual compatível¹ |
+| 10/`ref-7861` | 8 | +4 | +2 | +2 | +6 | 49 | Visual compatível¹ |
+| 10/`ref-7861` | 9 | +4 | +3 | +3 | +6 | 49 | Visual compatível¹ |
+| 10/`ref-7861` | 10 | +5 | +3 | +3 | +7 | 49 | Visual compatível¹ |
+| 10/`ref-7863` | 1 | +0 | +0 | +2 | +2 | 51 | Visual compatível¹ |
+| 10/`ref-7863` | 2 | +1 | +0 | +3 | +3 | 51 | Visual compatível¹ |
+| 10/`ref-7863` | 3 | +2 | +1 | +3 | +3 | 51 | Visual compatível¹ |
+| 10/`ref-7863` | 4 | +3 | +1 | +4 | +4 | 51 | Visual compatível¹ |
+| 10/`ref-7863` | 5 | +3 | +1 | +4 | +4 | 51 | Visual compatível¹ |
+| 10/`ref-7864` | 1 | +0 | +0 | +0 | +2 | 52 | Visual compatível¹ |
+| 10/`ref-7864` | 2 | +1 | +0 | +0 | +3 | 52 | Visual compatível¹ |
+| 10/`ref-7864` | 3 | +2 | +1 | +1 | +3 | 52 | Visual compatível¹ |
+| 10/`ref-7864` | 4 | +3 | +1 | +1 | +4 | 52 | Visual compatível¹ |
+| 10/`ref-7864` | 5 | +3 | +1 | +1 | +4 | 52 | Visual compatível¹ |
+| 10/`ref-7866` | 1 | +1 | +2 | +0 | +0 | 54 | Visual compatível¹ |
+| 10/`ref-7866` | 2 | +2 | +3 | +0 | +0 | 54 | Visual compatível¹ |
+| 10/`ref-7866` | 3 | +3 | +3 | +1 | +1 | 54 | Visual compatível¹ |
+| 10/`ref-7866` | 4 | +4 | +4 | +1 | +1 | 54 | Visual compatível¹ |
+| 10/`ref-7866` | 5 | +5 | +4 | +1 | +1 | 54 | Visual compatível¹ |
+| 10/`ref-8177` | 1 | +0 | +0 | +2 | +0 | 181 | Visual compatível¹ |
+| 10/`ref-8177` | 2 | +1 | +0 | +3 | +0 | 181 | Visual compatível¹ |
+| 10/`ref-8177` | 3 | +2 | +1 | +3 | +1 | 181 | Visual compatível¹ |
+| 10/`ref-8177` | 4 | +3 | +1 | +4 | +1 | 181 | Visual compatível¹ |
+| 10/`ref-8177` | 5 | +3 | +1 | +4 | +1 | 181 | Visual compatível¹ |
+| 10/`ref-8177` | 6 | +4 | +2 | +5 | +2 | 181 | Visual compatível¹ |
+| 10/`ref-8177` | 7 | +5 | +2 | +5 | +2 | 181 | Visual compatível¹ |
+| 10/`ref-8177` | 8 | +6 | +2 | +6 | +2 | 181 | Visual compatível¹ |
+| 10/`ref-8177` | 9 | +6 | +3 | +6 | +3 | 181 | Visual compatível¹ |
+| 10/`ref-8177` | 10 | +7 | +3 | +7 | +3 | 181 | Visual compatível¹ |
+| 10/`ref-7867` | 1 | +1 | +2 | +0 | +0 | 57 | Visual compatível¹ |
+| 10/`ref-7867` | 2 | +2 | +3 | +0 | +0 | 57 | Visual compatível¹ |
+| 10/`ref-7867` | 3 | +3 | +3 | +1 | +1 | 57 | Visual compatível¹ |
+| 10/`ref-7867` | 4 | +4 | +4 | +1 | +1 | 57 | Visual compatível¹ |
+| 10/`ref-7867` | 5 | +5 | +4 | +1 | +1 | 57 | Visual compatível¹ |
+| 10/`ref-8174` | 1 | +0 | +2 | +2 | +0 | 179 | Visual compatível¹ |
+| 10/`ref-8174` | 2 | +1 | +3 | +3 | +0 | 179 | Visual compatível¹ |
+| 10/`ref-8174` | 3 | +2 | +3 | +3 | +1 | 179 | Visual compatível¹ |
+| 10/`ref-8174` | 4 | +3 | +4 | +4 | +1 | 179 | Visual compatível¹ |
+| 10/`ref-8174` | 5 | +3 | +4 | +4 | +1 | 179 | Visual compatível¹ |
+| 10/`ref-8174` | 6 | +4 | +5 | +5 | +2 | 179 | Visual compatível¹ |
+| 10/`ref-8174` | 7 | +5 | +5 | +5 | +2 | 179 | Visual compatível¹ |
+| 10/`ref-8174` | 8 | +6 | +6 | +6 | +2 | 179 | Visual compatível¹ |
+| 10/`ref-8174` | 9 | +6 | +6 | +6 | +3 | 179 | Visual compatível¹ |
+| 10/`ref-8174` | 10 | +7 | +7 | +7 | +3 | 179 | Visual compatível¹ |
+| 10/`ref-7865` | 1 | +1 | +2 | +2 | +0 | 53 | Visual compatível¹ |
+| 10/`ref-7865` | 2 | +2 | +3 | +3 | +0 | 53 | Visual compatível¹ |
+| 10/`ref-7865` | 3 | +3 | +3 | +3 | +1 | 53 | Visual compatível¹ |
+| 10/`ref-7865` | 4 | +4 | +4 | +4 | +1 | 53 | Visual compatível¹ |
+| 10/`ref-7865` | 5 | +5 | +4 | +4 | +1 | 53 | Visual compatível¹ |
+| 10/`ref-7865` | 6 | +6 | +5 | +5 | +2 | 53 | Visual compatível¹ |
+| 10/`ref-7865` | 7 | +7 | +5 | +5 | +2 | 53 | Visual compatível¹ |
+| 10/`ref-7865` | 8 | +8 | +6 | +6 | +2 | 53 | Visual compatível¹ |
+| 10/`ref-7865` | 9 | +9 | +6 | +6 | +3 | 53 | Visual compatível¹ |
+| 10/`ref-7865` | 10 | +10 | +7 | +7 | +3 | 53 | Visual compatível¹ |
+| 10/`ref-8178` | 1 | +0 | +0 | +0 | +2 | 183 | Visual compatível¹ |
+| 10/`ref-8178` | 2 | +1 | +0 | +0 | +3 | 183 | Visual compatível¹ |
+| 10/`ref-8178` | 3 | +1 | +1 | +1 | +3 | 183 | Visual compatível¹ |
+| 10/`ref-8178` | 4 | +2 | +1 | +1 | +4 | 183 | Visual compatível¹ |
+| 10/`ref-8178` | 5 | +2 | +1 | +1 | +4 | 183 | Visual compatível¹ |
+| 10/`ref-8178` | 6 | +3 | +2 | +2 | +5 | 183 | Visual compatível¹ |
+| 10/`ref-8178` | 7 | +3 | +2 | +2 | +5 | 183 | Visual compatível¹ |
+| 10/`ref-8178` | 8 | +4 | +2 | +2 | +6 | 183 | Visual compatível¹ |
+| 10/`ref-8178` | 9 | +4 | +3 | +3 | +6 | 183 | Visual compatível¹ |
+| 10/`ref-8178` | 10 | +5 | +3 | +3 | +7 | 183 | Visual compatível¹ |
+| 10/`ref-7868` | 1 | +0 | +2 | +0 | +2 | 58 | Visual compatível¹ |
+| 10/`ref-7868` | 2 | +1 | +3 | +0 | +3 | 58 | Visual compatível¹ |
+| 10/`ref-7868` | 3 | +2 | +3 | +1 | +3 | 58 | Visual compatível¹ |
+| 10/`ref-7868` | 4 | +3 | +4 | +1 | +4 | 58 | Visual compatível¹ |
+| 10/`ref-7868` | 5 | +3 | +4 | +1 | +4 | 58 | Visual compatível¹ |
+| 10/`ref-7868` | 6 | +4 | +5 | +2 | +5 | 58 | Visual compatível¹ |
+| 10/`ref-7868` | 7 | +5 | +5 | +2 | +5 | 58 | Visual compatível¹ |
+| 10/`ref-7868` | 8 | +6 | +6 | +2 | +6 | 58 | Visual compatível¹ |
+| 10/`ref-7868` | 9 | +6 | +6 | +3 | +6 | 58 | Visual compatível¹ |
+| 10/`ref-7868` | 10 | +7 | +7 | +3 | +7 | 58 | Visual compatível¹ |
+| 10/`ref-7869` | 1 | +0 | +0 | +0 | +2 | 59 | Visual compatível¹ |
+| 10/`ref-7869` | 2 | +1 | +0 | +0 | +3 | 59 | Visual compatível¹ |
+| 10/`ref-7869` | 3 | +1 | +1 | +1 | +3 | 59 | Visual compatível¹ |
+| 10/`ref-7869` | 4 | +2 | +1 | +1 | +4 | 59 | Visual compatível¹ |
+| 10/`ref-7869` | 5 | +2 | +1 | +1 | +4 | 59 | Visual compatível¹ |
+| 10/`ref-7870` | 1 | +0 | +2 | +0 | +2 | 60 | Visual compatível¹ |
+| 10/`ref-7870` | 2 | +1 | +3 | +0 | +3 | 60 | Visual compatível¹ |
+| 10/`ref-7870` | 3 | +2 | +3 | +1 | +3 | 60 | Visual compatível¹ |
+| 10/`ref-7870` | 4 | +3 | +4 | +1 | +4 | 60 | Visual compatível¹ |
+| 10/`ref-7870` | 5 | +3 | +4 | +1 | +4 | 60 | Visual compatível¹ |
+| 10/`ref-8179` | 1 | +0 | +0 | +2 | +0 | 185 | Visual compatível¹ |
+| 10/`ref-8179` | 2 | +1 | +0 | +3 | +0 | 185 | Visual compatível¹ |
+| 10/`ref-8179` | 3 | +2 | +1 | +3 | +1 | 185 | Visual compatível¹ |
+| 10/`ref-8179` | 4 | +3 | +1 | +4 | +1 | 185 | Visual compatível¹ |
+| 10/`ref-8179` | 5 | +3 | +1 | +4 | +1 | 185 | Visual compatível¹ |
+| 10/`ref-8179` | 6 | +4 | +2 | +5 | +2 | 185 | Visual compatível¹ |
+| 10/`ref-8179` | 7 | +5 | +2 | +5 | +2 | 185 | Visual compatível¹ |
+| 10/`ref-8179` | 8 | +6 | +2 | +6 | +2 | 185 | Visual compatível¹ |
+| 10/`ref-8179` | 9 | +6 | +3 | +6 | +3 | 185 | Visual compatível¹ |
+| 10/`ref-8179` | 10 | +7 | +3 | +7 | +3 | 185 | Visual compatível¹ |
+| 10/`ref-7871` | 1 | +0 | +0 | +0 | +2 | 63 | Visual compatível¹ |
+| 10/`ref-7871` | 2 | +1 | +0 | +0 | +3 | 63 | Visual compatível¹ |
+| 10/`ref-7871` | 3 | +1 | +1 | +1 | +3 | 63 | Visual compatível¹ |
+| 10/`ref-7871` | 4 | +2 | +1 | +1 | +4 | 63 | Visual compatível¹ |
+| 10/`ref-7871` | 5 | +2 | +1 | +1 | +4 | 63 | Visual compatível¹ |
+| 10/`ref-7871` | 6 | +3 | +2 | +2 | +5 | 63 | Visual compatível¹ |
+| 10/`ref-7871` | 7 | +3 | +2 | +2 | +5 | 63 | Visual compatível¹ |
+| 10/`ref-7871` | 8 | +4 | +2 | +2 | +6 | 63 | Visual compatível¹ |
+| 10/`ref-7871` | 9 | +4 | +3 | +3 | +6 | 63 | Visual compatível¹ |
+| 10/`ref-7871` | 10 | +5 | +3 | +3 | +7 | 63 | Visual compatível¹ |
+| 10/`ref-7873` | 1 | +0 | +0 | +0 | +2 | 66 | Visual compatível¹ |
+| 10/`ref-7873` | 2 | +1 | +0 | +0 | +3 | 66 | Visual compatível¹ |
+| 10/`ref-7873` | 3 | +1 | +1 | +1 | +3 | 66 | Visual compatível¹ |
+| 10/`ref-7873` | 4 | +2 | +1 | +1 | +4 | 66 | Visual compatível¹ |
+| 10/`ref-7873` | 5 | +2 | +1 | +1 | +4 | 66 | Visual compatível¹ |
+| 10/`ref-7874` | 1 | +0 | +0 | +2 | +2 | 68 | Visual compatível¹ |
+| 10/`ref-7874` | 2 | +1 | +0 | +3 | +3 | 68 | Visual compatível¹ |
+| 10/`ref-7874` | 3 | +2 | +1 | +3 | +3 | 68 | Visual compatível¹ |
+| 10/`ref-7874` | 4 | +3 | +1 | +4 | +4 | 68 | Visual compatível¹ |
+| 10/`ref-7874` | 5 | +3 | +1 | +4 | +4 | 68 | Visual compatível¹ |
+| 10/`ref-7875` | 1 | +0 | +2 | +0 | +2 | 70 | Visual compatível¹ |
+| 10/`ref-7875` | 2 | +1 | +3 | +0 | +3 | 70 | Visual compatível¹ |
+| 10/`ref-7875` | 3 | +2 | +3 | +1 | +3 | 70 | Visual compatível¹ |
+| 10/`ref-7875` | 4 | +3 | +4 | +1 | +4 | 70 | Visual compatível¹ |
+| 10/`ref-7875` | 5 | +3 | +4 | +1 | +4 | 70 | Visual compatível¹ |
+| 10/`ref-7875` | 6 | +4 | +5 | +2 | +5 | 70 | Visual compatível¹ |
+| 10/`ref-7875` | 7 | +5 | +5 | +2 | +5 | 70 | Visual compatível¹ |
+| 10/`ref-7875` | 8 | +6 | +6 | +2 | +6 | 70 | Visual compatível¹ |
+| 10/`ref-7875` | 9 | +6 | +6 | +3 | +6 | 70 | Visual compatível¹ |
+| 10/`ref-7875` | 10 | +7 | +7 | +3 | +7 | 70 | Visual compatível¹ |
+| 10/`ref-8168` | 1 | +0 | +0 | +0 | +2 | 176 | Visual compatível¹ |
+| 10/`ref-8168` | 2 | +1 | +0 | +0 | +3 | 176 | Visual compatível¹ |
+| 10/`ref-8168` | 3 | +1 | +1 | +1 | +3 | 176 | Visual compatível¹ |
+| 10/`ref-8168` | 4 | +2 | +1 | +1 | +4 | 176 | Visual compatível¹ |
+| 10/`ref-8168` | 5 | +2 | +1 | +1 | +4 | 176 | Visual compatível¹ |
+| 10/`ref-8168` | 6 | +3 | +2 | +2 | +5 | 176 | Visual compatível¹ |
+| 10/`ref-8168` | 7 | +3 | +2 | +2 | +5 | 176 | Visual compatível¹ |
+| 10/`ref-8168` | 8 | +4 | +2 | +2 | +6 | 176 | Visual compatível¹ |
+| 10/`ref-8168` | 9 | +4 | +3 | +3 | +6 | 176 | Visual compatível¹ |
+| 10/`ref-8168` | 10 | +5 | +3 | +3 | +7 | 176 | Visual compatível¹ |
+| 10/`ref-7877` | 1 | +0 | +0 | +2 | +0 | 72 | Visual compatível¹ |
+| 10/`ref-7877` | 2 | +1 | +0 | +3 | +0 | 72 | Visual compatível¹ |
+| 10/`ref-7877` | 3 | +2 | +1 | +3 | +1 | 72 | Visual compatível¹ |
+| 10/`ref-7877` | 4 | +3 | +1 | +4 | +1 | 72 | Visual compatível¹ |
+| 10/`ref-7877` | 5 | +3 | +1 | +4 | +1 | 72 | Visual compatível¹ |
+| 10/`ref-7878` | 1 | +1 | +2 | +0 | +2 | 74 | Visual compatível¹ |
+| 10/`ref-7878` | 2 | +2 | +3 | +0 | +3 | 74 | Visual compatível¹ |
+| 10/`ref-7878` | 3 | +3 | +3 | +1 | +3 | 74 | Visual compatível¹ |
+| 10/`ref-7878` | 4 | +4 | +4 | +1 | +4 | 74 | Visual compatível¹ |
+| 10/`ref-7878` | 5 | +5 | +4 | +1 | +4 | 74 | Visual compatível¹ |
+| 10/`ref-7878` | 6 | +6 | +5 | +2 | +5 | 74 | Visual compatível¹ |
+| 10/`ref-7878` | 7 | +7 | +5 | +2 | +5 | 74 | Visual compatível¹ |
+| 10/`ref-7878` | 8 | +8 | +6 | +2 | +6 | 74 | Visual compatível¹ |
+| 10/`ref-7878` | 9 | +9 | +6 | +3 | +6 | 74 | Visual compatível¹ |
+| 10/`ref-7878` | 10 | +10 | +7 | +3 | +7 | 74 | Visual compatível¹ |
+| 10/`ref-7879` | 1 | +0 | +0 | +2 | +2 | 75 | Visual compatível¹ |
+| 10/`ref-7879` | 2 | +1 | +0 | +3 | +3 | 75 | Visual compatível¹ |
+| 10/`ref-7879` | 3 | +2 | +1 | +3 | +3 | 75 | Visual compatível¹ |
+| 10/`ref-7879` | 4 | +3 | +1 | +4 | +4 | 75 | Visual compatível¹ |
+| 10/`ref-7879` | 5 | +3 | +1 | +4 | +4 | 75 | Visual compatível¹ |
+| 10/`ref-7879` | 6 | +4 | +2 | +5 | +5 | 75 | Visual compatível¹ |
+| 10/`ref-7879` | 7 | +5 | +2 | +5 | +5 | 75 | Visual compatível¹ |
+| 10/`ref-7879` | 8 | +6 | +2 | +6 | +6 | 75 | Visual compatível¹ |
+| 10/`ref-7879` | 9 | +6 | +3 | +6 | +6 | 75 | Visual compatível¹ |
+| 10/`ref-7879` | 10 | +7 | +3 | +7 | +7 | 75 | Visual compatível¹ |
+| 10/`ref-7880` | 1 | +0 | +0 | +0 | +2 | 77 | Visual compatível¹ |
+| 10/`ref-7880` | 2 | +1 | +0 | +0 | +3 | 77 | Visual compatível¹ |
+| 10/`ref-7880` | 3 | +2 | +1 | +1 | +3 | 77 | Visual compatível¹ |
+| 10/`ref-7880` | 4 | +3 | +1 | +1 | +4 | 77 | Visual compatível¹ |
+| 10/`ref-7880` | 5 | +3 | +1 | +1 | +4 | 77 | Visual compatível¹ |
+| 10/`ref-7880` | 6 | +4 | +2 | +2 | +5 | 77 | Visual compatível¹ |
+| 10/`ref-7880` | 7 | +5 | +2 | +2 | +5 | 77 | Visual compatível¹ |
+| 10/`ref-7880` | 8 | +6 | +2 | +2 | +6 | 77 | Visual compatível¹ |
+| 10/`ref-7880` | 9 | +6 | +3 | +3 | +6 | 77 | Visual compatível¹ |
+| 10/`ref-7880` | 10 | +7 | +3 | +3 | +7 | 77 | Visual compatível¹ |
+| 10/`ref-7881` | 1 | +0 | +2 | +0 | +2 | 79 | Visual compatível¹ |
+| 10/`ref-7881` | 2 | +1 | +3 | +0 | +3 | 79 | Visual compatível¹ |
+| 10/`ref-7881` | 3 | +2 | +3 | +1 | +3 | 79 | Visual compatível¹ |
+| 10/`ref-7881` | 4 | +3 | +4 | +1 | +4 | 79 | Visual compatível¹ |
+| 10/`ref-7881` | 5 | +3 | +4 | +1 | +4 | 79 | Visual compatível¹ |
+| 10/`ref-7881` | 6 | +4 | +5 | +2 | +5 | 79 | Visual compatível¹ |
+| 10/`ref-7881` | 7 | +5 | +5 | +2 | +5 | 79 | Visual compatível¹ |
+| 10/`ref-7881` | 8 | +6 | +6 | +2 | +6 | 79 | Visual compatível¹ |
+| 10/`ref-7881` | 9 | +6 | +6 | +3 | +6 | 79 | Visual compatível¹ |
+| 10/`ref-7881` | 10 | +7 | +7 | +3 | +7 | 79 | Visual compatível¹ |
+| 10/`ref-8181` | 1 | +0 | +0 | +2 | +0 | 188 | Visual compatível¹ |
+| 10/`ref-8181` | 2 | +1 | +0 | +3 | +0 | 188 | Visual compatível¹ |
+| 10/`ref-8181` | 3 | +2 | +1 | +3 | +1 | 188 | Visual compatível¹ |
+| 10/`ref-8181` | 4 | +3 | +1 | +4 | +1 | 188 | Visual compatível¹ |
+| 10/`ref-8181` | 5 | +3 | +1 | +4 | +1 | 188 | Visual compatível¹ |
+| 10/`ref-8181` | 6 | +4 | +2 | +5 | +2 | 188 | Visual compatível¹ |
+| 10/`ref-8181` | 7 | +5 | +2 | +5 | +2 | 188 | Visual compatível¹ |
+| 10/`ref-8181` | 8 | +6 | +2 | +6 | +2 | 188 | Visual compatível¹ |
+| 10/`ref-8181` | 9 | +6 | +3 | +6 | +3 | 188 | Visual compatível¹ |
+| 10/`ref-8181` | 10 | +7 | +3 | +7 | +3 | 188 | Visual compatível¹ |
+| 10/`ref-8182` | 1 | +0 | +0 | +0 | +2 | 190 | Visual compatível¹ |
+| 10/`ref-8182` | 2 | +1 | +0 | +0 | +3 | 190 | Visual compatível¹ |
+| 10/`ref-8182` | 3 | +1 | +1 | +1 | +3 | 190 | Visual compatível¹ |
+| 10/`ref-8182` | 4 | +2 | +1 | +1 | +4 | 190 | Visual compatível¹ |
+| 10/`ref-8182` | 5 | +2 | +1 | +1 | +4 | 190 | Visual compatível¹ |
+| 10/`ref-8182` | 6 | +3 | +2 | +2 | +5 | 190 | Visual compatível¹ |
+| 10/`ref-8182` | 7 | +3 | +2 | +2 | +5 | 190 | Visual compatível¹ |
+| 10/`ref-8182` | 8 | +4 | +2 | +2 | +6 | 190 | Visual compatível¹ |
+| 10/`ref-8182` | 9 | +4 | +3 | +3 | +6 | 190 | Visual compatível¹ |
+| 10/`ref-8182` | 10 | +5 | +3 | +3 | +7 | 190 | Visual compatível¹ |
+
+¹ **Limite epistêmico:** `visual compatível` significa concordância entre a tabela aberta e a projeção das quatro progressões numéricas, não validação normativa integral daquela classe, de ataques iterativos adicionais ou de suas características especiais. Se uma linha estiver alterada em nova revisão do código, repetir o cotejo naquele ponto.
+
+### 38.4 Talentos: 70 âncoras lexicais ausentes na janela anterior
+
+As 579 identidades do universo da §33.4 tiveram **509 âncoras lexicais curtas** na §33.7. Faltaram 70: fonte 01 = 6; 02 = 2; 03 = 13; 04 = 1; 05 = 5; 06 = 3; 07 = 3; 10 = 34; fonte fora do índice = 3; 08, 13, 14, 15 e 16 = 0. O catálogo vigente contém 452 entradas suplementares; `suplementos.json` concentra regras de requisitos/efeitos e **não constitui sozinho a prova de localização textual dos 70 IDs**. A auditoria antiga forneceu apenas as quantidades por fonte, sem a relação nominal dos 70 insucessos, sem seus offsets e sem uma lista separada rastreável. **Não atribuir arbitrariamente a 70 IDs o estado de falha da janela** com base somente na contagem ou em busca por nomes; continuam **70 identidades com comprovação lexical individual insuficiente** neste recorte. Nenhum desses resultados equivale a talento inválido, erro do código ou ausência definitiva da fonte. `Complete Mage` não estava comprovado no acervo autorizado no marco anterior; em especial, não homologar a origem de Armamento Somático por um trecho de outro livro.
+
+### 38.5 Classificações, exceções e encaminhamento para auditoria normativa
+
+- **Erro/limite da extração:** o principal caso é o *Livro do Jogador para Faerûn*, cujas 25 tabelas e 205 níveis apareceram como `0/N` na janela curta anterior, embora estejam presentes nas páginas originais e tenham perfis numéricos compatíveis quando lidas visualmente. Também há tabelas de PdM com páginas impressas deslocadas em relação ao número físico do PDF.
+- **Tradução e homônimos:** manter os nomes traduzidos do cadastro como alias editorial associado ao ID e nunca substituir identidade por similaridade lexical; exemplares em inglês (como *Player’s Handbook II*) não autorizam fusão de homônimos. Nenhuma divergência concreta de BBA/resistência foi atribuída apenas por variação terminológica.
+- **Ausência de fonte:** quando a fonte não pertence aos dezesseis exemplares autorizados ou falta texto integral localizável para determinado talento, classificar como `fonte não comprovada`, sem imputação de erro à ficha.
+- **Divergência efetiva:** nenhuma nova incompatibilidade das **quatro colunas numéricas das 39 tabelas** foi demonstrada nesta leitura. Os defeitos funcionais já demonstrados em §33, como M-023, continuam registrados e não são apagados pela conferência aritmética. Ingresso de classe, slots de conjuração, talentos automáticos e efeitos dependem de auditoria normativa e funcional própria.
+- **Limite dos totais:** 39 tabelas de progressão tiveram agora localização e inspeção visual; as **355 posições antes indeterminadas por extração textual** receberam caminho e cotejo da tabela, e não há motivo para lançá-las como `355 erros`. **A auditoria normativa ainda não está pronta para homologação total:** faltam confrontos de requisitos/efeitos/exceções por classe e a identificação com comprovação individual dos 70 talentos; também não foi obtido o exemplar `Complete Mage` mencionado na §33.7. A situação final é *conferência numérica de progressão complementar concluída no recorte dos PDFs disponíveis; auditoria normativa integral pendente*.
+
+**Integridade e custódia:** referências e tabelas consolidadas **no documento de auditoria existente**; nenhuma imagem ou material integral dos livros é republicado. As páginas originais são mantidas no acervo do Projeto. Nenhum patch no Gerador, migração, operação mecânica, implantação de r100, atualização de manifesto, publicação ou alteração de ficha foi autorizado ou executado neste ato.
