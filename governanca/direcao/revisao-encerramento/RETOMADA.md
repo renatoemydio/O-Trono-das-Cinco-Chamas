@@ -236,3 +236,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 CP2 — lote 2 conciliado após interrupção real
 
 [CP02-LOTE-02.md](P051/CP02-LOTE-02.md), blob cd4793f69a70024fd0047e9f537e7366d480774f, encontrado publicado sem marco correspondente. Releitura e reconciliação integral das 75 linhas de índice com três partições do Controle e fatias do original; igualdade confirmada. Sem repetir escrita do lote. Posições 61–135; próxima unidade lote 3. Retomada em mensagem posterior, mesma conversa; não prova reinício em conversa independente.
+
+### P051 CP2 — lote 3
+
+[CP02-LOTE-03.md](P051/CP02-LOTE-03.md) publicado e relido, commit 4b47385cf9f202887e592a670a3ab7284609f490, blob 91850e25fe3a61342de177364be9b85a4c6c49cc; posições 136–210; próxima unidade lote 4.
