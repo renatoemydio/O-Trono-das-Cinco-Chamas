@@ -1,5 +1,10 @@
 # Integração da Ficha 2.0
 
+## Remissão particular E05 — DEL-036/037
+
+Após recibo final verificado, aplicar [índice normativo E05](../../configuracao/operacional/PROTOCOLO-ENCERRAMENTO-E05.md). MEC rege o registro de encerramento, sem importador, exportador, motor ou escrita automática. Contrato técnico existente preservado.
+
+
 ## Coleção geral da conta
 
 O fluxo de campanha nova usa [uma coleção versionada](https://github.com/renatoemydio/Gerador-de-Campanha/blob/9553cca49a09e5777e18cf09861cc63b59f3e1f2/integracoes/ficha-2.0/BASE-COLECAO.json) por conta proprietária. A coleção funciona por conta própria, com fichas avulsas. Cada campanha tem UUID e Projeto de IA próprios. Cada ficha tem ID técnico, revisão e, quando é uma cópia, origem verificável. A identidade do personagem pode aparecer em mais de uma campanha. O estado jogável pertence a `technical_id`.
