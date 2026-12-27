@@ -388,3 +388,7 @@ Autorização expressa do jogador para ensaio isolado SES-000007, com declaraç�
 ### P051 — aceite CP5 e autorização CP6
 
 [CP05-ACEITE.md](P051/CP05-ACEITE.md) publicado e relido, commit 2533594720c95df17160571cccd40166534a418c, blob 714cbbf96df33935b45d882d6a787f36342130fe. CP6 isolado autorizado; próximo ato conciliar consequências e proprietários. Sem CP7.
+
+### P051 CP6 — consolidação submetida a aceite
+
+[CP06.md](P051/CP06.md) publicado e relido, commit 6faaa84a35209d075354d8790cfc9c480bb65470, blob 09a30f609ccc131b52879a91a57a28fe667bcb10. 59 ocorrências em 12 faixas disjuntas; proprietários e limites CP11 conciliados. Aguardando aceite humano específico CP6; CP7 não iniciado. Sem efeitos oficiais.
