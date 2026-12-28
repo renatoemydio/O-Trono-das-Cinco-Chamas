@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000008",
+  "cause": "SES-000008-CP3-LOTE-08",
+  "author": "Mestre",
+  "authorization": {
+    "reference": "historico/SES-000008/cp3/aceites/lote-08-autorizacao.json",
+    "approved_by": "renatoemydio"
+  },
+  "expected_commit": "247d7a193fe574290f37988bd45fe8e3d488a494",
+  "cp2": {
+    "approved_commit": "28c83925f6f2b8ba617942fe4fbc83b478899a9d",
+    "approval_reference": "historico/SES-000008/cp3/aceites/cp2.json",
+    "source_path": "historico/SES-000008/transcricoes/cp1-01/original.md",
+    "source_sha256": "97167c93e24068b5548d0593b91c940f57312a5530e156ba6f1a01cf1344b357",
+    "index_path": "historico/SES-000008/transcricoes/cp1-01/indice-cp2.json",
+    "index_sha256": "6d7621ff993143df89f980a2ab653555a0e958c19774418d2737deb55129a55a"
+  },
+  "lot": {
+    "number": 8,
+    "kind": "analysis",
+    "start": 106,
+    "end": 120,
+    "previous_approval": "historico/SES-000008/cp3/aceites/lote-07-aceite.json"
+  },
+  "coverage": [
+    {
+      "position": 106,
+      "t": "T-002721",
+      "disposition": "candidate",
+      "reason": "Relato técnico de acesso e revisão, sem validação do conteúdo."
+    },
+    {
+      "position": 107,
+      "t": "T-002722",
+      "disposition": "no_occurrence",
+      "reason": "Manifestação extraficcional."
+    },
+    {
+      "position": 108,
+      "t": "T-002723",
+      "disposition": "candidate",
+      "reason": "Bloqueio de decodificação relatado."
+    },
+    {
+      "position": 109,
+      "t": "T-002724",
+      "disposition": "candidate",
+      "reason": "Entrega de arquivo para conferência."
+    },
+    {
+      "position": 110,
+      "t": "T-002725",
+      "disposition": "candidate",
+      "reason": "Descompactação e integridade relatadas; revisão pendente."
+    },
+    {
+      "position": 111,
+      "t": "T-002726",
+      "disposition": "no_occurrence",
+      "reason": "Manifestação extraficcional."
+    },
+    {
+      "position": 112,
+      "t": "T-002727",
+      "disposition": "no_occurrence",
+      "reason": "Pausa explicitada; nenhum avanço ficcional."
+    },
+    {
+      "position": 113,
+      "t": "T-002728",
+      "disposition": "no_occurrence",
+      "reason": "Crítica extraficcional."
+    },
+    {
+      "position": 114,
+      "t": "T-002729",
+      "disposition": "no_occurrence",
+      "reason": "Reconhecimento de falha operacional, sem resolução ficcional."
+    },
+    {
+      "position": 115,
+      "t": "T-002730",
+      "disposition": "no_occurrence",
+      "reason": "Crítica extraficcional."
+    },
+    {
+      "position": 116,
+      "t": "T-002731",
+      "disposition": "no_occurrence",
+      "reason": "Resposta metanarrativa."
+    },
+    {
+      "position": 117,
+      "t": "T-002732",
+      "disposition": "no_occurrence",
+      "reason": "Crítica extraficcional."
+    },
+    {
+      "position": 118,
+      "t": "T-002733",
+      "disposition": "no_occurrence",
+      "reason": "Resposta metanarrativa."
+    },
+    {
+      "position": 119,
+      "t": "T-002734",
+      "disposition": "no_occurrence",
+      "reason": "Crítica extraficcional."
+    },
+    {
+      "position": 120,
+      "t": "T-002735",
+      "disposition": "candidate",
+      "reason": "Dados de referência relatados, sem transações ou alterações."
+    }
+  ],
+  "occurrences": [],
+  "candidates": [
+    {
+      "key": "s8-l3-armazenamento",
+      "status": "open",
+      "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+      "evidence": [
+        "T-002647",
+        "T-002648",
+        "T-002649"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l7-teleportes-e-vendas",
+      "status": "open",
+      "description": "Apurar em lote posterior se teletransporte de ida/retorno, venda do cavalo em Iversham, entrega de itens a Tae e venda de itens no comércio ocorreram; no intervalo atual são apenas intenções e verificações pendentes. O Mestre relatou três usos diários das botas, NC 9, alcance aproximado de 1450 km; cavalo sob cuidados de Tarred Mavin, registro ativo e outro excluído; preços referenciais de revenda: cavalo 37 PO 5 PP, adaga obra-prima 151 PO, manto resistência +1 500 PO, sela 5 PO, freio e rédeas 1 PO, alforje 2 PO, ração 0,25 PO, adaga 1 PO. Sem comprovação de usos restantes, compradores, quantidades, despesas, receitas ou entrega.",
+      "evidence": [
+        "T-002718",
+        "T-002719",
+        "T-002721",
+        "T-002725",
+        "T-002735"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l7-aviso-e-investigacao",
+      "status": "open",
+      "description": "Verificar cumprimento posterior das propostas de mensageiros, levantamento de relatos, diligências comerciais e visita ao último ataque; a autorização verbal não comprova execução.",
+      "evidence": [
+        "T-002718",
+        "T-002719"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l7-tempo",
+      "status": "open",
+      "description": "Conservar discrepância entre aproximação narrada por volta de 13h30 e referência posterior a 'agora pela manhã'; conferir cronologia antes de estabelecer horário de diligências.",
+      "evidence": [
+        "T-002718",
+        "T-002719"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l8-ficha-revisao",
+      "status": "open",
+      "description": "Acesso à revisão 284 versus histórico 280 e descompactação de arquivo fornecido foram relatados; formato ficha-osd-2, integridade e contagens alegadas (206 itens, 95 magias, 36 talentos, 22 progressões). Revisão correspondente do arquivo e dados específicos não confirmados independentemente neste recorte. Nenhuma alteração relatada.",
+      "evidence": [
+        "T-002721",
+        "T-002723",
+        "T-002724",
+        "T-002725",
+        "T-002735"
+      ],
+      "resolution": null
+    }
+  ]
+}
