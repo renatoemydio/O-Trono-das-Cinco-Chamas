@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XVII-C** — Druida 5.1–8.1, quatro posições.
+**Última entrega XVII-D** — Druida 9.1–13.1, cinco posições.
 
-**Próxima entrega** — XVII-D, druida 9.1–13.1. PDF 02/34.
+**Próxima entrega** — XVII-E, druida 14.1–18.1. PDF 02/34–35.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1009,3 +1009,9 @@ Próximo — XVII-C, druida 5.1 a 8.1. Livro do Jogador PDF 34–35, Forma Selva
 02 PDF 32 e 34, tabela 3–8 e Forma Selvagem. Conforme nos usos diários 5.1 → 1, 6.1 → 2, 7.1 → 3. O texto comum contempla familiaridade, DV até o nível de druida, ação padrão e uma hora por nível. Não conforme em completude operacional. Falta indicar os tamanhos iniciais Pequeno e Médio, a ação padrão para reverter, a ausência de ataque de oportunidade nos dois sentidos e a limitação vocal com comunicação entre iguais. 8.1 conforme para Grande. O exemplo de 12 DV continua inelegível no 8º, mesmo admitido o tamanho. D em XV, controle manual da forma e duração. Não presumir transformação automática por haver um limite escrito.
 
 Próximo — XVII-D, druida 9.1–13.1. PDF 02/34.
+
+### E1-02 • XVII-D • 28/12/2026
+
+02 PDF 32 e 34. Conforme em 9.1 para imunidade a todos os venenos, 10.1 para quatro usos comuns por dia, 11.1 para Miúdo e 12.1 para criatura vegetal respeitando tamanho e DV. Uma planta sem tipo de criatura não se qualifica. 13.1 conforme para Alterar-se à vontade somente na forma natural. Não acumulá-la com Forma Selvagem para alterar o aspecto de uma forma assumida. Permanece a lacuna do texto compartilhado em 10.1 conforme XVII-C. D em XV, sem inferência de resistência numérica fixa para a imunidade.
+
+Próximo — XVII-E, druida 14.1–18.1. PDF 02/34–35.
