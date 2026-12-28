@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XVII-A** — Druida 1, posições 1.1–1.5 examinadas.
+**Última entrega XVII-B** — Druida 1.1–4.1 concluído em XVII-A e B (oito posições).
 
-**Próxima entrega** — XVII-B, druida 2.1, 3.1 e 4.1. Livro do Jogador PDF 34, texto e gatilhos situacionais.
+**Próxima entrega** — XVII-C, druida 5.1 a 8.1. Livro do Jogador PDF 34–35, Forma Selvagem e usos por dia. Conferir texto, tamanho, duração e restrições.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -993,3 +993,13 @@ Continuação de XV, druida. Livro do Jogador PDF 32–35. Controle por efeito, 
 - 1.5 Conversão — Conforme na equivalência de círculo igual ou inferior e no consumo da preparação. Administração manual no recorte de XV. Não modelar como espaço adicional nem como aumento do nível de conjurador.
 
 Próximo — XVII-B, druida 2.1, 3.1 e 4.1. Livro do Jogador PDF 34, texto e gatilhos situacionais.
+
+### E1-02 • XVII-B • 28/12/2026
+
+Retomada testada por leitura do bloco em main no commit ac47632da40689b2571cb9c938719795c45036dc. Livro do Jogador PDF 34, druida. Nas 31 unidades Python de dist/motor examinadas não foi localizada aplicação específica pelos nomes das três habilidades. Em XV as três são descritivas. Resolução situacional manual, não aplicável como bônus permanente.
+
+- 2.1 Caminho da Floresta — Não conforme por restrição do texto a vegetação rasteira. O exemplar inclui brejos e terrenos naturais similares. Conforme na manutenção do deslocamento, ausência de dano e exceção de impedimento mágico. Impacto possível na travessia de brejo sem vegetação rasteira.
+- 3.1 Rastro Invisível — Conforme quanto ao terreno natural e à opção de deixar rastros. A impossibilidade de rastreamento está implícita na descrição abreviada. Não estender o benefício aos demais viajantes.
+- 4.1 Resistir à Tentação da Natureza — Conforme quanto ao +4, à origem em fada e à natureza de habilidade similar a magia. Um ataque comum da mesma criatura não dispara a resistência. A ausência de +4 permanente na ficha não constitui erro.
+
+Próximo — XVII-C, druida 5.1 a 8.1. Livro do Jogador PDF 34–35, Forma Selvagem e usos por dia. Conferir texto, tamanho, duração e restrições.
