@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXI-D** — Treino élfico e controle de nome, com e sem prestígio.
+**Última entrega XXII-A** — Evasão, cinco concessões básicas da habilidade.
 
-**Próxima entrega** — XXII-A, mapa de equivalência para habilidades de ladino e defesa por reflexos, PDF 02/40–41.
+**Próxima entrega** — XXII-B, monge 9 e dançarino 10, ladino especial. 02/41,46 e 03/191.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1180,3 +1180,9 @@ Próximo — XXI-D, diferenciar treino de classe e racial, com arma renomeada.
 Mesmo isolamento de XXI-C. Nomes Rapieira, Sabre, Bastão de seiva, Porrete, Bastão, Arco curto composto e Lua, este último com base rapier. Bardo e ladino humanos identificam os dois primeiros e o arco, Beguiler apenas o arco, mago e duelista nenhuma das sete por esse caminho. A origem élfica com Treino com armas acrescenta os dois primeiros, arco e Lua em todos os cinco cenários. Conforme na separação por origem, NC na estabilidade da concessão individual da classe quando a arma muda de nome mantendo o modelo. O treino élfico usa também o identificador do modelo. Para Aelar o treino de Guerreiro e a raça podem mascarar a falha, sem prova de penalidade atual. Não confundir classe de prestígio ignorada com impedimento absoluto de uso.
 
 Próximo — XXII-A, mapa de equivalência para habilidades de ladino e defesa por reflexos, PDF 02/40–41.
+
+### E1-02 • XXII-A • 28/12/2026
+
+02 PDF 41, 46 e 52, 03/190, 01/78. Texto comum de XV. ladino 2.1 e ranger 9.1 conformes. Sucesso em Reflexos que reduziria à metade evita o dano, sem armadura ou com leve, salvo indefeso. monge 2.1 NC, descrição exige estar sem armadura mas o texto específico da p. 46 admite leve. Não transferir a vedação do bônus de CA da p. 45. shadowdancer 2.1 e ref-281 2.1 NC por omissão da mesma condição de armadura para essas classes. Em ref-281 a presença prévia de Evasão promove a aprimorada, omitida na descrição. D em XV, tratamento situacional.
+
+Próximo — XXII-B, monge 9 e dançarino 10, ladino especial. 02/41,46 e 03/191.
