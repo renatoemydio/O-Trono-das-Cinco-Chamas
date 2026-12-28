@@ -1,7 +1,7 @@
 # SES-000008 — CP9.02 — dependências, agentes e oportunidades
 
 Projeto: O Trono das Cinco Chamas [RPG] · UUID `1f5b0631-cee3-42a1-aa4a-b7fb67453163` · ramo `main`.  
-Autoridade: CP9.01, blob `e05a81d6dd0165566c78dbcec8f2ca883791e427`; aceite CP8 e autorização CP9 em `cp8/ACEITE-CP8-AUTORIZACAO-CP9.md`.  
+Autoridade: CP9.01, blob `34157cb71463616b574042f98f211f2d395cfa79`; aceite CP8 e autorização CP9 em `cp8/ACEITE-CP8-AUTORIZACAO-CP9.md`.  
 Contrato: E05, CP9 operação 2/3 — dependências e continuidade.  
 Escopo: documentação do corte, sem simular atos de agentes, sem revelar segredos de preparação ao personagem e sem avançar o mundo.
 
