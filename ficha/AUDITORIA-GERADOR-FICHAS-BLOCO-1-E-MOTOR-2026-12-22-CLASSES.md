@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FC** — Perda e restauração.
+**Última entrega XXXIII-FD** — Juramento de serviço.
 
-**Próxima entrega** — XXXIII-FD, Juramento de serviço.
+**Próxima entrega** — XXXIII-FE, Infusão e projeção do chi.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2680,3 +2680,9 @@ Próximo — XXXIII-FC, Perda e restauração.
 01 PDF 66–68 ref-246. NC IX 1.1. Recuperar arma perdida ou roubada respeitando juramento e tendência. Abandono voluntário viola compromisso, nova arma após penitência. Destruição em serviço não viola. Só o titular reforja fragmentos suficientes como obra-prima, medita 24 h e paga XP. Sem restos recomeça com arma nunca aprimorada. Regenerar naturais perdidas restaura vínculo sem novo custo.
 
 Próximo — XXXIII-FD, Juramento de serviço.
+
+### E1-02 • XXXIII-FD • 28/12/2026
+
+01 PDF 66–68 ref-246. Imagem PDF 67. Compromisso substancial testemunhado, incompatível com promessa vaga. Violação mesmo involuntária ou desvio grave intencional da tendência suspende poderes e progressão. Penitência por clérigo ou druida da mesma tendência, renovar compromisso se necessário e recuperar tendência leal se perdida. Cumprido ou sem objeto, novo juramento em até uma semana por nível da classe ou caracteriza descumprimento. DN para circunstâncias concretas.
+
+Próximo — XXXIII-FE, Infusão e projeção do chi.
