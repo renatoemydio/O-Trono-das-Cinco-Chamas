@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HU** — Bênção, segredos e convicção.
+**Última entrega XXXIII-HV** — Transcendência alienígena.
 
-**Próxima entrega** — XXXIII-HV, Transcendência alienígena.
+**Próxima entrega** — XXXIII-HW, ref-5007 Geômetra, símbolos e magigramas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3100,3 +3100,9 @@ Próximo — XXXIII-HU, Bênção, segredos e convicção.
 05 PDF 39 ref-4987. NC IX 2.1 intuição +1 em resistências e perda irreversível de 2 Sabedoria. 3.1/7.1 um talento metamágico adicional cada. 4.1/8.1 mais 3 PV cada, penalidade de −4 depois −10 em Blefar, Diplomacia e Adestrar Animais para influenciar não pseudonaturais.
 
 Próximo — XXXIII-HV, Transcendência alienígena.
+
+### E1-02 • XXXIII-HV • 28/12/2026
+
+05 PDF 39–40 ref-4987. Preservar 9.1 de XV. NC IX 10.1 tipo extraplanar, redução 10/mágico, resistências 10 ácido e eletricidade. Mutação involuntária causa −4 em Disfarces para ocultar natureza. Estudiosos dos Reinos Distantes reconhecem, circunstância +2 em perícias de Carisma com eles. Revelar a criaturas normais dá circunstância +2 em Intimidação.
+
+Próximo — XXXIII-HW, ref-5007 Geômetra, símbolos e magigramas.
