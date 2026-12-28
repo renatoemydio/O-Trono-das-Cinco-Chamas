@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CZ** — Ataque mortal contra orc.
+**Última entrega XXXIII-DA** — Caçador dos Mortos, detecção e destruição.
 
-**Próxima entrega** — XXXIII-DA, Caçador dos Mortos, detecção e destruição.
+**Próxima entrega** — XXXIII-DB, Defesas contra mortos-vivos.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2350,3 +2350,9 @@ Próximo — XXXIII-CZ, Ataque mortal contra orc.
 01 PDF 27–28, ref-76. NC 10.1 truncado em ataque. Estudar orc por três rodadas sem ser percebido ou reconhecido como oponente, outras ações compatíveis com concentração. Nas três rodadas seguintes causar dano furtivo com arma branca. Fortitude CD 10 + nível da classe + modificador de Sabedoria evita morte, preservando dano furtivo. Repetir estudo se resistir ou expirar a janela.
 
 Próximo — XXXIII-DA, Caçador dos Mortos, detecção e destruição.
+
+### E1-02 • XXXIII-DA • 28/12/2026
+
+01 PDF 29–31, ref-84. NC IX 1.1/2.1/6.1/10.1. Detectar mortos-vivos à vontade como habilidade similar a magia. Destruir em ataque regular soma bônus positivo de Sabedoria ao ataque e dano por nível (exemplo +8 no 8º). Tentativa contra criatura inadequada sem efeito consome uso. Compatível no mesmo dia com destruir o mal de paladino. A tabela 2–6 repete em 6 e 10, mas a prosa lida só fixa uma tentativa diária. Não inferir três ativações sem resolver a diferença.
+
+Próximo — XXXIII-DB, Defesas contra mortos-vivos.
