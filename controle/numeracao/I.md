@@ -4,11 +4,11 @@
 ```json
 {
   "Classe": "Ocorrências",
-  "Conferência": "SES-000008-CP3-LOTE-06; emissão documental conjunta, sem efeitos mecânicos.",
+  "Conferência": "SES-000008-CP3-LOTE-07; emissão documental conjunta, sem efeitos mecânicos.",
   "Prefixo": "I",
-  "Próximo disponível": "531",
+  "Próximo disponível": "548",
   "Situação": "Livre",
-  "Último emitido": "530"
+  "Último emitido": "547"
 }
 ```
 <!-- /estado-operacional-atual -->

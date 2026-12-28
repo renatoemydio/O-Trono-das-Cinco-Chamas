@@ -439,6 +439,103 @@
           "resolution": "Quarto dado informado como 18; modificador não estabelecido. Ronda concluída e retorno narrado, sem ameaça identificada; nenhuma correção ou aplicação mecânica."
         }
       ]
+    },
+    {
+      "number": 7,
+      "kind": "analysis",
+      "state": "pending_approval",
+      "dependencies": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "document": "historico/SES-000008/cp3/LOTE-07.md",
+      "receipt_reference": "controle/operacoes/recibos/1044de52713b5a05198a3ebe076cf6c547d017d1224ed15b40957a424faaf27e.json",
+      "approval_reference": null,
+      "covered": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "context": [],
+      "occurrence_keys": [
+        "s8-l7-apresentacao",
+        "s8-l7-audiencia",
+        "s8-l7-escobert",
+        "s8-l7-forte",
+        "s8-l7-indicacoes",
+        "s8-l7-interlocutores",
+        "s8-l7-leosin",
+        "s8-l7-nighthill",
+        "s8-l7-observacao",
+        "s8-l7-organizacao",
+        "s8-l7-pendencias",
+        "s8-l7-pouso",
+        "s8-l7-proposta",
+        "s8-l7-recepcao",
+        "s8-l7-respostas",
+        "s8-l7-saques",
+        "s8-l7-teleporte-plano"
+      ],
+      "effect_keys": [],
+      "candidates": [
+        {
+          "key": "s8-l3-armazenamento",
+          "status": "open",
+          "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+          "evidence": [
+            "T-002647",
+            "T-002648",
+            "T-002649"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l7-teleportes-e-vendas",
+          "status": "open",
+          "description": "Apurar em lote posterior se teletransporte de ida/retorno, venda do cavalo em Iversham, entrega de itens a Tae e venda de itens no comércio ocorreram; no intervalo atual são apenas intenções e verificações pendentes.",
+          "evidence": [
+            "T-002718",
+            "T-002719"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l7-aviso-e-investigacao",
+          "status": "open",
+          "description": "Verificar cumprimento posterior das propostas de mensageiros, levantamento de relatos, diligências comerciais e visita ao último ataque; a autorização verbal não comprova execução.",
+          "evidence": [
+            "T-002718",
+            "T-002719"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l7-tempo",
+          "status": "open",
+          "description": "Conservar discrepância entre aproximação narrada por volta de 13h30 e referência posterior a 'agora pela manhã'; conferir cronologia antes de estabelecer horário de diligências.",
+          "evidence": [
+            "T-002718",
+            "T-002719"
+          ],
+          "resolution": null
+        }
+      ]
     }
   ]
 }
