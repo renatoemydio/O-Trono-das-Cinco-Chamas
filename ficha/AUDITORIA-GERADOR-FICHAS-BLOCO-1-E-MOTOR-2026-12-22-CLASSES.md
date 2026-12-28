@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CQ** — Inspirar frenesi.
+**Última entrega XXXIII-CR** — Batedor Halfling, montaria e perícias.
 
-**Próxima entrega** — XXXIII-CR, ref-62 Batedor Halfling, montaria e perícias.
+**Próxima entrega** — XXXIII-CS, Defesa montada.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2296,3 +2296,9 @@ Próximo — XXXIII-CQ, Inspirar frenesi.
 01 PDF 22–24, ref-54. NC descritiva IX. 6.1/8.1/10.1. 1/2/3 usos diários, uma vez por encontro durante o próprio frenesi. Aliados voluntários a 3 m recebem benefícios e restrições por 3 + modificador de Constituição do inspirador rodadas, podendo sair da área. CL–CQ cruzam as dez posições únicas, sem nova proficiência.
 
 Próximo — XXXIII-CR, ref-62 Batedor Halfling, montaria e perícias.
+
+### E1-02 • XXXIII-CR • 28/12/2026
+
+01 PDF 24–26, ref-62. NC IX 1.1. Montaria e equipamento usual gratuitos conforme recursos da comunidade, permitida aquisição própria. Níveis acumulam com paladino, druida e ranger para habilidades especiais de montaria ou companheiro animal. Prontidão dá +2 em Observar e Ouvir. Competência em Cavalgar igual ao nível da classe. Sem proficiências adicionais.
+
+Próximo — XXXIII-CS, Defesa montada.
