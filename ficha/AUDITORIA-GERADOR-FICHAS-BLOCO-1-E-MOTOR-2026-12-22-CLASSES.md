@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-B** — Evasão aprimorada e distinção entre opção e concessão.
+**Última entrega XXII-C** — Ladino 1,3,5,7,9, progressão de ataque furtivo.
 
-**Próxima entrega** — XXII-C, ladino ataques furtivos 1–9 e conflito da tabela 3–12.
+**Próxima entrega** — XXII-D, ladino níveis 11 a 19 ímpares, 02/40–41.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1192,3 +1192,9 @@ Próximo — XXII-B, monge 9 e dançarino 10, ladino especial. 02/41,46 e 03/191
 02/41,46 e 03/190–191. monge 9.1 e shadowdancer 10.2 conformes no resultado, zero ou metade do dano conforme êxito ou falha onde Reflexos normalmente reduz à metade. A remissão à habilidade inicial herda o problema de armadura de XXII-A. No ladino é opção a partir de 10, não efeito automático. Não confundir com a condição textual do Infiltrador Noturno de XIX-F.
 
 Próximo — XXII-C, ladino ataques furtivos 1–9 e conflito da tabela 3–12.
+
+### E1-02 • XXII-C • 28/12/2026
+
+02/40–41. ladino 1.1,3.1,5.1,7.1,9.1 conformes em +1d6 a +5d6. O texto de um dado a cada dois níveis resolve a distribuição aparentemente trocada de d6 na linha de 3º da tabela 3–12. A parcela de Sentir Armadilhas é fixa. Conforme em flanqueamento ou privação de Destreza e na ausência de multiplicação do dano adicional no crítico. NC por omissão da restrição a dano por contusão. O uso de arma letal comum com penalidade não substitui a modalidade adequada. P em XV, reconhecimento para ingresso não demonstra aplicação do dano.
+
+Próximo — XXII-D, ladino níveis 11 a 19 ímpares, 02/40–41.
