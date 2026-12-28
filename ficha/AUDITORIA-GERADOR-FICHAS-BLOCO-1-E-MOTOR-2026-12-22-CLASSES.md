@@ -619,3 +619,25 @@ Próximo lote — consolidação do alcance, distinção de efeitos manuais e pe
 Ainda em 10/177, 8168 omite Auto-hipnose, Estabilização e Identificar Psiquismo. Não estender à mecânica completa do suplemento psíquico citado. A categoria Conhecimento irrestrita do lote IV também alcança 10 7863/51, 7865/54, 7866/55, 7867/56, 7868/57, 7870/61, 7871/62, 7874/68, 7877/73, 7878/74, 7881/78, 8168/177, 8174/180, 8177/181, 8179/185. Em 16 9874/7 arcano e local, 9880/12 natureza mais opções de totem, 9905/26 nobreza e realeza. Controle 9900/21 admite todas. Logo ao menos 73 perfis distintos com expansão indevida, sem somar o segundo tipo de omissão por classe.
 
 Próximo lote — consolidar classificações com unidade e escopo explícitos e pendências residuais.
+
+### E1-02 • lote X • r100 • 27/12
+
+**M-010 e M-012, interfaces das classes.** 02 PDF 141 tabela 8–10. dominio.duas_armas reproduz os quatro pares C, sem talento −6/−10 e −4/−8, com talento −4/−4 e −2/−2, na ordem arma secundária não leve e leve. Em dominio 817–831 os seletores são leve ou capacidade oversized_two_weapon e marcador manual ou capacidade two_weapon. weapon_consult 72 aceita um booleano. O ajuste da prévia não comprova a origem. efeitos_basicos 387–391 recebe o estilo do ranger. Não conceder estilo em função de canal legado.
+
+|ID|Livro/PDF|Distinção e resultado|
+|---|---|---|
+|ref-5714|06/90–91|NC texto de Defesa no 5º traz −3. A prosa fixa +3 e a sequência é +1/+2/+3 em 1/3/5. Faltam versatilidade em 3 e ataque em movimento com ambas em 5 no texto. Ambidestria 2/4 só descritiva na rota. Com talento e condições satisfeitas deveria haver −3/−1 e depois −2/0 conforme o peso da arma secundária, aplicados às duas mãos. IA do ajuste de classe na fórmula. Perde benefícios pertinentes com armadura média ou pesada.|
+|ref-157|01/47–48|IA de tratamento automático da cimitarra como leve para Dervixe nesse cálculo. Dança exige armas cortantes. Não converter genericamente espada longa em leve.|
+|ref-19|01/16|IA da concessão condicional do 2º no conjunto automático, restrita ao daisho, mesmo sem pré-requisitos.|
+|ref-5683|06/79|IA da concessão equivalente de Pirata Temível com armadura leve ou sem armadura.|
+|ref-1|01/10–11|Golpe Perspicaz em 3 restringe arma, carga, armadura e alvo. Descritivo na rota, sem somar INT indiscriminadamente.|
+|ref-348|01/94–95|Elfo ou meio-elfo é uma condição entre várias. Canção da Espada e Canção Arcana Menor pedem espada longa ou sabre com a outra mão vazia. A primeira também exclui armadura média e pesada. Administração manual.|
+|ref-5638 e ref-5673|06/64 e 75|A permissão gestual e material exige uma adaga em cada mão. No primeiro, 5 admite uma carga de toque por adaga. Administração manual. Não transferir às espadas.|
+|ref-253|01/69–70|NC texto folha por falha em 1/5. IA no desconto conforme lote I. Em 2 escolha de guerreiro ou metamagia, em 4 canalização com ação de movimento e consumo da magia, próximo alvo atingido. Não aplicável ao nível 1 para essas duas concessões.|
+|ref-9900|16/19–21|Combate conjurando em 2 não aparece em FIXED_FEATS. Canalização de toque em 3 por ação padrão e 13 no ataque total por alvo atingido. Administração manual na rota. Distinguir de Lâmina e de armazenamento na arma.|
+
+**Conhecimento.** Os 116 registros ref- com categoria literal foram particionados. NC em 86, incluídos os 73 dos lotes IV e IX e os seguintes 13. 01 5/12, 19/15, 100/31, 230/62. 05 4916/16. 06 5476/11, 5488/15, 5524/28, 5647/67–68 e 5658/69. 07 6026/12, 6036/19. 10 7879/75–76. Todos aceitam o teste Arquitetura e Engenharia, inclusive onde indevido. A prova é a generalização a qualquer especialidade, não a proibição desta em todas as 86.
+
+C de abrangência para 26 entradas universais ou com todas as perícias, conforme páginas da matriz e ajustes do lote V. 4939, 4969, 4987, 5007, 5013, 5019, 5027, 5031, 5038, 5088, 5565, 5624, 5679, 6091, 6108, 7861, 7869, 7873, 7880, 8181, 8182, 4920, 6032, 9900, 2383, 2387. Para 232, 253, 319 e 331 (01/63,69,86,92) C literal do rótulo sem especialidade. Não inferir requisito de ingresso a partir da lista. Provas com nomes separados, arcano/planos/natureza, deram VVV em mago, arquimago e 253, FFF em guerreiro, VFF em cavaleiro arcano e bruxo. Em 05/11 a grafia os planos não coincide com planos no teste de bruxo. Conferir alias antes de aceitar equivalência na interface.
+
+Próximo lote — reconciliação final dos conjuntos, causas e ressalvas.
