@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BL** — Totem e proficiências.
+**Última entrega XXXIII-BM** — Aura dracônica.
 
-**Próxima entrega** — XXXIII-BM, Aura dracônica.
+**Próxima entrega** — XXXIII-BN, Efeitos das auras.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2110,3 +2110,9 @@ Próximo — XXXIII-BL, ref-9880 Dragon Shaman, proficiências e escolha do tote
 16 PDF 12–14, ref-9880. NC de descrição genérica em IX. 1.1. Armas simples, armaduras leves e médias, escudos exceto torre. Totem obrigatório dentre dez dragões, distância de tendência no máximo um passo. Define três perícias adicionais, adaptação e sopro. Linha de ácido para negro e cobre, eletricidade para azul e bronze, fogo para latão. Cone de fogo para ouro e vermelho, ácido para verde, frio para prata e branco. Preservar controles de proficiência anteriores.
 
 Próximo — XXXIII-BM, Aura dracônica.
+
+### E1-02 • XXXIII-BM • 28/12/2026
+
+16 PDF 12–14, ref-9880. NC de descrição genérica em IX. 1.1/5.1/10.1/15.1/20.1. Bônus B de 1 a 5. Três escolhas iniciais, mais uma no 3º, 5º, 7º e 9º. Uma ativa por vez, ação rápida para projetar ou trocar, livre para dispensar. Pode começar ativa. Inclui usuário e aliados a 9 m com linha de efeito. Cessa por inconsciência ou morte, não por mera incapacidade de agir.
+
+Próximo — XXXIII-BN, Efeitos das auras.
