@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXIII-A** — Monge, emprego de armas e rajada.
+**Última entrega XXIII-B** — Monge, três escolhas e efeitos de nível 3.
 
-**Próxima entrega** — XXIII-B, talentos adicionais e movimento de monge.
+**Próxima entrega** — XXIII-C, graduação da queda junto à parede.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1276,3 +1276,9 @@ Próximo — XXIII-A, fechar efeitos comuns restantes do monge, PDF 02/44–48.
 02 PDF 44–46. monge 1.1 conforme no talento e ameaça desarmada. 1.2 e 11.2 conformes para ataque total, armas especiais ou desarmado e um, depois dois ataques adicionais no maior bônus. A penalidade decrescente vale para todos. A menção a dano segundo a tabela e a existência do talento não demonstram geração de todos os ataques em combate. Manter controle de equipamento em XIV. Não estender a Rajada a uma espada comum por proficiência obtida em outra classe.
 
 Próximo — XXIII-B, talentos adicionais e movimento de monge.
+
+### E1-02 • XXIII-B • 28/12/2026
+
+02/44–46. monge 1.3/2.2/6.1 conformes no calendário e dispensa de pré-requisitos, preservada a lista delimitada por nível de XIV. 3.1 conforme no bônus de melhoria de movimento, classes_basicas 181 calcula 3 m por três níveis inteiros, sem armadura ou escudo e carga leve. 3.2 conforme em +2 nas resistências contra Encantamento. D nesse último caso, não aplicar a Vontade incondicionalmente.
+
+Próximo — XXIII-C, graduação da queda junto à parede.
