@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVIII-I** — Arquimago, requisito de espaço.
+**Última entrega XXIX-A** — Assassino, estudo, veneno e magia.
 
-**Próxima entrega** — XXIX-A, assassino e limites especiais.
+**Próxima entrega** — XXIX-B, resistência e ocultação.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1474,3 +1474,9 @@ Próximo — XXVIII-I, arquimago e sacrifício de espaços.
 03/186–187 archmage 1.1–5.1. Conforme em uma escolha a cada nível com sacrifício permanente de espaço elegível. A elegibilidade exige acesso efetivo ao círculo e custo da habilidade, não apenas nível de conjurador. P em XV. Não compensar o sacrifício com novo canal nem usar uma linha de avanço ausente como prova do pagamento.
 
 Próximo — XXIX-A, assassino e limites especiais.
+
+### E1-02 • XXIX-A • 28/12/2026
+
+03 PDF 187–189 assassin 1.2 conforme no estudo por três rodadas e janela de três para atingir com ataque furtivo corporal que cause dano. Fortitude CD 10 + nível da classe + modificador de Inteligência, paralisia por 1d6 + nível em rodadas se escolhida. D. 1.3 conforme na prevenção de acidente ao aplicar veneno e 1.4 no caráter espontâneo por Inteligência. P de magia, ressalvas de espaço zero e troca de XIV. Dano furtivo em XXII-K.
+
+Próximo — XXIX-B, resistência e ocultação.
