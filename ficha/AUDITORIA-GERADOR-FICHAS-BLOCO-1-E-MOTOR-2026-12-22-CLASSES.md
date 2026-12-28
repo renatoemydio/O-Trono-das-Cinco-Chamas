@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-EJ** — Gigante Atirador, captura e alcance.
+**Última entrega XXXIII-EK** — Truques de duas mãos.
 
-**Próxima entrega** — XXXIII-EK, Truques de duas mãos.
+**Próxima entrega** — XXXIII-EL, ref-200 Gnomo Matador de Gigantes, inimigo predileto.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2566,3 +2566,9 @@ Próximo — XXXIII-EJ, Gigante Atirador, captura e alcance.
 01 PDF 54–55 ref-195. NC IX 1.1. Apanhar Objetos mesmo sem requisitos, captura armas até o próprio tamanho e pode devolver imediatamente. Rótulo arremessar truncado. Arremessar Arma adicional, admite objetos até carga leve, improvisados −2 em vez de −4. Incremento 3 m mais 1,5 m por categoria acima de Grande.
 
 Próximo — XXXIII-EK, Truques de duas mãos.
+
+### E1-02 • XXXIII-EK • 28/12/2026
+
+01 PDF 55 ref-195. NC IX 2.1/3.1. Uma escolha por marco, duas mãos e rodada completa. Área exige arma Enorme ou maior, casa CA 10 e Reflexos CD 10 + ataque à distância para evitar dano. Nocaute derruba Médio ou menor se causar dano. Meteoro usa dobro do modificador de Força. Sobrecarga permite arma duas categorias maior ou objeto até carga média. Ataque Poderoso à distância até 9 m.
+
+Próximo — XXXIII-EL, ref-200 Gnomo Matador de Gigantes, inimigo predileto.
