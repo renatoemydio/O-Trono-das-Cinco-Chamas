@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXI-C** — Mago Vermelho, nível efetivo.
+**Última entrega XXXI-D** — Mago Vermelho, círculos.
 
-**Próxima entrega** — XXXI-D, círculo, tatuagem e escolha.
+**Próxima entrega** — XXXI-E, segredos de mestre do conhecimento.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1558,3 +1558,9 @@ Próximo — XXXI-C, Poder Mágico.
 03/195 red-wizard 2.1/4.1/6.1/8.1/10.2. Conforme em +1 a +5 efetivos para variáveis e testes do nível de conjurador. Não são espaços adicionais. A redação de acumulação menciona a escola especializada. A descrição restringe a ela todo o benefício. Ressalva de escopo, não generalizar a outras escolas sem autoridade adicional. D em XV.
 
 Próximo — XXXI-D, círculo, tatuagem e escolha.
+
+### E1-02 • XXXI-D • 28/12/2026
+
+03/195–196 red-wizard 5.1 conforme na lista de criação, metamágico ou Dominar Magia. 5.2 e 10.1 NC de precisão de contagem, são cinco ou nove assistentes além do líder, não participantes totais. 7.2 conforme no consentimento e qualificação, texto incompleto quanto ao talento Foco em Tatuagem concedido. Gestão manual do círculo. Não confundir com níveis de magia.
+
+Próximo — XXXI-E, segredos de mestre do conhecimento.
