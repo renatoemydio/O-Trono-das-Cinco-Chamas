@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HE** — Acorde Sublime, conhecimento e poder.
+**Última entrega XXXIII-HF** — Atemporalidade e chama cósmica.
 
-**Próxima entrega** — XXXIII-HF, Atemporalidade e chama cósmica.
+**Próxima entrega** — XXXIII-HG, Arcanamaca, exceção de alvo.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3004,3 +3004,9 @@ Próximo — XXXIII-HE, Acorde Sublime, conhecimento e poder.
 05 PDF 26–27 ref-4939. NC IX 1.1 conhecimento de bardo soma nível integral da classe, usos diários da música somam metade arredondada abaixo. Canções gastam da mesma reserva. 2.1 Atuação 12, movimento, próxima magia até fim do turno seguinte ganha nível de conjurador +0/+1/+2/+4 para teste ≤9/10–19/20–29/≥30. Perde o uso mesmo se expirar.
 
 Próximo — XXXIII-HF, Atemporalidade e chama cósmica.
+
+### E1-02 • XXXIII-HF • 28/12/2026
+
+05 PDF 27 ref-4939. NC IX 6.1 Atuação 16, padrão, uma criatura em 18 m com linha de efeito. Vontade CD 10 + nível da classe + modificador de Carisma anula. Sem agir, sofrer efeitos ou cair enquanto toca, máximo um minuto por nível, retorno imediato. 10.1 Atuação 20, dois usos, dispersão de 6 m centrada a até 30 m com linha de efeito, dano igual ao teste de Atuação, Reflexos mesma CD para metade.
+
+Próximo — XXXIII-HG, Arcanamaca, exceção de alvo.
