@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FU** — Acrobático, dois por um e ponto fraco.
+**Última entrega XXXIII-FV** — Mestre Bêbado, doses.
 
-**Próxima entrega** — XXXIII-FV, Mestre Bêbado, doses.
+**Próxima entrega** — XXXIII-FW, Armas improvisadas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2788,3 +2788,9 @@ Próximo — XXXIII-FU, Acrobático, dois por um e ponto fraco.
 01 PDF 77–78 ref-281. Alternativas de FR omitidas em IX. Sem armadura pesada, arremesso padrão único durante acrobacia, resultado ≥25 evita provocar. Dois alvos adjacentes, uma jogada −4 contra cada CA, danos e confirmações separados. Ponto Fraco só a partir do 5º, toque à distância contra tamanho igual ou maior, sem bônus de Força no dano.
 
 Próximo — XXXIII-FV, Mestre Bêbado, doses.
+
+### E1-02 • XXXIII-FV • 28/12/2026
+
+01 PDF 79–80 ref-288. NC IX 1.1. Ação de movimento em combate por dose, −2 Sabedoria e Inteligência e +2 em Força ou Constituição à escolha. Benefícios limitados a tantas doses quanto níveis de classe, duração 3 + nível de classe rodadas. Permite retorno a monge.
+
+Próximo — XXXIII-FW, Armas improvisadas.
