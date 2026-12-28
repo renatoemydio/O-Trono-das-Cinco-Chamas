@@ -535,3 +535,30 @@ Localizadores físicos PDF por ID, mesmo livro da matriz. Página única para am
 progressao 577 e 1305 e função pontos_pericia. Piso de um após modificador histórico de INT, humano soma um antes do multiplicador inicial, avanço posterior sem quadruplicação. A falha de especialização do lote IV afeta a compra de graduações independentemente da parcela. Não presumir que o orçamento tenha sido gasto.
 
 Próximo lote — proficiências e verificação de exceções. Permanecem abertas as pendências individuais do lote IV.
+
+### E1-02 • lote VI • r100 • 27/12
+
+**Ingresso do Cavaleiro Arcano NC alta.** 03 PDF 189 exige todas as armas comuns. prestigio.py MARTIAL_CLASSES e requirement_state 286–288 usam lista fechada e alternativa por talento. Oito estados descartáveis criados por modelos.new_level_one, humano, seis atributos 14, sem talento compensatório. Consultada só a cláusula proficiency real de eldritch-knight, não a elegibilidade inteira. Guerreiro V, Mago F, ambos C. Seis falsos negativos com classe- seguido do ID, todos com comum em proficiency.weapons.
+
+|ID|Livro/PDF|Resultado|
+|---|---|---|
+|ref-1|01/10|NC|
+|ref-5|01/12|NC|
+|ref-19|01/16|NC|
+|ref-2387|03/112|NC|
+|ref-9900|16/19|NC|
+|ref-9905|16/25|NC|
+
+16/19 explicita armas marciais. Não inferir daí a extensão a todas as simples. A lista também aceita blackguard, dwarven-defender, arcane-archer e duelist. Não transferir essa aceitação para a rolagem de ataque. classes_basicas.with_weapon_training 68–125 cruza níveis com o catálogo básico, raça e talentos, sem usar as proficiências de prestígio. Elfo com treino racial pode mascarar ausência para espada longa, sabre e arcos. A proficiência individual não satisfaz sozinha o conjunto requerido.
+
+**Concessões suplementares IA no cadastro de proficiências de prestígio.** Relação mínima positiva, páginas PDF e escopo comprovado. Considerar eventual conhecimento prévio sem duplicar concessão. Prefixo ref-.
+
+- 01 45/20, 106/34 e 200/56 simples e comuns. 122/38, 130/40 e 140/42 escudo de corpo.
+- 05 4957/31 simples.
+- 06 5530/30 e 5592/44 simples, comuns e leves. 5558/35 armadura leve. 5606/49 simples, comuns, armaduras e escudos exceto corpo. 5618/54 simples. 5647/68 simples, comuns, leves e médias. 5679/77 simples, armaduras e escudos. 5683/79 simples, comuns leves e sabres. 5693/82 armadura leve. 5718/92 simples, comuns e rede.
+- 07 6078/32, 6144/50, 6162/54, 6167/56 e 6237/77 simples, comuns, armaduras e escudos. 6122/42 e 6213/68 simples. 6183/61 comuns, armaduras leves e médias. 6223/70 simples e sabres.
+- 10 7863/51, 7864/53 e 7877/73 simples e armaduras leves. 7866/55 simples e comuns. 7875/69 e 8179/185 chicote. 7878/74 comuns, simples, armaduras e escudos. Não transpor a concessão de 01/38 para 10/56, onde o homônimo não recebe proficiência adicional. 03/190 shadowdancer tem lista específica omitida, fora dos suplementares.
+
+**Contraprovas.** Nos 18 novos IDs dos lotes II–III, 138 chamadas casting_steps com os níveis enumerados deram zero grades. Ausência antecede leitura do estado. 8178 e 6244 sem casting e fora de BOOK_CASTING. bonus_at direto em todos os níveis de 140, 7866, 7871, 7877 e 6244 sem oferta. Trata-se de ausência de escolha automática, sem contar de novo texto ou campo.
+
+Próximo lote — verificar as restantes exceções normativas e registrar limites de cobertura por requisito.
