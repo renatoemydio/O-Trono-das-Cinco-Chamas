@@ -4,10 +4,10 @@ Causa SES-000008-CP5; Mestre; autorização expressa de Renato para CP5 exclusiv
 
 ## Cadeia CP5
 - CP5.01 — feitos: 9d692b93fc805b7e57a211dd8199e9ec5b4d6739.
-- CP5.02 — ND, participantes e níveis: resultado imediatamente anterior.
-- CP5.03 — cálculo de XP: resultado imediatamente anterior.
-- CP5.04 — decisões e evolução: resultado imediatamente anterior.
-- CP5.05 — companheiros: resultado imediatamente anterior.
+- CP5.02 — ND, participantes e níveis: blob `8b4d2701a37f646c1058e8c62834f1149ff29917`.
+- CP5.03 — cálculo de XP: blob `fd3905b3243db647ad8c05de247f3bd6aefb24b9`.
+- CP5.04 — decisões e evolução: blob `e98abaeaf8f9ad76ec0db49fceade7ee068a7447`.
+- CP5.05 — companheiros: blob `1cd6ed277318aa672321ada8f8875bebea02b328`.
 
 ## Proposta documental
 | Titular | XP padrão | XP de história | XP adquirido no CP5 |
