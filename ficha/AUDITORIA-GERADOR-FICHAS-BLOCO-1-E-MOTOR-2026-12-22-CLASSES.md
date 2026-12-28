@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FV** — Mestre Bêbado, doses.
+**Última entrega XXXIII-FW** — Armas improvisadas.
 
-**Próxima entrega** — XXXIII-FW, Armas improvisadas.
+**Próxima entrega** — XXXIII-FX, Cambalear e defesa.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2794,3 +2794,9 @@ Próximo — XXXIII-FV, Mestre Bêbado, doses.
 01 PDF 79–80 ref-288. NC IX 1.1. Ação de movimento em combate por dose, −2 Sabedoria e Inteligência e +2 em Força ou Constituição à escolha. Benefícios limitados a tantas doses quanto níveis de classe, duração 3 + nível de classe rodadas. Permite retorno a monge.
 
 Próximo — XXXIII-FW, Armas improvisadas.
+
+### E1-02 • XXXIII-FW • 28/12/2026
+
+01 PDF 79–80 ref-288. NC IX 1.1/4.1/9.1 e ausência de 5º. Dano desarmado mais 1d4, depois 1d8 no 5º e 1d12 no 9º. Tipo segundo objeto, quebra com 1 no ataque. No 4º objetos longos dão alcance, várias pernas +2 desarme, largos e retos servem de escudo de corpo.
+
+Próximo — XXXIII-FX, Cambalear e defesa.
