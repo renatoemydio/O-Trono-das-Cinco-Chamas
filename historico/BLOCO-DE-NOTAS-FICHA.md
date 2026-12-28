@@ -67,14 +67,14 @@ Renato aceitou o CP5 com a estimativa então apresentada. A [conferência poster
 | Thorek | 0 | 0 | **0 XP** |
 | Tae | 0 | 0 | **0 XP** |
 
-Conforme CP5.02–05, não foi comprovado encontro remunerável nem objetivo concluído que gere XP nesta sessão. Os fundamentos e a conta permanecem exclusivamente nos documentos CP5.02 e CP5.03; não recalcular nem recreditar. CP5.06 é **proposta documental aguardando aceite expresso de Renato**. Os números acima são a proposta apurada, não crédito aplicado, saldo cumulativo ou autorização de progressão.
+Conforme CP5.02–05, não foi comprovado encontro remunerável nem objetivo concluído que gere XP nesta sessão. Os fundamentos e a conta permanecem exclusivamente nos documentos CP5.02 e CP5.03; não recalcular nem recreditar. CP5.06 foi **aceito expressamente por Renato em 28/12/2026 às 13h19**, conforme [registro de aceite e autorização CP6](SES-000008/cp6/ACEITE-CP5-AUTORIZACAO-CP6.md). Os números acima são apuração documental aceita, não crédito aplicado, saldo cumulativo ou autorização de progressão.
 
 ### Efeitos e ressalvas preservados
 
 - **Nenhum efeito mecânico novo aplicado.** Nenhum XP lançado, nível/progressão executado, talento, perícia, magia, recurso ou item alterado. A Ficha 2.0 permanece sem escrita; este bloco continua sendo apenas registro documental.
 - CP4 foi aceito exclusivamente no plano documental, com ressalvas; não houve homologação mecânica integral. Permanecem: pagamento narrado de 2 PO com aplicação incerta; provisões sem quantidades e origem demonstradas; ocupação das pedras e estado das magias sem validação independente; validação dos itens limitada à triagem documental; motor proprietário não executado. CP5 não sana nem amplia essas pendências.
 - Aelar permanece referido como nível 8 na base documental CP4.01, sem alteração de nível ou progressão por CP5. Os níveis/saldos dos companheiros não foram presumidos além do necessário à apuração sem prêmio.
-- **Estado:** CP4 documentalmente aceito com ressalvas; CP5.06 proposto e ainda não aceito; nenhum efeito aplicado. CP6 não iniciado nem autorizado por esta entrada.
+- **Estado:** CP4 documentalmente aceito com ressalvas; CP5.06 proposto e ainda não aceito; nenhum efeito aplicado. CP6 documental autorizado por Renato e iniciado conforme o registro de aceite; nenhuma consequência está ainda consolidada nesta entrada.
 
 ## Continuação
 
