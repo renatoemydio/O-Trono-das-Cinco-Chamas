@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXI-B** — Multiclasse e variantes de planos.
+**Última entrega XXI-C** — Treino de armas individualizado em 31 perfis básicos.
 
-**Próxima entrega** — XXI-C, conferir correspondência das 68 concessões nominais de armas das classes básicas.
+**Próxima entrega** — XXI-D, diferenciar treino de classe e racial, com arma renomeada.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1165,3 +1165,12 @@ Próximo — XXI-B, verificar o custo e o teto multiclasse de ref-45 e os aliase
 NC de interoperabilidade. No clérigo e thaumaturgist, planos custa 1 e os planos 2 se a especialização estiver separada. Com nome completo ambos custam 1. No bruxo ocorre 2 e 1 respectivamente nos dois formatos. SKILL_ALIASES reconhece a variante em sentido único e só para o nome base. Não concluir que todas as fichas usem a grafia desfavorável.
 
 Próximo — XXI-C, conferir correspondência das 68 concessões nominais de armas das classes básicas.
+
+### E1-02 • XXI-C • 28/12/2026
+
+classes_basicas.with_weapon_training 68–125, norm real de prestigio, 31 blocos de proficiência. Execução isolada com uma arma de modelo distinto por consulta, jogador humano, sem talentos, níveis e registros de entrada simulados, captura das identidades produzidas antes do cálculo de ataque. Excluídas categorias simples/comum e ataques naturais de forma assumida. Unidade = par classe e nome declarado. 65/68 conformes no reconhecimento literal. As três exceções estão abaixo. Os 65 são os demais nomes de arma da coluna de proficiências da matriz inicial. Não certifica a lista normativa por identidade literal.
+
+- ref-9874 Beguiler 16 PDF 6, NC. A classe concede rapieira, mas o código converte o nome da arma em sabre e o compara à lista que conserva rapieira. Nem Sabre nem Rapieira geraram o ID.
+- bardo 02/27 e ladino 02/40, NC de correspondência interna. Bastão de seiva é convertido em porrete apenas no lado da arma. Nem esse nome nem Porrete nem Bastão geram concessão por nome. O exemplar traz bastão para bardo e não o enumera na lista adicional de ladino. Preservar a divergência editorial separada do teste e a possibilidade de outra categoria cobrir o modelo.
+
+Próximo — XXI-D, diferenciar treino de classe e racial, com arma renomeada.
