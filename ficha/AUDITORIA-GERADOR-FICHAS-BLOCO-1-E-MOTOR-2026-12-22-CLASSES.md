@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CV** — Ataque total e inversão.
+**Última entrega XXXIII-CW** — Inimigo ancestral.
 
-**Próxima entrega** — XXXIII-CW, Inimigo ancestral.
+**Próxima entrega** — XXXIII-CX, Visão no escuro.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2326,3 +2326,9 @@ Próximo — XXXIII-CV, Ataque total e inversão.
 01 PDF 25–26, ref-62. NC por ausência de 8º e 10º em features. Ataque total como ação padrão se montaria percorre de 1,5 m até seu deslocamento terrestre normal, vedada investida. No 10º, uma curva até 90° por rodada em corrida ou investida, livre, Cavalgar CD 25. Investida requer 3 m retos depois da curva. Falha obriga seguir 3 m retos e encerra as ações da montaria no turno. Preservar o denominador de IX.
 
 Próximo — XXXIII-CW, Inimigo ancestral.
+
+### E1-02 • XXXIII-CW • 28/12/2026
+
+01 PDF 27–28, ref-76. NC IX 1.1/4.1/7.1/10.1. Conferem +2/+4/+6/+8 contra orcs em Blefar, Ouvir, Sentir Motivação, Observar, Sobrevivência, ataque e dano. Ataque à distância até 9 m. Imunes a decisivos não afetados. Acumula com inimigo predileto. Manter provas já registradas de esquiva e furtivo.
+
+Próximo — XXXIII-CX, Visão no escuro.
