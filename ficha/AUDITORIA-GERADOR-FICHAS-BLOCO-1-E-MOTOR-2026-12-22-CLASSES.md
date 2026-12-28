@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AS** — Arma divina do Privilegiado.
+**Última entrega XXXIII-AT** — Resistência à energia do Privilegiado.
 
-**Próxima entrega** — XXXIII-AT, Resistência à energia do Privilegiado.
+**Próxima entrega** — XXXIII-AU, Asas e Redução de Dano.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1996,3 +1996,9 @@ Próximo — XXXIII-AS, ref-6026 arma divina, PDF 07/10–13.
 07 PDF 11–12 ref-6026 3.1/12.1. Nomes e níveis conformes. NC de descrição. Foco em Arma e Especialização em Arma incidem na arma predileta da divindade. Em cada marco se já possui o talento pode escolher outro. Não duplicar o mesmo benefício.
 
 Próximo — XXXIII-AT, Resistência à energia do Privilegiado.
+
+### E1-02 • XXXIII-AT • 28/12/2026
+
+07 PDF 11–12 ref-6026 5.1/10.1/15.1. Ordinais conformes. NC de descrição. Resistência 10 em cada tipo, escolhendo outro tipo a cada marco. No 15º são três tipos distintos com resistência 10, não resistência 30 num único tipo.
+
+Próximo — XXXIII-AU, Asas e Redução de Dano.
