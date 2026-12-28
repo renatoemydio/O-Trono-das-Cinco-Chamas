@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DS** — Esforço extra e talentos.
+**Última entrega XXXIII-DT** — Impiedoso e retribuição.
 
-**Próxima entrega** — XXXIII-DT, Impiedoso e retribuição.
+**Próxima entrega** — XXXIII-DU, Retorno e conduta do Protetor.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2464,3 +2464,9 @@ Próximo — XXXIII-DS, Esforço extra e talentos.
 01 PDF 40–41 ref-130. NC IX 2.1/5.1/8.1. Uma vez por dia declarar antes de testar qualquer perícia, +2/+3/+4. Vontade de Ferro no 2º. 3.1 Trespassar Supremo permite passo de 1,5 m entre ataques de Trespassar ou Maior, um por rodada se ainda não percorreu 1,5 m.
 
 Próximo — XXXIII-DT, Impiedoso e retribuição.
+
+### E1-02 • XXXIII-DT • 28/12/2026
+
+01 PDF 40–41 ref-130. NC IX 6.1/9.1 perdem 1/2 ataques de oportunidade adicionais por rodada no maior bônus, cumulativos com Reflexos de Combate. 10.1 contra responsável por deixar aliado inconsciente ou indefeso, modificador de Carisma no ataque e +10 dano se acertar. Usos diários pelo modificador, mínimo um, uma vez por rodada, pode repetir alvo em outra rodada.
+
+Próximo — XXXIII-DU, Retorno e conduta do Protetor.
