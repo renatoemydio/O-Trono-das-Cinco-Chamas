@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-H** — Roubar Magia, capacidade.
+**Última entrega XXXIII-I** — Absorver Magia.
 
-**Próxima entrega** — XXXIII-I, Absorver Magia.
+**Próxima entrega** — XXXIII-J, ref-1 2.1/11.1/20.1 Graça do Duelista básico, PDF 01/9–11.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1774,3 +1774,9 @@ Próximo — XXXIII-H, Roubar Magia, capacidade.
 06 PDF 17–18 ref-5488 12.1/14.1/16.1/18.1. Conforme em 6º/7º/8º/9º círculos máximos roubáveis. NC de descrição, a capacidade simultânea soma círculos até o nível de classe, truque vale meio, excedente exige descarte. Prazo de uma hora. Não acrescentar metamagia à preparação subtraída. Esses limites não concedem espaços próprios de 9º círculo.
 
 Próximo — XXXIII-I, Absorver Magia.
+
+### E1-02 • XXXIII-I • 28/12/2026
+
+06 PDF 19–20 ref-5488 7.1/20.1. Nomes e marco de conjuração imediata conformes. NC de descrição. Após resistência bem-sucedida contra magia que o tenha como alvo específico, sem área ou efeito, testar 1d20 + nível de classe contra 10 + nível de conjurador. Falha conserva a resolução normal. Sucesso anula o efeito e permite aproveitamento sob os limites de Roubar Magia. No 20º o uso imediato admite a original ou magia conhecida. Com B–I e XXXII-V/XXXIII-A ficam localizadas as 20 posições desse perfil, sem homologar execução mecânica.
+
+Próximo — XXXIII-J, ref-1 2.1/11.1/20.1 Graça do Duelista básico, PDF 01/9–11.
