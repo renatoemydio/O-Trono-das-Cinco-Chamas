@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BN** — Efeitos das auras.
+**Última entrega XXXIII-BO** — Foco em Perícia.
 
-**Próxima entrega** — XXXIII-BO, Foco em Perícia.
+**Próxima entrega** — XXXIII-BP, Adaptação dracônica.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2122,3 +2122,9 @@ Próximo — XXXIII-BN, Efeitos das auras.
 16 PDF 12–14, ref-9880. NC de descrição genérica em IX. Mesmas cinco posições de BM. Escudo causa 2B da energia do totem ao agressor que acerta com ataque natural ou arma corporal sem alcance estendido. Poder soma B ao dano corporal. Presença soma B a Blefar, Diplomacia e Intimidar. Sentidos soma B a Ouvir, Observar e iniciativa. Resistência 5B à energia do totem, robustez RD B/magia, vigor cura acelerada B apenas até metade dos PV normais inclusive como condição inicial.
 
 Próximo — XXXIII-BO, Foco em Perícia.
+
+### E1-02 • XXXIII-BO • 28/12/2026
+
+16 PDF 12–14, ref-9880. NC de descrição genérica em IX. 2.1/8.1/16.1. Talento adicional em uma das três perícias do totem, depois em outra a cada concessão. Se as três já têm foco, escolher outra perícia de classe do Dragon Shaman.
+
+Próximo — XXXIII-BP, Adaptação dracônica.
