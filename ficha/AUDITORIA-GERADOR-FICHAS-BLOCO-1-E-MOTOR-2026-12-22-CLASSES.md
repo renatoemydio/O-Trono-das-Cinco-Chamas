@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BY** — Conjuração rápida.
+**Última entrega XXXIII-BZ** — Poder mágico.
 
-**Próxima entrega** — XXXIII-BZ, Poder mágico.
+**Próxima entrega** — XXXIII-CA, ref-9905 Knight, proficiências e código.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2188,3 +2188,9 @@ Próximo — XXXIII-BY, Conjuração rápida.
 16 PDF 20–21, ref-9900. 5.1/10.1/15.1/20.1. Rótulos e limites diários de 1/2/3/4 conferem, substituindo o patamar anterior. NC IX pela falta da condição de tempo original de até uma ação padrão e da conversão em ação rápida.
 
 Próximo — XXXIII-BZ, Poder mágico.
+
+### E1-02 • XXXIII-BZ • 28/12/2026
+
+16 PDF 20–21, ref-9900. 6.1/11.1/16.1/18.1. Bônus +2/+3/+4/+5 corretos. NC IX pela ausência de gatilho e alcance. Após causar dano com ataque corpo a corpo, vale até o fim do encontro no teste de nível de conjurador contra resistência à magia daquele oponente. Não eleva o nível geral. BV–BZ cobrem as 14 posições de IX desta classe, mais a omissão no 1º.
+
+Próximo — XXXIII-CA, ref-9905 Knight, proficiências e código.
