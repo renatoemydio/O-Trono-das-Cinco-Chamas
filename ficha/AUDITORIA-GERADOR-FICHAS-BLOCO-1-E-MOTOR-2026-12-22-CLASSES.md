@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BO** — Foco em Perícia.
+**Última entrega XXXIII-BP** — Adaptação dracônica.
 
-**Próxima entrega** — XXXIII-BP, Adaptação dracônica.
+**Próxima entrega** — XXXIII-BQ, Sopro dracônico.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2128,3 +2128,9 @@ Próximo — XXXIII-BO, Foco em Perícia.
 16 PDF 12–14, ref-9880. NC de descrição genérica em IX. 2.1/8.1/16.1. Talento adicional em uma das três perícias do totem, depois em outra a cada concessão. Se as três já têm foco, escolher outra perícia de classe do Dragon Shaman.
 
 Próximo — XXXIII-BP, Adaptação dracônica.
+
+### E1-02 • XXXIII-BP • 28/12/2026
+
+16 PDF 12–14, ref-9880. NC de descrição genérica em IX. 3.1/13.1. Extraordinárias permanentes para negro, bronze, ouro e verde (respiração e uso livre de magias e habilidades sob água), vermelho (+5 competência em Avaliação e Procurar), branco (gelo sem perda de velocidade ou Equilíbrio). Similares a magia à vontade para azul (ventriloquismo), latão, cobre e prata (suportar elementos, patas de aranha e queda suave respectivamente, só em si). NC de conjurador igual ao nível da classe, CD 10 + círculo + modificador de Carisma. No 13º compartilha por ação rápida com aliados escolhidos a 9 m, na ativação se similar a magia. Termina por dispensa livre ou fim da duração, o que ocorrer antes.
+
+Próximo — XXXIII-BQ, Sopro dracônico.
