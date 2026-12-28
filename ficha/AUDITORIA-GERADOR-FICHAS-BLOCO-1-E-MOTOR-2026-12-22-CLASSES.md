@@ -1,5 +1,19 @@
 # Classes · 1A · r99 · 27/12/2026
 
+<!-- RETOMADA -->
+## Retomada curta da E1-02 · 28/12/2026 · aberta
+
+Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
+
+**Última entrega XVII-A** — Druida 1, posições 1.1–1.5 examinadas.
+
+**Próxima entrega** — XVII-B, druida 2.1, 3.1 e 4.1. Livro do Jogador PDF 34, texto e gatilhos situacionais.
+
+Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
+
+Ao retomar, conferir main, governança e revisão aplicável. Extrair só este bloco, o último lote e as fontes necessárias. Se houver mudança, revalidar apenas as dependências afetadas. Cada lote cobre uma regra ou até cinco posições afins. Gravar evidência no fim e substituir este bloco no mesmo commit com SHA do arquivo conferido. Reler por commit e em main antes de avançar. Em retorno incerto, localizar o ID antes de repetir. A ausência de recibo no chat não invalida gravação confirmada no GitHub.
+<!-- FIM RETOMADA -->
+
 Parte do [registro central](AUDITORIA-GERADOR-FICHAS-BLOCO-1-E-MOTOR-2026-12-22.md), §§33.3, 33.8, 38 e 42. O localizador indica livro e página física da tabela ou entrada. Para o Jogador usam-se páginas impressas. DV é o dado de vida. PT é a parcela fixa de pontos. Boas indica as resistências fortes. H e P contam ocorrências de habilidades por nível e entradas de proficiência (nas básicas, armas / armaduras / escudos) no cadastro. Zero pode coexistir com regra textual ou herdada. A última coluna classifica a prova específica. NC identifica M-023 na via canônica. IA indica implementação ausente no planejamento automático de conjuração. Parcial identifica uma verificação incompleta e não constitui classificação normativa final.
 
 A coluna Avanço identifica níveis com pelo menos uma concessão da classe anterior nas tabelas localizadas pelo título, sequência inteira dos níveis e coluna de conjuração. Adepto das Sombras teve inspeção visual. A coluna não decide tradição, avanço duplo ou conflito entre prosa e tabela. Para cada posição indicada o cadastro carece de casting e casting_steps retorna vazio por construção. Uma célula vazia não exclui direito. Conferir as exceções antes de qualquer aplicação.
@@ -967,3 +981,15 @@ Confronto por ID das listas nominais da matriz de origem com os blocos de períc
 * 03/185 arcane-archer — NC documental entre cadastro (leves e médias) e exemplar português (leves e pesadas), verificado na imagem da página. Decisão necessária para eventual substituição da redação do exemplar por outra autoridade se demonstrada. Não conceder as três categorias por união. Distinguir do homônimo de outra fonte.
 
 Limites — o reconhecimento de famílias não certifica cada especialidade, cada arma equivalente ou cada combinação de talentos, raça, domínios e histórico. Não somar resultados desse controle à matriz XI. Próximo registro no central — consolidar o alcance demonstrado e as ressalvas.
+
+### E1-02 • XVII-A • 28/12/2026
+
+Continuação de XV, druida. Livro do Jogador PDF 32–35. Controle por efeito, sem nova contagem da concessão.
+
+- 1.1 Companheiro — Conforme na indicação de escolha e ajuste do nível pela espécie. Administração manual da criatura conforme XV. Não inferir atributos da criatura a partir da descrição.
+- 1.2 Empatia — Conforme na descrição de teste, distância, tempo e penalidade para besta mágica. Refinamento de D em XV. efeitos_basicos.py 42–51 e 77–80 reconhece a sinergia de Adestrar Animais. Em 249–253 o filtro exclui as condicionais do bônus automático, corretamente para uma rolagem situacional. Resolução manual, sem crédito permanente.
+- 1.3 Senso — Conforme no texto. Implementação ausente na rota examinada para os dois bônus de +2, Conhecimento (natureza) e Sobrevivência. A mera inclusão como perícia de classe não altera o total.
+- 1.4 Druídico — Implementação ausente na concessão automática anunciada. Aquisição gratuita distinta da proibição de ensinar e da perda tratada em XIV.
+- 1.5 Conversão — Conforme na equivalência de círculo igual ou inferior e no consumo da preparação. Administração manual no recorte de XV. Não modelar como espaço adicional nem como aumento do nível de conjurador.
+
+Próximo — XVII-B, druida 2.1, 3.1 e 4.1. Livro do Jogador PDF 34, texto e gatilhos situacionais.
