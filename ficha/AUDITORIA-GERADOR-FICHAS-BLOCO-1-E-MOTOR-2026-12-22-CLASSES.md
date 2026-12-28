@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-G** — Ataque Furtivo do Caçador Sombrio.
+**Última entrega XXXII-H** — Lâmina Invisível.
 
-**Próxima entrega** — XXXII-H, Lâmina Invisível.
+**Próxima entrega** — XXXII-I, Evasão do Mestre do Arremesso.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1630,3 +1630,9 @@ Próximo — XXXII-G, Ataque Furtivo do Caçador Sombrio.
 01 PDF 32–33 ref-100 3.1. P. Conforme em 1d6, perda do bônus de Destreza mesmo se inexistente ou flanqueamento, 9 m e exclusão da multiplicação no decisivo. NC de completude do texto comum para contusão, que não autoriza converter uma arma letal aceitando penalidade.
 
 Próximo — XXXII-H, Lâmina Invisível.
+
+### E1-02 • XXXII-H • 28/12/2026
+
+01 PDF 71–72 ref-264 1.1/3.1/5.1. P. Conforme em +1/+2/+3d6 e soma com outra classe. NC no alcance da descrição. rule_for corta o qualificador entre parênteses ao procurar a chave comum. O título preserva adagas, mas também são elegíveis kukris e adagas de soco. Similares dependem de permissão. O filtro vale para a parcela desta classe.
+
+Próximo — XXXII-I, Evasão do Mestre do Arremesso.
