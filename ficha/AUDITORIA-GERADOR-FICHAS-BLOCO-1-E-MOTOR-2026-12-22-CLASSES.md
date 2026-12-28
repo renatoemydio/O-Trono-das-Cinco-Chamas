@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-GF** — Metamorfo de Guerra, condições e armas.
+**Última entrega XXXIII-GG** — Corpo, alcance e cura.
 
-**Próxima entrega** — XXXIII-GG, Corpo, alcance e cura.
+**Próxima entrega** — XXXIII-GH, Forma instantânea ou multiforme.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2854,3 +2854,9 @@ Próximo — XXXIII-GF, Metamorfo de Guerra, condições e armas.
 01 PDF 83–85 ref-310. NC IX 1.1. Habilidades fora da forma natural. Imune a atordoamento e decisivos. Rótulo armas truncado. Por movimento cria armas naturais conforme tamanho da forma, se já possui o tipo usa dano de uma categoria maior. Pode reconfigurar mesmo após metamorfose ou forma selvagem.
 
 Próximo — XXXIII-GG, Corpo, alcance e cura.
+
+### E1-02 • XXXIII-GG • 28/12/2026
+
+01 PDF 83–85 ref-310. NC IX 2.1/3.1/4.1. Força e Constituição +4. Alcance natural +1,5 m oculto até usar. Cura acelerada 2 e opção de rodada completa para recuperar 10 PV com Concentração de CD igual ao dano total sofrido.
+
+Próximo — XXXIII-GH, Forma instantânea ou multiforme.
