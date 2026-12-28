@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXX-A** — Discípulo do Dragão, atributos e armadura.
+**Última entrega XXX-B** — Discípulo do Dragão, armas naturais e ancestral.
 
-**Próxima entrega** — XXX-B, ataques naturais e sopro.
+**Próxima entrega** — XXX-C, sentido, voo e apoteose.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1516,3 +1516,9 @@ Próximo — XXX-A, atributos e armadura de discípulo do dragão.
 03/191–192 dragon-disciple. Séries F em XV. Armadura natural 1.1/4.2/7.2 conforme em totais +1/+2/+3, não +6. Atributos 2.1/4.1 conforme em dois acréscimos de +2 For, 6.1 em +2 Con e 8.1 em +2 Int. Não reaplicar a série por mudança de forma. Apoteose tratada à parte.
 
 Próximo — XXX-B, ataques naturais e sopro.
+
+### E1-02 • XXX-B • 28/12/2026
+
+03/191–192 dragon-disciple 1.2 escolha de ancestral determina energia e forma do sopro. 2.2 conforme na comparação de dados naturais existentes com os da classe conforme tamanho. Mordida primária e garras secundárias não implicam três ataques extras ao empunhar duas armas. 3.1/7.1 conformes no sopro diário de 2d8/4d8 com CD 10 + nível da classe + modificador de Con. Administração manual da área e salvamento.
+
+Próximo — XXX-C, sentido, voo e apoteose.
