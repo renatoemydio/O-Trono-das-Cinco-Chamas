@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-T** — Presença Aterradora.
+**Última entrega XXXIII-U** — Mago de Armadura e Vantagem do Mago da Guerra.
 
-**Próxima entrega** — XXXIII-U, ref-4916 Mago de Armadura e efeito associado ao 1º nível, PDF 05/14–16.
+**Próxima entrega** — XXXIII-V, Aprendizado Avançado.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1846,3 +1846,9 @@ Próximo — XXXIII-T, Presença Aterradora.
 01 PDF 16 ref-19 20.1. Nome conforme. NC de descrição. Desembainhar a espada afeta inimigos a até 18 m, Vontade CD 20 + modificador de Carisma. Falha por 4d6 rodadas, apavorado até 4 DV ou abalado de 5 a 19 DV. A partir de 20 DV há imunidade. Sucesso protege por 24 h contra o mesmo samurai. P–T cobrem 14 posições distintas. Mantidas as ressalvas anteriores de conduta e multiclasse.
 
 Próximo — XXXIII-U, ref-4916 Mago de Armadura e efeito associado ao 1º nível, PDF 05/14–16.
+
+### E1-02 • XXXIII-U • 28/12/2026
+
+05 PDF 15–18 ref-4916 1.1/8.1. Conforme em leve e média. A isenção de falha arcana abrange escudo leve e magias da classe, sem extensão a escudo pesado ou outra classe. NC em 1.1, a linha seguinte da tabela traz Vantagem do Mago da Guerra, omitida no cadastro. Modificador de Inteligência ao dano de PV das magias da classe, uma vez por conjuração, todos os atingidos em área, um projétil escolhido, a cada turno em dano prolongado. Cajados elegíveis são exceção ao tratamento de itens como pergaminhos e varinhas.
+
+Próximo — XXXIII-V, Aprendizado Avançado.
