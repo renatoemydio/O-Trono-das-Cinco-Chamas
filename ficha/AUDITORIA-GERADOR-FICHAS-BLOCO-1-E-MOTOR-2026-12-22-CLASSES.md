@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HH** — Discípulo da Estrela Verde, redução e conjuração.
+**Última entrega XXXIII-HI** — Dependência e rigor metalúrgico.
 
-**Próxima entrega** — XXXIII-HI, Dependência e rigor metalúrgico.
+**Próxima entrega** — XXXIII-HJ, Pancada e fortificação.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3022,3 +3022,9 @@ Próximo — XXXIII-HH, ref-4957 Discípulo da Estrela Verde, redução e nível
 05 PDF 30–32 ref-4957. NC IX 1.1. Redução por adamante igual ao nível da classe até 10. Nível efetivo de conjurador soma classe integral à via arcana escolhida, separadamente das vagas e conhecidas só nos pares. Mago 5/discípulo 4 conjura a nível 9 com acesso de mago 7. Não somar avanços em dobro.
 
 Próximo — XXXIII-HI, Dependência e rigor metalúrgico.
+
+### E1-02 • XXXIII-HI • 28/12/2026
+
+05 PDF 31–32 ref-4957. NC IX 1.1/4.1/7.1/10.1. Após o 1º exige por nível ritual de 24 h com 0,5 kg de metal estelar e 1.000 PO de insumos para liberar especiais, ressalvados ataque base, resistências, perícias, talentos e atributos. Força e armadura natural totais +1/+2/+4/+6, Destreza −1/−1/−2/−3 piso 3. Rótulos não expõem rigor nos extremos.
+
+Próximo — XXXIII-HJ, Pancada e fortificação.
