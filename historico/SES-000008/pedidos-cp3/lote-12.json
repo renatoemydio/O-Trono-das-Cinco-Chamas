@@ -1,0 +1,823 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000008",
+  "cause": "SES-000008-CP3-LOTE-12",
+  "author": "Mestre",
+  "authorization": {
+    "reference": "historico/SES-000008/cp3/aceites/lote-12-autorizacao.json",
+    "approved_by": "renatoemydio"
+  },
+  "expected_commit": "7b5fc4ef83767c853491766859395c12542a33ca",
+  "cp2": {
+    "approved_commit": "28c83925f6f2b8ba617942fe4fbc83b478899a9d",
+    "approval_reference": "historico/SES-000008/cp3/aceites/cp2.json",
+    "source_path": "historico/SES-000008/transcricoes/cp1-01/original.md",
+    "source_sha256": "97167c93e24068b5548d0593b91c940f57312a5530e156ba6f1a01cf1344b357",
+    "index_path": "historico/SES-000008/transcricoes/cp1-01/indice-cp2.json",
+    "index_sha256": "6d7621ff993143df89f980a2ab653555a0e958c19774418d2737deb55129a55a"
+  },
+  "lot": {
+    "number": 12,
+    "kind": "consolidation",
+    "start": null,
+    "end": null,
+    "previous_approval": "historico/SES-000008/cp3/aceites/lote-11-aceite.json"
+  },
+  "coverage": [
+    {
+      "position": 1,
+      "t": "T-002616",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 2,
+      "t": "T-002617",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 3,
+      "t": "T-002618",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 4,
+      "t": "T-002619",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 5,
+      "t": "T-002620",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 6,
+      "t": "T-002621",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 7,
+      "t": "T-002622",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 8,
+      "t": "T-002623",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 9,
+      "t": "T-002624",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 10,
+      "t": "T-002625",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 11,
+      "t": "T-002626",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 12,
+      "t": "T-002627",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 13,
+      "t": "T-002628",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 14,
+      "t": "T-002629",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 15,
+      "t": "T-002630",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 01 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 16,
+      "t": "T-002631",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 17,
+      "t": "T-002632",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 18,
+      "t": "T-002633",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 19,
+      "t": "T-002634",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 20,
+      "t": "T-002635",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 21,
+      "t": "T-002636",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 22,
+      "t": "T-002637",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 23,
+      "t": "T-002638",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 24,
+      "t": "T-002639",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 25,
+      "t": "T-002640",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 26,
+      "t": "T-002641",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 27,
+      "t": "T-002642",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 28,
+      "t": "T-002643",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 29,
+      "t": "T-002644",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 30,
+      "t": "T-002645",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 02 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 31,
+      "t": "T-002646",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 32,
+      "t": "T-002647",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 33,
+      "t": "T-002648",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 34,
+      "t": "T-002649",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 35,
+      "t": "T-002650",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 36,
+      "t": "T-002651",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 37,
+      "t": "T-002652",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 38,
+      "t": "T-002653",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 39,
+      "t": "T-002654",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 40,
+      "t": "T-002655",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 41,
+      "t": "T-002656",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 42,
+      "t": "T-002657",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 43,
+      "t": "T-002658",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 44,
+      "t": "T-002659",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 45,
+      "t": "T-002660",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 03 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 46,
+      "t": "T-002661",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 47,
+      "t": "T-002662",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 48,
+      "t": "T-002663",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 49,
+      "t": "T-002664",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 50,
+      "t": "T-002665",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 51,
+      "t": "T-002666",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 52,
+      "t": "T-002667",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 53,
+      "t": "T-002668",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 54,
+      "t": "T-002669",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 55,
+      "t": "T-002670",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 56,
+      "t": "T-002671",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 57,
+      "t": "T-002672",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 58,
+      "t": "T-002673",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 59,
+      "t": "T-002674",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 60,
+      "t": "T-002675",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 04 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 61,
+      "t": "T-002676",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 62,
+      "t": "T-002677",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 63,
+      "t": "T-002678",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 64,
+      "t": "T-002679",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 65,
+      "t": "T-002680",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 66,
+      "t": "T-002681",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 67,
+      "t": "T-002682",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 68,
+      "t": "T-002683",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 69,
+      "t": "T-002684",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 70,
+      "t": "T-002685",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 71,
+      "t": "T-002686",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 72,
+      "t": "T-002687",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 73,
+      "t": "T-002688",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 74,
+      "t": "T-002689",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 75,
+      "t": "T-002690",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 05 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 76,
+      "t": "T-002691",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 77,
+      "t": "T-002692",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 78,
+      "t": "T-002693",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 79,
+      "t": "T-002694",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 80,
+      "t": "T-002695",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 81,
+      "t": "T-002696",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 82,
+      "t": "T-002697",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 83,
+      "t": "T-002698",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 84,
+      "t": "T-002699",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 85,
+      "t": "T-002700",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 86,
+      "t": "T-002701",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 87,
+      "t": "T-002702",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 88,
+      "t": "T-002703",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 89,
+      "t": "T-002704",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 90,
+      "t": "T-002705",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 06 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 91,
+      "t": "T-002706",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 92,
+      "t": "T-002707",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 93,
+      "t": "T-002708",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 94,
+      "t": "T-002709",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 95,
+      "t": "T-002710",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 96,
+      "t": "T-002711",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 97,
+      "t": "T-002712",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 98,
+      "t": "T-002713",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 99,
+      "t": "T-002714",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 100,
+      "t": "T-002715",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 101,
+      "t": "T-002716",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 102,
+      "t": "T-002717",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 103,
+      "t": "T-002718",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 104,
+      "t": "T-002719",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 105,
+      "t": "T-002720",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 07 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 106,
+      "t": "T-002721",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 107,
+      "t": "T-002722",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 108,
+      "t": "T-002723",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 109,
+      "t": "T-002724",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 110,
+      "t": "T-002725",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 111,
+      "t": "T-002726",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 112,
+      "t": "T-002727",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 113,
+      "t": "T-002728",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 114,
+      "t": "T-002729",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 115,
+      "t": "T-002730",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 116,
+      "t": "T-002731",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 117,
+      "t": "T-002732",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 118,
+      "t": "T-002733",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 119,
+      "t": "T-002734",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 120,
+      "t": "T-002735",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 08 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 121,
+      "t": "T-002736",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 122,
+      "t": "T-002737",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 123,
+      "t": "T-002738",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 124,
+      "t": "T-002739",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 125,
+      "t": "T-002740",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 126,
+      "t": "T-002741",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 127,
+      "t": "T-002742",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 128,
+      "t": "T-002743",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 129,
+      "t": "T-002744",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 130,
+      "t": "T-002745",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 131,
+      "t": "T-002746",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    },
+    {
+      "position": 132,
+      "t": "T-002747",
+      "disposition": "no_occurrence",
+      "reason": "Consolidação referencial da posição já coberta pelo Lote 09 aprovado; preservar ocorrências e provas anteriores, conciliação dos cinco candidatos no Lote 10 e auditoria do Lote 11. Nenhuma nova ocorrência ou efeito."
+    }
+  ],
+  "occurrences": [],
+  "candidates": []
+}
