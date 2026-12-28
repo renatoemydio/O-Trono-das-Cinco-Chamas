@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-T** — Mente Escorregadia.
+**Última entrega XXXII-U** — Familiar do Adepto.
 
-**Próxima entrega** — XXXII-U, Familiar do Adepto.
+**Próxima entrega** — XXXII-V, Ataque Furtivo do Ladrão Arcano.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1708,3 +1708,9 @@ Próximo — XXXII-T, Mente Escorregadia.
 01 PDF 10–11 ref-1 17.1 e 07 PDF 25–26 ref-6056 2.1 D. Conforme no gatilho de falha contra encantamento e em uma única nova tentativa uma rodada depois. Mesma CD explícita no Duelista. O Contemplativo não oferece teste recorrente contra controle em geral. Não confundir com a omissão de ref-5647 em O.
 
 Próximo — XXXII-U, Familiar do Adepto.
+
+### E1-02 • XXXII-U • 28/12/2026
+
+03 PDF 111–112 ref-2383 2.1. A tabela e a remissão a mago ou feiticeiro confirmam a faculdade de invocar a partir do 2º nível. Aplicam-se os controles comuns de XXVI-E para custo, duração e perda. M em XV por gestão manual de familiar. A descrição não demonstra como o nível efetivo de adepto entra em combinações multiclasse.
+
+Próximo — XXXII-V, Ataque Furtivo do Ladrão Arcano.
