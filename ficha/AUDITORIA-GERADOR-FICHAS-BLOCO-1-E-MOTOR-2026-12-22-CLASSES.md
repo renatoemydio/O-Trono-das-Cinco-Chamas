@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BJ** — Advanced Learning do Beguiler.
+**Última entrega XXXIII-BK** — Talentos adicionais do Beguiler.
 
-**Próxima entrega** — XXXIII-BK, talentos adicionais do Beguiler.
+**Próxima entrega** — XXXIII-BL, ref-9880 Dragon Shaman, proficiências e escolha do totem.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2098,3 +2098,9 @@ Próximo — XXXIII-BJ, Advanced Learning do Beguiler.
 16 PDF 7–8, ref-9874 3.1/7.1/11.1/15.1/19.1. Patamares conformes em IX. NC de descrição genérica. Uma magia por ocasião, da lista de feiticeiro/mago, escola de encantamento ou ilusão, limitada ao maior círculo já conhecido. A escolha incorpora permanentemente a magia à lista do Beguiler, com conjuração normal. Não concede espaço diário adicional.
 
 Próximo — XXXIII-BK, talentos adicionais do Beguiler.
+
+### E1-02 • XXXIII-BK • 28/12/2026
+
+16 PDF 7–8 ref-9874 5.1/10.1. Níveis conferidos. Silent Spell no 5º e Still Spell no 10º são talentos adicionais, respectivamente para dispensar componente verbal e somático mediante metamagia. NC da descrição genérica quanto à concessão. BG–BK cobrem 13 posições únicas de IX, com 2.1 compartilhada. Sem inferir inclusão automática na ficha.
+
+Próximo — XXXIII-BL, ref-9880 Dragon Shaman, proficiências e escolha do totem.
