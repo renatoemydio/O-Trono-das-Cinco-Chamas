@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FM** — Magia furiosa e armadura.
+**Última entrega XXXIII-FN** — Fúria regular, ódio e brado.
 
-**Próxima entrega** — XXXIII-FN, Fúria regular, ódio e brado.
+**Próxima entrega** — XXXIII-FO, Mestre em Armas Exóticas, seleção e alcance.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2740,3 +2740,9 @@ Próximo — XXXIII-FM, Magia furiosa e armadura.
 01 PDF 74–75 ref-271. NC IX 1.1 permite conjurar até uma rodada completa. Abjuração, conjuração, evocação, necromancia e transmutação usam nível de classe total como nível de conjurador na fúria mágica. 5.1/10.1 omitem aumento da CD dessas escolas em fúria, +2 depois +4. 2.1 reduz falha arcana em dez pontos percentuais usando armadura leve ou média.
 
 Próximo — XXXIII-FN, Fúria regular, ódio e brado.
+
+### E1-02 • XXXIII-FN • 28/12/2026
+
+01 PDF 74–75 ref-271. NC IX 3.1/8.1 acrescentam um uso diário cada à fúria comum do bárbaro. 9.1 elimina fadiga restante do encontro nas duas modalidades. 7.1 acelera magia até 4º círculo uma vez por fúria comum ou mágica. DN pela redação de tempo inalterado junto à referência a Acelerar Magia. 10.1 livre no turno uma vez ao dia como Transformação de Tenser com nível de classe, preservando conjuração.
+
+Próximo — XXXIII-FO, Mestre em Armas Exóticas, seleção e alcance.
