@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BI** — Surprise Casting.
+**Última entrega XXXIII-BJ** — Advanced Learning do Beguiler.
 
-**Próxima entrega** — XXXIII-BJ, Advanced Learning do Beguiler.
+**Próxima entrega** — XXXIII-BK, talentos adicionais do Beguiler.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2092,3 +2092,9 @@ Próximo — XXXIII-BI, Surprise Casting.
 16 PDF 7 ref-9874 2.1/6.1. NC de fronteira de coluna. O 6 final em surprise casting 6 pertence às magias diárias de círculo zero, não à habilidade. Finta bem-sucedida retira Destreza para o próximo ataque corporal ou magia até o turno seguinte inclusive, mantendo corpo a corpo. Não torna o alvo desprevenido nem elimina ataques de oportunidade. No 6º finta como movimento ou rápida com Fintar Aprimorado.
 
 Próximo — XXXIII-BJ, Advanced Learning do Beguiler.
+
+### E1-02 • XXXIII-BJ • 28/12/2026
+
+16 PDF 7–8, ref-9874 3.1/7.1/11.1/15.1/19.1. Patamares conformes em IX. NC de descrição genérica. Uma magia por ocasião, da lista de feiticeiro/mago, escola de encantamento ou ilusão, limitada ao maior círculo já conhecido. A escolha incorpora permanentemente a magia à lista do Beguiler, com conjuração normal. Não concede espaço diário adicional.
+
+Próximo — XXXIII-BK, talentos adicionais do Beguiler.
