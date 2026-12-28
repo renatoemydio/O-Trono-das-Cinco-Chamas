@@ -7,7 +7,7 @@ Sem narrativa nova, avanço temporal, efeitos ou alteração de ficha.
 
 ## 1. Fonte primária e alcance
 
-Original imutável: [transcrição SES-000008](../transcricoes/cp1-01/original.md), blob `ac2bca7343b89ad910db24ba62a0336761916710`. A posição final de conteúdo ficcional está em T-002737; as mensagens posteriores T-002738–T-002747 são extraficcionais e não avançam a cena. T-002718 e T-002719 preservam a fala de Aelar e as respostas; T-002737 registra a saída ao pátio e as reações dos companheiros.
+Original imutável: [transcrição SES-000008](../transcricoes/cp1-01/original.md), blob `ac2bca7343b89ad910db24ba62a0336761916710`. A posição final de conteúdo ficcional está em T-002737; as mensagens posteriores T-002738–T-002747 são extraficcionais e não avançam a cena. T-002718 e T-002719 preservam a fala de Aelar e as respostas; T-002736 registra expressamente a próxima ação declarada — teletransporte para Iversham — e T-002737 registra a saída ao pátio e as reações dos companheiros.
 
 Identidades físicas consultadas:
 - [T-002718](../../../controle/identidades/T-002718.md), blob `bc773cb6ff25ed8dc7eb7a2c0bca138eaf090969`, posição 103, jogador, linhas 1669–1685 do original.
@@ -15,6 +15,7 @@ Identidades físicas consultadas:
 - [T-002721](../../../controle/identidades/T-002721.md), blob `6b2715dac12dddd8147612128b8f118f95435d28`, posição 106, Mestre, linhas 1774–1798.
 - [T-002725](../../../controle/identidades/T-002725.md), blob `33759e4f28148da2421961084dc863ade43493e5`, posição 110, Mestre, linhas 1823–1868.
 - [T-002735](../../../controle/identidades/T-002735.md), blob `4b98d6af9e4221bb2c55828cb484412a00b05c71`, posição 120, Mestre, linhas 1923–1966.
+- [T-002736](../../../controle/identidades/T-002736.md), blob `2a9fd17ddab48fb96c8efaace0518a85c905848d`, posição 121, jogador, linhas 1968–1971.
 - [T-002737](../../../controle/identidades/T-002737.md), blob `a3e6bd5669216706a657b71d60bd1a006c0b001b`, posição 122, Mestre, linhas 1973–1992.
 - Ocorrências finais: [I-000549](../../../controle/identidades/I-000549.md), blob `8819a1bff022b416a06e2b11e841d37379a0262e`; [I-000550](../../../controle/identidades/I-000550.md), blob `40b716dac8bdf59e3b3bd36d7805a31c75e2d858`; [I-000551](../../../controle/identidades/I-000551.md), blob `504dba82ea214f1ad43673001e2aead23df77253`.
 
@@ -25,7 +26,7 @@ CP3 de origem: [LOTE-07](../cp3/LOTE-07.md), blob `285d0154326687db0041c39f6cffd
 **Data:** 26 de Nightal de 1372 CV.  
 **Hora:** não estabelecida com precisão.  
 **Local:** Ninho Verde, pátio da fortaleza, imediatamente após a audiência com Tarbaw Nighthill.  
-**Posição do grupo:** Aelar, Thilvara, Thorek e Tae saíram da audiência acompanhados por Escobert. A cena descreve o pátio e sua atividade comercial ordinária. Não há prova de que o grupo tenha deixado o pátio, entrado no comércio, iniciado entrevistas ou se separado.
+**Posição do grupo:** Aelar, Thilvara, Thorek e Tae saíram da audiência acompanhados por Escobert. A cena situa o grupo no pátio; o ruído do comércio chega pelas ruas da aldeia, onde carroças carregadas de sacos atravessam Ninho Verde e trabalhadores descarregam mercadorias diante dos estabelecimentos. Não se afirma que as carroças ou o descarregamento estejam dentro do pátio. Não há prova de que o grupo tenha deixado o pátio, entrado no comércio, iniciado entrevistas ou se separado.
 
 Aproximação anterior à vila foi narrada por volta de 13h30 em T-002701; T-002707 contém saudação de boa tarde. A fala de Aelar em T-002718 usa “agora pela manhã” e “amanhã pela manhã”. A discrepância é formal e permanece sem solução: não retroceder o relógio, não escolher uma hora conciliadora e não inferir horários de diligências. CP6.01 registra a mesma ressalva.
 
@@ -35,10 +36,10 @@ Aelar falou a Nighthill e Escobert sobre discrição, alertas imediatos de novos
 
 **Último estado efetivamente resolvido:** a interlocução e a saída da audiência ao pátio. Não há fala posterior de Aelar em personagem nem ação sua executada após a saída.
 
-**Declarações futuras ainda não resolvidas:** a sequência anunciada por Aelar de ir a um local reservado, teletransportar-se a Iversham, vender o cavalo, retornar a Ninho Verde, ir com o grupo ao comércio, vender outros itens e entregar a Tae os itens reservados. CP3 registra tudo como intenção e verificação pendente. O Mestre declarou que a arbitragem e conciliação de ficha ainda não estavam concluídas. Não houve teletransporte de ida ou retorno, venda, receita, despesa, transferência de item, consumo de uso diário ou diligência comercial demonstrados.
+**Próxima ação já declarada, ainda não resolvida:** o teletransporte de Aelar para Iversham. T-002736 (linhas 1968–1971) é explícita ao identificar essa como a próxima ação declarada. T-002737 (linhas 1973–1992) mantém o corte narrativo e, na resposta seguinte do aplicativo, consta expressamente que Renato não precisa declarar novamente nenhuma ação de Aelar. Portanto, na retomada da Sessão 8, depois de autorização para jogar e da comprovação das condições mecânicas e locais pertinentes, o Mestre deve retomar a resolução desse teletransporte sem pedir que Renato o declare outra vez, salvo se Renato o revogar ou surgir impedimento real ou nova escolha necessária. A ação não foi executada nem resolvida por este registro. Permanecem também não resolvidas as etapas posteriores declaradas: venda do cavalo, retorno a Ninho Verde, ida ao comércio com o grupo, venda de outros itens e entrega a Tae dos itens reservados. CP3 registra essas etapas como intenções e verificações pendentes. O Mestre declarou que a arbitragem e conciliação de ficha ainda não estavam concluídas. Não houve teletransporte de ida ou retorno, venda, receita, despesa, transferência de item, consumo de uso diário ou diligência comercial demonstrados.
 
 ## 4. Limites de corte
 
-O marco não decide se a primeira ação futura será o teletransporte ou outra ação, não escolhe local discreto, não calcula alcance/uso, não presume compradores nem altera inventário. O plano declarado continua pertencendo ao jogador, mas não é execução. Nenhum tempo do mundo passou durante esta conferência.
+A primeira ação já declarada é o teletransporte de Aelar para Iversham; não é necessário que Renato a redeclare. Ela permanece não resolvida e não executada. Na retomada autorizada da Sessão 8, o Mestre deverá prosseguir com sua resolução após verificar as condições mecânicas e locais pertinentes, sem solicitar nova declaração, exceto se Renato revogar a ação ou houver impedimento real ou nova escolha necessária. Este registro não escolhe local discreto, não calcula alcance/uso, não presume compradores nem altera inventário. Nenhum tempo do mundo passou durante esta conferência.
 
 **Resultado CP9.01:** situação e corte recuperados com fontes T/I exatas e proveniência identificada. Próximo microlote: dependências, agentes, conhecimento situado, compromissos e oportunidades, sem spoiler.
