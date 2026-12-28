@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-J** — Ronin.
+**Última entrega XXXII-K** — Executor Noturno.
 
-**Próxima entrega** — XXXII-K, Executor Noturno.
+**Próxima entrega** — XXXII-L, Caçador e Inquisidor da Luz.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1648,3 +1648,9 @@ Próximo — XXXII-J, Ronin.
 01 PDF 91–92 ref-328 1.1 M agrupada com Infâmia, 4.1/7.1/10.1 P. Conforme em 1/2/3/4d6, perda de Destreza ou flanqueamento e ausência de multiplicação no decisivo. A regra comum não descreve a primeira posição. Preservar o reconhecimento dessa posição no requisito de XV sem contabilizar nova concessão.
 
 Próximo — XXXII-K, Executor Noturno.
+
+### E1-02 • XXXII-K • 28/12/2026
+
+06 PDF 35–37 ref-5558. 1.1 M, 4.1/7.1/10.1 P. Conforme em 1/2/3/4d6, flanqueamento ou perda de Destreza e soma entre classes. Ressalva de precisão, o exemplar diz menos de 9 m e common dá máximo de 9 m. NC em 7.1 para a parcela Perícia em Equipe. A chave de Ataque Furtivo não explica o +4 de competência nas sete perícias de aliados a até 9 m que vejam o executor. Não é bônus ao dano.
+
+Próximo — XXXII-L, Caçador e Inquisidor da Luz.
