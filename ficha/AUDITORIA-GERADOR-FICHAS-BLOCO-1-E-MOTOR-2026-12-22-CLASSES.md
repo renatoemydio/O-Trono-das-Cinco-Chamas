@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-S** — Atemorizar.
+**Última entrega XXXIII-T** — Presença Aterradora.
 
-**Próxima entrega** — XXXIII-T, Presença Aterradora.
+**Próxima entrega** — XXXIII-U, ref-4916 Mago de Armadura e efeito associado ao 1º nível, PDF 05/14–16.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1840,3 +1840,9 @@ Próximo — XXXIII-S, Atemorizar.
 01 PDF 16 ref-19 6.1/10.1/14.1. Aterrorizar na tabela e no cadastro corresponde a Atemorizar no parágrafo. NC de descrição. +4 em Intimidação e desmoralização individual no 6º. No 10º um teste alcança todos os oponentes em 18 m com ação padrão. No 14º a ação passa a movimento. Não confundir com o teste de Vontade do 20º.
 
 Próximo — XXXIII-T, Presença Aterradora.
+
+### E1-02 • XXXIII-T • 28/12/2026
+
+01 PDF 16 ref-19 20.1. Nome conforme. NC de descrição. Desembainhar a espada afeta inimigos a até 18 m, Vontade CD 20 + modificador de Carisma. Falha por 4d6 rodadas, apavorado até 4 DV ou abalado de 5 a 19 DV. A partir de 20 DV há imunidade. Sucesso protege por 24 h contra o mesmo samurai. P–T cobrem 14 posições distintas. Mantidas as ressalvas anteriores de conduta e multiclasse.
+
+Próximo — XXXIII-U, ref-4916 Mago de Armadura e efeito associado ao 1º nível, PDF 05/14–16.
