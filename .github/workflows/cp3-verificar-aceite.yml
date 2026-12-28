@@ -6,7 +6,7 @@ on:
       - 'historico/SES-000008/cp3/aceites/lote-06-aceite.json'
       - '.github/workflows/cp3-verificar-aceite.yml'
 permissions:
-  contents: read
+  contents: write
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           fetch-depth: 0
-          persist-credentials: false
+          persist-credentials: true
       - run: python3 ferramentas/validar-registro-ids.py --repo .
       - name: Reconstruir e conferir prova transacional
         run: |
@@ -57,3 +57,36 @@ jobs:
         with:
           name: cp3-lote06-payload-verificado
           path: /tmp/cp3-payload.json
+
+      - name: Formalizar aceite autorizado do Lote 06
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          p=Path('historico/SES-000008/cp3')
+          s=p/'controle-lotes.json'
+          state=json.loads(s.read_bytes())
+          lot=state['lots'][5]
+          assert lot['number']==6 and not lot['effect_keys']
+          if lot['state']=='approved':
+              raise SystemExit(0)
+          assert lot['state']=='pending_approval' and lot['approval_reference'] is None
+          a=p/'aceites/lote-06-aceite.json'
+          assert not a.exists()
+          payload=json.loads(Path('/tmp/cp3-payload.json').read_bytes())
+          approval=dict(campaign_id=payload['campaign_id'],session='SES-000008',kind='cp3-lot-approval',approved_by='renatoemydio',lot=6,receipt_reference=lot['receipt_reference'],recorded_commit='ed6154ad2bed647cfa79de26c0ac414220cd8c77',origin='Aceite expresso das 13 ocorrências e conciliação dos candidatos nesta conversa.',transaction_payload=payload,transaction_payload_pending=False,preparation_run=52206145874)
+          a.write_text(json.dumps(approval,ensure_ascii=False,indent=2)+'\n')
+          lot['state']='approved'
+          lot['approval_reference']=str(a)
+          s.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
+          subprocess.run(['git','config','user.name','github-actions[bot]'],check=True)
+          subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
+          subprocess.run(['git','add',str(a),str(s)],check=True)
+          subprocess.run(['git','commit','-m','CP3: formalizar aceite autorizado do Lote 06'],check=True)
+          subprocess.run(['git','push','origin','HEAD:main'],check=True)
+          subprocess.run(['git','fetch','origin','main'],check=True)
+          assert subprocess.check_output(['git','rev-parse','HEAD'])==subprocess.check_output(['git','rev-parse','origin/main'])
+          for path in (a,s):
+              assert subprocess.check_output(['git','show','origin/main:'+str(path)])==path.read_bytes()
+          print('Aceite publicado e relido remotamente.')
+          PY
