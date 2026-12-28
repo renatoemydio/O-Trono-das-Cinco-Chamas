@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AL** — Ataque Súbito avançado.
+**Última entrega XXXIII-AM** — Passo e Caminhada Fantasma.
 
-**Próxima entrega** — XXXIII-AM, Passo e Caminhada Fantasma.
+**Próxima entrega** — XXXIII-AN, Esquiva Chi e Ataque Fantasma.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1954,3 +1954,9 @@ Próximo — XXXIII-AL, Ataque Súbito avançado.
 06 PDF 23 ref-5503 níveis 11/13/15/17/19. Ausentes em features os patamares 6 a 10d6. Soma com ataque furtivo apenas se ambos couberem. O quadro da página estabelece equivalência para requisitos em dados de dano, sem equiparar gatilhos em combate. Preservar M-027 e seu teste anterior, sem duplicar achado.
 
 Próximo — XXXIII-AM, Passo e Caminhada Fantasma.
+
+### E1-02 • XXXIII-AM • 28/12/2026
+
+06 PDF 23–24 ref-5503. Ausentes na rota AI. No 2º, uma ativação de chi, ação rápida sem ataque de oportunidade, invisibilidade por uma rodada. No 10º pode optar pelo estado etéreo em seu lugar. No 20º Caminhada custa duas ativações e replica passeio etéreo com nível de conjurador igual ao da classe.
+
+Próximo — XXXIII-AN, Esquiva Chi e Ataque Fantasma.
