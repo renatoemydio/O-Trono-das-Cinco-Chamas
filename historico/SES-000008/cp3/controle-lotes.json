@@ -190,6 +190,92 @@
           "resolution": null
         }
       ]
+    },
+    {
+      "number": 4,
+      "kind": "analysis",
+      "state": "pending_approval",
+      "dependencies": [
+        1,
+        2,
+        3
+      ],
+      "document": "historico/SES-000008/cp3/LOTE-04.md",
+      "receipt_reference": "controle/operacoes/recibos/af4d2d81304d43b3de0ad1d1515e2af817a08333306a0867094ced4ecae4ea54.json",
+      "approval_reference": null,
+      "covered": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "context": [],
+      "occurrence_keys": [
+        "s8-l4-acordo",
+        "s8-l4-aproximacao",
+        "s8-l4-comercio",
+        "s8-l4-convite",
+        "s8-l4-despedida",
+        "s8-l4-escolha",
+        "s8-l4-fazenda",
+        "s8-l4-hospedagem",
+        "s8-l4-irmaos",
+        "s8-l4-lona",
+        "s8-l4-pouso",
+        "s8-l4-refeicao",
+        "s8-l4-voo"
+      ],
+      "effect_keys": [],
+      "candidates": [
+        {
+          "key": "s8-l3-armazenamento",
+          "status": "open",
+          "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+          "evidence": [
+            "T-002647",
+            "T-002648",
+            "T-002649"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l3-almoco",
+          "status": "resolved",
+          "description": "Proposta de pouso e almoço junto à carroça.",
+          "evidence": [
+            "T-002660",
+            "T-002661",
+            "T-002662",
+            "T-002663",
+            "T-002664",
+            "T-002665",
+            "T-002667",
+            "T-002669"
+          ],
+          "resolution": "Pouso, aceitação do convite e refeição compartilhada confirmados."
+        },
+        {
+          "key": "s8-l4-hospedagem",
+          "status": "open",
+          "description": "Oferta de hospedagem e ceia por 2 PO, sem alimentação dos grifos; aguarda resposta de Aelar.",
+          "evidence": [
+            "T-002674",
+            "T-002675"
+          ],
+          "resolution": null
+        }
+      ]
     }
   ]
 }
