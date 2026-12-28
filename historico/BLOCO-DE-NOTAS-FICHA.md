@@ -58,7 +58,7 @@ Renato aceitou o CP5 com a estimativa então apresentada. A [conferência poster
 
 [CP4.01 — vínculo e base](SES-000008/cp4/CP4-01-VINCULO-E-BASE.md) · [CP4.06 — consolidação documental](SES-000008/cp4/CP4-06-CONSOLIDACAO.md) · [aceite documental CP4](SES-000008/cp4/ACEITE-DOCUMENTAL-CP4.md) · [CP5.01–06 — cadeia e proposta](SES-000008/cp5/CP5-06-PROPOSTA-FINAL.md). A cadeia CP5 foi confirmada pelo coordenador; CP5.06, commit `7511099c97e4210dbf249ca14236bb994b837008`, blob `3b6b44a86d68dea2297bbd3e5bc24fabbef22bd2`. Esta entrada integra o registro cumulativo por referência, sem reproduzir cálculos nem substituir os documentos proprietários.
 
-### CP5 · XP adquirido nesta sessão — proposta pendente de aceite
+### CP5 · XP adquirido nesta sessão — proposta aceita, sem aplicação
 
 | Titular | XP de encontros | XP de história | XP adquirido no CP5 |
 |---|---:|---:|---:|
@@ -74,7 +74,7 @@ Conforme CP5.02–05, não foi comprovado encontro remunerável nem objetivo con
 - **Nenhum efeito mecânico novo aplicado.** Nenhum XP lançado, nível/progressão executado, talento, perícia, magia, recurso ou item alterado. A Ficha 2.0 permanece sem escrita; este bloco continua sendo apenas registro documental.
 - CP4 foi aceito exclusivamente no plano documental, com ressalvas; não houve homologação mecânica integral. Permanecem: pagamento narrado de 2 PO com aplicação incerta; provisões sem quantidades e origem demonstradas; ocupação das pedras e estado das magias sem validação independente; validação dos itens limitada à triagem documental; motor proprietário não executado. CP5 não sana nem amplia essas pendências.
 - Aelar permanece referido como nível 8 na base documental CP4.01, sem alteração de nível ou progressão por CP5. Os níveis/saldos dos companheiros não foram presumidos além do necessário à apuração sem prêmio.
-- **Estado:** CP4 documentalmente aceito com ressalvas; CP5.06 proposto e ainda não aceito; nenhum efeito aplicado. CP6 documental autorizado por Renato e iniciado conforme o registro de aceite; nenhuma consequência está ainda consolidada nesta entrada.
+- **Estado:** CP4 documentalmente aceito com ressalvas; CP5.06 aceito; CP6 documental autorizado e iniciado; nenhum efeito aplicado. CP6 documental autorizado por Renato e iniciado conforme o registro de aceite; nenhuma consequência está ainda consolidada nesta entrada.
 
 ## Continuação
 
