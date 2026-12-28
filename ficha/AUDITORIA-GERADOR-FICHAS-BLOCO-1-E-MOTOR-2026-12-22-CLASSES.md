@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-GI** — Monge Tatuado, progressão e seleção.
+**Última entrega XXXIII-GJ** — Tatuagens de atributo.
 
-**Próxima entrega** — XXXIII-GJ, Tatuagens de atributo.
+**Próxima entrega** — XXXIII-GK, Tatuagens de proteção.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2872,3 +2872,9 @@ Próximo — XXXIII-GI, ref-319 Monge Tatuado, progressão e seleção.
 01 PDF 86–88 ref-319. NC IX 1.1/3.1/5.1/7.1/9.1. Imagem PDF 86 confirma tabela 2–33 com primeira tatuagem omitida em 1.1 e nova a cada dois níveis. LD, coluna direita começa em Usar Armas com frase interrompida, sem discriminar habilidades de monge. Não deduzir progressão do exemplo. Retorno a monge permitido. Antimagia suspende benefícios. Salvo contínuas ou indicação específica, movimento sem provocar, sobrenaturais exceto Lua Crescente. Nos lotes seguintes T indica quantidade de tatuagens e N nível desta classe.
 
 Próximo — XXXIII-GJ, Tatuagens de atributo.
+
+### E1-02 • XXXIII-GJ • 28/12/2026
+
+01 PDF 86–88 ref-319. NC IX nas escolhas de GI. Bambu, Borboleta e Morcego concedem melhoria de T em Constituição, Sabedoria ou Destreza respectivamente. Flor usa modificador de Carisma como melhoria em atributo inclusive Carisma. Cada opção T vezes ao dia por N rodadas.
+
+Próximo — XXXIII-GK, Tatuagens de proteção.
