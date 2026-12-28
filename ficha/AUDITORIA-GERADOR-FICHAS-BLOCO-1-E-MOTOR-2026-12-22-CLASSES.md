@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-IH** — Idiomas da Ordem.
+**Última entrega XXXIII-II** — Mago Selvagem, variação e deflexão.
 
-**Próxima entrega** — XXXIII-II, Mago Selvagem, variação e deflexão.
+**Próxima entrega** — XXXIII-IJ, Caos e ataque selvagem.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3178,3 +3178,9 @@ Próximo — XXXIII-IH, Idiomas da Ordem.
 05 PDF 51 ref-5027. 3.1/6.1 uma língua nova por marco mediante acesso à biblioteca. Rótulos conferem, idioma depende da escolha, IX não demonstra registro da língua pela descrição.
 
 Próximo — XXXIII-II, Mago Selvagem, variação e deflexão.
+
+### E1-02 • XXXIII-II • 28/12/2026
+
+05 PDF 54–55 ref-5031. NC IX 1.1 todas as magias usam nível de conjurador −3 +1d6 por lançamento inclusive penetração. Ausente 2º uso diário inicial de deflexão, 5.1/8.1 passam a dois/três. Imediata até início do próximo turno redireciona disparo, toque à distância ou magia de alvo único, não área. Sortear em 6 m incluindo usuário e aliados, resolver ataque e resistência no novo alvo.
+
+Próximo — XXXIII-IJ, Caos e ataque selvagem.
