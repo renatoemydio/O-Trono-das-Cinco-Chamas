@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DZ** — Temeridade e combinar canções.
+**Última entrega XXXIII-EA** — Inspirar fascínio.
 
-**Próxima entrega** — XXXIII-EA, Inspirar fascínio.
+**Próxima entrega** — XXXIII-EB, Grito de batalha e legiões.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2506,3 +2506,9 @@ Próximo — XXXIII-DZ, Temeridade e combinar canções.
 01 PDF 45 ref-148. NC IX 3.1/5.1. Ambas exigem Atuação 12. Durante atuação e cinco rodadas depois, um aliado até 18 m inclusive o usuário escolhe antes de atacar de zero até seu ataque base, reduz CA e recebe valor igual de moral nos ataques corporais até próximo turno. Combina duas músicas de bardo ou guerra respeitando acúmulo normal.
 
 Próximo — XXXIII-EA, Inspirar fascínio.
+
+### E1-02 • XXXIII-EA • 28/12/2026
+
+01 PDF 45 ref-148. NC IX 7.1. Atuação 15, ouvir a até 18 m, Vontade CD 10 + nível da classe + modificador de Carisma anula. Nível efetivo de personagem menos DV da vítima ≥10 paralisa de medo, 1 a 9 pânico, −5 a 0 assustado, ≤−6 abalado. Durante atuação e uma rodada depois. Novo teste ao voltar a ouvir.
+
+Próximo — XXXIII-EB, Grito de batalha e legiões.
