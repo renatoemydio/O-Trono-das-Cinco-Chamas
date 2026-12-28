@@ -50,7 +50,7 @@ A árvore recursiva integral do commit `98221747f8d08e834994b46e378aec5312856c65
 - I-000448 a I-000551: **104/104** caminhos presentes;
 - nenhuma lacuna de caminho nessas faixas.
 
-Os 12 lotes CP3 também permanecem no Histórico, fora do pacote finito, com os seguintes blobs no corte:
+Os 12 lotes CP3 estão incluídos no ZIP, constam do manifesto e foram conferidos individualmente entre os 77/77 arquivos documentais. Seus caminhos e blobs no corte são:
 - `historico/SES-000008/cp3/LOTE-01.md` — `d5e394a1926e2b1c3767b15d71370d2cfd4570f7`;
 - `LOTE-02.md` — `99c6518cc05e39931290398f65479d06849a8212`;
 - `LOTE-03.md` — `b0f3860bb6f8884b1a761b91f15c6e581a272adb`;
@@ -64,9 +64,9 @@ Os 12 lotes CP3 também permanecem no Histórico, fora do pacote finito, com os 
 - `LOTE-11.md` — `88ac7d7410a863cb376aa4982173933249dd2696`;
 - `LOTE-12.md` — `50d2141954494959607307aebb1cb7fde23217df`.
 
-Os 12 pares CP3 de autorização/aceite permanecem em `historico/SES-000008/cp3/aceites/` (arquivos `lote-01` a `lote-12`, cada qual com `-autorizacao.json` e `-aceite.json`). Os caminhos foram confirmados na árvore. A verificação semântica integral dos pares e dos 12 recibos é prova atribuída ao coordenador, conforme addendum CP8.01; não foi repetida nesta etapa.
+Os 12 pares CP3 de autorização/aceite também estão incluídos no ZIP e no manifesto (arquivos `lote-01` a `lote-12`, cada qual com `-autorizacao.json` e `-aceite.json` em `historico/SES-000008/cp3/aceites/`). Seus caminhos foram confirmados na árvore e sua inclusão no pacote integra a conferência 77/77. Os 12 recibos correspondentes são arquivos distintos, externos ao ZIP, em `controle/operacoes/recibos/*.json`; a verificação semântica integral dos pares e desses 12 recibos é prova atribuída ao coordenador, conforme addendum CP8.01, não repetida nesta etapa.
 
-**Distinção de escopo:** os 236 registros físicos T/I e os 12 recibos/lotes externos continuam em seus caminhos no GitHub e são referenciados pelo corte. Não se afirma que estejam todos dentro do ZIP de 77 documentos. A árvore recursiva contém também o restante do repositório, que não faz parte desta cópia.
+**Distinção de escopo:** os 12 arquivos `LOTE-01.md` a `LOTE-12.md` e os 12 pares de autorização/aceite CP3 estão dentro do ZIP, constam do manifesto e integram os 77/77 arquivos conferidos. Em contraste, os 12 recibos em `controle/operacoes/recibos/*.json` e os 236 arquivos físicos T/I em `controle/identidades/` são externos ao ZIP e permanecem em seus caminhos no GitHub, referidos pelo corte. A árvore recursiva contém também o restante do repositório, que não faz parte desta cópia.
 
 ## 5. Confronto independente dos 104 I com os blocos dos 12 lotes — prova atribuída
 
@@ -94,13 +94,13 @@ Total: **104/104**. Nenhuma divergência estrutural foi encontrada, segundo essa
 ## 6. Limites materiais da cópia
 
 - O pacote é uma **cópia finita de 77 arquivos documentais + manifesto**, 1.396.239 bytes de conteúdo-fonte; não é backup integral.
-- Os 236 registros físicos T/I e os 12 lotes/recibos externos permanecem no GitHub, referidos no corte, fora do pacote.
+- Os 236 arquivos físicos T/I e os 12 recibos em `controle/operacoes/recibos/*.json` permanecem no GitHub, referidos no corte, fora do pacote. Os 12 lotes CP3 e os 12 pares de autorização/aceite estão incluídos no ZIP.
 - Duas imagens externas permanecem apenas como referências; seus bytes não estão na cópia. O pacote não é autossuficiente para essas mídias.
 - O manifesto interno tem SHA-256 `040014bbebc4f051effc94b4bdfb2f4be1b00b757ae676a3141f1818a2a197df`, conforme prova do coordenador.
 - A cópia não homologa a mecânica de CP4, não confirma saldos, inventário, consumo ou aplicação de recursos.
 
 ## 7. Resultado CP8.05
 
-**Concluído no escopo de cópia independente, com ressalvas de proveniência e cobertura deliberadamente delimitadas.** Os metadados atuais do Drive coincidem com o recibo CP7; a árvore no corte confirma a presença das faixas físicas T/I e dos 12 lotes/pares externos; a prova de bytes e a comparação individual do conteúdo do ZIP e dos 104 blocos I são atribuídas ao coordenador, não repetidas por esta execução.
+**Concluído no escopo de cópia independente, com ressalvas de proveniência e cobertura deliberadamente delimitadas.** Os metadados atuais do Drive coincidem com o recibo CP7; a árvore no corte confirma a presença das faixas físicas T/I, dos 12 lotes CP3 e dos 12 pares de autorização/aceite; a prova de bytes e a comparação individual do conteúdo do ZIP e dos 104 blocos I são atribuídas ao coordenador, não repetidas por esta execução.
 
 Não há divergência ou falha bloqueante demonstrada. As duas referências de imagem sem bytes e a natureza finita da cópia são limitações explícitas do objeto aceito, não falhas ocultas. Nenhum arquivo de origem, Drive, ficha ou estado ficcional foi alterado. Nenhum efeito mecânico ou temporal foi aplicado.
