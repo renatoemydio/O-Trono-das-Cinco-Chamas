@@ -1,0 +1,92 @@
+name: CP3 verificação pós-consolidação
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'historico/SES-000008/cp3/aceites/lote-07-aceite.json'
+      - '.github/workflows/cp3-verificar-aceite-lote07.yml'
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - run: python3 ferramentas/validar-registro-ids.py --repo .
+      - name: Reconstruir e conferir prova transacional
+        run: |
+          python3 - <<'PY'
+          import sys,json,subprocess,tempfile,hashlib
+          from pathlib import Path
+          sys.path.insert(0,'ferramentas')
+          from cp3.documentos import build_documents
+          from cp3.transacao import build_identity_action
+          from cp3.recibos import verify_control_receipt
+          from operar_registro import semantic_request
+          from cp3.validacao import require
+          p=Path('historico/SES-000008')
+          q=json.loads((p/'pedidos-cp3/lote-07.json').read_bytes())
+          state=json.loads((p/'cp3/controle-lotes.json').read_bytes())
+          lot=state['lots'][6]
+          a=json.loads(Path(lot['approval_reference']).read_bytes()) if lot['approval_reference'] else None
+          receipt=json.loads(Path(lot['receipt_reference']).read_bytes())
+          with tempfile.TemporaryDirectory() as tmp:
+              subprocess.run(['git','clone','--quiet','--no-local','.',tmp],check=True)
+              subprocess.run(['git','-C',tmp,'checkout','--quiet','--detach','a81c0b76095a703489ee289557da6456115adfd1'],check=True)
+              records,actions=build_documents(q,root=Path(tmp),verified_context=lambda x:x==q)
+              original=subprocess.check_output(['git','show','2adef42e07e299ee32d66a8efc77f07a5348b4c2:historico/SES-000008/cp3/controle-lotes.json']).decode()
+              actions.append(dict(kind='document',path='historico/SES-000008/cp3/controle-lotes.json',expected_sha256=hashlib.sha256(subprocess.check_output(['git','show','a81c0b76095a703489ee289557da6456115adfd1:historico/SES-000008/cp3/controle-lotes.json'])).hexdigest(),content=original))
+              payload=dict(campaign_id=q['campaign_id'],cause=q['cause'],author=q['author'],authorization=q['authorization']['reference'],expected_commit='a81c0b76095a703489ee289557da6456115adfd1',actions=[build_identity_action(records,root=Path(tmp))]+actions)
+          if a is not None:
+              require(a.get('transaction_payload_pending') is False and a.get('transaction_payload') == payload,'Prova incorporada diverge da reconstrução')
+          if a is not None:
+              require(semantic_request(a['transaction_payload'])==receipt['request_sha256'],'Impressão digital do aceite divergente')
+          require(semantic_request(payload)==receipt['request_sha256'],'Impressão digital divergente')
+          require(verify_control_receipt(Path.cwd(),lot,payload)['recorded_commit']=='2adef42e07e299ee32d66a8efc77f07a5348b4c2','Recibo divergente')
+          require(len(state['lots'])==7 and lot['state'] in ('pending_approval','approved') and not lot['effect_keys'] and receipt['effect_execution'] is False,'Estado divergente')
+          require(receipt['emitted_codes']==[f'I-{n:06d}' for n in range(531,548)],'Códigos divergentes')
+          Path('/tmp/cp3-payload.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n')
+          print('Recibo, 17 identidades e ausência de efeitos verificados.')
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cp3-lote07-payload-verificado
+          path: /tmp/cp3-payload.json
+
+      - name: Formalizar aceite autorizado do Lote 07
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          p=Path('historico/SES-000008/cp3')
+          s=p/'controle-lotes.json'
+          state=json.loads(s.read_bytes())
+          lot=state['lots'][6]
+          assert lot['number']==7 and not lot['effect_keys']
+          if lot['state']=='approved':
+              raise SystemExit(0)
+          assert lot['state']=='pending_approval' and lot['approval_reference'] is None
+          a=p/'aceites/lote-07-aceite.json'
+          assert not a.exists()
+          payload=json.loads(Path('/tmp/cp3-payload.json').read_bytes())
+          approval=dict(campaign_id=payload['campaign_id'],session='SES-000008',kind='cp3-lot-approval',approved_by='renatoemydio',lot=7,receipt_reference=lot['receipt_reference'],recorded_commit='2adef42e07e299ee32d66a8efc77f07a5348b4c2',origin='Aceite expresso das 17 ocorrências e conciliação dos candidatos nesta conversa.',transaction_payload=payload,transaction_payload_pending=False,preparation_run=52290083221)
+          a.write_text(json.dumps(approval,ensure_ascii=False,indent=2)+'\n')
+          lot['state']='approved'
+          lot['approval_reference']=str(a)
+          s.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
+          subprocess.run(['git','config','user.name','github-actions[bot]'],check=True)
+          subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'],check=True)
+          subprocess.run(['git','add',str(a),str(s)],check=True)
+          subprocess.run(['git','commit','-m','CP3: formalizar aceite autorizado do Lote 07'],check=True)
+          subprocess.run(['git','push','origin','HEAD:main'],check=True)
+          subprocess.run(['git','fetch','origin','main'],check=True)
+          assert subprocess.check_output(['git','rev-parse','HEAD'])==subprocess.check_output(['git','rev-parse','origin/main'])
+          for path in (a,s):
+              assert subprocess.check_output(['git','show','origin/main:'+str(path)])==path.read_bytes()
+          print('Aceite publicado e relido remotamente.')
+          PY
