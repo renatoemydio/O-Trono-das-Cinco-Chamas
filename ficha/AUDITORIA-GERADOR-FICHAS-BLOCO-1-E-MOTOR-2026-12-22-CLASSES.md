@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CD** — Chamado à batalha e desafio intimidante.
+**Última entrega XXXIII-CE** — Lealdade e sobrevivência.
 
-**Próxima entrega** — XXXIII-CE, Lealdade e sobrevivência.
+**Próxima entrega** — XXXIII-CF, Combate Montado e bloqueio.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2218,3 +2218,9 @@ Próximo — XXXIII-CD, Chamado à batalha e desafio intimidante.
 16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 8.1/12.1. Cada opção usa ação rápida e um desafio. No 8º, aliado repete resistência contra medo com bônus de Carisma do cavaleiro e recebe o resultado normal do sucesso. No 12º, todas as criaturas a até 30 m com ND inferior ao corte de CB, Inteligência ≥5, audição do desafio e domínio ou compreensão de uma língua testam Vontade pela CD de CC. Falha deixa abalado, sem duração explícita no trecho. Uma tentativa por alvo ao dia independentemente do resultado.
 
 Próximo — XXXIII-CE, Lealdade e sobrevivência.
+
+### E1-02 • XXXIII-CE • 28/12/2026
+
+16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 16.1/20.1. Um desafio por ativação. Ação livre uma vez por rodada permite nova resistência contra efeito mental, inclusive sob controle. No 20º, com corpo intacto e PV ≤0, mesmo ≤−10, mantém consciência e ação por uma rodada renovável. Destruição antes de agir impede a ação. Ao parar, sobrevive se curado acima de −10, sujeito à inconsciência. Caso contrário morre.
+
+Próximo — XXXIII-CF, Combate Montado e bloqueio.
