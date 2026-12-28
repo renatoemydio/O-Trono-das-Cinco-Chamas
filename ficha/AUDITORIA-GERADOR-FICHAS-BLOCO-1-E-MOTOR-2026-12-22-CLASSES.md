@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AX** — Guia e Empatia do Xamã Espiritual.
+**Última entrega XXXIII-AY** — Disciplinar e Detectar Espíritos.
 
-**Próxima entrega** — XXXIII-AY, Disciplinar e Detectar Espíritos.
+**Próxima entrega** — XXXIII-AZ, Bênção e Proteção dos Espíritos.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2026,3 +2026,9 @@ Próximo — XXXIII-AX, ref-6036 Guia Espiritual e Empatia, PDF 07/19–21.
 07 PDF 19–20 ref-6036 1.1. NC de truncamento após empatia. O guia escolhido no 1º não é familiar independente. Empatia com a Natureza usa 1d20 + nível de classe + modificador de Carisma, observação recíproca normalmente até 9 m e cerca de um minuto. O parágrafo também alcança bestas mágicas.
 
 Próximo — XXXIII-AY, Disciplinar e Detectar Espíritos.
+
+### E1-02 • XXXIII-AY • 28/12/2026
+
+07 PDF 19–21 ref-6036 2.1/3.1. NC de descrição. Disciplinar é ação padrão, 3 + modificador de Carisma usos diários, 1d6 por nível em todos os espíritos em 9 m sem falha por incorporeidade. Vontade CD 10 + nível de classe + modificador de Carisma reduz à metade. Detectar à vontade remete a detectar mortos-vivos com a população do quadro O que é um espírito, incluindo elementais e fadas.
+
+Próximo — XXXIII-AZ, Bênção e Proteção dos Espíritos.
