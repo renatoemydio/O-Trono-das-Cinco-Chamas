@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXI-F** — Mestre do conhecimento, efeitos restantes.
+**Última entrega XXXI-G** — Taumaturgista, negociação e invocação.
 
-**Próxima entrega** — XXXI-G, taumaturgista.
+**Próxima entrega** — XXXI-H, Prestidigitação à distância.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1576,3 +1576,9 @@ Próximo — XXXI-F, idiomas e divinação.
 03/197 loremaster 2.1 conforme na analogia ao conhecimento de bardo. 4.1/8.1 conformes em idiomas adicionais rastreados em XV. 6.1 conforme em identificar item. 10.1 conforme na alternativa diária de dois efeitos, não uma ativação de cada. O nome Conhecimento Lendário remete a Lendas e Histórias no exemplar. Preservar alias sem duplicar benefício.
 
 Próximo — XXXI-G, taumaturgista.
+
+### E1-02 • XXXI-G • 28/12/2026
+
+03/198 thaumaturgist 1.1 NC, o parágrafo não concede +2 fixo em Diplomacia. Prevê metade do pagamento sob atitude amistosa, tarefa compatível, aspecto de tendência comum e um aliado beneficiado por vez. 2.1 conforme na concessão de Potencializar Invocação. 3.1 NC de completude, a duração dobrada acumula com Estender Magia e o talento modifica o círculo normalmente. 4.1 conforme em uma contingência de invocação ou convocação. 5.1 M, o seguidor tem menos DV que o mestre e o desconto de 1.1 não se aplica à sua remuneração. Não inferir contrato automático.
+
+Próximo — XXXI-H, Prestidigitação à distância.
