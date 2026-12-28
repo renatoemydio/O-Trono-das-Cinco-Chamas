@@ -1,0 +1,374 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000008",
+  "cause": "SES-000008-CP3-LOTE-04",
+  "author": "Mestre",
+  "authorization": {
+    "reference": "historico/SES-000008/cp3/aceites/lote-04-autorizacao.json",
+    "approved_by": "renatoemydio"
+  },
+  "expected_commit": "ed135ef3033d0dcdc68095f3b081dad6b16b3fc4",
+  "cp2": {
+    "approved_commit": "28c83925f6f2b8ba617942fe4fbc83b478899a9d",
+    "approval_reference": "historico/SES-000008/cp3/aceites/cp2.json",
+    "source_path": "historico/SES-000008/transcricoes/cp1-01/original.md",
+    "source_sha256": "97167c93e24068b5548d0593b91c940f57312a5530e156ba6f1a01cf1344b357",
+    "index_path": "historico/SES-000008/transcricoes/cp1-01/indice-cp2.json",
+    "index_sha256": "6d7621ff993143df89f980a2ab653555a0e958c19774418d2737deb55129a55a"
+  },
+  "lot": {
+    "number": 4,
+    "kind": "analysis",
+    "start": 46,
+    "end": 60,
+    "previous_approval": "historico/SES-000008/cp3/aceites/lote-03-aceite.json"
+  },
+  "coverage": [
+    {
+      "position": 46,
+      "t": "T-002661",
+      "disposition": "occurrence",
+      "reason": "Concordância com o almoço"
+    },
+    {
+      "position": 47,
+      "t": "T-002662",
+      "disposition": "occurrence",
+      "reason": "Pouso junto à carroça"
+    },
+    {
+      "position": 48,
+      "t": "T-002663",
+      "disposition": "occurrence",
+      "reason": "Pouso junto à carroça"
+    },
+    {
+      "position": 49,
+      "t": "T-002664",
+      "disposition": "occurrence",
+      "reason": "Convite para almoço"
+    },
+    {
+      "position": 50,
+      "t": "T-002665",
+      "disposition": "occurrence",
+      "reason": "Apresentação dos irmãos"
+    },
+    {
+      "position": 51,
+      "t": "T-002666",
+      "disposition": "no_occurrence",
+      "reason": "Comando de continuidade ou orientação ao Mestre, sem novo fato ficcional independente."
+    },
+    {
+      "position": 52,
+      "t": "T-002667",
+      "disposition": "occurrence",
+      "reason": "Reparo da lona; Almoço compartilhado; Informações sobre comerciantes"
+    },
+    {
+      "position": 53,
+      "t": "T-002668",
+      "disposition": "no_occurrence",
+      "reason": "Comando de continuidade ou orientação ao Mestre, sem novo fato ficcional independente."
+    },
+    {
+      "position": 54,
+      "t": "T-002669",
+      "disposition": "occurrence",
+      "reason": "Informações sobre comerciantes; Despedida dos carroceiros"
+    },
+    {
+      "position": 55,
+      "t": "T-002670",
+      "disposition": "no_occurrence",
+      "reason": "Comando de continuidade ou orientação ao Mestre, sem novo fato ficcional independente."
+    },
+    {
+      "position": 56,
+      "t": "T-002671",
+      "disposition": "occurrence",
+      "reason": "Despedida dos carroceiros; Viagem vespertina; Propriedade rural avistada"
+    },
+    {
+      "position": 57,
+      "t": "T-002672",
+      "disposition": "occurrence",
+      "reason": "Proposta de pernoite rural"
+    },
+    {
+      "position": 58,
+      "t": "T-002673",
+      "disposition": "occurrence",
+      "reason": "Propriedade rural avistada; Proposta de pernoite rural"
+    },
+    {
+      "position": 59,
+      "t": "T-002674",
+      "disposition": "occurrence",
+      "reason": "Pouso e contato rural"
+    },
+    {
+      "position": 60,
+      "t": "T-002675",
+      "disposition": "occurrence",
+      "reason": "Pouso e contato rural; Oferta de hospedagem"
+    }
+  ],
+  "occurrences": [
+    {
+      "key": "s8-l4-acordo",
+      "title": "Concordância com o almoço",
+      "category": "decisao",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Thilvara, Tae e Thorek",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Estrada para Ninho Verde, junto à carroça",
+      "description": "Companheiros concordam; Thorek recomenda distância dos cavalos.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002661"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-pouso",
+      "title": "Pouso junto à carroça",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Estrada para Ninho Verde, junto à carroça",
+      "description": "Quatro grifos pousam na estrada; cavalos agitam-se e um homem aproxima-se após o aceno.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002662",
+        "T-002663"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-convite",
+      "title": "Convite para almoço",
+      "category": "intencao",
+      "epistemic_state": "proposta expressa",
+      "agent": "Aelar",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Estrada para Ninho Verde, junto à carroça",
+      "description": "Convida os carroceiros para almoçar.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002664"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-irmaos",
+      "title": "Apresentação dos irmãos",
+      "category": "relato",
+      "epistemic_state": "relato registrado; não verificação independente",
+      "agent": "Bertram e Edric",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Estrada para Ninho Verde, junto à carroça",
+      "description": "Bertram identifica a si e ao irmão, aceita convite e informa destino Ninho Verde e carga de tecidos, ferramentas e mercadorias.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002665"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-lona",
+      "title": "Reparo da lona",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Thorek e Edric",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Estrada para Ninho Verde, junto à carroça",
+      "description": "Prendem a lona; Tae prepara o local e acomoda a montaria.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002667"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-refeicao",
+      "title": "Almoço compartilhado",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo e carroceiros",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Estrada para Ninho Verde, junto à carroça",
+      "description": "Seis pessoas comem e conversam; Edric oferece pão, queijo e carne; Thorek compartilha provisões.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002667"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-comercio",
+      "title": "Informações sobre comerciantes",
+      "category": "relato",
+      "epistemic_state": "relato registrado; não verificação independente",
+      "agent": "Bertram e Edric",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Estrada para Ninho Verde, junto à carroça",
+      "description": "Relatam comércio rural e entregas próximas ao forte; não constitui verificação independente.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002667",
+        "T-002669"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-despedida",
+      "title": "Despedida dos carroceiros",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Estrada para Ninho Verde, junto à carroça",
+      "description": "Bertram mostra mapa; grupo despede-se e retoma voo por volta das 13h.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002669",
+        "T-002671"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-voo",
+      "title": "Viagem vespertina",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Narração registra voo sem incidentes até 17h, oito horas de voo no dia e aproximadamente 192 km desde Ponte de Boareskyr; distância registrada como narrada.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002671"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-fazenda",
+      "title": "Propriedade rural avistada",
+      "category": "percepcao",
+      "epistemic_state": "percepção narrada",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Avistam fumaça, casa, celeiro, cercados e moradores; pastagem adequada ao pouso.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002671",
+        "T-002673"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-escolha",
+      "title": "Proposta de pernoite rural",
+      "category": "intencao",
+      "epistemic_state": "proposta expressa",
+      "agent": "Aelar",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Propriedade rural no trajeto para Ninho Verde",
+      "description": "Propõe procurar hospedagem na propriedade; companheiros concordam sob condições.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002672",
+        "T-002673"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-aproximacao",
+      "title": "Pouso e contato rural",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Propriedade rural no trajeto para Ninho Verde",
+      "description": "Quatro grifos pousam; Thorek permanece junto deles, Tae e Thilvara acompanham Aelar até os moradores.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002674",
+        "T-002675"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l4-hospedagem",
+      "title": "Oferta de hospedagem",
+      "category": "relato",
+      "epistemic_state": "relato registrado; não verificação independente",
+      "agent": "Aldren e Merya",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Propriedade rural no trajeto para Ninho Verde",
+      "description": "Oferecem celeiro, cercado, água e ceia por cinco peças de prata por pessoa, total 2 PO; alimentação dos grifos excluída. Aguardam resposta. Nenhum pagamento confirmado.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002675"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    }
+  ],
+  "candidates": [
+    {
+      "key": "s8-l3-armazenamento",
+      "status": "open",
+      "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+      "evidence": [
+        "T-002647",
+        "T-002648",
+        "T-002649"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l3-almoco",
+      "status": "resolved",
+      "description": "Proposta de pouso e almoço junto à carroça.",
+      "evidence": [
+        "T-002660",
+        "T-002661",
+        "T-002662",
+        "T-002663",
+        "T-002664",
+        "T-002665",
+        "T-002667",
+        "T-002669"
+      ],
+      "resolution": "Pouso, aceitação do convite e refeição compartilhada confirmados."
+    },
+    {
+      "key": "s8-l4-hospedagem",
+      "status": "open",
+      "description": "Oferta de hospedagem e ceia por 2 PO, sem alimentação dos grifos; aguarda resposta de Aelar.",
+      "evidence": [
+        "T-002674",
+        "T-002675"
+      ],
+      "resolution": null
+    }
+  ]
+}
