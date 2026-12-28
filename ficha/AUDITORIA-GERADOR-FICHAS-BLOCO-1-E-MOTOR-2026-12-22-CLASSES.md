@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-ED** — Aura de medo.
+**Última entrega XXXIII-EE** — Corte cruel e ilusão.
 
-**Próxima entrega** — XXXIII-EE, Corte cruel e ilusão.
+**Próxima entrega** — XXXIII-EF, ref-177 Esmagador, agarrar e tamanho.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2530,3 +2530,9 @@ Próximo — XXXIII-ED, Aura de medo.
 01 PDF 49–50 ref-172. NC IX 2.1/5.1/8.1. Conferem 3/6/9 m e 1/2/3 usos diários. Penalidade moral −2 em todas as resistências dos inimigos enquanto na área, 3 + modificador de Carisma rodadas por ativação.
 
 Próximo — XXXIII-EE, Corte cruel e ilusão.
+
+### E1-02 • XXXIII-EE • 28/12/2026
+
+01 PDF 49–50 ref-172. NC IX 3.1/6.1/9.1. 1/2/3 usos diários, um por rodada, declarar antes do ataque corporal, erro gasta. Acerto soma 1d4 de dano temporário à Constituição. 10.1 ação padrão uma vez por dia como Assassino Fantasmagórico, CD 10 + nível da classe + modificador de Carisma. Só o alvo vê a transformação.
+
+Próximo — XXXIII-EF, ref-177 Esmagador, agarrar e tamanho.
