@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XX-A** — Arcanamaca de Suel, falha arcana, dissipação e duração.
+**Última entrega XX-B** — Arcanamaca de Suel, custo e limite do Ataque Dissipador.
 
-**Próxima entrega** — XX-B, ref-4942 2.1, 6.1, 10.1. PDF 05/28–29.
+**Próxima entrega** — XX-C, ref-45 níveis 1 a 5. PDF 01/20–21, nomes truncados.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1119,3 +1119,9 @@ Próximo — XX-A, ref-4942 níveis 1, 3, 4 e 7. Livro 05/28–29.
 05 PDF 28–29, ref-4942. Em 1.1, 4.1 e 7.1 percentuais conformes de 5/10/15 pontos de redução da chance de falha por armadura e escudo. NC na orientação M. Só vale para magia dessa classe. Contraprova normativa para chance inicial 20% em Arcanamaca 7 e Mago multiclasse resulta em 5% ou 20% conforme a origem da magia. Não aplicar como bônus universal. Em 1.1 IA de Magias Tenazes na linha nominal, +6 à CD para dissipar suas magias de classe. Em 3 IA de Magias Prolongadas. Duplicar apenas a duração pessoal da magia de classe, inclusive se houver outros alvos, sem aumentar círculo ou tempo de execução. São controles distintos da ausência de canal de conjuração. Não somar ao inventário histórico sem deduplicar.
 
 Próximo — XX-B, ref-4942 2.1, 6.1, 10.1. PDF 05/28–29.
+
+### E1-02 • XX-B • 28/12/2026
+
+05 PDF 28–29. ref-4942 2.1, 6.1 e 10.1 conformes em 1, 2 e 3 tentativas diárias. U não descreve o ataque corpo a corpo, dano normal no acerto e dissipação maior dirigida com 1d20 + nível da classe + 6. Alvo sem efeito não devolve a tentativa. Não extrapolar a frase do uso inicial único para cancelar as cotas posteriores. 10.1 NC, truncamento após ignorar chance de suprime o total de 20 pontos percentuais de redução restrita às magias da classe. Em XIX-A a linha cai em U, mesmo sem o termo magia no final truncado. Logo os seis conflitos lexicais não medem todos os efeitos ocultos.
+
+Próximo — XX-C, ref-45 níveis 1 a 5. PDF 01/20–21, nomes truncados.
