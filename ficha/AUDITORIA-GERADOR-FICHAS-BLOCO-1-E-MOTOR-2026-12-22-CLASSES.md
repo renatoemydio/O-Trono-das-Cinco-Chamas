@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HL** — Perfeição esmeralda.
+**Última entrega XXXIII-HM** — Conserto e destruição.
 
-**Próxima entrega** — XXXIII-HM, Conserto e destruição.
+**Próxima entrega** — XXXIII-HN, Dominador, telepatia e influência.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3046,3 +3046,9 @@ Próximo — XXXIII-HL, Perfeição esmeralda.
 05 PDF 32 ref-4957. NC IX 10.1 construto sem Constituição ou PV dela, ganha 10/20/30 PV Pequeno/Médio/Grande. Ainda sujeito a ação mental. Imune a veneno, paralisia, atordoamento, doença, furtivo adicional, morte, necromancia, críticos, contusão, dano ou perda de atributo e dreno de energia. Efeitos de Fortitude só se inofensivos ou aplicáveis a objetos.
 
 Próximo — XXXIII-HM, Conserto e destruição.
+
+### E1-02 • XXXIII-HM • 28/12/2026
+
+05 PDF 32 ref-4957. NC IX 10.1 sem cura natural ou de vivos. Magias de conserto ou 1 PV por hora de descanso se resta ao menos 1 PV, sem regenerar membros. Sem morte por dano maciço, destruído a zero, admite retorno pelos meios anteriormente eficazes. Sem penalidades de idade, envelhecimento mágico ou morte por velhice.
+
+Próximo — XXXIII-HN, Dominador, telepatia e influência.
