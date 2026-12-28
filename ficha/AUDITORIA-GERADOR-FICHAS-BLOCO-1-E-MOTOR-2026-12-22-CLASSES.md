@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-V** — Ataque Furtivo do Ladrão Arcano.
+**Última entrega XXXII-W** — Conciliação das posições ref- de XV.
 
-**Próxima entrega** — XXXII-W, Conciliação das posições ref- de XV.
+**Próxima entrega** — XXXIII-A, ref-5488 1.1 Encontrar Armadilhas e 5.1 Roubar Habilidade Similar a Magia, PDF 06/15–17.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1720,3 +1720,9 @@ Próximo — XXXII-V, Ataque Furtivo do Ladrão Arcano.
 06 PDF 15 ref-5488. Conforme nos 1/2/3/4/5d6 dos níveis 1/5/9/13/17, flanqueamento ou perda de Destreza, raio de 9 m e soma externa. 1.1/5.1/17.1 P, 9.1/13.1 genéricas com reconhecimento de requisito preservado. A descrição comum de 1.1 omite a troca opcional de 1d6 por Roubar Magia e a alternativa de toque por ação padrão com alvo disposto. A ocorrência composta não certifica as demais parcelas.
 
 Próximo — XXXII-W, Conciliação das posições ref- de XV.
+
+### E1-02 • XXXII-W • 28/12/2026
+
+Cruzamento por ID e nível.ordem na R100. As 21 linhas ref- de XV têm 50 posições distintas. As 45 de prestígio de A–T mais as cinco básicas de T–V correspondem ao conjunto de XV, sem diferença nos dois sentidos. Cobertura do efeito que seleciona a descrição, sem certificar todos os coefeitos. Nas notas A–R, M junto a texto genérico designa manejo manual na rota de IX, fora das 413. Não confundir com a coluna M de XV para companheiros e afins. Nenhum acréscimo ao denominador. §52 permanece parcial. Seguir pelas parcelas independentes ainda sem confronto, sem repetir o ataque furtivo de V.
+
+Próximo — XXXIII-A, ref-5488 1.1 Encontrar Armadilhas e 5.1 Roubar Habilidade Similar a Magia, PDF 06/15–17.
