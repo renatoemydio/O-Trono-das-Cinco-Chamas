@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BS** — Imunidades e armadura natural.
+**Última entrega XXXIII-BT** — Toque de vitalidade.
 
-**Próxima entrega** — XXXIII-BT, Toque de vitalidade.
+**Próxima entrega** — XXXIII-BU, Comunhão e asas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2152,3 +2152,9 @@ Próximo — XXXIII-BS, Imunidades e armadura natural.
 16 PDF 12–14, ref-9880. NC de descrição genérica em IX. 4.1/7.1/9.1/12.1/17.1. No 4º imunidade a paralisia, efeitos de sono e presença aterradora de dragões. No 9º imunidade à energia do próprio sopro. Melhoria da armadura natural de +1, +2 e +3 no 7º, 12º e 17º respectivamente, sem somar patamares.
 
 Próximo — XXXIII-BT, Toque de vitalidade.
+
+### E1-02 • XXXIII-BT • 28/12/2026
+
+16 PDF 12–14, ref-9880. NC de descrição genérica em IX. 6.1/11.1. Ação padrão por toque em vivos, inclusive usuário, sem efeito em mortos-vivos. Reserva diária divisível de 2 × nível da classe × bônus de Carisma. Desde o 11º, por 5 pontos remove 1 de dano de atributo ou dazed, fatigued ou sickened. Por 10 remove exhausted, nauseated, poisoned ou stunned. Por 20 remove um nível negativo ou blinded, deafened ou diseased. Custos combináveis com cura no mesmo toque.
+
+Próximo — XXXIII-BU, Comunhão e asas.
