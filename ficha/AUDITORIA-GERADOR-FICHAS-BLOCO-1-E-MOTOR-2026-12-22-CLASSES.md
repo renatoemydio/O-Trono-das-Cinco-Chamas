@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXIX-F** — Salto das Sombras.
+**Última entrega XXX-A** — Discípulo do Dragão, atributos e armadura.
 
-**Próxima entrega** — XXX-A, atributos e armadura de discípulo do dragão.
+**Próxima entrega** — XXX-B, ataques naturais e sopro.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1510,3 +1510,9 @@ Próximo — XXIX-F, salto das sombras.
 03/191 shadowdancer 4.1,6.1,8.1,10.1 conformes no orçamento diário de 6/12/24/48 m entre sombras, com mínimo de 3 m por salto. Não são quatro reservas cumulativas nem distância garantida a cada salto. D em XV.
 
 Próximo — XXX-A, atributos e armadura de discípulo do dragão.
+
+### E1-02 • XXX-A • 28/12/2026
+
+03/191–192 dragon-disciple. Séries F em XV. Armadura natural 1.1/4.2/7.2 conforme em totais +1/+2/+3, não +6. Atributos 2.1/4.1 conforme em dois acréscimos de +2 For, 6.1 em +2 Con e 8.1 em +2 Int. Não reaplicar a série por mudança de forma. Apoteose tratada à parte.
+
+Próximo — XXX-B, ataques naturais e sopro.
