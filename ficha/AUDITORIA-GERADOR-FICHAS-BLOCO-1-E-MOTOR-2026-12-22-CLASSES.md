@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-ID** — Abjuração e destruição caleidoscópica.
+**Última entrega XXXIII-IE** — Mago da Ordem Arcana, filiação.
 
-**Próxima entrega** — XXXIII-IE, ref-5027 Mago da Ordem Arcana, guilda e reservatório.
+**Próxima entrega** — XXXIII-IF, Reservatório mágico.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3154,3 +3154,9 @@ Próximo — XXXIII-ID, Abjuração e destruição caleidoscópica.
 05 PDF 47–48 ref-5019. NC IX 1.1 soma nível da classe à CD para dissipar abjurações próprias. 2.1/6.1 +2 depois +4 para anular ou dissipar abjurações. Tabela alterna inevitável e irretornável, prosa indica progressão única. 7.1 padrão diária de 9º círculo contra criatura a menos de 18 m, Dissipar Magia Maior dirigido, cada efeito anulado ativa uma cor em ordem do vermelho ao violeta preservando resistências.
 
 Próximo — XXXIII-IE, ref-5027 Mago da Ordem Arcana, guilda e reservatório.
+
+### E1-02 • XXXIII-IE • 28/12/2026
+
+05 PDF 49–51 ref-5027. NC IX 1.1/10.1. Contribuição 30 PO mensais, visita semestral e encargos superiores. Mais de três meses em atraso perde adesão e reservatório, preserva magias e metamagia. Hospedagem e refeições 5 peças de prata diárias, biblioteca sem grimórios, laboratórios sem materiais e quadro de empregos. Regente competência +2 em interações de Carisma com inferiores, conselho mensal decide por 3/4, menos de seis presenças anuais perde só posto e título.
+
+Próximo — XXXIII-IF, Reservatório mágico.
