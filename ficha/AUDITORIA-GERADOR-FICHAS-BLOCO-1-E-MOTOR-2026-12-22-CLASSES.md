@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXV-A** — Paladino, cinco cotas de Destruir o Mal.
+**Última entrega XXV-B** — Paladino, auras, detecção, graça e cura.
 
-**Próxima entrega** — XXV-B, paladino níveis 1 a 3, quatro efeitos pessoais e cura.
+**Próxima entrega** — XXV-C, paladino 3.2, 4.1, 4.2 e 5.2.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1336,3 +1336,9 @@ Próximo — XXV-A, paladino Destruir o Mal.
 02/47–49 paladino 1.3,5.1,10.1,15.2,20.1 conformes em um até cinco usos diários. Ataque corporal normal com bônus de Carisma ao acerto e nível da classe ao dano. Tentativa contra alvo não maligno consome o uso sem benefício. P em XV, contador ou nome não atesta a tendência do alvo. Não somar as cotas antigas ao total atual.
 
 Próximo — XXV-B, paladino níveis 1 a 3, quatro efeitos pessoais e cura.
+
+### E1-02 • XXV-B • 28/12/2026
+
+02 PDF 48. 1.1 e 1.2 conformes na potência da aura pelo nível e Detecção do Mal à vontade. 2.1 conforme na aplicação de bônus positivo de Carisma às três resistências conforme XV, não transformar penalidade em nova perda. 2.2 conforme em Carisma mínimo 12 e orçamento diário nível vezes bônus divisível entre aplicações, inclusive toque ofensivo contra mortos-vivos. 3.1 conforme em imunidade pessoal ao medo e +4 moral para aliados em 3 m com paladino consciente. Gestão situacional para 1.1,1.2,2.2,3.1.
+
+Próximo — XXV-C, paladino 3.2, 4.1, 4.2 e 5.2.
