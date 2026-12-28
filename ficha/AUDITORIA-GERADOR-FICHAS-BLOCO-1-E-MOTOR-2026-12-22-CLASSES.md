@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CP** — Ataque Poderoso aprimorado e supremo.
+**Última entrega XXXIII-CQ** — Inspirar frenesi.
 
-**Próxima entrega** — XXXIII-CQ, Inspirar frenesi.
+**Próxima entrega** — XXXIII-CR, ref-62 Batedor Halfling, montaria e perícias.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2290,3 +2290,9 @@ Próximo — XXXIII-CP, Ataque Poderoso aprimorado e supremo.
 01 PDF 22–24, ref-54. NC descritiva IX. 5.1/10.1. Multiplica a parcela do talento por 1,5 e depois por 2. Na arma de duas mãos não dupla rende +3 e depois +4 de dano por −1 de ataque corporal. O efeito supremo desapareceu da linha truncada de 10.1.
 
 Próximo — XXXIII-CQ, Inspirar frenesi.
+
+### E1-02 • XXXIII-CQ • 28/12/2026
+
+01 PDF 22–24, ref-54. NC descritiva IX. 6.1/8.1/10.1. 1/2/3 usos diários, uma vez por encontro durante o próprio frenesi. Aliados voluntários a 3 m recebem benefícios e restrições por 3 + modificador de Constituição do inspirador rodadas, podendo sair da área. CL–CQ cruzam as dez posições únicas, sem nova proficiência.
+
+Próximo — XXXIII-CR, ref-62 Batedor Halfling, montaria e perícias.
