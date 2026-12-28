@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DN** — Dragão Púrpura, versão Guerreiro.
+**Última entrega XXXIII-DO** — Inspirar coragem.
 
-**Próxima entrega** — XXXIII-DO, Inspirar coragem.
+**Próxima entrega** — XXXIII-DP, Medo e juramento da ira.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2434,3 +2434,9 @@ Próximo — XXXIII-DN, ref-122 Cavaleiro do Dragão Púrpura, versão Guerreiro
 01 PDF 37–39 ref-122, NC IX 1.1. Usar Escudo de Corpo e permissão de retorno a paladino específicos desta versão. Prestar ajuda na defesa dá +4 de circunstância em vez de +2. Brado mental livre três vezes ao dia, aliados em 18 m recebem +1 de moral no próximo ataque e +1,5 m de deslocamento básico até próxima ação do cavaleiro. Não transportar para ref-7867.
 
 Próximo — XXXIII-DO, Inspirar coragem.
+
+### E1-02 • XXXIII-DO • 28/12/2026
+
+01 PDF 37–39 ref-122. 2.1/4.1. DN, tabela 2–10 indica um e dois usos diários, prosa dois e três. Cadastro segue primeiro valor da tabela e trunca o segundo em inspirar. NC IX. Aliados que ouvem ganham moral +2 contra feitiço e medo, +1 em ataque e dano durante discurso e cinco rodadas após cessar ou perder audição. Pode lutar, vedados conjuração e itens por complemento ou comando.
+
+Próximo — XXXIII-DP, Medo e juramento da ira.
