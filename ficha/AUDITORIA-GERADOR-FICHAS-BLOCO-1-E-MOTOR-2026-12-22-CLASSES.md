@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-EL** — Gnomo Matador de Gigantes, inimigo predileto.
+**Última entrega XXXIII-EM** — Combate engenhoso e escorregadio.
 
-**Próxima entrega** — XXXIII-EM, Combate engenhoso e escorregadio.
+**Próxima entrega** — XXXIII-EN, Disparo, deslocamento e mobilidade.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2578,3 +2578,9 @@ Próximo — XXXIII-EL, ref-200 Gnomo Matador de Gigantes, inimigo predileto.
 01 PDF 55–57 ref-200. NC IX 1.1/4.1/7.1/10.1. +2/+4/+6/+8 contra gigantes em Blefar, Observar, Ouvir, Sentir Motivação, Sobrevivência e dano com armas, cumulativo com ranger para gigantes. Sem acréscimo ao ataque. Proficiências de armas simples e comuns, armaduras leves e médias e escudos, preservado diagnóstico anterior.
 
 Próximo — XXXIII-EM, Combate engenhoso e escorregadio.
+
+### E1-02 • XXXIII-EM • 28/12/2026
+
+01 PDF 56–57 ref-200. NC IX 2.1/3.1. CA +4 contra gigantes ou esquiva +2 contra outros duas categorias maiores, perde sem Destreza na CA ou em armadura pesada. Contra duas categorias maiores soma nível da classe para escapar via Agarrar ou Arte da Fuga. Pode atravessar espaço dessas criaturas salvo ocupação integral.
+
+Próximo — XXXIII-EN, Disparo, deslocamento e mobilidade.
