@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AR** — Mente e Visão Fantasmagóricas.
+**Última entrega XXXIII-AS** — Arma divina do Privilegiado.
 
-**Próxima entrega** — XXXIII-AS, ref-6026 arma divina, PDF 07/10–13.
+**Próxima entrega** — XXXIII-AT, Resistência à energia do Privilegiado.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1990,3 +1990,9 @@ Próximo — XXXIII-AR, Mente e Visão Fantasmagóricas.
 06 PDF 23–24 ref-5503. Ausentes na rota AI. No 14º vidência exige teste de conjurador CD 20 + nível de Ninja. Em falha, área continua sem detectar o ninja, alvo específico fracassa integralmente. No 16º enxerga criaturas invisíveis e etéreas. AI–AR mapeiam a coluna Especial dos 20 níveis e a defesa, sem alterar a contagem estrutural ou extrapolar a ausência para outras rotas.
 
 Próximo — XXXIII-AS, ref-6026 arma divina, PDF 07/10–13.
+
+### E1-02 • XXXIII-AS • 28/12/2026
+
+07 PDF 11–12 ref-6026 3.1/12.1. Nomes e níveis conformes. NC de descrição. Foco em Arma e Especialização em Arma incidem na arma predileta da divindade. Em cada marco se já possui o talento pode escolher outro. Não duplicar o mesmo benefício.
+
+Próximo — XXXIII-AT, Resistência à energia do Privilegiado.
