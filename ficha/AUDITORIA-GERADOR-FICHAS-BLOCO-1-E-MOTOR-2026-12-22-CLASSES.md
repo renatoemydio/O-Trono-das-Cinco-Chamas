@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HP** — Feitiço eterno.
+**Última entrega XXXIII-HQ** — Encantamento e dominação.
 
-**Próxima entrega** — XXXIII-HQ, Encantamento e dominação.
+**Próxima entrega** — XXXIII-HR, ref-4977 Espiral do Destino, reserva e novas jogadas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3070,3 +3070,9 @@ Próximo — XXXIII-HP, Feitiço eterno.
 05 PDF 33–35 ref-4969. NC IX 4.1/6.1/8.1/10.1 limites simultâneos 1/2/3/4, omitidos 2 e 4. Uma tentativa diária em vivo Grande ou menor a menos de 30 m, Vontade CD 14 + modificador primário anula. Nova tentativa excedente libera o mais antigo mesmo se falhar. Ferimento pelo dominador ou aliado encerra. Cancelar Encantamento contra nível 5 + classe funciona, Dissipar Magia não.
 
 Próximo — XXXIII-HQ, Encantamento e dominação.
+
+### E1-02 • XXXIII-HQ • 28/12/2026
+
+05 PDF 34–35 ref-4969. NC IX 6.1/10.1 nível de conjurador +2 depois +4 só em encantamento. 7.1 Dominar Monstro uma vez ao dia por 24 h, vivo Grande ou menor a até 30 m, Vontade CD 19 + modificador primário anula. 10.1 omite opção de permanência sobre um único alvo, nova permanência libera o anterior.
+
+Próximo — XXXIII-HR, ref-4977 Espiral do Destino, reserva e novas jogadas.
