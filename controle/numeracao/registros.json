@@ -16,11 +16,11 @@
       "ordinal": 1,
       "properties": {
         "Classe": "Ocorrências",
-        "Conferência": "SES-000008-CP3-LOTE-04; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000008-CP3-LOTE-05; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "I",
-        "Próximo disponível": "504",
+        "Próximo disponível": "518",
         "Situação": "Livre",
-        "Último emitido": "503"
+        "Último emitido": "517"
       },
       "raw_values": null,
       "property_values": {},
@@ -313,6 +313,28 @@
             "Próximo disponível": "504",
             "Situação": "Livre",
             "Último emitido": "503"
+          }
+        },
+        {
+          "cause": "SES-000008-CP3-LOTE-05",
+          "author": "Mestre",
+          "authorization": "historico/SES-000008/cp3/aceites/lote-05-autorizacao.json",
+          "expected_commit": "1ee70fc2dfb9e7594402947f4b41d86d95297ebc",
+          "before": {
+            "Classe": "Ocorrências",
+            "Conferência": "SES-000008-CP3-LOTE-04; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "I",
+            "Próximo disponível": "504",
+            "Situação": "Livre",
+            "Último emitido": "503"
+          },
+          "after": {
+            "Classe": "Ocorrências",
+            "Conferência": "SES-000008-CP3-LOTE-05; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "I",
+            "Próximo disponível": "518",
+            "Situação": "Livre",
+            "Último emitido": "517"
           }
         }
       ]

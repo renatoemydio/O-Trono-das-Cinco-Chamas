@@ -276,6 +276,91 @@
           "resolution": null
         }
       ]
+    },
+    {
+      "number": 5,
+      "kind": "analysis",
+      "state": "pending_approval",
+      "dependencies": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "document": "historico/SES-000008/cp3/LOTE-05.md",
+      "receipt_reference": "controle/operacoes/recibos/d1be20b2899b1b2b7cf035324603a2001b02d52382561a6e1cf94e269d428e7e.json",
+      "approval_reference": null,
+      "covered": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "context": [],
+      "occurrence_keys": [
+        "s8-l5-acomodacao",
+        "s8-l5-amanhecer",
+        "s8-l5-aproximacao",
+        "s8-l5-busca",
+        "s8-l5-ceia",
+        "s8-l5-invisibilidade",
+        "s8-l5-local",
+        "s8-l5-pagamento",
+        "s8-l5-partida",
+        "s8-l5-pouso",
+        "s8-l5-reconhecimento",
+        "s8-l5-sulco",
+        "s8-l5-testes",
+        "s8-l5-voo"
+      ],
+      "effect_keys": [],
+      "candidates": [
+        {
+          "key": "s8-l3-armazenamento",
+          "status": "open",
+          "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+          "evidence": [
+            "T-002647",
+            "T-002648",
+            "T-002649"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l4-hospedagem",
+          "status": "resolved",
+          "description": "Oferta de hospedagem e ceia por 2 PO, sem alimentação dos grifos.",
+          "evidence": [
+            "T-002674",
+            "T-002675",
+            "T-002676",
+            "T-002677"
+          ],
+          "resolution": "Aceitação, pagamento de 2 PO e hospedagem narrados; conciliação mecânica reservada à etapa competente."
+        },
+        {
+          "key": "s8-l5-reconhecimento",
+          "status": "open",
+          "description": "Reconhecimento invisível e testes iniciados; três dados informados, quarto não estabelecido; aguardar resolução.",
+          "evidence": [
+            "T-002688",
+            "T-002689",
+            "T-002690"
+          ],
+          "resolution": null
+        }
+      ]
     }
   ]
 }
