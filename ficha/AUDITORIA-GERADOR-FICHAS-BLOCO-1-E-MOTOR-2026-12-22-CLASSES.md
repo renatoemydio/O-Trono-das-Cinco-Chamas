@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BZ** — Poder mágico.
+**Última entrega XXXIII-CA** — Proficiências e código.
 
-**Próxima entrega** — XXXIII-CA, ref-9905 Knight, proficiências e código.
+**Próxima entrega** — XXXIII-CB, Desafio de combate.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2194,3 +2194,9 @@ Próximo — XXXIII-BZ, Poder mágico.
 16 PDF 20–21, ref-9900. 6.1/11.1/16.1/18.1. Bônus +2/+3/+4/+5 corretos. NC IX pela ausência de gatilho e alcance. Após causar dano com ataque corpo a corpo, vale até o fim do encontro no teste de nível de conjurador contra resistência à magia daquele oponente. Não eleva o nível geral. BV–BZ cobrem as 14 posições de IX desta classe, mais a omissão no 1º.
 
 Próximo — XXXIII-CA, ref-9905 Knight, proficiências e código.
+
+### E1-02 • XXXIII-CA • 28/12/2026
+
+16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 1.1. Conferem armas simples e marciais, armaduras de todas as categorias e escudos salvo o de corpo. Abdica do +2 ao flanquear, mantendo o benefício do aliado. Aceitar o bônus, atacar oponente surpreendido (flat-footed) ou causar dano letal a indefeso viola o código. Perde um uso diário de desafio ou, se indisponível, sofre −2 em ataques e resistências pelo resto do dia. Ao deixar a tendência leal perde o desafio e poderes dependentes, cessam penalidades do código. Retorno à tendência leal recupera o estado.
+
+Próximo — XXXIII-CB, Desafio de combate.
