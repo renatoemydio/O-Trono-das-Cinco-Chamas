@@ -268,3 +268,251 @@ Leitura direta das outras 20 tabelas por extração com layout. C nesta lista si
 M-026. União nominal 35 históricos em cinco IDs, 154 do lote II em 25 IDs e sete aqui em seis IDs distintos = 196 pares em 36 classes. Os 106 desvios descritivos históricos permanecem série separada. Não somar campos, concessões múltiplas ou canais. Cobertura de leitura de Especial 132 + 45 = 177.
 
 Canal automático IA, mínimo comprovado na rota documentada. Recontagem da coluna de níveis do anexo inicial 40/280. Lote II adiciona 14 IDs e 103 posições incluindo cinco alternativas, lote III quatro e 35. União 58/418, das quais cinco opcionais em 8177. Duplas contam uma vez por classe e nível. Próprias 21/310 mais 8178 e 6244 = 23/330 níveis de perfil. São 81 IDs mágicos distintos. Fora dessa união, manifestação em 5615 (06/52 níveis 1/3/4/6/7/9/10) e 8168, 13 posições psíquicas. Não presumir acesso a suplementos psíquicos externos. Próximo lote — matriz de dependências, exceções e pendências normativas.
+
+### E1-02 • lote IV • 27/12 • r100
+
+Chave comum com o quadro inicial, mesmas fontes e páginas por ID. Execução isolada sobre os catálogos carregados, sem aplicar progressão. Ingresso de prestígio em prestigio.requirements. B NA (31 fora desse mecanismo), M manual exclusivo (73, IA de validação substantiva), P parcial (60 incluindo 57 suplementares, atestado mais verificações), E estruturado (13, consultar M-023 e M-027 antes de inferir validade). Em progressao.class_entry 238–262 há filtros de tendência para bárbaro, bardo, bruxo, druida, monge, paladino e entryAlignment de ref-5/19/4920/9905. O retorno a monge e paladino compara a última classe, sem consultar exceções nesse filtro.
+
+habilidades_classe.rule_for em cada uma das 1.340 ocorrências originais. M 927 respostas genéricas com nome da classe e nível, administração manual nessa rota. D 413 descrições específicas ou comuns, S zero sem resposta. A projeção em classes_basicas.project_rules seleciona as adquiridas e habilidades_classe.project distingue registro anterior, escolhas e concessões. Descrição não prova efeito. Última coluna mostra níveis com opção direta em progressao.bonus_at sem escolhas prévias. Vazio significa nenhuma nessa chamada. Excluir dessa inferência escolhas de ladino, mestre do conhecimento e hierofante, bem como FIXED_FEATS (ranger 1/3, monge 1, mago 1, thaumaturgist 2). Nenhuma das 130 suplementares de prestígio tem configuração choices. IA de escolha por essa via para os talentos selecionáveis documentados nos lotes II e III.
+
+|ID|Ingresso|M|D|S|Talento direto|
+|---|---|---:|---:|---:|---|
+|combatente|B|0|0|0||
+|barbaro|B|0|25|0||
+|bardo|B|0|14|0||
+|clerigo|B|0|4|0||
+|druida|B|0|25|0||
+|feiticeiro|B|0|2|0||
+|guerreiro|B|0|11|0|1,2,4,6,8,10,12,14,16,18,20|
+|ladino|B|0|24|0||
+|mago|B|0|7|0|5,10,15,20|
+|monge|B|0|32|0|1,2,6|
+|paladino|B|0|19|0||
+|ranger|B|0|18|0||
+|bruxo|B|0|26|0||
+|ref-1|B|13|1|0||
+|ref-5|B|15|0|0||
+|ref-19|B|14|0|0||
+|ref-4916|B|10|0|0||
+|ref-4920|B|7|0|0||
+|ref-5476|B|20|0|0||
+|ref-5488|B|17|3|0||
+|ref-5503|B|0|0|0||
+|ref-6026|B|7|0|0||
+|ref-6032|B|1|0|0||
+|ref-6036|B|15|0|0||
+|ref-9874|B|13|0|0||
+|ref-9880|B|20|0|0||
+|ref-9900|B|14|0|0||
+|ref-9905|B|19|0|0||
+|ref-2383|B|0|1|0||
+|ref-2387|B|0|0|0||
+|ref-2393|B|0|0|0||
+|blackguard|P|0|13|0||
+|dwarven-defender|E|0|16|0||
+|horizon-walker|E|0|10|0||
+|arcane-archer|E|0|10|0||
+|archmage|E|0|5|0||
+|assassin|P|0|16|0||
+|eldritch-knight|E|0|1|0|1|
+|shadowdancer|E|0|16|0||
+|dragon-disciple|E|0|15|0||
+|duelist|E|0|10|0||
+|hierophant|E|0|5|0||
+|red-wizard|P|0|14|0|5|
+|loremaster|E|0|10|0||
+|thaumaturgist|E|0|5|0||
+|mystic-theurge|E|0|0|0||
+|arcane-trickster|E|0|10|0||
+|ref-45|P|5|0|0||
+|ref-54|P|10|0|0||
+|ref-62|P|5|0|0||
+|ref-76|P|5|5|0||
+|ref-84|P|7|0|0||
+|ref-100|P|4|1|0||
+|ref-106|P|10|0|0||
+|ref-118|P|9|0|0||
+|ref-122|P|5|0|0||
+|ref-130|P|10|0|0||
+|ref-140|P|5|0|0||
+|ref-148|P|6|0|0||
+|ref-157|P|0|0|0||
+|ref-172|P|10|0|0||
+|ref-177|P|5|0|0||
+|ref-185|P|5|0|0||
+|ref-195|P|3|0|0||
+|ref-200|P|10|0|0||
+|ref-212|P|3|0|0||
+|ref-216|P|5|0|0||
+|ref-230|P|9|0|0||
+|ref-232|P|10|0|0||
+|ref-246|P|7|0|0||
+|ref-253|P|10|0|0||
+|ref-264|M|2|3|0||
+|ref-271|P|8|0|0||
+|ref-278|P|3|0|0||
+|ref-281|P|4|1|0||
+|ref-288|M|8|0|0||
+|ref-300|M|4|0|0||
+|ref-310|P|5|0|0||
+|ref-319|P|5|0|0||
+|ref-321|P|10|0|0||
+|ref-328|P|4|3|0||
+|ref-331|P|10|0|0||
+|ref-348|P|6|0|0||
+|ref-4928|M|8|0|0||
+|ref-4939|M|4|0|0||
+|ref-4942|P|6|0|0||
+|ref-4957|P|10|0|0||
+|ref-4969|M|9|0|0||
+|ref-4977|M|5|0|0||
+|ref-4987|M|9|1|0||
+|ref-5007|P|5|0|0||
+|ref-5013|M|3|0|0||
+|ref-5019|M|7|0|0||
+|ref-5027|M|10|0|0||
+|ref-5031|M|7|0|0||
+|ref-5038|M|3|0|0||
+|ref-5043|M|10|0|0||
+|ref-5056|M|10|0|0||
+|ref-5070|M|7|0|0||
+|ref-5076|M|10|0|0||
+|ref-5088|M|5|0|0||
+|ref-5094|M|10|0|0||
+|ref-5524|M|7|3|0||
+|ref-5530|P|10|0|0||
+|ref-5549|M|3|0|0||
+|ref-5558|P|7|3|0||
+|ref-5565|M|10|0|0||
+|ref-5583|M|9|1|0||
+|ref-5592|P|10|0|0||
+|ref-5596|M|10|0|0||
+|ref-5606|P|9|1|0||
+|ref-5615|M|4|3|0||
+|ref-5618|M|5|0|0||
+|ref-5624|M|1|0|0||
+|ref-5629|M|3|0|0||
+|ref-5638|M|6|3|0||
+|ref-5647|M|6|1|0||
+|ref-5658|M|10|0|0||
+|ref-5663|M|10|0|0||
+|ref-5673|M|7|3|0||
+|ref-5679|M|3|0|0||
+|ref-5683|P|10|0|0||
+|ref-5693|P|9|0|0||
+|ref-5696|M|10|0|0||
+|ref-5709|M|5|0|0||
+|ref-5714|M|5|0|0||
+|ref-5718|P|10|0|0||
+|ref-5728|M|6|0|0||
+|ref-6056|M|6|1|0||
+|ref-6065|P|10|0|0||
+|ref-6071|P|7|0|0||
+|ref-6078|P|9|0|0||
+|ref-6091|M|11|0|0||
+|ref-6099|M|6|0|0||
+|ref-6108|M|5|0|0||
+|ref-6122|M|10|0|0||
+|ref-6129|M|6|2|0||
+|ref-6140|M|10|0|0||
+|ref-6144|P|5|0|0||
+|ref-6148|M|9|0|0||
+|ref-6162|P|5|0|0||
+|ref-6167|P|8|0|0||
+|ref-6172|M|4|3|0||
+|ref-6183|M|7|0|0||
+|ref-6192|P|8|0|0||
+|ref-6201|M|5|0|0||
+|ref-6213|M|5|0|0||
+|ref-6223|P|3|7|0||
+|ref-6226|M|10|0|0||
+|ref-6233|M|4|0|0||
+|ref-6237|M|7|0|0||
+|ref-6244|P|7|0|0||
+|ref-7861|M|1|0|0||
+|ref-7863|M|1|0|0||
+|ref-7864|M|1|0|0||
+|ref-7865|P|1|0|0||
+|ref-7866|P|1|0|0||
+|ref-7867|P|1|0|0||
+|ref-7868|M|1|0|0||
+|ref-7869|M|1|0|0||
+|ref-7870|M|1|0|0||
+|ref-7871|M|1|0|0||
+|ref-7873|M|1|0|0||
+|ref-7874|P|1|0|0||
+|ref-7875|M|1|0|0||
+|ref-7877|M|1|0|0||
+|ref-7878|P|1|0|0||
+|ref-7879|M|1|0|0||
+|ref-7880|M|1|0|0||
+|ref-7881|M|1|0|0||
+|ref-8168|M|1|0|0||
+|ref-8174|M|1|0|0||
+|ref-8177|M|1|0|0||
+|ref-8178|M|1|0|0||
+|ref-8179|M|1|0|0||
+|ref-8181|M|1|0|0||
+|ref-8182|M|1|0|0||
+
+**Duas armas.** 02 PDF 50–52. automatic_feats em ranger 1/2/5/6/10/11 devolve 0/1/1/2/2/3 talentos do estilo. C nas 24 combinações de nível e armadura ausente/leve/média/pesada, ativas nas duas primeiras e suspensas nas demais. Não estender essa suspensão a talentos independentes. Não prova ataques finais ou empunhadura. Ver recorte da referência no lote I.
+
+**Perícias NC.** progressao.skill_names 265–268 e prestigio.skill_matches 121–131 aceitam a categoria inteira onde a fonte restringe Conhecimento. Teste ref-140 aceita arcano e natureza, embora 01 p.42 limite a arcano e local de Thay. Ref-7864 rejeita Sobrevivência e aceita Ouvir. Impacto potencial no custo e limite de graduações. A lista abaixo delimita 55 IDs com categoria genérica e restrição expressa identificada no par de páginas. Indicam-se especializações encontradas para rastreio, sem substituir as listas integrais. Excluídas listas universais e leituras ambíguas.
+
+- ref-45 1/20–21 arcano
+- ref-76 1/26–27 natureza
+- ref-84 1/28–29 religião
+- ref-106 1/33–34 nobreza e realeza
+- ref-118 1/35–36 planos,religião
+- ref-122 1/37–38 local
+- ref-130 1/40–41 nobreza e realeza
+- ref-140 1/42–43 arcano,local: Thay
+- ref-172 1/49–50 religião
+- ref-212 1/58–59 natureza
+- ref-246 1/66–67 local,nobreza e realeza
+- ref-300 1/81–82 arcano
+- ref-328 1/90–91 história,nobreza e realeza
+- ref-348 1/94–95 arcano
+- ref-4928 5/22–23 arcano,os planos
+- ref-4942 5/27–28 arcano,história,os planos
+- ref-4957 5/30–31 arcano,arquitetura e engenharia,geografia,história
+- ref-4977 5/35–36 arcano
+- ref-5043 5/58–59 arcano
+- ref-5056 5/61–62 arcano
+- ref-5070 5/64–65 arcano,religião
+- ref-5076 5/66–67 arcano,os planos
+- ref-5549 6/32–33 natureza
+- ref-5583 6/40–41 masmorras
+- ref-5606 6/48–49 religião
+- ref-5615 6/51–52 psiquismo
+- ref-5629 6/60–61 arcano,arquitetura e engenharia
+- ref-5638 6/63–64 arcano
+- ref-5663 6/71–72 natureza
+- ref-5673 6/74–75 natureza
+- ref-5693 6/82–83 geografia,natureza
+- ref-5696 6/84–85 natureza
+- ref-5709 6/88–89 local
+- ref-5718 6/91–92 local
+- ref-6056 7/25–26 religião
+- ref-6065 7/27–28 natureza
+- ref-6071 7/29–30 religião
+- ref-6078 7/31–32 história
+- ref-6099 7/36–37 arcano,local,religião
+- ref-6122 7/41–42 arcano,planos,religião
+- ref-6129 7/43–44 religião
+- ref-6140 7/45–46 arcano,geografia,natureza
+- ref-6144 7/49–50 religião
+- ref-6148 7/51–52 arcano,local,planos,religião
+- ref-6162 7/54–55 religião
+- ref-6167 7/56–57 religião
+- ref-6172 7/58–59 arcano,religião
+- ref-6183 7/60–61 geografia,religião
+- ref-6192 7/63–64 local
+- ref-6213 7/67–68 arcano,planos,religião
+- ref-6223 7/69–70 religião
+- ref-6226 7/72–73 natureza,religião
+- ref-6233 7/74–75 arcano,planos
+- ref-6237 7/76–77 arcano,religião
+- ref-6244 7/79–80 religião
+
+Pendentes de confronto integral por requisito — proficiências, especializações restantes, exceções de ingresso e retorno, efeitos independentes, variantes e erratas. Próximo lote — confronto de campos numéricos e restrições da fonte.
