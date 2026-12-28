@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXIV-D** — Ranger, terreno e ocultação. 18 posições com XXII-A.
+**Última entrega XXV-A** — Paladino, cinco cotas de Destruir o Mal.
 
-**Próxima entrega** — XXV-A, paladino Destruir o Mal.
+**Próxima entrega** — XXV-B, paladino níveis 1 a 3, quatro efeitos pessoais e cura.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1330,3 +1330,9 @@ Próximo — XXIV-D, ranger 7.1,8.1,13.1,17.1.
 02 PDF 52. 7.1 NC na restrição a vegetação rasteira conforme XVII-B, o exemplar também cobre brejos. 8.1 conforme em deslocamento normal sem penalidade e até o dobro com −10. 13.1 e 17.1 NC perante o exemplar português. A descrição de Camuflagem e Mimetismo limita ambas a terreno natural, a página fornecida diz qualquer tipo de terreno. Camuflagem dispensa cobertura ou esconderijo, Mimetismo permite estar sob observação. Registrar divergência textual sem criar autorização de cena ou substituir a fonte por uma tradução presumida. D em XV.
 
 Próximo — XXV-A, paladino Destruir o Mal.
+
+### E1-02 • XXV-A • 28/12/2026
+
+02/47–49 paladino 1.3,5.1,10.1,15.2,20.1 conformes em um até cinco usos diários. Ataque corporal normal com bônus de Carisma ao acerto e nível da classe ao dano. Tentativa contra alvo não maligno consome o uso sem benefício. P em XV, contador ou nome não atesta a tendência do alvo. Não somar as cotas antigas ao total atual.
+
+Próximo — XXV-B, paladino níveis 1 a 3, quatro efeitos pessoais e cura.
