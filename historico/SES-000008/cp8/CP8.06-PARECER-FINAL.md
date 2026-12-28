@@ -2,7 +2,7 @@
 
 Projeto: O Trono das Cinco Chamas [RPG]  
 UUID: `1f5b0631-cee3-42a1-aa4a-b7fb67453163` · `renatoemydio/O-Trono-das-Cinco-Chamas` · ramo `main`  
-Base operacional: CP8.05, commit `9c92fdac50eb28bbb8d55aaf40de93643ba7d573`, blob `cf5429a3e8e993dc7d282a065e4142188e71b7ce`.  
+Base operacional: CP8.05, commit `9c92fdac50eb28bbb8d55aaf40de93643ba7d573`, blob `616eb7830fd8661ad3c25632cd485916d31e907a`.  
 Contrato: E05 CP8.06 — parecer final.  
 Autoridade: aceite CP7 e autorização exclusiva CP8 em `historico/SES-000008/cp7/ACEITE-CP7-AUTORIZACAO-CP8.md`, blob `84652f9ebcc041f63622e76b7734ed61bf1fc1a9`.  
 Escopo: emitir parecer técnico sobre CP1–CP7 com base em CP8.01–CP8.05; não iniciar CP9, não aplicar efeitos, não alterar ficha ou fontes proprietárias.
@@ -15,7 +15,7 @@ Foram relidos no ramo `main`:
 - CP8.02, blob `92caf943a81cdeea50a8962dd1b3aea0cc41a309`;
 - CP8.03, blob `f48c51f929b88e108a7a8b4da0d4b0c0786e6ff9`;
 - CP8.04, blob `7f737c0c7d2ec238ccc8952e25803e4145d01ad6`;
-- CP8.05, blob `cf5429a3e8e993dc7d282a065e4142188e71b7ce`.
+- CP8.05, blob `616eb7830fd8661ad3c25632cd485916d31e907a`.
 
 Autoridade E05: recibo P051 `governanca/direcao/revisao-encerramento/P051/RECIBO-ADOCAO.md`, blob `20173d74e42f11bf43160093124ca5a713bed131`. A adoção por referência e os alvos oficiais foram conferidos. A autorização CP8 delimita auditoria documental independente, não efeitos nem homologação mecânica.
 
@@ -31,7 +31,7 @@ A classificação distingue: (a) verificação direta realizada nesta execução
 
 **A-03 — limitação de autenticação, não falha de sequência por si só.** Registros reconciliados e aceites documentais não são assinaturas criptográficas. A natureza da prova foi corretamente limitada.
 
-**CP3 — cadeia 12/12 confirmada com prova atribuída.** O coordenador declara conferência integral dos 12 pares de autorização/aceite, 12 recibos externos e dependências, com campanha, sessão, autor humano registrado, número, causa e vínculo transacional exatos; recibos com `effect_execution=false`. Os 12 lotes e 12 pares permanecem no corte GitHub nos caminhos CP3. Esta execução conferiu a presença dos caminhos na árvore, sem repetir a análise semântica integral atribuída ao coordenador.
+**CP3 — cadeia 12/12 confirmada com prova atribuída.** O coordenador declara conferência integral dos 12 pares de autorização/aceite, 12 recibos externos e dependências, com campanha, sessão, autor humano registrado, número, causa e vínculo transacional exatos; recibos com `effect_execution=false`. Os 12 lotes CP3 e os 12 pares de autorização/aceite estão incluídos no ZIP CP7 e constam do manifesto; os 12 recibos correspondentes são arquivos distintos, externos ao ZIP, em `controle/operacoes/recibos/*.json`. Esta execução conferiu a presença dos caminhos na árvore, sem repetir a análise semântica integral atribuída ao coordenador.
 
 ### 2.2 Transcrição, índice, T/I e cobertura de CP2–CP3
 
@@ -75,11 +75,11 @@ Hashes coincidem com CP6.06. Nenhuma discrepância material que justificasse rea
 
 ### 2.6 CP7 — cópia finita e armazenamento
 
-CP8.05 confirmou diretamente os metadados atuais do Drive, coincidentes com o recibo CP7: arquivo ZIP 323.496 bytes, MD5 e SHA-256 exatos, na pasta oficial SES-000008. A árvore no corte confirma as faixas T/I e os 12 lotes CP3 e os pares de autorização/aceite nos caminhos GitHub.
+CP8.05 confirmou diretamente os metadados atuais do Drive, coincidentes com o recibo CP7: arquivo ZIP 323.496 bytes, MD5 e SHA-256 exatos, na pasta oficial SES-000008. A árvore no corte confirma as faixas físicas T/I, os 12 lotes CP3 e os 12 pares de autorização/aceite; estes lotes e pares estão dentro do ZIP CP7 e constam do manifesto.
 
 O coordenador realizou e reportou a nova descarga do ZIP, CRC, 78 entradas únicas (77 documentos + manifesto), 77/77 comparações por caminho/tamanho/SHA-1 Git e SHA-256 de conteúdo, manifesto SHA-256 `040014bbebc4f051effc94b4bdfb2f4be1b00b757ae676a3141f1818a2a197df` e zero ausentes, extras ou duplicatas contra a árvore integral do corte. Essa prova de bytes permanece **atribuída ao coordenador**, não a esta instância.
 
-A cópia é finita: 77 arquivos documentais, 1.396.239 bytes de origem. Não é backup integral. Os 236 registros físicos T/I e os 12 lotes/recibos externos permanecem nos caminhos do GitHub e são referenciados pelo corte; não se afirma que estejam dentro do ZIP. Duas imagens externas continuam referências sem bytes. Essas limitações constam do recibo CP7 e não são defeitos ocultos ou bloqueios ao escopo aceito.
+A cópia é finita: 77 arquivos documentais, 1.396.239 bytes de origem. Não é backup integral. Os 236 arquivos físicos T/I em `controle/identidades/` e os 12 recibos em `controle/operacoes/recibos/*.json` permanecem nos caminhos do GitHub, externos ao ZIP e referidos pelo corte. Os 12 lotes CP3 e os 12 pares de autorização/aceite estão dentro do ZIP e no manifesto. Duas imagens externas continuam referências sem bytes. Essas limitações constam do recibo CP7 e não são defeitos ocultos ou bloqueios ao escopo aceito.
 
 ## 3. Quadro de ressalvas e classificação final
 
@@ -94,7 +94,7 @@ A cópia é finita: 77 arquivos documentais, 1.396.239 bytes de origem. Não é 
 | CP4 | Homologação mecânica não concedida; incertezas específicas abertas | Ressalva material; não impede parecer documental |
 | CP5 | 0 XP aceito para quatro titulares | Sem pendência de XP demonstrada |
 | CP6 | Três proprietários coerentes e relidos | Sem falha localizada ou reabertura |
-| CP7 | Cópia finita com prova de bytes atribuída e metadados relidos | Duas imagens sem bytes e exclusão de T/I/recibos do ZIP expressamente delimitadas |
+| CP7 | Cópia finita com prova de bytes atribuída e metadados relidos | Duas imagens sem bytes e exclusão de T/I/recibos do ZIP expressamente delimitadas; lotes e pares CP3 incluídos no ZIP |
 
 ## 4. Falhas bloqueantes
 
