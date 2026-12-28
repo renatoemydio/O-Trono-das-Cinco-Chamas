@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CK** — Resistência impetuosa.
+**Última entrega XXXIII-CL** — Frenesi e usos diários.
 
-**Próxima entrega** — XXXIII-CL, ref-54 Bárbaro Frenético, fúria e usos diários.
+**Próxima entrega** — XXXIII-CM, Efeitos e restrições do frenesi.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2260,3 +2260,9 @@ Próximo — XXXIII-CK, Resistência impetuosa.
 16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 17.1. Um natural deixa de ser falha automática em testes de resistência. Ainda exige atingir a dificuldade. CA–CK cobrem as 19 posições únicas da tabela 1–4, sem concessão no 18º. As posições compartilhadas não se somam. Ref-45 já tratado em XX-C.
 
 Próximo — XXXIII-CL, ref-54 Bárbaro Frenético, fúria e usos diários.
+
+### E1-02 • XXXIII-CL • 28/12/2026
+
+01 PDF 22–24, ref-54. NC descritiva IX. 1.1/3.1/5.1/7.1/9.1. Conferem 1 a 5 usos por dia, uma vez por combate. Frenesi distinto de fúria, cumulativo com ela. Ativação livre na própria ação. Sofrer dano com uso disponível obriga ativação no início da ação seguinte salvo Vontade CD 10 + dano desde a última ação. Duração 3 + modificador de Constituição rodadas. Saída antecipada por ação livre uma vez por rodada, Vontade CD 20.
+
+Próximo — XXXIII-CM, Efeitos e restrições do frenesi.
