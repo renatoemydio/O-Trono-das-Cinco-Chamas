@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CL** — Frenesi e usos diários.
+**Última entrega XXXIII-CM** — Efeitos e restrições do frenesi.
 
-**Próxima entrega** — XXXIII-CM, Efeitos e restrições do frenesi.
+**Próxima entrega** — XXXIII-CN, Duro de Matar e Trespassar Supremo.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2266,3 +2266,9 @@ Próximo — XXXIII-CL, ref-54 Bárbaro Frenético, fúria e usos diários.
 01 PDF 22–24, ref-54. NC descritiva IX. 1.1/3.1/5.1/7.1/9.1. Conferem 1 a 5 usos por dia, uma vez por combate. Frenesi distinto de fúria, cumulativo com ela. Ativação livre na própria ação. Sofrer dano com uso disponível obriga ativação no início da ação seguinte salvo Vontade CD 10 + dano desde a última ação. Duração 3 + modificador de Constituição rodadas. Saída antecipada por ação livre uma vez por rodada, Vontade CD 20.
 
 Próximo — XXXIII-CM, Efeitos e restrições do frenesi.
+
+### E1-02 • XXXIII-CM • 28/12/2026
+
+01 PDF 22–24, ref-54. NC descritiva IX. 1.1/8.1. Força +6, substituída por +10 no 8º. Um ataque extra no maior bônus no ataque total, sem acumular com velocidade ou equivalentes. CA −4 e 2 de contusão por rodada. Veda paciência ou concentração, perícias de Carisma, Destreza e Inteligência salvo Intimidação, magia, poção, ativação de itens mágicos e pergaminhos, Especialização em Combate, criação de itens e metamágicos. Permite inspirar frenesi. Emprega melhores recursos contra adversários e, esgotados, ataca a criatura mais próxima mesmo amiga, sorteando empates.
+
+Próximo — XXXIII-CN, Duro de Matar e Trespassar Supremo.
