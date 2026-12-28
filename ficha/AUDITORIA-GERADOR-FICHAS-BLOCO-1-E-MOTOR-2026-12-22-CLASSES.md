@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVIII-G** — Arqueiro arcano, cinco melhorias.
+**Última entrega XXVIII-H** — Arqueiro arcano, cinco flechas especiais.
 
-**Próxima entrega** — XXVIII-H, flechas especiais.
+**Próxima entrega** — XXVIII-I, arquimago e sacrifício de espaços.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1462,3 +1462,9 @@ Próximo — XXVIII-G, arqueiro arcano, flechas comuns.
 03/185 arcane-archer 1.1,3.1,5.1,7.1,9.1 conformes na escala de +1 a +5 sobre flecha comum, sem soma de melhorias de arco e flecha. D em XV, não inferir aplicação automática sobre qualquer munição. Essa origem não é propriedade permanente transferível de arco ou de arma de Aelar.
 
 Próximo — XXVIII-H, flechas especiais.
+
+### E1-02 • XXVIII-H • 28/12/2026
+
+03/185. arcane-archer 2.1 conforme para magia de área centrada no impacto pela ação padrão de conjurar e disparar. Perda se não disparar na rodada. 4.1 conforme em contornar obstáculos se houver trajeto. 6.1 NC perante o exemplar, a descrição acrescenta ignorar armadura, enquanto a página explicita cobertura e camuflagem e exige jogada normal. Barreira mágica continua impedindo. 8.1 conforme em uma flecha por inimigo até o nível da classe no maior bônus. 10.1 conforme em dia de criação, um ano e uma simultânea, NC por omitir uso exclusivo pelo criador. A página não fixa ali a CD 20 do cadastro, não validá-la por esse parágrafo. Gestão D ou P de XV.
+
+Próximo — XXVIII-I, arquimago e sacrifício de espaços.
