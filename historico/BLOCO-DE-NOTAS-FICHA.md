@@ -54,6 +54,28 @@ Renato aceitou o CP5 com a estimativa então apresentada. A [conferência poster
 - **História pessoal:** preservar os 300 XP já aceitos, separados e anotados uma só vez. Não aplicar sequer essa parte agora. As anotações de recursos não dependem do ND. Nenhuma alteração mecânica ou avanço por este aviso.
 - **Situação: aprovada apenas para anotação.** Renato respondeu “Aprovado” à pergunta específica sobre esta revisão. Nenhum crédito ou progressão aplicado. Não transferir nada à ficha agora, no início ou durante a próxima sessão. Uma correção ainda depende de autorização expressa e separada para editar. Conferir vínculo, nível no encontro, créditos já existentes e recibos. Levar 07-X01 com 07-A03 e 07-C01–04 no início da próxima sessão; manter o mesmo bloco em modo de anotação até autorização. Sem outra ficha ou saldo paralelo.
 
+## SES-000008 · CP4/CP5 · proposta documental ainda não aceita
+
+[CP4.01 — vínculo e base](SES-000008/cp4/CP4-01-VINCULO-E-BASE.md) · [CP4.06 — consolidação documental](SES-000008/cp4/CP4-06-CONSOLIDACAO.md) · [aceite documental CP4](SES-000008/cp4/ACEITE-DOCUMENTAL-CP4.md) · [CP5.01–06 — cadeia e proposta](SES-000008/cp5/CP5-06-PROPOSTA-FINAL.md). A cadeia CP5 foi confirmada pelo coordenador; CP5.06, commit `7511099c97e4210dbf249ca14236bb994b837008`, blob `3b6b44a86d68dea2297bbd3e5bc24fabbef22bd2`. Esta entrada integra o registro cumulativo por referência, sem reproduzir cálculos nem substituir os documentos proprietários.
+
+### CP5 · XP adquirido nesta sessão — proposta pendente de aceite
+
+| Titular | XP de encontros | XP de história | XP adquirido no CP5 |
+|---|---:|---:|---:|
+| Aelar Valethor | 0 | 0 | **0 XP** |
+| Thilvara | 0 | 0 | **0 XP** |
+| Thorek | 0 | 0 | **0 XP** |
+| Tae | 0 | 0 | **0 XP** |
+
+Conforme CP5.02–05, não foi comprovado encontro remunerável nem objetivo concluído que gere XP nesta sessão. Os fundamentos e a conta permanecem exclusivamente nos documentos CP5.02 e CP5.03; não recalcular nem recreditar. CP5.06 é **proposta documental aguardando aceite expresso de Renato**. Os números acima são a proposta apurada, não crédito aplicado, saldo cumulativo ou autorização de progressão.
+
+### Efeitos e ressalvas preservados
+
+- **Nenhum efeito mecânico novo aplicado.** Nenhum XP lançado, nível/progressão executado, talento, perícia, magia, recurso ou item alterado. A Ficha 2.0 permanece sem escrita; este bloco continua sendo apenas registro documental.
+- CP4 foi aceito exclusivamente no plano documental, com ressalvas; não houve homologação mecânica integral. Permanecem: pagamento narrado de 2 PO com aplicação incerta; provisões sem quantidades e origem demonstradas; ocupação das pedras e estado das magias sem validação independente; validação dos itens limitada à triagem documental; motor proprietário não executado. CP5 não sana nem amplia essas pendências.
+- Aelar permanece referido como nível 8 na base documental CP4.01, sem alteração de nível ou progressão por CP5. Os níveis/saldos dos companheiros não foram presumidos além do necessário à apuração sem prêmio.
+- **Estado:** CP4 documentalmente aceito com ressalvas; CP5.06 proposto e ainda não aceito; nenhum efeito aplicado. CP6 não iniciado nem autorizado por esta entrada.
+
 ## Continuação
 
 Próximas ocorrências entram aqui por ordem de sessão e causa, com vínculo à linha anterior quando a modificarem. A falta de lançamento na ficha não apaga o fato jogado. A aceitação desta documentação não autoriza aplicação.
