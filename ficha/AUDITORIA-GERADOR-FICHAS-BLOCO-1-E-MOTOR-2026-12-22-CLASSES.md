@@ -237,3 +237,34 @@ Retificação NC da correspondência visual anterior de 7875, tabela 2–15 p.70
 Controle isolado recuperado com acervo completo. Guerreiro humano 1, atributos 14, planejamento de Mago 1 em class_planning retorna NC de conjurador 1, nível efetivo 1, espaços 3/2, cinco escolhas de primeiro círculo e 19 truques. Não generalizar a prestígios.
 
 Próximo lote — outras 20 tabelas da lista e reconciliação de canais.
+
+### E1-02 • lote III • 27/12 • r100
+
+Leitura direta das outras 20 tabelas por extração com layout. C nesta lista significa coincidência dos níveis ocupados em Especial com as chaves de features, sem certificar texto ou efeito. IA identifica ausência de linha. Prefixo ref- para os números.
+
+|Livro/PDF|ID|Resultado de cobertura e ressalvas|
+|---|---|---|
+|01/42|140|C 1–5, talento de guerreiro 3|
+|01/79|288|IA 3 jogo de cintura e 5 improvisar armas maior. NC texto cortado em 4/9|
+|01/95|348|C 1/2/4/6/8/10. IA avanço arcano ímpar 1–9|
+|02/45|monge|C 1–20, talentos 1/2/6. Corrigir referência de tabela|
+|03/183|dwarven-defender|C 1–10, distinguir CA e posição defensiva, preservadas NC prévias|
+|03/198|thaumaturgist|C 1–5, avanço anterior 1–5 registrado, preservar NC prévia|
+|03/199|mystic-theurge|C por both 1–10, NA linha de habilidade separada|
+|05/53|5031|IA deflexão aleatória 1/dia em 2. Avanço já contado|
+|06/64|5638|C salvo 4 vazio conforme livro. Avanço já contado|
+|06/68|5647|C 1–7, NC linhas interrompidas após identidade falsa, mudança rápida e aura mágica|
+|06/72|5663|C 1–10, conferir efeitos por forma|
+|06/81|5683|C 1–10, NC texto incompleto em 1/4/5/9/10, inclusive combater com duas armas|
+|06/87|5696|C 1–10, totens 2/6/10|
+|07/25|6056|IA integridade divina 3. Avanço já contado|
+|07/59|6172|IA sentir armadilha +2 em 5 e avanço 1–10|
+|07/11–12|6026|C 3/5/10/12/15/17/20. IA própria já contada, separar conhecidas e diárias|
+|07/65–66|6201|C 1/4/6/8/10. IA avanço divino 1–10 conforme tabela portuguesa 2–19, CA e deslocamento em colunas próprias|
+|07/77|6237|C 1/2/3/5/6/8/10. IA avanço 1–10|
+|07/79|6244|IA redução de dano 2/— em 7, NC especialização omitida em 3. IA própria, círculos 1–4 com zero em 1/3/5/7, final 2/2/2/1|
+|07/19–20|6036|IA magia do guia 10. Própria já contada, separar recuperação e uso|
+
+M-026. União nominal 35 históricos em cinco IDs, 154 do lote II em 25 IDs e sete aqui em seis IDs distintos = 196 pares em 36 classes. Os 106 desvios descritivos históricos permanecem série separada. Não somar campos, concessões múltiplas ou canais. Cobertura de leitura de Especial 132 + 45 = 177.
+
+Canal automático IA, mínimo comprovado na rota documentada. Recontagem da coluna de níveis do anexo inicial 40/280. Lote II adiciona 14 IDs e 103 posições incluindo cinco alternativas, lote III quatro e 35. União 58/418, das quais cinco opcionais em 8177. Duplas contam uma vez por classe e nível. Próprias 21/310 mais 8178 e 6244 = 23/330 níveis de perfil. São 81 IDs mágicos distintos. Fora dessa união, manifestação em 5615 (06/52 níveis 1/3/4/6/7/9/10) e 8168, 13 posições psíquicas. Não presumir acesso a suplementos psíquicos externos. Próximo lote — matriz de dependências, exceções e pendências normativas.
