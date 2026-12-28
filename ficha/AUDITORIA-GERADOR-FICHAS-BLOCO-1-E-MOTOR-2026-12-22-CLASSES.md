@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FR** — Mestre do Arremesso, seleção.
+**Última entrega XXXIII-FS** — Letal, defensivo e duplo.
 
-**Próxima entrega** — XXXIII-FS, Letal, defensivo e duplo.
+**Próxima entrega** — XXXIII-FT, Palmar, furtivo e imobilização.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2770,3 +2770,9 @@ Próximo — XXXIII-FR, ref-281 Mestre do Arremesso, truques.
 01 PDF 77–78 ref-281. NC IX 1.1/3.1/5.1 uma escolha definitiva distinta em cada marco, vinculada a arremessáveis com Foco em Arma. Primeiro e último nomes truncados. Saque Rápido adicional no 1º, Apanhar Objetos sem requisitos em 4.1, Sucesso Decisivo Aprimorado nas armas de arremesso com foco no 5º. Preservar evasão de XV.
 
 Próximo — XXXIII-FS, Letal, defensivo e duplo.
+
+### E1-02 • XXXIII-FS • 28/12/2026
+
+01 PDF 77–78 ref-281. Alternativas de FR omitidas em IX. Letal aumenta em um o multiplicador de um tipo sem acúmulo com aumentos semelhantes. Defensivo exige Concentração antes de arremessar, CD 10 + número de inimigos ameaçando, evita provocar por uma rodada. Duplo padrão lança duas armas a um ou dois alvos em 9 m, Força integral em ambas com penalidades de duas armas.
+
+Próximo — XXXIII-FT, Palmar, furtivo e imobilização.
