@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-I** — Admissão indevida por contagem antecipada dos dados de Algoz.
+**Última entrega XXII-J** — Treze controles de soma entre fontes de ataque furtivo.
 
-**Próxima entrega** — XXII-J, cruzar cálculo de ingresso com as demais fontes de ataque furtivo.
+**Próxima entrega** — XXII-K, distinguir nomes compostos, ramos de dados e omissões de outras fontes.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1234,3 +1234,11 @@ Próximo — XXII-I, requisito de dois dados do Trapaceiro Arcano versus Algoz.
 03 PDF 181 e 200–201. NC prioritária, complementar a M-023/M-027. blackguard 4.1/7.1/10.1 conformes na aquisição +1/2/3d6. Em prestigio.requirement_state 289–295, porém, a parcela (nível + 1) // 3 antecipa os dados para 2/5/8. Único consumidor de sneakAttack no catálogo, arcane-trickster mínimo dois. Ensaio isolado do corpo original, calc.base_classes sintético, sem feitos ou benefício de ex-paladino. Dez níveis de Algoz por quatro níveis de ladino 0–3. Seis falsos positivos em 40 controles. Sem ladino, Algoz 5 e 6 passam. Com ladino 1 ou 2, Algoz 2 e 3 passam em ambas as séries. Com ladino 3 não há diferença, pois já entrega dois dados. O terceiro dado antecipado não altera esse limiar. Não equivale a admissão integral, os demais requisitos são independentes. Nenhum desses perfis foi aplicado a Aelar.
 
 Próximo — XXII-J, cruzar cálculo de ingresso com as demais fontes de ataque furtivo.
+
+### E1-02 • XXII-J • 28/12/2026
+
+prestigio.requirement_state, mesmo isolamento de XXII-I. Ladino 1 e uma linha ativa real de cada fonte abaixo, mínimo dois. Resultado falso em 13/13. A soma aritmética só considera quatro classes. A alternativa textual procura uma única linha suficiente. Com uma linha sintética inativa de +2d6 e zero níveis também se obteve verdadeiro. NC de agregação e de vigência. Uma aprovação pelo nome não corrige as recusas na soma.
+
+IDs ref- seguidos de nível de classe e página PDF do livro. 01 — 76/3 p.27–28, 100/3 p.32, 264/1 p.72, 328/1 p.91. 06 — 5488/1 p.15, 5524/3 p.28, 5558/1 p.35, 5606/4 p.49, 5615/2 p.52, 5638/3 p.64, 5673/3 p.75. 07 — 6129/3 p.44, 6223/2 p.71. A restrição de arma de 264 permanece. O ensaio mede a via de reconhecimento e não a viabilidade de todas as carreiras, inclusive quando já se exige ataque furtivo na entrada. Exemplo direto de soma devida em 06/15, Ladino 1 e Ladrão Arcano 1. Não autoriza por si só ingresso no Trapaceiro Arcano.
+
+Próximo — XXII-K, distinguir nomes compostos, ramos de dados e omissões de outras fontes.
