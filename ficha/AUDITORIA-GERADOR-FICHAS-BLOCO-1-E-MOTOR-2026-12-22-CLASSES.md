@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-GP** — Escorpião, Máscara Branca e Montanha.
+**Última entrega XXXIII-GQ** — Olho de Gruumsh, comando e fúria.
 
-**Próxima entrega** — XXXIII-GQ, ref-321 Olho de Gruumsh, comando e fúria.
+**Próxima entrega** — XXXIII-GR, Brandir e mutilação.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2914,3 +2914,9 @@ Próximo — XXXIII-GP, Escorpião, Máscara Branca e Montanha.
 01 PDF 86–88 ref-319. NC IX nas escolhas de GI. Escorpião T vezes ao dia antes do resultado mesmo no turno inimigo, ciente sem surpresa, força atacante a usar pior modificador em vez de Força ou Destreza. Máscara impede detectar pensamentos, mentiras e discernimento mágico de tendência e dá +10 Blefar. Montanha T vezes ao dia por N rodadas, imóvel, +4 Constituição e Sabedoria, +2 PV por nível não temporários retirados ao cessar inclusive por dispensa livre, −20 em perícias de Destreza e imunidade a Encontrão e Imobilização.
 
 Próximo — XXXIII-GQ, ref-321 Olho de Gruumsh, comando e fúria.
+
+### E1-02 • XXXIII-GQ • 28/12/2026
+
+01 PDF 88–90 ref-321. NC IX 1.1 truncada. Lutar às Cegas extra, sem penalidade pela perda do olho. Orcs e meio-orcs não bons em 9 m com menos DV que nível do personagem recebem moral +2 Vontade, perdem ao desobedecer intencionalmente. Fúria como bárbaro somando níveis para usos diários. Exemplo de guerreiro 6/olho 4 indica dois usos mas menciona bárbaro 2, inconsistência interna.
+
+Próximo — XXXIII-GR, Brandir e mutilação.
