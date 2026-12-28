@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-ET** — Faro e ativação adicional.
+**Última entrega XXXIII-EU** — Iniciado da Ordem do Arco, disparo preciso.
 
-**Próxima entrega** — XXXIII-EU, Iniciado da Ordem do Arco, disparo preciso.
+**Próxima entrega** — XXXIII-EV, Disparo adjacente, talentos e extensão.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2626,3 +2626,9 @@ Próximo — XXXIII-ET, Faro e ativação adicional.
 01 PDF 60–61 ref-216. NC IX 3.1 Faro persiste em forma humanoide e ursina. 7.1 rótulo de fúria não explicita que o aumento de um uso diário pode ser de frenesi. Não criar reserva de transformação independente.
 
 Próximo — XXXIII-EU, Iniciado da Ordem do Arco, disparo preciso.
+
+### E1-02 • XXXIII-EU • 28/12/2026
+
+01 PDF 62–63 ref-230. NC IX 1.1/3.1/5.1/7.1/9.1. +1d8 até +5d8. Ação padrão, tiro único com arco de Foco em Arma a menos de 9 m. Dispensa surpresa e perda de Destreza, soma com furtivo e segue demais limites. Apenas vivos de anatomia discernível, sem imunidade ou proteção que neutralize críticos.
+
+Próximo — XXXIII-EV, Disparo adjacente, talentos e extensão.
