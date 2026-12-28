@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AN** — Esquiva Chi e Ataque Fantasma.
+**Última entrega XXXIII-AO** — Armadilhas e venenos do Ninja.
 
-**Próxima entrega** — XXXIII-AO, Armadilhas e venenos do Ninja.
+**Próxima entrega** — XXXIII-AP, Salto e Acrobata.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1966,3 +1966,9 @@ Próximo — XXXIII-AN, Esquiva Chi e Ataque Fantasma.
 06 PDF 23–24 ref-5503. Ausentes na rota AI. No 6º, uma ativação rápida sem ataque de oportunidade, camuflagem por uma rodada, 20% de falha, 50% no 18º. Maior na tabela e Aprimorada no parágrafo. Não acumula com camuflagem, piscar ou deslocamento. Visão da verdade anula, ver o invisível não. No 8º, Ataque Fantasma custa um uso e ação de movimento sem provocar, só no próximo ataque antes do fim do turno seguinte, inclusive do Etéreo para o Material ou contra etéreos e incorpóreos.
 
 Próximo — XXXIII-AO, Armadilhas e venenos do Ninja.
+
+### E1-02 • XXXIII-AO • 28/12/2026
+
+06 PDF 23–24 ref-5503. Ausentes na rota AI. No 1º Procurar acima de CD 20 e Operar Mecanismo em armadilhas mágicas. No 3º elimina o risco de envenenamento acidental ao aplicar veneno à arma. No 9º a aplicação passa de ação padrão a movimento. Sem imunidade geral.
+
+Próximo — XXXIII-AP, Salto e Acrobata.
