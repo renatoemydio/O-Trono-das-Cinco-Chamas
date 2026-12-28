@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FK** — Finta e maestria.
+**Última entrega XXXIII-FL** — Mago da Fúria, ativação.
 
-**Próxima entrega** — XXXIII-FL, Mago da Fúria, ativação.
+**Próxima entrega** — XXXIII-FM, Magia furiosa e armadura.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2728,3 +2728,9 @@ Próximo — XXXIII-FK, Finta e maestria.
 01 PDF 72 ref-264. 3.1/5.1 omitem finta extraordinária uma vez por rodada como movimento e depois livre, armas exclusivas de FJ. NC IX 4.1 empunhando uma dessas armas pode escolher 10 em Blefar para fintar mesmo ameaçado ou distraído.
 
 Próximo — XXXIII-FL, Mago da Fúria, ativação.
+
+### E1-02 • XXXIII-FL • 28/12/2026
+
+01 PDF 74–75 ref-271. NC IX 1.1/5.1/10.1. Fúria mágica 1/2/3 vezes ao dia, uma por combate, livre na própria ação, 3 + modificador de Constituição rodadas, término voluntário. CA −2. Permite Concentração para manter magias. Veda perícias de Carisma, Destreza e Inteligência salvo Equilíbrio, Arte da Fuga, Intimidação e Cavalgar.
+
+Próximo — XXXIII-FM, Magia furiosa e armadura.
