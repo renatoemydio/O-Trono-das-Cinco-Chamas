@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-D** — Ladino, progressão superior de dano.
+**Última entrega XXII-E** — Ladino, identificação de armadilhas e esquiva.
 
-**Próxima entrega** — XXII-E, ladino 1.2, 3.2, 4.1, 6.1 e 8.1.
+**Próxima entrega** — XXII-F, conferir Sentir Armadilhas 9,12,15,18.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1204,3 +1204,9 @@ Próximo — XXII-D, ladino níveis 11 a 19 ímpares, 02/40–41.
 02/40–41. ladino 11.1,13.1,15.1,17.1,19.1 conformes em +6d6 até +10d6. Mesmas ressalvas de XXII-C. Não acumular as cinco linhas de uma classe. Ver prestigio.requirement_state 289–295, que usa o total do nível de ladino por divisão inteira. O limite a distância de 9 m do texto comum não elimina a exigência de acesso ao ponto vital.
 
 Próximo — XXII-E, ladino 1.2, 3.2, 4.1, 6.1 e 8.1.
+
+### E1-02 • XXII-E • 28/12/2026
+
+02/40–41 ladino. 1.2 conforme para procurar acima de CD 20, desarme mágico e passagem sem desarme com margem de pelo menos dez. 3.2 e 6.1 conformes nos bônus fixos +1 e +2 em Reflexos ou esquiva contra armadilhas. 4.1 e 8.1 conformes na retenção de Destreza e proteção contra flanco com as ressalvas de XVIII-A/B. Na duplicidade com bárbaro, considerar a promoção por segunda origem e os níveis pertinentes para determinar o limiar de flanqueamento. Não conceder bônus duplicado de Destreza. D em XV.
+
+Próximo — XXII-F, conferir Sentir Armadilhas 9,12,15,18.
