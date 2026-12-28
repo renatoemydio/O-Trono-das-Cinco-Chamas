@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-GX** — Poder rochoso, escolha e efeitos pessoais.
+**Última entrega XXXIII-GY** — Poder rochoso, controle e combate.
 
-**Próxima entrega** — XXXIII-GY, Poder rochoso, controle e combate.
+**Próxima entrega** — XXXIII-GZ, Trovador da Espada, defesa e concentração.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2962,3 +2962,9 @@ Próximo — XXXIII-GX, Poder rochoso, escolha e efeitos pessoais.
 01 PDF 92–94 ref-331. NC IX 2.1/4.1/6.1/8.1/10.1. Escolha distinta a cada nível par, padrão salvo exceção, CD por Constituição e conjurador pelo nível da classe. Vigor e Força da Terra uma vez ao dia cada como Vigor do Urso e Força do Touro por uma hora. Pele Rochosa pessoal diária exige materiais. Mágica da Terra maximiza livre uma magia por dia até círculo igual ao nível da classe sem aumentar círculo.
 
 Próximo — XXXIII-GY, Poder rochoso, controle e combate.
+
+### E1-02 • XXXIII-GY • 28/12/2026
+
+01 PDF 92–94 ref-331. NC IX posições de GX. Diários, Abraço imobiliza monstro em contato com chão salvo alados e aquáticos, Gravidade aplica Lentidão a um, Poder livre soma +2 ataque e +2d6 dano corporal por uma rodada. Sombras livre uma vez ao dia por nível cria fantasma de elemental Médio para flanquear inimigo adjacente por uma rodada. Invocação diária de elemental da terra Pequeno nos níveis 1–3, Médio 4–6, Grande 7–9 e Enorme 10.
+
+Próximo — XXXIII-GZ, Trovador da Espada, defesa e concentração.
