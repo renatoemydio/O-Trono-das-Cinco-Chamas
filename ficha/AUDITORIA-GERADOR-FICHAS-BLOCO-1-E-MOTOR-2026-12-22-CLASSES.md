@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-B** — Esquiva do Oráculo e do Saqueador.
+**Última entrega XXXII-C** — Sentir Armadilhas do Oráculo.
 
-**Próxima entrega** — XXXII-C, Sentir Armadilhas do Oráculo.
+**Próxima entrega** — XXXII-D, Sentir Armadilhas do Saqueador.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1600,3 +1600,9 @@ Próximo — XXXII-B, esquiva do Oráculo e do Saqueador.
 07 PDF 59–60 ref-6172 4.1/6.1 e 70–71 ref-6223 3.1/6.1. D. Conforme nos patamares, manutenção de Destreza sob surpresa ou contra invisível, perda por imobilização e proteção aprimorada contra flanqueamento. O exemplo ladino 7/saqueador 6 exige ladino 17 (7+6+4), coerente com common. A promoção por segunda origem está expressa no Saqueador. No Oráculo o trecho comprova a soma para o limiar, sem resolver sozinho a promoção antecipada. Não antecipar Imunidade a Surpresa do 10º.
 
 Próximo — XXXII-C, Sentir Armadilhas do Oráculo.
+
+### E1-02 • XXXII-C • 28/12/2026
+
+07 PDF 59, tabela 2–16 e parágrafo, ref-6172. Em 2.1 o +1 vem junto a Premonição, texto genérico M. NC em complementos.json, falta a concessão +2 no nível 5, expressa em ambas as fontes apesar da grafia singular na tabela. Não criar posição fictícia em XV. 8.1 D conforme no +3 de Reflexos para evitar armadilhas e de esquiva na CA contra seus ataques. O patamar substitui o anterior na classe.
+
+Próximo — XXXII-D, Sentir Armadilhas do Saqueador.
