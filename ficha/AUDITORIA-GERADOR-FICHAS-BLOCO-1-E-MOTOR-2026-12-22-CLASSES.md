@@ -562,3 +562,19 @@ Próximo lote — proficiências e verificação de exceções. Permanecem abert
 **Contraprovas.** Nos 18 novos IDs dos lotes II–III, 138 chamadas casting_steps com os níveis enumerados deram zero grades. Ausência antecede leitura do estado. 8178 e 6244 sem casting e fora de BOOK_CASTING. bonus_at direto em todos os níveis de 140, 7866, 7871, 7877 e 6244 sem oferta. Trata-se de ausência de escolha automática, sem contar de novo texto ou campo.
 
 Próximo lote — verificar as restantes exceções normativas e registrar limites de cobertura por requisito.
+
+### E1-02 • lote VII • r100 • 27/12
+
+**Retorno multiclasse, NC alta.** progressao.class_entry 238–262 e 528–537, prestigio.requirements 301–308. Último avanço sintético via registro de natureza classe e classe_id real, tendência Leal e Bom, um nível prévio da classe de destino. Controle 02 PDF 46/49 C em quatro casos, continuar na própria classe permitido e retorno após guerreiro bloqueado para monge e paladino. Treze falsos bloqueios à luz das exceções explícitas. Prefixo ref-, páginas físicas após a barra.
+
+- Paladino após 01 106/34, 118/36, 122/38, 130/40, 232/65, 246/68, 06 5549/34 e 5606/50, 07 6144/51 e 6192/64.
+- Monge após 01 246/68, 319/88 e 05 5070/66. A última fonte protege também níveis de classe arcana para quem tem o prestígio. 06/50 acrescenta interação com ladino para o Inquisidor da Luz leal e bom.
+- Sentido oposto, IA da trava após guerreiro para ref-19 (01/17) e ref-6144 (07/51). Ambos passaram no filtro isolado. Samurai após 130 e 246 também passou, resultado esperado, mas o filtro não discrimina. Anão Defensor também é exceção indicada em 01/17. Hospitalário admite alternância com paladino. Com nível prévio, requirements devolve lista vazia em todos os 146 prestígios. Isso não implica perda universal da classe quando uma condição muda. Exige exame das regras de ex-membros, por exemplo violação do código em 07/51.
+
+**Tendência.** 90 testes de class_entry com dois eixos por extenso em português, sem histórico. Conjuntos aceitos C para este filtro. 02 bárbaro e bardo seis não leais, druida cinco com eixo neutro, monge três leais, paladino LB. 01 ref-5 seis não bons, ref-19 três leais. 05 bruxo cinco caóticos ou maus, ref-4920 seis não leais. 16 ref-9905 três leais. Páginas na matriz. Não extrapolar para campo vazio. previa 1005–1015 só chama esse filtro na criação com tendência preenchida, bruxo ou entryAlignment. edicao 76–88 passa histórico vazio e veda novo prestígio por essa rota.
+
+**Ingresso suplementar.** 130 confirmações, 56 limiares BBA, seis limiares de perícia. C estes seis valores em 01/20 ref-45 arcano 4 e Identificar Magia 3, 05/41 ref-5007 Decifrar Escrita 9, Operar Mecanismo 4, arcano 9, Procurar 4. No lote II a confirmação está nos 25 IDs, mas cinco têm também BBA, ref-7865 +5 e 7866 +7 em 10/54, 7867 +4 em 56, 7874 +4 em 68, 7878 +7 em 73. Nos demais livros 50 limiares com correspondência numérica na vizinhança da entrada, sem certificar as outras condições por esse teste.
+
+**Decisão necessária.** ref-5558, 06/35, imagem ampliada lê 15 em BBA e cadastro 5. Divergência NC literal. Sem estabelecer emenda editorial por conjectura. Não bloquear ou conceder na ficha. Em 01/38 ref-122 e 10/56 ref-7867 preservar IDs distintos. Usar a entrada específica de Faerûn para aferir o perfil regional, com Cormyr ou Conhecimento local 8, Liderança e Combate Montado, vínculo de serviço e BBA +4. Não herdar automaticamente Negociador, BBA +5, escudo de corpo ou exceção de retorno da variante 01. Região, patrono, serviço, talentos e tendência dessas suplementares dependem do atestado onde não há cláusula própria.
+
+Próximo lote — delimitar cobertura das concessões de magia e efeitos não expressos no registro nominal, consolidar pendências.
