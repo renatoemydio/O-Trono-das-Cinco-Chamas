@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HZ** — Sete Véus, esferas.
+**Última entrega XXXIII-IA** — Muralha e reações.
 
-**Próxima entrega** — XXXIII-IA, Muralha e reações.
+**Próxima entrega** — XXXIII-IB, Véus vermelho, laranja e amarelo.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3130,3 +3130,9 @@ Próximo — XXXIII-HZ, Sete Véus, esferas.
 05 PDF 46–48 ref-5019. NC IX 1.1/3.1/5.1/7.1 uma a quatro proteções diárias, última omitida. CD 18 + modificador primário, nível de conjurador arcano. Esferas móveis por um minuto por nível, camuflagem interna sem afetar visão para fora, sem travessia forçada eficaz. Pessoal cobre espaço e afeta atacantes corporais ou naturais salvo haste. Área inclui adjacentes, saída segura, entrada inclusive retorno ativa véu.
 
 Próximo — XXXIII-IA, Muralha e reações.
+
+### E1-02 • XXXIII-IA • 28/12/2026
+
+05 PDF 47–48 ref-5019. NC IX 1.1/4.1/6.1. Muralha imóvel sem moldar começa a 9 m, até 3 m de comprimento e 1,5 m de altura por nível, dez minutos por nível, camuflagem bilateral, passagem segura do criador e opcional num sentido. Reativa imediata entre início e conclusão do ataque. Dupla omitida, dois véus por um uso, mais fraco externo atravessado e desfeito primeiro.
+
+Próximo — XXXIII-IB, Véus vermelho, laranja e amarelo.
