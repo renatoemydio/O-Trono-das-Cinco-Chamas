@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVI-C** — Bardo, cinco músicas condicionais.
+**Última entrega XXVI-D** — Clérigo, efeitos do primeiro nível.
 
-**Próxima entrega** — XXVI-D, clérigo 1.1–1.4.
+**Próxima entrega** — XXVI-E, mago e feiticeiro, familiar e registro de magias.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1372,3 +1372,9 @@ Próximo — XXVI-C, bardo níveis 6,9,12,15,18.
 02 PDF 28. bardo 6.1 e 18.1 usam Fascinar em curso. NC ao não explicitar que Sugestão não consome outra utilização diária nem interrompe a concentração, mantendo a resistência própria da sugestão. 9.1 conforme em dois DV temporários, +2 de competência em ataque e +1 em Fortitude. 12.1 NC, Melodia da Libertação não pode visar o próprio bardo e exige um minuto ininterrupto. 15.1 NC, +4 de moral em resistências e +4 de esquiva na CA corretos, porém falta ouvir uma rodada completa. Limiares de Atuação 9,12,15,18,21 conformes na sequência dos níveis. D em XV.
 
 Próximo — XXVI-D, clérigo 1.1–1.4.
+
+### E1-02 • XXVI-D • 28/12/2026
+
+02/30–31. clerigo 1.1 conforme na aura por devoção e nível. 1.2 conforme na reserva de um espaço de domínio por círculo acessível acima de zero, sem duplicá-lo por haver dois domínios. P, omissões de perícia segundo XVI. 1.3 conforme no orçamento básico de 3 + modificador de Carisma, teste, dano 2d6 + nível + modificador de Carisma e sinergia de religião no teste, sem crédito ao dano. 1.4 conforme na conversão por energia em círculo igual ou menor, vedada troca do espaço de domínio. P em XV, não deduzir do texto uma escolha de energia efetuada em ficha de clérigo neutro.
+
+Próximo — XXVI-E, mago e feiticeiro, familiar e registro de magias.
