@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HM** — Conserto e destruição.
+**Última entrega XXXIII-HN** — Dominador, telepatia e influência.
 
-**Próxima entrega** — XXXIII-HN, Dominador, telepatia e influência.
+**Próxima entrega** — XXXIII-HO, Sonda mental.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3052,3 +3052,9 @@ Próximo — XXXIII-HM, Conserto e destruição.
 05 PDF 32 ref-4957. NC IX 10.1 sem cura natural ou de vivos. Magias de conserto ou 1 PV por hora de descanso se resta ao menos 1 PV, sem regenerar membros. Sem morte por dano maciço, destruído a zero, admite retorno pelos meios anteriormente eficazes. Sem penalidades de idade, envelhecimento mágico ou morte por velhice.
 
 Próximo — XXXIII-HN, Dominador, telepatia e influência.
+
+### E1-02 • XXXIII-HN • 28/12/2026
+
+05 PDF 33–35 ref-4969. NC IX 1.1 telepatia em 30 m com criatura dotada de idioma. 2.1 omite competência de metade do nível em Blefar, Diplomacia, Intimidação e Sentir Motivação. 2.1/5.1/8.1 sugestão 1/2/3 vezes ao dia, última truncada. Vivo Grande ou menor em 30 m, telepatia permite outro idioma, 5 h mais uma por nível de conjurador. Vontade CD 13 + modificador primário anula.
+
+Próximo — XXXIII-HO, Sonda mental.
