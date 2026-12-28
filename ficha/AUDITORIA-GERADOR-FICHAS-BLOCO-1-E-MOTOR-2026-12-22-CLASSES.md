@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVIII-B** — Algoz, cinco posições complementares.
+**Última entrega XXVIII-C** — Posição defensiva do anão protetor.
 
-**Próxima entrega** — XXVIII-C, anão protetor e posição defensiva.
+**Próxima entrega** — XXVIII-D, ajuste de CA e mobilidade.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1432,3 +1432,9 @@ Próximo — XXVIII-B, Algoz destruição, energia e serviçal.
 03/181–182. blackguard 2.2/5.2/10.2 conformes na sequência de uma a três tentativas básicas de Destruir o Bem, tentativa perdida se alvo inadequado. P em XV, ressalvar ex-paladino. 3.1 conforme como clérigo dois níveis abaixo para energia negativa. 5.1 M, texto incompleto, somente um serviçal de cada vez e espera de ano e dia em caso de morte. Não confundir com companheiro morto-vivo conferido por histórico de paladino. Ataques furtivos em XXII-I.
 
 Próximo — XXVIII-C, anão protetor e posição defensiva.
+
+### E1-02 • XXVIII-C • 28/12/2026
+
+03/182–183 dwarven-defender 1.2,3.1,5.1,7.2,9.1. Conforme em 1–5 ativações, +2 For, +4 Con, +2 de resistência e +4 de esquiva na CA, duração 3 + modificador de Con ajustado. P. NC na precisão do término, o abatimento remete à classe mas omite −2 em Força pelo resto do combate. Não importar as perdas da Fúria. Pontos por Constituição não são consumidos primeiro como PV temporários.
+
+Próximo — XXVIII-D, ajuste de CA e mobilidade.
