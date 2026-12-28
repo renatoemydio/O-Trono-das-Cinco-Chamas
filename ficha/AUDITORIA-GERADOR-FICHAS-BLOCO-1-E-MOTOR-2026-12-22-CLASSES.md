@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BW** — Sintonia arcana e Combate Conjurando.
+**Última entrega XXXIII-BX** — Canalização arcana.
 
-**Próxima entrega** — XXXIII-BX, Canalização arcana.
+**Próxima entrega** — XXXIII-BY, Conjuração rápida.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2176,3 +2176,9 @@ Próximo — XXXIII-BW, Sintonia arcana e Combate Conjurando.
 16 PDF 19–21, ref-9900. NC IX, 1.1 e 2.1. Luzes Dançantes, Detectar Magia, Clarão, Som Fantasma e Ler Magias compartilham 3 + modificador de Inteligência usos diários como habilidades similares a magia, fora de conhecidas e usos do canal. No 2º, talento adicional Combate Conjurando, sem consumir escolha ordinária. Preservada a ausência em FIXED_FEATS já apurada.
 
 Próximo — XXXIII-BX, Canalização arcana.
+
+### E1-02 • XXXIII-BX • 28/12/2026
+
+16 PDF 20–21, ref-9900. NC IX em 3.1 e 13.1. Ação padrão, magia de toque conhecida de até uma ação padrão, sem provocar ataque de oportunidade ao conjurar. Acerto corpo a corpo com arma resolve dano antes da magia. No ataque total do 13º afeta cada alvo atingido em corpo a corpo na rodada, sem multiplicar pelo número de golpes no mesmo alvo. Descarga ao fim da rodada se duraria mais de uma rodada. NC editorial em 13.1, o 6 final pertence à coluna de magias diárias de círculo zero.
+
+Próximo — XXXIII-BY, Conjuração rápida.
