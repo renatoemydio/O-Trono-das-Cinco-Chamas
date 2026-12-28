@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DM** — Conjuração consagrada e aura.
+**Última entrega XXXIII-DN** — Dragão Púrpura, versão Guerreiro.
 
-**Próxima entrega** — XXXIII-DN, ref-122 Cavaleiro do Dragão Púrpura, versão Guerreiro.
+**Próxima entrega** — XXXIII-DO, Inspirar coragem.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2428,3 +2428,9 @@ Próximo — XXXIII-DM, Conjuração consagrada e aura.
 01 PDF 35–37 ref-118. NC IX 4.1/10.1. Contra extraplanar maligno alvo, +2 ao teste contra resistência à magia e +2 à CD da magia. Aura pessoal uma vez por dia como clérigo 10, só protege de ataques, magias e influências mentais de extraplanares malignos. Apenas demônios que atinjam o cavaleiro podem cegar. Permite retorno a paladino.
 
 Próximo — XXXIII-DN, ref-122 Cavaleiro do Dragão Púrpura, versão Guerreiro.
+
+### E1-02 • XXXIII-DN • 28/12/2026
+
+01 PDF 37–39 ref-122, NC IX 1.1. Usar Escudo de Corpo e permissão de retorno a paladino específicos desta versão. Prestar ajuda na defesa dá +4 de circunstância em vez de +2. Brado mental livre três vezes ao dia, aliados em 18 m recebem +1 de moral no próximo ataque e +1,5 m de deslocamento básico até próxima ação do cavaleiro. Não transportar para ref-7867.
+
+Próximo — XXXIII-DO, Inspirar coragem.
