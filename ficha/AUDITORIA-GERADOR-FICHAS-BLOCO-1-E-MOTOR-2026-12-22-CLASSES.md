@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-G** — Ladino, quatro oportunidades de escolha.
+**Última entrega XXII-H** — Ataque furtivo, cinco exceções de arma ou ativação.
 
-**Próxima entrega** — XXII-H, ref-264 ataque furtivo condicionado e Trapaceiro Arcano improvisado.
+**Próxima entrega** — XXII-I, requisito de dois dados do Trapaceiro Arcano versus Algoz.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1222,3 +1222,9 @@ Próximo — XXII-G, escolhas de ladino 10/13/16/19, PDF 02/41.
 02/41 ladino 10.1,13.2,16.1,19.2 conformes no calendário e na disjunção entre habilidade especial e talento. P em XV. O texto específico remete à lista, não discrimina Ataque Incapacitante, Amortecer Impacto, Evasão Aprimorada, Oportunismo, Maestria em Perícia e Mente Escorregadia. A aquisição de uma opção não comprova as outras. Não contar o talento alternativo como quinto benefício.
 
 Próximo — XXII-H, ref-264 ataque furtivo condicionado e Trapaceiro Arcano improvisado.
+
+### E1-02 • XXII-H • 28/12/2026
+
+01/71–72 ref-264 1.1,3.1,5.1 conforme nos dados 1/2/3. NC no alcance do nome abreviado e descrição comum. Inclui adaga, kukri e adaga de soco. Outra arma similar depende do mestre. Não estender o dado específico a qualquer arma. 03/201 arcane-trickster 3.1 e 7.1 conformes em uma e duas ativações, com privação de Destreza apenas no ataque declarado. Não são dados adicionais por si. A redação local usa menos de 9 m para o improvisado, mais restritiva na fronteira que o texto comum. Não ampliar automaticamente a distância.
+
+Próximo — XXII-I, requisito de dois dados do Trapaceiro Arcano versus Algoz.
