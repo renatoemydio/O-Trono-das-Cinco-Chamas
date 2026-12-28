@@ -170,3 +170,11 @@ Escopo: complementa a quinzena registrada acima. Não mexe no título, nos pagam
 As duas oficinas são independentes. Não presumir que Aelar recebeu informe por estar em contato com a Torre. Não acrescentar despesa, salário, alteração de inventário nem mensagem retroativa. A antiga relação de moradores não equivale à folha de pagamento. A via de Mhaere para Maith continuou disponível durante a mudança; a Guarda não teve identificação suficiente para convocá-la. A conferência dos manuscritos com Khelben não forneceu notícia da intervenção distante. O sinal dado aos companheiros em Boareskyr não é uma mensagem recebida na Torre.
 
 [CP11 · intervalo, provas e limites](../historico/SES-000007/CONTINUIDADE-TEMPORAL-CP11.md)
+
+## CP11 · revisão de contratos e prazos até 26 de Nightal de 1372 CV
+
+**Faeron — quatro Anéis dos Três Desejos.** O contrato de 270.000 PO permanece: 170.000 PO de sinal já pagos e 100.000 PO exigíveis somente na entrega. A estimativa original é de 120 dias desde o segundo dia do contrato. Na revisão de 23 Nightal restavam aproximadamente 97 dias de referência; até 26 Nightal restam aproximadamente 94 pela mesma contagem de calendário. A redução do prazo estimado não comprova dias produtivos, avanço mensurável, conclusão, aviso ou entrega. Nenhum anel foi recebido e a parcela final não venceu.
+
+**Segunda estatueta de grifo.** A encomenda de 21 Uktar mantém sinal de 47.000 PO, estimativa de 94 dias e saldo de 47.000 PO somente na entrega. Em 23 Nightal havia cerca de 61 dias de referência por correr; em 26 Nightal, cerca de 58 na mesma contagem. O decurso de três datas não comprova produção em dias úteis, conclusão, aviso a Elsbeth ou entrega. Não reiniciar prazo, recreditar sinal ou cobrar parcela final.
+
+**Folha do Solar e suprimento dos grifos.** Os pagamentos já registrados — 63 PO da folha dos quatro empregados, 40 PO do primeiro mês dos dois tratadores e 36 PO pelo suprimento de carne de nove dias — permanecem quitados no alcance comprovado. Até 26 Nightal não há nova competência salarial vencida ou pagamento adicional demonstrado, nem prova de esgotamento do suprimento que autorize novo pedido. A reserva doméstica de 1.000 PO continua sem uso demonstrado; não a tratar como saldo de livre despesa ou fonte automática de salários.
