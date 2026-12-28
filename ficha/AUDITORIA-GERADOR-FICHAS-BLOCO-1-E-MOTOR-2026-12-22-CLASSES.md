@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-K** — Índice dos 66 registros contendo ataque furtivo e exceções.
+**Última entrega XXIII-A** — Monge, emprego de armas e rajada.
 
-**Próxima entrega** — XXIII-A, fechar efeitos comuns restantes do monge, PDF 02/44–48.
+**Próxima entrega** — XXIII-B, talentos adicionais e movimento de monge.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1270,3 +1270,9 @@ Rastreamento de todos os nomes contendo ataque furtivo. 19 perfis e 66 posiçõe
 Conforme no escalonamento dos dados identificados, com fontes de XXII-C a J, 03/188 e 201 e ressalvas de XIX-C–F. Em 06/64 os incrementos em 6 e 9 do Mago das Adagas Místicas constam da tabela, o texto explica o primeiro sem excluir aumentos. Em 06/68 ref-5647 nível 3 a descrição e a tabela exigem +1d6 mas o nome tem apenas Aura mágica. IA nessa posição fora das 66. 06/28 ler ref-5524 pelo contexto da classe e tabela, não pelo nome de Inquisidor inserido no parágrafo. Não fundir com 5606. Em ref-5488 1/5 e 5558/7 a descrição comum dos dados não discrimina os outros componentes do nome. A escolha de uma única descrição para a linha não cria os demais efeitos. A classificação por dados não substitui a de condicionantes ou a de outras habilidades do mesmo nível.
 
 Próximo — XXIII-A, fechar efeitos comuns restantes do monge, PDF 02/44–48.
+
+### E1-02 • XXIII-A • 28/12/2026
+
+02 PDF 44–46. monge 1.1 conforme no talento e ameaça desarmada. 1.2 e 11.2 conformes para ataque total, armas especiais ou desarmado e um, depois dois ataques adicionais no maior bônus. A penalidade decrescente vale para todos. A menção a dano segundo a tabela e a existência do talento não demonstram geração de todos os ataques em combate. Manter controle de equipamento em XIV. Não estender a Rajada a uma espada comum por proficiência obtida em outra classe.
+
+Próximo — XXIII-B, talentos adicionais e movimento de monge.
