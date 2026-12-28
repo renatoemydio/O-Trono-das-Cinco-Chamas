@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-W** — Talentos súbitos.
+**Última entrega XXXIII-X** — Espírito Vigilante e talento inicial.
 
-**Próxima entrega** — XXXIII-X, Espírito Vigilante e talento inicial.
+**Próxima entrega** — XXXIII-Y, Magia Secreta.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1864,3 +1864,9 @@ Próximo — XXXIII-W, Talentos súbitos.
 05 PDF 15 e 18 ref-4916 7.1/10.1/15.1/20.1. Conforme na ordem Potencializar, Aumentar, Ampliar e Maximizar Súbito. NC de descrição, cada um é talento adicional com escolha de outro metamágico se o titular já possuir o concedido. Preservar diagnóstico prévio sobre seletor. U–W localizam as dez posições.
 
 Próximo — XXXIII-X, Espírito Vigilante e talento inicial.
+
+### E1-02 • XXXIII-X • 28/12/2026
+
+05 PDF 19–20 ref-4920 1.1. NC na continuação da tabela. O cadastro conserva Espírito Vigilante e perde um talento metamágico adicional. A descrição genérica omite uma nova jogada de iniciativa por dia antes de anunciar a posição na ordem de ação, conservando a melhor. É diferente de Sorte em N.
+
+Próximo — XXXIII-Y, Magia Secreta.
