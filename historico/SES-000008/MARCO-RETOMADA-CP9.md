@@ -10,29 +10,30 @@ Renato aprovou o CP8.06 corrigido e autorizou exclusivamente CP9 em 28/12/2026 �
 Objeto aceito: [CP8.06](cp8/CP8.06-PARECER-FINAL.md), commit `7725250e85a9479e470351aaebefa26dd516a088`, blob `2bae1dc8ddcd31f9dbc9fa49ad3d6480aa5187a9`. Ressalvas CP8 preservadas integralmente.
 
 CP9 executado em exatamente três microlotes sequenciais:
-1. [CP9.01 — situação e corte](cp9/CP9.01-SITUACAO-E-CORTE.md), commit `bd2ac36865653ece74f1e1c097e0c53dec72cadc`, blob `e05a81d6dd0165566c78dbcec8f2ca883791e427`.
-2. [CP9.02 — dependências e oportunidades](cp9/CP9.02-DEPENDENCIAS-E-OPORTUNIDADES.md), commit `7dad235997ffe4c41a7f52d916f9056a19dcd7c4`, blob `dcf1aac3884e3e744f180b5dccfc8fccfe476c04`.
+1. [CP9.01 — situação e corte, corrigido](cp9/CP9.01-SITUACAO-E-CORTE.md), commit `1e6d01ff69de2bf8d7ff3b2ef15e09cf90b95a83`, blob `1ddd6274c2c6e68488e9aff56fee8222ba26800e`.
+2. [CP9.02 — dependências e oportunidades, correção localizada](cp9/CP9.02-DEPENDENCIAS-E-OPORTUNIDADES.md), commit `32c5a319016669d10bd1df9703497b192bd0c9ec`, blob `7222d9ca64b9d7bc498616d151cc31452b36c4fa`.
 3. Este marco CP9.03, publicado e relido individualmente.
 
 Cada saída foi publicada antes do avanço ao microlote seguinte e relida integralmente. Nenhum resultado CP1–CP8 foi reexecutado.
 
 ## Corte narrativo comprovado
 
-**26 de Nightal de 1372 CV; hora exata não estabelecida. Ninho Verde, pátio da fortaleza, imediatamente após a audiência com Tarbaw Nighthill.** Aelar, Thilvara, Thorek e Tae saíram da audiência acompanhados por Escobert. O pátio tinha carroças com sacos, trabalhadores descarregando mercadorias, ruídos de comércio e odores de farinha, couro curtido e lenha queimada.
+**26 de Nightal de 1372 CV; hora exata não estabelecida. Ninho Verde, pátio da fortaleza, imediatamente após a audiência com Tarbaw Nighthill.** Aelar, Thilvara, Thorek e Tae saíram da audiência acompanhados por Escobert. Do pátio, o ruído do comércio chegava pelas ruas da aldeia; carroças carregadas de sacos atravessavam Ninho Verde e trabalhadores descarregavam mercadorias diante dos estabelecimentos. Odores de farinha, couro curtido e lenha queimada misturavam-se ao ar frio. A transcrição não situa carroças nem descarregamento dentro do pátio.
 
 A última ação de Aelar efetivamente resolvida foi sua fala a Nighthill e Escobert: pediu discrição, avisos rápidos sobre novos ataques, propôs uma rede eficiente de informação e entrevistas comerciais, ofereceu conduzir as investigações e manter o governador informado, sugerindo visita à propriedade do último saque. Pediu ouvir os demais. Nighthill autorizou conversas discretas com moradores e comerciantes e solicitou levantamento de relatos e identificação da propriedade; Escobert assumiu compromissos verbais de avaliar meios de aviso, reunir relatos e instruir a guarda. Thilvara, Thorek e Tae apresentaram sugestões. A audiência terminou e Escobert acompanhou o grupo ao pátio.
 
-A última cena resolvida é, portanto, a saída ao pátio. Não há ação ficcional posterior de Aelar nem prova de que o grupo tenha iniciado entrevistas, deixado o pátio, se separado ou realizado qualquer diligência. A próxima decisão pertence a Renato.
+A última cena resolvida é, portanto, a saída ao pátio. Não há ação ficcional posterior de Aelar nem prova de que o grupo tenha iniciado entrevistas, deixado o pátio, se separado ou realizado qualquer diligência. Contudo, a próxima ação já foi declarada: teletransporte de Aelar para Iversham, conforme T-002736 (linhas 1968–1971). T-002737 (linhas 1973–1992) preserva o corte e a resposta seguinte do aplicativo afirma expressamente que Renato não precisa declarar novamente nenhuma ação de Aelar. Assim, na retomada autorizada da Sessão 8, depois de comprovadas as condições mecânicas e locais pertinentes, o Mestre deve retomar a resolução do teletransporte sem pedir redeclaração, salvo se Renato revogar essa ação ou surgir impedimento real ou nova escolha necessária. O teletransporte continua não resolvido e não executado neste marco.
 
 **Fontes primárias:** transcrição original imutável [original.md](transcricoes/cp1-01/original.md), blob `ac2bca7343b89ad910db24ba62a0336761916710`; T-002718, T-002719 e T-002737, com identidades físicas e linhas indicadas em CP9.01; ocorrências I-000549, I-000550 e I-000551 em [CP3 LOTE-09](cp3/LOTE-09.md). Contexto anterior e compromissos em [CP3 LOTE-07](cp3/LOTE-07.md). Consequências e proprietários aceitos em [CP6.01](cp6/CP6-01-MATRIZ-CONSEQUENCIAS.md), [CP6.02](cp6/CP6-02-MAPA-PROPRIETARIOS.md) e [CP6.06](cp6/CP6-06-PROPOSTA-FINAL.md).
 
 ## Declarações e pendências — não converter em execução
 
-- A sequência declarada por Aelar de ir a um local reservado, teletransportar-se a Iversham, vender o cavalo, retornar, ir ao comércio com o grupo, vender outros itens e entregar a Tae os itens reservados permanece intenção futura. Não há teletransporte de ida/retorno, venda, receita, despesa, transferência, consumo de uso ou alteração de inventário comprovados.
+- **Próxima ação já declarada e pendente:** teletransporte de Aelar para Iversham. Não foi executado nem resolvido. Na retomada autorizada da Sessão 8, o Mestre deve retomar essa ação após comprovar condições mecânicas e locais pertinentes, sem pedir redeclaração, exceto diante de revogação expressa de Renato, impedimento real ou nova escolha necessária.
+- Permanecem pendentes as etapas posteriores declaradas: venda do cavalo, retorno a Ninho Verde, ida ao comércio com o grupo, venda de outros itens e entrega a Tae dos itens reservados. Não há teletransporte de ida/retorno, venda, receita, despesa, transferência, consumo de uso ou alteração de inventário comprovados.
 - Conversas com comerciantes, visita à propriedade do último saque, exame de vestígios/acessos, investigação de compras incomuns, busca de testemunhos de comerciantes que falaram com Leosin e instalação de rede de avisos/instruções à guarda permanecem não executados.
 - As promessas de Nighthill/Escobert não são ordens emitidas, rede instalada, mensageiros despachados ou relatórios reunidos. As propostas dos companheiros não são diligências realizadas.
 - Leosin permanece ausente, sem paradeiro ou descobertas recentes conhecidos pelo grupo. A hipótese de coordenação dos ataques continua hipótese de Nighthill, não fato provado. Os relatos sobre saques e transporte são informação recebida pelas autoridades, não observação direta do grupo.
-- A atividade comercial percebida no pátio não identifica compradores, vendedores, remetentes, destinatários ou carga ligada aos saques. A autorização para conversas discretas é conhecida, mas não obriga abordagem nem escolhe interlocutor.
+- A atividade comercial percebida a partir do pátio ocorre nas ruas da aldeia; não se afirma que carroças ou descarregamento estejam dentro do pátio. Ela não identifica compradores, vendedores, remetentes, destinatários ou carga ligada aos saques. A autorização para conversas discretas é conhecida, mas não obriga abordagem nem escolhe interlocutor.
 
 ## Cronologia preservada
 
