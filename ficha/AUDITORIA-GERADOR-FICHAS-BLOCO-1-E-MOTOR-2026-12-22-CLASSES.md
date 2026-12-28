@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BB** — Guerreiro Fantasma e Forma de Espírito.
+**Última entrega XXXIII-BC** — Religar Espírito e Exorcismo.
 
-**Próxima entrega** — XXXIII-BC, Religar Espírito e Exorcismo.
+**Próxima entrega** — XXXIII-BD, Enfraquecer Espíritos.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2050,3 +2050,9 @@ Próximo — XXXIII-BB, Guerreiro Fantasma e Forma de Espírito.
 07 PDF 19 e 21 ref-6036 6.1/9.1/15.1/20.1. Toque espectral na arma enquanto empunhada e CA normal contra incorpóreos. Forma com 1/2/3 usos diários conformes. NC de descrição. Ação padrão, um minuto incorpóreo, perde bônus natural e de armadura, deflexão por Carisma mínimo +1, toque com Destreza por 1d6 contra corpóreos, mágico para RD.
 
 Próximo — XXXIII-BC, Religar Espírito e Exorcismo.
+
+### E1-02 • XXXIII-BC • 28/12/2026
+
+07 PDF 19 e 21–22 ref-6036 11.1/13.1. NC de descrição. Religar uma vez por semana em até uma rodada da morte, como reviver os mortos, retorno estável a −1 PV sem perda de nível, Constituição ou magias preparadas. Exorcismo em rodada completa, teste de nível com modificador de Carisma contra CD 10 + DV e modificador de Carisma do possuidor. Êxito impede nova possessão da mesma vítima por 24 h.
+
+Próximo — XXXIII-BD, Enfraquecer Espíritos.
