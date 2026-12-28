@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXIII-E** — Monge, cinco efeitos pessoais e condicionais.
+**Última entrega XXIII-F** — Monge, 32 posições com XXII-A/B.
 
-**Próxima entrega** — XXIII-F, idiomas, corpo vazio e auto-perfeição.
+**Próxima entrega** — XXIV-A, ranger e estilos de Aelar, 02/50–52.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1300,3 +1300,9 @@ Próximo — XXIII-E, cura, deslocamento dimensional, resistência, mão vibrant
 02/46. 7.1 conforme em cura própria fracionável de duas vezes o nível por dia. 12.1 conforme em uma porta dimensional diária com metade do nível, sem tornar o monge conjurador da magia. 13.1 conforme na resistência 10 + nível de classe. 15.1 NC por omitir declaração anterior à jogada, ativação posterior como ação livre e encerramento do risco após sucesso de Fortitude. Exige acerto com dano, frequência semanal, prazo de um dia por nível e CD 10 + metade do nível + modificador de Sabedoria. Não aplicar a imunes a críticos. 17.1 conforme na preservação das perdas antigas e da morte natural. D em XV.
 
 Próximo — XXIII-F, idiomas, corpo vazio e auto-perfeição.
+
+### E1-02 • XXIII-F • 28/12/2026
+
+02/46–47. monge 17.2 conforme, fala com criaturas vivas sem conceder idiomas permanentes para outros fins. 19.1 conforme em rodadas diárias de forma etérea iguais ao nível fracionáveis, sem confundir com a ação de transporte de 12.1. 20.1 conforme no tratamento extraplanar para efeitos mágicos, redução 10/mágica e ressalva da ressurreição. Não reclassificar a raça nem substituir o histórico. D em XV.
+
+Próximo — XXIV-A, ranger e estilos de Aelar, 02/50–52.
