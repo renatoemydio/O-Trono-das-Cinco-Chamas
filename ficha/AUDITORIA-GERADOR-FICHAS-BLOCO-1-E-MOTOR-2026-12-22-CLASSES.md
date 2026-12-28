@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FZ** — Investida espiralada e sopro.
+**Última entrega XXXIII-GA** — Mestre da Mão Invisível, telecinesia.
 
-**Próxima entrega** — XXXIII-GA, ref-300 Mestre da Mão Invisível, telecinesia.
+**Próxima entrega** — XXXIII-GB, Armas e ataque total.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2818,3 +2818,9 @@ Próximo — XXXIII-FZ, Investida espiralada e sopro.
 01 PDF 80 ref-288. NC IX 9.1 truncada. Investida com dano normal e Encontrão automático sem provocar. Se vencer, Vontade CD 10 + nível da classe + modificador de Sabedoria evita atordoamento. Se falhar no Encontrão o atacante cai. 10.1 consome dose e remove seus modificadores, cone de 6 m, fogo 3d12, Reflexos pela mesma fórmula com Constituição reduz à metade.
 
 Próximo — XXXIII-GA, ref-300 Mestre da Mão Invisível, telecinesia.
+
+### E1-02 • XXXIII-GA • 28/12/2026
+
+01 PDF 81–83 ref-300. NC 1º ausente em features. Níveis de classe elevam nível de conjurador apenas de telecinesia, magia ou habilidade. Permite alternar força contínua, manobra e empurrão. Perda de concentração ou primeiro empurrão encerra, ressalvado 4º.
+
+Próximo — XXXIII-GB, Armas e ataque total.
