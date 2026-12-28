@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-E** — Ataque Furtivo do Saqueador.
+**Última entrega XXXII-F** — Ataque Furtivo do Caçador.
 
-**Próxima entrega** — XXXII-F, Ataque Furtivo do Caçador.
+**Próxima entrega** — XXXII-G, Ataque Furtivo do Caçador Sombrio.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1618,3 +1618,9 @@ Próximo — XXXII-E, Ataque Furtivo do Saqueador.
 07 PDF 70–71 ref-6223 2.1/5.1/8.1. A remissão ao ladino confirma a regra comum para perda de Destreza ou flanqueamento, limite à distância e alvo vulnerável. Conforme em +1d6/+2d6/+3d6 e acumulação com outra classe. No nível 8 a contribuição é 3d6, não 6d6. P em XV apenas no alcance já demonstrado para requisitos.
 
 Próximo — XXXII-F, Ataque Furtivo do Caçador.
+
+### E1-02 • XXXII-F • 28/12/2026
+
+01 PDF 27–28 ref-76 3.1/6.1/9.1. Conforme em 1/2/3d6 e remissão ao ladino, P. Separar da condição adicional de ataque mortal, que não se estende aos ataques furtivos ordinários. Complemento a XXXII-A, a tabela na p. 28 também imprime o nome simples no 5º. O cadastro reproduz essa linha, mas perde a qualificação explícita do parágrafo na p. 27. NC semântica, não erro de cópia do título.
+
+Próximo — XXXII-G, Ataque Furtivo do Caçador Sombrio.
