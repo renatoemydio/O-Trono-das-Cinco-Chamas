@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-J** — Treze controles de soma entre fontes de ataque furtivo.
+**Última entrega XXII-K** — Índice dos 66 registros contendo ataque furtivo e exceções.
 
-**Próxima entrega** — XXII-K, distinguir nomes compostos, ramos de dados e omissões de outras fontes.
+**Próxima entrega** — XXIII-A, fechar efeitos comuns restantes do monge, PDF 02/44–48.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1242,3 +1242,31 @@ prestigio.requirement_state, mesmo isolamento de XXII-I. Ladino 1 e uma linha at
 IDs ref- seguidos de nível de classe e página PDF do livro. 01 — 76/3 p.27–28, 100/3 p.32, 264/1 p.72, 328/1 p.91. 06 — 5488/1 p.15, 5524/3 p.28, 5558/1 p.35, 5606/4 p.49, 5615/2 p.52, 5638/3 p.64, 5673/3 p.75. 07 — 6129/3 p.44, 6223/2 p.71. A restrição de arma de 264 permanece. O ensaio mede a via de reconhecimento e não a viabilidade de todas as carreiras, inclusive quando já se exige ataque furtivo na entrada. Exemplo direto de soma devida em 06/15, Ladino 1 e Ladrão Arcano 1. Não autoriza por si só ingresso no Trapaceiro Arcano.
 
 Próximo — XXII-K, distinguir nomes compostos, ramos de dados e omissões de outras fontes.
+
+### E1-02 • XXII-K • 28/12/2026
+
+Rastreamento de todos os nomes contendo ataque furtivo. 19 perfis e 66 posições. 63 com dados (inclui 6129/3 com espaço), duas improvisadas sem dados e 5596/4. Chave ID seguida de nível=dados totais da fonte, hífen para ausência de dados no nome.
+
+- ladino 1=1 3=2 5=3 7=4 9=5 11=6 13=7 15=8 17=9 19=10
+- ref-5488 1=1 5=2 9=3 13=4 17=5
+- blackguard 4=1 7=2 10=3
+- assassin 1=1 3=2 5=3 7=4 9=5
+- arcane-trickster 2=1 3=- 4=2 6=3 7=- 8=4 10=5
+- ref-76 3=1 6=2 9=3
+- ref-100 3=1
+- ref-264 1=1 3=2 5=3
+- ref-328 1=1 4=2 7=3 10=4
+- ref-5524 3=1 6=2 9=3
+- ref-5558 1=1 4=2 7=3 10=4
+- ref-5596 4=-
+- ref-5606 4=1
+- ref-5615 2=1 5=2 8=3
+- ref-5638 3=1 6=2 9=3
+- ref-5647 6=2
+- ref-5673 3=1 6=2 9=3
+- ref-6129 3=1 6=2 9=3
+- ref-6223 2=1 5=2 8=3
+
+Conforme no escalonamento dos dados identificados, com fontes de XXII-C a J, 03/188 e 201 e ressalvas de XIX-C–F. Em 06/64 os incrementos em 6 e 9 do Mago das Adagas Místicas constam da tabela, o texto explica o primeiro sem excluir aumentos. Em 06/68 ref-5647 nível 3 a descrição e a tabela exigem +1d6 mas o nome tem apenas Aura mágica. IA nessa posição fora das 66. 06/28 ler ref-5524 pelo contexto da classe e tabela, não pelo nome de Inquisidor inserido no parágrafo. Não fundir com 5606. Em ref-5488 1/5 e 5558/7 a descrição comum dos dados não discrimina os outros componentes do nome. A escolha de uma única descrição para a linha não cria os demais efeitos. A classificação por dados não substitui a de condicionantes ou a de outras habilidades do mesmo nível.
+
+Próximo — XXIII-A, fechar efeitos comuns restantes do monge, PDF 02/44–48.
