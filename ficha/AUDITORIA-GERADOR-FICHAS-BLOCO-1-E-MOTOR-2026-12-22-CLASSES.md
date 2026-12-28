@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CY** — Amortecer decisivo.
+**Última entrega XXXIII-CZ** — Ataque mortal contra orc.
 
-**Próxima entrega** — XXXIII-CZ, Ataque mortal contra orc.
+**Próxima entrega** — XXXIII-DA, Caçador dos Mortos, detecção e destruição.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2344,3 +2344,9 @@ Próximo — XXXIII-CY, Amortecer decisivo.
 01 PDF 27–28, ref-76. NC IX 8.1. Uma vez ao dia, ciente do ataque e sem surpresa, declarar antes do dano. Reflexos CD 20 + melhoria da arma converte crítico em acerto normal.
 
 Próximo — XXXIII-CZ, Ataque mortal contra orc.
+
+### E1-02 • XXXIII-CZ • 28/12/2026
+
+01 PDF 27–28, ref-76. NC 10.1 truncado em ataque. Estudar orc por três rodadas sem ser percebido ou reconhecido como oponente, outras ações compatíveis com concentração. Nas três rodadas seguintes causar dano furtivo com arma branca. Fortitude CD 10 + nível da classe + modificador de Sabedoria evita morte, preservando dano furtivo. Repetir estudo se resistir ou expirar a janela.
+
+Próximo — XXXIII-DA, Caçador dos Mortos, detecção e destruição.
