@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-B** — Ladrão Arcano, Visão Arcana e Descobrir Magias.
+**Última entrega XXXIII-C** — Ladrão Arcano, Detectar Magia e Graça Arcana.
 
-**Próxima entrega** — XXXIII-C, Ladrão Arcano, Detectar Magia e Graça Arcana.
+**Próxima entrega** — XXXIII-D, ref-5488 2.1 Roubar Efeito Mágico e limites, PDF 06/17–19.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1738,3 +1738,9 @@ Próximo — XXXIII-B, Ladrão Arcano, Visão Arcana e Descobrir Magias.
 06 PDF 18 e 20 ref-5488 9.1/13.1. Nomes conformes, descrições genéricas de IX incompletas. Visão Arcana exige ação rápida, usos diários pelo modificador de Carisma com mínimo um e nível de conjurador igual à metade do nível de classe. Descobrir Magias exige roubo de magia de conjurador e revela os nomes das outras preparadas ou conhecidas do mesmo círculo. Não concede essas magias nem revela todos os círculos.
 
 Próximo — XXXIII-C, Ladrão Arcano, Detectar Magia e Graça Arcana.
+
+### E1-02 • XXXIII-C • 28/12/2026
+
+06 PDF 17–18 ref-5488. 2.1 Detectar Magia tem usos diários por bônus de Carisma, mínimo um, nível de conjurador integral nesta classe. Não reutilizar a metade de 9.1. Graça Arcana 2.1/11.1/20.1 preserva +1/+2/+3. NC de precisão do texto genérico em tipo competência e escopo limitado a resistências contra magias. Usar apenas o patamar atual.
+
+Próximo — XXXIII-D, ref-5488 2.1 Roubar Efeito Mágico e limites, PDF 06/17–19.
