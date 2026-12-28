@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVI-D** — Clérigo, efeitos do primeiro nível.
+**Última entrega XXVI-E** — Mago e feiticeiro, cinco concessões iniciais.
 
-**Próxima entrega** — XXVI-E, mago e feiticeiro, familiar e registro de magias.
+**Próxima entrega** — XXVI-F, talentos de guerreiro, mago e cavaleiro arcano.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1378,3 +1378,9 @@ Próximo — XXVI-D, clérigo 1.1–1.4.
 02/30–31. clerigo 1.1 conforme na aura por devoção e nível. 1.2 conforme na reserva de um espaço de domínio por círculo acessível acima de zero, sem duplicá-lo por haver dois domínios. P, omissões de perícia segundo XVI. 1.3 conforme no orçamento básico de 3 + modificador de Carisma, teste, dano 2d6 + nível + modificador de Carisma e sinergia de religião no teste, sem crédito ao dano. 1.4 conforme na conversão por energia em círculo igual ou menor, vedada troca do espaço de domínio. P em XV, não deduzir do texto uma escolha de energia efetuada em ficha de clérigo neutro.
 
 Próximo — XXVI-E, mago e feiticeiro, familiar e registro de magias.
+
+### E1-02 • XXVI-E • 28/12/2026
+
+02/35–38 e 43–44. mago 1.1 conforme em Escrever Pergaminho automático. mago 1.2 e feiticeiro 1.1 conformes em um único familiar, 24 h e 100 PO, Fortitude CD 15 em morte ou dispensa, novo vínculo normalmente após ano e dia. M em XV, não aplicar XP. mago 1.3 conforme em três magias iniciais de primeiro círculo mais bônus de Inteligência, truques permitidos e duas por novo nível. P, respeitar escolas e nível de classe, sem converter aumento isolado de nível de conjurador em duas inscrições gratuitas. feiticeiro 1.2 conforme no modelo espontâneo de Carisma, P por substituição opcional não guiada em XIV.
+
+Próximo — XXVI-F, talentos de guerreiro, mago e cavaleiro arcano.
