@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AP** — Salto e Acrobata.
+**Última entrega XXXIII-AQ** — Escalar Acelerado e Evasão.
 
-**Próxima entrega** — XXXIII-AQ, Escalar Acelerado e Evasão.
+**Próxima entrega** — XXXIII-AR, Mente e Visão Fantasmagóricas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1978,3 +1978,9 @@ Próximo — XXXIII-AP, Salto e Acrobata.
 06 PDF 23–24 ref-5503. Ausentes na rota AI. No 4º Salto Maior considera corrida e talento Corrida, com +4 e sem exigir distância inicial, sem armadura ou carga média ou pesada. Acrobata em 6/12/18 dá +2/+4/+6 em Escalar, Saltar e Acrobacia. O parágrafo explicita +6 apesar da linha incompleta do 18º na tabela.
 
 Próximo — XXXIII-AQ, Escalar Acelerado e Evasão.
+
+### E1-02 • XXXIII-AQ • 28/12/2026
+
+06 PDF 23–24 ref-5503. Ausentes na rota AI. No 7º, ação de movimento para escalar à velocidade terrestre sem penalidade com uma mão livre. Começar e terminar a rodada em superfície horizontal, sob pena de queda se não terminar. No 12º Evasão remete ao monge. Ambas exigem ausência de armadura e de carga média ou pesada.
+
+Próximo — XXXIII-AR, Mente e Visão Fantasmagóricas.
