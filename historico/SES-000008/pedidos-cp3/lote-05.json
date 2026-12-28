@@ -1,0 +1,390 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000008",
+  "cause": "SES-000008-CP3-LOTE-05",
+  "author": "Mestre",
+  "authorization": {
+    "reference": "historico/SES-000008/cp3/aceites/lote-05-autorizacao.json",
+    "approved_by": "renatoemydio"
+  },
+  "expected_commit": "a2382b1ed2e449f991aa44a560624943e21877fc",
+  "cp2": {
+    "approved_commit": "28c83925f6f2b8ba617942fe4fbc83b478899a9d",
+    "approval_reference": "historico/SES-000008/cp3/aceites/cp2.json",
+    "source_path": "historico/SES-000008/transcricoes/cp1-01/original.md",
+    "source_sha256": "97167c93e24068b5548d0593b91c940f57312a5530e156ba6f1a01cf1344b357",
+    "index_path": "historico/SES-000008/transcricoes/cp1-01/indice-cp2.json",
+    "index_sha256": "6d7621ff993143df89f980a2ab653555a0e958c19774418d2737deb55129a55a"
+  },
+  "lot": {
+    "number": 5,
+    "kind": "analysis",
+    "start": 61,
+    "end": 75,
+    "previous_approval": "historico/SES-000008/cp3/aceites/lote-04-aceite.json"
+  },
+  "coverage": [
+    {
+      "position": 61,
+      "t": "T-002676",
+      "disposition": "occurrence",
+      "reason": "Pagamento da hospedagem; Ceia e repouso"
+    },
+    {
+      "position": 62,
+      "t": "T-002677",
+      "disposition": "occurrence",
+      "reason": "Pagamento da hospedagem; Acomodação na propriedade; Ceia e repouso; Preparação matinal"
+    },
+    {
+      "position": 63,
+      "t": "T-002678",
+      "disposition": "occurrence",
+      "reason": "Partida rumo a Ninho Verde"
+    },
+    {
+      "position": 64,
+      "t": "T-002679",
+      "disposition": "occurrence",
+      "reason": "Partida rumo a Ninho Verde; Faixa escura no terreno; Progressão da viagem"
+    },
+    {
+      "position": 65,
+      "t": "T-002680",
+      "disposition": "no_occurrence",
+      "reason": "Orientação metanarrativa e aceite sobre ritmo e agência (65–69); sem fato ficcional novo. Preservar para encaminhamento de governança competente, sem alteração normativa neste lote."
+    },
+    {
+      "position": 66,
+      "t": "T-002681",
+      "disposition": "no_occurrence",
+      "reason": "Orientação metanarrativa e aceite sobre ritmo e agência (65–69); sem fato ficcional novo. Preservar para encaminhamento de governança competente, sem alteração normativa neste lote."
+    },
+    {
+      "position": 67,
+      "t": "T-002682",
+      "disposition": "no_occurrence",
+      "reason": "Orientação metanarrativa e aceite sobre ritmo e agência (65–69); sem fato ficcional novo. Preservar para encaminhamento de governança competente, sem alteração normativa neste lote."
+    },
+    {
+      "position": 68,
+      "t": "T-002683",
+      "disposition": "no_occurrence",
+      "reason": "Orientação metanarrativa e aceite sobre ritmo e agência (65–69); sem fato ficcional novo. Preservar para encaminhamento de governança competente, sem alteração normativa neste lote."
+    },
+    {
+      "position": 69,
+      "t": "T-002684",
+      "disposition": "no_occurrence",
+      "reason": "Orientação metanarrativa e aceite sobre ritmo e agência (65–69); sem fato ficcional novo. Preservar para encaminhamento de governança competente, sem alteração normativa neste lote."
+    },
+    {
+      "position": 70,
+      "t": "T-002685",
+      "disposition": "occurrence",
+      "reason": "Progressão da viagem; Sinais de aproximação regional"
+    },
+    {
+      "position": 71,
+      "t": "T-002686",
+      "disposition": "occurrence",
+      "reason": "Busca de local de acampamento"
+    },
+    {
+      "position": 72,
+      "t": "T-002687",
+      "disposition": "occurrence",
+      "reason": "Sinais de aproximação regional; Identificação de pastagem"
+    },
+    {
+      "position": 73,
+      "t": "T-002688",
+      "disposition": "occurrence",
+      "reason": "Pouso e organização do acampamento; Ativação narrada do anel; Início do reconhecimento"
+    },
+    {
+      "position": 74,
+      "t": "T-002689",
+      "disposition": "occurrence",
+      "reason": "Pouso e organização do acampamento; Ativação narrada do anel; Início do reconhecimento; Testes solicitados e dados informados"
+    },
+    {
+      "position": 75,
+      "t": "T-002690",
+      "disposition": "occurrence",
+      "reason": "Testes solicitados e dados informados"
+    }
+  ],
+  "occurrences": [
+    {
+      "key": "s8-l5-pagamento",
+      "title": "Pagamento da hospedagem",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Propriedade de Aldren e Merya",
+      "description": "Pagamento de 2 PO pelo grupo declarado e narrado; encaminhar para conciliação mecânica posterior, sem débito nesta etapa.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002676",
+        "T-002677"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-acomodacao",
+      "title": "Acomodação na propriedade",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Propriedade de Aldren e Merya",
+      "description": "Grupo ocupa celeiro seco; grifos ficam no cercado adjacente com água; equipamentos acomodados.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002677"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-ceia",
+      "title": "Ceia e repouso",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Propriedade de Aldren e Merya",
+      "description": "Ceia junto à lareira, conversa sem intercorrência e repouso conjunto no celeiro, sem turnos de vigia narrados.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002676",
+        "T-002677"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-amanhecer",
+      "title": "Preparação matinal",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Propriedade de Aldren e Merya",
+      "description": "Desjejum oferecido por Merya, recolhimento de pertences, verificação de arreios e despedida de Aldren.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002677"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-partida",
+      "title": "Partida rumo a Ninho Verde",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Quatro grifos decolam rumo sul em formação; Aureon à frente, Thilvara à esquerda, Thorek à direita e Tae na retaguarda.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002678",
+        "T-002679"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-sulco",
+      "title": "Faixa escura no terreno",
+      "category": "percepcao",
+      "epistemic_state": "percepção narrada",
+      "agent": "Aelar",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Percebe faixa escura bifurcada; não distingue rodado antigo de sulco natural.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002679"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-voo",
+      "title": "Progressão da viagem",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Voo sem incidentes que exijam interrupção, com marcos narrados de 12h e 15h; a retomada repete a partida e não comprova segunda decolagem nem horas adicionais.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002679",
+        "T-002685"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-aproximacao",
+      "title": "Sinais de aproximação regional",
+      "category": "percepcao",
+      "epistemic_state": "percepção narrada",
+      "agent": "Grupo",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Maior atividade humana e relevo mais aberto ao sul; chegada ainda não estabelecida.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002685",
+        "T-002687"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-busca",
+      "title": "Busca de local de acampamento",
+      "category": "intencao",
+      "epistemic_state": "intenção expressa",
+      "agent": "Aelar",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Prossegue voo e procura local de pernoite quando falta cerca de uma hora para completar oito horas de marcha.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002686"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-local",
+      "title": "Identificação de pastagem",
+      "category": "percepcao",
+      "epistemic_state": "percepção narrada",
+      "agent": "Grupo",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Pastagem no trajeto para Ninho Verde",
+      "description": "Thorek recomenda terreno firme e protegido; Thilvara aponta elevação e pastagem aberta; às 16h são narradas oito horas de voo no dia.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002687"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-pouso",
+      "title": "Pouso e organização do acampamento",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Pastagem no trajeto para Ninho Verde",
+      "description": "Quatro grifos pousam; Thorek organiza acampamento, Tae cuida de equipamentos e mantimentos, Thilvara acomoda montarias.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002688",
+        "T-002689"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-invisibilidade",
+      "title": "Ativação narrada do anel",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Pastagem no trajeto para Ninho Verde",
+      "description": "Aelar declara invisibilidade comum pelo anel; Mestre narra desaparecimento. Sem aplicação mecânica nesta etapa.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002688",
+        "T-002689"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-reconhecimento",
+      "title": "Início do reconhecimento",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Pastagem no trajeto para Ninho Verde",
+      "description": "Inicia busca de perigos e vestígios, incluindo pegadas e marcas de circulação; resultado ainda não estabelecido.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002688",
+        "T-002689"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l5-testes",
+      "title": "Testes solicitados e dados informados",
+      "category": "relato",
+      "epistemic_state": "relato registrado; resolução não estabelecida",
+      "agent": "Mestre e Aelar",
+      "time": "25 de Nightal de 1372 CV",
+      "location": "Pastagem no trajeto para Ninho Verde",
+      "description": "Solicitados Mover-se em Silêncio +11, Observar +13, Ouvir +11 e Procurar sem modificador estabelecido; jogador informa três resultados 10. Não presumir quarto dado nem resolução.",
+      "cause": "Continuidade da viagem e acontecimentos registrados na transcrição",
+      "evidence": [
+        "T-002689",
+        "T-002690"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    }
+  ],
+  "candidates": [
+    {
+      "key": "s8-l3-armazenamento",
+      "status": "open",
+      "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+      "evidence": [
+        "T-002647",
+        "T-002648",
+        "T-002649"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l4-hospedagem",
+      "status": "resolved",
+      "description": "Oferta de hospedagem e ceia por 2 PO, sem alimentação dos grifos.",
+      "evidence": [
+        "T-002674",
+        "T-002675",
+        "T-002676",
+        "T-002677"
+      ],
+      "resolution": "Aceitação, pagamento de 2 PO e hospedagem narrados; conciliação mecânica reservada à etapa competente."
+    },
+    {
+      "key": "s8-l5-reconhecimento",
+      "status": "open",
+      "description": "Reconhecimento invisível e testes iniciados; três dados informados, quarto não estabelecido; aguardar resolução.",
+      "evidence": [
+        "T-002688",
+        "T-002689",
+        "T-002690"
+      ],
+      "resolution": null
+    }
+  ]
+}
