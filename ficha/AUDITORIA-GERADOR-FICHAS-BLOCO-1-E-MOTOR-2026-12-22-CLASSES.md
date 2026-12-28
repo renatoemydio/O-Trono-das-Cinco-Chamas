@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DB** — Defesas contra mortos-vivos.
+**Última entrega XXXIII-DC** — Expulsão e energia positiva.
 
-**Próxima entrega** — XXXIII-DC, Expulsão e energia positiva.
+**Próxima entrega** — XXXIII-DD, Caçador Sombrio, sentidos.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2362,3 +2362,9 @@ Próximo — XXXIII-DB, Defesas contra mortos-vivos.
 01 PDF 29–31, ref-84. NC IX 3.1/5.1/10.1. Acrescenta bônus positivo de Sabedoria às resistências contra magias e efeitos dos mortos-vivos, inclusive Vontade. Destruição por combate corporal ou magia impede retorno como morto-vivo. Corpo Fechado impede perda de níveis por drenar energia, não outras perdas por morte, ressurreição ou gastos de experiência.
 
 Próximo — XXXIII-DC, Expulsão e energia positiva.
+
+### E1-02 • XXXIII-DC • 28/12/2026
+
+01 PDF 29–31, ref-84. NC IX 6.1/8.1. Expulsão Adicional como talento extra concede quatro tentativas diárias cumulativas. Explosão consome duas e ação padrão. Mortos-vivos em 6 m sofrem 1d6 por nível de classe, Reflexos CD 10 + nível da classe + modificador de Carisma reduz à metade.
+
+Próximo — XXXIII-DD, Caçador Sombrio, sentidos.
