@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-IJ** — Caos e ataque selvagem.
+**Última entrega XXXIII-IK** — Mestre das Efígies.
 
-**Próxima entrega** — XXXIII-IK, Mestre das Efígies.
+**Próxima entrega** — XXXIII-IL, ref-5043 Mestre Transmogrificador, formas favoritas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3190,3 +3190,9 @@ Próximo — XXXIII-IJ, Caos e ataque selvagem.
 05 PDF 55 ref-5031. NC IX 3.1 rolar duas vezes e escolher efeito aleatório de item, não conteúdo fixado de uma vez. 6.1 imune a confusão e insanidade, Dificultar Detecção contínuo. 9.1 padrão sacrifica vaga ou magia de 1º para efeito de Bastão das Maravilhas com escolha dupla. 10.1 diário um alvo em 18 m por 2d6 rodadas, resistência à magia sem salvamento, cada magia ou similar tem 50% de substituição por efeito do bastão.
 
 Próximo — XXXIII-IK, Mestre das Efígies.
+
+### E1-02 • XXXIII-IK • 28/12/2026
+
+05 PDF 56–57 ref-5038. NC IX 1.1 dispensa Fabricar Construto, reparo próprio também dispensa graduações em arquitetura e engenharia. DV máximos somam classe e nível de conjurador. Corpo por Ofícios carpintaria, curtição ou metalurgia, custos por tamanho. 3.1 um dia e 100 PO por DV sem XP para competência +2 permanente em ataques, dano e resistências. 5.1 ritual de uma hora substitui vínculo único, Condição e Vidência diária, moral +1 em resistências e testes de conjuração até 1,5 m.
+
+Próximo — XXXIII-IL, ref-5043 Mestre Transmogrificador, formas favoritas.
