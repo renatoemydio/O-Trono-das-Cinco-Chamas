@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HV** — Transcendência alienígena.
+**Última entrega XXXIII-HW** — Geômetra, símbolos e magigramas.
 
-**Próxima entrega** — XXXIII-HW, ref-5007 Geômetra, símbolos e magigramas.
+**Próxima entrega** — XXXIII-HX, Livro e inscrições.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3106,3 +3106,9 @@ Próximo — XXXIII-HV, Transcendência alienígena.
 05 PDF 39–40 ref-4987. Preservar 9.1 de XV. NC IX 10.1 tipo extraplanar, redução 10/mágico, resistências 10 ácido e eletricidade. Mutação involuntária causa −4 em Disfarces para ocultar natureza. Estudiosos dos Reinos Distantes reconhecem, circunstância +2 em perícias de Carisma com eles. Revelar a criaturas normais dá circunstância +2 em Intimidação.
 
 Próximo — XXXIII-HW, ref-5007 Geômetra, símbolos e magigramas.
+
+### E1-02 • XXXIII-HW • 28/12/2026
+
+05 PDF 41–42 ref-5007. NC IX 1.1/5.1. Símbolo de Proteção entra no grimório como 3º, Maior como 6º omitido no 5º. Magigrama específico para magia preparada escolhido ao conjurar, consumido como material, substitui verbal e materiais mas não focos. Uma hora e 25 PO por círculo mais valor equivalente de componente acima de 1 PO. No 5º +1 nível de conjurador ao usar.
+
+Próximo — XXXIII-HX, Livro e inscrições.
