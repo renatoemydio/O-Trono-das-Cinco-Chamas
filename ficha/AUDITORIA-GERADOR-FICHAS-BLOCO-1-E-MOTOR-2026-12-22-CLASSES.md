@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DY** — Chantre de Guerra, música e tolerância.
+**Última entrega XXXIII-DZ** — Temeridade e combinar canções.
 
-**Próxima entrega** — XXXIII-DZ, Temeridade e combinar canções.
+**Próxima entrega** — XXXIII-EA, Inspirar fascínio.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2500,3 +2500,9 @@ Próximo — XXXIII-DY, ref-148 Chantre de Guerra, música e tolerância.
 01 PDF 44–45 ref-148. NC IX 1.1 truncada. Níveis somam com bardo para usos e frequência das músicas, sem liberar novos efeitos de bardo. Atuação 9 em canto ou oratória, aliados ouvintes inclusive o próprio recebem 2 PV temporários por nível de classe durante atuação e cinco rodadas após. Desde o 6º também Duro de Matar, ausente na linha vazia da tabela.
 
 Próximo — XXXIII-DZ, Temeridade e combinar canções.
+
+### E1-02 • XXXIII-DZ • 28/12/2026
+
+01 PDF 45 ref-148. NC IX 3.1/5.1. Ambas exigem Atuação 12. Durante atuação e cinco rodadas depois, um aliado até 18 m inclusive o usuário escolhe antes de atacar de zero até seu ataque base, reduz CA e recebe valor igual de moral nos ataques corporais até próximo turno. Combina duas músicas de bardo ou guerra respeitando acúmulo normal.
+
+Próximo — XXXIII-EA, Inspirar fascínio.
