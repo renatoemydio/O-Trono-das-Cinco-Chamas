@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AH** — Sentidos do Batedor.
+**Última entrega XXXIII-AI** — Poder Chi do Ninja.
 
-**Próxima entrega** — XXXIII-AI, ref-5503 Ninja, poder ki e restrições, PDF 06/20–23.
+**Próxima entrega** — XXXIII-AJ, Defesa do Ninja.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1930,3 +1930,9 @@ Próximo — XXXIII-AH, Sentidos do Batedor.
 06 PDF 11–13 ref-5476 10.1/20.1. Conforme em 9 m para ambos. NC de descrição. Sentido Cego remete ao Livro dos Monstros. Não antecipar a Percepção às Cegas do 20º que permite lutar na escuridão total, contorna invisibilidade e a maioria das camuflagens, mas requer linha de efeito. AA–AH confrontam as 20 posições distintas sem somar repetições.
 
 Próximo — XXXIII-AI, ref-5503 Ninja, poder ki e restrições, PDF 06/20–23.
+
+### E1-02 • XXXIII-AI • 28/12/2026
+
+06 PDF 22–23 ref-5503. R100 complementos.json basic, features vazio, rules.actions vazio e orientação passiva genérica. IA na via de concessões por nível, sem criar posições fictícias em IX ou XV. Referências AI–AR são níveis do livro. No 1º, reserva diária comum de metade do nível de classe (mínimo um) mais bônus positivo de Sabedoria. Ativações sem armadura e sem carga média ou pesada. Enquanto resta pelo menos uma, +2 em Vontade. Não atribuir uma reserva por poder.
+
+Próximo — XXXIII-AJ, Defesa do Ninja.
