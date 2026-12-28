@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-C** — Ladino 1,3,5,7,9, progressão de ataque furtivo.
+**Última entrega XXII-D** — Ladino, progressão superior de dano.
 
-**Próxima entrega** — XXII-D, ladino níveis 11 a 19 ímpares, 02/40–41.
+**Próxima entrega** — XXII-E, ladino 1.2, 3.2, 4.1, 6.1 e 8.1.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1198,3 +1198,9 @@ Próximo — XXII-C, ladino ataques furtivos 1–9 e conflito da tabela 3–12.
 02/40–41. ladino 1.1,3.1,5.1,7.1,9.1 conformes em +1d6 a +5d6. O texto de um dado a cada dois níveis resolve a distribuição aparentemente trocada de d6 na linha de 3º da tabela 3–12. A parcela de Sentir Armadilhas é fixa. Conforme em flanqueamento ou privação de Destreza e na ausência de multiplicação do dano adicional no crítico. NC por omissão da restrição a dano por contusão. O uso de arma letal comum com penalidade não substitui a modalidade adequada. P em XV, reconhecimento para ingresso não demonstra aplicação do dano.
 
 Próximo — XXII-D, ladino níveis 11 a 19 ímpares, 02/40–41.
+
+### E1-02 • XXII-D • 28/12/2026
+
+02/40–41. ladino 11.1,13.1,15.1,17.1,19.1 conformes em +6d6 até +10d6. Mesmas ressalvas de XXII-C. Não acumular as cinco linhas de uma classe. Ver prestigio.requirement_state 289–295, que usa o total do nível de ladino por divisão inteira. O limite a distância de 9 m do texto comum não elimina a exigência de acesso ao ponto vital.
+
+Próximo — XXII-E, ladino 1.2, 3.2, 4.1, 6.1 e 8.1.
