@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000008",
+  "cause": "SES-000008-CP3-LOTE-09",
+  "author": "Mestre",
+  "authorization": {
+    "reference": "historico/SES-000008/cp3/aceites/lote-09-autorizacao.json",
+    "approved_by": "renatoemydio"
+  },
+  "expected_commit": "66ce1dce6ce6938f8e5a4d4a143d2fca3692e7e0",
+  "cp2": {
+    "approved_commit": "28c83925f6f2b8ba617942fe4fbc83b478899a9d",
+    "approval_reference": "historico/SES-000008/cp3/aceites/cp2.json",
+    "source_path": "historico/SES-000008/transcricoes/cp1-01/original.md",
+    "source_sha256": "97167c93e24068b5548d0593b91c940f57312a5530e156ba6f1a01cf1344b357",
+    "index_path": "historico/SES-000008/transcricoes/cp1-01/indice-cp2.json",
+    "index_sha256": "6d7621ff993143df89f980a2ab653555a0e958c19774418d2737deb55129a55a"
+  },
+  "lot": {
+    "number": 9,
+    "kind": "analysis",
+    "start": 121,
+    "end": 132,
+    "previous_approval": "historico/SES-000008/cp3/aceites/lote-08-aceite.json"
+  },
+  "coverage": [
+    {
+      "position": 121,
+      "t": "T-002736",
+      "disposition": "no_occurrence",
+      "reason": "Comando extraficcional de retomada."
+    },
+    {
+      "position": 122,
+      "t": "T-002737",
+      "disposition": "occurrence",
+      "reason": "Saída da audiência, percepções do pátio, compromissos e diálogo dos companheiros; teletransporte explicitamente não resolvido."
+    },
+    {
+      "position": 123,
+      "t": "T-002738",
+      "disposition": "no_occurrence",
+      "reason": "Crítica ou resposta extraficcional sobre falha de execução; sem avanço narrativo."
+    },
+    {
+      "position": 124,
+      "t": "T-002739",
+      "disposition": "no_occurrence",
+      "reason": "Crítica ou resposta extraficcional sobre falha de execução; sem avanço narrativo."
+    },
+    {
+      "position": 125,
+      "t": "T-002740",
+      "disposition": "no_occurrence",
+      "reason": "Crítica ou resposta extraficcional sobre falha de execução; sem avanço narrativo."
+    },
+    {
+      "position": 126,
+      "t": "T-002741",
+      "disposition": "no_occurrence",
+      "reason": "Crítica ou resposta extraficcional sobre falha de execução; sem avanço narrativo."
+    },
+    {
+      "position": 127,
+      "t": "T-002742",
+      "disposition": "no_occurrence",
+      "reason": "Crítica ou resposta extraficcional sobre falha de execução; sem avanço narrativo."
+    },
+    {
+      "position": 128,
+      "t": "T-002743",
+      "disposition": "no_occurrence",
+      "reason": "Crítica ou resposta extraficcional sobre falha de execução; sem avanço narrativo."
+    },
+    {
+      "position": 129,
+      "t": "T-002744",
+      "disposition": "no_occurrence",
+      "reason": "Crítica ou resposta extraficcional sobre falha de execução; sem avanço narrativo."
+    },
+    {
+      "position": 130,
+      "t": "T-002745",
+      "disposition": "no_occurrence",
+      "reason": "Crítica ou resposta extraficcional sobre falha de execução; sem avanço narrativo."
+    },
+    {
+      "position": 131,
+      "t": "T-002746",
+      "disposition": "no_occurrence",
+      "reason": "Crítica ou resposta extraficcional sobre falha de execução; sem avanço narrativo."
+    },
+    {
+      "position": 132,
+      "t": "T-002747",
+      "disposition": "no_occurrence",
+      "reason": "Crítica ou resposta extraficcional sobre falha de execução; sem avanço narrativo."
+    }
+  ],
+  "occurrences": [
+    {
+      "key": "s8-l9-saida",
+      "title": "Encerramento da audiência e saída ao pátio",
+      "category": "fato",
+      "epistemic_state": "ação narrada",
+      "agent": "Escobert e grupo",
+      "time": "26 de Nightal de 1372 CV",
+      "location": "Fortaleza de Ninho Verde, pátio",
+      "description": "Escobert abre a porta de carvalho e acompanha o grupo ao pátio da fortaleza.",
+      "cause": "Retomada narrativa da Sessão 8 em T-002737",
+      "evidence": [
+        "T-002737"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l9-guarda",
+      "title": "Compromisso de instruir a guarda",
+      "category": "compromisso",
+      "epistemic_state": "promessa verbal, execução não demonstrada",
+      "agent": "Escobert",
+      "time": "26 de Nightal de 1372 CV",
+      "location": "Fortaleza de Ninho Verde, pátio",
+      "description": "Reitera busca de relatos e indicação do caminho no dia seguinte; acrescenta que deixará instruções à guarda para notícias urgentes.",
+      "cause": "Retomada narrativa da Sessão 8 em T-002737",
+      "evidence": [
+        "T-002737"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l9-patio",
+      "title": "Atividade comercial percebida do pátio",
+      "category": "percepcao",
+      "epistemic_state": "descrição sensorial narrada",
+      "agent": "Grupo",
+      "time": "26 de Nightal de 1372 CV",
+      "location": "Fortaleza de Ninho Verde, pátio",
+      "description": "Carroças com sacos, trabalhadores descarregando mercadorias, ruídos do comércio, cheiro de farinha, couro curtido e lenha queimada, ar frio de Nightal.",
+      "cause": "Retomada narrativa da Sessão 8 em T-002737",
+      "evidence": [
+        "T-002737"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l9-discricao",
+      "title": "Discrição nas entrevistas e referência a Khelben",
+      "category": "intencao",
+      "epistemic_state": "propostas verbais dos companheiros",
+      "agent": "Thilvara, Tae e Thorek",
+      "time": "26 de Nightal de 1372 CV",
+      "location": "Fortaleza de Ninho Verde, pátio",
+      "description": "Thilvara sugere perguntas naturais como viajantes interessados em provisões e notícias; Tae sugere não mencionar Khelben; Thorek concorda até conhecerem pessoas confiáveis.",
+      "cause": "Retomada narrativa da Sessão 8 em T-002737",
+      "evidence": [
+        "T-002737"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    }
+  ],
+  "candidates": [
+    {
+      "key": "s8-l3-armazenamento",
+      "status": "open",
+      "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+      "evidence": [
+        "T-002647",
+        "T-002648",
+        "T-002649"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l7-teleportes-e-vendas",
+      "status": "open",
+      "description": "Apurar em lote posterior se teletransporte de ida/retorno, venda do cavalo em Iversham, entrega de itens a Tae e venda de itens no comércio ocorreram; no intervalo atual são apenas intenções e verificações pendentes. O Mestre relatou três usos diários das botas, NC 9, alcance aproximado de 1450 km; cavalo sob cuidados de Tarred Mavin, registro ativo e outro excluído; preços referenciais de revenda: cavalo 37 PO 5 PP, adaga obra-prima 151 PO, manto resistência +1 500 PO, sela 5 PO, freio e rédeas 1 PO, alforje 2 PO, ração 0,25 PO, adaga 1 PO. Sem comprovação de usos restantes, compradores, quantidades, despesas, receitas ou entrega. No último trecho narrativo, Mestre confirma que a próxima ação é o teletransporte, ainda não resolvido; nenhuma utilização, venda ou transferência contabilizada. Preservar intenção pendente para conciliação causal.",
+      "evidence": [
+        "T-002718",
+        "T-002719",
+        "T-002721",
+        "T-002725",
+        "T-002735",
+        "T-002737"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l7-aviso-e-investigacao",
+      "status": "open",
+      "description": "Verificar cumprimento posterior das propostas de mensageiros, levantamento de relatos, diligências comerciais e visita ao último ataque; a autorização verbal não comprova execução. Escobert reitera promessas e acrescenta instruções futuras à guarda; nenhuma execução demonstrada.",
+      "evidence": [
+        "T-002718",
+        "T-002719",
+        "T-002737"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l7-tempo",
+      "status": "open",
+      "description": "Conservar discrepância entre aproximação narrada por volta de 13h30 e referência posterior a 'agora pela manhã'; conferir cronologia antes de estabelecer horário de diligências.",
+      "evidence": [
+        "T-002718",
+        "T-002719"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l8-ficha-revisao",
+      "status": "open",
+      "description": "Acesso à revisão 284 versus histórico 280 e descompactação de arquivo fornecido foram relatados; formato ficha-osd-2, integridade e contagens alegadas (206 itens, 95 magias, 36 talentos, 22 progressões). Revisão correspondente do arquivo e dados específicos não confirmados independentemente neste recorte. Nenhuma alteração relatada.",
+      "evidence": [
+        "T-002721",
+        "T-002723",
+        "T-002724",
+        "T-002725",
+        "T-002735"
+      ],
+      "resolution": null
+    }
+  ]
+}
