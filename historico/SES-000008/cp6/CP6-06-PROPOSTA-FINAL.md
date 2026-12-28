@@ -14,7 +14,7 @@ Projeto O Trono das Cinco Chamas [RPG] · UUID `1f5b0631-cee3-42a1-aa4a-b7fb6745
 |---|---|---|
 | Histórico | [CP6.01](CP6-01-MATRIZ-CONSEQUENCIAS.md) · blob `ac089b380b0cde07652ffd27dcdbdaf72cb6fe1a` | Matriz das 104 ocorrências e consequências comprovadas, com distinção entre fato, percepção, relato, hipótese, intenção e compromisso. |
 | Histórico | [CP6.02](CP6-02-MAPA-PROPRIETARIOS.md) · blob `1ba7c2a4330817cba8330d35bb904ad70fc19d4c` | Mapa de competência, exclusões e plano de microlotes. |
-| Atlas | [ELENCOS-E-IMPLANTACOES.md](../../../atlas/ELENCOS-E-IMPLANTACOES.md) · blob `378d0d1edeaf4cf146879c5dc6a9517a7e7ae02f` | Conhecimento adquirido por Nighthill e Escobert e limites de seus conhecimentos. Sem novos IDs. |
+| Atlas | [ELENCOS-E-IMPLANTACOES.md](../../../atlas/ELENCOS-E-IMPLANTACOES.md) · blob `b68b1a4964a94874cfb394f142c7832c4f1d5a92` | Conhecimento adquirido por Nighthill e Escobert e limites de seus conhecimentos. Sem novos IDs. |
 | Aventuras | [P02.md](../../../aventuras/primarias/P02.md) · blob `c473c5c727a5c99b0d0d04a063c72fcd63d01680` | Resultado jogado da audiência e notícias recebidas pelo grupo; A1–A3 não iniciadas ou resolvidas. |
 | Núcleos | [PROCESSOS-DA-CAMPANHA.md](../../../nucleos/PROCESSOS-DA-CAMPANHA.md) · blob `8f8fc5af1b1384616fc5d56bb76645dce5dc52fc` | Canal de investigação aberto, autorização e compromissos pendentes, sem simular sua execução. |
 
