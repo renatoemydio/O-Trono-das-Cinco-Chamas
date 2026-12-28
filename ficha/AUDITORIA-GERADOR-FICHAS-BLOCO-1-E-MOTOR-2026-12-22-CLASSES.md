@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FI** — Lâmina Arcana, escolha adicional.
+**Última entrega XXXIII-FJ** — Lâmina Invisível, defesa e sangramento.
 
-**Próxima entrega** — XXXIII-FJ, Lâmina Invisível, defesa e sangramento.
+**Próxima entrega** — XXXIII-FK, Finta e maestria.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2716,3 +2716,9 @@ Próximo — XXXIII-FI, Lâmina Arcana, escolha adicional.
 01 PDF 69–70 ref-253. NC descritiva IX 2.1. O aviso genérico de talento não discrimina a união da lista de guerreiro com talentos metamágicos disponíveis. Uma escolha, sem dispensa geral de pré-requisitos. Preservar análise concluída da canalização em 4.1/6.1/8.1/10.1.
 
 Próximo — XXXIII-FJ, Lâmina Invisível, defesa e sangramento.
+
+### E1-02 • XXXIII-FJ • 28/12/2026
+
+01 PDF 71–72 ref-264. Manter dados de furtivo já conferidos. 1.1 omite defesa sem armadura usando exclusivamente adaga, kukri ou adaga de soco. Soma bônus de Inteligência limitado por nível da classe à CA, perde sob surpresa ou perda de Destreza na CA. NC IX 2.1 pode trocar 1d6 furtivo por um ponto de dano por rodada desde a próxima, acumulável até Cura CD 15 ou cura mágica. Imunes a críticos excluídos.
+
+Próximo — XXXIII-FK, Finta e maestria.
