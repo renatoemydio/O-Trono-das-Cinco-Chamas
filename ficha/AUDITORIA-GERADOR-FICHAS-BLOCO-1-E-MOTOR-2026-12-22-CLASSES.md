@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVII-C** — Bruxo, cinco patamares de redução.
+**Última entrega XXVII-D** — Bruxo, cura acelerada e energia.
 
-**Próxima entrega** — XXVII-D, resistência demoníaca e energias.
+**Próxima entrega** — XXVII-E, bruxo e perícia em itens.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1408,3 +1408,9 @@ Próximo — XXVII-C, bruxo, redução por ferro frio.
 05 PDF 11–12 bruxo 3.2,7.2,11.3,15.1,19.1 conformes na redução de 1 a 5 superada por ferro frio. D em XV. Aplicar o patamar vigente, sem somar as linhas nem transferir a resistência a energia. A exceção de material distingue esta redução daquela do bárbaro.
 
 Próximo — XXVII-D, resistência demoníaca e energias.
+
+### E1-02 • XXVII-D • 28/12/2026
+
+05/12. bruxo 8.1,13.1,18.1 conformes em cura acelerada 1,2,5 uma vez ao dia por dois minutos mediante ação livre. Não restaurar toda a duração instantaneamente. 10.1 e 20.2 conformes na escolha permanente de duas energias com resistência 5, depois 10 para as mesmas escolhas. D em XV, gestão manual.
+
+Próximo — XXVII-E, bruxo e perícia em itens.
