@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-Q** — Golpe Kiai.
+**Última entrega XXXIII-R** — Iaijutsu e Iniciativa.
 
-**Próxima entrega** — XXXIII-R, Iaijutsu e Iniciativa.
+**Próxima entrega** — XXXIII-S, Atemorizar.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1828,3 +1828,9 @@ Próximo — XXXIII-Q, Golpe Kiai.
 01 PDF 16 ref-19 3.1/7.1/12.1/17.1. Conforme em 1/2/3/4 usos diários. NC de descrição. A orientação de registrar usos não especifica ação livre, máximo de uma ativação por rodada e modificador de Carisma com mínimo +1 no ataque e dano do próximo ataque. Não se estende a todos os ataques da rodada.
 
 Próximo — XXXIII-R, Iaijutsu e Iniciativa.
+
+### E1-02 • XXXIII-R • 28/12/2026
+
+01 PDF 16 ref-19 5.1/8.1. Nomes conformes. NC de descrição. Mestre em Iaijutsu equivale a Saque Rápido somente para a katana e a wakizashi do samurai. Iniciativa Aprimorada é aquisição do próprio talento sem essa restrição. O registro da característica por si só não demonstra o bônus aplicado.
+
+Próximo — XXXIII-S, Atemorizar.
