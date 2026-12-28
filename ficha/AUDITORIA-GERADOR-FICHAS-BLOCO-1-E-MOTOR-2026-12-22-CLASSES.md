@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AW** — Sentir Elementos.
+**Última entrega XXXIII-AX** — Guia e Empatia do Xamã Espiritual.
 
-**Próxima entrega** — XXXIII-AX, ref-6036 Guia Espiritual e Empatia, PDF 07/19–21.
+**Próxima entrega** — XXXIII-AY, Disciplinar e Detectar Espíritos.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2020,3 +2020,9 @@ Próximo — XXXIII-AW, Sentir Elementos.
 07 PDF 15 e 17 ref-6032 1.1. NC, continuação da linha inicial ausente em features. Rodada completa, um elemento, raio inicial 3 m, tamanho sem localização exata. Ampliar 1,5 m por rodada adicional, exemplo de 9 m no 4º após cinco rodadas, ou investigar uma fonte por rodada com Identificar Magia. Resultados 20/25/30/35 distinguem localização geral, origem natural ou mágica, criatura ou objeto e natureza exata. Três usos diários mais um a cada cinco níveis. Respeitar barreiras descritas na p. 17. Não criar posição extra no inventário de IX.
 
 Próximo — XXXIII-AX, ref-6036 Guia Espiritual e Empatia, PDF 07/19–21.
+
+### E1-02 • XXXIII-AX • 28/12/2026
+
+07 PDF 19–20 ref-6036 1.1. NC de truncamento após empatia. O guia escolhido no 1º não é familiar independente. Empatia com a Natureza usa 1d20 + nível de classe + modificador de Carisma, observação recíproca normalmente até 9 m e cerca de um minuto. O parágrafo também alcança bestas mágicas.
+
+Próximo — XXXIII-AY, Disciplinar e Detectar Espíritos.
