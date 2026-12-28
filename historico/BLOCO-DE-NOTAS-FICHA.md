@@ -94,3 +94,21 @@ O horário exato continua indeterminado. As duas referências de imagens externa
 ## Continuação
 
 Próximas ocorrências entram aqui por ordem de sessão e causa, com vínculo à linha anterior quando a modificarem. A falta de lançamento na ficha não apaga o fato jogado. A aceitação desta documentação não autoriza aplicação.
+
+## Conciliação efetivada da ficha — 28/12/2026, após CP11 da SES-000008
+
+**Autorização posterior específica do jogador, 15h50 (UTC−03):** corrigir os efeitos e inconsistências identificados, arbitrar peso e valor provisório dos itens ainda não identificados e redistribuir pontos para completar o pré-requisito da Lâmina Arcana. Esta entrada supera a restrição de somente anotação **exclusivamente para os lançamentos abaixo**; preserva as entradas anteriores como histórico no respectivo corte. Nenhuma Sessão 9 iniciada, ação de jogo executada ou ficha de companheiro alterada.
+
+A ficha vinculada foi relida no Gerador de Fichas 2.0, aplicativo r100. Motor oficial validado; revisões 284 → 285 → 286 → **287**, cada gravação confirmada e checkpoint relido em igualdade byte a byte. A revisão 287 é a referência da conciliação, não um saldo paralelo.
+
+| Causa | Situação verificada após a autorização |
+|---|---|
+| 07-X01 / 07-A03 | **Aplicado uma única vez +6.060 XP** para Aelar (5.760 encontro + 300 história). 28.298 → 34.358 XP, nível 8, sem avanço. Não reaplicar. Sessão 8: zero XP; companheiros são titulares separados, nenhuma aplicação a eles nesta operação. |
+| SES-000008 CP4, hospedagem | **Aplicado uma única vez -2 PO**, 10.273 → 10.271 peças de ouro; total equivalente de moedas 11.502,08 PO. Não reaplicar. |
+| I-000439–442, espólio de Zeth | **Cadastrados** anel e manto ainda não identificados, uma unidade de cada, aura de Abjuração, nenhum poder ou equipamento atribuído. Peso físico arbitrado: 0,01 kg e 0,5 kg; valor provisório do suporte: 50 PO e 10 PO respectivamente, revisar após identificação. Adaga, bolsa e grimório já registrados, não duplicar. |
+| Pré-requisito Lâmina Arcana e conjuração | **Corrigido** Conhecimento (arcano) 2→6: pontos de Avaliação e Usar Cordas foram transferidos dos níveis 5 e 6, 2 pontos por nível; orçamento histórico permanece 8 por nível. Conjuração efetiva de Mago 7: 4/6/5/3/2 espaços do 0º ao 4º círculo, NC7 base (NC8 com o bônus da pedra iônica laranja enquanto em uso). Conferir progressão alternada da Lâmina Arcana no próximo nível, sem incremento automático indevido. |
+| Grimório vendido | **Regularizado**: arquivadas as 23 inscrições exclusivas ainda ativas sem volume disponível, preservando nomes e histórico; quatro preparações incompatíveis descartadas (Flecha Ácida de Melf e três Raios Ardentes), 13 permanecem. Não presumir transcrição, novos preparos ou repouso. Âncora Dimensional continua em estudo; as 19 fórmulas de Zeth não são automaticamente aprendidas. |
+| Espadas e recursos | **Conferidos e preservados**: a ativação/descarga de Mísseis Mágicos da Cimitarra II foi registrada em 25/12 e a ficha posterior contém novo armazenamento, após intervenção manual do jogador; manter os armazenamentos atuais de ambas. Recursos, ocupação dos prismas e demais deltas já conciliados não reaplicados. |
+| Patrimônio | **Anotações atualizadas**, sem novos pagamentos: reserva do Solar 1.000 PO, 900 já baixadas anteriormente; 100.000 PO devidos na entrega de quatro anéis e 47.000 PO da segunda estatueta. Transporte 2 PO, diária 12 PO e diferença 12,10 PO sem confirmação do débito individual; rações sem quantidade/origem comprovada, bens/entrega a Tae e venda do cavalo não executados. Permanecem pendências documentais, não inventar baixas. |
+
+Recibos da ficha: r285, operação `75b8490f-7bdf-4796-bab5-2085006cb6ee`; r286, `04696766-f44c-47be-9791-4bdbc3569640`; r287, `22927746-aa94-4411-9392-789a5b6aeb5d`, hash do checkpoint relido `2293fc8e0ca515d2c6e9591a9b1bf6d02c890d46665048b0be447ba1d92a94e7`. A gravação foi realizada pelo serviço proprietário da ficha; este recibo documental não executa efeitos novamente. Os itens identificados como pendentes só admitem aplicação futura mediante evidência e autorização pertinente.
