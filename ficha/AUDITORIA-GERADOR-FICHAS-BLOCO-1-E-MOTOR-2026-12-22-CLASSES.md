@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AU** — Asas e Redução de Dano.
+**Última entrega XXXIII-AV** — Foco Elemental do Shugenja.
 
-**Próxima entrega** — XXXIII-AV, Foco Elemental do Shugenja.
+**Próxima entrega** — XXXIII-AW, Sentir Elementos.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2008,3 +2008,9 @@ Próximo — XXXIII-AU, Asas e Redução de Dano.
 07 PDF 11–12 e 14 ref-6026 17.1/20.1. Nomes conformes. NC de descrição. Voo 18 m com manobrabilidade boa. Asas emplumadas para Bom, de morcego para Mau, escolha se nenhum. No 20º, RD 10/prata para Leal e 10/ferro frio para Caótico, escolha se nenhum. Os dois eixos de tendência são independentes. AS–AU abrangem sete posições.
 
 Próximo — XXXIII-AV, Foco Elemental do Shugenja.
+
+### E1-02 • XXXIII-AV • 28/12/2026
+
+07 PDF 15–17 ref-6032 1.1. Nome conforme. NC de descrição. Aplicar a composição de conhecidas por círculo da tabela 1–4 e a magia da ordem, com ao menos metade do elemento predileto. Benefício de Foco em Magia, +1 na CD independentemente da escola para esse elemento. Proibições recíprocas entre ar e terra, fogo e água. A menção ao vácuo remete a prestígio, sem provar quinta opção na classe básica.
+
+Próximo — XXXIII-AW, Sentir Elementos.
