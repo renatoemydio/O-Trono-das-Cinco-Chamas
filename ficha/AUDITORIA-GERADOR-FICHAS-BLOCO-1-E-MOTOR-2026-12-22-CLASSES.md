@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CB** — Desafio de combate.
+**Última entrega XXXIII-CC** — Teste de bravura.
 
-**Próxima entrega** — XXXIII-CC, Teste de bravura.
+**Próxima entrega** — XXXIII-CD, Chamado à batalha e desafio intimidante.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2206,3 +2206,9 @@ Próximo — XXXIII-CB, Desafio de combate.
 16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 1.1/7.1/13.1/19.1. Reserva diária comum de metade do nível de classe mais bônus de Carisma, mínimo um. Ação rápida contra um oponente com Inteligência ≥5, linguagem mesmo sem idioma comum e ND ≥ nível de personagem −2. Alvo inválido gasta o uso. Moral +1/+2/+3/+4 em Vontade e no ataque e dano contra o alvo por 5 + bônus de Carisma rodadas. Sem troca enquanto ativo, novo alvo se derrotado ou fugir. Perde dois usos se o desafiado o reduzir a 0 PV ou menos.
 
 Próximo — XXXIII-CC, Teste de bravura.
+
+### E1-02 • XXXIII-CC • 28/12/2026
+
+16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 4.1. Ação rápida e um uso. Inimigos a até 30 m com linha de visão e de efeito e requisitos de CB. Vontade CD 10 + metade do nível da classe + modificador de Carisma. Falha obriga a priorizar o cavaleiro por 5 + bônus de Carisma rodadas, inclusive em áreas. Se o movimento provocar ataque de oportunidade, permite ataque à distância ou contra ameaçados. Ataque de terceiro encerra para aquele alvo. Uma tentativa por criatura ao dia mesmo com sucesso. Se um compelido derrubar o cavaleiro a 0 PV ou menos, ganha um uso até o dia seguinte, no máximo um por dia.
+
+Próximo — XXXIII-CD, Chamado à batalha e desafio intimidante.
