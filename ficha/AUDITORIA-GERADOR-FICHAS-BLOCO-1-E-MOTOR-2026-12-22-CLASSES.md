@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FE** — Infusão e projeção do chi.
+**Última entrega XXXIII-FF** — Suportar e transferência.
 
-**Próxima entrega** — XXXIII-FF, Suportar e transferência.
+**Próxima entrega** — XXXIII-FG, Senhor da guerra chi.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2692,3 +2692,9 @@ Próximo — XXXIII-FE, Infusão e projeção do chi.
 01 PDF 66–68 ref-246. NC IX 2.1. Movimento, Concentração CD 15, +5 na dificuldade a cada reativação em 24 h, Força +8 por metade do nível de classe em rodadas. 4.1/7.1 metade do nível arredondada abaixo em Blefar, Diplomacia, Obter Informação e Intimidação. DN tabela 2–24 repete no 7º, prosa passa a nível inteiro no 8º. Alvo que descobrir engodo recebe +10 em testes relacionados futuros contra essas perícias. Recuperação da confiança requer passar de inamistoso a amistoso.
 
 Próximo — XXXIII-FF, Suportar e transferência.
+
+### E1-02 • XXXIII-FF • 28/12/2026
+
+01 PDF 66–68 ref-246. NC IX 5.1 substitui Reflexos por Concentração para reduzir dano de área, inclusive benefícios de evasão e aprimorada. 8.1 uma vez ao dia, rodada completa, aliado voluntário tocado. Concentração CD 10 + DV ou nível de classe do alvo. Cede por uma hora até nível de classe em ataque base e/ou resistências base, debitando o mesmo. Morte antecipada do aliado exige Fortitude CD 5 + DV ou nível dele, falha mata o kensai, sucesso recupera imediatamente.
+
+Próximo — XXXIII-FG, Senhor da guerra chi.
