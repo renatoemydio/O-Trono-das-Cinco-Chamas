@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-N** — Mago das Adagas Místicas.
+**Última entrega XXXII-O** — Mestre da Espionagem.
 
-**Próxima entrega** — XXXII-O, Mestre da Espionagem.
+**Próxima entrega** — XXXII-P, Metamorfo das Adagas Místicas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1672,3 +1672,9 @@ Próximo — XXXII-N, Mago das Adagas Místicas.
 06 PDF 64 ref-5638 3.1/6.1/9.1. P. Tabela 2–15 confirma +1/2/3d6. Parágrafo explicita o primeiro degrau, raio de 9 m, gatilhos usuais e soma externa. Os demais valores constam da tabela. Não há no parágrafo o filtro de armas de ref-264.
 
 Próximo — XXXII-O, Mestre da Espionagem.
+
+### E1-02 • XXXII-O • 28/12/2026
+
+06 PDF 68 ref-5647. NC no 3º, tabela 2–16 e parágrafo concedem +1d6, mas 3.1 registra apenas Aura mágica. 6.1 P conforme em +2d6. Ressalva do limite estrito de K. No mesmo confronto, 4.1 conserva apenas Identidade falsa e perde Mente Escorregadia na continuação da linha. Não contar efeitos ausentes como posições cadastradas.
+
+Próximo — XXXII-P, Metamorfo das Adagas Místicas.
