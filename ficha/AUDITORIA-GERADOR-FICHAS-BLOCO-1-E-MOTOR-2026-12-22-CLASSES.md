@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AT** — Resistência à energia do Privilegiado.
+**Última entrega XXXIII-AU** — Asas e Redução de Dano.
 
-**Próxima entrega** — XXXIII-AU, Asas e Redução de Dano.
+**Próxima entrega** — XXXIII-AV, Foco Elemental do Shugenja.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2002,3 +2002,9 @@ Próximo — XXXIII-AT, Resistência à energia do Privilegiado.
 07 PDF 11–12 ref-6026 5.1/10.1/15.1. Ordinais conformes. NC de descrição. Resistência 10 em cada tipo, escolhendo outro tipo a cada marco. No 15º são três tipos distintos com resistência 10, não resistência 30 num único tipo.
 
 Próximo — XXXIII-AU, Asas e Redução de Dano.
+
+### E1-02 • XXXIII-AU • 28/12/2026
+
+07 PDF 11–12 e 14 ref-6026 17.1/20.1. Nomes conformes. NC de descrição. Voo 18 m com manobrabilidade boa. Asas emplumadas para Bom, de morcego para Mau, escolha se nenhum. No 20º, RD 10/prata para Leal e 10/ferro frio para Caótico, escolha se nenhum. Os dois eixos de tendência são independentes. AS–AU abrangem sete posições.
+
+Próximo — XXXIII-AV, Foco Elemental do Shugenja.
