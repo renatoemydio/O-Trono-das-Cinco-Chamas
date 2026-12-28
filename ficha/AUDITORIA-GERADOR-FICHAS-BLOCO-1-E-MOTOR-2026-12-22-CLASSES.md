@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-A** — Ladrão Arcano, armadilhas e habilidade similar a magia.
+**Última entrega XXXIII-B** — Ladrão Arcano, Visão Arcana e Descobrir Magias.
 
-**Próxima entrega** — XXXIII-B, Ladrão Arcano, Visão Arcana e Descobrir Magias.
+**Próxima entrega** — XXXIII-C, Ladrão Arcano, Detectar Magia e Graça Arcana.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1732,3 +1732,9 @@ Próximo — XXXIII-A, ref-5488 1.1 Encontrar Armadilhas e 5.1 Roubar Habilidade
 06 PDF 17–19 ref-5488, tabela na 18. Nomes e níveis conformes. NC de descrição comum, 1.1 não explica Procurar acima de CD 20 e Operar Mecanismo em armadilhas mágicas. 5.1 omite troca de 1d6 furtivo ou toque padrão consentido por uma ativação disponível, nível até um terço do nível da classe. Escolha ou determinação aleatória. Uso único com parâmetros do titular, que fica impedido até uso ou expiração em um minuto. Sem apropriação permanente.
 
 Próximo — XXXIII-B, Ladrão Arcano, Visão Arcana e Descobrir Magias.
+
+### E1-02 • XXXIII-B • 28/12/2026
+
+06 PDF 18 e 20 ref-5488 9.1/13.1. Nomes conformes, descrições genéricas de IX incompletas. Visão Arcana exige ação rápida, usos diários pelo modificador de Carisma com mínimo um e nível de conjurador igual à metade do nível de classe. Descobrir Magias exige roubo de magia de conjurador e revela os nomes das outras preparadas ou conhecidas do mesmo círculo. Não concede essas magias nem revela todos os círculos.
+
+Próximo — XXXIII-C, Ladrão Arcano, Detectar Magia e Graça Arcana.
