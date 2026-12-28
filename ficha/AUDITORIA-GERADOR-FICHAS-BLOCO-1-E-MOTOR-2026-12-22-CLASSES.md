@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXIV-C** — Ranger, talentos fixos, empatia, companheiro e magia.
+**Última entrega XXIV-D** — Ranger, terreno e ocultação. 18 posições com XXII-A.
 
-**Próxima entrega** — XXIV-D, ranger 7.1,8.1,13.1,17.1.
+**Próxima entrega** — XXV-A, paladino Destruir o Mal.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1324,3 +1324,9 @@ Próximo — XXIV-C, ranger 1.2,1.3,3.1,4.1,4.2.
 02/50–52. ranger 1.2 e 3.1 conformes em Rastrear e Tolerância por FIXED_FEATS. 1.3 conforme na base nível de ranger + Carisma, mesmas condições de interação e sinergia de XVII-A. 4.1 conforme em metade do nível arredondada para baixo para o companheiro antes do ajuste de espécie, M em XV. 4.2 conforme na preparação divina por Sabedoria, metade do nível para conjuração e entrada zero dependente de bônus. Não usar o nível de companheiro como fonte de espaços, nem confundir zero com traço.
 
 Próximo — XXIV-D, ranger 7.1,8.1,13.1,17.1.
+
+### E1-02 • XXIV-D • 28/12/2026
+
+02 PDF 52. 7.1 NC na restrição a vegetação rasteira conforme XVII-B, o exemplar também cobre brejos. 8.1 conforme em deslocamento normal sem penalidade e até o dobro com −10. 13.1 e 17.1 NC perante o exemplar português. A descrição de Camuflagem e Mimetismo limita ambas a terreno natural, a página fornecida diz qualquer tipo de terreno. Camuflagem dispensa cobertura ou esconderijo, Mimetismo permite estar sob observação. Registrar divergência textual sem criar autorização de cena ou substituir a fonte por uma tradução presumida. D em XV.
+
+Próximo — XXV-A, paladino Destruir o Mal.
