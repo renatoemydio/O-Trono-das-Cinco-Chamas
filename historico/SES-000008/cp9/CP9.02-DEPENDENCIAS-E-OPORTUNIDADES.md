@@ -27,7 +27,7 @@ Nighthill conhece a apresentação de Aelar, a referência a Khelben e as propos
 
 ## 3. Oportunidades perceptíveis — sem transportar ganchos
 
-No último quadro, o pátio apresentava carroças com sacos, trabalhadores descarregando mercadorias, ruído de comércio e odores de farinha, couro curtido e lenha queimada. São percepções narradas e atividade comercial ordinária; não identificam carga, remetente, destinatário, comprador ou vínculo com os saques. O grupo pode decidir falar com pessoas efetivamente acessíveis, mas não há entrevista já iniciada nem testemunho novo.
+No último quadro, do pátio o ruído do comércio chegava pelas ruas de Ninho Verde; carroças carregadas de sacos atravessavam a aldeia e trabalhadores descarregavam mercadorias diante dos estabelecimentos. Odores de farinha, couro curtido e lenha queimada misturavam-se ao ar frio. A transcrição não situa carroças nem descarregamento dentro do pátio. São percepções narradas e atividade comercial ordinária; não identificam carga, remetente, destinatário, comprador ou vínculo com os saques. O grupo pode decidir falar com pessoas efetivamente acessíveis, mas não há entrevista já iniciada nem testemunho novo.
 
 A autorização de Nighthill para conversas discretas com moradores e comerciantes é real e conhecida pelo grupo. A recomendação dos companheiros de fazer perguntas naturais e não mencionar Khelben até haver interlocutores confiáveis também foi dita no pátio. Isso abre possibilidade de abordagem, não obriga a fazê-la nem escolhe interlocutor, conteúdo, resultado ou caminho.
 
