@@ -632,6 +632,107 @@
           "resolution": null
         }
       ]
+    },
+    {
+      "number": 9,
+      "kind": "analysis",
+      "state": "pending_approval",
+      "dependencies": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "document": "historico/SES-000008/cp3/LOTE-09.md",
+      "receipt_reference": "controle/operacoes/recibos/83a91953e4d3ea8b56a12182cca6737fa00521d2817c6eb1d5390ca9ae86be12.json",
+      "approval_reference": null,
+      "covered": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132
+      ],
+      "context": [],
+      "occurrence_keys": [
+        "s8-l9-discricao",
+        "s8-l9-guarda",
+        "s8-l9-patio",
+        "s8-l9-saida"
+      ],
+      "effect_keys": [],
+      "candidates": [
+        {
+          "key": "s8-l3-armazenamento",
+          "status": "open",
+          "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+          "evidence": [
+            "T-002647",
+            "T-002648",
+            "T-002649"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l7-teleportes-e-vendas",
+          "status": "open",
+          "description": "Apurar em lote posterior se teletransporte de ida/retorno, venda do cavalo em Iversham, entrega de itens a Tae e venda de itens no comércio ocorreram; no intervalo atual são apenas intenções e verificações pendentes. O Mestre relatou três usos diários das botas, NC 9, alcance aproximado de 1450 km; cavalo sob cuidados de Tarred Mavin, registro ativo e outro excluído; preços referenciais de revenda: cavalo 37 PO 5 PP, adaga obra-prima 151 PO, manto resistência +1 500 PO, sela 5 PO, freio e rédeas 1 PO, alforje 2 PO, ração 0,25 PO, adaga 1 PO. Sem comprovação de usos restantes, compradores, quantidades, despesas, receitas ou entrega. No último trecho narrativo, Mestre confirma que a próxima ação é o teletransporte, ainda não resolvido; nenhuma utilização, venda ou transferência contabilizada. Preservar intenção pendente para conciliação causal.",
+          "evidence": [
+            "T-002718",
+            "T-002719",
+            "T-002721",
+            "T-002725",
+            "T-002735",
+            "T-002737"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l7-aviso-e-investigacao",
+          "status": "open",
+          "description": "Verificar cumprimento posterior das propostas de mensageiros, levantamento de relatos, diligências comerciais e visita ao último ataque; a autorização verbal não comprova execução. Escobert reitera promessas e acrescenta instruções futuras à guarda; nenhuma execução demonstrada.",
+          "evidence": [
+            "T-002718",
+            "T-002719",
+            "T-002737"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l7-tempo",
+          "status": "open",
+          "description": "Conservar discrepância entre aproximação narrada por volta de 13h30 e referência posterior a 'agora pela manhã'; conferir cronologia antes de estabelecer horário de diligências.",
+          "evidence": [
+            "T-002718",
+            "T-002719"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l8-ficha-revisao",
+          "status": "open",
+          "description": "Acesso à revisão 284 versus histórico 280 e descompactação de arquivo fornecido foram relatados; formato ficha-osd-2, integridade e contagens alegadas (206 itens, 95 magias, 36 talentos, 22 progressões). Revisão correspondente do arquivo e dados específicos não confirmados independentemente neste recorte. Nenhuma alteração relatada.",
+          "evidence": [
+            "T-002721",
+            "T-002723",
+            "T-002724",
+            "T-002725",
+            "T-002735"
+          ],
+          "resolution": null
+        }
+      ]
     }
   ]
 }

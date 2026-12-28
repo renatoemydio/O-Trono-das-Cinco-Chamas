@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.0",
+  "kind": "rpg.identity_shard",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "database_id": "rpg:identidades:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "prefix": "I",
+  "start": 551,
+  "end": 575,
+  "records": [
+    {
+      "ordinal": 3379,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Ocorrência",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000008/cp3/LOTE-09.md#oc-4f01a4bfdad7f9fbbecc370f374efed32fc520aac146e5d2aa6f3682d58b5b17",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-09.md#oc-4f01a4bfdad7f9fbbecc370f374efed32fc520aac146e5d2aa6f3682d58b5b17",
+        "Origem": "SES-000008 / CP3",
+        "Prova": "T-002737",
+        "Código": "I-000551",
+        "Número": "551"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/I-000551.md",
+        "path": "controle/identidades/I-000551.md"
+      },
+      "association": {
+        "session": "SES-000008",
+        "lot": 9,
+        "occurrence_key": "s8-l9-discricao",
+        "category": "intencao",
+        "effect_key": null,
+        "evidence": [
+          "T-002737"
+        ]
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000008-CP3-LOTE-09",
+          "author": "Mestre",
+          "authorization": "historico/SES-000008/cp3/aceites/lote-09-autorizacao.json",
+          "expected_commit": "8b53d9c8af8b013b1009ea9ac1de4ae34260a7ca",
+          "before": null,
+          "after": {
+            "Classe": "Ocorrência",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000008/cp3/LOTE-09.md#oc-4f01a4bfdad7f9fbbecc370f374efed32fc520aac146e5d2aa6f3682d58b5b17",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-09.md#oc-4f01a4bfdad7f9fbbecc370f374efed32fc520aac146e5d2aa6f3682d58b5b17",
+            "Origem": "SES-000008 / CP3",
+            "Prova": "T-002737",
+            "Código": "I-000551",
+            "Número": "551"
+          }
+        }
+      ]
+    }
+  ]
+}
