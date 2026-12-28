@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HR** — Espiral do Destino, voltas e novas jogadas.
+**Última entrega XXXIII-HS** — Negar e selar o destino.
 
-**Próxima entrega** — XXXIII-HS, Negar e selar o destino.
+**Próxima entrega** — XXXIII-HT, Exobiólogo, familiar e invocação.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3082,3 +3082,9 @@ Próximo — XXXIII-HR, ref-4977 Espiral do Destino, reserva e novas jogadas.
 05 PDF 35–36 ref-4977. NC IX 1.1/3.1 reserva igual ao nível da classe, repõe com magias diárias. Ação livre gasta voltas por igual aumento da CD ou, desde o 3º, de resistência, perícia ou ataque próprios antes da jogada. 2.1 imediata diária manda outra criatura visível repetir teste. 4.1 omite repetição própria diária. Em ambas manter segundo resultado mesmo pior.
 
 Próximo — XXXIII-HS, Negar e selar o destino.
+
+### E1-02 • XXXIII-HS • 28/12/2026
+
+05 PDF 36 ref-4977. NC IX 4.1 primeira estabilização ao morrer automática, demais em 24 h normais. 5.1 ação livre diária, alvo visível até 9 m, ±10 à próxima resistência por uma rodada. DN contradição literal, exige DV iguais ou superiores e logo exclui superiores sem consumir uso. Igualdade satisfaz ambas, não presumir sentido para inferiores.
+
+Próximo — XXXIII-HT, Exobiólogo, familiar e invocação.
