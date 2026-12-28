@@ -2,7 +2,7 @@
 
 Projeto: O Trono das Cinco Chamas [RPG]  
 UUID: `1f5b0631-cee3-42a1-aa4a-b7fb67453163` · `renatoemydio/O-Trono-das-Cinco-Chamas` · ramo `main`  
-Base operacional: CP8.05, commit `9c92fdac50eb28bbb8d55aaf40de93643ba7d573`, blob `616eb7830fd8661ad3c25632cd485916d31e907a`.  
+Base operacional: CP8.05, commit `2ebd7d7d78c2f6b83a3fe22ec6bacec1063a0537`, blob `616eb7830fd8661ad3c25632cd485916d31e907a`.  
 Contrato: E05 CP8.06 — parecer final.  
 Autoridade: aceite CP7 e autorização exclusiva CP8 em `historico/SES-000008/cp7/ACEITE-CP7-AUTORIZACAO-CP8.md`, blob `84652f9ebcc041f63622e76b7734ed61bf1fc1a9`.  
 Escopo: emitir parecer técnico sobre CP1–CP7 com base em CP8.01–CP8.05; não iniciar CP9, não aplicar efeitos, não alterar ficha ou fontes proprietárias.
