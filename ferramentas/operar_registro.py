@@ -180,6 +180,51 @@ def current_block(properties, body):
             + "\n```\n<!-- /estado-operacional-atual -->\n\n" + body).encode()
 
 
+def existing_operational_properties(raw):
+    """Extrai um único bloco existente; nunca aceita propriedades propostas."""
+    text = raw.decode("utf-8")
+    if (text.count("<!-- estado-operacional-atual -->") != 1
+            or text.count("<!-- /estado-operacional-atual -->") != 1):
+        raise ValueError("Página sem bloco operacional único")
+    match = re.match(r"<!-- estado-operacional-atual -->\s*## Propriedades operacionais atuais\s*```json\s*(.*?)\s*```\s*<!-- /estado-operacional-atual -->", text, re.S)
+    if not match:
+        raise ValueError("Bloco operacional inválido")
+    props = json.loads(match[1])
+    if not isinstance(props, dict):
+        raise ValueError("Propriedades operacionais inválidas")
+    return props
+
+
+def prove_existing_session(root, head, pp, raw_page, sp, raw_session, action):
+    """Exige histórico Git real. Não há criação, remoção nem substituição de página."""
+    if head is None or active_cut(root) is not None:
+        raise ValueError("Reconciliação exige histórico Git local verificável")
+    opening, identity = action["opening_commit"], action["identity_commit"]
+    for revision in (opening, identity):
+        if not isinstance(revision, str) or not re.fullmatch(r"[0-9a-f]{40}", revision):
+            raise ValueError("Commit de origem inválido")
+    if opening == identity:
+        raise ValueError("Provas de origem devem demonstrar a abertura e a página órfã")
+    git_evidence(root, "merge-base", "--is-ancestor", opening, identity)
+    git_evidence(root, "merge-base", "--is-ancestor", identity, head)
+    for revision, path, current, exact in ((opening, sp, raw_session, False), (identity, pp, raw_page, True)):
+        parents = git_evidence(root, "rev-list", "--parents", "-n", "1", revision).decode("ascii").split()
+        if len(parents) != 2 or parents[0] != revision:
+            raise ValueError("Introdução deve ter pai histórico único recuperável")
+        if path in git_entries(root, parents[1], [path]):
+            raise ValueError("Commit não introduziu o documento de origem: " + path)
+        blob = git_entries(root, revision, [path]).get(path)
+        if not blob:
+            raise ValueError("Documento ausente da revisão de origem: " + path)
+        original = git_file(root, revision, path, blob)
+        if not original or git_blob(original) != blob or (current != original if exact else not current.startswith(original)):
+            raise ValueError("Conteúdo atual diverge da origem comprovada: " + path)
+    if git_entries(root, identity, [sp]).get(sp) != git_entries(root, opening, [sp]).get(sp):
+        raise ValueError("Página e abertura não correspondem à mesma sessão original")
+    return {"opening_commit": opening, "identity_commit": identity,
+            "identity_blob": git_blob(raw_page), "session_blob": git_blob(raw_session)}
+
+
 def serialize_receipt(receipt):
     """Preserva o JSON integral; dispensa indentação quando necessária ao teto."""
     data = dumps(receipt)
@@ -230,7 +275,7 @@ def _prepare(root, request, *, permitir_fixture_sem_git=False):
     if registry.manifest is None:
         raise ValueError("Escritor v2 exige migração explícita")
     bank = registry.export()
-    changes, touched, emitted = {}, set(), []
+    changes, touched, emitted, reconciled = {}, set(), [], []
     queue = None
     qpath = "controle/numeracao/registros.json"
 
@@ -326,6 +371,70 @@ def _prepare(root, request, *, permitir_fixture_sem_git=False):
             changes[qpath] = dumps(queue)
             changes[qpp] = current_block(qp, old_page.decode())
             changes.update(catalogs(queue, "numeracao", qpath))
+        elif kind == "identity-reconcile-existing":
+            # Reparo exclusivo de uma sessão já aberta documentalmente. Não emite código.
+            if len(request["actions"]) != 1 or queue is not None:
+                raise ValueError("Reconciliação de sessão exige pedido isolado")
+            code = action["code"]
+            prefix, number = code_parts(code)
+            if prefix != "SES":
+                raise ValueError("Reconciliação limitada à fila SES")
+            pp = f"controle/identidades/{code}.md"
+            sp = f"historico/{code}/SESSAO.md"
+            source = "git:" + pp
+            if any(r["properties"]["Código"] == code or r["record_page"]["path"] == pp
+                   or r["record_page"]["source_key"] == source or r["properties"].get("ID físico") == sp
+                   for r in bank["records"]):
+                raise ValueError("Identidade, página ou destino já cadastrado; não duplicar")
+            known = [code_parts(r["properties"]["Código"])[1] for r in bank["records"]
+                     if code_parts(r["properties"]["Código"])[0] == prefix]
+            if sorted(known) != list(range(1, number)):
+                raise ValueError("Fila SES possui lacuna, duplicidade ou número posterior")
+            raw_page = expected(pp, action["page_expected_sha256"])
+            raw_session = expected(sp, action["expected_session_sha256"])
+            if raw_page is None or raw_session is None:
+                raise ValueError("Página e sessão existentes são indispensáveis")
+            props = existing_operational_properties(raw_page)
+            if (set(props) != set(bank["columns"]) or not all(isinstance(v, str) for v in props.values())
+                    or props["Código"] != code or props["Número"] != str(number)
+                    or props["Estado"] != "Confirmado" or props["Classe"] != "Sessão"
+                    or props["Proprietário"] != "Histórico" or props["ID físico"] != sp
+                    or not props["Origem"].strip() or not props["Prova"].strip()):
+                raise ValueError("Propriedades da identidade existente incompatíveis")
+            evidence = prove_existing_session(root, head, pp, raw_page, sp, raw_session, action)
+            queue = json.loads(expected(qpath, action["expected_queue_sha256"]))
+            if queue["campaign_id"] != campaign_id:
+                raise ValueError("Fila de outra campanha")
+            qs = [r for r in queue["records"] if r["properties"]["Prefixo"] == prefix]
+            if len(qs) != 1:
+                raise ValueError("Fila SES ausente ou ambígua")
+            q = qs[0]; qp = q["properties"]
+            if (qp["Situação"] != "Livre" or int(qp["Próximo disponível"]) != number
+                    or int(qp["Último emitido"]) != number - 1 or action["expected_next"] != number):
+                raise ValueError("Fila SES não corresponde à identidade órfã imediatamente próxima")
+            qpp = q["record_page"]["path"]
+            if qpp != "controle/numeracao/SES.md":
+                raise ValueError("Página da fila SES divergente")
+            old_queue_page = expected(qpp, action["queue_page_expected_sha256"])
+            if old_queue_page is None or existing_operational_properties(old_queue_page) != qp:
+                raise ValueError("Propriedades da página da fila não correspondem ao registro")
+            row = dict(ordinal=len(bank["records"]) + 1, raw_values=None,
+                       properties=copy.deepcopy(props), property_values={},
+                       record_page=dict(source_key=source, path=pp), association={},
+                       source_property_representations_differ=False, resolved_references=[], source_origin="github")
+            history(row, None)
+            row["operational_history"][-1]["reconciliation"] = dict(existing_identity=True, **evidence)
+            bank["records"].append(row)
+            touched.add(source)
+            reconciled.append(code)
+            before = copy.deepcopy(qp)
+            qp["Último emitido"] = str(number)
+            qp["Próximo disponível"] = str(number + 1)
+            qp["Conferência"] = request["cause"] + "; reconciliação de identidade existente, sem nova emissão ou efeitos mecânicos."
+            history(q, before)
+            changes[qpath] = dumps(queue)
+            changes[qpp] = current_block(qp, old_queue_page.decode())
+            changes.update(catalogs(queue, "numeracao", qpath))
         elif kind == "document":
             from adocao_metodo import ENTRY, validate_manifest_edit
 
@@ -408,6 +517,8 @@ def _prepare(root, request, *, permitir_fixture_sem_git=False):
                    emitted_codes=emitted, effect_execution=False,
                    files=[dict(path=p, sha256=digest(b), git_blob=git_blob(b), size_bytes=len(b))
                           for p, b in sorted(changed.items())])
+    if reconciled:
+        receipt["reconciled_existing_codes"] = reconciled
     changed[rp] = serialize_receipt(receipt)
     return changed, receipt, None
 

@@ -110,6 +110,90 @@ class RegistryTests(unittest.TestCase):
                     queue_page_expected_sha256=ri.digest(b"# Fila sintetica\n"),
                     records=[dict(properties=props, page_content="# Ensaio novo\n") for _ in range(count)])
 
+    def existing_session_fixture(self):
+        # O reparo usa Git real inclusive no ensaio; nenhuma página real é acessada.
+        import shutil
+        shutil.rmtree(self.root / "controle/identidades")
+        self.bank = bank_fixture(1)
+        row = self.bank["records"][0]
+        row["properties"].update({"Código": "SES-000001", "Número": "1", "Classe": "Sessão",
+                                  "Proprietário": "Histórico", "ID físico": "historico/SES-000001/SESSAO.md"})
+        row["record_page"] = {"source_key": "git:controle/identidades/SES-000001.md", "path": "controle/identidades/SES-000001.md"}
+        self.write_bank(self.bank)
+        pp = row["record_page"]["path"]
+        apply(self.root, {pp: op.current_block(row["properties"], "# Sessão 1 sintética\n"),
+                          "historico/SES-000001/SESSAO.md": b"# Sessao 1\n"})
+        qpp = "controle/numeracao/SES.md"
+        qp = {"Classe": "Sessões", "Prefixo": "SES", "Próximo disponível": "2", "Último emitido": "1", "Situação": "Livre", "Conferência": "sintético"}
+        queue = dict(campaign_id=FIXTURE_CAMPAIGN, database_id="queue", columns=list(qp), row_count=1,
+                     records=[dict(ordinal=1, properties=qp, record_page=dict(path=qpp))])
+        qpath = "controle/numeracao/registros.json"
+        apply(self.root, {qpath: ri.dumps(queue), qpp: op.current_block(qp, "# Fila sintética\n")})
+        self.start_history()
+        sp = "historico/SES-000002/SESSAO.md"
+        apply(self.root, {sp: b"# Sessao 2 aberta\n"}); self.commit("abertura")
+        opening = self.request["expected_commit"]
+        pp = "controle/identidades/SES-000002.md"
+        props = copy.deepcopy(row["properties"])
+        props.update({"Código": "SES-000002", "Número": "2", "ID físico": sp})
+        page = op.current_block(props, "# Segunda identidade existente\n")
+        apply(self.root, {pp: page}); self.commit("página de identidade órfã")
+        identity = self.request["expected_commit"]
+        apply(self.root, {sp: b"# Sessao 2 aberta\nEncerramento preservado.\n"}); self.commit("encerramento")
+        sha = lambda p: ri.digest(ri.safe(self.root, p).read_bytes())
+        action = dict(kind="identity-reconcile-existing", code="SES-000002", expected_next=2,
+                      page_expected_sha256=sha(pp), expected_session_sha256=sha(sp),
+                      expected_queue_sha256=sha(qpath), queue_page_expected_sha256=sha(qpp),
+                      opening_commit=opening, identity_commit=identity)
+        self.request["actions"] = [action]
+        return action, pp, sp, page
+
+    def test_reconcile_existing_session_no_new_emission_and_retry(self):
+        action, pp, sp, page = self.existing_session_fixture()
+        spec = importlib.util.spec_from_file_location("validate_ids_fixture", Path(__file__).resolve().parents[1] / "validar-registro-ids.py")
+        validator = importlib.util.module_from_spec(spec); spec.loader.exec_module(validator)
+        with self.assertRaisesRegex(ValueError, "sem registro canônico"):
+            validator.validate_page_coverage(self.root, ri.Registry(self.root).export())
+        before = ri.Registry(self.root).export(); session_before = ri.safe(self.root, sp).read_bytes()
+        changes, receipt = op.prepare(self.root, self.request)
+        self.assertEqual(receipt["emitted_codes"], [])
+        self.assertEqual(receipt["reconciled_existing_codes"], ["SES-000002"])
+        self.assertFalse(receipt["effect_execution"])
+        self.assertNotIn(pp, changes); self.assertNotIn(sp, changes)
+        self.assertFalse(any("SES-000003.md" in p for p in changes))
+        apply(self.root, changes)
+        after = ri.Registry(self.root).export()
+        self.assertEqual(after["records"][:-1], before["records"])
+        self.assertEqual(after["records"][-1]["ordinal"], 2)
+        self.assertEqual(after["records"][-1]["properties"], op.existing_operational_properties(page))
+        self.assertEqual(ri.safe(self.root, pp).read_bytes(), page)
+        self.assertEqual(ri.safe(self.root, sp).read_bytes(), session_before)
+        validator.validate_page_coverage(self.root, after)
+        q = json.loads(ri.safe(self.root, "controle/numeracao/registros.json").read_bytes())["records"][0]["properties"]
+        self.assertEqual((q["Último emitido"], q["Próximo disponível"], q["Situação"]), ("2", "3", "Livre"))
+        self.commit("reconciliação fictícia")
+        repeat, saved = op.prepare(self.root, self.request)
+        self.assertEqual(repeat, {}); self.assertEqual(saved, receipt)
+        self.request["cause"] = "nova-causa-indevida"
+        with self.assertRaisesRegex(ValueError, "já cadastrado"):
+            op.prepare(self.root, self.request)
+
+    def test_reconcile_rejects_wrong_number_proof_and_stale_page_queue(self):
+        action, pp, sp, page = self.existing_session_fixture()
+        original = copy.deepcopy(action)
+        for key, value in (("code", "SES-000003"), ("expected_next", 3), ("identity_commit", action["opening_commit"]),
+                           ("page_expected_sha256", "0" * 64), ("expected_queue_sha256", "0" * 64),
+                           ("expected_session_sha256", "0" * 64), ("queue_page_expected_sha256", "0" * 64)):
+            self.request["actions"] = [dict(original, **{key: value})]
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                op.prepare(self.root, self.request)
+        self.request["actions"] = [original]
+        altered = page.replace(b"Segunda", b"Alterada")
+        apply(self.root, {pp: altered}); self.commit("adulteração da página posterior")
+        original["page_expected_sha256"] = ri.digest(altered)
+        with self.assertRaisesRegex(ValueError, "diverge da origem"):
+            op.prepare(self.root, self.request)
+
     def test_roundtrip_preserves_unknown_fields_and_unicode(self):
         self.assertEqual(ri.Registry(self.root).export(), self.bank)
 

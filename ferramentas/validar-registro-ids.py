@@ -11,6 +11,17 @@ from registro_ids import (Registry, ROOT, MAX_DATA, MAX_INDEX, catalogs, digest,
                           git_blob, safe, semantic, identity_entries, identity_locators)
 from indices_particionados import read_index
 
+def validate_page_coverage(root, bank):
+    """Confere páginas SES nos dois sentidos, sem estender a política aos demais prefixos."""
+    root = Path(root)
+    registered = {row["record_page"]["path"] for row in bank["records"]}
+    physical = {p.relative_to(root).as_posix() for p in (root / "controle/identidades").glob("*.md")
+                if re.fullmatch(r"SES-[0-9]{6}", p.stem)}
+    orphan = sorted(physical - registered)
+    if orphan:
+        raise ValueError("Páginas de identidade sem registro canônico: " + ", ".join(orphan))
+
+
 def validate(root):
     root = Path(root)
     registry = Registry(root)
@@ -23,6 +34,7 @@ def validate(root):
     for path in list((root / "controle/identidades/manifestos").rglob("*.json")) + [root / ROOT]:
         if path.stat().st_size > MAX_INDEX:
             raise ValueError("Manifesto excessivo: " + str(path))
+    validate_page_coverage(root, bank)
     for row in bank["records"]:
         page = safe(root, row["record_page"]["path"])
         if not page.is_file():
