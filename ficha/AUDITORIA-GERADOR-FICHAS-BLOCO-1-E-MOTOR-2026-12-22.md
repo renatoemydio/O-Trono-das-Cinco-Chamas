@@ -1,5 +1,7 @@
 # Ficha 2.0 — Registro de decisões visuais, auditoria do motor e plano de correção
 
+> **Etapa 1 · retomada da E1-02** — Consultar primeiro o [bloco de retomada do anexo de classes](AUDITORIA-GERADOR-FICHAS-BLOCO-1-E-MOTOR-2026-12-22-CLASSES.md) em main. Extrair entre os marcadores HTML RETOMADA e FIM RETOMADA. A partir de XVII-A, cada entrega atualiza o bloco e acrescenta a evidência no mesmo commit. O último lote confirmado prevalece sobre previsões anteriores. Usar §§50–52 e os lotes anteriores por dependência. Consolidar aqui ao mudar o escopo, a base ou o parecer.
+
 > **Atualização de 26/12/2026 — [§35](#35-pendências-da-etapa-1-e-decisão-sobre-xp--26122026).** Pendências por tipo de conferência e deliberação de XP. A r100 é candidata de trabalho, não publicação. A ordem nova substitui a instrução de especializar o cálculo de XP por campanha.
 
 **Projeto:** O Trono das Cinco Chamas — campanha `1f5b0631-cee3-42a1-aa4a-b7fb67453163`  
