@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXIX-A** — Assassino, estudo, veneno e magia.
+**Última entrega XXIX-B** — Assassino, resistências contra veneno.
 
-**Próxima entrega** — XXIX-B, resistência e ocultação.
+**Próxima entrega** — XXIX-C, defesa e mimetismo.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1480,3 +1480,9 @@ Próximo — XXIX-A, assassino e limites especiais.
 03 PDF 187–189 assassin 1.2 conforme no estudo por três rodadas e janela de três para atingir com ataque furtivo corporal que cause dano. Fortitude CD 10 + nível da classe + modificador de Inteligência, paralisia por 1d6 + nível em rodadas se escolhida. D. 1.3 conforme na prevenção de acidente ao aplicar veneno e 1.4 no caráter espontâneo por Inteligência. P de magia, ressalvas de espaço zero e troca de XIV. Dano furtivo em XXII-K.
 
 Próximo — XXIX-B, resistência e ocultação.
+
+### E1-02 • XXIX-B • 28/12/2026
+
+03/188–189 assassin 2.1,4.1,6.1,8.1,10.1 conformes na escala +1 a +5 contra venenos, D. Não converter em imunidade nem somar os patamares. Não equivale ao treinamento em 1.3.
+
+Próximo — XXIX-C, defesa e mimetismo.
