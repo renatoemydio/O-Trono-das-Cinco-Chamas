@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DA** — Caçador dos Mortos, detecção e destruição.
+**Última entrega XXXIII-DB** — Defesas contra mortos-vivos.
 
-**Próxima entrega** — XXXIII-DB, Defesas contra mortos-vivos.
+**Próxima entrega** — XXXIII-DC, Expulsão e energia positiva.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2356,3 +2356,9 @@ Próximo — XXXIII-DA, Caçador dos Mortos, detecção e destruição.
 01 PDF 29–31, ref-84. NC IX 1.1/2.1/6.1/10.1. Detectar mortos-vivos à vontade como habilidade similar a magia. Destruir em ataque regular soma bônus positivo de Sabedoria ao ataque e dano por nível (exemplo +8 no 8º). Tentativa contra criatura inadequada sem efeito consome uso. Compatível no mesmo dia com destruir o mal de paladino. A tabela 2–6 repete em 6 e 10, mas a prosa lida só fixa uma tentativa diária. Não inferir três ativações sem resolver a diferença.
 
 Próximo — XXXIII-DB, Defesas contra mortos-vivos.
+
+### E1-02 • XXXIII-DB • 28/12/2026
+
+01 PDF 29–31, ref-84. NC IX 3.1/5.1/10.1. Acrescenta bônus positivo de Sabedoria às resistências contra magias e efeitos dos mortos-vivos, inclusive Vontade. Destruição por combate corporal ou magia impede retorno como morto-vivo. Corpo Fechado impede perda de níveis por drenar energia, não outras perdas por morte, ressurreição ou gastos de experiência.
+
+Próximo — XXXIII-DC, Expulsão e energia positiva.
