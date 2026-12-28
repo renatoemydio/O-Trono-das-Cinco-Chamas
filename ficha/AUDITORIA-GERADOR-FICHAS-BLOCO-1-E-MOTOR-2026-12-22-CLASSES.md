@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HX** — Livro e inscrições.
+**Última entrega XXXIII-HY** — Guia dos Viajantes.
 
-**Próxima entrega** — XXXIII-HY, Guia dos Viajantes.
+**Próxima entrega** — XXXIII-HZ, Sete Véus, esferas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3118,3 +3118,9 @@ Próximo — XXXIII-HX, Livro e inscrições.
 05 PDF 42 ref-5007. NC IX 2.1 uma página por nova magia em 24 h a 100 PO, outras classes +5 à dificuldade de decifrar ou preparar. 3.1 Procurar armadilhas de inscrições como ladino com bônus de nível de conjurador, teste automático em 3 m ou na área ameaçada. 4.1 padrão contra inscrição visível, teste de conjuração CD 6 + nível do criador suprime enquanto concentrado.
 
 Próximo — XXXIII-HY, Guia dos Viajantes.
+
+### E1-02 • XXXIII-HY • 28/12/2026
+
+05 PDF 43–44 ref-5013. NC IX 1.1 descritor Teletransporte. Se transporta voluntários, mais uma criatura Média tocada com carga máxima por nível da classe. Falta +50% distância máxima. 2.1 vaga extra de 5º exclusiva de Teletransporte. 3.1 quando destino exato aleatório, rolar duas vezes e escolher.
+
+Próximo — XXXIII-HZ, Sete Véus, esferas.
