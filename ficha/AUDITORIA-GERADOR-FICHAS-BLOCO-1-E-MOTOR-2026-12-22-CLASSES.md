@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-W** — Conciliação das posições ref- de XV.
+**Última entrega XXXIII-A** — Ladrão Arcano, armadilhas e habilidade similar a magia.
 
-**Próxima entrega** — XXXIII-A, ref-5488 1.1 Encontrar Armadilhas e 5.1 Roubar Habilidade Similar a Magia, PDF 06/15–17.
+**Próxima entrega** — XXXIII-B, Ladrão Arcano, Visão Arcana e Descobrir Magias.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1726,3 +1726,9 @@ Próximo — XXXII-W, Conciliação das posições ref- de XV.
 Cruzamento por ID e nível.ordem na R100. As 21 linhas ref- de XV têm 50 posições distintas. As 45 de prestígio de A–T mais as cinco básicas de T–V correspondem ao conjunto de XV, sem diferença nos dois sentidos. Cobertura do efeito que seleciona a descrição, sem certificar todos os coefeitos. Nas notas A–R, M junto a texto genérico designa manejo manual na rota de IX, fora das 413. Não confundir com a coluna M de XV para companheiros e afins. Nenhum acréscimo ao denominador. §52 permanece parcial. Seguir pelas parcelas independentes ainda sem confronto, sem repetir o ataque furtivo de V.
 
 Próximo — XXXIII-A, ref-5488 1.1 Encontrar Armadilhas e 5.1 Roubar Habilidade Similar a Magia, PDF 06/15–17.
+
+### E1-02 • XXXIII-A • 28/12/2026
+
+06 PDF 17–19 ref-5488, tabela na 18. Nomes e níveis conformes. NC de descrição comum, 1.1 não explica Procurar acima de CD 20 e Operar Mecanismo em armadilhas mágicas. 5.1 omite troca de 1d6 furtivo ou toque padrão consentido por uma ativação disponível, nível até um terço do nível da classe. Escolha ou determinação aleatória. Uso único com parâmetros do titular, que fica impedido até uso ou expiração em um minuto. Sem apropriação permanente.
+
+Próximo — XXXIII-B, Ladrão Arcano, Visão Arcana e Descobrir Magias.
