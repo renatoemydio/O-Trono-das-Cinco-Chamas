@@ -8,7 +8,7 @@
     "reference": "historico/SES-000008/cp3/aceites/lote-07-autorizacao.json",
     "approved_by": "renatoemydio"
   },
-  "expected_commit": "5f772d1367f46f78c925cd66868197d893c01c64",
+  "expected_commit": "794a3570df039f0e7efed2261e9c7af4c9b237e8",
   "cp2": {
     "approved_commit": "28c83925f6f2b8ba617942fe4fbc83b478899a9d",
     "approval_reference": "historico/SES-000008/cp3/aceites/cp2.json",
@@ -112,8 +112,8 @@
     {
       "position": 105,
       "t": "T-002720",
-      "disposition": "occurrence",
-      "reason": "Consulta sobre acesso à ficha, sem novo fato ficcional; declaração do estado do acesso ocorre na mensagem seguinte (fora do lote)."
+      "disposition": "no_occurrence",
+      "reason": "Consulta metanarrativa ao acesso da Ficha 2.0, sem fato ficcional novo no recorte. O retorno da consulta pertence à mensagem 106 e deve ser analisado no lote seguinte."
     }
   ],
   "occurrences": [
@@ -398,23 +398,6 @@
       ],
       "destination": "Histórico",
       "effect_key": null
-    },
-    {
-      "key": "s8-l7-ficha-acesso",
-      "title": "Declaração de acesso à ficha de Aelar",
-      "category": "relato",
-      "epistemic_state": "afirmação do assistente na transcrição, não verificação atual independente",
-      "agent": "Mestre",
-      "time": "26 de Nightal de 1372 CV",
-      "location": null,
-      "description": "Assistente afirma ter acessado ficha vinculada na revisão 284, comparada à revisão 280 registrada no Histórico; diz ainda precisar decodificar e conferir dados. Não presumir que acesso, valores ou inventário estejam atualmente homologados, nem que houve escrita.",
-      "cause": "Acontecimentos, declarações e relatos da Sessão 8 no intervalo T-002706 a T-002720",
-      "evidence": [
-        "T-002720",
-        "T-002721"
-      ],
-      "destination": "Histórico",
-      "effect_key": null
     }
   ],
   "candidates": [
@@ -435,8 +418,7 @@
       "description": "Apurar em lote posterior se teletransporte de ida/retorno, venda do cavalo em Iversham, entrega de itens a Tae e venda de itens no comércio ocorreram; no intervalo atual são apenas intenções e verificações pendentes.",
       "evidence": [
         "T-002718",
-        "T-002719",
-        "T-002721"
+        "T-002719"
       ],
       "resolution": null
     },
@@ -455,7 +437,6 @@
       "status": "open",
       "description": "Conservar discrepância entre aproximação narrada por volta de 13h30 e referência posterior a 'agora pela manhã'; conferir cronologia antes de estabelecer horário de diligências.",
       "evidence": [
-        "T-002701",
         "T-002718",
         "T-002719"
       ],
