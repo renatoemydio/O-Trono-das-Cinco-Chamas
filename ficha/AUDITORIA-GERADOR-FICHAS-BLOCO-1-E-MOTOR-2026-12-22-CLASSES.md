@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XVII-B** — Druida 1.1–4.1 concluído em XVII-A e B (oito posições).
+**Última entrega XVII-C** — Druida 5.1–8.1, quatro posições.
 
-**Próxima entrega** — XVII-C, druida 5.1 a 8.1. Livro do Jogador PDF 34–35, Forma Selvagem e usos por dia. Conferir texto, tamanho, duração e restrições.
+**Próxima entrega** — XVII-D, druida 9.1–13.1. PDF 02/34.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1003,3 +1003,9 @@ Retomada testada por leitura do bloco em main no commit ac47632da40689b2571cb9c9
 - 4.1 Resistir à Tentação da Natureza — Conforme quanto ao +4, à origem em fada e à natureza de habilidade similar a magia. Um ataque comum da mesma criatura não dispara a resistência. A ausência de +4 permanente na ficha não constitui erro.
 
 Próximo — XVII-C, druida 5.1 a 8.1. Livro do Jogador PDF 34–35, Forma Selvagem e usos por dia. Conferir texto, tamanho, duração e restrições.
+
+### E1-02 • XVII-C • 28/12/2026
+
+02 PDF 32 e 34, tabela 3–8 e Forma Selvagem. Conforme nos usos diários 5.1 → 1, 6.1 → 2, 7.1 → 3. O texto comum contempla familiaridade, DV até o nível de druida, ação padrão e uma hora por nível. Não conforme em completude operacional. Falta indicar os tamanhos iniciais Pequeno e Médio, a ação padrão para reverter, a ausência de ataque de oportunidade nos dois sentidos e a limitação vocal com comunicação entre iguais. 8.1 conforme para Grande. O exemplo de 12 DV continua inelegível no 8º, mesmo admitido o tamanho. D em XV, controle manual da forma e duração. Não presumir transformação automática por haver um limite escrito.
+
+Próximo — XVII-D, druida 9.1–13.1. PDF 02/34.
