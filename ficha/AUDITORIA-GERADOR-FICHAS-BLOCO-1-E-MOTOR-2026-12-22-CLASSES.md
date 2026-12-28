@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-X** — Espírito Vigilante e talento inicial.
+**Última entrega XXXIII-Y** — Magia Secreta.
 
-**Próxima entrega** — XXXIII-Y, Magia Secreta.
+**Próxima entrega** — XXXIII-Z, Maestria Elemental.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1870,3 +1870,9 @@ Próximo — XXXIII-X, Espírito Vigilante e talento inicial.
 05 PDF 19–20 ref-4920 1.1. NC na continuação da tabela. O cadastro conserva Espírito Vigilante e perde um talento metamágico adicional. A descrição genérica omite uma nova jogada de iniciativa por dia antes de anunciar a posição na ordem de ação, conservando a melhor. É diferente de Sorte em N.
 
 Próximo — XXXIII-Y, Magia Secreta.
+
+### E1-02 • XXXIII-Y • 28/12/2026
+
+05 PDF 19–20 ref-4920 3.1/9.1/12.1/15.1/18.1. Patamares conformes com a exceção do 6º. NC de descrição. Escolha permanente em magia conhecida entre Aumentar Magia, Estender Magia, Magia Sem Gestos e Magia Silenciosa, sem elevar círculo ou exigir o talento. Uma mesma magia admite modificações diferentes. Ao tabu inicial soma-se um por segredo aprendido. Violação impede novas conjurações pelo restante do dia.
+
+Próximo — XXXIII-Z, Maestria Elemental.
