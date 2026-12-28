@@ -592,3 +592,30 @@ Próximo lote — delimitar cobertura das concessões de magia e efeitos não ex
 **Exceções do motor.** Em 03 arquimago 186, cavaleiro arcano 189, mago vermelho 194–195, mestre do conhecimento 196–197, taumaturgista 198, teurgista 199 e trapaceiro arcano 200 há vínculo configurado. Hierofante 193 altera nível de conjurador sem espaços e discípulo do dragão 191–192 oferece bônus sem avanço regular. edicao 548–594 separa nível efetivo, nível de conjurador e modificadores, com teto no comprimento de daily. A prévia de Mago por prestígio não entra no ramo de grimório de progressao 331. Não presumir duas transcrições por todo avanço de prestígio. 
 
 Próximo lote — consolidação do alcance, distinção de efeitos manuais e pendências individuais.
+
+### E1-02 • lote IX • r100 • 27/12
+
+**Teste de registro e projeção.** Para cada ID do quadro inicial, Change descartável independente sobre estado sintético, classes_basicas.apply_level com features por nível e escolhas vazias até o teto da matriz. Projeção de habilidades_classe.project sobre byClass correspondente. Este ensaio de componente não tenta comprar níveis, satisfazer ingresso ou testar interface. Foram 1.884 pares, dos quais 422 no conjunto das 45 tabelas. Todas as 1.340 ocorrências originais dos 177 perfis foram reencontradas por registered. C de rastreabilidade no ensaio, quantidades individuais nas colunas M+D do lote IV. Zero efeitos anexados diretamente a esses registros. A função feature recebe effects vazio em apply_level 305–308. A marca verified nesse registro não certifica o requisito. As 1.413 entradas projetadas incluem 73 construídas sem linha correspondente em features.
+
+- Mago especialização e monge bônus de CA, uma cada. archmage 5, eldritch-knight 9, dragon-disciple 7, hierophant 5, red-wizard 10, loremaster 10, thaumaturgist 5, mystic-theurge 10 e arcane-trickster 10. O avanço duplo gera uma linha por nível. Não contar como 73 lacunas.
+- Cinco concessões fixas reapareceram separadamente em classTalentGrants (lote IV). A lista automática não esgota os efeitos. classes_basicas 271–285 e prestigio 478–488 controlam usos de fúria, música, destruir o mal e o bem, posição defensiva e três flechas. Para blackguard em 03/181 os limiares 2/5/10 coincidem, mas a contagem só por nível próprio não inclui usos de ex-paladino. Anão Protetor 03/183 usa 1/3/5/7/9. No Arqueiro Arcano 03/185 os controles abrem em 4/6/8. Implementação parcial, capacidade não equivale à resolução da ação.
+- Efeitos independentes em efeitos_basicos 392–416 incluem Graça Divina a partir de paladino 2 leal e bom com CAR positivo e CA de monge com SAB positiva mais nível dividido por cinco arredondado para baixo, sem armadura e escudo, carga leve e checagem de condições. classes_basicas 181–182 trata movimento de monge e bárbaro. prestigio 438–477 trata Alta Arcana, idiomas, atributos e armadura natural. Não rotular globalmente as 413 descrições como poderes funcionais ou como ausentes.
+
+**Perícias em 10.** Consulta de progressao.skill_names com cada nome abaixo e ID completo produziu 23 negativas em 12 perfis, NC de cobertura. Prefixo ref-, página PDF após barra. Em 7871 a fonte usa Curar e o teste utiliza a denominação da perícia Cura. Não incluir Acrobacia/Acrobacias como erro quando há alias.
+
+- 7863/51 — Observar, Usar Cordas
+- 7864/52 — Conhecimento, Esconder-se, Falar Idioma, Sobrevivência
+- 7866/55 — Adestrar Animais
+- 7871/62 — Cura
+- 7873/66 — Profissão
+- 7874/68 — Decifrar Escrita, Obter Informação, Usar Cordas
+- 7875/69 — Conhecimento, Identificar Magia, Sobrevivência
+- 7877/73 — Operar Mecanismo, Procurar, Usar Cordas
+- 7878/74 — Identificar Magia, Profissão
+- 7881/78 — Concentração
+- 8178/182 — Acrobacia
+- 8182/189 — Procurar
+
+Ainda em 10/177, 8168 omite Auto-hipnose, Estabilização e Identificar Psiquismo. Não estender à mecânica completa do suplemento psíquico citado. A categoria Conhecimento irrestrita do lote IV também alcança 10 7863/51, 7865/54, 7866/55, 7867/56, 7868/57, 7870/61, 7871/62, 7874/68, 7877/73, 7878/74, 7881/78, 8168/177, 8174/180, 8177/181, 8179/185. Em 16 9874/7 arcano e local, 9880/12 natureza mais opções de totem, 9905/26 nobreza e realeza. Controle 9900/21 admite todas. Logo ao menos 73 perfis distintos com expansão indevida, sem somar o segundo tipo de omissão por classe.
+
+Próximo lote — consolidar classificações com unidade e escopo explícitos e pendências residuais.
