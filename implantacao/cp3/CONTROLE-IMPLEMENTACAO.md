@@ -147,3 +147,12 @@ Cada etapa exige commit, releitura, testes pertinentes, registro de pendências 
 - Artefato `18012143138`, 5555 bytes, SHA-256 informado pelo log `fd88effcddc190d992b6213aeaaf1876ea894b6ff6c08ec767c99dd45e333093`; não baixado independentemente.
 - Lote 04 encerrado: I-000491 a I-000503; candidato almoço resolvido, armazenamento e hospedagem pendentes, sem efeitos mecânicos. Lote 05 e CP4 não iniciados.
 - Avisos não impeditivos: depreciação Node.js 20, punycode e url.parse nas ações fixadas.
+
+### Encerramento operacional — SES-000008 / Lote 05
+
+- Aceite humano expresso das 14 ocorrências e conciliação dos candidatos; pacote `932b243a4fdc8d52817ed7ee9e7be9cde8bd7fec` consolidado sem reemissão, com base `1ee70fc2dfb9e7594402947f4b41d86d95297ebc`.
+- Aceite e prova integral publicados e relidos em `4c1d2e7de0db86f622331ce23100c1ba644aa2a6`.
+- Execução final [52201893549](https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/actions/runs/52201893549), job `161425377200`, sucesso: igualdade integral do payload persistido e reconstruído, impressão digital semântica e recibo confirmados; 3345 registros distintos, 137 fragmentos, 7 índices, 0 emissões pela validação; hash lógico `badaa313de57de71436d9c6be3993353631ad87c56925886670814cabe0852a1`.
+- Artefato `18011739792`, 6210 bytes, SHA-256 informado pelo log `66f92dc11d5086a5d18a8560d11a64bad1ed3ab7ece9afe95e24aefa10e2f925`; não baixado independentemente.
+- Lote 05 encerrado: I-000504 a I-000517; candidato hospedagem resolvido, armazenamento e reconhecimento pendentes, sem efeitos mecânicos. Lote 06 e CP4 não iniciados.
+- Avisos não impeditivos: depreciação Node.js 20, punycode e url.parse nas ações fixadas.
