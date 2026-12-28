@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-GC** — Concentração sustentada.
+**Última entrega XXXIII-GD** — Empurrão e lançamento.
 
-**Próxima entrega** — XXXIII-GD, Empurrão e lançamento.
+**Próxima entrega** — XXXIII-GE, Voo telecinético.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2836,3 +2836,9 @@ Próximo — XXXIII-GC, Concentração sustentada.
 01 PDF 81–83 ref-300. NC IX 2.1 truncada. Força contínua ativa ou mantém por movimento. Pode conjurar outra magia com Concentração contra CD da resistência de telecinesia. Manobra e empurrão ainda requerem ação padrão para ativar.
 
 Próximo — XXXIII-GD, Empurrão e lançamento.
+
+### E1-02 • XXXIII-GD • 28/12/2026
+
+01 PDF 81–83 ref-300. NC IX 4.1 usa nível de conjurador em vez de ataque base e modificador mental pertinente no dano da arma lançada. Mantém efeito, recarga 1d4 rodadas. 5.1 lançamento vertical ainda encerra. Vontade e resistência à magia aplicáveis, altura 3 m por nível de conjurador, queda no início da ação seguinte do mestre, 1d6 por 3 m.
+
+Próximo — XXXIII-GE, Voo telecinético.
