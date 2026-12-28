@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AQ** — Escalar Acelerado e Evasão.
+**Última entrega XXXIII-AR** — Mente e Visão Fantasmagóricas.
 
-**Próxima entrega** — XXXIII-AR, Mente e Visão Fantasmagóricas.
+**Próxima entrega** — XXXIII-AS, ref-6026 arma divina, PDF 07/10–13.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1984,3 +1984,9 @@ Próximo — XXXIII-AQ, Escalar Acelerado e Evasão.
 06 PDF 23–24 ref-5503. Ausentes na rota AI. No 7º, ação de movimento para escalar à velocidade terrestre sem penalidade com uma mão livre. Começar e terminar a rodada em superfície horizontal, sob pena de queda se não terminar. No 12º Evasão remete ao monge. Ambas exigem ausência de armadura e de carga média ou pesada.
 
 Próximo — XXXIII-AR, Mente e Visão Fantasmagóricas.
+
+### E1-02 • XXXIII-AR • 28/12/2026
+
+06 PDF 23–24 ref-5503. Ausentes na rota AI. No 14º vidência exige teste de conjurador CD 20 + nível de Ninja. Em falha, área continua sem detectar o ninja, alvo específico fracassa integralmente. No 16º enxerga criaturas invisíveis e etéreas. AI–AR mapeiam a coluna Especial dos 20 níveis e a defesa, sem alterar a contagem estrutural ou extrapolar a ausência para outras rotas.
+
+Próximo — XXXIII-AS, ref-6026 arma divina, PDF 07/10–13.
