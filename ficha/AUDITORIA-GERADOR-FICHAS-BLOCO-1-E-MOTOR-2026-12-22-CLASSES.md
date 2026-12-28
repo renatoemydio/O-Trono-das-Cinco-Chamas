@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DJ** — Cavaleiro do Cálice, eliminar demônios.
+**Última entrega XXXIII-DK** — Censurar demônios.
 
-**Próxima entrega** — XXXIII-DK, Censurar demônios.
+**Próxima entrega** — XXXIII-DL, Coragem celestial.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2410,3 +2410,9 @@ Próximo — XXXIII-DJ, Cavaleiro do Cálice, eliminar demônios.
 01 PDF 35–37 ref-118. NC IX 1.1/3.1/6.1/9.1. Tabela 2–9 da própria classe apesar de remissão a 2–10. Contra extraplanares malignos, +1 a +4 de competência ao ataque, Intimidação, Ouvir, Sentir Motivação, Observar, Vontade contra poderes e testes resistidos. Dano extra de 1d6 a 4d6. Acumula com inimigo predileto.
 
 Próximo — XXXIII-DK, Censurar demônios.
+
+### E1-02 • XXXIII-DK • 28/12/2026
+
+01 PDF 35–37 ref-118. NC IX 1.1/2.1. Tabela repete, prosa concede um uso diário por dois níveis, sem mínimo explícito no 1º. Demônios em 9 m testam Vontade CD 10 + nível de classe + modificador de Carisma. Falha com DV ≥ dobro do nível de classe atordoa por uma rodada. Abaixo, atordoa e exige nova Vontade para evitar banimento ao plano natal. Testar dos menores DV até banir um ou todos passarem. Não duplicar reserva.
+
+Próximo — XXXIII-DL, Coragem celestial.
