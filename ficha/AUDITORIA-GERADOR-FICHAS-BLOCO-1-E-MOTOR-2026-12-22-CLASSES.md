@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-L** — Caçador e Inquisidor da Luz.
+**Última entrega XXXII-M** — Ladino Mental.
 
-**Próxima entrega** — XXXII-M, Ladino Mental.
+**Próxima entrega** — XXXII-N, Mago das Adagas Místicas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1660,3 +1660,9 @@ Próximo — XXXII-L, Caçador e Inquisidor da Luz.
 06 PDF 28 tabela 2–2 ref-5524 3.1/6.1/9.1 +1/2/3d6. PDF 49 tabela 2–10 ref-5606 4.1 +1d6. P. Patamares coerentes com as tabelas. O parágrafo da p. 28 chama o beneficiário de inquisidor, divergência interna de nome. Não transplantar a progressão entre IDs. Ambos restringem o disparo a menos de 9 m, ressalva de limite como em K.
 
 Próximo — XXXII-M, Ladino Mental.
+
+### E1-02 • XXXII-M • 28/12/2026
+
+06 PDF 52 ref-5615 2.1/5.1/8.1. P. Conforme em +1/2/3d6, flanqueamento ou perda do bônus de Destreza e acumulação externa. A expressão menos de 9 m exclui exatamente 9 m na leitura literal, enquanto common admite o limite. Registrar divergência de redação sem decidir arbitragem.
+
+Próximo — XXXII-N, Mago das Adagas Místicas.
