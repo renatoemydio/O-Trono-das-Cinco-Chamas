@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-M** — Ladino Mental.
+**Última entrega XXXII-N** — Mago das Adagas Místicas.
 
-**Próxima entrega** — XXXII-N, Mago das Adagas Místicas.
+**Próxima entrega** — XXXII-O, Mestre da Espionagem.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1666,3 +1666,9 @@ Próximo — XXXII-M, Ladino Mental.
 06 PDF 52 ref-5615 2.1/5.1/8.1. P. Conforme em +1/2/3d6, flanqueamento ou perda do bônus de Destreza e acumulação externa. A expressão menos de 9 m exclui exatamente 9 m na leitura literal, enquanto common admite o limite. Registrar divergência de redação sem decidir arbitragem.
 
 Próximo — XXXII-N, Mago das Adagas Místicas.
+
+### E1-02 • XXXII-N • 28/12/2026
+
+06 PDF 64 ref-5638 3.1/6.1/9.1. P. Tabela 2–15 confirma +1/2/3d6. Parágrafo explicita o primeiro degrau, raio de 9 m, gatilhos usuais e soma externa. Os demais valores constam da tabela. Não há no parágrafo o filtro de armas de ref-264.
+
+Próximo — XXXII-O, Mestre da Espionagem.
