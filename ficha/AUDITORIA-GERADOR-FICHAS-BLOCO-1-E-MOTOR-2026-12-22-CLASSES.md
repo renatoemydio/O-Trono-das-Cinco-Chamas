@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXIV-A** — Ranger, estilos nos três patamares e contraste editorial.
+**Última entrega XXIV-B** — Ranger, cinco concessões de inimigo predileto.
 
-**Próxima entrega** — XXIV-B, ranger inimigos prediletos.
+**Próxima entrega** — XXIV-C, ranger 1.2,1.3,3.1,4.1,4.2.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1312,3 +1312,9 @@ Próximo — XXIV-A, ranger e estilos de Aelar, 02/50–52.
 02 PDF 51–52,81,89. ranger 2.1,6.1,11.1. habilidades_classe.STYLE_FEATS e automatic_feats preservam Combater com Duas Armas, Aprimorado e Maior sem pré-requisitos ordinários, sem armadura ou com leve. Conforme. Na arquearia, a descrição de classe em português diz Tiro Certeiro e Tiro Preciso nos extremos. As cláusulas especiais dos próprios talentos na p. 89 citam expressamente rangers 2 e 11, estilo e armadura, e identificam Tiro Rápido e Tiro Preciso Aprimorado. O motor coincide com essas cláusulas específicas e Tiro Múltiplo em 6. Conflito editorial registrado, sem somar talentos das duas redações. Nenhum nível ativo de ranger na referência de §51.3. Não inativar por essa regra um talento independente.
 
 Próximo — XXIV-B, ranger inimigos prediletos.
+
+### E1-02 • XXIV-B • 28/12/2026
+
+02/50–52. ranger 1.1,5.1,10.1,15.1,20.1. Conforme em categoria inicial +2, exigência de subtipo para humanoides e extraplanares, nova categoria e um incremento inclusive à nova em cada patamar. Sobreposição contra o mesmo inimigo usa o maior valor. Aplica-se a dano de arma e Blefar, Ouvir, Sentir Motivação, Observar e Sobrevivência. P de XV para escolhas e aplicação situacional, sem ataque global. No 5º a distribuição possível é +4 e +2 em alguma ordem, não +4 nas duas.
+
+Próximo — XXIV-C, ranger 1.2,1.3,3.1,4.1,4.2.
