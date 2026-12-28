@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVI-F** — Calendários de talentos adicionais já controlados em XIV.
+**Última entrega XXVII-A** — Bruxo, escala da rajada.
 
-**Próxima entrega** — XXVII-A, bruxo, rajada mística.
+**Próxima entrega** — XXVII-B, bruxo, invocações e detectar magia.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1390,3 +1390,9 @@ Próximo — XXVI-F, talentos de guerreiro, mago e cavaleiro arcano.
 02/39,43 e 03/189. guerreiro 1.1 e todos os níveis pares 2.1 até 20.1 conformes no calendário de onze escolhas com pré-requisitos. mago 5.1,10.1,15.1,20.1 conforme na eleição entre criação de itens, metamágico ou Dominar Magia. eldritch-knight 1.1 usa a lista de guerreiro, não cria progressão de guerreiro nem ativa todos os talentos. P em XV, alcance da integração conforme XIV. Aelar Guerreiro 1 e Mago 6 possui calendários distintos, sem inferir vaga livre nem conceder escolha.
 
 Próximo — XXVII-A, bruxo, rajada mística.
+
+### E1-02 • XXVII-A • 28/12/2026
+
+05 PDF 11–12. bruxo 1.1,3.1,5.1,7.1,9.1,11.1,14.1,17.1,20.1. Conforme na escala de 1 a 9d6, não prolongar a cadência de níveis ímpares depois de 11. Toque à distância em 18 m, metade contra objeto, sem resistência de salvamento básica e sujeita a resistência à magia, salvo alteração específica. A forma e a essência não constituem raios extras. P em XV, não transformar dados de rajada em círculos ou espaços de magia.
+
+Próximo — XXVII-B, bruxo, invocações e detectar magia.
