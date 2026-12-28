@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-G** — Roubar Magia, aquisição.
+**Última entrega XXXIII-H** — Roubar Magia, capacidade.
 
-**Próxima entrega** — XXXIII-H, Roubar Magia, capacidade.
+**Próxima entrega** — XXXIII-I, Absorver Magia.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1768,3 +1768,9 @@ Próximo — XXXIII-G, Roubar Magia, aquisição.
 06 PDF 15 e 17–18 ref-5488 1.1/4.1/6.1/8.1/10.1. Conforme nos tetos 0–1/2/3/4/5. NC de descrição. A troca de XXXII-V exige disponibilidade. Perde-se uma preparação ou uso diário espontâneo, com impedimento de um minuto para a magia espontânea. Escolha ou sorteio quando omitida ou indisponível. Conjuração a partir do turno subsequente com parâmetros originais e componentes exigidos. A partir do 4º há alternativa de alimentar magia conhecida da lista.
 
 Próximo — XXXIII-H, Roubar Magia, capacidade.
+
+### E1-02 • XXXIII-H • 28/12/2026
+
+06 PDF 17–18 ref-5488 12.1/14.1/16.1/18.1. Conforme em 6º/7º/8º/9º círculos máximos roubáveis. NC de descrição, a capacidade simultânea soma círculos até o nível de classe, truque vale meio, excedente exige descarte. Prazo de uma hora. Não acrescentar metamagia à preparação subtraída. Esses limites não concedem espaços próprios de 9º círculo.
+
+Próximo — XXXIII-I, Absorver Magia.
