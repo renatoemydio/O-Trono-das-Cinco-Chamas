@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXI-G** — Taumaturgista, negociação e invocação.
+**Última entrega XXXI-H** — Trapaceiro Arcano, perícia a distância.
 
-**Próxima entrega** — XXXI-H, Prestidigitação à distância.
+**Próxima entrega** — XXXII-A, suplementos com texto comum de esquiva.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1582,3 +1582,9 @@ Próximo — XXXI-G, taumaturgista.
 03/198 thaumaturgist 1.1 NC, o parágrafo não concede +2 fixo em Diplomacia. Prevê metade do pagamento sob atitude amistosa, tarefa compatível, aspecto de tendência comum e um aliado beneficiado por vez. 2.1 conforme na concessão de Potencializar Invocação. 3.1 NC de completude, a duração dobrada acumula com Estender Magia e o talento modifica o círculo normalmente. 4.1 conforme em uma contingência de invocação ou convocação. 5.1 M, o seguidor tem menos DV que o mestre e o desconto de 1.1 não se aplica à sua remuneração. Não inferir contrato automático.
 
 Próximo — XXXI-H, Prestidigitação à distância.
+
+### E1-02 • XXXI-H • 28/12/2026
+
+03/200–201 arcane-trickster 1.1,5.1,9.1. Conforme em 1/2/3 usos diários, três perícias, treinamento, limite de 2,5 kg, 9 m e CD +5. NC por omitir proibição de escolher 10 e apenas um teste por tarefa a cada dia. D em XV. Não reutilizar a regra de Maestria em Perícia para anular esta restrição.
+
+Próximo — XXXII-A, suplementos com texto comum de esquiva.
