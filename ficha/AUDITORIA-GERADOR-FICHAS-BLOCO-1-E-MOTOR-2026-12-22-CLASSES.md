@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XVIII-D** — Bárbaro 13.1 a 16.2.
+**Última entrega XVIII-E** — Bárbaro 25 posições, 50 com druida.
 
-**Próxima entrega** — XVIII-E, bárbaro 17.1 a 20.2. PDF 02/24–25.
+**Próxima entrega** — XIX-A, identificar individualmente os retornos genéricos de habilidades_classe.rule_for e testar a precedência dos cinco ramos.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1051,3 +1051,9 @@ Próximo — XVIII-D, bárbaro 13.1 a 16.2. PDF 02/24–25.
 02 PDF 24–25. 13.1 e 16.1 conformes em RD 3/— e 4/— sob a mesma ressalva de XVIII-B. 14.1 conforme no bônus cumulativo de +4 contra magias de encantamento durante fúria. Com o +3 de moral de 11.1 são +7 nesse teste e só +3 fora desse gatilho durante fúria. 15.1 conforme em +5 contra armadilhas. 16.2 conforme na quinta utilização, NC nos modificadores do texto compartilhado conforme XVIII-C.
 
 Próximo — XVIII-E, bárbaro 17.1 a 20.2. PDF 02/24–25.
+
+### E1-02 • XVIII-E • 28/12/2026
+
+02 PDF 24–25. 17.1 conforme ao retirar a fadiga ao fim da fúria. 18.1 conforme no +6 de Sentir Armadilhas e 19.1 em RD 5/— conforme XVIII-B. 20.1 conforme em +8 For/Con e +4 moral Vontade, mantendo −2 CA. 20.2 conforme no sexto uso, NC ao repetir +4/+2 no texto de ativação. Com 14.1, o incremento de Vontade contra encantamento em fúria é +8, dos quais só quatro de moral. Nenhum desses exemplos modifica ficha.
+
+Próximo — XIX-A, identificar individualmente os retornos genéricos de habilidades_classe.rule_for e testar a precedência dos cinco ramos.
