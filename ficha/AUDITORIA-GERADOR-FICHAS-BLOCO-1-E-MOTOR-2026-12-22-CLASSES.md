@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXX-B** — Discípulo do Dragão, armas naturais e ancestral.
+**Última entrega XXX-C** — Discípulo do Dragão, apoteose.
 
-**Próxima entrega** — XXX-C, sentido, voo e apoteose.
+**Próxima entrega** — XXX-D, duelista defesa e iniciativa.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1522,3 +1522,9 @@ Próximo — XXX-B, ataques naturais e sopro.
 03/191–192 dragon-disciple 1.2 escolha de ancestral determina energia e forma do sopro. 2.2 conforme na comparação de dados naturais existentes com os da classe conforme tamanho. Mordida primária e garras secundárias não implicam três ataques extras ao empunhar duas armas. 3.1/7.1 conformes no sopro diário de 2d8/4d8 com CD 10 + nível da classe + modificador de Con. Administração manual da área e salvamento.
 
 Próximo — XXX-C, sentido, voo e apoteose.
+
+### E1-02 • XXX-C • 28/12/2026
+
+03/192 dragon-disciple. 5.1/10.1 conformes em localização a 9/18 m pela linha de efeito, sem remover camuflagem visual. 9.1 conforme em voo pelo deslocamento básico terrestre com manobra média. 10.2 P, a remissão ao modelo não discrimina +4 For, +2 Car, total +4 armadura natural, sopro 6d8, penumbra e visão no escuro 18 m, imunidade ao sono, paralisia e energia ancestral. NC em completude. Não aplicar os ajustes completos do modelo uma segunda vez.
+
+Próximo — XXX-D, duelista defesa e iniciativa.
