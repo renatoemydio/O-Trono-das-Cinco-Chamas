@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVI-B** — Bardo, inspiração.
+**Última entrega XXVI-C** — Bardo, cinco músicas condicionais.
 
-**Próxima entrega** — XXVI-C, bardo níveis 6,9,12,15,18.
+**Próxima entrega** — XXVI-D, clérigo 1.1–1.4.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1366,3 +1366,9 @@ Próximo — XXVI-B, inspirar coragem e competência.
 02/27–28. bardo 1.5/8.1/14.1/20.1 conformes nos bônus de moral +1 a +4 de coragem contra medo e encantamento, ataque e dano com armas por cinco rodadas após cessar. 3.1 conforme para competência +2 em perícia adequada de aliado que ouve e vê, 9 m e até dois minutos de concentração. Não confundir bônus de competência com moral. D em XV.
 
 Próximo — XXVI-C, bardo níveis 6,9,12,15,18.
+
+### E1-02 • XXVI-C • 28/12/2026
+
+02 PDF 28. bardo 6.1 e 18.1 usam Fascinar em curso. NC ao não explicitar que Sugestão não consome outra utilização diária nem interrompe a concentração, mantendo a resistência própria da sugestão. 9.1 conforme em dois DV temporários, +2 de competência em ataque e +1 em Fortitude. 12.1 NC, Melodia da Libertação não pode visar o próprio bardo e exige um minuto ininterrupto. 15.1 NC, +4 de moral em resistências e +4 de esquiva na CA corretos, porém falta ouvir uma rodada completa. Limiares de Atuação 9,12,15,18,21 conformes na sequência dos níveis. D em XV.
+
+Próximo — XXVI-D, clérigo 1.1–1.4.
