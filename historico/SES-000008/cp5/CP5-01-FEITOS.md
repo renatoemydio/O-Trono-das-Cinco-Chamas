@@ -1,0 +1,5 @@
+# SES-000008 — CP5.01 — Feitos
+
+Causa SES-000008-CP5; Mestre; autorização expressa de Renato em 28/12/2026 às 13h08, exclusivamente documental. Base main 13134232b436a53547cd82db91f4ddd063cead08; CP4 documental aceito com ressalvas preservadas. E05, CP5. Nenhum efeito ou CP6 autorizado.
+
+Triagem dos lotes CP3 01–10: viagem e reconhecimento sem ameaça concreta (01–03, 05–06); almoço e reparo da lona pelos viajantes (04); hospedagem negociada ordinariamente (04–05); chegada e audiência com Nighthill, autorização de entrevistas e compromissos futuros (07, 09–10). Combate contra Zeth referido no lote 03 é anterior, não novo feito. Teleporte, vendas, entregas e investigação futura não realizados no corte (10). Nenhum encontro hostil superado identificado nesta triagem. Candidatos de história: chegada ao destino e obtenção de cooperação local; verificar objetivo e regra antes de atribuir XP. Não confundir testes de perícia com encontros. Próximo: CP5.02, conferir ND, participantes, níveis e fontes; nenhuma atribuição definitiva ainda.
