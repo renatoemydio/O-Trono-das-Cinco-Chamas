@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-I** — Absorver Magia.
+**Última entrega XXXIII-J** — Graça do Duelista básico.
 
-**Próxima entrega** — XXXIII-J, ref-1 2.1/11.1/20.1 Graça do Duelista básico, PDF 01/9–11.
+**Próxima entrega** — XXXIII-K, Bônus de Esquiva do Duelista.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1780,3 +1780,9 @@ Próximo — XXXIII-I, Absorver Magia.
 06 PDF 19–20 ref-5488 7.1/20.1. Nomes e marco de conjuração imediata conformes. NC de descrição. Após resistência bem-sucedida contra magia que o tenha como alvo específico, sem área ou efeito, testar 1d20 + nível de classe contra 10 + nível de conjurador. Falha conserva a resolução normal. Sucesso anula o efeito e permite aproveitamento sob os limites de Roubar Magia. No 20º o uso imediato admite a original ou magia conhecida. Com B–I e XXXII-V/XXXIII-A ficam localizadas as 20 posições desse perfil, sem homologar execução mecânica.
 
 Próximo — XXXIII-J, ref-1 2.1/11.1/20.1 Graça do Duelista básico, PDF 01/9–11.
+
+### E1-02 • XXXIII-J • 28/12/2026
+
+01 PDF 10–11 ref-1 2.1/11.1/20.1. Tabela 1–1 e cadastro concordam em +1/+2/+3. NC de descrição em rule_for. Bônus de competência exclusivamente em Reflexos, suspenso por armadura média ou pesada ou carga acima de leve. Não somar patamares nem aplicar a restrição contra magias da Graça Arcana de XXXIII-C.
+
+Próximo — XXXIII-K, Bônus de Esquiva do Duelista.
