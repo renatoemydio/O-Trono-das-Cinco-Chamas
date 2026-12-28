@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXIX-E** — Companheira e salvamentos do dançarino.
+**Última entrega XXIX-F** — Salto das Sombras.
 
-**Próxima entrega** — XXIX-F, salto das sombras.
+**Próxima entrega** — XXX-A, atributos e armadura de discípulo do dragão.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1504,3 +1504,9 @@ Próximo — XXIX-E, companheira sombra.
 03/190–191 shadowdancer 3.2/6.2/9.1 M. Conforme na criatura única que não produz outras sombras e nos acréscimos de dois DV, insuficiente para resolver perda ou dispensa sem consulta à fonte. 5.1 conforme em Reflexos contra o dano potencialmente incapacitante, uma vez ao dia, sem aplicar Evasão à redução. 7.1 conforme em repetição única contra encantamento na rodada seguinte. D para os dois testes. Evasões em XXII.
 
 Próximo — XXIX-F, salto das sombras.
+
+### E1-02 • XXIX-F • 28/12/2026
+
+03/191 shadowdancer 4.1,6.1,8.1,10.1 conformes no orçamento diário de 6/12/24/48 m entre sombras, com mínimo de 3 m por salto. Não são quatro reservas cumulativas nem distância garantida a cada salto. D em XV.
+
+Próximo — XXX-A, atributos e armadura de discípulo do dragão.
