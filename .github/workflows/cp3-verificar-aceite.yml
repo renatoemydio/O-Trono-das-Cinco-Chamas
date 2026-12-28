@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'historico/SES-000008/cp3/aceites/lote-04-aceite.json'
+      - 'historico/SES-000008/cp3/aceites/lote-05-aceite.json'
       - '.github/workflows/cp3-verificar-aceite.yml'
 permissions:
   contents: read
@@ -30,28 +30,28 @@ jobs:
           from operar_registro import semantic_request
           from cp3.validacao import require
           p=Path('historico/SES-000008')
-          q=json.loads((p/'pedidos-cp3/lote-04.json').read_bytes())
+          q=json.loads((p/'pedidos-cp3/lote-05.json').read_bytes())
           state=json.loads((p/'cp3/controle-lotes.json').read_bytes())
-          lot=state['lots'][3]
+          lot=state['lots'][4]
           a=json.loads(Path(lot['approval_reference']).read_bytes())
           receipt=json.loads(Path(lot['receipt_reference']).read_bytes())
           with tempfile.TemporaryDirectory() as tmp:
               subprocess.run(['git','clone','--quiet','--no-local','.',tmp],check=True)
-              subprocess.run(['git','-C',tmp,'checkout','--quiet','--detach','697147690cd6db3cb739eaa32cb11b80d5e9f360'],check=True)
+              subprocess.run(['git','-C',tmp,'checkout','--quiet','--detach','1ee70fc2dfb9e7594402947f4b41d86d95297ebc'],check=True)
               records,actions=build_documents(q,root=Path(tmp),verified_context=lambda x:x==q)
-              original=subprocess.check_output(['git','show','d451733b825d3c317ade56e9fd7a0069b08f85d8:historico/SES-000008/cp3/controle-lotes.json']).decode()
-              actions.append(dict(kind='document',path='historico/SES-000008/cp3/controle-lotes.json',expected_sha256=hashlib.sha256(subprocess.check_output(['git','show','697147690cd6db3cb739eaa32cb11b80d5e9f360:historico/SES-000008/cp3/controle-lotes.json'])).hexdigest(),content=original))
-              payload=dict(campaign_id=q['campaign_id'],cause=q['cause'],author=q['author'],authorization=q['authorization']['reference'],expected_commit='697147690cd6db3cb739eaa32cb11b80d5e9f360',actions=[build_identity_action(records,root=Path(tmp))]+actions)
+              original=subprocess.check_output(['git','show','932b243a4fdc8d52817ed7ee9e7be9cde8bd7fec:historico/SES-000008/cp3/controle-lotes.json']).decode()
+              actions.append(dict(kind='document',path='historico/SES-000008/cp3/controle-lotes.json',expected_sha256=hashlib.sha256(subprocess.check_output(['git','show','1ee70fc2dfb9e7594402947f4b41d86d95297ebc:historico/SES-000008/cp3/controle-lotes.json'])).hexdigest(),content=original))
+              payload=dict(campaign_id=q['campaign_id'],cause=q['cause'],author=q['author'],authorization=q['authorization']['reference'],expected_commit='1ee70fc2dfb9e7594402947f4b41d86d95297ebc',actions=[build_identity_action(records,root=Path(tmp))]+actions)
           require(a.get('transaction_payload_pending') is False and a.get('transaction_payload') == payload,'Prova incorporada diverge da reconstrução')
           require(semantic_request(a['transaction_payload'])==receipt['request_sha256'],'Impressão digital do aceite divergente')
           require(semantic_request(payload)==receipt['request_sha256'],'Impressão digital divergente')
           require(verify_control_receipt(Path.cwd(),lot,payload)['recorded_commit']==a['recorded_commit'],'Recibo divergente')
-          require(len(state['lots'])==4 and lot['state']=='approved' and not lot['effect_keys'] and receipt['effect_execution'] is False,'Estado divergente')
-          require(receipt['emitted_codes']==[f'I-{n:06d}' for n in range(491,504)],'Códigos divergentes')
+          require(len(state['lots'])==5 and lot['state']=='approved' and not lot['effect_keys'] and receipt['effect_execution'] is False,'Estado divergente')
+          require(receipt['emitted_codes']==[f'I-{n:06d}' for n in range(504,518)],'Códigos divergentes')
           Path('/tmp/cp3-payload.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n')
-          print('Aceite, recibo, 13 identidades e ausência de efeitos verificados.')
+          print('Aceite, recibo, 14 identidades e ausência de efeitos verificados.')
           PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: cp3-lote04-payload-verificado
+          name: cp3-lote05-payload-verificado
           path: /tmp/cp3-payload.json
