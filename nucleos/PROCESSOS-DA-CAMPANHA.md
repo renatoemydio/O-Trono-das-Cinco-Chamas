@@ -385,3 +385,18 @@ A reserva de Elsbeth não é tesouraria do templo. A guarda local de Marda não 
 **Limite.** Última posição dos viajantes no [marco](../historico/SES-000007/MARCO-RETOMADA-CP9.md). Os quadros de 21 e 22 permanecem como documentação da execução, não filas de ações a cumprir. Não processar a mesma faixa novamente. Reabrir só a causa atingida por prova anterior nova ou tempo efetivamente decorrido em jogo.
 
 [CP11 · intervalo, provas e limites](../historico/SES-000007/CONTINUIDADE-TEMPORAL-CP11.md)
+
+
+## Sessão 08 · A1–A3 · primeiro contato em Ninho Verde
+
+[Consequências CP6](../historico/SES-000008/cp6/CP6-01-MATRIZ-CONSEQUENCIAS.md) · [P02](../aventuras/primarias/P02.md#sessão-08--contato-em-ninho-verde--26-de-nightal-de-1372-cv) · [elenco e conhecimento](../atlas/ELENCOS-E-IMPLANTACOES.md#sessão-08--ninho-verde--conhecimento-adquirido-em-26-de-nightal). Resultado jogado em 26 de Nightal de 1372 CV; não constitui revisão temporal nem avanço de relógios.
+
+| Processo | Mudança efetivamente demonstrada | Compromisso, conhecimento e próximo limite |
+|---|---|---|
+| A1–A3 · Campos Verdes / Ninho Verde | A companhia chegou à vila e realizou audiência com Tarbaw Nighthill e Escobert. O grupo recebeu diretamente das autoridades relatos de propriedades saqueadas, celeiros esvaziados e retirada de mantimentos/cargas. Nighthill declarou desconhecer extensão, responsáveis, destino e paradeiro atual de Leosin. | Nighthill levantou coordenação como hipótese, não fato. Aelar propôs investigação discreta e avisos rápidos, ofereceu conduzir diligências e manter o governador informado. Nighthill autorizou conversas discretas e pediu levantamento de relatos e informações sobre a propriedade do último ataque. Nighthill/Escobert avaliarão meios de aviso; Escobert prometeu instruir a guarda e buscar relatos. Não há prova de instruções emitidas, rede de informantes, mensageiro, entrevistas, relatório ou visita. |
+| Leosin · investigador independente | A companhia recebeu informação indireta de que Leosin teria investigado saques e conversado com prejudicados; Nighthill não sabe onde ele está nem o que descobriu recentemente. | Não houve contato, mensagem, encontro ou confirmação de seu paradeiro. A menção de Khelben por Aelar não transmite notícia à Torre nem a Leosin. |
+| Comércio e testemunhos locais | Bertram e Edric compartilharam informações sobre sua carga e entregas rurais durante almoço; a audiência e a saída ao pátio revelaram circulação comercial ordinária. | Relatos dos carroceiros não provam conexão com os saques. A observação do pátio não identifica cargas ou destinatários. Nenhuma contratação, pagamento ou diligência comercial posterior foi demonstrada. |
+
+**Estado do processo no corte:** canal de contato com a autoridade local aberto; autorização para conversas discretas concedida; diligências e meios de alerta ainda pendentes. A1 não foi acionada, A2 não foi acessada e A3 não foi localizada. Não houve ordem de ataque, concentração, retirada, captura, evacuação ou mudança de guarda comprovada. Preservar a iniciativa autônoma de Mondath, Leosin, Nighthill e Escobert; não atualizar seus movimentos ou relógios sem CP11 autorizado e fonte causal.
+
+A sequência futura declarada por Aelar para teletransportar-se a Iversham, negociar bens e retornar não ocorreu no corte. Não criar processo de venda, transporte, comunicação ou gasto por essa intenção. Não reiniciar ou associar os processos anteriores de S11/Boareskyr a esta frente sem prova própria. Não inferir que a chegada da companhia sincronize a crise, convoque antagonistas ou altere o estado de outros agentes.
