@@ -1,7 +1,7 @@
 # SES-000008 — marco de retomada CP9
 
 Projeto: O Trono das Cinco Chamas [RPG] · UUID `1f5b0631-cee3-42a1-aa4a-b7fb67453163` · `renatoemydio/O-Trono-das-Cinco-Chamas` · ramo `main`.  
-Sessão 8 permanece aberta e pausada. Este é o marco narrativo documental CP9, não uma abertura de sessão, narração ou avanço do mundo.
+Sessão 8 permanece em encerramento; não será retomada para jogar. Este é o marco narrativo documental CP9, não uma abertura de sessão, narração ou avanço do mundo.
 
 ## Autoridade, aceites e cadeia
 
