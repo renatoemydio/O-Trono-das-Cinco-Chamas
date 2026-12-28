@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-S** — Corpo Atemporal do Exobiólogo.
+**Última entrega XXXII-T** — Mente Escorregadia.
 
-**Próxima entrega** — XXXII-T, Mente Escorregadia.
+**Próxima entrega** — XXXII-U, Familiar do Adepto.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1702,3 +1702,9 @@ Próximo — XXXII-S, Corpo Atemporal do Exobiólogo.
 05 PDF 39 ref-4987 9.1 D. Conforme na preservação das perdas anteriores e bônus etários, sem novas penalidades nem envelhecimento mágico. NC na consequência final. common afirma morte por velhice, mas o livro prevê que entidades levem o exobiólogo para sempre quando expirar seu tempo. O texto não confirma morte.
 
 Próximo — XXXII-T, Mente Escorregadia.
+
+### E1-02 • XXXII-T • 28/12/2026
+
+01 PDF 10–11 ref-1 17.1 e 07 PDF 25–26 ref-6056 2.1 D. Conforme no gatilho de falha contra encantamento e em uma única nova tentativa uma rodada depois. Mesma CD explícita no Duelista. O Contemplativo não oferece teste recorrente contra controle em geral. Não confundir com a omissão de ref-5647 em O.
+
+Próximo — XXXII-U, Familiar do Adepto.
