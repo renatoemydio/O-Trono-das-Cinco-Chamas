@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-H** — Ataque furtivo, cinco exceções de arma ou ativação.
+**Última entrega XXII-I** — Admissão indevida por contagem antecipada dos dados de Algoz.
 
-**Próxima entrega** — XXII-I, requisito de dois dados do Trapaceiro Arcano versus Algoz.
+**Próxima entrega** — XXII-J, cruzar cálculo de ingresso com as demais fontes de ataque furtivo.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1228,3 +1228,9 @@ Próximo — XXII-H, ref-264 ataque furtivo condicionado e Trapaceiro Arcano imp
 01/71–72 ref-264 1.1,3.1,5.1 conforme nos dados 1/2/3. NC no alcance do nome abreviado e descrição comum. Inclui adaga, kukri e adaga de soco. Outra arma similar depende do mestre. Não estender o dado específico a qualquer arma. 03/201 arcane-trickster 3.1 e 7.1 conformes em uma e duas ativações, com privação de Destreza apenas no ataque declarado. Não são dados adicionais por si. A redação local usa menos de 9 m para o improvisado, mais restritiva na fronteira que o texto comum. Não ampliar automaticamente a distância.
 
 Próximo — XXII-I, requisito de dois dados do Trapaceiro Arcano versus Algoz.
+
+### E1-02 • XXII-I • 28/12/2026
+
+03 PDF 181 e 200–201. NC prioritária, complementar a M-023/M-027. blackguard 4.1/7.1/10.1 conformes na aquisição +1/2/3d6. Em prestigio.requirement_state 289–295, porém, a parcela (nível + 1) // 3 antecipa os dados para 2/5/8. Único consumidor de sneakAttack no catálogo, arcane-trickster mínimo dois. Ensaio isolado do corpo original, calc.base_classes sintético, sem feitos ou benefício de ex-paladino. Dez níveis de Algoz por quatro níveis de ladino 0–3. Seis falsos positivos em 40 controles. Sem ladino, Algoz 5 e 6 passam. Com ladino 1 ou 2, Algoz 2 e 3 passam em ambas as séries. Com ladino 3 não há diferença, pois já entrega dois dados. O terceiro dado antecipado não altera esse limiar. Não equivale a admissão integral, os demais requisitos são independentes. Nenhum desses perfis foi aplicado a Aelar.
+
+Próximo — XXII-J, cruzar cálculo de ingresso com as demais fontes de ataque furtivo.
