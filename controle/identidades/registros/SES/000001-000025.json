@@ -314,6 +314,57 @@
           }
         }
       ]
+    },
+    {
+      "ordinal": 3380,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Sessão",
+        "Estado": "Confirmado",
+        "ID físico": "historico/SES-000008/SESSAO.md",
+        "Origem": "Autorização expressa de abertura de Renato em 26/12/2026",
+        "Proprietário": "Histórico",
+        "Prova": "Encerramento CP10 e CP11 da Sessão 07, preparação localizada P1–P5, consulta oficial da ficha revisão 280",
+        "URL físico": "",
+        "Código": "SES-000008",
+        "Número": "8"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/SES-000008.md",
+        "path": "controle/identidades/SES-000008.md"
+      },
+      "association": {},
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000008/reconciliacao-cadastral-sem-nova-emissao",
+          "author": "Gepeto — coordenador documental",
+          "authorization": "Autorização expressa de Renato, jogador e árbitro, às 15h25 de 28/12/2026: “Autorizar correção da fila”. Reconciliar exclusivamente a identidade física SES-000008 já existente e a fila SES, preservando histórico, sem criar nova identidade, alterar ficha ou abrir Sessão 9.",
+          "expected_commit": "a8b79a1d2ea7bcf42d3582c11ccde8515415ec8c",
+          "before": null,
+          "after": {
+            "Classe": "Sessão",
+            "Estado": "Confirmado",
+            "ID físico": "historico/SES-000008/SESSAO.md",
+            "Origem": "Autorização expressa de abertura de Renato em 26/12/2026",
+            "Proprietário": "Histórico",
+            "Prova": "Encerramento CP10 e CP11 da Sessão 07, preparação localizada P1–P5, consulta oficial da ficha revisão 280",
+            "URL físico": "",
+            "Código": "SES-000008",
+            "Número": "8"
+          },
+          "reconciliation": {
+            "existing_identity": true,
+            "opening_commit": "d89f0435dd3e1181760fb7c69673f658a580793f",
+            "identity_commit": "c194f6652c0272b639b318e2f5e44ce88673632c",
+            "identity_blob": "f468fad7fae15106af7b77ab2e47f02af8600a49",
+            "session_blob": "0f32eeebee44ceeeac1071525fcd748ee6d19c80"
+          }
+        }
+      ]
     }
   ]
 }

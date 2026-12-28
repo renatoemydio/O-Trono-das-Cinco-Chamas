@@ -4,11 +4,11 @@
 ```json
 {
   "Classe": "Sessões",
-  "Conferência": "SES-000007/abertura; emissão documental conjunta, sem efeitos mecânicos.",
+  "Conferência": "SES-000008/reconciliacao-cadastral-sem-nova-emissao; reconciliação de identidade existente, sem nova emissão ou efeitos mecânicos.",
   "Prefixo": "SES",
-  "Próximo disponível": "8",
+  "Próximo disponível": "9",
   "Situação": "Livre",
-  "Último emitido": "7"
+  "Último emitido": "8"
 }
 ```
 <!-- /estado-operacional-atual -->
