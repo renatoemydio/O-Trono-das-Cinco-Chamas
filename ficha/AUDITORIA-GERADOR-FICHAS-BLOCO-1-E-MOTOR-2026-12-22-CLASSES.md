@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-GY** — Poder rochoso, controle e combate.
+**Última entrega XXXIII-GZ** — Trovador da Espada, defesa e concentração.
 
-**Próxima entrega** — XXXIII-GZ, Trovador da Espada, defesa e concentração.
+**Próxima entrega** — XXXIII-HA, Velocidade e fúria do Trovador.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2968,3 +2968,9 @@ Próximo — XXXIII-GY, Poder rochoso, controle e combate.
 01 PDF 92–94 ref-331. NC IX posições de GX. Diários, Abraço imobiliza monstro em contato com chão salvo alados e aquáticos, Gravidade aplica Lentidão a um, Poder livre soma +2 ataque e +2d6 dano corporal por uma rodada. Sombras livre uma vez ao dia por nível cria fantasma de elemental Médio para flanquear inimigo adjacente por uma rodada. Invocação diária de elemental da terra Pequeno nos níveis 1–3, Médio 4–6, Grande 7–9 e Enorme 10.
 
 Próximo — XXXIII-GZ, Trovador da Espada, defesa e concentração.
+
+### E1-02 • XXXIII-GZ • 28/12/2026
+
+01 PDF 94–95 ref-348. NC IX 1.1/2.1/6.1. Espada longa ou sabre numa mão e outra vazia. Esquiva na CA igual ao nível da classe limitada por Inteligência, perde com armadura média ou pesada. Escolher 10 em Concentração defensiva. Canção Arcana Maior ignora falha arcana de armadura leve, sem repetir a condição das mãos nessa cláusula.
+
+Próximo — XXXIII-HA, Velocidade e fúria do Trovador.
