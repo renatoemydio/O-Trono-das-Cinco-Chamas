@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XVII-F** — Druida, 25 posições específicas examinadas de XVII-A a F.
+**Última entrega XVIII-A** — Bárbaro 1.1 a 3.1.
 
-**Próxima entrega** — XVIII-A, bárbaro 1.1–3.1. PDF 02/23–25. Conferir movimento, alfabetização, fúria, esquiva e armadilhas.
+**Próxima entrega** — XVIII-B, bárbaro 4.1–8.1. PDF 02/24–25.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1027,3 +1027,9 @@ Próximo — XVII-F, druida 18.2, 20.1 e 20.2. PDF 02/32,34.
 02 PDF 32 e 34. 18.2 e 20.1 conformes nos dois e três usos elementais adicionais por dia. Mesma lacuna de tamanho de XVII-E no texto compartilhado. 20.2 conforme ao acrescentar Enorme só agora. No 18º, seis usos comuns e dois elementais não autorizam oito transformações animais. No 20º, os três usos elementais não substituem os seis comuns. D em XV, contabilidade manual. Fechadas 25 de 413 posições nesse recorte semântico. A conferência não homologa as fichas das criaturas.
 
 Próximo — XVIII-A, bárbaro 1.1–3.1. PDF 02/23–25. Conferir movimento, alfabetização, fúria, esquiva e armadilhas.
+
+### E1-02 • XVIII-A • 28/12/2026
+
+02 PDF 24–25, XV. 1.1 e 1.2 conformes nas condições de +3 m e no reconhecimento da alfabetização em multiclasse por classes_basicas 169–170,181–182. A existência do indicador não prova débito de dois pontos. 1.3 conforme em uma ativação por dia e combate, +4 For/Con, +2 moral Vontade, −2 CA, duração pela Con ajustada. Não conforme na precisão do texto. Falta distinguir o aumento de PV pela Constituição de PV temporários, término voluntário, restrições de conjuração, gatilhos, palavras de comando, complementos e talentos. A remissão às perícias não explicita as exceções Equilíbrio, Arte da Fuga, Intimidação e Cavalgar. O exemplar chama o estado final de exausto mas especifica −2 em For/Des e veto de corrida. Não aplicar por nome a penalidade maior de exaustão. 2.1 e 3.1 conformes no texto para surpresa/invisibilidade salvo imobilização e +1 contra armadilhas em Reflexos e esquiva na CA. D nos dois, resolução situacional.
+
+Próximo — XVIII-B, bárbaro 4.1–8.1. PDF 02/24–25.
