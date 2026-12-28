@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BM** — Aura dracônica.
+**Última entrega XXXIII-BN** — Efeitos das auras.
 
-**Próxima entrega** — XXXIII-BN, Efeitos das auras.
+**Próxima entrega** — XXXIII-BO, Foco em Perícia.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2116,3 +2116,9 @@ Próximo — XXXIII-BM, Aura dracônica.
 16 PDF 12–14, ref-9880. NC de descrição genérica em IX. 1.1/5.1/10.1/15.1/20.1. Bônus B de 1 a 5. Três escolhas iniciais, mais uma no 3º, 5º, 7º e 9º. Uma ativa por vez, ação rápida para projetar ou trocar, livre para dispensar. Pode começar ativa. Inclui usuário e aliados a 9 m com linha de efeito. Cessa por inconsciência ou morte, não por mera incapacidade de agir.
 
 Próximo — XXXIII-BN, Efeitos das auras.
+
+### E1-02 • XXXIII-BN • 28/12/2026
+
+16 PDF 12–14, ref-9880. NC de descrição genérica em IX. Mesmas cinco posições de BM. Escudo causa 2B da energia do totem ao agressor que acerta com ataque natural ou arma corporal sem alcance estendido. Poder soma B ao dano corporal. Presença soma B a Blefar, Diplomacia e Intimidar. Sentidos soma B a Ouvir, Observar e iniciativa. Resistência 5B à energia do totem, robustez RD B/magia, vigor cura acelerada B apenas até metade dos PV normais inclusive como condição inicial.
+
+Próximo — XXXIII-BO, Foco em Perícia.
