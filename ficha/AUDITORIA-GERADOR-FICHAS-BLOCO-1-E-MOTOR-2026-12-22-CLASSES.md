@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-GM** — Transformação, viagem e velocidade.
+**Última entrega XXXIII-GN** — Tatuagens de sorte e perícias.
 
-**Próxima entrega** — XXXIII-GN, Tatuagens de sorte e perícias.
+**Próxima entrega** — XXXIII-GO, Tatuagens de ataque.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2896,3 +2896,9 @@ Próximo — XXXIII-GM, Transformação, viagem e velocidade.
 01 PDF 86–88 ref-319. NC IX nas escolhas de GI. Camaleão Alterar-se T vezes ao dia por N horas. Centopeia exige N ≥5, Andar nas Sombras semanal com término no Material. Lua Crescente exige N ≥9, Passeio Etéreo similar a magia uma vez ao dia. Vespa Velocidade pessoal T vezes por dia por N rodadas.
 
 Próximo — XXXIII-GN, Tatuagens de sorte e perícias.
+
+### E1-02 • XXXIII-GN • 28/12/2026
+
+01 PDF 86–88 ref-319. NC IX nas escolhas de GI. Lua Cheia à noite e Sol durante o dia, T vezes no período respectivo, sorte +2 a um ataque, perícia ou atributo. Unicórnio uma vez ao dia repete jogada falha antes da determinação do resultado, mantendo nova. Tartaruga T vezes ao dia usa N graduações em perícia sem treino para um teste. DN exemplo de Operar Mecanismo cita Carisma. Macaco competência T em Abrir Fechaduras, Acrobacia, Arte da Fuga, Equilíbrio, Escalar, Esconder-se, Furtividade, Prestidigitação e Saltar.
+
+Próximo — XXXIII-GO, Tatuagens de ataque.
