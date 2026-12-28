@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HA** — Velocidade e fúria do Trovador.
+**Última entrega XXXIII-HB** — Acólito da Pele, vínculo e resistências.
 
-**Próxima entrega** — XXXIII-HB, ref-4928 Acólito da Pele, vínculo e resistências.
+**Próxima entrega** — XXXIII-HC, Olhares do acólito.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2980,3 +2980,9 @@ Próximo — XXXIII-HA, Velocidade e fúria do Trovador.
 01 PDF 94–95 ref-348. NC IX 4.1/8.1 nas condições de arma de GZ acelera uma magia até círculo 2 e depois 4. DN redação preserva tempo apesar da aceleração, exemplo de Vilya registra uma vez ao dia. 10.1 ataque total com a mesma condição dá ataque extra no maior bônus e −2 em todos os ataques inclusive oportunidades até o turno seguinte.
 
 Próximo — XXXIII-HB, ref-4928 Acólito da Pele, vínculo e resistências.
+
+### E1-02 • XXXIII-HB • 28/12/2026
+
+05 PDF 23–24 ref-4928. NC IX 1.1/2.1/5.1/6.1. Mestre define origem da essência. Armadura natural +1 depois +2, visão no escuro 18 depois 36 m, bônus inerente +2 Destreza no 1º e +2 Constituição no 5º. Resistência 10 fogo no 2º e frio no 6º. Envenenamento omitido no 1º e 5º, um depois dois usos diários, conjurador 8, CD 14 + modificador primário da conjuração.
+
+Próximo — XXXIII-HC, Olhares do acólito.
