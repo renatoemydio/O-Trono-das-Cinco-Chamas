@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XVIII-E** — Bárbaro 25 posições, 50 com druida.
+**Última entrega XIX-A** — Teste diferencial das 927 posições genéricas em 143 perfis.
 
-**Próxima entrega** — XIX-A, identificar individualmente os retornos genéricos de habilidades_classe.rule_for e testar a precedência dos cinco ramos.
+**Próxima entrega** — XIX-B, conferir separadamente a canalização da Lâmina Arcana, 01/69–70.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1057,3 +1057,29 @@ Próximo — XVIII-E, bárbaro 17.1 a 20.2. PDF 02/24–25.
 02 PDF 24–25. 17.1 conforme ao retirar a fadiga ao fim da fúria. 18.1 conforme no +6 de Sentir Armadilhas e 19.1 em RD 5/— conforme XVIII-B. 20.1 conforme em +8 For/Con e +4 moral Vontade, mantendo −2 CA. 20.2 conforme no sexto uso, NC ao repetir +4/+2 no texto de ativação. Com 14.1, o incremento de Vontade contra encantamento em fúria é +8, dos quais só quatro de moral. Nenhum desses exemplos modifica ficha.
 
 Próximo — XIX-A, identificar individualmente os retornos genéricos de habilidades_classe.rule_for e testar a precedência dos cinco ramos.
+
+### E1-02 • XIX-A • 28/12/2026
+
+Um controle estrutural. Subtraídas por ID, nível e ordem as 413 de XV das 1.340 de IX. Reexecutado o corpo de habilidades_classe.rule_for da revisão fixada, em memória, com os nomes reais e entradas mínimas de teste, sem regras específicas para isolar o retorno residual. Comparação independente do início da frase devolvida com a primeira condição satisfeita. 927/927 coincidiram. As cinco condições são excludentes na saída, não na regra de jogo. Todas as ocorrências têm ordem 1. Chave abaixo = sufixo de ref- / níveis. Livro e página pela linha de cada ID na matriz inicial. Os nomes podem reunir efeitos distintos. 192 contêm vírgula, insuficiente para contar efeitos.
+
+**U, 113** — conforme na remissão à quantidade diária. Administração manual, sem discriminação do outro efeito por este ramo. Em 5/5,20 fica encoberto o aviso de talento. Em 45/4 e 253/4,6,8 fica encoberto o aviso de magia. O rótulo continua visível.
+
+5/1,5,9,12,13,16,17,20 · 19/3,7,12,17 · 6036/9,15,20 · 45/4 · 54/1,3,5,6,7,8,9,10 · 106/2,4,6,8,10 · 118/10 · 122/2 · 172/1,2,3,4,5,6,7,8,9 · 216/7 · 253/4,6,8 · 271/1,3,5,8,10 · 321/4,7 · 4942/2,6,10 · 4969/2,3,5,7 · 5019/1,3,5 · 5031/5,8 · 5583/3,5,6,9,10 · 5592/3,4,6,9 · 5606/6,10 · 5618/5 · 5658/3,6,9 · 5673/5 · 5696/3,6,9 · 5709/2,4 · 5718/2,6,10 · 6065/5,7,9 · 6091/1,3,4,5,7,8,11,13 · 6099/1,3 · 6122/8 · 6162/1,3,5,7,9 · 6167/5,10 · 6201/4,8 · 6244/2,6,10
+
+**T, 26** — aviso de escolha, sem validar automaticamente o conjunto elegível. NC como orientação de escolha em 5565/2, que compartilha talento. Ver XIV.
+
+5/10,15 · 5476/4,8,12,16,20 · 140/3 · 253/2 · 328/5,9 · 5027/2,9 · 5565/2,3,6,9 · 5629/1,5 · 6144/1,5,9 · 6244/4,8 · 7861/1 · 7871/1
+
+**A, 7** — aviso situacional, não implementação do dano. As seis com dados já constam de XV. Em 5596/4 o aviso encobre Detectar magia e o texto não traz dados.
+
+5488/9,13 · 328/1 · 5558/1 · 5596/4 · 6129/6,9
+
+**M, 42** — instrução genérica de conferir tradição, círculo e usos. NC quando aplicada indiscriminadamente. Por exemplo 4942/1,4,7 são reduções percentuais de falha, 5070/1 é ataque chi, 6213/4,8 resistência. Não inferir canais adicionais.
+
+4920/3,9,12,15,18 · 5488/2,4,6,7,8,10,12,14,15,16,18,20 · 253/10 · 4942/1,4,7 · 4987/6 · 5027/5,8 · 5031/1 · 5056/6 · 5070/1 · 5094/6 · 5638/2 · 6140/1,3,4,5,7,8,9 · 6183/7 · 6192/3 · 6213/4,8,10 · 6233/10
+
+**R, 739** — remissão explícita à fonte, administração manual. IA de descrição específica neste retorno. A função não recebe estado, atributos, itens nem alvos. Não pode aplicar o efeito. Manter as rotas externas de IV, IX e XIV. Não converter os 739 em erros de cálculo nem considerar comprovada a integralidade dos nomes.
+
+1/1,2,3,5,7,8,10,11,13,14,15,19,20 · 5/2,3,4,7,19 · 19/1,2,5,6,8,10,11,14,16,20 · 4916/1,3,6,7,8,10,11,15,16,20 · 4920/1,6 · 5476/1,2,3,5,6,7,9,10,11,13,14,15,17,18,19 · 5488/3,11,19 · 6026/3,5,10,12,15,17,20 · 6032/1 · 6036/1,2,3,4,5,6,7,11,13,16,17,19 · 9874/1,2,3,5,6,7,8,10,11,14,15,19,20 · 9880/1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20 · 9900/1,2,3,4,5,6,7,10,11,13,15,16,18,20 · 9905/1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,19,20 · 45/1,2,3,5 · 54/2,4 · 62/1,2,3,4,5 · 76/1,4,7,8,10 · 84/1,2,3,5,6,8,10 · 100/1,2,4,5 · 106/1,3,5,7,9 · 118/1,2,3,4,5,6,8,9 · 122/1,3,4,5 · 130/1,2,3,4,5,6,7,8,9,10 · 140/1,2,4,5 · 148/1,3,5,7,8,10 · 172/10 · 177/1,2,3,4,5 · 185/1,2,3,4,5 · 195/1,2,3 · 200/1,2,3,4,5,6,7,8,9,10 · 212/1,3,5 · 216/1,3,5,10 · 230/1,2,3,4,5,6,7,9,10 · 232/1,2,3,4,5,6,7,8,9,10 · 246/1,2,4,5,7,8,10 · 253/1,3,5,7,9 · 264/2,4 · 271/2,7,9 · 278/1,2,3 · 281/1,3,4,5 · 288/1,2,4,6,7,8,9,10 · 300/2,3,4,5 · 310/1,2,3,4,5 · 319/1,3,5,7,9 · 321/1,2,3,5,6,8,9,10 · 328/2 · 331/1,2,3,4,5,6,7,8,9,10 · 348/1,2,4,6,8,10 · 4928/1,2,3,5,6,7,9,10 · 4939/1,2,6,10 · 4957/1,2,3,4,5,6,7,8,9,10 · 4969/1,4,6,8,10 · 4977/1,2,3,4,5 · 4987/1,2,3,4,5,7,8,10 · 5007/1,2,3,4,5 · 5013/1,2,3 · 5019/2,4,6,7 · 5027/1,3,4,6,7,10 · 5031/3,6,9,10 · 5038/1,3,5 · 5043/1,2,3,4,5,6,7,8,9,10 · 5056/1,2,3,4,5,7,8,9,10 · 5070/2,3,5,6,7,9 · 5076/1,2,3,4,5,6,7,8,9,10 · 5088/1,2,3,4,5 · 5094/1,2,3,4,5,7,8,9,10 · 5524/1,2,4,5,7,8,10 · 5530/1,2,3,4,5,6,7,8,9,10 · 5549/1,2,3 · 5558/2,3,5,6,8,9 · 5565/1,4,5,7,8,10 · 5583/1,2,4,8 · 5592/1,2,5,7,8,10 · 5596/1,2,3,5,6,7,8,9,10 · 5606/1,2,3,5,7,8,9 · 5615/1,3,9,10 · 5618/1,2,3,4 · 5624/1 · 5629/3 · 5638/1,5,7,8,10 · 5647/1,2,3,4,5,7 · 5658/1,2,4,5,7,8,10 · 5663/1,2,3,4,5,6,7,8,9,10 · 5673/1,2,4,7,8,10 · 5679/1,3,5 · 5683/1,2,3,4,5,6,7,8,9,10 · 5693/1,2,3,4,5,6,7,8,10 · 5696/1,2,4,5,7,8,10 · 5709/1,3,5 · 5714/1,2,3,4,5 · 5718/1,3,4,5,7,8,9 · 5728/1,3,5,7,9,10 · 6056/1,5,6,7,9,10 · 6065/1,2,3,4,6,8,10 · 6071/1,3,5,6,7,9,10 · 6078/1,2,3,4,5,6,7,9,10 · 6091/9,10,12 · 6099/5,7,9,10 · 6108/1,2,3,4,5 · 6122/1,2,3,4,5,6,7,9,10 · 6129/1,5,7,10 · 6140/2,6,10 · 6144/3,7 · 6148/1,2,3,4,5,6,8,9,10 · 6167/1,2,3,4,6,8 · 6172/1,2,3,10 · 6183/1,4,5,6,9,10 · 6192/1,2,4,5,6,8,10 · 6201/1,6,10 · 6213/2,6 · 6223/1,9,10 · 6226/1,2,3,4,5,6,7,8,9,10 · 6233/1,4,7 · 6237/1,2,3,5,6,8,10 · 6244/1,3 · 7863/1 · 7864/1 · 7865/1 · 7866/1 · 7867/1 · 7868/1 · 7869/1 · 7870/1 · 7873/1 · 7874/1 · 7875/1 · 7877/1 · 7878/1 · 7879/1 · 7880/1 · 7881/1 · 8168/1 · 8174/1 · 8177/1 · 8178/1 · 8179/1 · 8181/1 · 8182/1
+
+Próximo — XIX-B, conferir separadamente a canalização da Lâmina Arcana, 01/69–70.
