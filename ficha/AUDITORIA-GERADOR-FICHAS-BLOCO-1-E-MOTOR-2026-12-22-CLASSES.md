@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AC** — Fortitude em Combate.
+**Última entrega XXXIII-AD** — Movimento Rápido e Rastro Invisível.
 
-**Próxima entrega** — XXXIII-AD, Movimento Rápido e Rastro Invisível.
+**Próxima entrega** — XXXIII-AE, Talentos do Batedor.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1900,3 +1900,9 @@ Próximo — XXXIII-AC, Fortitude em Combate.
 06 PDF 11–12 ref-5476 2.1/11.1/20.1. Valores +1/+2/+3 conformes. NC de descrição. Competência tanto em Fortitude quanto em iniciativa. Suspensão por armadura ou carga média ou pesada. O nome isolado induz a omitir a iniciativa.
 
 Próximo — XXXIII-AD, Movimento Rápido e Rastro Invisível.
+
+### E1-02 • XXXIII-AD • 28/12/2026
+
+06 PDF 11–12 ref-5476 3.1/11.1. Cadastro reproduz a tabela +3 m/+6 m. Inspeção visual da p. 12 confirma que o parágrafo imprime 13 m e depois diz aumentar para +6 m. Divergência interna da fonte, sem imputar erro numérico ao cadastro ou alterar o valor. Texto genérico omite tipo melhoria e suspensão por armadura ou carga média ou pesada. Rastro Invisível em 3.1 impede rastreamento em terreno natural.
+
+Próximo — XXXIII-AE, Talentos do Batedor.
