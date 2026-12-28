@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-C** — Ladrão Arcano, Detectar Magia e Graça Arcana.
+**Última entrega XXXIII-D** — Roubar Efeito Mágico.
 
-**Próxima entrega** — XXXIII-D, ref-5488 2.1 Roubar Efeito Mágico e limites, PDF 06/17–19.
+**Próxima entrega** — XXXIII-E, Roubar resistência a energia.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1744,3 +1744,9 @@ Próximo — XXXIII-C, Ladrão Arcano, Detectar Magia e Graça Arcana.
 06 PDF 17–18 ref-5488. 2.1 Detectar Magia tem usos diários por bônus de Carisma, mínimo um, nível de conjurador integral nesta classe. Não reutilizar a metade de 9.1. Graça Arcana 2.1/11.1/20.1 preserva +1/+2/+3. NC de precisão do texto genérico em tipo competência e escopo limitado a resistências contra magias. Usar apenas o patamar atual.
 
 Próximo — XXXIII-D, ref-5488 2.1 Roubar Efeito Mágico e limites, PDF 06/17–19.
+
+### E1-02 • XXXIII-D • 28/12/2026
+
+06 PDF 17 ref-5488 2.1. NC de descrição. Um efeito ativo por 1d6 furtivo ou toque padrão consentido. Escolha ou sorteio entre possíveis. Nível de conjurador até nível de classe + modificador de Carisma. Transferência por um minuto por nível ou duração remanescente, o menor, com retorno se ainda ativo. Alvo incompatível impede aquisição, mas o trecho prevê supressão temporária. Efeitos imunes a dissipar magia ficam excluídos.
+
+Próximo — XXXIII-E, Roubar resistência a energia.
