@@ -647,11 +647,11 @@
       "ordinal": 9,
       "properties": {
         "Classe": "Sessões",
-        "Conferência": "SES-000008/reconciliacao-cadastral-sem-nova-emissao; reconciliação de identidade existente, sem nova emissão ou efeitos mecânicos.",
+        "Conferência": "KG-TR-OPEN-SES9-001-A08-OPEN; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "SES",
-        "Próximo disponível": "9",
+        "Próximo disponível": "10",
         "Situação": "Livre",
-        "Último emitido": "8"
+        "Último emitido": "9"
       },
       "raw_values": null,
       "property_values": {},
@@ -834,6 +834,28 @@
             "Próximo disponível": "9",
             "Situação": "Livre",
             "Último emitido": "8"
+          }
+        },
+        {
+          "cause": "KG-TR-OPEN-SES9-001-A08-OPEN",
+          "author": "Gepeto — coordenador da abertura, sob Renato",
+          "authorization": "Autorização expressa de Renato em 28/12/2026 16h37 BRT para iniciar SES9; confirmou fim das edições às 17h07 BRT; A07 independente favorável e A08 gate fd9094e0",
+          "expected_commit": "d6600ad892a3e3eacc6b37be920e561691e35af0",
+          "before": {
+            "Classe": "Sessões",
+            "Conferência": "SES-000008/reconciliacao-cadastral-sem-nova-emissao; reconciliação de identidade existente, sem nova emissão ou efeitos mecânicos.",
+            "Prefixo": "SES",
+            "Próximo disponível": "9",
+            "Situação": "Livre",
+            "Último emitido": "8"
+          },
+          "after": {
+            "Classe": "Sessões",
+            "Conferência": "KG-TR-OPEN-SES9-001-A08-OPEN; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "SES",
+            "Próximo disponível": "10",
+            "Situação": "Livre",
+            "Último emitido": "9"
           }
         }
       ]

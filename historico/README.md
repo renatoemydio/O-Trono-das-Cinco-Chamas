@@ -16,3 +16,4 @@ Sessões, transcrições importadas e referências aos acontecimentos comprovado
 | [SES-000006](SES-000006/SESSAO.md) | [Encerrada](SES-000006/RECIBO-ENCERRAMENTO-CP10.md), com [CP11 concluído](SES-000006/CONTINUIDADE-TEMPORAL-CP11.md) |
 | [SES-000007](SES-000007/SESSAO.md) | [Encerrada com ressalvas · CP10](SES-000007/RECIBO-ENCERRAMENTO-CP10.md) · [CP11 concluído](SES-000007/CONTINUIDADE-TEMPORAL-CP11.md) |
 | [SES-000008](SES-000008/SESSAO.md) | [Encerrada com ressalvas · CP10](SES-000008/RECIBO-ENCERRAMENTO-CP10.md) · [CP11 concluído](SES-000008/CONTINUIDADE-TEMPORAL-CP11.md) |
+| [SES-000009](SES-000009/SESSAO.md) | Aberta documentalmente · aguardando transferência ao chat de jogo |

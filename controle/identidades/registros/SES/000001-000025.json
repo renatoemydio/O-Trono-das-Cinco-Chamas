@@ -365,6 +365,50 @@
           }
         }
       ]
+    },
+    {
+      "ordinal": 3381,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Sessão",
+        "Estado": "Confirmado",
+        "ID físico": "historico/SES-000009/SESSAO.md",
+        "Origem": "Autorização expressa de abertura de Renato em 28/12/2026",
+        "Proprietário": "Histórico",
+        "Prova": "CP10/CP11 SES8, fila reconciliada, P5 pré-sessão, dossiê A06 e parecer independente A07; captura oficial ficha r325",
+        "URL físico": "",
+        "Código": "SES-000009",
+        "Número": "9"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/SES-000009.md",
+        "path": "controle/identidades/SES-000009.md"
+      },
+      "association": {},
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "KG-TR-OPEN-SES9-001-A08-OPEN",
+          "author": "Gepeto — coordenador da abertura, sob Renato",
+          "authorization": "Autorização expressa de Renato em 28/12/2026 16h37 BRT para iniciar SES9; confirmou fim das edições às 17h07 BRT; A07 independente favorável e A08 gate fd9094e0",
+          "expected_commit": "d6600ad892a3e3eacc6b37be920e561691e35af0",
+          "before": null,
+          "after": {
+            "Classe": "Sessão",
+            "Estado": "Confirmado",
+            "ID físico": "historico/SES-000009/SESSAO.md",
+            "Origem": "Autorização expressa de abertura de Renato em 28/12/2026",
+            "Proprietário": "Histórico",
+            "Prova": "CP10/CP11 SES8, fila reconciliada, P5 pré-sessão, dossiê A06 e parecer independente A07; captura oficial ficha r325",
+            "URL físico": "",
+            "Código": "SES-000009",
+            "Número": "9"
+          }
+        }
+      ]
     }
   ]
 }
