@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DX** — Defesa final e campeão do zulkir.
+**Última entrega XXXIII-DY** — Chantre de Guerra, música e tolerância.
 
-**Próxima entrega** — XXXIII-DY, ref-148 Chantre de Guerra, música e tolerância.
+**Próxima entrega** — XXXIII-DZ, Temeridade e combinar canções.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2494,3 +2494,9 @@ Próximo — XXXIII-DX, Defesa final e campeão do zulkir.
 01 PDF 42–43 ref-140. NC IX 4.1/5.1. Uma vez por dia por ação padrão, aliados em 3 m recebem 2d10 PV temporários. Quantidade e rodadas pelo nível do cavaleiro mais modificador de Carisma. Tatuagem de campeão permite +2 de sorte em uma resistência uma vez ao dia, mesmo após rolagem e demais modificadores. Visível confere +4 de moral em Intimidação, extraordinário, mesmo tipo do favor.
 
 Próximo — XXXIII-DY, ref-148 Chantre de Guerra, música e tolerância.
+
+### E1-02 • XXXIII-DY • 28/12/2026
+
+01 PDF 44–45 ref-148. NC IX 1.1 truncada. Níveis somam com bardo para usos e frequência das músicas, sem liberar novos efeitos de bardo. Atuação 9 em canto ou oratória, aliados ouvintes inclusive o próprio recebem 2 PV temporários por nível de classe durante atuação e cinco rodadas após. Desde o 6º também Duro de Matar, ausente na linha vazia da tabela.
+
+Próximo — XXXIII-DZ, Temeridade e combinar canções.
