@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-EY** — Algemas e captura.
+**Última entrega XXXIII-EZ** — Fuga e intuição.
 
-**Próxima entrega** — XXXIII-EZ, Fuga e intuição.
+**Próxima entrega** — XXXIII-FA, ref-246 Kensai, arma juramentada.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2656,3 +2656,9 @@ Próximo — XXXIII-EY, Algemas e captura.
 01 PDF 63–65 ref-232. NC IX 3.1/5.1/8.1. Algemas na mão inábil como bastão sem penalidade de improviso, obra-prima como mangual leve obra-prima. Imobilizado de forma humanoide até uma categoria maior, inclusive exemplos extraplanares e gigantes. Empunhar corda, corrente ou algemas, Agarrar ou Usar Cordas contra Agarrar ou Arte da Fuga. Falha mantém luta, sucesso deixa indefeso. No 8º basta ação de ataque durante Agarrar, Saque Rápido dispensa empunhar antes.
 
 Próximo — XXXIII-EZ, Fuga e intuição.
+
+### E1-02 • XXXIII-EZ • 28/12/2026
+
+01 PDF 63–65 ref-232. NC IX 5.1/8.1 fuga por Arte da Fuga contra Usar Cordas +10 ou Força CD 23 corda, 26 corrente ou algemas, 28 algemas obra-prima. 10.1 direção provável de criminoso perseguido ou localização aproximada de criatura enfrentada, 1,5 km, Sobrevivência secreta CD 15 + DV do alvo, uma vez ao dia por alvo. Admite continuar paladino.
+
+Próximo — XXXIII-FA, ref-246 Kensai, arma juramentada.
