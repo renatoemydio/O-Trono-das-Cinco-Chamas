@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XIX-B** — Lâmina Arcana, quatro concessões de canalização.
+**Última entrega XIX-C** — Infiltrador Noturno, níveis 1–5.
 
-**Próxima entrega** — XIX-C, Infiltrador Noturno ref-5596 níveis 1–5, 06/46–47.
+**Próxima entrega** — XIX-D, ref-5596 níveis 6–10. PDF 06/46–47.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1089,3 +1089,9 @@ Próximo — XIX-B, conferir separadamente a canalização da Lâmina Arcana, 01
 01 PDF 69–70 ref-253. 4.1, 6.1 e 8.1 conformes nas cotas 3/4/5 diárias. U remete ao total sem representar a ação de movimento, a baixa da magia, uma única arma branca simultânea, a expiração em oito horas ou a descarga no próximo acerto. Resistência a magia e salvamento continuam aplicáveis. Mesmo área ou raio atinge só o alvo golpeado. 10.1 M não informa a segunda ação de movimento nem a ordem de resolução nem o custo de duas utilizações. IA de controle conjunto no retorno, operação manual. Contraprova normativa com cinco utilizações disponíveis permite duas duplas e uma simples, nunca três duplas. Aelar em Lâmina 1 não tem esse recurso. Não confundir com propriedade da arma ou suporte de varinha.
 
 Próximo — XIX-C, Infiltrador Noturno ref-5596 níveis 1–5, 06/46–47.
+
+### E1-02 • XIX-C • 28/12/2026
+
+06 PDF 46 tabela 2–9, texto 46–47. ref-5596. 1.1 NC, falta Encontrar Armadilhas. O sinal impresso da primeira parcela exige leitura do texto. 2.1 e 3.1 conformes nos nomes Postura firme, Infiltração, Fuga e Rastro invisível pessoal. 4.1 NC, preserva Detectar magia mas omite a abrangência em equipe, +1d6 e Sentir Armadilhas em equipe +2. A diferença tem efeito além da descrição. Sem dados, não fornece o valor ao leitor de requisito de XV. Aliado que flanqueia também recebe o dano adicional, cumulativo com outra fonte. 5.1 NC, a palavra conceder não identifica a ação de movimento nem o limite de uma por dia. A classificação é da completude dos nomes, sem novo cômputo nos 196 pares.
+
+Próximo — XIX-D, ref-5596 níveis 6–10. PDF 06/46–47.
