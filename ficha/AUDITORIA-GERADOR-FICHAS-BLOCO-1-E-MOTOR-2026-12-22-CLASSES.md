@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVII-B** — Bruxo, quatro graus e detecção.
+**Última entrega XXVII-C** — Bruxo, cinco patamares de redução.
 
-**Próxima entrega** — XXVII-C, bruxo, redução por ferro frio.
+**Próxima entrega** — XXVII-D, resistência demoníaca e energias.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1402,3 +1402,9 @@ Próximo — XXVII-B, bruxo, invocações e detectar magia.
 05 PDF 11–12. bruxo 1.2,6.1,11.2,16.1 conformes na liberação de mínima, menor, maior, sombria. Em cada novo grau posterior ao primeiro pode substituir uma anterior por outra de grau até o da substituída, além da aquisição. Não elevar a anterior ao grau recém-aberto por essa troca. P na administração do repertório conforme XV, não aplicar progressão automática de mago. 2.1 conforme na detecção à vontade pelo nível da classe, D em XV.
 
 Próximo — XXVII-C, bruxo, redução por ferro frio.
+
+### E1-02 • XXVII-C • 28/12/2026
+
+05 PDF 11–12 bruxo 3.2,7.2,11.3,15.1,19.1 conformes na redução de 1 a 5 superada por ferro frio. D em XV. Aplicar o patamar vigente, sem somar as linhas nem transferir a resistência a energia. A exceção de material distingue esta redução daquela do bárbaro.
+
+Próximo — XXVII-D, resistência demoníaca e energias.
