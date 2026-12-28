@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XVIII-C** — Bárbaro 9.1 a 12.2.
+**Última entrega XVIII-D** — Bárbaro 13.1 a 16.2.
 
-**Próxima entrega** — XVIII-D, bárbaro 13.1 a 16.2. PDF 02/24–25.
+**Próxima entrega** — XVIII-E, bárbaro 17.1 a 20.2. PDF 02/24–25.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1045,3 +1045,9 @@ Próximo — XVIII-C, bárbaro 9.1 a 12.2. PDF 02/24–25.
 02 PDF 24–25. 9.1 e 12.2 conformes em +3 e +4 contra armadilhas, substituem o valor da própria classe. 10.1 conforme em RD 2/— com ressalva de XVIII-B. 11.1 conforme para +6 For/Con e +3 moral Vontade, mantendo −2 CA. 12.1 conforme em quatro usos mas não conforme isoladamente nos valores, pois rule_for recupera o texto +4/+2 de 1.3. Aplicar a melhoria de 11.1 uma vez, sem somar estágios. Não inferir erro de cálculo a partir do conflito descritivo.
 
 Próximo — XVIII-D, bárbaro 13.1 a 16.2. PDF 02/24–25.
+
+### E1-02 • XVIII-D • 28/12/2026
+
+02 PDF 24–25. 13.1 e 16.1 conformes em RD 3/— e 4/— sob a mesma ressalva de XVIII-B. 14.1 conforme no bônus cumulativo de +4 contra magias de encantamento durante fúria. Com o +3 de moral de 11.1 são +7 nesse teste e só +3 fora desse gatilho durante fúria. 15.1 conforme em +5 contra armadilhas. 16.2 conforme na quinta utilização, NC nos modificadores do texto compartilhado conforme XVIII-C.
+
+Próximo — XVIII-E, bárbaro 17.1 a 20.2. PDF 02/24–25.
