@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-Y** — Magia Secreta.
+**Última entrega XXXIII-Z** — Maestria Elemental.
 
-**Próxima entrega** — XXXIII-Z, Maestria Elemental.
+**Próxima entrega** — XXXIII-AA, ref-5476 Escaramuça, níveis 1 a 9, PDF 06/10–12.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1876,3 +1876,9 @@ Próximo — XXXIII-Y, Magia Secreta.
 05 PDF 19–20 ref-4920 3.1/9.1/12.1/15.1/18.1. Patamares conformes com a exceção do 6º. NC de descrição. Escolha permanente em magia conhecida entre Aumentar Magia, Estender Magia, Magia Sem Gestos e Magia Silenciosa, sem elevar círculo ou exigir o talento. Uma mesma magia admite modificações diferentes. Ao tabu inicial soma-se um por segredo aprendido. Violação impede novas conjurações pelo restante do dia.
 
 Próximo — XXXIII-Z, Maestria Elemental.
+
+### E1-02 • XXXIII-Z • 28/12/2026
+
+05 PDF 19–20 ref-4920 6.1. Conforme na substituição de Magia Secreta. NC de descrição. Escolher terra, fogo, metal, água ou madeira. +2 no nível de conjurador efetivo para variáveis e testes das magias do grupo e +2 de competência nas resistências contra elas. Todos pertence aos cinco grupos e não multiplica o benefício. X–Z cobrem sete posições.
+
+Próximo — XXXIII-AA, ref-5476 Escaramuça, níveis 1 a 9, PDF 06/10–12.
