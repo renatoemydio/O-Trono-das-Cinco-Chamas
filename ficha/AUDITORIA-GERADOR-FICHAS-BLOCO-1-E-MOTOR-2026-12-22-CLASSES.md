@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-U** — Familiar do Adepto.
+**Última entrega XXXII-V** — Ataque Furtivo do Ladrão Arcano.
 
-**Próxima entrega** — XXXII-V, Ataque Furtivo do Ladrão Arcano.
+**Próxima entrega** — XXXII-W, Conciliação das posições ref- de XV.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1714,3 +1714,9 @@ Próximo — XXXII-U, Familiar do Adepto.
 03 PDF 111–112 ref-2383 2.1. A tabela e a remissão a mago ou feiticeiro confirmam a faculdade de invocar a partir do 2º nível. Aplicam-se os controles comuns de XXVI-E para custo, duração e perda. M em XV por gestão manual de familiar. A descrição não demonstra como o nível efetivo de adepto entra em combinações multiclasse.
 
 Próximo — XXXII-V, Ataque Furtivo do Ladrão Arcano.
+
+### E1-02 • XXXII-V • 28/12/2026
+
+06 PDF 15 ref-5488. Conforme nos 1/2/3/4/5d6 dos níveis 1/5/9/13/17, flanqueamento ou perda de Destreza, raio de 9 m e soma externa. 1.1/5.1/17.1 P, 9.1/13.1 genéricas com reconhecimento de requisito preservado. A descrição comum de 1.1 omite a troca opcional de 1d6 por Roubar Magia e a alternativa de toque por ação padrão com alvo disposto. A ocorrência composta não certifica as demais parcelas.
+
+Próximo — XXXII-W, Conciliação das posições ref- de XV.
