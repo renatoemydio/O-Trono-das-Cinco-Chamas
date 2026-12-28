@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DQ** — Defesa final do Dragão Púrpura.
+**Última entrega XXXIII-DR** — Cavaleiro Protetor, tática e porto seguro.
 
-**Próxima entrega** — XXXIII-DR, Cavaleiro Protetor, tática e porto seguro.
+**Próxima entrega** — XXXIII-DS, Esforço extra e talentos.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2452,3 +2452,9 @@ Próximo — XXXIII-DQ, Defesa final do Dragão Púrpura.
 01 PDF 37–39 ref-122. NC IX 5.1. Uma vez ao dia, aliados em 3 m recebem 2d10 PV temporários. A prosa indica nível do personagem mais modificador de Carisma como quantidade e duração em rodadas. Exemplo de Ardalis nível total 10, classe 5 e Carisma 15 usa sete aliados e ação padrão. DN para diferença 12 versus 7, sem aplicar o exemplo como correção.
 
 Próximo — XXXIII-DR, Cavaleiro Protetor, tática e porto seguro.
+
+### E1-02 • XXXIII-DR • 28/12/2026
+
+01 PDF 40–41 ref-130. NC IX 1.1/4.1/7.1/10.1. No início de turno transfere até 2/3/4/5 da própria CA a aliado a 1,5 m com menos DV ou níveis. Porto Seguro confere moral +4 contra medo aos aliados a 3 m, suspenso por inconsciência, imobilização ou outro desamparo.
+
+Próximo — XXXIII-DS, Esforço extra e talentos.
