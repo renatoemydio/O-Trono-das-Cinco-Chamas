@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CM** — Efeitos e restrições do frenesi.
+**Última entrega XXXIII-CN** — Duro de Matar e Trespassar Supremo.
 
-**Próxima entrega** — XXXIII-CN, Duro de Matar e Trespassar Supremo.
+**Próxima entrega** — XXXIII-CO, Frenesi imortal e incansável.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2272,3 +2272,9 @@ Próximo — XXXIII-CM, Efeitos e restrições do frenesi.
 01 PDF 22–24, ref-54. NC descritiva IX. 1.1/8.1. Força +6, substituída por +10 no 8º. Um ataque extra no maior bônus no ataque total, sem acumular com velocidade ou equivalentes. CA −4 e 2 de contusão por rodada. Veda paciência ou concentração, perícias de Carisma, Destreza e Inteligência salvo Intimidação, magia, poção, ativação de itens mágicos e pergaminhos, Especialização em Combate, criação de itens e metamágicos. Permite inspirar frenesi. Emprega melhores recursos contra adversários e, esgotados, ataca a criatura mais próxima mesmo amiga, sorteando empates.
 
 Próximo — XXXIII-CN, Duro de Matar e Trespassar Supremo.
+
+### E1-02 • XXXIII-CN • 28/12/2026
+
+01 PDF 22–24, ref-54. NC descritiva IX. 1.1/2.1. Talento adicional mesmo sem requisitos. No 2º admite passo de 1,5 m entre ataques de Trespassar ou Trespassar Maior, apenas um por rodada e vedado se já percorreu ao menos 1,5 m.
+
+Próximo — XXXIII-CO, Frenesi imortal e incansável.
