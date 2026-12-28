@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000008",
+  "cause": "SES-000008-CP3-LOTE-03",
+  "author": "Mestre",
+  "authorization": {
+    "reference": "historico/SES-000008/cp3/aceites/lote-03-autorizacao.json",
+    "approved_by": "renatoemydio"
+  },
+  "expected_commit": "a5bc825d6a11707f19d79f915321f694d0eed0c4",
+  "cp2": {
+    "approved_commit": "28c83925f6f2b8ba617942fe4fbc83b478899a9d",
+    "approval_reference": "historico/SES-000008/cp3/aceites/cp2.json",
+    "source_path": "historico/SES-000008/transcricoes/cp1-01/original.md",
+    "source_sha256": "97167c93e24068b5548d0593b91c940f57312a5530e156ba6f1a01cf1344b357",
+    "index_path": "historico/SES-000008/transcricoes/cp1-01/indice-cp2.json",
+    "index_sha256": "6d7621ff993143df89f980a2ab653555a0e958c19774418d2737deb55129a55a"
+  },
+  "lot": {
+    "number": 3,
+    "kind": "analysis",
+    "start": 31,
+    "end": 45,
+    "previous_approval": "historico/SES-000008/cp3/aceites/lote-02-aceite.json"
+  },
+  "coverage": [
+    {
+      "position": 31,
+      "t": "T-002646",
+      "disposition": "occurrence",
+      "reason": "Avaliação do reconhecimento; Conversa sobre frutas; Refeição e convívio; Organização das vigias"
+    },
+    {
+      "position": 32,
+      "t": "T-002647",
+      "disposition": "occurrence",
+      "reason": "Conversa sobre frutas; Refeição e convívio; Organização das vigias; Informação sobre magias armazenadas"
+    },
+    {
+      "position": 33,
+      "t": "T-002648",
+      "disposition": "occurrence",
+      "reason": "Confirmação do jogador sobre ficha e magias"
+    },
+    {
+      "position": 34,
+      "t": "T-002649",
+      "disposition": "occurrence",
+      "reason": "Confirmação do jogador sobre ficha e magias"
+    },
+    {
+      "position": 35,
+      "t": "T-002650",
+      "disposition": "occurrence",
+      "reason": "Organização das vigias; Turno de vigia e repouso de Aelar"
+    },
+    {
+      "position": 36,
+      "t": "T-002651",
+      "disposition": "occurrence",
+      "reason": "Organização das vigias; Turno de vigia e repouso de Aelar"
+    },
+    {
+      "position": 37,
+      "t": "T-002652",
+      "disposition": "no_occurrence",
+      "reason": "Comando de retomada ou resposta operacional, sem novo fato ficcional independente."
+    },
+    {
+      "position": 38,
+      "t": "T-002653",
+      "disposition": "no_occurrence",
+      "reason": "Comando de retomada ou resposta operacional, sem novo fato ficcional independente."
+    },
+    {
+      "position": 39,
+      "t": "T-002654",
+      "disposition": "no_occurrence",
+      "reason": "Comando de retomada ou resposta operacional, sem novo fato ficcional independente."
+    },
+    {
+      "position": 40,
+      "t": "T-002655",
+      "disposition": "occurrence",
+      "reason": "Primeira hora da madrugada"
+    },
+    {
+      "position": 41,
+      "t": "T-002656",
+      "disposition": "no_occurrence",
+      "reason": "Comando de retomada ou resposta operacional, sem novo fato ficcional independente."
+    },
+    {
+      "position": 42,
+      "t": "T-002657",
+      "disposition": "occurrence",
+      "reason": "Conclusão da vigília noturna; Preparativos matinais"
+    },
+    {
+      "position": 43,
+      "t": "T-002658",
+      "disposition": "occurrence",
+      "reason": "Retomada da viagem"
+    },
+    {
+      "position": 44,
+      "t": "T-002659",
+      "disposition": "occurrence",
+      "reason": "Retomada da viagem; Quatro horas de viagem; Carroça avistada"
+    },
+    {
+      "position": 45,
+      "t": "T-002660",
+      "disposition": "occurrence",
+      "reason": "Proposta de almoço junto à carroça"
+    }
+  ],
+  "occurrences": [
+    {
+      "key": "s8-l3-seguranca",
+      "title": "Avaliação do reconhecimento",
+      "category": "relato",
+      "epistemic_state": "relato registrado; não verificação mecânica independente",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV",
+      "location": "Acampamento nas colinas ao norte de Ninho Verde",
+      "description": "Comunica ao grupo que não encontrou nada e considera o local seguro; avaliação, não garantia.",
+      "cause": "Conclusão do reconhecimento",
+      "evidence": [
+        "T-002646"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-frutas",
+      "title": "Conversa sobre frutas",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar, Tae, Thilvara e Thorek",
+      "time": "23 de Nightal de 1372 CV",
+      "location": "Acampamento nas colinas ao norte de Ninho Verde",
+      "description": "Aelar pergunta em tom brincalhão por laranjas e figos; Thilvara e Tae respondem sobre a estação, Thorek prefere refeição quente.",
+      "cause": "Convívio no acampamento",
+      "evidence": [
+        "T-002646",
+        "T-002647"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-jantar",
+      "title": "Refeição e convívio",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "23 de Nightal de 1372 CV",
+      "location": "Acampamento nas colinas ao norte de Ninho Verde",
+      "description": "Aelar prepara a refeição e os quatro conversam junto à fogueira.",
+      "cause": "Acampamento montado",
+      "evidence": [
+        "T-002646",
+        "T-002647"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-vigia",
+      "title": "Organização das vigias",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Thorek",
+      "time": "23 de Nightal de 1372 CV",
+      "location": "Acampamento nas colinas ao norte de Ninho Verde",
+      "description": "Aelar delega a organização; Thorek assume e organiza turnos para preservar repouso dos conjuradores.",
+      "cause": "Preparação noturna",
+      "evidence": [
+        "T-002646",
+        "T-002647",
+        "T-002650",
+        "T-002651"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-espadas",
+      "title": "Informação sobre magias armazenadas",
+      "category": "relato",
+      "epistemic_state": "relato registrado; não verificação mecânica independente",
+      "agent": "Mestre",
+      "time": "23 de Nightal de 1372 CV",
+      "location": "Acampamento nas colinas ao norte de Ninho Verde",
+      "description": "Mestre relata espada primária descarregada no combate contra Zeth e secundária com Mísseis Mágicos no nível de conjurador 7; ocupação das pedras não confirmada. Não constitui verificação atual da ficha.",
+      "cause": "Conferência histórica narrada",
+      "evidence": [
+        "T-002647"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-ficha",
+      "title": "Confirmação do jogador sobre ficha e magias",
+      "category": "relato",
+      "epistemic_state": "relato registrado; não verificação mecânica independente",
+      "agent": "Aelar (jogador)",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Acampamento nas colinas ao norte de Ninho Verde",
+      "description": "Jogador confirma ficha atualizada e magias preparadas; Mestre aceita sem alteração adicional ou consumo de espaços.",
+      "cause": "Preparação para o amanhecer",
+      "evidence": [
+        "T-002648",
+        "T-002649"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-repouso",
+      "title": "Turno de vigia e repouso de Aelar",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Aelar",
+      "time": "23 de Nightal de 1372 CV",
+      "location": "Acampamento nas colinas ao norte de Ninho Verde",
+      "description": "Aelar declara e Mestre confirma cumprimento de seu turno e repouso restante; resolução da madrugada ainda pendente nesse ponto.",
+      "cause": "Organização de Thorek",
+      "evidence": [
+        "T-002650",
+        "T-002651"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-madrugada",
+      "title": "Primeira hora da madrugada",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Acampamento nas colinas ao norte de Ninho Verde",
+      "description": "Vigília prossegue, grifos repousam; nenhuma perturbação perceptível na primeira hora.",
+      "cause": "Vigília organizada",
+      "evidence": [
+        "T-002655"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-noite",
+      "title": "Conclusão da vigília noturna",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Acampamento nas colinas ao norte de Ninho Verde",
+      "description": "Madrugada e turnos transcorrem sem incidentes narrados.",
+      "cause": "Resolução noturna",
+      "evidence": [
+        "T-002657"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-amanhecer",
+      "title": "Preparativos matinais",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Acampamento nas colinas ao norte de Ninho Verde",
+      "description": "Thorek reacende fogueira, Tae e Thilvara organizam pertences; desjejum, preparação narrada das magias e desmontagem do acampamento; quatro grifos prontos às 8h.",
+      "cause": "Fim da vigília",
+      "evidence": [
+        "T-002657"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-partida",
+      "title": "Retomada da viagem",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Após decisão de seguir, quatro grifos levantam voo rumo sul a Ninho Verde.",
+      "cause": "Preparativos concluídos",
+      "evidence": [
+        "T-002658",
+        "T-002659"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-trajeto",
+      "title": "Quatro horas de viagem",
+      "category": "fato",
+      "epistemic_state": "confirmado na transcrição",
+      "agent": "Grupo",
+      "time": "24 de Nightal de 1372 CV, aproximadamente 12h",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Viagem sem incidentes relevantes até aproximadamente meio-dia, 48 km desde o acampamento.",
+      "cause": "Retomada da viagem",
+      "evidence": [
+        "T-002659"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-carroca",
+      "title": "Carroça avistada",
+      "category": "percepcao",
+      "epistemic_state": "percepção narrada, limitada aos sentidos",
+      "agent": "Aelar e Thorek",
+      "time": "24 de Nightal de 1372 CV, aproximadamente 12h",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Aelar avista carroça com lona solta e dois homens tentando contê-la, sem ataque aparente; Thorek observa e mantém curso.",
+      "cause": "Observação durante voo",
+      "evidence": [
+        "T-002659"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s8-l3-almoco",
+      "title": "Proposta de almoço junto à carroça",
+      "category": "intencao",
+      "epistemic_state": "proposta expressa, sem resolução",
+      "agent": "Aelar",
+      "time": "24 de Nightal de 1372 CV, aproximadamente 12h",
+      "location": "Trajeto aéreo para Ninho Verde",
+      "description": "Aelar propõe ao grupo descer perto da carroça e almoçar com os homens; resposta e pouso ainda não estabelecidos.",
+      "cause": "Carroça avistada",
+      "evidence": [
+        "T-002660"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    }
+  ],
+  "candidates": [
+    {
+      "key": "s8-l3-armazenamento",
+      "status": "open",
+      "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+      "evidence": [
+        "T-002647",
+        "T-002648",
+        "T-002649"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s8-l3-almoco",
+      "status": "open",
+      "description": "Proposta de pouso e almoço junto à carroça aguarda resposta e resolução.",
+      "evidence": [
+        "T-002660"
+      ],
+      "resolution": null
+    }
+  ]
+}
