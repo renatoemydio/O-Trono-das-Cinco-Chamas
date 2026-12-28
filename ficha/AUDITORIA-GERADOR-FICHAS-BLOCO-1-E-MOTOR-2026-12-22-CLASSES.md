@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CC** — Teste de bravura.
+**Última entrega XXXIII-CD** — Chamado à batalha e desafio intimidante.
 
-**Próxima entrega** — XXXIII-CD, Chamado à batalha e desafio intimidante.
+**Próxima entrega** — XXXIII-CE, Lealdade e sobrevivência.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2212,3 +2212,9 @@ Próximo — XXXIII-CC, Teste de bravura.
 16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 4.1. Ação rápida e um uso. Inimigos a até 30 m com linha de visão e de efeito e requisitos de CB. Vontade CD 10 + metade do nível da classe + modificador de Carisma. Falha obriga a priorizar o cavaleiro por 5 + bônus de Carisma rodadas, inclusive em áreas. Se o movimento provocar ataque de oportunidade, permite ataque à distância ou contra ameaçados. Ataque de terceiro encerra para aquele alvo. Uma tentativa por criatura ao dia mesmo com sucesso. Se um compelido derrubar o cavaleiro a 0 PV ou menos, ganha um uso até o dia seguinte, no máximo um por dia.
 
 Próximo — XXXIII-CD, Chamado à batalha e desafio intimidante.
+
+### E1-02 • XXXIII-CD • 28/12/2026
+
+16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 8.1/12.1. Cada opção usa ação rápida e um desafio. No 8º, aliado repete resistência contra medo com bônus de Carisma do cavaleiro e recebe o resultado normal do sucesso. No 12º, todas as criaturas a até 30 m com ND inferior ao corte de CB, Inteligência ≥5, audição do desafio e domínio ou compreensão de uma língua testam Vontade pela CD de CC. Falha deixa abalado, sem duração explícita no trecho. Uma tentativa por alvo ao dia independentemente do resultado.
+
+Próximo — XXXIII-CE, Lealdade e sobrevivência.
