@@ -833,3 +833,30 @@ Próximo lote — reconciliação final dos conjuntos, causas e ressalvas.
 |ref-9905|C|C|C|C|C|C|C|NA|NC|NA|NA|NA|NA|NA|
 
 Próximo lote — verificar a integridade das contagens contra esta gravação e registrar o parecer no documento central, com indicação de quaisquer requisitos ainda sem conclusão.
+
+### E1-02 • lote XII • r100 • 27/12
+
+A releitura da matriz XI em main confirmou 177 IDs distintos, 14 controles por linha, totais idênticos. Este complemento não altera aquela unidade. Prefixo ref-, mesmas páginas de entrada da matriz e adjacentes, com os ajustes do lote V. Leitura de blocos de ingresso por rótulos normalizados e conferência dirigida nas fontes, especialmente 10. Índice mínimo das condições identificadas. A ausência de uma letra não prova dispensa. R raça ou condição racial, A tendência, G região, D religião ou domínio, F sexo, B ataque base, V resistência, S perícias, T talentos, M magia, X condição especial. Não substituir a redação do livro pelo índice.
+
+- 45 BST · 54 ABT · 62 RBST · 76 RBST · 84 ABX · 100 BST · 106 ABST · 118 ABSMX · 122 ABSTX · 130 BST
+- 140 RABSTX · 148 ABSTX · 157 BST · 172 ABST · 177 BST · 185 BS · 195 BTX · 200 RBST · 212 ABSTX · 216 BTX
+- 230 BST · 232 ABST · 246 ABSTX · 253 BSTMX · 264 STX · 271 ABTMX · 278 BSTX · 281 BST · 288 STX · 300 SM
+- 310 RBX · 319 ABST · 321 RABTX · 328 ABTX · 331 RBSTX · 348 RBSTM · 4928 ASMX · 4939 SMX · 4942 BSTX · 4957 BSTMX
+- 4969 ASM · 4977 SM · 4987 ASTMX · 5007 STM · 5013 SMX · 5019 STM · 5027 STMX · 5031 ASTM · 5038 STX · 5043 ASTM
+- 5056 STX · 5070 STM · 5076 STMX · 5088 SM · 5094 ASTMX · 5524 ASX · 5530 BST · 5549 STX · 5558 BSTX · 5565 ST
+- 5583 STX · 5592 ABST · 5596 STX · 5606 ABSTX · 5615 SX · 5618 SX · 5624 ASMX · 5629 RSTM · 5638 ASTX · 5647 ST
+- 5658 ST · 5663 TX · 5673 ASTX · 5679 RAST · 5683 ABSTX · 5693 BSTX · 5696 AST · 5709 BST · 5714 BT · 5718 ABST
+- 5728 SM · 6056 SMX · 6065 ABX · 6071 ABST · 6078 BSTMX · 6091 ASTM · 6099 ASTM · 6108 AST · 6122 ASMX · 6129 ASTMX
+- 6140 SM · 6144 ABSTM · 6148 ASMX · 6162 ABSMX · 6167 ABST · 6172 STM · 6183 RSMX · 6192 ABSTX · 6201 STM · 6213 ASTX
+- 6223 ABSX · 6226 DTX · 6233 ASMX · 6237 ASTMX · 6244 BST · 7861 ASTM · 7863 STD · 7864 ASTX · 7865 GBST · 7866 BSTD
+- 7867 AGBSTX · 7868 STM · 7869 STMD · 7870 SMD · 7871 STMX · 7873 ASMX · 7874 GBSTM · 7875 AFGSTMDX · 7877 STX · 7878 RGBSTMDX
+- 7879 ASVX · 7880 AGSTMD · 7881 ASTMD · 8168 STX · 8174 RSTD · 8177 ASTDX · 8178 AST · 8179 FSTMDX · 8181 STX · 8182 RFSTMD
+
+**Resultado comum demonstrado no esquema e em execução.** Os 130 vetores requirements contêm exclusivamente 130 confirmation, 56 bba e seis skill. As condições específicas de R/A/G/D/F/V/T/M presentes nesses blocos não têm teste individual em requirement_state para esses IDs. IA na via automática, administração por declaração. S também manual exceto as seis verificações dos IDs 45 e 5007. X de natureza narrativa depende de confirmação humana, NA inferência automática de acontecimentos. Não marcar como defeito exigir essa declaração. B conforme controles do lote VII com ressalva de 5558. Não confundir o estado inicial de disponibilidade com a decisão de ingresso.
+
+- 01 62 halfling, 76 e 348 elfo ou meio-elfo, 140 humano, 200 gnomo, 321 orc ou meio-orc, 331 anão. 310/84 diz qualquer raça e remete à capacidade especial, não é filtro racial fechado. 06 5629 gnomo, 5679 anão. 07 6183 elfo ou meio-elfo.
+- 05/43 5013 exige ingresso no sindicato, admite desligamento posterior sem perda. 07 6056 contato com divindade ou representante, 6071 tendência do patrono, 6078 domínio, 6122 sanção da igreja, 6129 culto da ordem, 6148 igreja ou ordem leal e boa, 6192 missão, 6226 Talos, 6237 Sol e devoção, 6244 arma da divindade. Diferenciar filiação de posse de talento ou domínio.
+- 10 PDF 49–79. 7863/66/69/70 exigem correspondência religiosa. 7864 patrocínio. 7865 Shaar. 7867 alternativa regional já registrada. 7871 veda Abjuração proibida. 7873 aceitação pela guarda. 7874 Evereska. 7875 mulher de Rashemen, LB/LN/NB, patronato de Chauntea, Mielikki ou Mystra e condições de organização. 7877 filiação. 7878 anão, Espinha do Mundo, Moradin, vínculo com a ordem e magia divina de 2º. 7879 Vontade base +5 e iniciação. 7880 Mulhorand, LB e Sol. 7881 bom e Lathander.
+- 10/176–190. 8168 condição psíquica. 8174 licantropo, Controlar Forma específico dos afligidos e Malar. 8177 LB, Ilmater e sacrifício. 8178 CB e votos. 8179 mulher, Loviatar e duas magias divinas específicas. 8181 votos e inimigo predileto qualificado. 8182 drow mulher, Kiaransalee e conjuração em duas tradições. LD somente para a definição integral de requisitos remetidos a Psionics Handbook, Book of Exalted Deeds e Book of Vile Darkness sem correspondente no acervo das 16 fontes. A exigência nominal continua verificável. Não importar nem adotar esses livros.
+
+Próximo registro — parecer de alcance no central. Nenhuma correção de ficha ou aplicativo.
