@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXI-A** — Especializações das 177 classes e 1.941 entradas de perícia.
+**Última entrega XXI-B** — Multiclasse e variantes de planos.
 
-**Próxima entrega** — XXI-B, verificar o custo e o teto multiclasse de ref-45 e os aliases de planos.
+**Próxima entrega** — XXI-C, conferir correspondência das 68 concessões nominais de armas das classes básicas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1157,3 +1157,11 @@ Controle diferencial de representação, não nova contagem de perícias. Execu�
 Com nome Conhecimento e especialização separada, onze entradas por perfil (dez famílias e duas grafias dos planos). Das 177 identidades, 123 aceitam tudo, 40 nenhuma e 14 selecionam. Não equiparar as 123 aos 86 falsos positivos já demonstrados. Identificação exata pelos nomes da coluna de perícias da matriz inicial. Conhecimento sem especialização e curingas aceitam todas, ausência da família rejeita todas. Os 14 seletivos são clerigo, druida, feiticeiro, ladino, monge, paladino, ranger, bruxo, blackguard, horizon-walker, eldritch-knight, hierophant, thaumaturgist e mystic-theurge. O conjunto aceito corresponde às especializações literais do cadastro quando o campo é separado, com ressalva de XXI-B. Sem substituir a análise de domínio de XVI.
 
 Próximo — XXI-B, verificar o custo e o teto multiclasse de ref-45 e os aliases de planos.
+
+### E1-02 • XXI-B • 28/12/2026
+
+01/20 ref-45, 02/30 clérigo, 03/197 taumaturgista, 05/11–13 bruxo. Mesmo ensaio de XXI-A com sete DV e zero graduações. Conhecimento (os planos) com campo separado em ref-45 dá custo 1, teto 10, NC porque só arcano consta no livro. Escolhendo Guerreiro com ref-45 anterior, custo 2 e teto 10. Guerreiro sem ref-45 devolve 2 e 5. O falso positivo persiste no teto mesmo quando não reduz o custo. São máximos teóricos, não saldo disponível.
+
+NC de interoperabilidade. No clérigo e thaumaturgist, planos custa 1 e os planos 2 se a especialização estiver separada. Com nome completo ambos custam 1. No bruxo ocorre 2 e 1 respectivamente nos dois formatos. SKILL_ALIASES reconhece a variante em sentido único e só para o nome base. Não concluir que todas as fichas usem a grafia desfavorável.
+
+Próximo — XXI-C, conferir correspondência das 68 concessões nominais de armas das classes básicas.
