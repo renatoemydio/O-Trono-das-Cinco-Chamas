@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DV** — Cavaleiro de Thay, horrores e favor.
+**Última entrega XXXIII-DW** — Defensor e talento de guerreiro.
 
-**Próxima entrega** — XXXIII-DW, Defensor e talento de guerreiro.
+**Próxima entrega** — XXXIII-DX, Defesa final e campeão do zulkir.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2482,3 +2482,9 @@ Próximo — XXXIII-DV, Cavaleiro de Thay, horrores e favor.
 01 PDF 42–43 ref-140. NC IX 1.1/4.1. Usar Escudo de Corpo. Moral contra medo e feitiços +2/+1, depois +4/+2, salvo contra ataques de Magos Vermelhos. Tatuagem concede resistência +2 em Reflexos, falha automática contra ação mental de Mago Vermelho e, visível, moral +2 em Intimidação.
 
 Próximo — XXXIII-DW, Defensor e talento de guerreiro.
+
+### E1-02 • XXXIII-DW • 28/12/2026
+
+01 PDF 42–43 ref-140. NC IX 2.1/3.1. Moral +2 em ataque e dano contra quem atacar o próprio cavaleiro ou um Mago Vermelho. Talento adicional da lista de guerreiro exclui Especialização em Arma.
+
+Próximo — XXXIII-DX, Defesa final e campeão do zulkir.
