@@ -1671,3 +1671,20 @@ Leitura autorizada seq. 283. Guerreiro 1/Mago 6/Lâmina Arcana 1. BBA atual 5, d
 **Parecer.** Encerradas a leitura das 45 tabelas e a investigação dos controles delimitados na matriz XI. As falhas demonstradas podem ser encaminhadas como diagnóstico sem correção prévia. Não há certificação integral de cada combinação de requisitos. Permanecem sem classificação exaustiva a equivalência de cada texto das 413 descrições com todos os efeitos independentes, a integralidade das listas de perícias e proficiências fora das verificações identificadas, as condições de perda e recuperação por ex-membros e as exceções de talentos e de troca de conhecidas fora dos testes enumerados. O índice XII é mínimo, não transcrição integral de cláusulas. Essas pendências são análise restante, não limitação de fontes nem requisito de implementação. E1-02 permanece aberta apenas para o complemento de cobertura. Não executar E1-03 ou Etapa 2 por este registro.
 
 Recibos relidos na ordem — 7fb94f7, 7682306, 487819a, 5bdc455, c2fc58d, c022060, 8081a11, f9ee970, c53452d, c816f57, dfa784f e b4e92cf. O recibo do parecer é o commit desta seção.
+
+## 52. E1-02 — Parecer consolidado em 28/12/2026
+
+Complementa §51, preserva a base operacional de §51.1 e substitui o estado de cobertura de §51.3 nos controles abaixo. Referência documental inicial 64c3723703b0b3cbb75cd70e3f8cf543644f31fa. Recibos do anexo CLASSES relidos integralmente após gravação.
+
+|Lote|Commit|Resultado delimitado|
+|---|---|---|
+|XIII|44c17c2f713d0af1abb1927dc38333bbc0c547b4|Teto do personagem separado do teto da classe. As 39 classes curtas não justificam extensão automática.|
+|XIV|a3beb9852039954c144dbab7bf6f78ba86a8b54e|1.062 consultas de proteção, ex-membros, adicionais e janelas de substituição. As 876 indeterminações de prestígio demonstram perda do campo no bloco projetado. Não são 876 proibições.|
+|XV|ac0b36509b1e0a80b43a756b15ab85c195ac3afa|413 ocorrências em 48 perfis com descrição específica ou comum. 21 com rota funcional identificada, 160 parciais, 221 descritivas no recorte e 11 de gestão manual. As 927 genéricas integram as 1.340 registradas.|
+|XVI|af69652608c3cfea8cac52621310bf559ba485b8|Famílias de perícias e exceções, domínio do clérigo, Ladino Mental, Ladrão Infiltrador, Trapaceiro Arcano e Arqueiro Arcano. Imagens de 10/177 e 03/185,200 conferidas diretamente.|
+
+**Parecer diagnóstico.** Encerrada a investigação estrutural das 177 identidades e 1.884 posições ordinárias, incluindo o saldo das 45 tabelas. Mantêm-se as prioridades e quantidades de §51, com os acréscimos acima. Para triagem, tratar primeiro admissão e retorno, canais de conjuração e concessões que afetam a ficha corrente. Em seguida, separar dados ausentes de dados ignorados pela projeção, corrigibilidade editorial e escolhas humanas. A apuração do teto épico independe de haver personagem em progressão épica. Nenhuma prescrição de alteração nesta etapa.
+
+Não há contagem global de defeitos por soma dos lotes. O quadro XI classifica 2.478 controles e não absorve as verificações adicionais. Os índices XV e XVI não autorizam declarar integralmente conforme uma classe. A ressalva de cobertura remanescente diz respeito à comparação semântica de cada efeito independente das descrições e dos textos genéricos, às especializações e equivalências individuais de armas e às exceções de combinação fora das rotas demonstradas. São verificações não esgotadas, sem imputar falta aos livros. Portanto o encerramento é válido para o diagnóstico estrutural e os requisitos individualizados nas evidências. O encerramento irrestrito de cada requisito solicitado permanece pendente dessas verificações, independentemente de qualquer correção do produto.
+
+Próximo recorte ainda em E1-02 se retomada a cobertura residual — decompor efeitos independentes por ID e posição de XV e das 927 genéricas, cruzar exceções de XVI sem reabrir controles válidos. Preservar §51.3 para Aelar e não aplicar a simulação. Sem lançamento, alteração mecânica, Etapa 2 ou E1-03.
