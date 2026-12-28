@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BA** — Seguir o Guia e Magia do Guia.
+**Última entrega XXXIII-BB** — Guerreiro Fantasma e Forma de Espírito.
 
-**Próxima entrega** — XXXIII-BB, Guerreiro Fantasma e Forma de Espírito.
+**Próxima entrega** — XXXIII-BC, Religar Espírito e Exorcismo.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2044,3 +2044,9 @@ Próximo — XXXIII-BA, Seguir o Guia e Magia do Guia.
 07 PDF 19 e 21 ref-6036 5.1 admite uma nova tentativa na rodada seguinte após falha contra encantamento, mesma CD. NC adicional no 10º, tabela e parágrafo concedem Magia do Guia, sem chave 10 em features. Ação livre transfere concentração de um único efeito ao guia com modificador do xamã, sem teste pelo dano sofrido pelo xamã. Não inventar posição em IX.
 
 Próximo — XXXIII-BB, Guerreiro Fantasma e Forma de Espírito.
+
+### E1-02 • XXXIII-BB • 28/12/2026
+
+07 PDF 19 e 21 ref-6036 6.1/9.1/15.1/20.1. Toque espectral na arma enquanto empunhada e CA normal contra incorpóreos. Forma com 1/2/3 usos diários conformes. NC de descrição. Ação padrão, um minuto incorpóreo, perde bônus natural e de armadura, deflexão por Carisma mínimo +1, toque com Destreza por 1d6 contra corpóreos, mágico para RD.
+
+Próximo — XXXIII-BC, Religar Espírito e Exorcismo.
