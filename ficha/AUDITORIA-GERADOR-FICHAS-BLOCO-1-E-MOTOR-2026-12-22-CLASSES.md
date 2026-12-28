@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CF** — Combate Montado e bloqueio.
+**Última entrega XXXIII-CG** — Baluarte e defensor vigilante.
 
-**Próxima entrega** — XXXIII-CG, Baluarte e defensor vigilante.
+**Próxima entrega** — XXXIII-CH, Domínio de armadura.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2230,3 +2230,9 @@ Próximo — XXXIII-CF, Combate Montado e bloqueio.
 16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 2.1/11.1/20.1. Combate Montado é talento adicional fixo do 2º. Durante sua ação, designa um oponente. Somente contra ele aumenta o bônus de escudo na classe de armadura em +1/+2/+3. Patamares conferem, sem bônus geral.
 
 Próximo — XXXIII-CG, Baluarte e defensor vigilante.
+
+### E1-02 • XXXIII-CG • 28/12/2026
+
+16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 3.1/5.1. Oponente que começa o turno na área ameaçada trata todas as casas ameaçadas como terreno difícil. Para atravessar essa área ou o espaço do cavaleiro evitando seus ataques de oportunidade, acrescentar o nível da classe à dificuldade de Acrobacia.
+
+Próximo — XXXIII-CH, Domínio de armadura.
