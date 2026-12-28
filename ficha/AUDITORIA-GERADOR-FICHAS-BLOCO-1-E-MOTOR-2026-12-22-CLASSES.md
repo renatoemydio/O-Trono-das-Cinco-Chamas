@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-BD** — Enfraquecer Espíritos.
+**Última entrega XXXIII-BE** — Viagem e Predileto dos Espíritos.
 
-**Próxima entrega** — XXXIII-BE, Viagem e Predileto dos Espíritos.
+**Próxima entrega** — XXXIII-BF, Espírito que Anda.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2062,3 +2062,9 @@ Próximo — XXXIII-BD, Enfraquecer Espíritos.
 07 PDF 19 e 22 ref-6036 16.1. NC de descrição. Converter 3d6 de Disciplinar por rodada de enfraquecimento. Vontade bem-sucedida evita enfraquecimento e reduz dano à metade. Perda de resistência à magia e RD vencível por magia, prata, ferro frio ou tendência, preservando adamante e RD sem superação. Incorpóreos também perdem imunidade a ataques mundanos, chance de ignorar dano corpóreo e passagem por objetos.
 
 Próximo — XXXIII-BE, Viagem e Predileto dos Espíritos.
+
+### E1-02 • XXXIII-BE • 28/12/2026
+
+07 PDF 19 e 22 ref-6036 17.1/19.1. NC de descrição. Viagem diária via Plano dos Espíritos como andar nas sombras sem exigir sombra, apenas xamã e equipamento. Predileto requer oito horas e 1.000 XP por ritual. Cura completa imediata no nível da classe ao atingir 0 PV ou menos ou atributo zero, inclusive golpe letal. Uma descarga, sem reativação automática.
+
+Próximo — XXXIII-BF, Espírito que Anda.
