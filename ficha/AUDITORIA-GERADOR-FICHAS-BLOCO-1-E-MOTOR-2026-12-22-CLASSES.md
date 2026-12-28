@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-EV** — Disparo adjacente, talentos e extensão.
+**Última entrega XXXIII-EW** — Justiciar, custódia e exaurir.
 
-**Próxima entrega** — XXXIII-EW, Justiciar, custódia e exaurir.
+**Próxima entrega** — XXXIII-EX, Ataque incapacitante e manha urbana.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2638,3 +2638,9 @@ Próximo — XXXIII-EV, Disparo adjacente, talentos e extensão.
 01 PDF 62–63 ref-230. NC IX 2.1/4.1/6.1/10.1. Arco não provoca mesmo em área ameaçada. Foco em Arma Maior para mesmo arco dispensa guerreiro 8. Pontaria Aguçada sem requisitos. Extensão para 18 m vale também para furtivo à distância.
 
 Próximo — XXXIII-EW, Justiciar, custódia e exaurir.
+
+### E1-02 • XXXIII-EW • 28/12/2026
+
+01 PDF 63–65 ref-232. NC IX 1.1/4.1/7.1/10.1. Arma branca pode causar contusão sem −4. Nessa modalidade, flanco ou perda de Destreza na CA mesmo sem bônus acrescenta 1d6 a 4d6 de contusão sem multiplicar em crítico. Exige vivo de anatomia discernível, sem camuflagem nem imunidade à contusão.
+
+Próximo — XXXIII-EX, Ataque incapacitante e manha urbana.
