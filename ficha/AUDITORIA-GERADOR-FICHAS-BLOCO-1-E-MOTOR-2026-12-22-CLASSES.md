@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-F** — Ladino, quatro incrementos superiores de armadilhas.
+**Última entrega XXII-G** — Ladino, quatro oportunidades de escolha.
 
-**Próxima entrega** — XXII-G, escolhas de ladino 10/13/16/19, PDF 02/41.
+**Próxima entrega** — XXII-H, ref-264 ataque furtivo condicionado e Trapaceiro Arcano improvisado.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1216,3 +1216,9 @@ Próximo — XXII-F, conferir Sentir Armadilhas 9,12,15,18.
 02/40–41 ladino 9.2,12.1,15.2,18.1 conformes em +3, +4, +5 e +6. Relevante à multiclasse. Ladino 9 e bárbaro 6 somam +3 e +2 contra armadilhas, não a série acumulada de todos os registros nem um bônus permanente em toda CA. D em XV.
 
 Próximo — XXII-G, escolhas de ladino 10/13/16/19, PDF 02/41.
+
+### E1-02 • XXII-G • 28/12/2026
+
+02/41 ladino 10.1,13.2,16.1,19.2 conformes no calendário e na disjunção entre habilidade especial e talento. P em XV. O texto específico remete à lista, não discrimina Ataque Incapacitante, Amortecer Impacto, Evasão Aprimorada, Oportunismo, Maestria em Perícia e Mente Escorregadia. A aquisição de uma opção não comprova as outras. Não contar o talento alternativo como quinto benefício.
+
+Próximo — XXII-H, ref-264 ataque furtivo condicionado e Trapaceiro Arcano improvisado.
