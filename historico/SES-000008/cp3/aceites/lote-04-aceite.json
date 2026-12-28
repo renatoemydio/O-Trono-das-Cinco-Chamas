@@ -1,0 +1,334 @@
+{
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000008",
+  "kind": "cp3-lot-approval",
+  "approved_by": "renatoemydio",
+  "lot": 4,
+  "receipt_reference": "controle/operacoes/recibos/af4d2d81304d43b3de0ad1d1515e2af817a08333306a0867094ced4ecae4ea54.json",
+  "recorded_commit": "d451733b825d3c317ade56e9fd7a0069b08f85d8",
+  "origin": "Aceite expresso das 13 ocorrências e conciliação dos candidatos nesta conversa.",
+  "transaction_payload": {
+    "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+    "cause": "SES-000008-CP3-LOTE-04",
+    "author": "Mestre",
+    "authorization": "historico/SES-000008/cp3/aceites/lote-04-autorizacao.json",
+    "expected_commit": "697147690cd6db3cb739eaa32cb11b80d5e9f360",
+    "actions": [
+      {
+        "kind": "identity-create",
+        "prefix": "I",
+        "expected_next": 491,
+        "expected_queue_sha256": "0ee8e77cd736a2e2e49e77cced0d2303cc5fc2ccfb31575ebc761ec69b6b0e74",
+        "queue_page_expected_sha256": "3f97da7ab734f0b649719269c0f9a808cc18d32e397d1c08f6a0d13be2581aef",
+        "records": [
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-dec5de288bb251d61257902b795b023d3222b2fec0369a12b04ae0130177d3b6",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-dec5de288bb251d61257902b795b023d3222b2fec0369a12b04ae0130177d3b6",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002661"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-acordo",
+              "category": "decisao",
+              "effect_key": null,
+              "evidence": [
+                "T-002661"
+              ]
+            },
+            "page_content": "# Concordância com o almoço\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-dec5de288bb251d61257902b795b023d3222b2fec0369a12b04ae0130177d3b6)\n\n**Categoria:** decisao\n\n**Estado epistêmico:** confirmado na transcrição\n\n**Mensagens de origem:** [T-002661](T-002661.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-a36c63cde077fc8cabdbdb0c192e21001033b26442bf4b43bb332cd1b0b0714f",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-a36c63cde077fc8cabdbdb0c192e21001033b26442bf4b43bb332cd1b0b0714f",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002662, T-002663"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-pouso",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002662",
+                "T-002663"
+              ]
+            },
+            "page_content": "# Pouso junto à carroça\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-a36c63cde077fc8cabdbdb0c192e21001033b26442bf4b43bb332cd1b0b0714f)\n\n**Categoria:** fato\n\n**Estado epistêmico:** confirmado na transcrição\n\n**Mensagens de origem:** [T-002662](T-002662.md), [T-002663](T-002663.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-5924462401f2aba9bb9d8022320f47cd5fd525a5fc84fa9fd2730453cb321077",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-5924462401f2aba9bb9d8022320f47cd5fd525a5fc84fa9fd2730453cb321077",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002664"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-convite",
+              "category": "intencao",
+              "effect_key": null,
+              "evidence": [
+                "T-002664"
+              ]
+            },
+            "page_content": "# Convite para almoço\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-5924462401f2aba9bb9d8022320f47cd5fd525a5fc84fa9fd2730453cb321077)\n\n**Categoria:** intencao\n\n**Estado epistêmico:** proposta expressa\n\n**Mensagens de origem:** [T-002664](T-002664.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-3a524cf1d9cfd9f850e5fdf654599e4bab4dc18f8e54606d8a03df46700d319f",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-3a524cf1d9cfd9f850e5fdf654599e4bab4dc18f8e54606d8a03df46700d319f",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002665"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-irmaos",
+              "category": "relato",
+              "effect_key": null,
+              "evidence": [
+                "T-002665"
+              ]
+            },
+            "page_content": "# Apresentação dos irmãos\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-3a524cf1d9cfd9f850e5fdf654599e4bab4dc18f8e54606d8a03df46700d319f)\n\n**Categoria:** relato\n\n**Estado epistêmico:** relato registrado; não verificação independente\n\n**Mensagens de origem:** [T-002665](T-002665.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-6944d6c84e026b6dbdb339453d13ff7a6ef550f05a3f3eee4731428a7ac0318d",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-6944d6c84e026b6dbdb339453d13ff7a6ef550f05a3f3eee4731428a7ac0318d",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002667"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-lona",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002667"
+              ]
+            },
+            "page_content": "# Reparo da lona\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-6944d6c84e026b6dbdb339453d13ff7a6ef550f05a3f3eee4731428a7ac0318d)\n\n**Categoria:** fato\n\n**Estado epistêmico:** confirmado na transcrição\n\n**Mensagens de origem:** [T-002667](T-002667.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-5d7e0976e0675c1fc04da55fb3ada78bfbe2287d008320483c3fa2a406496738",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-5d7e0976e0675c1fc04da55fb3ada78bfbe2287d008320483c3fa2a406496738",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002667"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-refeicao",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002667"
+              ]
+            },
+            "page_content": "# Almoço compartilhado\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-5d7e0976e0675c1fc04da55fb3ada78bfbe2287d008320483c3fa2a406496738)\n\n**Categoria:** fato\n\n**Estado epistêmico:** confirmado na transcrição\n\n**Mensagens de origem:** [T-002667](T-002667.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-596952b3c5165ebdcf4c6899a328bd8f855fae174a0402f4612c43ac8b620a39",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-596952b3c5165ebdcf4c6899a328bd8f855fae174a0402f4612c43ac8b620a39",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002667, T-002669"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-comercio",
+              "category": "relato",
+              "effect_key": null,
+              "evidence": [
+                "T-002667",
+                "T-002669"
+              ]
+            },
+            "page_content": "# Informações sobre comerciantes\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-596952b3c5165ebdcf4c6899a328bd8f855fae174a0402f4612c43ac8b620a39)\n\n**Categoria:** relato\n\n**Estado epistêmico:** relato registrado; não verificação independente\n\n**Mensagens de origem:** [T-002667](T-002667.md), [T-002669](T-002669.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-07fab1694d76a29bc0deefad5bbe7a699988d5ed55a39cd66e0ea5daabe57427",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-07fab1694d76a29bc0deefad5bbe7a699988d5ed55a39cd66e0ea5daabe57427",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002669, T-002671"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-despedida",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002669",
+                "T-002671"
+              ]
+            },
+            "page_content": "# Despedida dos carroceiros\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-07fab1694d76a29bc0deefad5bbe7a699988d5ed55a39cd66e0ea5daabe57427)\n\n**Categoria:** fato\n\n**Estado epistêmico:** confirmado na transcrição\n\n**Mensagens de origem:** [T-002669](T-002669.md), [T-002671](T-002671.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-e46512213d0946521ebde8874e980b193a123b4bf8815e26c695aa169af901fa",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-e46512213d0946521ebde8874e980b193a123b4bf8815e26c695aa169af901fa",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002671"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-voo",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002671"
+              ]
+            },
+            "page_content": "# Viagem vespertina\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-e46512213d0946521ebde8874e980b193a123b4bf8815e26c695aa169af901fa)\n\n**Categoria:** fato\n\n**Estado epistêmico:** confirmado na transcrição\n\n**Mensagens de origem:** [T-002671](T-002671.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-3da8264bcfa8ae62c45ae03a957596d4e3cdfad09dd93491b33c6fae02fe19fd",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-3da8264bcfa8ae62c45ae03a957596d4e3cdfad09dd93491b33c6fae02fe19fd",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002671, T-002673"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-fazenda",
+              "category": "percepcao",
+              "effect_key": null,
+              "evidence": [
+                "T-002671",
+                "T-002673"
+              ]
+            },
+            "page_content": "# Propriedade rural avistada\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-3da8264bcfa8ae62c45ae03a957596d4e3cdfad09dd93491b33c6fae02fe19fd)\n\n**Categoria:** percepcao\n\n**Estado epistêmico:** percepção narrada\n\n**Mensagens de origem:** [T-002671](T-002671.md), [T-002673](T-002673.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-ec13496ea98faf156b62642dbb5aeb7ba5ce2a434ff70e9878895b5ced4c1ea0",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-ec13496ea98faf156b62642dbb5aeb7ba5ce2a434ff70e9878895b5ced4c1ea0",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002672, T-002673"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-escolha",
+              "category": "intencao",
+              "effect_key": null,
+              "evidence": [
+                "T-002672",
+                "T-002673"
+              ]
+            },
+            "page_content": "# Proposta de pernoite rural\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-ec13496ea98faf156b62642dbb5aeb7ba5ce2a434ff70e9878895b5ced4c1ea0)\n\n**Categoria:** intencao\n\n**Estado epistêmico:** proposta expressa\n\n**Mensagens de origem:** [T-002672](T-002672.md), [T-002673](T-002673.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-3babaffbc983b07d25852c194fca691d2b6eb0ac9ae99fa754680a4588d2a00d",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-3babaffbc983b07d25852c194fca691d2b6eb0ac9ae99fa754680a4588d2a00d",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002674, T-002675"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-aproximacao",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002674",
+                "T-002675"
+              ]
+            },
+            "page_content": "# Pouso e contato rural\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-3babaffbc983b07d25852c194fca691d2b6eb0ac9ae99fa754680a4588d2a00d)\n\n**Categoria:** fato\n\n**Estado epistêmico:** confirmado na transcrição\n\n**Mensagens de origem:** [T-002674](T-002674.md), [T-002675](T-002675.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000008/cp3/LOTE-04.md#oc-05db1dd52ac30a3972a42234662b2915ba799017939d8230606caeda39b0f560",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000008/cp3/LOTE-04.md#oc-05db1dd52ac30a3972a42234662b2915ba799017939d8230606caeda39b0f560",
+              "Origem": "SES-000008 / CP3",
+              "Prova": "T-002675"
+            },
+            "association": {
+              "session": "SES-000008",
+              "lot": 4,
+              "occurrence_key": "s8-l4-hospedagem",
+              "category": "relato",
+              "effect_key": null,
+              "evidence": [
+                "T-002675"
+              ]
+            },
+            "page_content": "# Oferta de hospedagem\n\n[Ocorrência no Histórico](../../historico/SES-000008/cp3/LOTE-04.md#oc-05db1dd52ac30a3972a42234662b2915ba799017939d8230606caeda39b0f560)\n\n**Categoria:** relato\n\n**Estado epistêmico:** relato registrado; não verificação independente\n\n**Mensagens de origem:** [T-002675](T-002675.md)\n"
+          }
+        ]
+      },
+      {
+        "kind": "document",
+        "path": "historico/SES-000008/cp3/LOTE-04.md",
+        "expected_sha256": null,
+        "content": "# CP3 — SES-000008 — Lote 04\n\nDocumento de análise; não constitui lançamento mecânico nem aceite.\n\n**Causa:** SES-000008-CP3-LOTE-04\n**Autoria:** Mestre\n**Autorização:** historico/SES-000008/cp3/aceites/lote-04-autorizacao.json\n**Revisão CP2:** 28c83925f6f2b8ba617942fe4fbc83b478899a9d\n\n<a id=\"oc-dec5de288bb251d61257902b795b023d3222b2fec0369a12b04ae0130177d3b6\"></a>\n## Concordância com o almoço\n\n**Chave:** s8-l4-acordo\n**Categoria:** decisao\n**Estado epistêmico:** confirmado na transcrição\n**Agente:** Thilvara, Tae e Thorek\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Estrada para Ninho Verde, junto à carroça\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nCompanheiros concordam; Thorek recomenda distância dos cavalos.\n\n**Provas:** [T-002661](../../../controle/identidades/T-002661.md)\n\n<a id=\"oc-a36c63cde077fc8cabdbdb0c192e21001033b26442bf4b43bb332cd1b0b0714f\"></a>\n## Pouso junto à carroça\n\n**Chave:** s8-l4-pouso\n**Categoria:** fato\n**Estado epistêmico:** confirmado na transcrição\n**Agente:** Grupo\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Estrada para Ninho Verde, junto à carroça\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nQuatro grifos pousam na estrada; cavalos agitam-se e um homem aproxima-se após o aceno.\n\n**Provas:** [T-002662](../../../controle/identidades/T-002662.md), [T-002663](../../../controle/identidades/T-002663.md)\n\n<a id=\"oc-5924462401f2aba9bb9d8022320f47cd5fd525a5fc84fa9fd2730453cb321077\"></a>\n## Convite para almoço\n\n**Chave:** s8-l4-convite\n**Categoria:** intencao\n**Estado epistêmico:** proposta expressa\n**Agente:** Aelar\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Estrada para Ninho Verde, junto à carroça\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nConvida os carroceiros para almoçar.\n\n**Provas:** [T-002664](../../../controle/identidades/T-002664.md)\n\n<a id=\"oc-3a524cf1d9cfd9f850e5fdf654599e4bab4dc18f8e54606d8a03df46700d319f\"></a>\n## Apresentação dos irmãos\n\n**Chave:** s8-l4-irmaos\n**Categoria:** relato\n**Estado epistêmico:** relato registrado; não verificação independente\n**Agente:** Bertram e Edric\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Estrada para Ninho Verde, junto à carroça\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nBertram identifica a si e ao irmão, aceita convite e informa destino Ninho Verde e carga de tecidos, ferramentas e mercadorias.\n\n**Provas:** [T-002665](../../../controle/identidades/T-002665.md)\n\n<a id=\"oc-6944d6c84e026b6dbdb339453d13ff7a6ef550f05a3f3eee4731428a7ac0318d\"></a>\n## Reparo da lona\n\n**Chave:** s8-l4-lona\n**Categoria:** fato\n**Estado epistêmico:** confirmado na transcrição\n**Agente:** Thorek e Edric\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Estrada para Ninho Verde, junto à carroça\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nPrendem a lona; Tae prepara o local e acomoda a montaria.\n\n**Provas:** [T-002667](../../../controle/identidades/T-002667.md)\n\n<a id=\"oc-5d7e0976e0675c1fc04da55fb3ada78bfbe2287d008320483c3fa2a406496738\"></a>\n## Almoço compartilhado\n\n**Chave:** s8-l4-refeicao\n**Categoria:** fato\n**Estado epistêmico:** confirmado na transcrição\n**Agente:** Grupo e carroceiros\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Estrada para Ninho Verde, junto à carroça\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nSeis pessoas comem e conversam; Edric oferece pão, queijo e carne; Thorek compartilha provisões.\n\n**Provas:** [T-002667](../../../controle/identidades/T-002667.md)\n\n<a id=\"oc-596952b3c5165ebdcf4c6899a328bd8f855fae174a0402f4612c43ac8b620a39\"></a>\n## Informações sobre comerciantes\n\n**Chave:** s8-l4-comercio\n**Categoria:** relato\n**Estado epistêmico:** relato registrado; não verificação independente\n**Agente:** Bertram e Edric\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Estrada para Ninho Verde, junto à carroça\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nRelatam comércio rural e entregas próximas ao forte; não constitui verificação independente.\n\n**Provas:** [T-002667](../../../controle/identidades/T-002667.md), [T-002669](../../../controle/identidades/T-002669.md)\n\n<a id=\"oc-07fab1694d76a29bc0deefad5bbe7a699988d5ed55a39cd66e0ea5daabe57427\"></a>\n## Despedida dos carroceiros\n\n**Chave:** s8-l4-despedida\n**Categoria:** fato\n**Estado epistêmico:** confirmado na transcrição\n**Agente:** Grupo\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Estrada para Ninho Verde, junto à carroça\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nBertram mostra mapa; grupo despede-se e retoma voo por volta das 13h.\n\n**Provas:** [T-002669](../../../controle/identidades/T-002669.md), [T-002671](../../../controle/identidades/T-002671.md)\n\n<a id=\"oc-e46512213d0946521ebde8874e980b193a123b4bf8815e26c695aa169af901fa\"></a>\n## Viagem vespertina\n\n**Chave:** s8-l4-voo\n**Categoria:** fato\n**Estado epistêmico:** confirmado na transcrição\n**Agente:** Grupo\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Trajeto aéreo para Ninho Verde\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nNarração registra voo sem incidentes até 17h, oito horas de voo no dia e aproximadamente 192 km desde Ponte de Boareskyr; distância registrada como narrada.\n\n**Provas:** [T-002671](../../../controle/identidades/T-002671.md)\n\n<a id=\"oc-3da8264bcfa8ae62c45ae03a957596d4e3cdfad09dd93491b33c6fae02fe19fd\"></a>\n## Propriedade rural avistada\n\n**Chave:** s8-l4-fazenda\n**Categoria:** percepcao\n**Estado epistêmico:** percepção narrada\n**Agente:** Grupo\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Trajeto aéreo para Ninho Verde\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAvistam fumaça, casa, celeiro, cercados e moradores; pastagem adequada ao pouso.\n\n**Provas:** [T-002671](../../../controle/identidades/T-002671.md), [T-002673](../../../controle/identidades/T-002673.md)\n\n<a id=\"oc-ec13496ea98faf156b62642dbb5aeb7ba5ce2a434ff70e9878895b5ced4c1ea0\"></a>\n## Proposta de pernoite rural\n\n**Chave:** s8-l4-escolha\n**Categoria:** intencao\n**Estado epistêmico:** proposta expressa\n**Agente:** Aelar\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Propriedade rural no trajeto para Ninho Verde\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nPropõe procurar hospedagem na propriedade; companheiros concordam sob condições.\n\n**Provas:** [T-002672](../../../controle/identidades/T-002672.md), [T-002673](../../../controle/identidades/T-002673.md)\n\n<a id=\"oc-3babaffbc983b07d25852c194fca691d2b6eb0ac9ae99fa754680a4588d2a00d\"></a>\n## Pouso e contato rural\n\n**Chave:** s8-l4-aproximacao\n**Categoria:** fato\n**Estado epistêmico:** confirmado na transcrição\n**Agente:** Grupo\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Propriedade rural no trajeto para Ninho Verde\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nQuatro grifos pousam; Thorek permanece junto deles, Tae e Thilvara acompanham Aelar até os moradores.\n\n**Provas:** [T-002674](../../../controle/identidades/T-002674.md), [T-002675](../../../controle/identidades/T-002675.md)\n\n<a id=\"oc-05db1dd52ac30a3972a42234662b2915ba799017939d8230606caeda39b0f560\"></a>\n## Oferta de hospedagem\n\n**Chave:** s8-l4-hospedagem\n**Categoria:** relato\n**Estado epistêmico:** relato registrado; não verificação independente\n**Agente:** Aldren e Merya\n**Tempo:** 24 de Nightal de 1372 CV\n**Local:** Propriedade rural no trajeto para Ninho Verde\n**Causa:** Continuidade da viagem e acontecimentos registrados na transcrição\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nOferecem celeiro, cercado, água e ceia por cinco peças de prata por pessoa, total 2 PO; alimentação dos grifos excluída. Aguardam resposta. Nenhum pagamento confirmado.\n\n**Provas:** [T-002675](../../../controle/identidades/T-002675.md)\n\n## Candidatos\n\n- s8-l3-armazenamento — open: Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.\n  Provas: T-002647, T-002648, T-002649; resolução: Não estabelecido\n- s8-l3-almoco — resolved: Proposta de pouso e almoço junto à carroça.\n  Provas: T-002660, T-002661, T-002662, T-002663, T-002664, T-002665, T-002667, T-002669; resolução: Pouso, aceitação do convite e refeição compartilhada confirmados.\n- s8-l4-hospedagem — open: Oferta de hospedagem e ceia por 2 PO, sem alimentação dos grifos; aguarda resposta de Aelar.\n  Provas: T-002674, T-002675; resolução: Não estabelecido\n\n## Cobertura declarada\n\n- 46 / T-002661 / occurrence: Concordância com o almoço\n- 47 / T-002662 / occurrence: Pouso junto à carroça\n- 48 / T-002663 / occurrence: Pouso junto à carroça\n- 49 / T-002664 / occurrence: Convite para almoço\n- 50 / T-002665 / occurrence: Apresentação dos irmãos\n- 51 / T-002666 / no&#95;occurrence: Comando de continuidade ou orientação ao Mestre, sem novo fato ficcional independente.\n- 52 / T-002667 / occurrence: Reparo da lona; Almoço compartilhado; Informações sobre comerciantes\n- 53 / T-002668 / no&#95;occurrence: Comando de continuidade ou orientação ao Mestre, sem novo fato ficcional independente.\n- 54 / T-002669 / occurrence: Informações sobre comerciantes; Despedida dos carroceiros\n- 55 / T-002670 / no&#95;occurrence: Comando de continuidade ou orientação ao Mestre, sem novo fato ficcional independente.\n- 56 / T-002671 / occurrence: Despedida dos carroceiros; Viagem vespertina; Propriedade rural avistada\n- 57 / T-002672 / occurrence: Proposta de pernoite rural\n- 58 / T-002673 / occurrence: Propriedade rural avistada; Proposta de pernoite rural\n- 59 / T-002674 / occurrence: Pouso e contato rural\n- 60 / T-002675 / occurrence: Pouso e contato rural; Oferta de hospedagem\n"
+      },
+      {
+        "kind": "document",
+        "path": "historico/SES-000008/cp3/controle-lotes.json",
+        "expected_sha256": "0bfeee3455b31ec785f0d092738da1d5cfac246476dba0d704b3d982195867c2",
+        "content": "{\n  \"version\": 1,\n  \"session\": \"SES-000008\",\n  \"lots\": [\n    {\n      \"number\": 1,\n      \"kind\": \"analysis\",\n      \"state\": \"approved\",\n      \"dependencies\": [],\n      \"document\": \"historico/SES-000008/cp3/LOTE-01.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/04cd8f6e4c6e5820df27b07c3988b31fdf0fc89fca20955a14d436cf169e955b.json\",\n      \"approval_reference\": \"historico/SES-000008/cp3/aceites/lote-01-aceite.json\",\n      \"covered\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8,\n        9,\n        10,\n        11,\n        12,\n        13,\n        14,\n        15\n      ],\n      \"context\": [],\n      \"occurrence_keys\": [\n        \"s8-l1-acampamento\",\n        \"s8-l1-aproximacao\",\n        \"s8-l1-arredores\",\n        \"s8-l1-figura\",\n        \"s8-l1-jornada\",\n        \"s8-l1-marco\",\n        \"s8-l1-pouso\",\n        \"s8-l1-pouso-decisao\",\n        \"s8-l1-pouso-proposta\",\n        \"s8-l1-reconhecimento\",\n        \"s8-l1-rio\",\n        \"s8-l1-rumo\",\n        \"s8-l1-voo\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s8-l1-invisibilidade\",\n          \"status\": \"open\",\n          \"description\": \"Verificar resolução do uso do anel e reconhecimento em lote posterior; não lançar efeito nem presumir duração ou consumo.\",\n          \"evidence\": [\n            \"T-002630\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    },\n    {\n      \"number\": 2,\n      \"kind\": \"analysis\",\n      \"state\": \"approved\",\n      \"dependencies\": [\n        1\n      ],\n      \"document\": \"historico/SES-000008/cp3/LOTE-02.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/cf1f264ab797924e34ca8a11530545373f1b4d5c84ce65ad554420f101ac1737.json\",\n      \"approval_reference\": \"historico/SES-000008/cp3/aceites/lote-02-aceite.json\",\n      \"covered\": [\n        16,\n        17,\n        18,\n        19,\n        20,\n        21,\n        22,\n        23,\n        24,\n        25,\n        26,\n        27,\n        28,\n        29,\n        30\n      ],\n      \"context\": [\n        15\n      ],\n      \"occurrence_keys\": [\n        \"s8-l2-furtividade\",\n        \"s8-l2-invisibilidade\",\n        \"s8-l2-leste-decisao\",\n        \"s8-l2-leste-percepcao\",\n        \"s8-l2-leste-terreno\",\n        \"s8-l2-leste-testes\",\n        \"s8-l2-oeste-norte-decisao\",\n        \"s8-l2-oeste-norte-percepcao\",\n        \"s8-l2-oeste-norte-terreno\",\n        \"s8-l2-oeste-norte-testes\",\n        \"s8-l2-preparo\",\n        \"s8-l2-retorno\",\n        \"s8-l2-riacho\",\n        \"s8-l2-sul-decisao\",\n        \"s8-l2-sul-terreno\",\n        \"s8-l2-sul-testes\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s8-l1-invisibilidade\",\n          \"status\": \"resolved\",\n          \"description\": \"Verificar resolução do uso do anel e reconhecimento em lote posterior; não lançar efeito nem presumir duração ou consumo.\",\n          \"evidence\": [\n            \"T-002630\",\n            \"T-002631\",\n            \"T-002637\",\n            \"T-002639\",\n            \"T-002643\",\n            \"T-002645\"\n          ],\n          \"resolution\": \"Ativação e invisibilidade narradas; reconhecimento concluído. Duração e consumo não estabelecidos; nenhum efeito mecânico lançado.\"\n        }\n      ]\n    },\n    {\n      \"number\": 3,\n      \"kind\": \"analysis\",\n      \"state\": \"approved\",\n      \"dependencies\": [\n        1,\n        2\n      ],\n      \"document\": \"historico/SES-000008/cp3/LOTE-03.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/9b57f3ad8e3de40e3b225370c9b649f6de0222871b1492214e61a96b7342d069.json\",\n      \"approval_reference\": \"historico/SES-000008/cp3/aceites/lote-03-aceite.json\",\n      \"covered\": [\n        31,\n        32,\n        33,\n        34,\n        35,\n        36,\n        37,\n        38,\n        39,\n        40,\n        41,\n        42,\n        43,\n        44,\n        45\n      ],\n      \"context\": [],\n      \"occurrence_keys\": [\n        \"s8-l3-almoco\",\n        \"s8-l3-amanhecer\",\n        \"s8-l3-carroca\",\n        \"s8-l3-espadas\",\n        \"s8-l3-ficha\",\n        \"s8-l3-frutas\",\n        \"s8-l3-jantar\",\n        \"s8-l3-madrugada\",\n        \"s8-l3-noite\",\n        \"s8-l3-partida\",\n        \"s8-l3-repouso\",\n        \"s8-l3-seguranca\",\n        \"s8-l3-trajeto\",\n        \"s8-l3-vigia\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s8-l3-armazenamento\",\n          \"status\": \"open\",\n          \"description\": \"Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.\",\n          \"evidence\": [\n            \"T-002647\",\n            \"T-002648\",\n            \"T-002649\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s8-l3-almoco\",\n          \"status\": \"open\",\n          \"description\": \"Proposta de pouso e almoço junto à carroça aguarda resposta e resolução.\",\n          \"evidence\": [\n            \"T-002660\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    },\n    {\n      \"number\": 4,\n      \"kind\": \"analysis\",\n      \"state\": \"pending_approval\",\n      \"dependencies\": [\n        1,\n        2,\n        3\n      ],\n      \"document\": \"historico/SES-000008/cp3/LOTE-04.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/af4d2d81304d43b3de0ad1d1515e2af817a08333306a0867094ced4ecae4ea54.json\",\n      \"approval_reference\": null,\n      \"covered\": [\n        46,\n        47,\n        48,\n        49,\n        50,\n        51,\n        52,\n        53,\n        54,\n        55,\n        56,\n        57,\n        58,\n        59,\n        60\n      ],\n      \"context\": [],\n      \"occurrence_keys\": [\n        \"s8-l4-acordo\",\n        \"s8-l4-aproximacao\",\n        \"s8-l4-comercio\",\n        \"s8-l4-convite\",\n        \"s8-l4-despedida\",\n        \"s8-l4-escolha\",\n        \"s8-l4-fazenda\",\n        \"s8-l4-hospedagem\",\n        \"s8-l4-irmaos\",\n        \"s8-l4-lona\",\n        \"s8-l4-pouso\",\n        \"s8-l4-refeicao\",\n        \"s8-l4-voo\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s8-l3-armazenamento\",\n          \"status\": \"open\",\n          \"description\": \"Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.\",\n          \"evidence\": [\n            \"T-002647\",\n            \"T-002648\",\n            \"T-002649\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s8-l3-almoco\",\n          \"status\": \"resolved\",\n          \"description\": \"Proposta de pouso e almoço junto à carroça.\",\n          \"evidence\": [\n            \"T-002660\",\n            \"T-002661\",\n            \"T-002662\",\n            \"T-002663\",\n            \"T-002664\",\n            \"T-002665\",\n            \"T-002667\",\n            \"T-002669\"\n          ],\n          \"resolution\": \"Pouso, aceitação do convite e refeição compartilhada confirmados.\"\n        },\n        {\n          \"key\": \"s8-l4-hospedagem\",\n          \"status\": \"open\",\n          \"description\": \"Oferta de hospedagem e ceia por 2 PO, sem alimentação dos grifos; aguarda resposta de Aelar.\",\n          \"evidence\": [\n            \"T-002674\",\n            \"T-002675\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    }\n  ]\n}\n"
+      }
+    ]
+  },
+  "transaction_payload_pending": false,
+  "preparation_run": 52201104989
+}
