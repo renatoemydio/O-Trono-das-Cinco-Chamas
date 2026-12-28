@@ -417,3 +417,17 @@ O relato de Marda e os documentos chegaram ao acolhimento. Não há prova de cir
 - **Limites.** Distinguir a informação de quem recebeu o carregamento daquela de quem viu a luta. A viagem de Tavin não foi feita pela estrada. Os fornecedores não viram o destino do deslocamento mágico. Não lhes atribuir o endereço do Solar. Acolhimento e emprego no Solar não significam acesso aos documentos locais. [Busca e custódia](../aventuras/secundarias/S11.md#revisão-temporal-da-sessão-07).
 
 [CP11 · intervalo, provas e limites](../historico/SES-000007/CONTINUIDADE-TEMPORAL-CP11.md)
+
+
+## Sessão 08 · Ninho Verde · conhecimento adquirido em 26 de Nightal
+
+[Consequências CP6](../../historico/SES-000008/cp6/CP6-01-MATRIZ-CONSEQUENCIAS.md) · [ocorrências CP3](../../historico/SES-000008/cp3/LOTE-07.md) e [LOTE-09](../../historico/SES-000008/cp3/LOTE-09.md). Este delta registra apenas o contato ocorrido e o conhecimento efetivamente situado; não promove rumor a fato objetivo nem atualiza o relógio dos agentes.
+
+| Agente | Conhecimento adquirido e limites no corte |
+|---|---|
+| Tarbaw Nighthill | Recebeu Aelar, Thilvara, Thorek e Tae em audiência. Ouviu a apresentação de Aelar, inclusive a referência a Khelben Arunsun e à indicação de procurar Leosin Erlanthar. Compartilhou que recebeu relatos de propriedades saqueadas, celeiros esvaziados e retirada de mantimentos/cargas. Declarou desconhecer a extensão, os responsáveis, o destino dos bens e o paradeiro atual de Leosin. A coordenação dos ataques foi apresentada por ele como hipótese, sem prova de comando ou identidade. Recebeu as propostas de discrição, avisos rápidos e diligências; solicitou levantamento de relatos e informações sobre a propriedade do último ataque e pediu avaliação dos meios de aviso. Não sabe que as diligências propostas foram executadas; nenhuma execução está provada. |
+| Escobert | Participou da recepção e da audiência. Conhece a apresentação e as propostas feitas na presença dele. Relatou, com Nighthill, informações recebidas sobre saques e limitações da guarnição. Propôs avaliar mensageiros e vigilância das estradas; comprometeu-se verbalmente a instruir a guarda para notícias urgentes, buscar relatos e indicar o caminho no dia seguinte. Promessa não é instrução efetivamente emitida, rede instalada ou mensagem transmitida. |
+
+O morador da entrada, Bertram, Edric, Aldren e Merya permanecem interlocutores locais registrados no Histórico, sem nova identidade persistente criada no Controle. Não atribuir a esses agentes conhecimento da audiência, dos compromissos do governador ou de informações que não receberam. O nome Khelben foi mencionado na apresentação; isso não transmite a ele notícia da visita. Leosin não esteve presente e não recebeu mensagem demonstrada.
+
+O grupo saiu da audiência ao pátio com Escobert. Nenhuma entrevista comercial, visita ao local do último saque, inspeção de registros, instrução da guarda ou despacho de mensageiro foi comprovado até o corte. Não vincular os acontecimentos de Ninho Verde à operação anterior de Boareskyr/S11 sem causa adicional.
