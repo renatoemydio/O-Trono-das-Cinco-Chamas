@@ -516,3 +516,22 @@ habilidades_classe.rule_for em cada uma das 1.340 ocorrências originais. M 927 
 - ref-6244 7/79–80 religião
 
 Pendentes de confronto integral por requisito — proficiências, especializações restantes, exceções de ingresso e retorno, efeitos independentes, variantes e erratas. Próximo lote — confronto de campos numéricos e restrições da fonte.
+
+### E1-02 • lote V • 27/12 • r100
+
+Triagem numérica por extração e confronto com DV e PT do quadro inicial. Busca de rótulos nas páginas da classe e adjacentes, revisão de ambiguidades de classes vizinhas, recortes visuais do livro 10 inclusive 53/54/60/69/73/76/77/179/181/187/189. Correspondência numérica encontrada para 177 DV e 176 parcelas de perícia. Alcance C quanto ao valor localizado, sem certificar transcrição integral do bloco. Em 06/35 o rótulo extraído em ref-5558 está corrompido, valor 4 no lugar da parcela. LD localizada em ref-5007, 05/41, d4 confirmado mas a extração passa da lista de perícias a Características sem parcela. 05/22 não a supre. Não inferir que 2 esteja errado. Combatente 03/112 substitui undefined.
+
+Localizadores físicos PDF por ID, mesmo livro da matriz. Página única para ambos ou DV/PT na ordem.
+
+- 01 — ref-45 20 · ref-62 24/25 · ref-54 23 · ref-106 33 · ref-130 40 · ref-140 42 · ref-118 35 · ref-122 38 · ref-100 31 · ref-76 26/27 · ref-84 29 · ref-148 44 · ref-157 47 · ref-172 49 · ref-1 10 · ref-177 51 · ref-185 53 · ref-195 54 · ref-200 56 · ref-216 60/61 · ref-212 58 · ref-230 62 · ref-232 64 · ref-246 66 · ref-253 69 · ref-264 71/72 · ref-5 12 · ref-271 73 · ref-288 79 · ref-300 81/82 · ref-281 77 · ref-278 75 · ref-310 84 · ref-319 86 · ref-321 88/89 · ref-328 90/91 · ref-19 15 · ref-331 92 · ref-348 94
+- 02 — bardo 27 · barbaro 24 · clerigo 29/30 · druida 32 · feiticeiro 36 · guerreiro 38 · ladino 40 · mago 43 · monge 44 · paladino 47/48 · ranger 50
+- 03 — ref-2383 111 · blackguard 180 · horizon-walker 183 · dwarven-defender 182 · ref-2387 112 · arcane-archer 185 · archmage 186 · assassin 187/188 · eldritch-knight 189 · combatente 112 · shadowdancer 190 · dragon-disciple 191 · duelist 192/193 · hierophant 193 · red-wizard 195 · loremaster 196/197 · ref-2393 113 · thaumaturgist 197 · mystic-theurge 199 · arcane-trickster 200
+- 05 — ref-4939 25 · ref-4928 23 · ref-4942 28 · bruxo 11 · ref-4957 30/31 · ref-4969 33 · ref-4977 35/36 · ref-4987 38 · ref-5007 41/LD · ref-5013 43 · ref-5019 46 · ref-5031 54 · ref-4916 16 · ref-5027 49/50 · ref-5043 58/59 · ref-5038 56/57 · ref-5056 61/62 · ref-5070 65 · ref-5076 67 · ref-5088 69 · ref-5094 71 · ref-4920 19
+- 06 — ref-5476 11/12 · ref-5549 33 · ref-5524 26/28 · ref-5530 30 · ref-5558 35 · ref-5565 38 · ref-5583 40/41 · ref-5592 43/44 · ref-5596 45/46 · ref-5606 48/49 · ref-5615 51/52 · ref-5618 53 · ref-5488 15 · ref-5624 56 · ref-5629 61 · ref-5638 63/64 · ref-5647 67/68 · ref-5658 69 · ref-5663 72 · ref-5673 74/75 · ref-5503 22 · ref-5679 77 · ref-5683 79 · ref-5693 82 · ref-5696 84/85 · ref-5709 88 · ref-5714 90 · ref-5718 91/92 · ref-5728 95
+- 07 — ref-6056 25 · ref-6065 27/28 · ref-6071 30 · ref-6078 31/32 · ref-6091 34 · ref-6099 36/37 · ref-6108 39 · ref-6122 41/42 · ref-6129 43/44 · ref-6140 46 · ref-6144 50 · ref-6148 52 · ref-6167 56 · ref-6162 54 · ref-6172 59 · ref-6183 61 · ref-6192 63 · ref-6026 12 · ref-6201 66 · ref-6213 68 · ref-6223 70 · ref-6226 72/73 · ref-6233 75 · ref-6237 77 · ref-6032 15 · ref-6244 79 · ref-6036 18/19
+- 10 — ref-7861 49 · ref-7863 51 · ref-7864 52 · ref-7866 54/55 · ref-8177 181 · ref-7867 56 · ref-8174 179/180 · ref-7865 53/54 · ref-8178 182 · ref-7868 57 · ref-7869 59 · ref-7870 60/61 · ref-8179 184/185 · ref-7871 61 · ref-7873 65/66 · ref-7874 67/68 · ref-7875 69 · ref-8168 176/177 · ref-7877 73 · ref-7878 73/74 · ref-7879 75/76 · ref-7880 77 · ref-7881 78 · ref-8181 187/188 · ref-8182 189
+- 16 — ref-9874 7 · ref-9880 12 · ref-9900 21 · ref-9905 26
+
+progressao 577 e 1305 e função pontos_pericia. Piso de um após modificador histórico de INT, humano soma um antes do multiplicador inicial, avanço posterior sem quadruplicação. A falha de especialização do lote IV afeta a compra de graduações independentemente da parcela. Não presumir que o orçamento tenha sido gasto.
+
+Próximo lote — proficiências e verificação de exceções. Permanecem abertas as pendências individuais do lote IV.
