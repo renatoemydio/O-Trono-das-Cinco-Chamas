@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XX-D** — Lâmina Maldita, cinco cotas.
+**Última entrega XX-E** — Lâmina Maldita, cinco concessões condicionais.
 
-**Próxima entrega** — XX-E, ref-5 níveis 2, 3, 4, 7 e 19. PDF 01/13–14.
+**Próxima entrega** — XX-F, ref-5 10/12/15/16/20 e talento em 5. PDF 01/14.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1137,3 +1137,9 @@ Próximo — XX-D, ref-5 usos da Maldição em 1/5/9/13/17, PDF 01/12–14.
 01 PDF 12–14, ref-5. 1.1, 5.1, 9.1, 13.1 e 17.1 conformes na progressão diária de um a cinco usos. U não orienta a ação livre contra oponente visível a até 18 m, Vontade CD 10 + metade do nível de classe + modificador de Carisma, nem imunidade de 24 horas após resistir à mesma lâmina. Penalidade inicial −2 por uma hora em ataque, resistência, teste de habilidade, perícia e dano de arma. Não acumular maldições. Em 5.1 a mensagem de cota não valida escolha de talento. IA de detalhamento no retorno e gestão manual.
 
 Próximo — XX-E, ref-5 níveis 2, 3, 4, 7 e 19. PDF 01/13–14.
+
+### E1-02 • XX-E • 28/12/2026
+
+01 PDF 13–14. ref-5 nomes conformes. 2.1 Resistência Arcana usa bônus de Carisma, mínimo +1 segundo o exemplar, só contra magia e efeitos similares. 3.1 Têmpera exige sucesso em Fortitude ou Vontade que reduziria o efeito, sem benefício inconsciente ou dormindo. Não estender a Reflexos. 4.1 Familiar é opção com 24 h e 100 PO de materiais, não aquisição imediata. 7.1 e 19.1 substituem as penalidades de XX-D por −4 e −6, sem aumentar a cota. R em XIX-A, IA de detalhamento e administração manual.
+
+Próximo — XX-F, ref-5 10/12/15/16/20 e talento em 5. PDF 01/14.
