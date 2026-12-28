@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CN** — Duro de Matar e Trespassar Supremo.
+**Última entrega XXXIII-CO** — Frenesi imortal e incansável.
 
-**Próxima entrega** — XXXIII-CO, Frenesi imortal e incansável.
+**Próxima entrega** — XXXIII-CP, Ataque Poderoso aprimorado e supremo.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2278,3 +2278,9 @@ Próximo — XXXIII-CN, Duro de Matar e Trespassar Supremo.
 01 PDF 22–24, ref-54. NC descritiva IX. 1.1/2.1. Talento adicional mesmo sem requisitos. No 2º admite passo de 1,5 m entre ataques de Trespassar ou Trespassar Maior, apenas um por rodada e vedado se já percorreu ao menos 1,5 m.
 
 Próximo — XXXIII-CO, Frenesi imortal e incansável.
+
+### E1-02 • XXXIII-CO • 28/12/2026
+
+01 PDF 22–24, ref-54. NC descritiva IX. 4.1/10.1. Continua lutando mesmo a −10 PV até cessar o frenesi, quando se aplicam ferimentos não curados. Não protege de dano maciço ou morte mágica. Fatigado até fim do encontro após frenesi, se em fúria adia e passa a exausto ao fim dela. No 10º elimina fadiga do frenesi, mantém contusão. Não extrapolar para exaustão. Rótulo final truncado em frenesi.
+
+Próximo — XXXIII-CP, Ataque Poderoso aprimorado e supremo.
