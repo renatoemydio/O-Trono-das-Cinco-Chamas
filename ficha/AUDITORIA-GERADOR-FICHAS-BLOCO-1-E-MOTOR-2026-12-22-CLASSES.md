@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-A** — Evasão, cinco concessões básicas da habilidade.
+**Última entrega XXII-B** — Evasão aprimorada e distinção entre opção e concessão.
 
-**Próxima entrega** — XXII-B, monge 9 e dançarino 10, ladino especial. 02/41,46 e 03/191.
+**Próxima entrega** — XXII-C, ladino ataques furtivos 1–9 e conflito da tabela 3–12.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1186,3 +1186,9 @@ Próximo — XXII-A, mapa de equivalência para habilidades de ladino e defesa p
 02 PDF 41, 46 e 52, 03/190, 01/78. Texto comum de XV. ladino 2.1 e ranger 9.1 conformes. Sucesso em Reflexos que reduziria à metade evita o dano, sem armadura ou com leve, salvo indefeso. monge 2.1 NC, descrição exige estar sem armadura mas o texto específico da p. 46 admite leve. Não transferir a vedação do bônus de CA da p. 45. shadowdancer 2.1 e ref-281 2.1 NC por omissão da mesma condição de armadura para essas classes. Em ref-281 a presença prévia de Evasão promove a aprimorada, omitida na descrição. D em XV, tratamento situacional.
 
 Próximo — XXII-B, monge 9 e dançarino 10, ladino especial. 02/41,46 e 03/191.
+
+### E1-02 • XXII-B • 28/12/2026
+
+02/41,46 e 03/190–191. monge 9.1 e shadowdancer 10.2 conformes no resultado, zero ou metade do dano conforme êxito ou falha onde Reflexos normalmente reduz à metade. A remissão à habilidade inicial herda o problema de armadura de XXII-A. No ladino é opção a partir de 10, não efeito automático. Não confundir com a condição textual do Infiltrador Noturno de XIX-F.
+
+Próximo — XXII-C, ladino ataques furtivos 1–9 e conflito da tabela 3–12.
