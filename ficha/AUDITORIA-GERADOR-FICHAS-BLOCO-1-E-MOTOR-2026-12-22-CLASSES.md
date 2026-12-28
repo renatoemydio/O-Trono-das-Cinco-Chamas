@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AB** — Escaramuça avançada.
+**Última entrega XXXIII-AC** — Fortitude em Combate.
 
-**Próxima entrega** — XXXIII-AC, Fortitude em Combate.
+**Próxima entrega** — XXXIII-AD, Movimento Rápido e Rastro Invisível.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1894,3 +1894,9 @@ Próximo — XXXIII-AB, Escaramuça avançada.
 06 PDF 11–12 ref-5476 11.1/13.1/15.1/17.1/19.1. Conforme em 3d6/+3 CA, 4d6/+3, 4d6/+4, 5d6/+4 e 5d6/+5. NC de descrição. Competência na CA ao cumprir 3 m até o início do turno seguinte. Armadura ou carga média ou pesada impede Escaramuça. Acumulação expressa entre classes não soma patamares da mesma classe.
 
 Próximo — XXXIII-AC, Fortitude em Combate.
+
+### E1-02 • XXXIII-AC • 28/12/2026
+
+06 PDF 11–12 ref-5476 2.1/11.1/20.1. Valores +1/+2/+3 conformes. NC de descrição. Competência tanto em Fortitude quanto em iniciativa. Suspensão por armadura ou carga média ou pesada. O nome isolado induz a omitir a iniciativa.
+
+Próximo — XXXIII-AD, Movimento Rápido e Rastro Invisível.
