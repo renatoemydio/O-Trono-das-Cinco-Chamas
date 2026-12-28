@@ -225,3 +225,14 @@ Na futura retomada, ler e continuar o [bloco cumulativo de notas](../historico/B
 ## Preparação de continuidade após a Sessão 7
 
 **[P1–P5 concluídos para o recorte solicitado](CICLO-CONTINUIDADE-SES-000008.md).** A pendência acima descreve o estado na entrega do [CP11](ENCAMINHAMENTO-CONTINUIDADE-SES-000007.md); o novo ciclo atende ao encaminhamento sem refazer o encerramento. Mantém-se o corte das 8h, com os quatro já em voo. Nenhum percurso novo foi realizado. Recuperar o ciclo, o [Atlas](../atlas/regioes/SUL.md) e os [contextos de viagem](../aventuras/ENCONTROS-CONTEXTUAIS.md) antes de resolver o trecho. Usar o [mesmo bloco de anotações](../historico/BLOCO-DE-NOTAS-FICHA.md) desde a retomada e continuar nele, sem aplicar nada nas fichas. Conferir lacunas no ponto de dependência. Não constitui abertura de sessão, homologação, decisão de itinerário ou avanço temporal.
+
+
+## Corte vigente após encerramento documental — SES-000008 / CP10
+
+**28/12/2026 — Sessão 8 encerrada documentalmente com ressalvas pelo CP10**, conforme [recibo efetivo](../historico/SES-000008/RECIBO-ENCERRAMENTO-CP10.md) e [SESSAO.md](../historico/SES-000008/SESSAO.md). Prevalece o [marco CP9](../historico/SES-000008/MARCO-RETOMADA-CP9.md): 26 Nightal de 1372 CV, hora indeterminada, pátio da fortaleza de Ninho Verde após a audiência; teletransporte para Iversham já declarado e não resolvido. Preservar todas as ações declaradas não resolvidas e as ressalvas do recibo; não converter planos em fatos. A sessão está encerrada no Histórico, não em continuidade de jogo.
+
+**CP11 não executado e depende de autorização humana própria posterior ao recibo efetivo e à sua releitura.** Não avançar tempo, não conciliar efeitos, não alterar ficha e não abrir Sessão 9 por este registro.
+
+**Dependência cadastral separada:** a fila/partição V2 de identidades SES está livre com último 7/próximo 8, embora a página documental SES-000008 já exista e a identidade desta sessão esteja demonstrada pela abertura, Histórico e cadeia de aceites/provas. O fechamento documental não repara o cadastro, não emite identidade e não altera a entrada operacional. A falha cadastral preexistente deverá ser reconciliada pelo preparador protegido V2 em ordem própria antes de qualquer emissão de nova sessão (inclusive SES-000009). Não inventar SES-000009 nem tratar o próximo número livre como emissão autorizada.
+
+Este adendo preserva a história anterior do Horizonte e atualiza somente o corte e suas dependências documentais; não constitui preparação de nova sessão, avanço ficcional ou autorização de jogo.
