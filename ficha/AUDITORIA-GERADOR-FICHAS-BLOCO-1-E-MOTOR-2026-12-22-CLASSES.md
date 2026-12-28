@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-CH** — Domínio de armadura.
+**Última entrega XXXIII-CI** — Talentos adicionais.
 
-**Próxima entrega** — XXXIII-CI, Talentos adicionais.
+**Próxima entrega** — XXXIII-CJ, Proteção de aliado.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2242,3 +2242,9 @@ Próximo — XXXIII-CH, Domínio de armadura.
 16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 4.1/9.1. Ignora a redução normal de deslocamento de armadura média e depois também pesada. Sem dispensa geral de penalidades de perícia ou de carga.
 
 Próximo — XXXIII-CI, Talentos adicionais.
+
+### E1-02 • XXXIII-CI • 28/12/2026
+
+16 PDF 25–30, ref-9905. NC de descrição genérica em IX. 5.1/10.1/15.1. Uma escolha em cada marco, exigidos os pré-requisitos. Afinidade com Animais, Duro de Matar, Tolerância, Fortitude Maior, Vontade de Ferro, Saque Rápido, Investida Montada (Ride-By Attack), Investida Implacável (Spirited Charge), Atropelar ou Foco em Arma restrito a lance. Identificar pelas regras originais onde variar a tradução. Campo choices vazio em complementos.json.
+
+Próximo — XXXIII-CJ, Proteção de aliado.
