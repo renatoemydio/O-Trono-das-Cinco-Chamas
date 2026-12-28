@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FB** — Custo da arma.
+**Última entrega XXXIII-FC** — Perda e restauração.
 
-**Próxima entrega** — XXXIII-FC, Perda e restauração.
+**Próxima entrega** — XXXIII-FD, Juramento de serviço.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2674,3 +2674,9 @@ Próximo — XXXIII-FB, Custo da arma.
 01 PDF 66–68 ref-246. 1.1. Imagem PDF 67 impressa 63 do exemplar digital Drive 19oMd_t3YrNGK-vtLfHqZV3NmTZZyXmHl conferida. +1 a +9 custam 40/160/360/640/1000/1440/1960/2560/3240 XP. +10 imprime 40000. DN para eventual emenda, 4000 é extrapolação de 40 × bônus². Descontar valor anterior, +1 a +3 custa 320. Extremidades duplas separadas. Naturais todas do mesmo tipo em 24 h, 100% mais 10% por arma, dois punhos 120%.
 
 Próximo — XXXIII-FC, Perda e restauração.
+
+### E1-02 • XXXIII-FC • 28/12/2026
+
+01 PDF 66–68 ref-246. NC IX 1.1. Recuperar arma perdida ou roubada respeitando juramento e tendência. Abandono voluntário viola compromisso, nova arma após penitência. Destruição em serviço não viola. Só o titular reforja fragmentos suficientes como obra-prima, medita 24 h e paga XP. Sem restos recomeça com arma nunca aprimorada. Regenerar naturais perdidas restaura vínculo sem novo custo.
+
+Próximo — XXXIII-FD, Juramento de serviço.
