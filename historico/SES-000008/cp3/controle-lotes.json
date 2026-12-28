@@ -361,6 +361,84 @@
           "resolution": null
         }
       ]
+    },
+    {
+      "number": 6,
+      "kind": "analysis",
+      "state": "pending_approval",
+      "dependencies": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "document": "historico/SES-000008/cp3/LOTE-06.md",
+      "receipt_reference": "controle/operacoes/recibos/9f299bb1071111e1ab87e2eab4ddca7b0ae4554c4365b0e68b27f4a73c45e681.json",
+      "approval_reference": null,
+      "covered": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "context": [],
+      "occurrence_keys": [
+        "s8-l6-aproximacao",
+        "s8-l6-formacao",
+        "s8-l6-leste",
+        "s8-l6-noite",
+        "s8-l6-preparo",
+        "s8-l6-procurar",
+        "s8-l6-referencias",
+        "s8-l6-retorno",
+        "s8-l6-ronda",
+        "s8-l6-testes",
+        "s8-l6-vestigios",
+        "s8-l6-vigia",
+        "s8-l6-voo"
+      ],
+      "effect_keys": [],
+      "candidates": [
+        {
+          "key": "s8-l3-armazenamento",
+          "status": "open",
+          "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+          "evidence": [
+            "T-002647",
+            "T-002648",
+            "T-002649"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l5-reconhecimento",
+          "status": "resolved",
+          "description": "Reconhecimento invisível e testes iniciados; três dados informados, quarto não estabelecido no lote anterior.",
+          "evidence": [
+            "T-002688",
+            "T-002689",
+            "T-002690",
+            "T-002691",
+            "T-002692",
+            "T-002693",
+            "T-002695",
+            "T-002697"
+          ],
+          "resolution": "Quarto dado informado como 18; modificador não estabelecido. Ronda concluída e retorno narrado, sem ameaça identificada; nenhuma correção ou aplicação mecânica."
+        }
+      ]
     }
   ]
 }
