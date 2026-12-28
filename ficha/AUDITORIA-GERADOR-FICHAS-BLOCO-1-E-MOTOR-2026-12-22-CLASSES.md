@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-L** — Acuidade e Golpe Perspicaz.
+**Última entrega XXXIII-M** — Investida, flanqueamento e maestria.
 
-**Próxima entrega** — XXXIII-M, Investida, flanqueamento e maestria.
+**Próxima entrega** — XXXIII-N, Sorte do Duelista.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1798,3 +1798,9 @@ Próximo — XXXIII-L, Acuidade e Golpe Perspicaz.
 01 PDF 10–11 ref-1 1.1/3.1. Nomes e níveis conformes. NC de descrição sobre Acuidade com Arma adicional mesmo sem pré-requisitos. Golpe Perspicaz acrescenta o bônus de Inteligência ao dano sem substituir a contribuição normal de Força, com arma leve ou elegível para Acuidade. Imunidade a decisivos ou furtivos impede o acréscimo, assim como armadura média ou pesada ou carga acima de leve. Não inferir concessão automática pelo título.
 
 Próximo — XXXIII-M, Investida, flanqueamento e maestria.
+
+### E1-02 • XXXIII-M • 28/12/2026
+
+01 PDF 10–11 ref-1 7.1/8.1/13.1. Nomes conformes. NC de descrição. Investida Acrobática admite terreno difícil e aliados no caminho, mantendo testes pertinentes. Ao flanquear, só o duelista substitui +2 por +4 no ataque. Maestria permite escolher 10 em Saltar e Acrobacia mesmo sob ameaça ou distração. Não estender a outras perícias.
+
+Próximo — XXXIII-N, Sorte do Duelista.
