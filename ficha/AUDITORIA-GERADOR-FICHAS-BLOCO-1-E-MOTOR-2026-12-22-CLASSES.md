@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XIX-F** — Infiltrador Noturno, resolução do conflito de níveis.
+**Última entrega XX-A** — Arcanamaca de Suel, falha arcana, dissipação e duração.
 
-**Próxima entrega** — XX-A, ref-4942 níveis 1, 3, 4 e 7. Livro 05/28–29.
+**Próxima entrega** — XX-B, ref-4942 2.1, 6.1, 10.1. PDF 05/28–29.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1113,3 +1113,9 @@ Próximo — XIX-F, ref-5596 5–10, conflito de Evasão Aprimorada 06/46–47.
 06 PDF 46–47, ref-5596. 6.1 e 8.1, NC entre descrição e tabela. Imagem da p. 47 confirma 8º na condição expressa para Evasão Aprimorada, embora tabela 2–9 e aquisição apontem 6º. Distinguir registro em 6 de eficácia apenas a partir de 8 pela redação específica. Não antecipar a metade do dano na falha nos níveis 6–7. Maestria e Instrumentos continuam em 6, com escolha de 10 sob pressão para Abrir Fechaduras, Escalar, Operar Mecanismo e Procurar na primeira e preparação após estudo, uma hora, Ofícios CD 15 e ferramentas adequadas para o segundo. 5.1 e 9.1 concedem movimento imediato aos aliados em 9 m na ordem de iniciativa, excluído o próprio infiltrador, por ação padrão. 7.1 Rastro Invisível alcança até um aliado por nível de classe por 24 h ou até dissipação. IA das condições no texto genérico. Nenhuma alteração mecânica.
 
 Próximo — XX-A, ref-4942 níveis 1, 3, 4 e 7. Livro 05/28–29.
+
+### E1-02 • XX-A • 28/12/2026
+
+05 PDF 28–29, ref-4942. Em 1.1, 4.1 e 7.1 percentuais conformes de 5/10/15 pontos de redução da chance de falha por armadura e escudo. NC na orientação M. Só vale para magia dessa classe. Contraprova normativa para chance inicial 20% em Arcanamaca 7 e Mago multiclasse resulta em 5% ou 20% conforme a origem da magia. Não aplicar como bônus universal. Em 1.1 IA de Magias Tenazes na linha nominal, +6 à CD para dissipar suas magias de classe. Em 3 IA de Magias Prolongadas. Duplicar apenas a duração pessoal da magia de classe, inclusive se houver outros alvos, sem aumentar círculo ou tempo de execução. São controles distintos da ausência de canal de conjuração. Não somar ao inventário histórico sem deduplicar.
+
+Próximo — XX-B, ref-4942 2.1, 6.1, 10.1. PDF 05/28–29.
