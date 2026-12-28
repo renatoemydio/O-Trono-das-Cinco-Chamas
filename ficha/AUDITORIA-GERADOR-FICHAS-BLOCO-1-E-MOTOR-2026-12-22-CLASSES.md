@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FT** — Palmar, furtivo e imobilização.
+**Última entrega XXXIII-FU** — Acrobático, dois por um e ponto fraco.
 
-**Próxima entrega** — XXXIII-FU, Acrobático, dois por um e ponto fraco.
+**Próxima entrega** — XXXIII-FV, Mestre Bêbado, doses.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2782,3 +2782,9 @@ Próximo — XXXIII-FT, Palmar, furtivo e imobilização.
 01 PDF 77–78 ref-281. Alternativas de FR omitidas em IX. Palmar duas pequenas como dardos, adagas ou shuriken por ataque, dano separado sem bônus de Força, precisão em uma só. Furtivo gasta movimento imediatamente antes, Prestidigitação contra Observar nega Destreza ao ataque. Imobilização além de 1,5 m com dano normal, Destreza +4 contra maior de Força ou Destreza e demais modificadores, sem acumular com Imobilização Aprimorada.
 
 Próximo — XXXIII-FU, Acrobático, dois por um e ponto fraco.
+
+### E1-02 • XXXIII-FU • 28/12/2026
+
+01 PDF 77–78 ref-281. Alternativas de FR omitidas em IX. Sem armadura pesada, arremesso padrão único durante acrobacia, resultado ≥25 evita provocar. Dois alvos adjacentes, uma jogada −4 contra cada CA, danos e confirmações separados. Ponto Fraco só a partir do 5º, toque à distância contra tamanho igual ou maior, sem bônus de Força no dano.
+
+Próximo — XXXIII-FV, Mestre Bêbado, doses.
