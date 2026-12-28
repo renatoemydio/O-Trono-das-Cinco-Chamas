@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVIII-F** — Andarilho, uma regra de seleção em dez níveis.
+**Última entrega XXVIII-G** — Arqueiro arcano, cinco melhorias.
 
-**Próxima entrega** — XXVIII-G, arqueiro arcano, flechas comuns.
+**Próxima entrega** — XXVIII-H, flechas especiais.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1456,3 +1456,9 @@ Próximo — XXVIII-F, Andarilho do Horizonte.
 03/183–185 horizon-walker. 1.1 a 5.1 conforme em uma maestria comum nova por nível. 6.1 a 10.1 conforme na alternativa planar, sem obrigar a trocar as escolhas comuns. O benefício de terreno acompanha o personagem e +1 de intuição em ataque e dano requer criatura pertinente. P em XV. O texto não substitui a resolução da escolha individual, inclusive resistência à fadiga em deserto. Não criar bônus universal por estar num plano.
 
 Próximo — XXVIII-G, arqueiro arcano, flechas comuns.
+
+### E1-02 • XXVIII-G • 28/12/2026
+
+03/185 arcane-archer 1.1,3.1,5.1,7.1,9.1 conformes na escala de +1 a +5 sobre flecha comum, sem soma de melhorias de arco e flecha. D em XV, não inferir aplicação automática sobre qualquer munição. Essa origem não é propriedade permanente transferível de arco ou de arma de Aelar.
+
+Próximo — XXVIII-H, flechas especiais.
