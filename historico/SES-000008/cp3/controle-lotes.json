@@ -121,6 +121,75 @@
           "resolution": "Ativação e invisibilidade narradas; reconhecimento concluído. Duração e consumo não estabelecidos; nenhum efeito mecânico lançado."
         }
       ]
+    },
+    {
+      "number": 3,
+      "kind": "analysis",
+      "state": "pending_approval",
+      "dependencies": [
+        1,
+        2
+      ],
+      "document": "historico/SES-000008/cp3/LOTE-03.md",
+      "receipt_reference": "controle/operacoes/recibos/9b57f3ad8e3de40e3b225370c9b649f6de0222871b1492214e61a96b7342d069.json",
+      "approval_reference": null,
+      "covered": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "context": [],
+      "occurrence_keys": [
+        "s8-l3-almoco",
+        "s8-l3-amanhecer",
+        "s8-l3-carroca",
+        "s8-l3-espadas",
+        "s8-l3-ficha",
+        "s8-l3-frutas",
+        "s8-l3-jantar",
+        "s8-l3-madrugada",
+        "s8-l3-noite",
+        "s8-l3-partida",
+        "s8-l3-repouso",
+        "s8-l3-seguranca",
+        "s8-l3-trajeto",
+        "s8-l3-vigia"
+      ],
+      "effect_keys": [],
+      "candidates": [
+        {
+          "key": "s8-l3-armazenamento",
+          "status": "open",
+          "description": "Distinguir confirmação do jogador sobre magias preparadas de eventual transferência ou ocupação das pedras e armas; não presumir lançamento mecânico.",
+          "evidence": [
+            "T-002647",
+            "T-002648",
+            "T-002649"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s8-l3-almoco",
+          "status": "open",
+          "description": "Proposta de pouso e almoço junto à carroça aguarda resposta e resolução.",
+          "evidence": [
+            "T-002660"
+          ],
+          "resolution": null
+        }
+      ]
     }
   ]
 }
