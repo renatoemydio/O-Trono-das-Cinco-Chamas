@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXII-E** — Ladino, identificação de armadilhas e esquiva.
+**Última entrega XXII-F** — Ladino, quatro incrementos superiores de armadilhas.
 
-**Próxima entrega** — XXII-F, conferir Sentir Armadilhas 9,12,15,18.
+**Próxima entrega** — XXII-G, escolhas de ladino 10/13/16/19, PDF 02/41.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1210,3 +1210,9 @@ Próximo — XXII-E, ladino 1.2, 3.2, 4.1, 6.1 e 8.1.
 02/40–41 ladino. 1.2 conforme para procurar acima de CD 20, desarme mágico e passagem sem desarme com margem de pelo menos dez. 3.2 e 6.1 conformes nos bônus fixos +1 e +2 em Reflexos ou esquiva contra armadilhas. 4.1 e 8.1 conformes na retenção de Destreza e proteção contra flanco com as ressalvas de XVIII-A/B. Na duplicidade com bárbaro, considerar a promoção por segunda origem e os níveis pertinentes para determinar o limiar de flanqueamento. Não conceder bônus duplicado de Destreza. D em XV.
 
 Próximo — XXII-F, conferir Sentir Armadilhas 9,12,15,18.
+
+### E1-02 • XXII-F • 28/12/2026
+
+02/40–41 ladino 9.2,12.1,15.2,18.1 conformes em +3, +4, +5 e +6. Relevante à multiclasse. Ladino 9 e bárbaro 6 somam +3 e +2 contra armadilhas, não a série acumulada de todos os registros nem um bônus permanente em toda CA. D em XV.
+
+Próximo — XXII-G, escolhas de ladino 10/13/16/19, PDF 02/41.
