@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FQ** — Demais truques exóticos.
+**Última entrega XXXIII-FR** — Mestre do Arremesso, seleção.
 
-**Próxima entrega** — XXXIII-FR, ref-281 Mestre do Arremesso, truques.
+**Próxima entrega** — XXXIII-FS, Letal, defensivo e duplo.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2764,3 +2764,9 @@ Próximo — XXXIII-FQ, Demais truques exóticos.
 01 PDF 75–76 ref-278. NC IX 1.1/2.1/3.1. Ataque Atordoante já possuído utilizável com arma branca exótica. Arremesso sem penalidade de inadequação, 3 m, uma ponta à escolha. Duas leves idênticas dão Combater com Duas Armas ou reduzem penalidades em um por mão. Imobilização com arma de uma ou duas mãos, largar para evitar inversão, +2 se arma já permite. Arma branca de uma mão usada com duas aplica Força ×2 e Ataque Poderoso como duas mãos.
 
 Próximo — XXXIII-FR, ref-281 Mestre do Arremesso, truques.
+
+### E1-02 • XXXIII-FR • 28/12/2026
+
+01 PDF 77–78 ref-281. NC IX 1.1/3.1/5.1 uma escolha definitiva distinta em cada marco, vinculada a arremessáveis com Foco em Arma. Primeiro e último nomes truncados. Saque Rápido adicional no 1º, Apanhar Objetos sem requisitos em 4.1, Sucesso Decisivo Aprimorado nas armas de arremesso com foco no 5º. Preservar evasão de XV.
+
+Próximo — XXXIII-FS, Letal, defensivo e duplo.
