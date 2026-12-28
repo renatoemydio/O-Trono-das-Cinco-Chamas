@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXI-B** — Mago Vermelho, especialização e defesa.
+**Última entrega XXXI-C** — Mago Vermelho, nível efetivo.
 
-**Próxima entrega** — XXXI-C, Poder Mágico.
+**Próxima entrega** — XXXI-D, círculo, tatuagem e escolha.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1552,3 +1552,9 @@ Próximo — XXXI-B, Mago Vermelho, especialização e defesa.
 03/194–195 red-wizard 1.1 NC pela restrição a uma única escola adicional na descrição, sem representar o trecho uma ou mais conforme a especialização. Preservar a distinção entre aprender novas magias e continuar a usar as já aprendidas da nova escola proibida. 1.2/3.1/7.1/9.1 conformes em +1 a +4 de defesa contra a escola especializada. Aplicação situacional D.
 
 Próximo — XXXI-C, Poder Mágico.
+
+### E1-02 • XXXI-C • 28/12/2026
+
+03/195 red-wizard 2.1/4.1/6.1/8.1/10.2. Conforme em +1 a +5 efetivos para variáveis e testes do nível de conjurador. Não são espaços adicionais. A redação de acumulação menciona a escola especializada. A descrição restringe a ela todo o benefício. Ressalva de escopo, não generalizar a outras escolas sem autoridade adicional. D em XV.
+
+Próximo — XXXI-D, círculo, tatuagem e escolha.
