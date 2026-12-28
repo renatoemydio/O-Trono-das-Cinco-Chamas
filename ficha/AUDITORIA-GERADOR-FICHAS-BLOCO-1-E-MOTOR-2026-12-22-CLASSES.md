@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVI-A** — Bardo, conhecimento e controle da música.
+**Última entrega XXVI-B** — Bardo, inspiração.
 
-**Próxima entrega** — XXVI-B, inspirar coragem e competência.
+**Próxima entrega** — XXVI-C, bardo níveis 6,9,12,15,18.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1360,3 +1360,9 @@ Próximo — XXVI-A, bardo música e conhecimento PDF 02/26–29.
 02/27–28. bardo 1.1 conforme, nível e Inteligência, sinergia de história, sem escolher 10/20. 1.2 conforme no limite comum por nível e ação de concentração, mas não consumir uma ativação para cada evento derivado. 1.3 conforme para proteção até 9 m e dez rodadas, sem estender a toda magia com componente verbal. 1.4 NC em completude. Fascinar exige percepção recíproca e vítima capaz de prestar atenção. Um alvo adicional a cada três níveis após o primeiro, imunidade ao mesmo bardo por 24 h se resistir e ameaça evidente rompe o efeito. O texto específico não explica a progressão ou imunidade. D de XV exceto recurso de 1.2.
 
 Próximo — XXVI-B, inspirar coragem e competência.
+
+### E1-02 • XXVI-B • 28/12/2026
+
+02/27–28. bardo 1.5/8.1/14.1/20.1 conformes nos bônus de moral +1 a +4 de coragem contra medo e encantamento, ataque e dano com armas por cinco rodadas após cessar. 3.1 conforme para competência +2 em perícia adequada de aliado que ouve e vê, 9 m e até dois minutos de concentração. Não confundir bônus de competência com moral. D em XV.
+
+Próximo — XXVI-C, bardo níveis 6,9,12,15,18.
