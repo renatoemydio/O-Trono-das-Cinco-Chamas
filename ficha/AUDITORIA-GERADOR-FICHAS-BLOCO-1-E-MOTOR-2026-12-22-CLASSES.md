@@ -892,3 +892,65 @@ Próximo lote — efeitos de perda e retomada, proficiência e escolhas de talen
 **Substituição opcional de conhecidas.** IA na progressão orientada. spell_plan 337–344 calcula incrementos, spell_choices 1043–1067 limita aquisições, saldo 1289 não modela remoção ligada à nova escolha. A edição de repertório não constitui verificação da janela. 02/27 bardo 5/8/11/14/17/20, 02/36 feiticeiro pares desde 4, 03/188 assassino 6/8/10. Em perfis já incluídos nos 23, 01/14 ref-5 e 06/18–19 ref-5488 12/15/18, 05/26 e 29 ref-4939 e 4942 pares desde 4, 06/92 ref-5718 pares desde 6, 07/12 e 16 ref-6026 e 6032 pares desde 4, 16/19–20 ref-9900 ímpares desde 5. Verificar mesmo círculo e diferença em relação ao máximo conforme o texto de cada classe. Não introduzir troca obrigatória nem duplicar vagas.
 
 Próximo lote — classificação funcional por ocorrência das descrições específicas e comuns e reconciliação com as demais rotas.
+
+## E1-02 • XV — Concessões com regra descritiva, 28/12/2026
+
+R100, mesma base de XI. Cada posição é nível.ordem, a partir de 1 em features do perfil na revisão b2caf7a165ebf258842462b1b9ba12a96ce15062. Fontes e páginas por ID em XI–XII. Cruzamento de habilidades_classe.rule_for por nome e radical, classe e conjunto comum com a prova de apply_level e project do lote IX. Unidade distinta das 106 divergências editoriais e dos 196 pares com omissão. Das 1.340 concessões registradas, 413 encontram regra específica ou comum em 48 perfis. As 927 com texto genérico não provam ausência de efeito. As 73 derivadas estão fora do denominador.
+
+* F (21) — Conforme no controle de existência de rota funcional específica. Movimento e alfabetização em classes_basicas 169, 181–182, graça em efeitos_basicos 392–416, talentos e estilos em habilidades_classe.automatic_feats 64 e seguintes, alterações do Discípulo e idiomas em prestigio.apply_choices 438–488 e ataques_basicos 25. Valem as condições de equipamento e as ressalvas de XIV. Não certifica toda a resolução em combate.
+* P (160) — Parcial. Não conforme para resolução integral no fluxo examinado. Há escolha, capacidade, contador, requisito ou canal, com aplicação residual ou incompleta. Ataque furtivo com dados serve à admissão em prestigio.requirement_state 289–295, sem prova de soma ao dano. O reconhecimento também alcança posições de texto genérico de ref-5488 níveis 9/13, ref-328 nível 1, ref-5558 nível 1 e ref-6129 níveis 6/9. Não recontar essas seis nas 413.
+* D (221) — Descrição registrada. Implementação ausente no controle de efeito específico nas rotas examinadas. Distinguir resolução situacional pelo mestre de omissão no cálculo persistente. Exemplo do segundo caso em 02 pp. 32–35, Druídico aparece na descrição sem concessão identificada na progressão. Não inferir falta de toda interface externa.
+* M (11) — Administração manual de companheiro, familiar, montaria ou aliado em companions. Não aplicável à inferência automática da ficha completa da criatura neste controle. Não elimina requisitos de aquisição do vínculo.
+
+|ID|F|P|D|M|
+|---|---|---|---|---|
+|barbaro|1.1 1.2|1.3 4.1 8.1 12.1 16.2 20.2|2.1 3.1 5.1 6.1 7.1 9.1 10.1 11.1 12.2 13.1 14.1 15.1 16.1 17.1 18.1 19.1 20.1|—|
+|bardo|—|1.2|1.1 1.3 1.4 1.5 3.1 6.1 8.1 9.1 12.1 14.1 15.1 18.1 20.1|—|
+|clerigo|—|1.2 1.3 1.4|1.1|—|
+|druida|—|—|1.2 1.3 1.4 1.5 2.1 3.1 4.1 5.1 6.1 7.1 8.1 9.1 10.1 11.1 12.1 13.1 14.1 15.1 15.2 16.1 18.1 18.2 20.1 20.2|1.1|
+|feiticeiro|—|1.2|—|1.1|
+|guerreiro|—|1.1 2.1 4.1 6.1 8.1 10.1 12.1 14.1 16.1 18.1 20.1|—|—|
+|ladino|—|1.1 3.1 5.1 7.1 9.1 10.1 11.1 13.1 13.2 15.1 16.1 17.1 19.1 19.2|1.2 2.1 3.2 4.1 6.1 8.1 9.2 12.1 15.2 18.1|—|
+|mago|1.1|1.3 5.1 10.1 15.1 20.1|—|1.2|
+|monge|1.1 3.1|1.3 2.2 6.1|1.2 2.1 3.2 4.1 4.2 5.1 6.2 7.1 8.1 9.1 10.1 10.2 11.1 11.2 12.1 12.2 13.1 14.1 15.1 16.1 16.2 17.1 17.2 18.1 19.1 20.1 20.2|—|
+|paladino|2.1|1.3 4.1 4.2 5.1 10.1 15.2 20.1|1.1 1.2 2.2 3.1 3.2 6.1 9.1 12.1 15.1 18.1|5.2|
+|ranger|1.2 2.1 3.1 6.1 11.1|1.1 4.2 5.1 10.1 15.1 20.1|1.3 7.1 8.1 9.1 13.1 17.1|4.1|
+|bruxo|—|1.1 1.2 3.1 5.1 6.1 7.1 9.1 11.1 11.2 14.1 16.1 17.1 20.1|2.1 3.2 4.1 7.2 8.1 10.1 11.3 12.1 13.1 15.1 18.1 19.1 20.2|—|
+|ref-1|—|—|17.1|—|
+|ref-5488|—|1.1 5.1 17.1|—|—|
+|ref-2383|—|—|—|2.1|
+|blackguard|—|2.2 4.1 5.2 7.1 10.1 10.2|1.1 1.2 1.3 2.1 3.1 3.2|5.1|
+|dwarven-defender|—|1.2 3.1 5.1 7.2 9.1|1.1 2.1 4.1 4.2 6.1 6.2 7.1 8.1 8.2 10.1 10.2|—|
+|horizon-walker|—|1.1 2.1 3.1 4.1 5.1 6.1 7.1 8.1 9.1 10.1|—|—|
+|arcane-archer|—|4.1 6.1 8.1|1.1 2.1 3.1 5.1 7.1 9.1 10.1|—|
+|archmage|—|1.1 2.1 3.1 4.1 5.1|—|—|
+|assassin|—|1.1 1.4 3.1 5.2 7.1 9.1|1.2 1.3 2.1 2.2 4.1 5.1 6.1 8.1 8.2 10.1|—|
+|eldritch-knight|—|1.1|—|—|
+|shadowdancer|—|—|1.1 2.1 2.2 2.3 3.1 4.1 5.1 5.2 6.1 7.1 8.1 10.1 10.2|3.2 6.2 9.1|
+|dragon-disciple|1.1 2.1 2.2 4.1 4.2 6.1 7.2 8.1|1.2 10.2|3.1 5.1 7.1 9.1 10.1|—|
+|duelist|—|—|1.1 2.1 3.1 4.1 5.1 6.1 7.1 8.1 9.1 10.1|—|
+|hierophant|—|1.1 2.1 3.1 4.1 5.1|—|—|
+|red-wizard|—|1.1 5.1|1.2 2.1 3.1 4.1 5.2 6.1 7.1 7.2 8.1 9.1 10.1 10.2|—|
+|loremaster|4.1 8.1|1.1 3.1 5.1 7.1 9.1|2.1 6.1 10.1|—|
+|thaumaturgist|—|2.1|1.1 3.1 4.1|5.1|
+|arcane-trickster|—|2.1 4.1 6.1 8.1 10.1|1.1 3.1 5.1 7.1 9.1|—|
+|ref-76|—|3.1 6.1 9.1|2.1 5.1|—|
+|ref-100|—|3.1|—|—|
+|ref-264|—|1.1 3.1 5.1|—|—|
+|ref-281|—|—|2.1|—|
+|ref-328|—|4.1 7.1 10.1|—|—|
+|ref-4987|—|—|9.1|—|
+|ref-5524|—|3.1 6.1 9.1|—|—|
+|ref-5558|—|4.1 7.1 10.1|—|—|
+|ref-5583|—|—|7.1|—|
+|ref-5606|—|4.1|—|—|
+|ref-5615|—|2.1 5.1 8.1|—|—|
+|ref-5638|—|3.1 6.1 9.1|—|—|
+|ref-5647|—|6.1|—|—|
+|ref-5673|—|3.1 6.1 9.1|—|—|
+|ref-6056|—|—|2.1|—|
+|ref-6129|—|3.1|2.1|—|
+|ref-6172|—|—|4.1 6.1 8.1|—|
+|ref-6223|—|2.1 5.1 8.1|3.1 4.1 6.1 7.1|—|
+
+Próximo lote — confronto de listas de perícias e proficiências com os blocos de origem, preservando exceções e leituras anteriores.
