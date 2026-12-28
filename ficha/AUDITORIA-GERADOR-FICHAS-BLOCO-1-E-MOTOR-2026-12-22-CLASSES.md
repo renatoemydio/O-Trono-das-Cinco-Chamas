@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXII-D** — Sentir Armadilhas do Saqueador.
+**Última entrega XXXII-E** — Ataque Furtivo do Saqueador.
 
-**Próxima entrega** — XXXII-E, Ataque Furtivo do Saqueador.
+**Próxima entrega** — XXXII-F, Ataque Furtivo do Caçador.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1612,3 +1612,9 @@ Próximo — XXXII-D, Sentir Armadilhas do Saqueador.
 07 PDF 70–71 ref-6223. 1.1/4.1/7.1/10.1 conformes nos valores +1/+2/+3/+4, sem adição dos patamares. As posições 4.1 e 7.1 recebem descrição comum D para Reflexos e CA contra armadilhas. 1.1 e 10.1 ficam em M por agrupamento com Encontrar Armadilhas e Domínio da Sorte, respectivamente. NC de cobertura descritiva nos extremos. Não transferir a capacidade de localizar ou desarmar para o bônus defensivo.
 
 Próximo — XXXII-E, Ataque Furtivo do Saqueador.
+
+### E1-02 • XXXII-E • 28/12/2026
+
+07 PDF 70–71 ref-6223 2.1/5.1/8.1. A remissão ao ladino confirma a regra comum para perda de Destreza ou flanqueamento, limite à distância e alvo vulnerável. Conforme em +1d6/+2d6/+3d6 e acumulação com outra classe. No nível 8 a contribuição é 3d6, não 6d6. P em XV apenas no alcance já demonstrado para requisitos.
+
+Próximo — XXXII-F, Ataque Furtivo do Caçador.
