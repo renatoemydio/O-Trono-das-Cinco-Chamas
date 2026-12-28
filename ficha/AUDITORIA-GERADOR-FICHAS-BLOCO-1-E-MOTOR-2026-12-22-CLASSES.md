@@ -197,3 +197,43 @@ Ordem expressa de Renato. E1-01 em 1cd8bd078cca3bb23d156255c644d2b1502544b0, cen
 - I3/M-019 IA no avanço geral. 03 PDF 210 tabela 6–19 prevê nível 21 com 210.000 XP, limites 24/12 e talento. status com esse total hipotético e nível efetivo 8 só oferece 12 avanços até 20. range termina antes de 21. O filtro precede a escolha de qualquer classe. Preservar tetos intrínsecos de prestígio e distinguir continuidade de classe de novo nível de personagem. Sem reabrir teto de XP removido.
 
 Próximo lote — conferir tabelas suplementares restantes e exceções de canais, prosseguir na matriz individual. Teste auxiliar de Mago 1 interrompido pela falta local de revisao_acervo.json, sem imputação ao produto.
+
+### E1-02 • lote II • 27/12/2026 • continuidade de 7fb94f7
+
+Mesma base r100. Lista nominal de 45 no central. Leitura visual 10, páginas PDF. Em todos os 25 registros complementos.json só há descrição em features[1], ingresso por confirmação manual e nenhuma proficiência estruturada. A coluna Especial abaixo identifica níveis posteriores com texto na tabela e registro ausente (IA nesse campo, 154 pares, sem presumir ausência de todo efeito independente). Nos outros níveis posteriores a coluna está vazia (NA para nova entrada). Ingresso automático IA, controle humano necessário. Canal indica exigência da tabela, travessão NA para avanço nessa coluna. IA no planejamento de cada canal indicado, inclusive o próprio e o psíquico em separado. prestigio.casting_steps retorna [] sem casting.levels antes de consultar elegibilidade. progressao.class_planning 385–403 busca features pela chave do nível e só cria plano nativo de prestígio para assassin e blackguard. casting_progression 14–32 permite perfil mago/ranger com desconto inicial constante, incapaz de representar intervalos alternados ou provar vínculo.
+
+|ID|PDF|Especial sem linha|Canal e níveis|
+|---|---:|---|---|
+|ref-7861|49|2–4,6–10|anterior1–10|
+|ref-7863|51|2–5|—|
+|ref-7864|52|2–5|anterior2–5|
+|ref-7865|53|2–10|—|
+|ref-7866|54|2–5|—|
+|ref-7867|57|2–5|—|
+|ref-7868|58|2–10|divina1–10|
+|ref-7869|59|2–5|arcana1–5|
+|ref-7870|60|2–5|divina1–5|
+|ref-7871|63|2–10|arcana1–10|
+|ref-7873|66|2–5|arcana1–5|
+|ref-7874|68|2–5|arcana1–5|
+|ref-7875|70|2–10|anterior1–10|
+|ref-7877|72|2–5|—|
+|ref-7878|74|2–10|—|
+|ref-7879|75|2–3,5–7,9–10|—|
+|ref-7880|77|2–3,5–6,8,10|clérigo2–10|
+|ref-7881|79|2–10|divina1–10|
+|ref-8168|176|4,7,10|psíquica2,3,5,6,8,9|
+|ref-8174|179|2–6,8–10|—|
+|ref-8177|181|2–5,7–10|anterior-ou-talento2,4,6,8,10|
+|ref-8178|183|2,4–8,10|própria1–10|
+|ref-8179|185|3,4,6,7,10|clérigo2–10|
+|ref-8181|188|2–6,8,10|anterior1–10|
+|ref-8182|190|2,4,5,7,10|dupla2,3,5,6,8,9|
+
+Dos avanços mágicos vinculados, excluir 7861 da ampliação dos 40. Há 12 novos vínculos obrigatórios de uma tradição (incluindo escolha de uma classe anterior), um duplo e um alternativo. Para 8182 seis posições e doze efeitos, para 8177 cinco escolhas sem concessão cumulativa. 8178 círculos 1–4 iniciam com zero em 1/3/5/7, distintos de indisponibilidade. 8168 não soma magias. Conferir sobreposições por ID antes do fechamento.
+
+Retificação NC da correspondência visual anterior de 7875, tabela 2–15 p.70 ampliada. BBA 0/1/1/2/2/3/3/4/4/5 contra médio 0/1/2/3/3/4/5/6/6/7. Excesso em 3–10 afeta ataques e ingresso. 7864 p.52 NC em perícias, falta Sobrevivência. Tendência não má e bloqueio de ex-agente dependem de controle humano. 7874 p.68 requer Evereska, BBA +4 e perícias específicas. 7866 pp.54–55 exige patrono e talentos extras em 2/4, 7871 p.63 metamagia em 1/4/7/10, 7877 p.72 ataque furtivo em 1/3/5 e talentos em 2/4. A descrição inicial de 7877 omite o ataque. 7867 e 8178 registram o conjunto inicial em uma linha, sem comprovar execução.
+
+Controle isolado recuperado com acervo completo. Guerreiro humano 1, atributos 14, planejamento de Mago 1 em class_planning retorna NC de conjurador 1, nível efetivo 1, espaços 3/2, cinco escolhas de primeiro círculo e 19 truques. Não generalizar a prestígios.
+
+Próximo lote — outras 20 tabelas da lista e reconciliação de canais.
