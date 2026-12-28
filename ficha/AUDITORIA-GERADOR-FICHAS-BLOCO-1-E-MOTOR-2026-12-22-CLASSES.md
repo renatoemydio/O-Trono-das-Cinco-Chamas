@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXX-E** — Duelista, restrição à segunda arma.
+**Última entrega XXXI-A** — Hierofante, escolhas por nível.
 
-**Próxima entrega** — XXXI-A, hierofante.
+**Próxima entrega** — XXXI-B, Mago Vermelho, especialização e defesa.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1540,3 +1540,9 @@ Próximo — XXX-E, arma secundária e dano preciso.
 03/193 duelist 5.1/10.1 conforme no dano de precisão 1d6/2d6 com arma perfurante de mão única e ponto vital vulnerável. NC na ambiguidade sobre escudo, o livro veda usá-lo, não só atacar com ele. Ter uma arma na segunda mão difere de atacar com ela. O ataque secundário impede esse benefício. 6.1,7.1,9.1 conformes na investida sob obstáculos, +1 de esquiva por nível em defesa total ou luta defensiva e desvio com arma apropriada. D. Exemplo de interação para o estilo de Aelar sem conceder nível de duelista.
 
 Próximo — XXXI-A, hierofante.
+
+### E1-02 • XXXI-A • 28/12/2026
+
+03/193–194 hierophant 1.1–5.1. Conforme na única escolha por nível. P, texto geral não individualiza limites de transferência, sacrifício ou uso. Separar nível de conjurador para efeitos de magia da obtenção de espaços, que não decorre dessas escolhas. Não importar Alta Arcana do arquimago.
+
+Próximo — XXXI-B, Mago Vermelho, especialização e defesa.
