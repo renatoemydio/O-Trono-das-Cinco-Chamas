@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XVII-E** — Druida 14.1–18.1, cinco posições.
+**Última entrega XVII-F** — Druida, 25 posições específicas examinadas de XVII-A a F.
 
-**Próxima entrega** — XVII-F, druida 18.2, 20.1 e 20.2. PDF 02/32,34.
+**Próxima entrega** — XVIII-A, bárbaro 1.1–3.1. PDF 02/23–25. Conferir movimento, alfabetização, fúria, esquiva e armadilhas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1021,3 +1021,9 @@ Próximo — XVII-E, druida 14.1–18.1. PDF 02/34–35.
 02 PDF 32, 34–35. Conforme em 14.1 e 18.1 para cinco e seis usos comuns, com ressalva compartilhada de XVII-C. 15.1 conforme para manter penalidades antigas, impedir novas e envelhecimento mágico, conservar benefícios e morte natural. 15.2 conforme para Enorme animal. 16.1 conforme para um uso elemental separado, quatro elementos, talentos e capacidades extraordinárias, sobrenaturais e similares a magia temporárias sem troca de tipo. Não conforme na precisão do tamanho. O texto remete a tamanho permitido sem delimitar Pequeno, Médio e Grande. Não herdar Enorme de 15.2. Gestão manual em XV.
 
 Próximo — XVII-F, druida 18.2, 20.1 e 20.2. PDF 02/32,34.
+
+### E1-02 • XVII-F • 28/12/2026
+
+02 PDF 32 e 34. 18.2 e 20.1 conformes nos dois e três usos elementais adicionais por dia. Mesma lacuna de tamanho de XVII-E no texto compartilhado. 20.2 conforme ao acrescentar Enorme só agora. No 18º, seis usos comuns e dois elementais não autorizam oito transformações animais. No 20º, os três usos elementais não substituem os seis comuns. D em XV, contabilidade manual. Fechadas 25 de 413 posições nesse recorte semântico. A conferência não homologa as fichas das criaturas.
+
+Próximo — XVIII-A, bárbaro 1.1–3.1. PDF 02/23–25. Conferir movimento, alfabetização, fúria, esquiva e armadilhas.
