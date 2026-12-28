@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-AE** — Talentos do Batedor.
+**Última entrega XXXIII-AF** — Armadilhas, Esquiva e Evasão.
 
-**Próxima entrega** — XXXIII-AF, Armadilhas, Esquiva e Evasão.
+**Próxima entrega** — XXXIII-AG, Terreno e ocultação.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1912,3 +1912,9 @@ Próximo — XXXIII-AE, Talentos do Batedor.
 06 PDF 11–12 ref-5476 4.1/8.1/12.1/16.1/20.1. Cinco oportunidades conformes. A orientação genérica de conferir requisitos é pertinente, mas não contém o conjunto fechado da p. 12. Mesmo quando agrupada com outras habilidades a escolha exige lista e pré-requisitos. Preservar parecer anterior sobre o seletor.
 
 Próximo — XXXIII-AF, Armadilhas, Esquiva e Evasão.
+
+### E1-02 • XXXIII-AF • 28/12/2026
+
+06 PDF 11–12 ref-5476 1.1/2.1/5.1. Tabela confirma patamares. NC de descrição sobre Procurar acima de CD 20 e Operar Mecanismo em armadilhas mundanas ou mágicas. A expressão ampla sobre surpresa em 2.1 remete ao bárbaro, insuficiente para garantir ação na rodada de surpresa. A tabela localiza Evasão no 5º apesar da lacuna do parágrafo, que remete ao monge.
+
+Próximo — XXXIII-AG, Terreno e ocultação.
