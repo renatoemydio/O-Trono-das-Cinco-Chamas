@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-ER** — Opções elementais e voo.
+**Última entrega XXXIII-ES** — Guerreiro Urso, formas e fúria.
 
-**Próxima entrega** — XXXIII-ES, ref-216 Guerreiro Urso, formas e fúria.
+**Próxima entrega** — XXXIII-ET, Faro e ativação adicional.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2614,3 +2614,9 @@ Próximo — XXXIII-ER, Opções elementais e voo.
 01 PDF 58–59 ref-212. NC IX 1.1/3.1/5.1. Elemental do fogo permite Escudo de Fogo com níveis de druida e classe somados. Elemental do ar permite camuflagem livre sem afetar visão por um minuto por nível ou até dissipar. Asas em forma alada ou elemental do ar somam 9 m ao voo e melhoram manobra uma categoria. Fluxo exige acesso à forma elemental mas pode iniciar fora da forma selvagem, três vezes ao dia em ação de movimento, deslocamento terrestre básico sem provocar nem agir de outro modo, retorno à forma anterior.
 
 Próximo — XXXIII-ES, ref-216 Guerreiro Urso, formas e fúria.
+
+### E1-02 • XXXIII-ES • 28/12/2026
+
+01 PDF 60–61 ref-216. NC IX 1.1/5.1/10.1. Durante fúria ou frenesi até cessar, usos limitados por eles, mantendo opções anteriores. Substitui modificadores físicos, conserva Vontade e penalidade na CA. Força/Destreza/Constituição +8/+2/+4 negro, +16/+2/+8 marrom, +20/+2/+8 atroz. Como metamorfose para tamanho, movimento, armadura e armas naturais, espaço, alcance e extraordinárias, inclusive Agarrar Aprimorado nas últimas duas. Ajuste de PV por Constituição sem cura.
+
+Próximo — XXXIII-ET, Faro e ativação adicional.
