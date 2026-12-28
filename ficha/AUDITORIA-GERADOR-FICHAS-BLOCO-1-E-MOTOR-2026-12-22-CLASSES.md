@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XVIII-A** — Bárbaro 1.1 a 3.1.
+**Última entrega XVIII-B** — Bárbaro 4.1 a 8.1.
 
-**Próxima entrega** — XVIII-B, bárbaro 4.1–8.1. PDF 02/24–25.
+**Próxima entrega** — XVIII-C, bárbaro 9.1 a 12.2. PDF 02/24–25.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1033,3 +1033,9 @@ Próximo — XVIII-A, bárbaro 1.1–3.1. PDF 02/23–25. Conferir movimento, al
 02 PDF 24–25, XV. 1.1 e 1.2 conformes nas condições de +3 m e no reconhecimento da alfabetização em multiclasse por classes_basicas 169–170,181–182. A existência do indicador não prova débito de dois pontos. 1.3 conforme em uma ativação por dia e combate, +4 For/Con, +2 moral Vontade, −2 CA, duração pela Con ajustada. Não conforme na precisão do texto. Falta distinguir o aumento de PV pela Constituição de PV temporários, término voluntário, restrições de conjuração, gatilhos, palavras de comando, complementos e talentos. A remissão às perícias não explicita as exceções Equilíbrio, Arte da Fuga, Intimidação e Cavalgar. O exemplar chama o estado final de exausto mas especifica −2 em For/Des e veto de corrida. Não aplicar por nome a penalidade maior de exaustão. 2.1 e 3.1 conformes no texto para surpresa/invisibilidade salvo imobilização e +1 contra armadilhas em Reflexos e esquiva na CA. D nos dois, resolução situacional.
 
 Próximo — XVIII-B, bárbaro 4.1–8.1. PDF 02/24–25.
+
+### E1-02 • XVIII-B • 28/12/2026
+
+02 PDF 24–25. 4.1 e 8.1 conformes na cota de duas e três fúrias diárias, texto comum sujeito a XVIII-A. 5.1 conforme contra flanqueamento, resguardada a exceção de ladino com quatro níveis a mais e soma dos níveis pertinentes de Esquiva Sobrenatural. 6.1 conforme em +2 cumulativo de Sentir Armadilhas. 7.1 conforme em redução 1/—, descrição incompleta quanto ao piso zero e aos ataques de armas ou naturais. Não abater de qualquer fonte de dano. Administração situacional em 5.1, 6.1 e 7.1.
+
+Próximo — XVIII-C, bárbaro 9.1 a 12.2. PDF 02/24–25.
