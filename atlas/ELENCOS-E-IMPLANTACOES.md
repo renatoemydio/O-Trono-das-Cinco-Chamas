@@ -421,7 +421,7 @@ O relato de Marda e os documentos chegaram ao acolhimento. Não há prova de cir
 
 ## Sessão 08 · Ninho Verde · conhecimento adquirido em 26 de Nightal
 
-[Consequências CP6](../../historico/SES-000008/cp6/CP6-01-MATRIZ-CONSEQUENCIAS.md) · [ocorrências CP3](../../historico/SES-000008/cp3/LOTE-07.md) e [LOTE-09](../../historico/SES-000008/cp3/LOTE-09.md). Este delta registra apenas o contato ocorrido e o conhecimento efetivamente situado; não promove rumor a fato objetivo nem atualiza o relógio dos agentes.
+[Consequências CP6](../historico/SES-000008/cp6/CP6-01-MATRIZ-CONSEQUENCIAS.md) · [ocorrências CP3](../historico/SES-000008/cp3/LOTE-07.md) e [LOTE-09](../historico/SES-000008/cp3/LOTE-09.md). Este delta registra apenas o contato ocorrido e o conhecimento efetivamente situado; não promove rumor a fato objetivo nem atualiza o relógio dos agentes.
 
 | Agente | Conhecimento adquirido e limites no corte |
 |---|---|
