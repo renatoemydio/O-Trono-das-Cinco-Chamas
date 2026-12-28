@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-IA** — Muralha e reações.
+**Última entrega XXXIII-IB** — Véus vermelho, laranja e amarelo.
 
-**Próxima entrega** — XXXIII-IB, Véus vermelho, laranja e amarelo.
+**Próxima entrega** — XXXIII-IC, Véus verde a violeta.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3136,3 +3136,9 @@ Próximo — XXXIII-IA, Muralha e reações.
 05 PDF 47–48 ref-5019. NC IX 1.1/4.1/6.1. Muralha imóvel sem moldar começa a 9 m, até 3 m de comprimento e 1,5 m de altura por nível, dez minutos por nível, camuflagem bilateral, passagem segura do criador e opcional num sentido. Reativa imediata entre início e conclusão do ataque. Dupla omitida, dois véus por um uso, mais fraco externo atravessado e desfeito primeiro.
 
 Próximo — XXXIII-IB, Véus vermelho, laranja e amarelo.
+
+### E1-02 • XXXIII-IB • 28/12/2026
+
+05 PDF 47–48 ref-5019. NC IX 1.1/2.1/3.1 faltam nomes dos dois primeiros. Círculos 4/5/6. Bloqueiam respectivamente disparos mundanos, mágicos inclusive raios, gases e névoas e petrificação. Amarelo pessoal ou área protege também de veneno externo. Travessia 20 fogo, 40 ácido ou 80 eletricidade, Reflexos reduz à metade. Anulação mútua com Cone Glacial, Lufada de Vento ou Desintegrar respectivamente.
+
+Próximo — XXXIII-IC, Véus verde a violeta.
