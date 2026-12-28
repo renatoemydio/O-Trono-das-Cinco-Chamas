@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-R** — Iaijutsu e Iniciativa.
+**Última entrega XXXIII-S** — Atemorizar.
 
-**Próxima entrega** — XXXIII-S, Atemorizar.
+**Próxima entrega** — XXXIII-T, Presença Aterradora.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1834,3 +1834,9 @@ Próximo — XXXIII-R, Iaijutsu e Iniciativa.
 01 PDF 16 ref-19 5.1/8.1. Nomes conformes. NC de descrição. Mestre em Iaijutsu equivale a Saque Rápido somente para a katana e a wakizashi do samurai. Iniciativa Aprimorada é aquisição do próprio talento sem essa restrição. O registro da característica por si só não demonstra o bônus aplicado.
 
 Próximo — XXXIII-S, Atemorizar.
+
+### E1-02 • XXXIII-S • 28/12/2026
+
+01 PDF 16 ref-19 6.1/10.1/14.1. Aterrorizar na tabela e no cadastro corresponde a Atemorizar no parágrafo. NC de descrição. +4 em Intimidação e desmoralização individual no 6º. No 10º um teste alcança todos os oponentes em 18 m com ação padrão. No 14º a ação passa a movimento. Não confundir com o teste de Vontade do 20º.
+
+Próximo — XXXIII-T, Presença Aterradora.
