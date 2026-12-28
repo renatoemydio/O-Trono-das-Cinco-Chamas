@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-GH** — Forma instantânea ou multiforme.
+**Última entrega XXXIII-GI** — Monge Tatuado, progressão e seleção.
 
-**Próxima entrega** — XXXIII-GI, ref-319 Monge Tatuado, progressão e seleção.
+**Próxima entrega** — XXXIII-GJ, Tatuagens de atributo.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2866,3 +2866,9 @@ Próximo — XXXIII-GH, Forma instantânea ou multiforme.
 01 PDF 83–85 ref-310. NC IX 5.1 lista ambas sem condição de exclusividade. Mudança ilimitada dá transformação por movimento. Metamorfose conjurada, habilidade limitada ou forma selvagem permite trocar repetidamente por ação padrão na duração, recuperação de PV só na primeira transformação, voltar à forma original encerra o efeito.
 
 Próximo — XXXIII-GI, ref-319 Monge Tatuado, progressão e seleção.
+
+### E1-02 • XXXIII-GI • 28/12/2026
+
+01 PDF 86–88 ref-319. NC IX 1.1/3.1/5.1/7.1/9.1. Imagem PDF 86 confirma tabela 2–33 com primeira tatuagem omitida em 1.1 e nova a cada dois níveis. LD, coluna direita começa em Usar Armas com frase interrompida, sem discriminar habilidades de monge. Não deduzir progressão do exemplo. Retorno a monge permitido. Antimagia suspende benefícios. Salvo contínuas ou indicação específica, movimento sem provocar, sobrenaturais exceto Lua Crescente. Nos lotes seguintes T indica quantidade de tatuagens e N nível desta classe.
+
+Próximo — XXXIII-GJ, Tatuagens de atributo.
