@@ -76,6 +76,21 @@ Conforme CP5.02–05, não foi comprovado encontro remunerável nem objetivo con
 - Aelar permanece referido como nível 8 na base documental CP4.01, sem alteração de nível ou progressão por CP5. Os níveis/saldos dos companheiros não foram presumidos além do necessário à apuração sem prêmio.
 - **Estado:** CP4 documentalmente aceito com ressalvas; CP5.06 aceito; CP6 documental autorizado e iniciado; nenhum efeito aplicado. 
 
+### Complemento CP10.02 — classificação cumulativa da entrada SES-000008 já existente
+
+Este complemento integra a entrada CP4/CP5 acima; **não cria nova entrada de sessão, não repete a tabela de XP e não altera qualquer registro anterior**. Referências: [CP4.06](SES-000008/cp4/CP4-06-CONSOLIDACAO.md), [CP5.06](SES-000008/cp5/CP5-06-PROPOSTA-FINAL.md), [CP8.03](SES-000008/cp8/CP8.03-CAUSALIDADE-DELTAS-MECANICOS-XP.md), [CP9](SES-000008/MARCO-RETOMADA-CP9.md) e [reunião CP10.01](SES-000008/cp10/CP10.01-PROVAS-CP1-A-CP9.md).
+
+| Estado documental | Classificação no corte SES-000008 |
+|---|---|
+| **Comprovadamente aplicada** | Nenhum efeito mecânico novo da Sessão 8 tem aplicação comprovada por recibo/revisão da Ficha 2.0. Não há escrita ou aplicação nesta operação. Os efeitos de sessões anteriores permanecem apenas nas entradas históricas e proprietários originais; não os recontar como novos. |
+| **Apurada não aplicada** | XP adquirido nesta sessão: **0 XP** para Aelar Valethor, **0 XP** para Thilvara, **0 XP** para Thorek e **0 XP** para Tae, conforme tabela CP5 já existente acima. Apuração aceita, sem crédito, saldo, progressão ou lançamento. |
+| **Pendente de apuração** | Provisões/refeições: quantidades e origem patrimonial não demonstradas. Ocupação das pedras e estado das magias/espadas: sem validação independente. Itens: triagem documental parcial, sem homologação completa de posse, propriedades, uso ou transação. Motor proprietário não executado; ficha não consultada nem escrita nesta operação. |
+| **Aplicação incerta** | Pagamento narrado de **2 PO** por hospedagem/ceia: o fato narrado é preservado, mas não há prova suficiente de débito individual ou agregação na ficha. Não debitar novamente, não reembolsar e não converter em aplicado ou não aplicado sem evidência. |
+
+O horário exato continua indeterminado. As duas referências de imagens externas do original CP1 permanecem sem bytes incorporados; isto é limitação de preservação documental, não delta mecânico. O teletransporte para Iversham, vendas, retorno, entrega de itens e diligências continuam declarações/ações pendentes não resolvidas, conforme T-002737 e o marco CP9; não criar movimento, consumo, receita, despesa ou baixa antes da arbitragem pertinente. A ação de teletransporte já declarada não exige redeclaração na abertura posterior, salvo revogação, impedimento real ou escolha nova.
+
+**Integridade cumulativa:** a entrada SES-000007 e todas as notas anteriores permanecem integralmente preservadas. Este complemento não reabre nem recredita as causas de sessões anteriores, não cria saldo paralelo, não altera blocos de companheiros e não transfere dados à ficha. A ordem de somente anotar permanece vigente.
+
 ## Continuação
 
 Próximas ocorrências entram aqui por ordem de sessão e causa, com vínculo à linha anterior quando a modificarem. A falta de lançamento na ficha não apaga o fato jogado. A aceitação desta documentação não autoriza aplicação.
