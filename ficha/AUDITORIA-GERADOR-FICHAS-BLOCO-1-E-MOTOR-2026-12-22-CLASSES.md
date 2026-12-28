@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-FX** — Cambalear e defesa.
+**Última entrega XXXIII-FY** — Talentos e cura.
 
-**Próxima entrega** — XXXIII-FY, Talentos e cura.
+**Próxima entrega** — XXXIII-FZ, Investida espiralada e sopro.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2806,3 +2806,9 @@ Próximo — XXXIII-FX, Cambalear e defesa.
 01 PDF 79–80 ref-288. NC IX 2.1 investida até dobro do deslocamento sem linha reta, Acrobacia CD 15 no início evita provocar em áreas ameaçadas. Falta Jogo de Cintura no 3º, esquiva +2 contra oponente selecionado no turno. 4.1/9.1 CA +1/+2, distinto da esquiva dirigida.
 
 Próximo — XXXIII-FY, Talentos e cura.
+
+### E1-02 • XXXIII-FY • 28/12/2026
+
+01 PDF 80 ref-288. NC IX 6.1/7.1 Fintar Aprimorado e Agarrar Aprimorado sem requisitos. 8.1 até três vezes por dia sob efeito de dose, ação padrão sem provocar converte uma em Curar Ferimentos Moderados como poção ingerida, desfaz modificadores daquela dose.
+
+Próximo — XXXIII-FZ, Investida espiralada e sopro.
