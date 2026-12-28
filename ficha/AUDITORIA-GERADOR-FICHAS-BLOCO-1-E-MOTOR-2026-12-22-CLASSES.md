@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-GV** — Talentos e retorno do ex-samurai.
+**Última entrega XXXIII-GW** — Senhor das Rochas, concessões ímpares.
 
-**Próxima entrega** — XXXIII-GW, Senhor das Rochas, concessões ímpares.
+**Próxima entrega** — XXXIII-GX, Poder rochoso, escolha e efeitos pessoais.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2950,3 +2950,9 @@ Próximo — XXXIII-GV, Talentos e retorno do ex-samurai.
 01 PDF 91–92 ref-328. NC IX 5.1/9.1 exigem requisitos. Arquearia Montada, Ataque em Movimento, Atropelar, Combate Montado, Investida Implacável, Tiro Certeiro, em Movimento, Longo, Múltiplo, Preciso, Preciso Aprimorado ou Rápido. Ex-samurai recupera kiai anterior, desde seis níveis também modalidades de atemorizar adquiridas. Com 11 ou mais admite troca de níveis de samurai por ronin um a um, sem mudar nível total e com perda de recursos dos níveis cedidos.
 
 Próximo — XXXIII-GW, Senhor das Rochas, concessões ímpares.
+
+### E1-02 • XXXIII-GW • 28/12/2026
+
+01 PDF 92–94 ref-331. NC IX 1.1/3.1/5.1/7.1/9.1. Unguento de lama por ação padrão cura o próprio usuário em 1d8 + nível de classe uma vez ao dia. Moldar Rochas, Conto das Rochas e Terremoto uma vez por dia cada, Mesclar-se às Rochas uma vez ao dia por nível da classe. Usar nível de classe como conjurador.
+
+Próximo — XXXIII-GX, Poder rochoso, escolha e efeitos pessoais.
