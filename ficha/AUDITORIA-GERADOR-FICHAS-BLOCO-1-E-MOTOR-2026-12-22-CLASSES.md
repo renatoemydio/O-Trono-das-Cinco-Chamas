@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XX-F** — Lâmina Maldita, cinco posições finais e escolha associada.
+**Última entrega XXI-A** — Especializações das 177 classes e 1.941 entradas de perícia.
 
-**Próxima entrega** — XXI-A, testar a especialização de Conhecimento em progressao e prestigio, inclusive multiclasse.
+**Próxima entrega** — XXI-B, verificar o custo e o teto multiclasse de ref-45 e os aliases de planos.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1149,3 +1149,11 @@ Próximo — XX-F, ref-5 10/12/15/16/20 e talento em 5. PDF 01/14.
 01 PDF 14, ref-5. 12.1, 16.1 e 20.1 conformes na cota 1/2/3 da aura. Gestão manual de ativação livre por três rodadas mais bônus de Carisma, com 20% de falha em ataques corporais ou à distância recebidos. O plural 3/dias do cadastro ainda corresponde ao padrão U. Talentos em 5.1, 10.1, 15.1 e 20.1 conformes no calendário. U prevalece nos extremos e T nos níveis intermediários. Nenhum dos dois ramos filtra Foco em Magia e sua versão maior para Encantamento, Necromancia ou Transmutação, as duas versões de Magia Penetrante e Magias em Combate. IA nesse retorno conforme XIV. 5.1 já pertence à contagem de XX-D.
 
 Próximo — XXI-A, testar a especialização de Conhecimento em progressao e prestigio, inclusive multiclasse.
+
+### E1-02 • XXI-A • 28/12/2026
+
+Controle diferencial de representação, não nova contagem de perícias. Execução isolada dos corpos de prestigio.norm, skill_matches, progressao.skill_names, skills_for e ficha35.matematica.limite_pericia. Catálogos reais com chaves correspondentes ao perfil, sem outros registros, graduações, talentos ou domínios. Adaptadores de tipo e identificadores locais, sem gravação. Em 1.941 entradas de lista, 1.941 autorreconhecimentos de nome, usando natureza para curingas. Conforme na reflexividade apenas.
+
+Com nome Conhecimento e especialização separada, onze entradas por perfil (dez famílias e duas grafias dos planos). Das 177 identidades, 123 aceitam tudo, 40 nenhuma e 14 selecionam. Não equiparar as 123 aos 86 falsos positivos já demonstrados. Identificação exata pelos nomes da coluna de perícias da matriz inicial. Conhecimento sem especialização e curingas aceitam todas, ausência da família rejeita todas. Os 14 seletivos são clerigo, druida, feiticeiro, ladino, monge, paladino, ranger, bruxo, blackguard, horizon-walker, eldritch-knight, hierophant, thaumaturgist e mystic-theurge. O conjunto aceito corresponde às especializações literais do cadastro quando o campo é separado, com ressalva de XXI-B. Sem substituir a análise de domínio de XVI.
+
+Próximo — XXI-B, verificar o custo e o teto multiclasse de ref-45 e os aliases de planos.
