@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXVIII-C** — Posição defensiva do anão protetor.
+**Última entrega XXVIII-D** — Anão protetor, bônus de defesa e mobilidade.
 
-**Próxima entrega** — XXVIII-D, ajuste de CA e mobilidade.
+**Próxima entrega** — XXVIII-E, defesas passivas e limites.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1438,3 +1438,9 @@ Próximo — XXVIII-C, anão protetor e posição defensiva.
 03/182–183 dwarven-defender 1.2,3.1,5.1,7.2,9.1. Conforme em 1–5 ativações, +2 For, +4 Con, +2 de resistência e +4 de esquiva na CA, duração 3 + modificador de Con ajustado. P. NC na precisão do término, o abatimento remete à classe mas omite −2 em Força pelo resto do combate. Não importar as perdas da Fúria. Pontos por Constituição não são consumidos primeiro como PV temporários.
 
 Próximo — XXVIII-D, ajuste de CA e mobilidade.
+
+### E1-02 • XXVIII-D • 28/12/2026
+
+03/182–183 dwarven-defender 1.1/4.1/7.1/10.1 conformes em +1 a +4 de esquiva, não somar os degraus anteriores. Pode coexistir com o modificador da posição quando elegível. 8.1 conforme na exceção de passo de ajuste de 1,5 m por rodada sem interromper a posição. Não permite deslocamento normal, Furtividade ou Saltar durante a posição. D em XV.
+
+Próximo — XXVIII-E, defesas passivas e limites.
