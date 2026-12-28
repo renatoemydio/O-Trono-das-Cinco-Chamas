@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XIX-D** — Infiltrador Noturno, níveis 6–10.
+**Última entrega XIX-E** — Infiltrador Noturno, conflito de sinal e condições dos níveis 1–4.
 
-**Próxima entrega** — XIX-E, ref-5596 controle de sinal e progressões em equipe, PDF 06/46–47.
+**Próxima entrega** — XIX-F, ref-5596 5–10, conflito de Evasão Aprimorada 06/46–47.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -1101,3 +1101,9 @@ Próximo — XIX-D, ref-5596 níveis 6–10. PDF 06/46–47.
 06 PDF 46–47, ref-5596. 6.1 NC, Evasão aprimorada preservada, Maestria em perícia truncada e Instrumentos especializados ausente. 7.1 NC, preserva +3, falta Rastro invisível dos aliados. 8.1 NC, preserva Infiltração em equipe +4, perde Ataque furtivo em equipe +2d6. 9.1 NC, preserva ação de movimento sem duas utilizações diárias. 10.1 NC, preserva Mimetismo sem concluir Sentir Armadilhas em equipe +4. O ramo R não recompõe nenhum sufixo. Conferir a cláusula de alcance de 9 m em ataques à distância e a de aliados em flanqueamento separadamente. Não transferir o bônus indiscriminadamente a todos os integrantes.
 
 Próximo — XIX-E, ref-5596 controle de sinal e progressões em equipe, PDF 06/46–47.
+
+### E1-02 • XIX-E • 28/12/2026
+
+06 PDF 46–47, ref-5596. Complementa XIX-C. 1.1 Não conforme, texto específico de Sentir Armadilhas em Equipe concede +1 em Reflexos e esquiva na CA contra armadilhas, coerente com +2/+3/+4 em 4/7/10. Prevalece sobre o sinal negativo na tabela e no cadastro. Aliados até 9 m também são abrangidos. 2.1 NC no detalhamento de Infiltração em Equipe. Após uma hora de estudo a até 18 m, +2 de competência nas perícias indicadas por 24 h no local, compartilhado em 9 m sem exigir estudo pelo aliado, +4 em 8.1. Postura Firme evita a condição de surpreendido ao escalar ou equilibrar-se, soma o nível ao teste para manter-se após dano. 3.1 Fuga exige apenas movimento na rodada para +4 de esquiva e pode ser cedida por ação rápida em 9 m por uma rodada. 4.1 Detectar magia à vontade. Gestão manual desses gatilhos. A presença dos nomes não os explica.
+
+Próximo — XIX-F, ref-5596 5–10, conflito de Evasão Aprimorada 06/46–47.
