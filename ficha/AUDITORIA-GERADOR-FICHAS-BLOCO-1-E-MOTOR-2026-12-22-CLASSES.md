@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-DP** — Medo e juramento da ira.
+**Última entrega XXXIII-DQ** — Defesa final do Dragão Púrpura.
 
-**Próxima entrega** — XXXIII-DQ, Defesa final do Dragão Púrpura.
+**Próxima entrega** — XXXIII-DR, Cavaleiro Protetor, tática e porto seguro.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2446,3 +2446,9 @@ Próximo — XXXIII-DP, Medo e juramento da ira.
 01 PDF 37–39 ref-122. NC IX 3.1/4.1. Medo uma vez ao dia como mago de nível da classe, CD 10 + nível da classe + modificador de Carisma, aliados imunes. Juramento DN no 3º pela prosa e 4º pela tabela e cadastro. Livre uma vez ao dia contra um adversário até 18 m. Moral +2 em ataques corporais, dano de arma, resistências e perícias contra ele até fim do encontro ou fuga por ação de rodada completa.
 
 Próximo — XXXIII-DQ, Defesa final do Dragão Púrpura.
+
+### E1-02 • XXXIII-DQ • 28/12/2026
+
+01 PDF 37–39 ref-122. NC IX 5.1. Uma vez ao dia, aliados em 3 m recebem 2d10 PV temporários. A prosa indica nível do personagem mais modificador de Carisma como quantidade e duração em rodadas. Exemplo de Ardalis nível total 10, classe 5 e Carisma 15 usa sete aliados e ação padrão. DN para diferença 12 versus 7, sem aplicar o exemplo como correção.
+
+Próximo — XXXIII-DR, Cavaleiro Protetor, tática e porto seguro.
