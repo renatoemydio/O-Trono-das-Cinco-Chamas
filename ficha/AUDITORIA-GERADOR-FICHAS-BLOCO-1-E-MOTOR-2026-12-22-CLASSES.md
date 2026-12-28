@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-HO** — Sonda mental.
+**Última entrega XXXIII-HP** — Feitiço eterno.
 
-**Próxima entrega** — XXXIII-HP, Feitiço eterno.
+**Próxima entrega** — XXXIII-HQ, Encantamento e dominação.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -3064,3 +3064,9 @@ Próximo — XXXIII-HO, Sonda mental.
 05 PDF 34 ref-4969. NC IX 3.1/7.1 dois e quatro usos diários. Efeito mental de 2º círculo, padrão, pensamentos superficiais de vivo visível até 30 m, Vontade CD 12 + modificador primário anula, concentração até dez minutos. Bloqueios de 30 cm pedra, 2,5 cm metal, 3 mm chumbo ou 1 m madeira ou detritos.
 
 Próximo — XXXIII-HP, Feitiço eterno.
+
+### E1-02 • XXXIII-HP • 28/12/2026
+
+05 PDF 33–35 ref-4969. NC IX 4.1/6.1/8.1/10.1 limites simultâneos 1/2/3/4, omitidos 2 e 4. Uma tentativa diária em vivo Grande ou menor a menos de 30 m, Vontade CD 14 + modificador primário anula. Nova tentativa excedente libera o mais antigo mesmo se falhar. Ferimento pelo dominador ou aliado encerra. Cancelar Encantamento contra nível 5 + classe funciona, Dissipar Magia não.
+
+Próximo — XXXIII-HQ, Encantamento e dominação.
