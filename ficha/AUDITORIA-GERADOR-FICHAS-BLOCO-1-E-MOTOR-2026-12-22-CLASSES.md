@@ -5,9 +5,9 @@
 
 Projeto 1f5b0631-cee3-42a1-aa4a-b7fb67453163 · main · auditoria central §§50–52. R100 Sites 45, Gerador-de-Campanha b2caf7a165ebf258842462b1b9ba12a96ce15062 em integracoes/ficha-2.0/site. Diagnóstico apenas. Não alterar ficha, publicar versão, implementar ou iniciar E1-03.
 
-**Última entrega XXXIII-GD** — Empurrão e lançamento.
+**Última entrega XXXIII-GE** — Voo telecinético.
 
-**Próxima entrega** — XXXIII-GE, Voo telecinético.
+**Próxima entrega** — XXXIII-GF, Metamorfo de Guerra, condições e armas.
 
 Preservar I–XVI e §52 (62d35e9). 177 classes, 1.884 pares e 45 tabelas encerrados no recorte estrutural. Saldo semântico em XV (413 específicas ou comuns) e IX (927 genéricas), especializações e armas de XVI e combinações residuais. Não somar controles sobrepostos.
 
@@ -2842,3 +2842,9 @@ Próximo — XXXIII-GD, Empurrão e lançamento.
 01 PDF 81–83 ref-300. NC IX 4.1 usa nível de conjurador em vez de ataque base e modificador mental pertinente no dano da arma lançada. Mantém efeito, recarga 1d4 rodadas. 5.1 lançamento vertical ainda encerra. Vontade e resistência à magia aplicáveis, altura 3 m por nível de conjurador, queda no início da ação seguinte do mestre, 1d6 por 3 m.
 
 Próximo — XXXIII-GE, Voo telecinético.
+
+### E1-02 • XXXIII-GE • 28/12/2026
+
+01 PDF 81–83 ref-300. NC omitido em 4.1. Força contínua, ação de movimento, voo perfeito 6 m próprio e de voluntários em direções independentes. Uma criatura Média ou menor com carga pesada por três níveis de conjurador, custo dobra por categoria maior. Afastamento além de 12 m, dissipação ou perda de concentração implica queda imediata, 1d6 por 3 m até 20d6.
+
+Próximo — XXXIII-GF, Metamorfo de Guerra, condições e armas.
