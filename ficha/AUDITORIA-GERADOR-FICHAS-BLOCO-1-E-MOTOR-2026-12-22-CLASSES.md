@@ -4534,3 +4534,9 @@ Próximo — XXXIII-QZ: requisitos e estrutura numérica, depois saldo específi
 **ref-5658 — Requisitos e estrutura.** Aventureiro PDF 69–71: um talento e duas exigências de graduação (8+4) indicados em única confirmação textual, sem representação individual estruturada. Onze famílias de perícia; especialização natureza não discriminada. D10, dez níveis, BBA bom, Fortitude e Reflexos fortes, 4 + modificador de Inteligência compatíveis. Classificações gerais podem parametrizar progressão numérica; não presumir ausência do cálculo pelo fato de a tabela não estar duplicada. Sem concessão adicional de proficiência, campo vazio compatível. Diagnóstico documental, não funcional.
 
 Próximo — XXXIII-RA: saldo específico de componentes, incluindo recorrências e omissão.
+
+### E1-02 • XXXIII-RA • 29/12/2026
+
+**ref-5658 — Saldo dos componentes.** Onze componentes em dez posições e seis famílias. Companheiro animal: quatro concessões em 1/4/7/10, três adicionais com modificadores ficcionais −3/−6/−9 ausentes do cadastro nominal. Comunicação mágica: três patamares 1/2/3 por dia em 3/6/9, grafia N9 divergente. Quatro restantes: uma omitida (empatia), três identificadas nominalmente. Sete completos, três parciais, um omitido; quatro posições parciais. Sem inferência de efeito funcional, alteração ou teste.
+
+Próximo — XXXIII-RB: conciliação documental dos recibos B03-220–222.
