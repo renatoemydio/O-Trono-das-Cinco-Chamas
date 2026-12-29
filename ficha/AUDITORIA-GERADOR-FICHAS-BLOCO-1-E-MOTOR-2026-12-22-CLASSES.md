@@ -4504,3 +4504,9 @@ Próximo — XXXIII-QU: ref-5647, triagem documental.
 **ref-5647 — Triagem nominal.** Aventureiro, tabela 2–16 (PDF 68, impressa 64): 12 componentes, sete posições e nove mecanismos ficcionais. Sete registros presentes nominalmente e cinco omitidos; duas posições completas (5 e 6), cinco parciais. DV d6, sete níveis, BBA médio, Reflexos forte e oito pontos de perícia básicos compatíveis. Seis requisitos de graduação (total 32) não discriminados em campos próprios; 27 famílias de perícia no cadastro. A primeira minuta foi corrigida mediante confronto do catálogo; efeito funcional não demonstrado. Sem descrever procedimentos ou inferir aplicação universal.
 
 Próximo — XXXIII-QV: requisitos e estrutura numérica; depois saldo nominal e conciliação documental.
+
+### E1-02 • XXXIII-QV • 29/12/2026
+
+**ref-5647 — Requisitos e estrutura.** Aventureiro, PDF 66–68. Seis graduações (8, 4, 8, 4, 4, 4; total 32) e um talento; no cadastro resta uma confirmação textual com talento nominal, sem graduações estruturadas. As 27 famílias são compatíveis, mas quatro especializações de Conhecimento não discriminadas. D6, sete níveis, BBA médio, Reflexos forte e 8 + modificador de Inteligência compatíveis. Quatro categorias abstratas de proficiência da fonte não representadas no campo vazio. Diagnóstico nominal exclusivamente de RPG; aplicação funcional e demais rotas não demonstradas.
+
+Próximo — XXXIII-QW: saldo nominal das características fictícias por posição.
