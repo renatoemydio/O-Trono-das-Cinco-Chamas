@@ -4564,3 +4564,9 @@ Próximo — XXXIII-RE: saldo de Forma Selvagem Aprimorada em dez posições.
 **ref-5663 — Forma Selvagem Aprimorada.** Aventureiro PDF 71–73: dez concessões reconhecíveis em dez posições, nove rótulos íntegros e N6 parcialmente corrompido, sem omissão nominal do mecanismo. Tipos ficcionais e cinco patamares de tamanho devem ser tratados como acumulações, não como substituição arbitrária. A fonte prevê +1 uso diário por nível e soma dos níveis pertinentes para limite de DV da forma; estes não estão estruturados no registro nominal. Localização cadastral verificada; não há prova de defeito de rota funcional, execução ou ausência universal. Sem teste.
 
 Próximo — XXXIII-RF: quatro características independentes.
+
+### E1-02 • XXXIII-RF • 29/12/2026
+
+**ref-5663 — Quatro características independentes.** Níveis 1/3/7/10 constam nominalmente. Idioma do Transmorfo envolve estado ficcional de fala condicionado à forma, não idioma avulso; Forma Selvagem Acelerada altera categoria de ação; Extraordinária concede qualidades da forma dentro de categoria própria. Transformação Constante reúne subtipo, imunidade com aceitação voluntária e estado temporal de envelhecimento, preservando estados preexistentes e morte natural. Não fundir categorias ou pressupor todos os atributos. Quatro correspondências nominais não demonstram efeitos estruturados ou automatizados. Sem teste.
+
+Próximo — XXXIII-RG: conciliação documental dos quatro recibos B03-224–227.
