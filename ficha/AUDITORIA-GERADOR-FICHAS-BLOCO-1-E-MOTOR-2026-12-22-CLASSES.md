@@ -4252,3 +4252,9 @@ Próximo — XXXIII-PE, Ler Pensamentos, mesma referência.
 **ref-5615 — Ler Pensamentos (1.1):** Aventureiro PDF52/impressa48; Psi, nível 1, inclui o poder no repertório se ainda desconhecido e concede uma manifestação de custo reduzido por dia; redutor = nível de classe, mínimo 1 ponto, limite de efeito pelo nível de manifestador. Dois componentes da mesma característica, distintos do avanço de manifestação anterior. Catálogo nome/nível presentes; regra específica não encontrada na descrição comum ou de classe examinada. Não reconstruir custo-base, alcance ou parâmetros do Expanded Psionics Handbook não localizado; ausência específica não prova inexistência universal de rotas. Somente fantasia, sem aplicação real, teste funcional ou publicação.
 
 Próximo — XXXIII-PF, Nublar a Mente, mesma referência.
+
+### E1-02 • XXXIII-PF • 29/12/2026
+
+**ref-5615 — Nublar a Mente (3.1):** Aventureiro PDF52/impressa48; Psi, nível 3, inclui o poder no repertório se desconhecido e admite uma manifestação por dia com custo reduzido em pontos de poder pelo nível de classe, mínimo 1, efeito limitado pelo nível de manifestador. Dois componentes da mesma concessão, sem confundir com avanço de manifestação anterior ou forma em massa do nível 9. Nome/nível presentes, sem suporte específico demonstrado para os componentes. Não reconstruir poder-base, custo-base ou alcance do manual remissivo não localizado; nenhuma manipulação real, teste funcional ou publicação.
+
+Próximo — XXXIII-PG, Ataque Furtivo, mesma referência.
