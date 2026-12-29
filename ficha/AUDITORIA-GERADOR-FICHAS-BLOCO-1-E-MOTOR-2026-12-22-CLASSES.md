@@ -4396,3 +4396,9 @@ Próximo — XXXIII-QC: conciliação do Lirista Fochlucano.
 **ref-5624 — Lirista Fochlucano — conciliação.** Aventureiro PDF56–59/impressas52–55, seis recibos B03-192–197 relidos e blobs conferidos: 23 componentes/5 mecanismos/10 posições: 1 completa nominal (Conhecimento de Bardo), 22 omitidas (Música de Bardo, Desacorrentar, dez progressões arcanas e dez divinas); posição1 parcial e nove omitidas. Seis requisitos de graduações (48), Druídico e dois requisitos especiais omitidos; tendência e magia em confirmação. 24 famílias de perícias, d6/10/BBA bom/Ref+Von fortes/6+Int e nenhuma proficiência adicional compatíveis. Desacorrentar dois efeitos, sem categoria expressa; conjuração dupla em contexto comum, não mera elevação de NC. Cobertura nominal separada de efeito; sem teste funcional ou modificação de ficha/motor.
 
 Próximo — XXXIII-QD, ref-5629: Maestro.
+
+### E1-02 • XXXIII-QD • 29/12/2026
+
+**ref-5629 — Maestro — triagem.** Aventureiro PDF60–62/impressas56–58, tabela 2–14 PDF60: oito concessões/5 posições/4 mecanismos; Talento Adicional 1/5, Criação Rápida 1 e Identificação 3 nominais completas (incluindo rótulo composto no primeiro nível), quatro progressões de conjuração 2–5 omitidas. Posição1 completa nominal, 3/5 parciais, 2/4 omitidas. Gnomo, dois talentos de criação, 8+4 graduações, NC arcano5 sob confirmação genérica; sete famílias nominais, dos quais Conhecimento exige duas especializações expressas; d4/BBA ruim/Von forte/4+Int e ausência de novas proficiências compatíveis. Desdobrar requisitos/especializações, talentos, Criação Rápida, Identificação, conjuração e conciliação; preservar distinção entre requisito arcano e redação da progressão, sem inferir funcionamento.
+
+Próximo — XXXIII-QE: requisitos e estrutura do Maestro.
