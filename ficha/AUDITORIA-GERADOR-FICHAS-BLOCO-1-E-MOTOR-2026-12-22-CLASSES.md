@@ -4630,3 +4630,9 @@ Próximo — XXXIII-RP: conciliação dos três recibos B03-234–236.
 **ref-5679 — Conciliação documental.** Três recibos relidos: seis componentes/cinco posições/quatro famílias; três nominais e três omitidos; duas posições completas, duas omitidas e uma parcial. Seis requisitos textuais, 25 graduações, 13 famílias de perícia e três grupos abstratos de proficiência omitidos. Parâmetros básicos compatíveis. Conjuração ordinária N2–4, sem avanço em N1/N5; regra alternativa para ausência de conjurador prévio preservada separadamente. Ausência de configuração localizada e rota estática condicionada; sem dupla contagem, efeito demonstrado ou teste.
 
 Próximo — XXXIII-RQ: ref-5683, triagem nominal e numérica exclusivamente ficcional.
+
+### E1-02 • XXXIII-RQ • 29/12/2026
+
+**ref-5683 — Triagem documental.** Aventureiro PDF 79–81: dez posições e 17 componentes/alternativas reconhecíveis na tabela. Catálogo contém dez registros de posição, alguns agrupados; dez componentes íntegros, dois truncados e cinco omitidos, sete lacunas de completude. Requisitos: nove condições atômicas, quatro exigências de graduação (24), seis condições mencionadas; três faltantes. Dezoito famílias nominalmente correspondentes; D8, dez níveis, BBA bom, Reflexos forte e 6 + modificador de Inteligência compatíveis. Ruído de OCR e agrupamentos devem ser separados de ausência/efeito funcional. Sem descrição de métodos ou técnicas reais, teste ou alteração.
+
+Próximo — XXXIII-RR: requisitos e parâmetros estruturais exclusivamente ficcionais.
