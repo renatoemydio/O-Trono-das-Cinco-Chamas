@@ -4438,3 +4438,9 @@ Próximo — XXXIII-QJ: conciliação do Maestro.
 **ref-5629 — Maestro — conciliação.** Aventureiro PDF60–62/impressas56–58, seis recibos B03-199–204 relidos: 8 concessões/5 posições/4 mecanismos; 4 completas nominais (Talentos Adicionais 1/5, Criação Rápida 1, Identificação 3), 4 avanços omitidos (2–5); nível1 completo nominal, 3/5 parciais, 2/4 omitidos. Requisitos em confirmação genérica, 12 graduações, duas especializações de Conhecimento não discriminadas; d4/5/BBA ruim/Von forte/4+Int, nenhuma nova proficiência compatíveis. Conjuração: distinta da exigência arcana de ingresso, elegibilidade não arbitrada. Verificação estática adicional: registro sem configuração de conjuração e rota genérica de planejamento dependente dessa configuração resulta sem opções naquela rota; não demonstra ausência universal nem teste funcional. Sem alteração de ficha/motor.
 
 Próximo — XXXIII-QK, ref-5638: Mago das Adagas Místicas.
+
+### E1-02 • XXXIII-QK • 29/12/2026
+
+**ref-5638 — Mago das Adagas Místicas — triagem de dados ficcionais.** Aventureiro PDF63–66/impressas59–62, tabela 2–15 PDF64: 18 componentes/10 posições/8 mecanismos; 9 características nominalmente completas, 9 progressões de conjuração 2–10 omitidas. Posição1 completa nominal, 4 omitida, outras oito parciais. Tendência, dois talentos e Concentração8 sob confirmação; NC arcano5 e requisito de Ataque Furtivo +1d6 omitidos. 18 famílias, Conhecimento (arcano) não especificado no cadastro, d6/10/BBA médio/Ref+Von fortes/6+Int, nenhuma nova proficiência compatíveis. Separar as sete características nomeadas e progressão, sem converter em descrições de ações reais, sem inferir efeito funcional, sem alterar ficha/motor.
+
+Próximo — XXXIII-QL: requisitos e estrutura.
