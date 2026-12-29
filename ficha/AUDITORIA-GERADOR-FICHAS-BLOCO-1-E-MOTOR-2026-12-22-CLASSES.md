@@ -3298,3 +3298,9 @@ Próximo — XXXIII-JB, ref-5056, Música de Peregrino, capacidade geral do 1º 
 05 PDF 61–62 (impressas 57–58), ref-5056, Música de Peregrino, capacidade geral do 1º nível sem posição nominal demonstrada. Exige Música de Bardo para ingresso; segue suas regras, consome o mesmo recurso por ativação e soma níveis de bardo e peregrino para os usos diários. Refrões vinculados à canção exigem concentração e gasto adicional, ação imediata sem ataque de oportunidade, preservada a canção. Triagem confirmou ausência nominal localizada; motor básico registra recurso de música de bardo por nível de bardo, mas módulos estáticos examinados não demonstraram soma específica, ativação ou refrão do peregrino. O executor não recuperou o estado vivo nem código interno; coordenador verificou reserva, fonte e rotas estáticas pertinentes. Sem teste funcional ou alegação de ausência universal; sem duplicar posições.
 
 Próximo — XXXIII-JC, ref-5056, Melodia Ardente, 1º nível, com refrão quando explicitamente associado.
+
+### E1-02 • XXXIII-JC • 28/12/2026
+
+05 PDF 61–62 (impressas 57–58), ref-5056, Melodia Ardente. Canção sobrenatural do 1º nível com 14 graduações de Atuação: resistência a fogo 15 para o peregrino e aliados ouvintes em 9 m, mantida enquanto ouvem. Refrão associado: cone de fogo de 9 m, 6d6, Reflexos CD 10 + graduações de Atuação, metade se bem-sucedido; regras gerais de custo e execução conforme JB. NC IX: não demonstrada concessão nominal individual nem descrição correspondente; rotas estáticas examinadas não demonstraram aplicação específica dos efeitos. Sem ensaio funcional, posição inventada ou inferência de ausência universal. Reserva e autorização verificadas pelo coordenador no estado vivo.
+
+Próximo — XXXIII-JD, ref-5056, Canção de Desfazer, 2º nível.
