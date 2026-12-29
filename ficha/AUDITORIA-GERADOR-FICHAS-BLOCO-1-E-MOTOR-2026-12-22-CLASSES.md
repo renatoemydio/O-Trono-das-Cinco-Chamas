@@ -4384,3 +4384,9 @@ Próximo — XXXIII-QA: Desacorrentar.
 **ref-5624 — Lirista Fochlucano — Desacorrentar.** Aventureiro PDF57/impressa53, tabela PDF59, nível1, sem categoria Ext/Sob/SM explicitada no título. Dois aspectos da mesma concessão: exceção druídica restrita a armadura metálica leve, preservando conjuração e capacidades sobrenaturais/similares a magia, sem nova proficiência ou extensão a outros materiais/categorias; ausência de penalidade de XP multiclasse, sem concessão de XP ou alteração de progressão individual. Catálogo omite o nome; busca estática não confirmou os dois efeitos, sem inferir ausência universal ou homologação. Somente parâmetros de RPG, sem modificação de ficha/motor.
 
 Próximo — XXXIII-QB: conjuração dupla.
+
+### E1-02 • XXXIII-QB • 29/12/2026
+
+**ref-5624 — Lirista Fochlucano — Conjuração dupla.** Aventureiro PDF56–57/impressas52–53, tabela 2–13 PDF59/impressa55: em todos os níveis 1 a 10, +1 progressão de classe anterior arcana e +1 de classe anterior divina; 20 componentes em 10 posições, dois mecanismos, uma regra que exige contexto comum. Escolher classe antecedente elegível em cada trilha se múltiplas; magias diárias e conhecidas quando aplicável, sem demais benefícios das classes; não é simples NC nem +2 numa única trilha. Catálogo não registra as vinte progressões, requisito de ingresso não é progressão. Rotas estáticas insuficientes para comprovar suporte específico; não inferir ausência universal, não testar ou implementar.
+
+Próximo — XXXIII-QC: conciliação do Lirista Fochlucano.
