@@ -4546,3 +4546,9 @@ Próximo — XXXIII-RB: conciliação documental dos recibos B03-220–222.
 **ref-5658 — Conciliação documental.** Três recibos B03-220–222 relidos: 11 componentes/dez posições/seis famílias; sete completos nominais, três parciais, um omitido; quatro posições parciais. Dois requisitos de gradação (12) e um talento em confirmação textual; 11 famílias, uma especialização não discriminada. Parâmetros básicos e ausência de concessão adicional de proficiência compatíveis. Nenhuma soma de sobreposição ou extrapolação de falha funcional; efeito não demonstrado.
 
 Próximo — XXXIII-RC: ref-5663, Mestre das Muitas Formas.
+
+### E1-02 • XXXIII-RC • 29/12/2026
+
+**ref-5663 — Triagem nominal.** Aventureiro PDF 71–73, dez posições; 14 componentes tabelados em cinco famílias nominais (dez concessões do grupo principal e quatro independentes). Todas têm correspondência reconhecível, com rótulo N6 corrompido por OCR; uma parcial de redação, sem equivaler a omissão do mecanismo. Auditoria de efeitos deve distinguir tipo, tamanho, usos diários, níveis acumuláveis para limite de DV e quatro concessões independentes. Requisitos: dois talentos mencionados, requisito especial omitido. Treze famílias de perícia com especialização de Conhecimento e escolha de Ofícios não discriminadas. Dados básicos compatíveis; sem conjuração progressiva, sem efeito funcional demonstrado.
+
+Próximo — XXXIII-RD: requisitos e estrutura numérica; saldo funcional por grupos, sem teste.
