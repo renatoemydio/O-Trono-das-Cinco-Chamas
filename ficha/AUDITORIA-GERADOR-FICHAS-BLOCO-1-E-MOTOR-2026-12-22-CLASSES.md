@@ -4414,3 +4414,9 @@ Próximo — XXXIII-QF: Talentos Adicionais.
 **ref-5629 — Maestro — Talentos Adicionais.** Aventureiro PDF60–61/impressas56–57: cada nível 1 e 5 concede um talento adicional de criação de itens, condicionando escolha ao cumprimento de pré-requisitos; não é qualquer talento livre, nem duplica automaticamente as duas exigências de ingresso. Dois eventos independentes. Catálogo registra ambos os nomes completos, no primeiro nível combinado com Criação Rápida (concessão independente). Presença nominal não prova seleção, validação ou aplicação mecânica; sem teste funcional e sem modificar ficha. Apenas regras de RPG.
 
 Próximo — XXXIII-QG: Criação Rápida.
+
+### E1-02 • XXXIII-QG • 29/12/2026
+
+**ref-5629 — Maestro — Criação Rápida (Ext).** Aventureiro PDF60–61/impressas56–57, nível1: reduz à metade o tempo abstrato de criação de itens mágicos, referência de um dia por 2.000 PO do preço-base, mínimo um dia. Não altera custo, XP ou pré-requisitos; não arbitrar arredondamento ou acumulação não expressa. Catálogo registra o nome completo, composto com Talento Adicional (concessão independente). Presença nominal não demonstra cálculo temporal; sem teste funcional, aplicação à ficha ou instruções de fabricação real.
+
+Próximo — XXXIII-QH: Identificação.
