@@ -4210,3 +4210,9 @@ Próximo — XXXIII-OX, Pureza Impiedosa, mesma referência; diagnóstico docume
 **ref-5606 — Pureza Impiedosa (5.1):** Aventureiro PDF49–50/impressas45–46; natureza não explicitada, nível 5, efeito de jogo condicionado a evento ficcional na entidade anteriormente designada por Destruir. Bônus sagrado +1 em Fortitude e Reflexos por 24 horas, benefício máximo uma vez por dia; não exige identidade entre personagem que designou e agente do evento. Nome presente em features[5], sem representação específica do estado, gatilho, bônus, duração ou frequência naquela entrada. Não inferir natureza, reação ou disponibilidade de todas as rotas. Nenhuma aplicação real, teste funcional ou publicação.
 
 Próximo — XXXIII-OY, Fervor do Justo, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-OY • 29/12/2026
+
+**ref-5606 — Fervor do Justo (8.1):** Aventureiro PDF50/impressa46; Sob, nível 8, estado de jogo dependente da designação pela regra Destruir. Modificadores abstratos +1 nas jogadas de ataque e dano contra a mesma entidade ficcional pelo restante do encontro, não aplicados ao evento inicial. Catálogo contém nome e nível, não explicita natureza, estado, modificadores, duração ou exclusão do evento inicial. Não transpor a habilidade para alvos diferentes nem atribuir efeito automático sem prova. Sem tática real, teste funcional, implementação ou publicação.
+
+Próximo — XXXIII-OZ, Luz Ardente, mesma referência; diagnóstico documental.
