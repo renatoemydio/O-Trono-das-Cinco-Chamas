@@ -4330,3 +4330,9 @@ Próximo — XXXIII-PR, Investida Acrobática, mesma referência; diagnóstico d
 **ref-5618 — Investida Acrobática (3.1):** Aventureiro PDF54/impressa50 e tabela PDF55; Ext nível3. Regra ficcional modifica restrições específicas de terreno do tabuleiro e ocupação de espaços de aliados, preservando testes de perícia apropriados quando exigidos. Não equivale a dispensa de todas as condições normais do jogo. Nome/nível presentes no catálogo; não há representação específica comprovada dos testes/exceções nem do efeito em execução. Sem inferência de ausência universal de rotas, táticas reais, teste ou publicação.
 
 Próximo — XXXIII-PS, Amortecer Impacto / Jogada Defensiva, mesma referência.
+
+### E1-02 • XXXIII-PS • 29/12/2026
+
+**ref-5618 — Amortecer Impacto / Jogada Defensiva (3.2/5.1):** Aventureiro PDF54–55/impressas50–51: corpo Ext 1/dia no nível3 e 2/dia no nível5; tabela chama a segunda de Jogada Defensiva. Preservar divergência de nome, uma característica com dois patamares, sem duplicar nem arbitrar. Remissão ao Ladino Livro do Jogador p.39: condição abstrata de PV≤0 por evento de dano não mágico, Reflexos CD igual ao dano, metade no sucesso/integral na falha, requer percepção/reação e disponibilidade de bônus Des na CA; não combinar com Evasão. Catálogo omite nível3 e nível5 nominal conforme tabela. Análogas não transferem frequência ou provam efeito. Somente parâmetros de RPG, sem defesa física real, teste funcional ou publicação.
+
+Próximo — XXXIII-PT, Maestria em Perícia, mesma referência.
