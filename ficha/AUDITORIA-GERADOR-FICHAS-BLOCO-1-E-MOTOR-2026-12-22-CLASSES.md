@@ -3304,3 +3304,9 @@ Próximo — XXXIII-JC, ref-5056, Melodia Ardente, 1º nível, com refrão quand
 05 PDF 61–62 (impressas 57–58), ref-5056, Melodia Ardente. Canção sobrenatural do 1º nível com 14 graduações de Atuação: resistência a fogo 15 para o peregrino e aliados ouvintes em 9 m, mantida enquanto ouvem. Refrão associado: cone de fogo de 9 m, 6d6, Reflexos CD 10 + graduações de Atuação, metade se bem-sucedido; regras gerais de custo e execução conforme JB. NC IX: não demonstrada concessão nominal individual nem descrição correspondente; rotas estáticas examinadas não demonstraram aplicação específica dos efeitos. Sem ensaio funcional, posição inventada ou inferência de ausência universal. Reserva e autorização verificadas pelo coordenador no estado vivo.
 
 Próximo — XXXIII-JD, ref-5056, Canção de Desfazer, 2º nível.
+
+### E1-02 • XXXIII-JD • 29/12/2026
+
+05 PDF 61–62 (impressas 57–58), ref-5056, Canção de Desfazer. Aquisição no 2º nível, requer ao menos 15 graduações em Atuação; consome uso de música de bardo e exige teste de Atuação, sem CD ou consequência de falha especificadas na entrada. Causa 1d8 por nível de peregrino a todos os construtos em explosão de 9 m centrada no personagem; sem resistência, tipo ou refrão expressos. NC IX: coordenador corrigiu afirmação da minuta sobre ausência da classe, pois ref-5056 está cadastrada com Combinar Canções no 2º nível; a concessão adicional Canção de Desfazer não foi demonstrada nominalmente. Rotas estáticas examinadas não demonstraram efeito específico; a regra geral de recursos permanece conforme JB. Sem ensaio funcional, ausência universal ou posição inventada.
+
+Próximo — XXXIII-JE, ref-5056, Canção da Vida, 4º nível.
