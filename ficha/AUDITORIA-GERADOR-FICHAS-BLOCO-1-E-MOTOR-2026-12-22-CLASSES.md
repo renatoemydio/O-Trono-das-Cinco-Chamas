@@ -4660,3 +4660,9 @@ Próximo — XXXIII-RU: ref-5693, triagem nominal e numérica ficcional.
 **ref-5693 — Triagem documental.** Aventureiro PDF 82–84, tabela 2–22. Dez posições, nove componentes em cinco famílias nominais; cinco íntegros e quatro parcialmente truncados N4/6/8/10, sem omissão de componente de tabela. N9 não prevê concessão. Grupo recorrente em cinco posições contém patamares numéricos ficcionais e segunda grandeza ausente de quatro rótulos; separar dimensão da presença nominal. BBA +5 estruturado, talento e três graduações (24) textuais, requisito especial omitido; 11 famílias, duas especializações de Conhecimento genéricas no catálogo. D8/10 níveis/BBA bom/Fortitude forte/4 + Inteligência compatíveis. Apenas dados RPG, sem métodos, sem efeito funcional demonstrado.
 
 Próximo — XXXIII-RV: requisitos e estrutura numérica exclusivamente ficcional.
+
+### E1-02 • XXXIII-RV • 29/12/2026
+
+**ref-5693 — requisitos e estrutura ficcional.** Fonte: Aventureiro, PDF 82–84. Ingresso: +5 BBA estruturado, um talento em confirmação textual, três graduações de 8 (24), condição especial alternativa omitida. OCR no requisito textual. Onze famílias de perícias; duas especializações de Conhecimento não individualizadas no catálogo. DV d8, dez níveis, BBA bom, Fortitude forte e 4+Int; conjunto de proficiências vazio no catálogo, com categoria de armadura explícita na fonte. Diagnóstico cadastral parcial, sem evidência de aplicação em execução ou alteração mecânica.
+
+Próximo — XXXIII-RW: saldo nominal e progressão numérica abstrata.
