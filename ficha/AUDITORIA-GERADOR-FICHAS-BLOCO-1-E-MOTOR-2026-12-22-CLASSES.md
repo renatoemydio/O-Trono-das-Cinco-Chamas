@@ -4654,3 +4654,9 @@ Próximo — XXXIII-RT: conciliação dos três recibos B03-238–240.
 **ref-5683 — Conciliação documental.** Três recibos relidos e reconciliados: 17 componentes/opções, dez posições, 13 famílias nominais; dez íntegros, dois truncados, cinco omitidos; três posições completas e sete parciais. Quatro posições de alternativas excludentes, sem dupla contagem de concessões. Nove requisitos (1 estruturado, 5 textuais, 3 omitidos), 24 graduações, 18 famílias e uma especialidade não discriminada, quatro categorias abstratas de proficiência omitidas. Parâmetros básicos compatíveis. Somente dados de RPG, sem métodos reais ou efeito funcional demonstrado.
 
 Próximo — XXXIII-RU: ref-5693, triagem nominal e numérica ficcional.
+
+### E1-02 • XXXIII-RU • 29/12/2026
+
+**ref-5693 — Triagem documental.** Aventureiro PDF 82–84, tabela 2–22. Dez posições, nove componentes em cinco famílias nominais; cinco íntegros e quatro parcialmente truncados N4/6/8/10, sem omissão de componente de tabela. N9 não prevê concessão. Grupo recorrente em cinco posições contém patamares numéricos ficcionais e segunda grandeza ausente de quatro rótulos; separar dimensão da presença nominal. BBA +5 estruturado, talento e três graduações (24) textuais, requisito especial omitido; 11 famílias, duas especializações de Conhecimento genéricas no catálogo. D8/10 níveis/BBA bom/Fortitude forte/4 + Inteligência compatíveis. Apenas dados RPG, sem métodos, sem efeito funcional demonstrado.
+
+Próximo — XXXIII-RV: requisitos e estrutura numérica exclusivamente ficcional.
