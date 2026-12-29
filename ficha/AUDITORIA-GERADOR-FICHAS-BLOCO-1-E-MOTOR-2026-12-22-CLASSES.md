@@ -4390,3 +4390,9 @@ Próximo — XXXIII-QB: conjuração dupla.
 **ref-5624 — Lirista Fochlucano — Conjuração dupla.** Aventureiro PDF56–57/impressas52–53, tabela 2–13 PDF59/impressa55: em todos os níveis 1 a 10, +1 progressão de classe anterior arcana e +1 de classe anterior divina; 20 componentes em 10 posições, dois mecanismos, uma regra que exige contexto comum. Escolher classe antecedente elegível em cada trilha se múltiplas; magias diárias e conhecidas quando aplicável, sem demais benefícios das classes; não é simples NC nem +2 numa única trilha. Catálogo não registra as vinte progressões, requisito de ingresso não é progressão. Rotas estáticas insuficientes para comprovar suporte específico; não inferir ausência universal, não testar ou implementar.
 
 Próximo — XXXIII-QC: conciliação do Lirista Fochlucano.
+
+### E1-02 • XXXIII-QC • 29/12/2026
+
+**ref-5624 — Lirista Fochlucano — conciliação.** Aventureiro PDF56–59/impressas52–55, seis recibos B03-192–197 relidos e blobs conferidos: 23 componentes/5 mecanismos/10 posições: 1 completa nominal (Conhecimento de Bardo), 22 omitidas (Música de Bardo, Desacorrentar, dez progressões arcanas e dez divinas); posição1 parcial e nove omitidas. Seis requisitos de graduações (48), Druídico e dois requisitos especiais omitidos; tendência e magia em confirmação. 24 famílias de perícias, d6/10/BBA bom/Ref+Von fortes/6+Int e nenhuma proficiência adicional compatíveis. Desacorrentar dois efeitos, sem categoria expressa; conjuração dupla em contexto comum, não mera elevação de NC. Cobertura nominal separada de efeito; sem teste funcional ou modificação de ficha/motor.
+
+Próximo — XXXIII-QD, ref-5629: Maestro.
