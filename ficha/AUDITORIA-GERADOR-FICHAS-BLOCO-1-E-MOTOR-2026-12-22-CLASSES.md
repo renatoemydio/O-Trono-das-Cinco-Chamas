@@ -3826,3 +3826,9 @@ Próximo — XXXIII-ML, ref-5558, Treinamento de agilidade, 2.1.
 **ref-5558 — Treinamento de agilidade, 2.1.** Aventureiro PDF 36–37 (impressas 32–33), regra e exemplo de Karsta, ambos confirmados visualmente pelo coordenador. Ext desde o 2º: descrição geral reduz em 2 pontos a penalidade de armaduras leves, mínimo zero; exemplo imprime redução de 7 pontos. Preservar diferença documental e não transformar exemplo em regra de 7, não arbitrar errata sem fonte/decisão. A redução se restringe à penalidade de armadura leve, não escudos, médias/pesadas, peso, CA, falha arcana ou outras restrições; não aumenta graduações ou vira bônus positivo acima de zero. Parcela nominal presente em 2.1; descrição NC IX e aplicação específica não demonstradas. Fonte, catálogo, autorização e continuidade conferidos, sem teste, alteração funcional, homologação ou inferência universal.
 
 Próximo — XXXIII-MM, ref-5558, Perícia em equipe, posições 3.1/7.1.
+
+### E1-02 • XXXIII-MM • 29/12/2026
+
+**ref-5558 — Perícia em equipe, posições 3.1/7.1.** Aventureiro PDF 36–37 (impressas 32–33), primeira descrição e Tabela 2–5. Ext desde o 3º, aliados em raio de 9 m que possam enxergar o executor recebem +2 de competência em Arte da Fuga, Equilíbrio, Escalar, Esconder-se, Furtividade, Observar e Ouvir; a partir do 7º, +4 substitui +2. Não acumular patamares ou outros bônus da mesma natureza, não transferir a outras perícias, não incluir automaticamente o próprio executor nem inverter a condição de visão. Não fundir Trabalho de equipe e Flanquear em equipe, este com cabeçalho repetido na prosa. Dois patamares nominais presentes; descrição específica NC IX e aplicação funcional não demonstradas. Fonte, catálogo, autorização e continuidade verificados; sem teste, alteração funcional, homologação ou inferência universal.
+
+Próximo — XXXIII-MN, ref-5558, Flanquear em equipe, 5.1.
