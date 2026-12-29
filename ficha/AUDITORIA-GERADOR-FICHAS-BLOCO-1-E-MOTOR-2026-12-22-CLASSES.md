@@ -4288,3 +4288,9 @@ Próximo — XXXIII-PK, ref-5618 Ladrão Acrobata, Aventureiro PDF53 em diante; 
 **ref-5618 — Ladrão Acrobata, triagem:** Aventureiro PDF53–55 (impressas49–51; exemplo termina PDF56/impressa52), tabela 2–12. 12 concessões em 5 posições, 9 mecanismos; 5 completas nominais, 1 parcial (Maestria truncada em 4.1) e 6 omitidas (Levantar, Postura, Queda 2/4, Amortecer 3, Evasão Aprimorada 5); todas 5 posições parciais, 5 mecanismos parcialmente representados em descrição/ocorrências, 4 omitidos. Tabela 5 denomina Jogada Defensiva 2/dia, corpo Amortecer Impacto 2/dia: uma concessão, não duplicar e não arbitrar nome. Três requisitos/perícias somam 24 graduações em confirmação textual; requisito especial Evasão omitido. 14 perícias nominais; DV d6, BBA médio, Ref forte, 6+Int coerentes; proficiência armas simples omitida. Exemplo multiclasse não autoriza importar habilidades de Ladino. Nome não prova efeito; sem teste funcional ou publicação.
 
 Próximo — XXXIII-PL, requisitos, progressão, perícias e proficiências, mesma referência.
+
+### E1-02 • XXXIII-PL • 29/12/2026
+
+**ref-5618 — requisitos, progressão, perícias e proficiências:** Aventureiro PDF53–55/impressas49–51, tabela 2–12. Equilíbrio 8, Saltar 8 e Acrobacia 8 (24 graduações) registrados em confirmação textual, não validação individual comprovada; Evasão especial ausente. Catálogo contém 14 perícias nominais, variação Acrobacia/Acrobacias. DV d6, BBA médio, Ref forte, 6+Int coerentes. Proficiência de armas simples expressa na fonte, campo vazio no catálogo; não inferir armaduras/escudos. Campo de proficiência e evento de concessão devem permanecer distintos de nome ou requisito. Nenhum teste funcional ou publicação.
+
+Próximo — XXXIII-PM, Acrobacia Acelerada, mesma referência.
