@@ -3262,3 +3262,9 @@ Próximo — XXXIII-IV, ref-5056, Nênia da Perda Gélida 3.1; Subvocalizar 5.1 
 05 PDF 61–62 (impressas 57–58), ref-5056, 3.1. Nome/aquisição no 3º nível conformes nominalmente. Capacidade sobrenatural exige 16 graduações de Atuação. A canção dá resistência a frio 15 ao peregrino e aliados audíveis dentro de 9 m enquanto a ouvem. Refrão distinto: linha de 18 m, 10d6 de frio; fadiga somente se houver dano e o teste de Fortitude falhar (CD 10 + graduações de Atuação); sucesso reduz o dano à metade e evita a fadiga. Aplica-se a qualquer criatura atingida, sem ataque de toque expresso; não inventar duração de fadiga própria. Refrão exige concentração na canção e uso adicional de música de bardo, ação imediata sem ataque de oportunidade, mantendo a canção. NC IX de descrição de ambos os efeitos; orientação genérica/manual não delimita condições, resolução ou custo. Rotas estáticas examinadas não demonstraram automatização específica, sem ensaio nem conclusão de ausência global.
 
 Próximo — XXXIII-IW, ref-5056, Subvocalizar 5.1; demais canções e Música de Peregrino permanecem pendentes.
+
+### E1-02 • XXXIII-IW • 28/12/2026
+
+05 PDF 61 e 63–64 (impressas 57, 59–60), ref-5056, 5.1. Nome/aquisição no 5º nível conformes nominalmente. Capacidade extraordinária que inicia outra música de bardo ou de peregrino por ação imediata, desde que exatamente uma dessas músicas esteja ativa. A associação com Combinar Canções permite manter ambas por ação padrão a cada rodada, quando exigida concentração; não concede gratuidade de usos ou refrão. Não permite partir de zero músicas nem acrescentar uma terceira. NC IX de descrição: orientação genérica/manual não explicita condição, custo de ação ou associação. A leitura estática das rotas examinadas não demonstrou verificação da condição nem aplicação automática; sem teste de execução ou conclusão de ausência universal.
+
+Próximo — XXXIII-IX, ref-5056, Hino da Morte da Magia 6.1.
