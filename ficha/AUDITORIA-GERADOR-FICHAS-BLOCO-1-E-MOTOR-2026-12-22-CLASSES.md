@@ -4588,3 +4588,9 @@ Próximo — XXXIII-RI: requisitos e parâmetros numéricos, antes do saldo espe
 **ref-5673 — Requisitos e estrutura.** Fonte Aventureiro PDF 74–75. Tendência permitida, um dos dois talentos e oito graduações estão em confirmação textual; segundo talento e duas condições especiais de classe ficcional (uma com alternativas numéricas) não discriminados. Dezoito famílias de perícia correspondentes; Conhecimento (natureza) genérico no catálogo, Ofícios e Profissão genericamente listados na fonte, sem omissão de especialização específica demonstrada. D6, dez níveis, BBA médio, Reflexos/Vontade fortes e 6 + modificador de Inteligência compatíveis. Ausência de proficiência adicional compatível. Estado vivo autorizado pelo coordenador; sem efeito funcional demonstrado.
 
 Próximo — XXXIII-RJ: saldo nominal de 13 características especiais, exclusivamente abstratas.
+
+### E1-02 • XXXIII-RJ • 29/12/2026
+
+**ref-5673 — Saldo de características especiais.** Treze ocorrências em sete famílias, dez correspondências nominais e três omissões N1/N2/N10 do grupo de transformação ficcional. O grupo possui cinco concessões, duas presentes e três omitidas; três patamares de usos (+1/+2/+3) e dois tamanhos (um ausente). Outro grupo de progressão numérica ficcional tem três patamares N3/N6/N9, os três nominais. Os cinco componentes independentes ficam distintos dos dois grupos recorrentes. A coluna de nove avanços de conjuração está excluída deste corte. Sem descrição de procedimentos ou comprovação de efeito funcional.
+
+Próximo — XXXIII-RK: avanço de conjuração divina, exclusivamente dados ficcionais.
