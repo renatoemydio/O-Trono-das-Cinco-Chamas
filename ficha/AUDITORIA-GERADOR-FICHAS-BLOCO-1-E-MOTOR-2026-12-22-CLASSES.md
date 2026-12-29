@@ -3310,3 +3310,9 @@ Próximo — XXXIII-JD, ref-5056, Canção de Desfazer, 2º nível.
 05 PDF 61–62 (impressas 57–58), ref-5056, Canção de Desfazer. Aquisição no 2º nível, requer ao menos 15 graduações em Atuação; consome uso de música de bardo e exige teste de Atuação, sem CD ou consequência de falha especificadas na entrada. Causa 1d8 por nível de peregrino a todos os construtos em explosão de 9 m centrada no personagem; sem resistência, tipo ou refrão expressos. NC IX: coordenador corrigiu afirmação da minuta sobre ausência da classe, pois ref-5056 está cadastrada com Combinar Canções no 2º nível; a concessão adicional Canção de Desfazer não foi demonstrada nominalmente. Rotas estáticas examinadas não demonstraram efeito específico; a regra geral de recursos permanece conforme JB. Sem ensaio funcional, ausência universal ou posição inventada.
 
 Próximo — XXXIII-JE, ref-5056, Canção da Vida, 4º nível.
+
+### E1-02 • XXXIII-JE • 29/12/2026
+
+05 PDF 61–63 (impressas 57–59), ref-5056, Canção da Vida: capacidade sobrenatural do 4º nível, exige 17 graduações em Atuação. Imunidade a venenos e doenças para peregrino e aliados ouvintes em 9 m, mantida enquanto ouvem. Refrão vinculado: cura criatura viva tocada pelo resultado de teste de Atuação, limitada aos PV normais máximos; sem efeito em construtos ou mortos-vivos. Fonte distingue ativação imediata do refrão e toque como ação padrão; uso adicional e demais condições de JB. NC IX: classe presente com progressão anterior preservada; concessão adicional e descrição específica não demonstradas no catálogo, nem efeito/refrão automatizados nas rotas estáticas examinadas. Sem ensaio funcional, posição inventada ou inferência de ausência universal.
+
+Próximo — XXXIII-JF, ref-5056, Marcha do Trovão e da Dor, 5º nível.
