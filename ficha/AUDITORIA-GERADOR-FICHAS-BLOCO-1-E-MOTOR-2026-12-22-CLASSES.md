@@ -3358,3 +3358,9 @@ Próximo — XXXIII-JL, ref-5070, Punho energético 2.1 e explosão 6.1, mesma c
 05 PDF 65 (impressa 61), ref-5070, Punho energético 2.1/6.1. Sobrenatural progressivo: no 2º nível, ação livre uma vez por rodada, gasta uma utilização diária de atordoamento e escolhe fogo ou eletricidade. Durante uma rodada, cada golpe desarmado bem-sucedido acrescenta 1d6 da energia. A partir do 6º, no crítico acrescenta também 1d10/2d10/3d10 para multiplicadores x2/x3/x4 respectivamente; não é nova ativação nem novo custo expresso. Personagem com níveis de monge pode canalizar através das armas de monge empunhadas. Ambas posições nominais conformes. NC IX: orientação genérica não descreve ação, recurso, escolha, duração, dano e escalonamento nem elegibilidade das armas. Rotas estáticas examinadas não demonstraram aplicação específica. Sem ensaio funcional ou inferência de ausência universal.
 
 Próximo — XXXIII-JM, ref-5070, Punho arcano 3.1.
+
+### E1-02 • XXXIII-JM • 29/12/2026
+
+05 PDF 65–66 (impressas 61–62), ref-5070, Punho arcano 3.1. Sobrenatural do 3º nível: sacrifica uma tentativa diária de atordoamento para conjurar e descarregar magia de toque dentro da ação de ataque total desarmado; escolhe qualquer ataque desarmado dessa sequência. Não há dispensa expressa dos custos ordinários da magia, regra própria para erro, ataque de oportunidade ou autorização para armas de monge; não transportar outras capacidades por analogia. Posição nominal conforme; NC IX de descrição, orientação genérica não explicita recurso, ação integrada, tipo de magia ou escolha e descarga. Rotas estáticas examinadas não demonstraram aplicação específica. Sem teste funcional ou inferência de ausência universal.
+
+Próximo — XXXIII-JN, ref-5070, Rejuvenescimento arcano/Restauração Arcana 5.1.
