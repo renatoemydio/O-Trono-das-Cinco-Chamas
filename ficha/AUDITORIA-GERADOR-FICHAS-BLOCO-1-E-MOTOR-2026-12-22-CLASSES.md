@@ -3694,3 +3694,9 @@ Próximo — XXXIII-LP, ref-5530, Perseguição tenaz (3.1/6.1/9.1).
 **ref-5530 — Perseguição tenaz, posições 3.1/6.1/9.1.** Aventureiro PDF 31 (impressa 27), Tabela 2–3; Livro do Jogador 3.5 p.141, marcha forçada; exemplo Ulfur PDF32. Ext desde 3º nível: enquanto segue meta, +4 aos testes de Constituição para resistir ao dano por contusão de marcha forçada; não é Fortitude, imunidade à fadiga ou dispensa de teste (regra geral após 8h, dificuldade 10+2 por hora adicional, falha 1d6 por contusão). Ao rastrear meta, deslocamento +3/+6/+9 m nos níveis 3/6/9, cumulativo com outras fontes conforme regra e limitado pelo deslocamento do alvo; não somar patamares, não impor redução do deslocamento preexistente. Não fundir Rastreador eficaz. Componentes 3.1 e 6.1 omitidos; 9.1 nominal parcial sem quantidade. Descrição NC IX e efeitos específicos não demonstrados; fonte, catálogo, reserva viva e continuidade validados. Sem teste funcional, implementação, homologação ou inferência universal.
 
 Próximo — XXXIII-LQ, ref-5530, Dedicação do caçador (4.1).
+
+### E1-02 • XXXIII-LQ • 29/12/2026
+
+**ref-5530 — Dedicação do caçador, primeira parcela 4.1.** Aventureiro PDF 31 (impressa 27), Tabela 2–3 e descrição. Ext desde o 4º nível: acrescentar bônus positivo de Constituição, se houver, à resistência de Vontade contra ataques especiais ou magias da meta formal. Não substitui Sabedoria, não aplica penalidade de Constituição, não generaliza a toda resistência, adversário ou categoria de efeito; não é imunidade nem RM. Presente nominalmente na posição 4.1, separada de Meta (quantidade incompleta) e Veloz como o vento (omitida). Coordenador confirmou a formulação de bônus, fonte, catálogo, autorização viva e continuidade. Descrição NC IX e efeito específico não demonstrados nas rotas estáticas; sem teste, implementação, homologação ou inferência universal.
+
+Próximo — XXXIII-LR, ref-5530, Veloz como o vento, parcela omitida 4.1.
