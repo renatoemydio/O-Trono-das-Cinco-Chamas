@@ -4558,3 +4558,9 @@ Próximo — XXXIII-RD: requisitos e estrutura numérica; saldo funcional por gr
 **ref-5663 — Requisitos e estrutura.** Aventureiro PDF 71–73. Dois talentos em confirmação textual; requisito especial de habilidade de classe Forma Selvagem não discriminado. Treze famílias de perícia, com Conhecimento (natureza) e escolha de Ofícios genéricas no cadastro. D8, dez níveis, BBA médio, Fortitude e Reflexos fortes e 4 + modificador de Inteligência compatíveis. Ausência de proficiência adicional compatível com a fonte. A representação nominal não comprova usos, tipos, tamanho ou cálculo funcional; classificação não demonstra defeito de cálculo. Sem teste ou homologação.
 
 Próximo — XXXIII-RE: saldo de Forma Selvagem Aprimorada em dez posições.
+
+### E1-02 • XXXIII-RE • 29/12/2026
+
+**ref-5663 — Forma Selvagem Aprimorada.** Aventureiro PDF 71–73: dez concessões reconhecíveis em dez posições, nove rótulos íntegros e N6 parcialmente corrompido, sem omissão nominal do mecanismo. Tipos ficcionais e cinco patamares de tamanho devem ser tratados como acumulações, não como substituição arbitrária. A fonte prevê +1 uso diário por nível e soma dos níveis pertinentes para limite de DV da forma; estes não estão estruturados no registro nominal. Localização cadastral verificada; não há prova de defeito de rota funcional, execução ou ausência universal. Sem teste.
+
+Próximo — XXXIII-RF: quatro características independentes.
