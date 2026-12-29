@@ -3220,3 +3220,9 @@ Próximo — XXXIII-IO, ref-5043, Manifestar qualidades 8.1.
 05 PDF 58 e 60 (impressas 54 e 56), ref-5043, 8.1. Nome e aquisição no 8º nível conferem. A capacidade extraordinária concede as qualidades extraordinárias da forma predileta assumida, incluindo, conforme a forma, regeneração ou resistência à magia. Não estender a efeitos sobrenaturais ou similares. Possível sobreposição com os sentidos extraordinários já tratados em XXXIII-IM, sem inventar exclusão ou duplicar concessão. NC IX de descrição: orientação genérica de aplicação manual não especifica alcance e condição. A leitura estática não demonstrou uma rota específica de transferência automática dessas qualidades; sem teste de execução ou conclusão de ausência universal.
 
 Próximo — XXXIII-IP, ref-5043, Mudança Fácil 4.1.
+
+### E1-02 • XXXIII-IP • 28/12/2026
+
+05 PDF 58–59 (impressas 54–55), ref-5043, 4.1. Nome e aquisição no 4º nível conferem. A capacidade extraordinária permite usufruir Magia Silenciosa e Magia Sem Gestos mesmo sem os talentos, na transmutação usada para assumir forma predileta: não eleva o círculo nem altera a duração da conjuração ou requer preparo especial. Não concede os talentos permanentemente; não confundir com Mudança Estendida (XXXIII-IL). NC IX de descrição: a rota genérica de aplicação manual não explicita essas condições. A leitura complementar do coordenador verificou que as opções metamágicas examinadas dependem de talentos ativos com requisitos verificados ou exceção, sem demonstrar esta concessão condicional no 4º nível. Sem ensaio de execução ou afirmação de ausência universal.
+
+Próximo — XXXIII-IQ, ref-5043, Metamorfo 5.1.
