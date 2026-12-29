@@ -4462,3 +4462,9 @@ Próximo — XXXIII-QN: Invocação da Faca, dados ficcionais.
 **ref-5638 — Invocação da Faca (Sob), regra de RPG.** Aventureiro PDF64/impressa60, nível2: elegibilidade de magia arcana com dano energético e duração instantânea; conversão facultativa de 50% do dano ficcional para categoria cortante mágica, conservando total nominal antes de mitigações. Resistência à energia não cobre parcela convertida, RD pode afetá-la, testes de resistência e RM preservados; integra a conjuração sem ação adicional. Não arbitrar arredondamento ou ordem não expressa. Catálogo possui nome completo no nível2, sem prova de parametrização. Dados mágicos abstratos, não técnicas de combate/armas reais; sem teste ou alteração.
 
 Próximo — XXXIII-QO: progressão de dados de Ataque Furtivo.
+
+### E1-02 • XXXIII-QO • 29/12/2026
+
+**ref-5638 — Ataque Furtivo (Ext), progressão de dados de RPG.** Aventureiro PDF64/impressa60, tabela 2–15: níveis3/6/9 correspondem a +1/+2/+3d6 respectivamente; os patamares intraclasse substituem os precedentes, enquanto a fonte admite acumulação matemática com outra classe e remete à característica do Ladino. Requisito de ingresso +1d6 distinto, não quarto patamar, não duplicar. Catálogo tem três rótulos e valores completos, sem prova de cálculo ou aplicação. Não descrever condições táticas, ações físicas ou uso real; diagnóstico documental sem teste/alteração.
+
+Próximo — XXXIII-QP: Infusão Arcana, dados ficcionais.
