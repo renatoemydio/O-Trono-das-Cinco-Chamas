@@ -4432,3 +4432,9 @@ Próximo — XXXIII-QI: Conjuração.
 **ref-5629 — Maestro — Conjuração.** Aventureiro PDF60–61/impressas56–57, tabela 2–14: sem avanço no nível1; +1 progressão de conjurador anterior em cada nível 2–5 (4 concessões). Magias diárias e conhecidas quando aplicável, sem outros benefícios; escolha da classe anterior quando múltiplas. Preservar diferença entre requisito de NC arcano5 e formulação da progressão como classe conjuradora anterior; não arbitrar elegibilidade extra nem adotar variante de adaptação. Não é mero NC nem nível real de classe. Quatro avanços omitidos nominalmente; requisito em confirmação não prova progressão; sem teste ou alteração de motor/ficha.
 
 Próximo — XXXIII-QJ: conciliação do Maestro.
+
+### E1-02 • XXXIII-QJ • 29/12/2026
+
+**ref-5629 — Maestro — conciliação.** Aventureiro PDF60–62/impressas56–58, seis recibos B03-199–204 relidos: 8 concessões/5 posições/4 mecanismos; 4 completas nominais (Talentos Adicionais 1/5, Criação Rápida 1, Identificação 3), 4 avanços omitidos (2–5); nível1 completo nominal, 3/5 parciais, 2/4 omitidos. Requisitos em confirmação genérica, 12 graduações, duas especializações de Conhecimento não discriminadas; d4/5/BBA ruim/Von forte/4+Int, nenhuma nova proficiência compatíveis. Conjuração: distinta da exigência arcana de ingresso, elegibilidade não arbitrada. Verificação estática adicional: registro sem configuração de conjuração e rota genérica de planejamento dependente dessa configuração resulta sem opções naquela rota; não demonstra ausência universal nem teste funcional. Sem alteração de ficha/motor.
+
+Próximo — XXXIII-QK, ref-5638: Mago das Adagas Místicas.
