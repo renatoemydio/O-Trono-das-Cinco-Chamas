@@ -4222,3 +4222,9 @@ Próximo — XXXIII-OZ, Luz Ardente, mesma referência; diagnóstico documental.
 **ref-5606 — Luz Ardente (9.1):** Aventureiro PDF50/impressa46; Sob, nível 9, consome disponibilidade diária de expulsar mortos-vivos, pressupõe Devassar as Sombras previamente ativo; ação padrão. Regra de fantasia usa área de iluminação de Devassar, exclui o personagem e prevê 4d6 de dano divino não reduzido por resistência energética. Fonte não expressa teste adicional; não inventar. Catálogo nome/nível presentes, efeitos, recurso e dependência não estruturados na entrada; raio/duração da iluminação pertencem a Devassar, não a novo efeito persistente. Sem inferência de ausência universal de rotas, teste funcional ou publicação.
 
 Próximo — XXXIII-PA, conciliação documental Inquisidor da Luz, mesma referência.
+
+### E1-02 • XXXIII-PA • 29/12/2026
+
+**ref-5606 — Inquisidor da Luz, conciliação:** Aventureiro PDF48–50 (impressas44–46), 11/11 recibos B03-159–169 relidos por blob. 14 concessões em 10 posições e 9 mecanismos; 10 completas nominais, 0 parcial nominal, 4 omitidas (Devassar 1, Destruir 2, Ataque Furtivo 7 e 10); 6 posições completas e 4 parciais (1/2/7/10). BBA/tendência/talento registrados; três requisitos de perícias somam 14 graduações e três especiais omitidos, Conhecimento genérico vs religião, três categorias de proficiência ausentes. Preservada discrepância de progressão Ataque Furtivo tabela/corpo. Identificação nominal não prova descrição/efeito; concessão automática do talento não demonstrada nas rotas específicas examinadas; nenhuma homologação, publicação ou alteração de ficha. Não duplicar contagem de atributos da mesma concessão.
+
+Próximo — XXXIII-PB, ref-5615 Ladino Mental, Aventureiro PDF51 em diante, somente triagem documental.
