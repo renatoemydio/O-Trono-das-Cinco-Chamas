@@ -3382,3 +3382,9 @@ Próximo — XXXIII-JP, ref-5070, Alma de diamante 9.1.
 05 PDF 65–66 (impressas 61–62), ref-5070, Alma de diamante 9.1. Extraordinária do 9º nível: Resistência à Magia (RM) = 10 + níveis de monge + níveis de Punho Iluminado. Não confundir com a capacidade homônima de monge (10 + nível de monge, aquisição no 13º nível) nem somar duas RMs ou duplicar o 10. Posição nominal conforme; NC IX de descrição, regra específica da classe de prestígio não demonstrada; descrição de monge não prova aplicação própria. Rotas estáticas examinadas não demonstraram cálculo específico. Sem teste funcional ou afirmação de ausência universal. Nota multiclasse da fonte é distinta desta capacidade e deve ser conferida contra diagnóstico estrutural anterior no saldo, sem repetir prova válida.
 
 Próximo — XXXIII-JQ, ref-5070, conciliação documental das oito entradas; verificar saldo estrutural antes de próxima classe.
+
+### E1-02 • XXXIII-JQ • 29/12/2026
+
+05 PDF 64–66 (impressas 60–62), ref-5070. Conciliação documental 8/8 da coluna Especial: sete posições nominais e Habilidades de monge sem cadastro nominal demonstrado; diagnósticos JK–JP e respectivos seis recibos relidos. Equivalência Rejuvenescimento/Restauração (5.1) preservada; Punho energético (2.1/6.1) é uma capacidade progressiva, não duas ativações. Manter raio e Punho arcano são capacidades distintas com integração expressa. Níveis 4, 8 e 10 não têm especial; oito avanços de conjuração já diagnosticados IA, sem repetição. Nota multiclasse (libera retorno ao monge após Punho Iluminado/classes arcanas) e prova dos requisitos de ingresso ficam no saldo estrutural B04/G01; não atribuir aos registros gerais prova integral de aplicação. Matriz documental concluída, não homologada funcionalmente; B03 mantém-se aberta.
+
+Próximo — XXXIII-JR, ref-5076, Sábio Elemental: triagem nominal integral da Tabela 2–20, na coluna Especial, preservando prova de conjuração anterior.
