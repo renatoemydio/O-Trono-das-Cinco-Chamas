@@ -4678,3 +4678,9 @@ Próximo — XXXIII-RX: conciliação documental dos três recortes.
 **ref-5693 — conciliação documental.** Recortes RU–RW convergem: nove componentes em dez posições e cinco famílias, cinco posições completas, quatro parciais, N9 sem concessão. Especificação dos truncamentos: as magnitudes numéricas estão presentes; o qualificador da segunda dimensão não está integral. BBA +5 estruturado, 24 graduações, alternativa especial omitida, 11 famílias e duas especializações não individualizadas, catálogo de proficiências vazio. Distinção entre lacuna cadastral e efetiva aplicação; sem evidência funcional ou teste de execução. Encerrado somente o recorte desta classe.
 
 Próximo — XXXIII-RY: triagem ref-5696, Senhor dos Animais.
+
+### E1-02 • XXXIII-RY • 29/12/2026
+
+**ref-5696 — Senhor dos Animais: triagem nominal.** Aventureiro PDF 84–88, tabela 2–23. Quatorze componentes nas dez posições; dez famílias (dois grupos recorrentes em três posições cada e oito independentes). Catálogo contém os dez registros de nível e os 14 componentes, com agrupamentos N1/N2/N6; dez posições completas nominalmente, sem omissão ou truncamento identificado na tabela. Correspondência nominal não prova aplicação de efeitos ou progressões. Requisitos, proficiências e descrição funcional ficam nos cortes subsequentes.
+
+Próximo — XXXIII-RZ: requisitos e parâmetros estruturais.
