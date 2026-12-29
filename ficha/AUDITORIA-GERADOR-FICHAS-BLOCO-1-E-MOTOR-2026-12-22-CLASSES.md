@@ -4582,3 +4582,9 @@ Próximo — XXXIII-RH: ref-5673, triagem nominal e numérica exclusivamente fic
 **ref-5673 — Triagem nominal e numérica.** Aventureiro, tabela 2–19: 13 características especiais (10 correspondências nominais, omissões individuais N1/N2/N10) mais nove avanços abstratos de conjuração divina N2–10, sem configuração nesse registro. Total 22 componentes, dez posições todas parciais, 10 correspondências nominais e 12 omissões; sete famílias especiais e uma de conjuração. O coordenador confirmou a contagem após correção da primeira minuta. Parâmetros básicos compatíveis; requisitos e especializações incompletos. Somente dados ficcionais, sem métodos ou efeito funcional demonstrado.
 
 Próximo — XXXIII-RI: requisitos e parâmetros numéricos, antes do saldo específico.
+
+### E1-02 • XXXIII-RI • 29/12/2026
+
+**ref-5673 — Requisitos e estrutura.** Fonte Aventureiro PDF 74–75. Tendência permitida, um dos dois talentos e oito graduações estão em confirmação textual; segundo talento e duas condições especiais de classe ficcional (uma com alternativas numéricas) não discriminados. Dezoito famílias de perícia correspondentes; Conhecimento (natureza) genérico no catálogo, Ofícios e Profissão genericamente listados na fonte, sem omissão de especialização específica demonstrada. D6, dez níveis, BBA médio, Reflexos/Vontade fortes e 6 + modificador de Inteligência compatíveis. Ausência de proficiência adicional compatível. Estado vivo autorizado pelo coordenador; sem efeito funcional demonstrado.
+
+Próximo — XXXIII-RJ: saldo nominal de 13 características especiais, exclusivamente abstratas.
