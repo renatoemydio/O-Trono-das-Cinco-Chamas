@@ -3364,3 +3364,9 @@ Próximo — XXXIII-JM, ref-5070, Punho arcano 3.1.
 05 PDF 65–66 (impressas 61–62), ref-5070, Punho arcano 3.1. Sobrenatural do 3º nível: sacrifica uma tentativa diária de atordoamento para conjurar e descarregar magia de toque dentro da ação de ataque total desarmado; escolhe qualquer ataque desarmado dessa sequência. Não há dispensa expressa dos custos ordinários da magia, regra própria para erro, ataque de oportunidade ou autorização para armas de monge; não transportar outras capacidades por analogia. Posição nominal conforme; NC IX de descrição, orientação genérica não explicita recurso, ação integrada, tipo de magia ou escolha e descarga. Rotas estáticas examinadas não demonstraram aplicação específica. Sem teste funcional ou inferência de ausência universal.
 
 Próximo — XXXIII-JN, ref-5070, Rejuvenescimento arcano/Restauração Arcana 5.1.
+
+### E1-02 • XXXIII-JN • 29/12/2026
+
+05 PDF 65–66 (impressas 61–62), ref-5070, 5.1. Rejuvenescimento Arcano (tabela) e Restauração Arcana (descrição) são a mesma capacidade sobrenatural, do 5º nível. Ação padrão: sacrificar magia preparada ou espaço de magia vago, para curar os próprios ferimentos em quantidade de PV igual ao nível da magia sacrificada. Não criar cura por nível de classe/conjurador, uso diário adicional, círculos mínimos ou duplicação nominal; fonte não especifica essas condições. Nome de tabela e posição conformes; NC IX de descrição, sem parâmetros específicos de ação, recurso e função. Rotas e registros estáticos examinados não demonstraram aplicação específica; nenhum ensaio funcional ou afirmação de ausência universal. Coordenador conferiu autorização viva e fonte.
+
+Próximo — XXXIII-JO, ref-5070, Manter raio 7.1.
