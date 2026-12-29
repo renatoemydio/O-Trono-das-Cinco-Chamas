@@ -4276,3 +4276,9 @@ Próximo — XXXIII-PI, Estocada Mental, mesma referência.
 **ref-5615 — Estocada Mental (10.1):** Aventureiro PDF52–53/impressas48–49; Sob, nível 10, depende de evento ficcional de Ataque Furtivo e permite Nublar a Mente singular uma vez/rodada como ação livre. Continuação expressa remete ao custo reduzido do poder singular. Texto não esclarece se essa manifestação consome ou dispensa seu desconto diário; preservar distinção de frequência, custo e ação, não transpor para forma em massa nem reconstruir parâmetros do poder-base ausente. Catálogo registra nome/nível, sem prova de processamento específico. Estado vivo r1349 confirma autorização diagnóstica, distinta do contrato inicial imutável; sem teste, aplicação real ou publicação.
 
 Próximo — XXXIII-PJ, conciliação documental Ladino Mental, mesma referência.
+
+### E1-02 • XXXIII-PJ • 29/12/2026
+
+**ref-5615 — Ladino Mental, conciliação:** Aventureiro PDF51–53/impressas47–49, 8/8 recibos B03-171–178 conferidos por blob. 14 concessões, 17 subcomponentes, 10 posições, 6 mecanismos; 7 completas nominais, 0 parciais nominais, 7 omitidas (avanços de manifestação 1/3/4/6/7/9/10). Posições 3 completas (2/5/8), 4 parciais (1/3/9/10), 3 ausentes (4/6/7). BBA +3 e dois especiais omitidos; três requisitos de perícia totalizam 13 graduações em confirmação textual. 18 perícias vs 16, duas ausentes e especialização genérica; nenhuma proficiência adicional, parâmetros básicos coerentes. Preservadas divergência singular/massa no custo e relação uso diário/Estocada sem definição; Expanded Psionics Handbook não localizado, não reconstruir poder-base. Não confundir nomes, descrição e efeito; sem teste funcional/publicação.
+
+Próximo — XXXIII-PK, ref-5618 Ladrão Acrobata, Aventureiro PDF53 em diante; triagem documental.
