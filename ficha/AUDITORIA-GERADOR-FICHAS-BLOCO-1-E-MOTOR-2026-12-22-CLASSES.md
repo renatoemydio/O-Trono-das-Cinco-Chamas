@@ -4690,3 +4690,9 @@ Próximo — XXXIII-RZ: requisitos e parâmetros estruturais.
 **ref-5696 — Senhor dos Animais: ingresso e estrutura.** Aventureiro PDF 84–88: cinco tendências em confirmação textual, duas exigências gerais de perícia (4+2) e uma opção entre oito pares condicionais (4 graduações e um talento), mínimo de dez graduações por opção. Catálogo não explicita exigências de perícia ou pares condicionais; não tratar alternativas como simultâneas. Treze famílias, uma especialização de Conhecimento não individualizada. d10, dez níveis, BBA bom, Fortitude/Reflexos fortes e 4+Int compatíveis; proficiências adicionais não concedidas, cadastro vazio compatível. Diagnóstico documental; sem teste ou implementação.
 
 Próximo — XXXIII-SA: saldo funcional documental.
+
+### E1-02 • XXXIII-SA • 29/12/2026
+
+**ref-5696 — Senhor dos Animais: saldo documental de efeitos.** Aventureiro PDF 84–88. Quatorze concessões nominais em dez famílias; escolha persistente de um dentre oito grupos não representada pelo catálogo nominal. Totens N2/6/10: parâmetros condicionais de perícia, talento com exceção e atributo permanente; aspecto N3/6/9: frequência 1/2/3 consta, condições, duração e progressão não expressas. Oito famílias independentes exigem parâmetros de alvo, alcance, bônus, frequência, duração, nível de conjurador e acumulação; regras condicionais e exceções não estruturadas no recorte consultado. Cobertura nominal completa, paramétrica insuficiente; execução não demonstrada, sem teste ou implementação.
+
+Próximo — XXXIII-SB: conciliação da classe.
