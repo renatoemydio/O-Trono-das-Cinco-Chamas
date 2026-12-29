@@ -3250,3 +3250,9 @@ Próximo — XXXIII-IT, ref-5056, Peregrino da Canção: Enlevo da Canção 1.1,
 05 PDF 61–62 (impressas 57–58), ref-5056, 1.1/4.1/7.1/10.1. Enlevo da Canção é uma capacidade sobrenatural progressiva, condicionada ao uso de música de bardo, de peregrino ou análoga. Aquisição nominal conforme em quatro patamares: 1º, bônus de compreensão +2 na CA; 4º, soma-se +2 de compreensão nas resistências, valor ausente do rótulo genérico; 7º, soma-se RD 2/—; 10º, soma-se efeito equivalente a Movimentação Livre. Nenhuma ativação separada por patamar. NC IX de descrição em todos os quatro marcos: cadastro e orientação genérica não explicitam condição comum e efeitos completos. Leitura estática das rotas de aquisição, descrição, combate e condições não demonstra aplicação automática específica em nenhum dos quatro; sem teste de execução, nem afirmação de ausência global. Música de Peregrino e canções individuais não foram auditadas aqui.
 
 Próximo — XXXIII-IU, ref-5056, Combinar Canções 2.1.
+
+### E1-02 • XXXIII-IU • 28/12/2026
+
+05 PDF 61 e 63–64 (impressas 57, 59–60), ref-5056, 2.1. Aquisição nominal conforme no 2º nível. A capacidade extraordinária permite iniciar dois efeitos musicais de bardo ou de peregrino com uma ação padrão e concentrar-se conjuntamente nos que exigirem manutenção com uma ação padrão por rodada, respeitando as regras habituais de acumulação. Economia de ação não significa redução de usos diários. O vínculo com Subvocalizar permite iniciar a segunda música quando satisfeita a condição daquela habilidade; Subvocalizar ainda requer auditoria própria. NC IX de descrição: a orientação genérica não informa essas regras. Leitura estática das rotas examinadas não demonstrou combinação ou concentração automatizadas; sem ensaio de execução ou conclusão de ausência universal.
+
+Próximo — XXXIII-IV, ref-5056, Nênia da Perda Gélida 3.1; Subvocalizar 5.1 continua pendente, assim como outras canções e Música de Peregrino.
