@@ -3268,3 +3268,9 @@ Próximo — XXXIII-IW, ref-5056, Subvocalizar 5.1; demais canções e Música d
 05 PDF 61 e 63–64 (impressas 57, 59–60), ref-5056, 5.1. Nome/aquisição no 5º nível conformes nominalmente. Capacidade extraordinária que inicia outra música de bardo ou de peregrino por ação imediata, desde que exatamente uma dessas músicas esteja ativa. A associação com Combinar Canções permite manter ambas por ação padrão a cada rodada, quando exigida concentração; não concede gratuidade de usos ou refrão. Não permite partir de zero músicas nem acrescentar uma terceira. NC IX de descrição: orientação genérica/manual não explicita condição, custo de ação ou associação. A leitura estática das rotas examinadas não demonstrou verificação da condição nem aplicação automática; sem teste de execução ou conclusão de ausência universal.
 
 Próximo — XXXIII-IX, ref-5056, Hino da Morte da Magia 6.1.
+
+### E1-02 • XXXIII-IX • 28/12/2026
+
+05 PDF 61–63 (impressas 57–59), ref-5056, 6.1. Nome e aquisição no 6º nível conformes; uso exige 19 graduações de Atuação. Canção sobrenatural de ação mental: criatura que ouve e tenta conjurar confronta Concentração com Atuação do peregrino, podendo conjurar normalmente se vencer. Sem distância numérica específica ou exclusão automática de aliados. Refrão, confirmado após correção da minuta: dissipação em área centrada no peregrino, com opção de excluir a si e seus aliados, mantendo o centro; teste de conjurador com soma dos níveis de bardo e peregrino. Segue o custo adicional e condição de concentração do refrão, ação imediata sem ataque de oportunidade, preservada a canção. NC IX de descrição para ambos; orientação genérica manual não especifica interferência ou dissipação. Rotas examinadas em leitura estática não demonstraram aplicação automática específica, sem ensaio de execução ou conclusão de ausência global.
+
+Próximo — XXXIII-IY, ref-5056, Ária de Toda Parte 8.1.
