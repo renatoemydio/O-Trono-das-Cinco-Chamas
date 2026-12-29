@@ -3418,3 +3418,9 @@ Próximo — XXXIII-JV, ref-5076, Imunidade a sono 2.1.
 05 PDF 67–68 (impressas 63–64), ref-5076, Imunidade a sono 2.1. Extraordinária do 2º nível, imunidade contra efeitos de sono, não restrita nominalmente à magia Sono. Não estender a encantamentos/compulsões diversos, nem confundir com imunidade racial a sono mágico ou com dispensa de dormir da Perfeição elemental no 10º nível. Posição nominal conforme; NC IX de descrição, orientação genérica não explicita abrangência e origem da imunidade. Rotas estáticas examinadas não demonstraram tratamento específico. Sem ensaio funcional ou inferência de ausência universal.
 
 Próximo — XXXIII-JW, ref-5076, Visão no Escuro 6.1.
+
+### E1-02 • XXXIII-JW • 29/12/2026
+
+05 PDF 68 (impressa 64), ref-5076, Visão no Escuro 6.1. Extraordinária adquirida no 6º nível, permite visão no escuro até 18 m. A entrada não estipula soma ou ampliação de alcance preexistente; não confundir com visão na penumbra. Posição nominal conforme; NC IX de descrição, orientação genérica não explicita alcance ou natureza. Registro de outra classe com nome homônimo não prova efeito do Sábio Elemental. Rotas estáticas examinadas não demonstraram aplicação específica. Sem ensaio funcional ou inferência de ausência universal.
+
+Próximo — XXXIII-JX, ref-5076, Imunidade a paralisia e venenos 9.1.
