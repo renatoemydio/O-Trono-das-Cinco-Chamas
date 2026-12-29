@@ -3640,3 +3640,9 @@ Próximo — XXXIII-LG, ref-5524, Defesa sagrada (4.1).
 **ref-5524 — Defesa sagrada, posição 4.1.** Livro Completo do Aventureiro PDF 28 (impressa 24), Tabela 2–2 e descrição. Sob a partir do 4º nível: sacrificar magia divina preparada ou vaga diária espontânea; bônus sagrado de +4 à CA por rodadas iguais ao nível da magia sacrificada; ação rápida, sem ataque de oportunidade. Não há escalonamento de bônus pela classe, nem importação de duração, efeito ou progressão de Furtividade/Golpe sagrado. A posição nominal está presente; descrição NC IX, aplicação específica de consumo, bônus tipado, duração e ação não demonstrada nas rotas estáticas. Fonte, catálogo, autorização viva e continuidade verificados pelo coordenador. Sem teste, implementação, homologação ou inferência universal.
 
 Próximo — XXXIII-LH, ref-5524, Golpe sagrado (10.1).
+
+### E1-02 • XXXIII-LH • 29/12/2026
+
+**ref-5524 — Golpe sagrado, posição 10.1.** Livro Completo do Aventureiro PDF 29 (impressa 25), descrição e Tabela 2–2 anterior. Sob no 10º nível: sacrificar magia divina preparada ou vaga diária espontânea; +1d6 de dano por nível da magia, limitado pela quantidade de dados de ataque furtivo do personagem, no próximo ataque furtivo da mesma rodada. Imunidade a ataque furtivo também impede o adicional; ataque que erra desperdiça a habilidade, sem restituição expressa. Ação rápida, sem ataque de oportunidade; não concede nova progressão, dano irrestrito, benefício permanente ou armazenamento. Posição nominal presente, campo especial sem detalhamento individualizado; descrição NC IX, aplicação específica não demonstrada nas rotas estáticas. Fonte, catálogo, autorização viva e continuidade verificados pelo coordenador. Sem teste, implementação, homologação ou inferência universal.
+
+Próximo — XXXIII-LI, ref-5524, conciliação documental do Caçador da Luz.
