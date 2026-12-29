@@ -3370,3 +3370,9 @@ Próximo — XXXIII-JN, ref-5070, Rejuvenescimento arcano/Restauração Arcana 5
 05 PDF 65–66 (impressas 61–62), ref-5070, 5.1. Rejuvenescimento Arcano (tabela) e Restauração Arcana (descrição) são a mesma capacidade sobrenatural, do 5º nível. Ação padrão: sacrificar magia preparada ou espaço de magia vago, para curar os próprios ferimentos em quantidade de PV igual ao nível da magia sacrificada. Não criar cura por nível de classe/conjurador, uso diário adicional, círculos mínimos ou duplicação nominal; fonte não especifica essas condições. Nome de tabela e posição conformes; NC IX de descrição, sem parâmetros específicos de ação, recurso e função. Rotas e registros estáticos examinados não demonstraram aplicação específica; nenhum ensaio funcional ou afirmação de ausência universal. Coordenador conferiu autorização viva e fonte.
 
 Próximo — XXXIII-JO, ref-5070, Manter raio 7.1.
+
+### E1-02 • XXXIII-JO • 29/12/2026
+
+05 PDF 65–66 (impressas 61–62), ref-5070, Manter raio 7.1. Extraordinária do 7º nível: permite conjurar magia com efeito de raio como magia de toque (alcance toque, alvo criatura tocada em lugar do efeito de raio). Descarrega por ataque de toque ou ataque normal, ou mantém carga pelas regras ordinárias de magias de toque. Integração expressa com Punho arcano: conjurar raio convertido durante ataque total desarmado; custo de tentativa de atordoamento pertence a Punho arcano, não é adicional de Manter raio. Posição nominal conforme; NC IX de descrição, orientação genérica não explicita conversão, descarga, manutenção nem combinação. Rotas estáticas examinadas não demonstraram aplicação específica. Sem teste funcional ou ausência universal; coordenador conferiu fonte e estado vivo.
+
+Próximo — XXXIII-JP, ref-5070, Alma de diamante 9.1.
