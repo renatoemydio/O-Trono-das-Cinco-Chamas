@@ -4552,3 +4552,9 @@ Próximo — XXXIII-RC: ref-5663, Mestre das Muitas Formas.
 **ref-5663 — Triagem nominal.** Aventureiro PDF 71–73, dez posições; 14 componentes tabelados em cinco famílias nominais (dez concessões do grupo principal e quatro independentes). Todas têm correspondência reconhecível, com rótulo N6 corrompido por OCR; uma parcial de redação, sem equivaler a omissão do mecanismo. Auditoria de efeitos deve distinguir tipo, tamanho, usos diários, níveis acumuláveis para limite de DV e quatro concessões independentes. Requisitos: dois talentos mencionados, requisito especial omitido. Treze famílias de perícia com especialização de Conhecimento e escolha de Ofícios não discriminadas. Dados básicos compatíveis; sem conjuração progressiva, sem efeito funcional demonstrado.
 
 Próximo — XXXIII-RD: requisitos e estrutura numérica; saldo funcional por grupos, sem teste.
+
+### E1-02 • XXXIII-RD • 29/12/2026
+
+**ref-5663 — Requisitos e estrutura.** Aventureiro PDF 71–73. Dois talentos em confirmação textual; requisito especial de habilidade de classe Forma Selvagem não discriminado. Treze famílias de perícia, com Conhecimento (natureza) e escolha de Ofícios genéricas no cadastro. D8, dez níveis, BBA médio, Fortitude e Reflexos fortes e 4 + modificador de Inteligência compatíveis. Ausência de proficiência adicional compatível com a fonte. A representação nominal não comprova usos, tipos, tamanho ou cálculo funcional; classificação não demonstra defeito de cálculo. Sem teste ou homologação.
+
+Próximo — XXXIII-RE: saldo de Forma Selvagem Aprimorada em dez posições.
