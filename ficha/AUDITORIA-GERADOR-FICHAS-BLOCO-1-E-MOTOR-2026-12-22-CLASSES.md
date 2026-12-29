@@ -4402,3 +4402,9 @@ Próximo — XXXIII-QD, ref-5629: Maestro.
 **ref-5629 — Maestro — triagem.** Aventureiro PDF60–62/impressas56–58, tabela 2–14 PDF60: oito concessões/5 posições/4 mecanismos; Talento Adicional 1/5, Criação Rápida 1 e Identificação 3 nominais completas (incluindo rótulo composto no primeiro nível), quatro progressões de conjuração 2–5 omitidas. Posição1 completa nominal, 3/5 parciais, 2/4 omitidas. Gnomo, dois talentos de criação, 8+4 graduações, NC arcano5 sob confirmação genérica; sete famílias nominais, dos quais Conhecimento exige duas especializações expressas; d4/BBA ruim/Von forte/4+Int e ausência de novas proficiências compatíveis. Desdobrar requisitos/especializações, talentos, Criação Rápida, Identificação, conjuração e conciliação; preservar distinção entre requisito arcano e redação da progressão, sem inferir funcionamento.
 
 Próximo — XXXIII-QE: requisitos e estrutura do Maestro.
+
+### E1-02 • XXXIII-QE • 29/12/2026
+
+**ref-5629 — Maestro — requisitos e estrutura.** Aventureiro PDF60–61/impressas56–57: Gnomo, quaisquer dois talentos de criação de itens, Ofícios (qualquer) 8 e Usar Instrumento Mágico 4 graduações, NC arcano5 (não nível de classe ou círculo de magia). Todos constam em texto de confirmação genérica; não demonstram validação mecânica. Sete famílias/8 entradas no original por Conhecimento (arcano) e (arquitetura e engenharia); catálogo usa Conhecimento genérico sem restrição explícita. d4/5 níveis/BBA ruim/Von forte/4+Int, nenhuma proficiência adicional compatíveis. Progressão de conjuração em cartão próprio, exemplo de NPC não normativo; sem prova funcional ou alteração de ficha.
+
+Próximo — XXXIII-QF: Talentos Adicionais.
