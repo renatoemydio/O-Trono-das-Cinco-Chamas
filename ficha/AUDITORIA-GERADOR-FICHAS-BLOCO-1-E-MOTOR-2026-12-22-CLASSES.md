@@ -4300,3 +4300,9 @@ Próximo — XXXIII-PM, Acrobacia Acelerada, mesma referência.
 **ref-5618 — Acrobacia Acelerada (1.1):** Aventureiro PDF54/impressa50 e tabela PDF55; Ext nível1, três componentes abstratos de RPG: Equilíbrio ignora −5 sob deslocamento completo, Escalar ignora −5 sob deslocamento de metade/ação de movimento e Acrobacia ignora −10 sob deslocamento completo. Não é bônus geral permanente nem herda restrições de Levantar-se. Catálogo registra nome e nível, omite estrutura dos três componentes, condições e economia de ação. Sem prova funcional ou aplicação física real.
 
 Próximo — XXXIII-PN, Levantar-se, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-PN • 29/12/2026
+
+**ref-5618 — Levantar-se (1.2):** Aventureiro PDF54/impressa50 e tabela PDF55; Ext nível1. Regra abstrata de ação livre sem ataque de oportunidade, condicionada cumulativamente a armadura nenhuma/leve e carga leve ou menor. Não transferir exigências para Acrobacia Acelerada ou Postura Firme; economia de ação, condição e efeito distintos. Catálogo nível1 contém apenas Acrobacia Acelerada; omissão nominal objetiva. Nome de habilidade semelhante não demonstra execução; nenhum teste, procedimento físico real ou publicação.
+
+Próximo — XXXIII-PO, Postura Firme, mesma referência; diagnóstico documental.
