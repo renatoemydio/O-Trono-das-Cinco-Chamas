@@ -4498,3 +4498,9 @@ Próximo — XXXIII-QT: conciliação da classe.
 **ref-5638 — Conciliação documental.** Nove recibos B03-206–214 conferidos; 18 componentes em 10 posições e 8 mecanismos: 9 completas nominais, 9 omitidas. Posição 1 completa, 4 omitida, oito parciais. Requisitos: 8 graduações, dois especiais omitidos; 18 famílias de perícia com especialização arcana não discriminada. Parâmetros básicos compatíveis. Os nove avanços 2–10 e sua configuração de conjuração estão ausentes nesse registro; a rota estática de escolhas não produz opções sem configuração. Efeito funcional não demonstrado; sem extrapolação universal, alteração ou homologação.
 
 Próximo — XXXIII-QU: ref-5647, triagem documental.
+
+### E1-02 • XXXIII-QU • 29/12/2026
+
+**ref-5647 — Triagem nominal.** Aventureiro, tabela 2–16 (PDF 68, impressa 64): 12 componentes, sete posições e nove mecanismos ficcionais. Sete registros presentes nominalmente e cinco omitidos; duas posições completas (5 e 6), cinco parciais. DV d6, sete níveis, BBA médio, Reflexos forte e oito pontos de perícia básicos compatíveis. Seis requisitos de graduação (total 32) não discriminados em campos próprios; 27 famílias de perícia no cadastro. A primeira minuta foi corrigida mediante confronto do catálogo; efeito funcional não demonstrado. Sem descrever procedimentos ou inferir aplicação universal.
+
+Próximo — XXXIII-QV: requisitos e estrutura numérica; depois saldo nominal e conciliação documental.
