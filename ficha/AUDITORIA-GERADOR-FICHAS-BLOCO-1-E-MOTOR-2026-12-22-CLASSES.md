@@ -4216,3 +4216,9 @@ Próximo — XXXIII-OY, Fervor do Justo, mesma referência; diagnóstico documen
 **ref-5606 — Fervor do Justo (8.1):** Aventureiro PDF50/impressa46; Sob, nível 8, estado de jogo dependente da designação pela regra Destruir. Modificadores abstratos +1 nas jogadas de ataque e dano contra a mesma entidade ficcional pelo restante do encontro, não aplicados ao evento inicial. Catálogo contém nome e nível, não explicita natureza, estado, modificadores, duração ou exclusão do evento inicial. Não transpor a habilidade para alvos diferentes nem atribuir efeito automático sem prova. Sem tática real, teste funcional, implementação ou publicação.
 
 Próximo — XXXIII-OZ, Luz Ardente, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-OZ • 29/12/2026
+
+**ref-5606 — Luz Ardente (9.1):** Aventureiro PDF50/impressa46; Sob, nível 9, consome disponibilidade diária de expulsar mortos-vivos, pressupõe Devassar as Sombras previamente ativo; ação padrão. Regra de fantasia usa área de iluminação de Devassar, exclui o personagem e prevê 4d6 de dano divino não reduzido por resistência energética. Fonte não expressa teste adicional; não inventar. Catálogo nome/nível presentes, efeitos, recurso e dependência não estruturados na entrada; raio/duração da iluminação pertencem a Devassar, não a novo efeito persistente. Sem inferência de ausência universal de rotas, teste funcional ou publicação.
+
+Próximo — XXXIII-PA, conciliação documental Inquisidor da Luz, mesma referência.
