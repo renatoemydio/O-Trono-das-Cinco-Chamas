@@ -4360,3 +4360,9 @@ Próximo — XXXIII-PW, ref-5624: Lirista Fochlucano.
 **ref-5624 — Lirista Fochlucano — triagem.** Aventureiro PDF56–59, impressas52–55, tabela 2–13: 10 posições, 23 componentes (3 características no nível1, 10 progressões arcanas + 10 divinas) em 5 mecanismos. Catálogo contém apenas Conhecimento de Bardo no nível1: 1 completa nominal, 22 omitidas; posição1 parcial, demais 9 omissas nesse recorte. d6/10/BBA bom/Ref+Von fortes/6+Int e 24 famílias nominais de perícias; requisitos de tendência e magia sob confirmação, demais verificar; nenhuma proficiência adicional corresponde à fonte. Desacorrentar inclui ressalva de XP multiclasse além de armadura metálica leve, a validar; conjuração por progressão de duas classes antecedentes, não mero NC. Desdobrar ingresso, mecanismos de bardo separadamente, Desacorrentar, conjuração dupla em contexto único, conciliação. Sem usar exemplo de NPC como norma, sem teste funcional.
 
 Próximo — XXXIII-PX: requisitos e progressão do Lirista Fochlucano.
+
+### E1-02 • XXXIII-PX • 29/12/2026
+
+**ref-5624 — Lirista Fochlucano — requisitos e progressão.** Aventureiro PDF56/impressa52 e tabela PDF59/impressa55: quatro tendências NB/N/CN/NM e conjuração arcana e divina de 1º nível constam apenas em confirmação no catálogo. Omitidos seis requisitos de graduações (Atuação instrumentos de corda 13, Conhecimento natureza, Decifrar Escrita, Diplomacia, Obter Informação e Prestidigitação 7 cada, total48), Druídico e dois requisitos especiais (Conhecimento de Bardo e Evasão). 24 famílias de perícias nominais, especializações conservadas; 10 níveis/d6/BBA bom/Ref+Von fortes/6+Int e nenhuma proficiência adicional compatíveis. Distinguir característica adquirida de requisito de ingresso; conjuração dupla em cartão próprio, sem inferir funcionamento.
+
+Próximo — XXXIII-PY: Conhecimento de Bardo.
