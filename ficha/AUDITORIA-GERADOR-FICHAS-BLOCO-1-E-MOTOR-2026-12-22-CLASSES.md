@@ -4342,3 +4342,9 @@ Próximo — XXXIII-PT, Maestria em Perícia, mesma referência.
 **ref-5618 — Ladrão Acrobata — Maestria em Perícia (Ext).** Aventureiro PDF 55, impressa 51, 4º nível: permite escolher 10 em Equilíbrio, Escalar, Saltar e Acrobacia mesmo em condições de pressão/distração normalmente impeditivas; não há escolha de outras perícias nem êxito automático. Catálogo: nível 4 composto «Combate ágil +2/+3, maestria», reconhecimento nominal parcial da segunda concessão, distinta de Combate Ágil. Sem prova funcional, sem importar regras de Ladino/Infiltrador e sem alterar ficha ou motor.
 
 Próximo — XXXIII-PU: Evasão Aprimorada.
+
+### E1-02 • XXXIII-PU • 29/12/2026
+
+**ref-5618 — Ladrão Acrobata — Evasão Aprimorada (Ext).** Aventureiro PDF 55, impressa 51, 5º nível: em efeitos de RPG com resistência Reflexos normalmente para metade do dano, sucesso evita todo o dano e falha reduz à metade. Remissão à classe Monge (Livro do Jogador); a restrição específica do monge indefeso não é presumida universal sem delimitar a remissão. Evasão é requisito de ingresso distinto, não concessão nova. Catálogo nível 5 contém apenas Jogada Defensiva 2/dia: omissão nominal identificada, sem inferir ausência universal de processamento, sem teste funcional ou alteração de ficha/motor.
+
+Próximo — XXXIII-PV: conciliação do Ladrão Acrobata.
