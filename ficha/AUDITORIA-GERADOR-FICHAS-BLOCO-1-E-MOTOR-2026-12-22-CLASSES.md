@@ -4636,3 +4636,9 @@ Próximo — XXXIII-RQ: ref-5683, triagem nominal e numérica exclusivamente fic
 **ref-5683 — Triagem documental.** Aventureiro PDF 79–81: dez posições e 17 componentes/alternativas reconhecíveis na tabela. Catálogo contém dez registros de posição, alguns agrupados; dez componentes íntegros, dois truncados e cinco omitidos, sete lacunas de completude. Requisitos: nove condições atômicas, quatro exigências de graduação (24), seis condições mencionadas; três faltantes. Dezoito famílias nominalmente correspondentes; D8, dez níveis, BBA bom, Reflexos forte e 6 + modificador de Inteligência compatíveis. Ruído de OCR e agrupamentos devem ser separados de ausência/efeito funcional. Sem descrição de métodos ou técnicas reais, teste ou alteração.
 
 Próximo — XXXIII-RR: requisitos e parâmetros estruturais exclusivamente ficcionais.
+
+### E1-02 • XXXIII-RR • 29/12/2026
+
+**ref-5683 — Requisitos e estrutura.** Nove condições: uma exigência BBA +4 estruturada independentemente da progressão BBA bom; cinco condições textuais (tendência, dois talentos, graduações 8 e 4); três omitidas (graduações 8 e 4 em outras categorias e condição especial fictícia de bem próprio avaliado em 10.000 PO). Total 24 graduações. Dezoito famílias correspondentes; especialidade de Profissão não discriminada. D8/dez níveis/Reflexos forte/6 + Inteligência e BBA bom compatíveis. Quatro categorias positivas abstratas de proficiência ausentes, ausência de escudo distinta de concessão. Primeira resposta vazia complementada. Efeito funcional não demonstrado.
+
+Próximo — XXXIII-RS: saldo nominal de características e alternativas exclusivamente ficcionais.
