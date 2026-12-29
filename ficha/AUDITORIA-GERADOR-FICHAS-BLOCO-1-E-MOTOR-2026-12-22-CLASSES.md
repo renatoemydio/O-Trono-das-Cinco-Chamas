@@ -4408,3 +4408,9 @@ Próximo — XXXIII-QE: requisitos e estrutura do Maestro.
 **ref-5629 — Maestro — requisitos e estrutura.** Aventureiro PDF60–61/impressas56–57: Gnomo, quaisquer dois talentos de criação de itens, Ofícios (qualquer) 8 e Usar Instrumento Mágico 4 graduações, NC arcano5 (não nível de classe ou círculo de magia). Todos constam em texto de confirmação genérica; não demonstram validação mecânica. Sete famílias/8 entradas no original por Conhecimento (arcano) e (arquitetura e engenharia); catálogo usa Conhecimento genérico sem restrição explícita. d4/5 níveis/BBA ruim/Von forte/4+Int, nenhuma proficiência adicional compatíveis. Progressão de conjuração em cartão próprio, exemplo de NPC não normativo; sem prova funcional ou alteração de ficha.
 
 Próximo — XXXIII-QF: Talentos Adicionais.
+
+### E1-02 • XXXIII-QF • 29/12/2026
+
+**ref-5629 — Maestro — Talentos Adicionais.** Aventureiro PDF60–61/impressas56–57: cada nível 1 e 5 concede um talento adicional de criação de itens, condicionando escolha ao cumprimento de pré-requisitos; não é qualquer talento livre, nem duplica automaticamente as duas exigências de ingresso. Dois eventos independentes. Catálogo registra ambos os nomes completos, no primeiro nível combinado com Criação Rápida (concessão independente). Presença nominal não prova seleção, validação ou aplicação mecânica; sem teste funcional e sem modificar ficha. Apenas regras de RPG.
+
+Próximo — XXXIII-QG: Criação Rápida.
