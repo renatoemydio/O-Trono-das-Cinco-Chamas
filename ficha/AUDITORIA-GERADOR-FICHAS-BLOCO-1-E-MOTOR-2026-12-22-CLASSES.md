@@ -4186,3 +4186,9 @@ Próximo — XXXIII-OT, Furtividade Sagrada, mesma referência; diagnóstico doc
 **ref-5606 — Furtividade Sagrada (2.1/7.1):** Aventureiro PDF49/impressa45; Sob, +4 e depois +8 sagrado (substituição, não cumulação) às duas perícias de RPG indicadas. Consome magia divina preparada ou disponibilidade diária correspondente; duração em minutos = modificador de Carisma se houver + círculo sacrificado; ação rápida sem ataque de oportunidade; sem limite independente de usos além do recurso. Catálogo contém ambos os nomes/valores, mas não estrutura tipo, alvos, custo, duração, ação ou efeito temporário. Rota de descrição genérica/remissão à fonte não prova aplicação automatizada; nenhuma técnica de evasão real, teste funcional, implementação ou publicação.
 
 Próximo — XXXIII-OU, Destruir, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-OU • 29/12/2026
+
+**ref-5606 — Destruir (2.2/6.1/10.1):** Aventureiro PDF49/impressa45, tabela 2–10; Sob, frequência 1/2/3 por dia nos níveis 2/6/10, modificadores de jogo dependentes de Carisma e nível da classe. Não equivale à regra de elegibilidade de Destruir o Mal do paladino. Omitida a concessão nível 2; presentes nominalmente as de 6/10. Vínculo de estado ficcional necessário aos efeitos de Pureza Impiedosa e Fervor do Justo. Nome análogo de outra classe não comprova identidade mecânica; cadastro não representa ação, uso, elegibilidade ou modificadores específicos. Nenhuma aplicação real, teste funcional ou publicação.
+
+Próximo — XXXIII-OV, Separar Aprimorado, mesma referência; diagnóstico documental.
