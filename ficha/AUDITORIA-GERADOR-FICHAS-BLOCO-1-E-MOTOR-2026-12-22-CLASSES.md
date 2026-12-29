@@ -3232,3 +3232,9 @@ Próximo — XXXIII-IQ, ref-5043, Metamorfo 5.1.
 05 PDF 58–59 (impressas 54–55), ref-5043, 5.1. Nome e aquisição no 5º nível conferem. A capacidade extraordinária concede o subtipo metamorfo e torna permanente a duração de Alterar-se, conservando as demais regras dessa magia. A forma pode persistir até retorno voluntário ao estado normal ou dissipação; esta capacidade não concede nova transformação gratuita, nem permanência às outras magias de transmutação. O texto não condiciona esta permanência à forma predileta. NC IX de descrição: a rota genérica de aplicação manual não explicita subtipo, magia, duração ou limites. A leitura estática não demonstrou automatização específica de subtipo, duração ou reversão; sem ensaio de execução ou conclusão de ausência universal.
 
 Próximo — XXXIII-IR, ref-5043, Mudança Reflexiva 7.1.
+
+### E1-02 • XXXIII-IR • 28/12/2026
+
+05 PDF 58–60 (impressas 54–56), ref-5043, 7.1. Cadastro do nome e aquisição no 7º nível conformes. A habilidade extraordinária permite, normalmente uma vez ao dia, reagir a outra criatura, empregando a transmutação apropriada preparada para assumir forma predileta como ação imediata, com gasto da magia e perda da próxima ação. Sob Alterar Forma conjurada em si próprio, o limite diário dá lugar a até uma reação por rodada, mantido o custo da próxima ação. A duração e a dissipação seguem a magia. NC IX de descrição: resposta genérica não informa essas condições, economia de ação ou restrição. As rotas de aquisição, descrição, condições e magia examinadas em leitura estática não demonstraram automação específica; nenhum ensaio de execução ou conclusão de ausência universal.
+
+Próximo — XXXIII-IS, ref-5043, Variedade Infinita 10.1.
