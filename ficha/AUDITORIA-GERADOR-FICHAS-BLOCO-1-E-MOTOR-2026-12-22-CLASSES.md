@@ -4426,3 +4426,9 @@ Próximo — XXXIII-QH: Identificação.
 **ref-5629 — Maestro — Identificação (SM).** Aventureiro PDF61/impressa57, tabela PDF60, nível3: após manipulação de item mágico por um minuto, sucesso no teste Identificar Magia (CD 10 + NC do item), vedados escolher 10, repetir e, portanto, escolher 20. Nos demais aspectos remete à magia Identificação; não pressupor novos custos, aquisição da magia ou resultados automáticos. Catálogo tem nome completo na posição 3, sem parâmetros que demonstrem duração, teste, restrições ou remissão. Diagnóstico documental, sem prova funcional, sem alteração de ficha/motor.
 
 Próximo — XXXIII-QI: Conjuração.
+
+### E1-02 • XXXIII-QI • 29/12/2026
+
+**ref-5629 — Maestro — Conjuração.** Aventureiro PDF60–61/impressas56–57, tabela 2–14: sem avanço no nível1; +1 progressão de conjurador anterior em cada nível 2–5 (4 concessões). Magias diárias e conhecidas quando aplicável, sem outros benefícios; escolha da classe anterior quando múltiplas. Preservar diferença entre requisito de NC arcano5 e formulação da progressão como classe conjuradora anterior; não arbitrar elegibilidade extra nem adotar variante de adaptação. Não é mero NC nem nível real de classe. Quatro avanços omitidos nominalmente; requisito em confirmação não prova progressão; sem teste ou alteração de motor/ficha.
+
+Próximo — XXXIII-QJ: conciliação do Maestro.
