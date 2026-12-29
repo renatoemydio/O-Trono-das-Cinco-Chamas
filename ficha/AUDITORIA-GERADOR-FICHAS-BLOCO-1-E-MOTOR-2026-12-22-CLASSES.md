@@ -4312,3 +4312,9 @@ Próximo — XXXIII-PO, Postura Firme, mesma referência; diagnóstico documenta
 **ref-5618 — Postura Firme (1.3):** Aventureiro PDF54/impressa50, tabela PDF55; Ext nível1. Regra de jogo: estado não surpreendido nas situações de Equilíbrio/Escalar indicadas e bônus do nível de classe (não nível total) nos testes de manutenção daquelas atividades sob evento de dano. Não é bônus geral de CA/perícia, sucesso automático ou imunidade universal. Análoga do Infiltrador Noturno é referência comparativa, não transfere nível de aquisição/condições. Catálogo nível1 omite a concessão. Sem demonstração de efeito específico nem técnica física real, teste ou publicação.
 
 Próximo — XXXIII-PP, Combate Ágil, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-PP • 29/12/2026
+
+**ref-5618 — Combate Ágil (2.1/4.1):** Aventureiro PDF54/impressa50 e tabela PDF55; Ext, esquiva CA +1/+2 (normal/defensiva ou defesa total) no nível2, +2/+3 no nível4 substitui o patamar anterior. Componente distinto neutraliza penalidades de CA/jogadas de ataque nos estados de postura indicados. A releitura visual das duas colunas confirma que a continuação e a condição cumulativa armadura nenhuma/leve e carga leve ou menor pertencem à habilidade Combate Ágil, não a Postura Firme. A frase de condição refere a habilidade, não restringir por inferência somente à neutralização. Duas concessões nominais, a segunda em rótulo composto com Maestria, mecanismo separado. Minuta Instant retificada no mesmo run; nenhum efeito contextual testado ou publicação.
+
+Próximo — XXXIII-PQ, Queda Lenta, mesma referência.
