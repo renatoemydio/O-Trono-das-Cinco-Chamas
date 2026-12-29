@@ -3502,3 +3502,9 @@ Próximo — XXXIII-KJ, ref-5088, Restringir energia 4.1.
 **ref-5088 — Restringir energia 4.1.** Arcano, PDF 70 (impressa 66). Extraordinária a partir do 4º nível: o sábio reduz o dano que recebe de magia ou efeito de força ([energia]) pelo próprio nível na classe (4 ou 5, não nível total/conjurador). Em magia que produz múltiplos ataques, como mísseis mágicos, subtrai uma única vez do dano total da magia, não de cada projétil. Redução de dano próprio, não resistência elemental, imunidade ou proteção de terceiros; não altera efeitos não danosos. Posição nominal presente, descrição NC IX; rotas estáticas não demonstram agregação por efeito, alvo próprio, descritor ou redução pelo nível de classe. Minuta Instant verificada com a fonte, cadastro e estado vivo pelo coordenador; sem ensaio funcional, implementação, homologação ou inferência universal.
 
 Próximo — XXXIII-KK, ref-5088, Desatar energia 5.1.
+
+### E1-02 • XXXIII-KK • 29/12/2026
+
+**ref-5088 — Desatar energia 5.1.** Arcano, PDF 69–70 (impressas 65–66). Sobrenatural no 5º nível: ação padrão, uma magia ou efeito de força em até 18 m, teste de conjurador contra CD 11 + nível do conjurador adversário, inclusive efeito ordinariamente não dissipável. Sucesso dissipa e causa 1d6 de dano de força por nível da magia a criaturas e objetos a até 3 m da localização do efeito (muralha de energia de 5º nível: 5d6). Não há teste de resistência ou frequência expressos; não importar o teto/restrições ordinárias de Dissipar Magia, nem criar parâmetros para efeito sem nível de magia explicitado sem arbitragem documentada. Posição nominal presente; descrição NC IX, aplicação específica não demonstrada nas rotas examinadas. A minuta confundiu contrato declarativo com estado vivo; coordenador confirmou autorização/reserva/anexação. Sem ensaio funcional, implementação, homologação ou inferência universal.
+
+Próximo — XXXIII-KL, ref-5088, conciliação documental do Sábio de Prata.
