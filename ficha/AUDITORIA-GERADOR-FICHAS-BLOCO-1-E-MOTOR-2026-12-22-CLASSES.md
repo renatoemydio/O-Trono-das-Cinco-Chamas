@@ -4270,3 +4270,9 @@ Próximo — XXXIII-PH, Nublar a Mente em Massa, mesma referência.
 **ref-5615 — Nublar a Mente em Massa (9.1):** Aventureiro PDF52/impressa48; Psi, nível 9, inclusão condicional da variante em massa no repertório e uma manifestação diária de custo reduzido. Fonte indica redutor pelo nível de classe, mínimo 1 ponto e limite de manifestador; na frase do custo usa por escrito a denominação singular, não substituir silenciosamente nem equiparar custos das duas versões. Nome/nível da variante presentes no catálogo, sem suporte específico demonstrado para aquisição e desconto. Manual remissivo não localizado, poder-base e alcance não reconstruídos. Sem manipulação real, teste funcional ou publicação.
 
 Próximo — XXXIII-PI, Estocada Mental, mesma referência.
+
+### E1-02 • XXXIII-PI • 29/12/2026
+
+**ref-5615 — Estocada Mental (10.1):** Aventureiro PDF52–53/impressas48–49; Sob, nível 10, depende de evento ficcional de Ataque Furtivo e permite Nublar a Mente singular uma vez/rodada como ação livre. Continuação expressa remete ao custo reduzido do poder singular. Texto não esclarece se essa manifestação consome ou dispensa seu desconto diário; preservar distinção de frequência, custo e ação, não transpor para forma em massa nem reconstruir parâmetros do poder-base ausente. Catálogo registra nome/nível, sem prova de processamento específico. Estado vivo r1349 confirma autorização diagnóstica, distinta do contrato inicial imutável; sem teste, aplicação real ou publicação.
+
+Próximo — XXXIII-PJ, conciliação documental Ladino Mental, mesma referência.
