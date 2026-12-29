@@ -4168,3 +4168,9 @@ Próximo — XXXIII-OQ, requisitos, progressão, perícias e proficiências da m
 **ref-5606 — ingresso, progressão, perícias e proficiências:** Aventureiro PDF 48–50 (impressas 44–46), tabela 2–10; catálogo pin conferido. Requisitos BBA +5 presente; tendência e talento em confirmação textual, sem validação estruturada demonstrada; omite Obter Informação 4, Conhecimento (religião) 2, Sentir Motivação 8 e requisitos especiais de detecção divina, expulsão de mortos-vivos e ataque furtivo. 14 perícias nominais; Conhecimento exige especialização religião, não qualquer ramo. DV d10, BBA bom, Fortitude forte, 4+Int coerentes no catálogo-base. Proficiências vazias: omite três categorias de armas, armaduras e escudos (salvo escudo de corpo) da regra de jogo. Contrato imutável contém estado inicial; coordenador confirmou estado vivo r1239 AUTORIZADA/EM_EXECUÇÃO. Ausência de cadastro estruturado não demonstra ausência universal de rotas ou comportamento de motor; sem teste, publicação ou alteração de ficha.
 
 Próximo — XXXIII-OR, Convicção Absoluta, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-OR • 29/12/2026
+
+**ref-5606 — Convicção Absoluta (1.1):** Aventureiro PDF49/impressa45; regra Ext: deixar de ser Leal e Bom impede aquisição de novos níveis da classe, sem retirar capacidades adquiridas. Não equivale a apagar níveis ou reutilizar requisitos iniciais indiscriminadamente. Catálogo contém nome/nível 1, não explicita natureza, bloqueio ou preservação. Concessão nominal completa; conteúdo normativo não representado nessa entrada. A existência de rotas genéricas de progressão não comprova aplicação específica; sem teste funcional ou arbitragem.
+
+Próximo — XXXIII-OS, Devassar as Sombras, mesma referência; diagnóstico documental.
