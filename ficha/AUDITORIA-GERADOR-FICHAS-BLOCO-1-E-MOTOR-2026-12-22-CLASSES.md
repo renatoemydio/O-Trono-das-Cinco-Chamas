@@ -4198,3 +4198,9 @@ Próximo — XXXIII-OV, Separar Aprimorado, mesma referência; diagnóstico docu
 **ref-5606 — Separar Aprimorado (3.1):** Aventureiro PDF49/impressa45 concede talento adicional; regra geral do Livro do Jogador exige For 13 e Ataque Poderoso; fonte de classe não declara dispensa. Catálogo features[3] nominal presente, acervo srd:talento:improved-sunder e requisitos attribute/feat conferidos diretamente. A rota FIXED_FEATS/automatic_feats em habilidades_classe.py inclui outras classes/estilos, não concessão específica do Inquisidor; classTalentGrants projeta dessa rota. Progressao.py possui registro classGrant para talentos bônus e exceção explícita monge, sem prova de concessão deste talento. Complemento do coordenador resolveu 404 do trabalhador; vínculo automático e deduplicação não testados, não inferir ausência universal ou dispensa. Nenhuma técnica real de armas, teste funcional ou publicação.
 
 Próximo — XXXIII-OW, Ataque Furtivo, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-OW • 29/12/2026
+
+**ref-5606 — Ataque Furtivo (4.1/7.2/10.2):** Aventureiro PDF49/impressa45, tabela 2–10 prevê +1d6/+2d6/+3d6 nos níveis 4/7/10; corpo explicita apenas +1d6 a partir de 4. Conservar discrepância, sem arbitragem. Uma concessão presente no catálogo (4), duas omitidas (7/10). Fonte Ext remete ao Ladino e qualifica a cumulação de outras origens com menção aos níveis de Ladino; não deduzir soma indiscriminada ou aquisição automática de outra classe. Descrição comum/rótulo e rota genérica de habilidades não provam progressão desta classe nem cálculo de efeito. Sem teste funcional, técnica real ou publicação.
+
+Próximo — XXXIII-OX, Pureza Impiedosa, mesma referência; diagnóstico documental.
