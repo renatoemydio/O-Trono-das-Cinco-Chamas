@@ -4594,3 +4594,9 @@ Próximo — XXXIII-RJ: saldo nominal de 13 características especiais, exclusiv
 **ref-5673 — Saldo de características especiais.** Treze ocorrências em sete famílias, dez correspondências nominais e três omissões N1/N2/N10 do grupo de transformação ficcional. O grupo possui cinco concessões, duas presentes e três omitidas; três patamares de usos (+1/+2/+3) e dois tamanhos (um ausente). Outro grupo de progressão numérica ficcional tem três patamares N3/N6/N9, os três nominais. Os cinco componentes independentes ficam distintos dos dois grupos recorrentes. A coluna de nove avanços de conjuração está excluída deste corte. Sem descrição de procedimentos ou comprovação de efeito funcional.
 
 Próximo — XXXIII-RK: avanço de conjuração divina, exclusivamente dados ficcionais.
+
+### E1-02 • XXXIII-RK • 29/12/2026
+
+**ref-5673 — Progressão de conjuração divina.** Tabela 2–19: nove avanços abstratos N2–10, N1 sem avanço; escolha da classe anterior elegível em cada progressão quando múltiplas opções. Registro não contém configuração de conjuração, e os nomes da coluna Especial não a substituem. Na rota estática conferida, escolha depende de configuração e níveis declarados; sem eles este registro não fornece opções. Trata-se de lacuna localizada, não ausência universal nem resultado de teste funcional. Sem alteração.
+
+Próximo — XXXIII-RL: conciliação dos recibos B03-229–232.
