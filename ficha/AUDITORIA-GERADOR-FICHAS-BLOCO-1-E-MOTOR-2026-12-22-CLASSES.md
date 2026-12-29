@@ -4456,3 +4456,9 @@ Próximo — XXXIII-QM: duas características de conjuração nomeadas.
 **ref-5638 — Conjurar com Adaga / Conjurar com Adaga Duplicado (Ext), parâmetros ficcionais.** Aventureiro PDF64/impressa60, tabela 2–15: características nos níveis1/5, respectivamente. Primeira define condições especiais de componentes de conjuração e transmissão de magia de toque (não toque à distância), preservando a consequência de jogo da economia de ação; segunda amplia capacidade de manutenção/alocação de cargas mágicas, com individualização na conjuração, perda condicionada e remissão posterior. Não fundir concessões nem inferir categoria extra de ação. Catálogo possui dois nomes completos nas posições; efeito não demonstrado. Apenas dados abstratos do RPG, sem técnica física ou aplicação real; nenhum teste ou alteração.
 
 Próximo — XXXIII-QN: Invocação da Faca, dados ficcionais.
+
+### E1-02 • XXXIII-QN • 29/12/2026
+
+**ref-5638 — Invocação da Faca (Sob), regra de RPG.** Aventureiro PDF64/impressa60, nível2: elegibilidade de magia arcana com dano energético e duração instantânea; conversão facultativa de 50% do dano ficcional para categoria cortante mágica, conservando total nominal antes de mitigações. Resistência à energia não cobre parcela convertida, RD pode afetá-la, testes de resistência e RM preservados; integra a conjuração sem ação adicional. Não arbitrar arredondamento ou ordem não expressa. Catálogo possui nome completo no nível2, sem prova de parametrização. Dados mágicos abstratos, não técnicas de combate/armas reais; sem teste ou alteração.
+
+Próximo — XXXIII-QO: progressão de dados de Ataque Furtivo.
