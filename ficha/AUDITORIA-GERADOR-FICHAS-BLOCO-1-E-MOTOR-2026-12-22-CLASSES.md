@@ -3898,3 +3898,9 @@ Próximo — XXXIII-MX, ref-5565, Apresentação persuasiva, 5.1.
 **ref-5565 — Apresentação persuasiva, 5.1.** Aventureiro PDF 39 (impressa 35); Livro do Jogador 3.5, Diplomacia e influência de atitudes. Ext desde o 5º: substituir o teste de Diplomacia pela perícia artística escolhida para influenciar atitude de PdMs que assistam à demonstração pacífica destinada a entreter/divertir; espectadores a menos de 9 m, com visão clara e atenção voluntária. Pelo menos um minuto de apresentação, cada criatura afetável no máximo uma vez em 24 horas. Aplicar a estrutura remissiva de atitudes/CD, não inventar sucesso automático, controle mental, compulsão, obediência irrestrita ou aplicação a PCs; não substituir qualquer outra modalidade/uso de Diplomacia nem encurtar a uma rodada. Nome presente em 5.1; descrição NC IX e efeito específico não demonstrados. Fonte, catálogo, autorização e continuidade validados, sem teste, alteração funcional, homologação ou inferência universal.
 
 Próximo — XXXIII-MY, ref-5565, Agilidade intelectual, parcela 8.1.
+
+### E1-02 • XXXIII-MY • 29/12/2026
+
+**ref-5565 — Agilidade intelectual, 8.1.** Aventureiro PDF 39 (impressa 35), Tabela 2–6. Sob, adquirida no 8º nível de Exemplar: soma o bônus de Inteligência, quando existente, à iniciativa e à resistência de Reflexos. A fonte diz bônus, não modificador de Inteligência; não importar a formulação de Presença alentadora nem impor penalidade de Inteligência negativa. Não substitui Destreza, não altera CA, Fortitude, Vontade ou perícias, não pressupõe tipo, ação adicional, duração ou limites específicos. Concessão nominal presente na posição 8.1, distinta do aprimoramento omitido de Compartilhar talento no mesmo nível. Descrição NC IX e execução específica não demonstradas; fonte, catálogo, autorização e continuidade validados, sem teste, alteração funcional, homologação ou inferência universal.
+
+Próximo — XXXIII-MZ, ref-5565, Auto-perfeição, 10.1.
