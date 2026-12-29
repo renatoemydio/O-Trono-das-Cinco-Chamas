@@ -3202,3 +3202,9 @@ Próximo — XXXIII-IL, ref-5043 Mestre Transmogrificador, formas favoritas.
 05 PDF 58–60 ref-5043. NC IX 1.1/3.1/5.1/7.1/9.1 sem escolhas de 3/4/5/6/7 formas específicas possíveis com Metamorfose excluindo próprio tipo. Pode trocar uma a cada nível após o primeiro. Estender Magia para transmutação que assume predileta, sem ajuste de círculo, tempo ou preparação.
 
 Próximo — XXXIII-IM, Sentidos, maestria e qualidades.
+
+### E1-02 • XXXIII-IM • 28/12/2026
+
+05 PDF 59 (impressa 55), ref-5043, 2.1. Nome e aquisição no 2º nível conferem. Ao assumir forma predileta, a capacidade sobrenatural transfere os sentidos extraordinários correspondentes àquela forma, como visão no escuro ou na penumbra, faro, sentido cego, percepção às cegas e sentido sísmico. NC IX de descrição: a rota retorna orientação genérica de aplicação manual, sem explicitar a condição e os sentidos. O registro da aquisição não demonstra que as rotas de projeção e efeitos examinadas transfiram esses sentidos automaticamente. Leitura estática, sem ensaio de execução; não afirmar ausência universal.
+
+Próximo — XXXIII-IN, ref-5043 Maestria do combate 3.1/6.1/9.1. Manifestar qualidades 8.1 permanece pendente.
