@@ -4606,3 +4606,9 @@ Próximo — XXXIII-RL: conciliação dos recibos B03-229–232.
 **ref-5673 — Conciliação documental.** Quatro recibos B03-229–232 relidos: 22 componentes em dez posições/oito grupos; dez correspondências nominais, 12 omissões (três especiais, nove de conjuração divina), dez posições parciais. Oito graduações, dois talentos (um omitido), duas condições especiais omitidas, 18 famílias com Conhecimento específico não discriminado; parâmetros básicos compatíveis. Sem configuração de conjuração neste registro, opção não disponibilizada na rota estática examinada. Sem dupla contagem, descrição de procedimentos, efeito funcional demonstrado ou homologação.
 
 Próximo — XXXIII-RM: ref-5679, Ollam, triagem documental.
+
+### E1-02 • XXXIII-RM • 29/12/2026
+
+**ref-5679 — Triagem nominal.** Aventureiro PDF 77–78, tabela 2–20; seis componentes/cinco posições/quatro famílias: três características em 1/3/5 cadastradas nominalmente, três avanços de conjuração 2/3/4 omitidos. Duas posições completas (1,5), duas omitidas (2,4) e uma parcial (3). Raça, tendência, talento e três graduações (10+10+5) mencionados em confirmação textual; 13 famílias de perícia e especializações a discriminar. D8, cinco níveis, BBA ruim, Vontade forte e 6 + modificador de Inteligência compatíveis. Estado vivo autorizado; efeito funcional não demonstrado.
+
+Próximo — XXXIII-RN: requisitos, estrutura e três características independentes.
