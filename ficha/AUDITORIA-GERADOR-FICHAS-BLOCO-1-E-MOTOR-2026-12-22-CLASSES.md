@@ -4666,3 +4666,9 @@ Próximo — XXXIII-RV: requisitos e estrutura numérica exclusivamente ficciona
 **ref-5693 — requisitos e estrutura ficcional.** Fonte: Aventureiro, PDF 82–84. Ingresso: +5 BBA estruturado, um talento em confirmação textual, três graduações de 8 (24), condição especial alternativa omitida. OCR no requisito textual. Onze famílias de perícias; duas especializações de Conhecimento não individualizadas no catálogo. DV d8, dez níveis, BBA bom, Fortitude forte e 4+Int; conjunto de proficiências vazio no catálogo, com categoria de armadura explícita na fonte. Diagnóstico cadastral parcial, sem evidência de aplicação em execução ou alteração mecânica.
 
 Próximo — XXXIII-RW: saldo nominal e progressão numérica abstrata.
+
+### E1-02 • XXXIII-RW • 29/12/2026
+
+**ref-5693 — saldo ficcional.** Tabela 2–22, PDF 82–84: nove componentes em dez posições, cinco famílias, cinco posições nominalmente completas e quatro parciais, nenhuma omissão nominal; N9 sem concessão. Grupo recorrente N2/4/6/8/10: magnitudes abstratas +1/+1/+2/+2/+3 e +0/+1/+1/+2/+2 na fonte; as quatro parcialidades dizem respeito à segunda dimensão numérica. N1/3/5/7 independentes. A correspondência de rótulos não demonstra efeito ou progressão aplicada. Nenhum teste ou implementação.
+
+Próximo — XXXIII-RX: conciliação documental dos três recortes.
