@@ -3832,3 +3832,9 @@ Próximo — XXXIII-MM, ref-5558, Perícia em equipe, posições 3.1/7.1.
 **ref-5558 — Perícia em equipe, posições 3.1/7.1.** Aventureiro PDF 36–37 (impressas 32–33), primeira descrição e Tabela 2–5. Ext desde o 3º, aliados em raio de 9 m que possam enxergar o executor recebem +2 de competência em Arte da Fuga, Equilíbrio, Escalar, Esconder-se, Furtividade, Observar e Ouvir; a partir do 7º, +4 substitui +2. Não acumular patamares ou outros bônus da mesma natureza, não transferir a outras perícias, não incluir automaticamente o próprio executor nem inverter a condição de visão. Não fundir Trabalho de equipe e Flanquear em equipe, este com cabeçalho repetido na prosa. Dois patamares nominais presentes; descrição específica NC IX e aplicação funcional não demonstradas. Fonte, catálogo, autorização e continuidade verificados; sem teste, alteração funcional, homologação ou inferência universal.
 
 Próximo — XXXIII-MN, ref-5558, Flanquear em equipe, 5.1.
+
+### E1-02 • XXXIII-MN • 29/12/2026
+
+**ref-5558 — Flanquear em equipe, 5.1.** Aventureiro PDF 36–37 (impressas 32–33), segunda descrição rotulada Perícia em equipe, Tabela 2–5 identifica Flanquear; divergência editorial conferida visualmente. Ext desde o 5º: enquanto executor flanqueia o oponente, ele e aliados que ameaçam esse mesmo alvo recebem +1 de circunstância em suas jogadas de ataque; bônus ordinário de flanco subsiste quando cabível. Não exige que cada aliado flanqueie, mas exige ameaça ao mesmo oponente; não altera geometria de flanco ou regra de ameaça, não concede bônus geral contra outros, dano ou ações/ataques extras. Distinta de Perícia em equipe e Trabalho de equipe. Nome presente em 5.1; descrição NC IX e aplicação específica não demonstradas. Fonte, catálogo, identidade e autorização viva conferidos; sem teste, alteração funcional, homologação ou inferência universal.
+
+Próximo — XXXIII-MO, ref-5558, Oportunismo, 6.1.
