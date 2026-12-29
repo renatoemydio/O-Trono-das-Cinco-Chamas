@@ -4180,3 +4180,9 @@ Próximo — XXXIII-OS, Devassar as Sombras, mesma referência; diagnóstico doc
 **ref-5606 — Devassar as Sombras (1.2):** Aventureiro PDF49/impressa45; Sob, usa uma disponibilidade diária de expulsar mortos-vivos; iluminação mágica centrada no personagem, raio 6 m + 1,5 m/nível de classe, duração 10 min/nível, sem iluminação relevante fora da área. Ação de ativação não expressa, não imputar uma por inferência. Concessão ausente no catálogo nível 1. Vinculação com Luz Ardente nível 9 (PDF50) pressupõe Devassar ativo e recurso separado, sem antecipar demais efeitos. Nenhum manipulador específico comprovado; ausência na entrada não permite inferência universal sobre motor; sem teste funcional ou publicação.
 
 Próximo — XXXIII-OT, Furtividade Sagrada, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-OT • 29/12/2026
+
+**ref-5606 — Furtividade Sagrada (2.1/7.1):** Aventureiro PDF49/impressa45; Sob, +4 e depois +8 sagrado (substituição, não cumulação) às duas perícias de RPG indicadas. Consome magia divina preparada ou disponibilidade diária correspondente; duração em minutos = modificador de Carisma se houver + círculo sacrificado; ação rápida sem ataque de oportunidade; sem limite independente de usos além do recurso. Catálogo contém ambos os nomes/valores, mas não estrutura tipo, alvos, custo, duração, ação ou efeito temporário. Rota de descrição genérica/remissão à fonte não prova aplicação automatizada; nenhuma técnica de evasão real, teste funcional, implementação ou publicação.
+
+Próximo — XXXIII-OU, Destruir, mesma referência; diagnóstico documental.
