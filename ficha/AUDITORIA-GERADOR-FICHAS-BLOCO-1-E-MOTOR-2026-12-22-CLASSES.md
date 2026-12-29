@@ -4324,3 +4324,9 @@ Próximo — XXXIII-PQ, Queda Lenta, mesma referência.
 **ref-5618 — Queda Lenta (2.2/4.3):** Aventureiro PDF54/impressa50, tabela PDF55; Ext, redução de distância efetiva no RPG 6 m no nível2 e 9 m no nível4 (substituição intra-classe). Remissão ao Monge Livro do Jogador p.43–44, condição normativa de jogo preservada sem técnica física; cumulação da redução proveniente de outra classe expressamente prevista. Não importar patamares do Monge nem somar 6+9 do mesmo percurso. Catálogo omite as duas concessões; análoga não comprova processamento específico. Sem aplicação física real, teste funcional ou publicação.
 
 Próximo — XXXIII-PR, Investida Acrobática, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-PR • 29/12/2026
+
+**ref-5618 — Investida Acrobática (3.1):** Aventureiro PDF54/impressa50 e tabela PDF55; Ext nível3. Regra ficcional modifica restrições específicas de terreno do tabuleiro e ocupação de espaços de aliados, preservando testes de perícia apropriados quando exigidos. Não equivale a dispensa de todas as condições normais do jogo. Nome/nível presentes no catálogo; não há representação específica comprovada dos testes/exceções nem do efeito em execução. Sem inferência de ausência universal de rotas, táticas reais, teste ou publicação.
+
+Próximo — XXXIII-PS, Amortecer Impacto / Jogada Defensiva, mesma referência.
