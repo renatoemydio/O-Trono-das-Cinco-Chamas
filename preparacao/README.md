@@ -89,3 +89,7 @@ Os modelos de [ciclo](MODELO-CICLO.md) e [encaminhamento de continuidade](MODELO
 ### Continuidade após SES-000007
 
 [Preparação localizada concluída · P1–P5](CICLO-CONTINUIDADE-SES-000008.md) a partir do [encaminhamento do CP11](ENCAMINHAMENTO-CONTINUIDADE-SES-000007.md). Para a próxima abertura, recuperar o [horizonte](HORIZONTE.md#preparação-de-continuidade-após-a-sessão-7), o marco e o [bloco de notas vigente](../historico/BLOCO-DE-NOTAS-FICHA.md). A saída já foi jogada. Não reaplicar a preparação anterior, avançar o relógio ou escrever nas fichas. A referência a SES-000008 identifica o destino do trabalho, não uma sessão aberta.
+
+### SES-000009 · preparação em curso de jogo
+
+[Complemento localizado 01](CICLO-LOCAL-SES-000009-01.md) · P1–P5, reservado ao Mestre. Usar no ponto de interrupção, sem reexecutar a abertura nem atribuir resultados à preparação.
