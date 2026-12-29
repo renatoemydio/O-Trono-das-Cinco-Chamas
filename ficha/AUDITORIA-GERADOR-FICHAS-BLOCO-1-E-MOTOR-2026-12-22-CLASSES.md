@@ -3790,3 +3790,9 @@ Próximo — XXXIII-MF, ref-5549, Rapidez das Planícies, 2.1.
 **ref-5549 — Rapidez das Planícies, 2.1.** Aventureiro PDF 34 (impressa 30), Tabela 2–4, descrição de velocidade e exemplo de Joran/Ji’ikala. Ext desde o 2º nível: +3 m ao deslocamento básico da montaria enquanto o cavaleiro estiver montado, abrangendo os modos existentes, inclusive voo, escalada e natação quando disponíveis. Não concede modos novos, não aumenta o deslocamento pessoal, não multiplica por nível nem mantém efeito quando desmontado. Exemplo 10,5→13,5 m confirma delta fixo. A prosa repete o cabeçalho Perseguidor das Planícies; conservar a divergência editorial e identificar Rapidez pela tabela, conteúdo e exemplo, sem fundir mecanismos. Nome cadastrado em 2.1; descrição NC IX e automação específica não demonstradas. Fonte, catálogo, autorização e continuidade validados, sem teste, alteração funcional, homologação ou inferência universal.
 
 Próximo — XXXIII-MG, ref-5549, Ofensiva das Planícies, 3.1.
+
+### E1-02 • XXXIII-MG • 29/12/2026
+
+**ref-5549 — Ofensiva das Planícies, 3.1.** Aventureiro PDF 34 (impressa 30), Tabela 2–4; Livro do Jogador 3.5 pp.134–135, combate montado. Ext desde o 3º nível: permite ataque completo com arma corpo a corpo quando a montaria executa somente uma ação de movimento, exceção à regra ordinária que limita a um ataque corpo a corpo se deslocamento da montaria ultrapassa 1,5 m. Não concede ataques/ações extras ao cavaleiro ou à montaria, não estende a corrida, investida, movimento duplo ou regra independente de ataque à distância; demais restrições e requisitos do ataque completo permanecem. Nome presente em 3.1, descrição NC IX e aplicação específica não demonstradas. Fonte, catálogo, autorização e continuidade conferidos, sem teste, alteração funcional, homologação ou inferência universal.
+
+Próximo — XXXIII-MH, ref-5549, conciliação documental do Cavaleiro das Planícies.
