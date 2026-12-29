@@ -4522,3 +4522,9 @@ Próximo — XXXIII-QX: conciliação documental dos recibos B03-216–218.
 **ref-5647 — Conciliação documental.** Três recibos B03-216–218 conferidos sem somar sobreposição: 12 componentes/sete posições/nove grupos; sete nominais e cinco omitidos, duas posições completas e cinco parciais. Seis graduações (32) não estruturadas, um talento nominal, 27 famílias com quatro especializações não discriminadas e quatro categorias abstratas de proficiência sem campo preenchido. Parâmetros básicos compatíveis. Evidência documental convergente, sem descrever procedimentos e sem demonstrar efeito funcional, teste ou homologação.
 
 Próximo — XXXIII-QY: ref-5658, triagem nominal do Mestre das Feras.
+
+### E1-02 • XXXIII-QY • 29/12/2026
+
+**ref-5658 — Triagem documental.** Aventureiro, PDF 69–71, tabela 2–17 na página 71 (impressa 67). Onze componentes, dez posições, seis famílias: sete completos nominais, três parciais e um omitido. Nível 1 tem dois componentes; empatia com a natureza omitida. Níveis 4/7/10 mantêm rótulos genéricos sem indicação de adicionais e respectivos modificadores −3/−6/−9; grafia do nível 9 divergente sem perda de identidade. Conhecimento (natureza) não discriminado; ausência de proficiência adicional compatível. Correção da primeira minuta comprovada no mesmo chat. Efeitos funcionais não demonstrados.
+
+Próximo — XXXIII-QZ: requisitos e estrutura numérica, depois saldo específico.
