@@ -3316,3 +3316,9 @@ Próximo — XXXIII-JE, ref-5056, Canção da Vida, 4º nível.
 05 PDF 61–63 (impressas 57–59), ref-5056, Canção da Vida: capacidade sobrenatural do 4º nível, exige 17 graduações em Atuação. Imunidade a venenos e doenças para peregrino e aliados ouvintes em 9 m, mantida enquanto ouvem. Refrão vinculado: cura criatura viva tocada pelo resultado de teste de Atuação, limitada aos PV normais máximos; sem efeito em construtos ou mortos-vivos. Fonte distingue ativação imediata do refrão e toque como ação padrão; uso adicional e demais condições de JB. NC IX: classe presente com progressão anterior preservada; concessão adicional e descrição específica não demonstradas no catálogo, nem efeito/refrão automatizados nas rotas estáticas examinadas. Sem ensaio funcional, posição inventada ou inferência de ausência universal.
 
 Próximo — XXXIII-JF, ref-5056, Marcha do Trovão e da Dor, 5º nível.
+
+### E1-02 • XXXIII-JF • 29/12/2026
+
+05 PDF 61 e 63 (impressas 57 e 59), ref-5056, Marcha do Trovão e da Dor. Sobrenatural do 5º nível, exige 18 graduações em Atuação; resistência elétrica 15 ao peregrino e aliados ouvintes em 9 m, mantida enquanto ouvem. Refrão: raio inicial 6 m, toque à distância, 10d6 elétrico; arcos adicionais a oponentes a menos de 6 m do primeiro atingido, cada um com outro ataque à distância e metade do dano inicial (não nova rolagem independente de 5d6). Um arco adicional no 5º nível, dois no 6º, três no 9º; cada criatura no máximo uma vez por rodada. Custo e condições gerais JB. NC IX: classe e Subvocalizar já cadastrados, concessão adicional/descrição não demonstradas, rotas estáticas examinadas não demonstraram aplicação específica. Sem ensaio funcional ou ausência universal.
+
+Próximo — XXXIII-JG, ref-5056, Balada da Agonia Renascida, 7º nível.
