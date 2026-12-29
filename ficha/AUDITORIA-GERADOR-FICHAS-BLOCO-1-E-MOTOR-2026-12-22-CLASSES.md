@@ -4372,3 +4372,9 @@ Próximo — XXXIII-PY: Conhecimento de Bardo.
 **ref-5624 — Lirista Fochlucano — Conhecimento de Bardo (Ext).** Aventureiro PDF57/impressa53, tabela PDF59: característica no nível1; incremento do teste por nível de Lirista somado a nível de Bardo e mod Int, com remissão à regra do Bardo. Não é nova concessão independente do requisito de ingresso, não duplica bônus nem assegura informação. Catálogo nível1 nome completo, sem parâmetros que comprovem a fórmula. Verificação documental suficiente; rotas mecânicas não comprovadas pelo levantamento estático, sem inferir inexistência universal, sem testar ou modificar motor/ficha.
 
 Próximo — XXXIII-PZ: Música de Bardo.
+
+### E1-02 • XXXIII-PZ • 29/12/2026
+
+**ref-5624 — Lirista Fochlucano — Música de Bardo.** Aventureiro PDF57/impressa53, tabela PDF59: no nível1, somar níveis de Bardo e Lirista para usos diários, habilidades musicais disponíveis e potência/efeitos, com requisitos de Atuação preservados. Não cria reserva diária independente nem concede indiscriminadamente outros benefícios. Catálogo nível1 contém somente Conhecimento de Bardo: omissão nominal da Música. Exemplo de NPC meramente ilustrativo, sem transportar benefícios; não há prova de rotas ou efeito funcional. Somente regra abstrata de RPG, sem alteração de ficha/motor/publicação.
+
+Próximo — XXXIII-QA: Desacorrentar.
