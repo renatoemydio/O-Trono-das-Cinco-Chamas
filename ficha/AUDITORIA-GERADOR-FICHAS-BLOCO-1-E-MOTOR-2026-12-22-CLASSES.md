@@ -4294,3 +4294,9 @@ Próximo — XXXIII-PL, requisitos, progressão, perícias e proficiências, mes
 **ref-5618 — requisitos, progressão, perícias e proficiências:** Aventureiro PDF53–55/impressas49–51, tabela 2–12. Equilíbrio 8, Saltar 8 e Acrobacia 8 (24 graduações) registrados em confirmação textual, não validação individual comprovada; Evasão especial ausente. Catálogo contém 14 perícias nominais, variação Acrobacia/Acrobacias. DV d6, BBA médio, Ref forte, 6+Int coerentes. Proficiência de armas simples expressa na fonte, campo vazio no catálogo; não inferir armaduras/escudos. Campo de proficiência e evento de concessão devem permanecer distintos de nome ou requisito. Nenhum teste funcional ou publicação.
 
 Próximo — XXXIII-PM, Acrobacia Acelerada, mesma referência.
+
+### E1-02 • XXXIII-PM • 29/12/2026
+
+**ref-5618 — Acrobacia Acelerada (1.1):** Aventureiro PDF54/impressa50 e tabela PDF55; Ext nível1, três componentes abstratos de RPG: Equilíbrio ignora −5 sob deslocamento completo, Escalar ignora −5 sob deslocamento de metade/ação de movimento e Acrobacia ignora −10 sob deslocamento completo. Não é bônus geral permanente nem herda restrições de Levantar-se. Catálogo registra nome e nível, omite estrutura dos três componentes, condições e economia de ação. Sem prova funcional ou aplicação física real.
+
+Próximo — XXXIII-PN, Levantar-se, mesma referência; diagnóstico documental.
