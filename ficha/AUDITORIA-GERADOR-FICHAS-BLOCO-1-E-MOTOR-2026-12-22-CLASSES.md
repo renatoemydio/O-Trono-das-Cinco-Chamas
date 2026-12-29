@@ -4612,3 +4612,9 @@ Próximo — XXXIII-RM: ref-5679, Ollam, triagem documental.
 **ref-5679 — Triagem nominal.** Aventureiro PDF 77–78, tabela 2–20; seis componentes/cinco posições/quatro famílias: três características em 1/3/5 cadastradas nominalmente, três avanços de conjuração 2/3/4 omitidos. Duas posições completas (1,5), duas omitidas (2,4) e uma parcial (3). Raça, tendência, talento e três graduações (10+10+5) mencionados em confirmação textual; 13 famílias de perícia e especializações a discriminar. D8, cinco níveis, BBA ruim, Vontade forte e 6 + modificador de Inteligência compatíveis. Estado vivo autorizado; efeito funcional não demonstrado.
 
 Próximo — XXXIII-RN: requisitos, estrutura e três características independentes.
+
+### E1-02 • XXXIII-RN • 29/12/2026
+
+**ref-5679 — Requisitos e características.** Seis requisitos textuais, incluindo três graduações (25), sem estruturação individual. Treze famílias de perícia; distinções de especialidade pertinentes não estruturadas. Parâmetros básicos compatíveis; três grupos abstratos de proficiência da fonte não preenchidos no cadastro. Três características N1/3/5 identificadas nominalmente: conhecimento agrega nível e Inteligência com acumulação condicional; competência distingue beneficiário e uso de recurso de bardo; vigor tem categorias de efeito diferentes conforme beneficiário, condições e estado temporal. Preservar dependências sem reduzir a bônus genérico. Efeito funcional não demonstrado; conjuração excluída desta etapa.
+
+Próximo — XXXIII-RO: três avanços de conjuração.
