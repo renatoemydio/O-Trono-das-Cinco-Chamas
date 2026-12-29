@@ -3406,3 +3406,9 @@ Próximo — XXXIII-JT, ref-5076, Energia Penetrante 3.1 e 8.1 (+2/+4).
 05 PDF 67–68 (impressas 63–64), ref-5076, Energia Penetrante 3.1/8.1. Extraordinária: ao lançar magia com descritor correspondente à especialização, bônus de competência +2 no teste de conjurador (1d20 + nível de conjurador) para superar RM a partir do 3º nível; aumenta para +4 no 8º (não +6). A fonte autoriza expressamente acumular com Magia Penetrante e Magia Penetrante Aprimorada. Não é CD de magia nem resistência defensiva. Ambas posições nominais conformes; NC IX de descrição, sem parametrização de descritor, teste, tipo, evolução e acumulação. Rotas estáticas examinadas não demonstraram mecanismo específico. Sem ensaio funcional ou inferência de ausência universal; coordenador conferiu autorização viva. Próxima posição de Foco +2 não deve ser confundida com Perfeição elemental 10.1.
 
 Próximo — XXXIII-JU, ref-5076, Foco em energia +1 (5.1) e +2 (10º nível, sem posição nominal demonstrada).
+
+### E1-02 • XXXIII-JU • 29/12/2026
+
+05 PDF 68 (impressa 64), ref-5076, Foco em energia +1 (5.1) e +2 (10º nível sem posição nominal demonstrada). Extraordinária: eleva CD de resistência de qualquer magia com descritor apropriado à especialização em +1 no 5º nível e +2 total no 10º. Tipo de bônus não qualificado; acumula expressamente com Foco em Magia e o talento chamado Foco em Magia Aprimorado na fonte, não duplicar patamares. Distinto de teste contra RM (Energia Penetrante). Posição 5.1 presente, +2 não demonstrado nominalmente e não equivale à Perfeição elemental 10.1. NC IX de descrição; rotas estáticas examinadas não demonstraram seleção do descritor, evolução de CD ou acumulação específica. Coordenador conferiu denominação da fonte e estado vivo; sem ensaio funcional ou inferência de ausência universal.
+
+Próximo — XXXIII-JV, ref-5076, Imunidade a sono 2.1.
