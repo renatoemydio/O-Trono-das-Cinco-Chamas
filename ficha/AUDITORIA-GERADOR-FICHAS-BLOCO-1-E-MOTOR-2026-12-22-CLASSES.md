@@ -4708,3 +4708,9 @@ Próximo — XXXIII-SC: triagem ref-5709.
 **ref-5709 — triagem numérica ficcional.** Aventureiro PDF 88–90, tabela 2–24: oito componentes em cinco posições, seis famílias, um agrupamento recorrente N1/3/5 e cinco componentes independentes. Catálogo contém seis componentes; três posições completas N1/2/4, duas parciais N3/5, cada uma com segundo componente ausente na continuação da célula da fonte. Duas omissões nominais, não meramente valores truncados; contagem e posição documentais, sem inferir aplicação ou efeito automatizado. Sem teste ou implementação.
 
 Próximo — XXXIII-SD: requisitos e parâmetros ficcionais.
+
+### E1-02 • XXXIII-SD • 29/12/2026
+
+**ref-5709 — requisitos e parâmetros ficcionais.** Aventureiro PDF 88–90: conferida visualmente a impressão do numeral 15 no requisito de BBA (sem emenda silenciosa); três exigências de cinco graduações (15 ao todo) e dois talentos, correção da contagem provisória 5+5. Catálogo conserva confirmação textual, não estrutura BBA 15; 14 famílias de perícias, Conhecimento local não individualizado; d8, cinco níveis, BBA bom, Fortitude forte e 4+Int compatíveis. Nenhuma proficiência adicional concedida; cadastro vazio compatível. Somente diagnóstico de RPG; sem equivalência funcional ou ensaio.
+
+Próximo — reconciliação por cobertura, preservando XXXIII-SE como pendência de saldo nominal abstrato.
