@@ -3322,3 +3322,9 @@ Próximo — XXXIII-JF, ref-5056, Marcha do Trovão e da Dor, 5º nível.
 05 PDF 61 e 63 (impressas 57 e 59), ref-5056, Marcha do Trovão e da Dor. Sobrenatural do 5º nível, exige 18 graduações em Atuação; resistência elétrica 15 ao peregrino e aliados ouvintes em 9 m, mantida enquanto ouvem. Refrão: raio inicial 6 m, toque à distância, 10d6 elétrico; arcos adicionais a oponentes a menos de 6 m do primeiro atingido, cada um com outro ataque à distância e metade do dano inicial (não nova rolagem independente de 5d6). Um arco adicional no 5º nível, dois no 6º, três no 9º; cada criatura no máximo uma vez por rodada. Custo e condições gerais JB. NC IX: classe e Subvocalizar já cadastrados, concessão adicional/descrição não demonstradas, rotas estáticas examinadas não demonstraram aplicação específica. Sem ensaio funcional ou ausência universal.
 
 Próximo — XXXIII-JG, ref-5056, Balada da Agonia Renascida, 7º nível.
+
+### E1-02 • XXXIII-JG • 29/12/2026
+
+05 PDF 61 e 63 (impressas 57 e 59), ref-5056, Balada da Agonia Renascida. Sobrenatural do 7º nível, exige 20 graduações em Atuação; resistência a ácido 15 ao peregrino e aliados ouvintes em 9 m enquanto ouvem. Refrão vinculado: raio ácido de 18 m, toque à distância, 10d6 no impacto e outros 10d6 na rodada seguinte; sem resistência ou segundo ataque expressos. Custo e condições gerais JB. NC IX: classe e Enlevo (RD) previamente cadastrados; concessão adicional/descrição não demonstradas nominalmente, rotas estáticas examinadas não demonstraram efeito, refrão ou dano subsequente específicos. Sem ensaio funcional, posição inventada ou inferência de ausência universal.
+
+Próximo — XXXIII-JH, ref-5056, Nota de Solidão, 10º nível.
