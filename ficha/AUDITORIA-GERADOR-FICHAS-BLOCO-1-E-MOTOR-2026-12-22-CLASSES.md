@@ -3328,3 +3328,9 @@ Próximo — XXXIII-JG, ref-5056, Balada da Agonia Renascida, 7º nível.
 05 PDF 61 e 63 (impressas 57 e 59), ref-5056, Balada da Agonia Renascida. Sobrenatural do 7º nível, exige 20 graduações em Atuação; resistência a ácido 15 ao peregrino e aliados ouvintes em 9 m enquanto ouvem. Refrão vinculado: raio ácido de 18 m, toque à distância, 10d6 no impacto e outros 10d6 na rodada seguinte; sem resistência ou segundo ataque expressos. Custo e condições gerais JB. NC IX: classe e Enlevo (RD) previamente cadastrados; concessão adicional/descrição não demonstradas nominalmente, rotas estáticas examinadas não demonstraram efeito, refrão ou dano subsequente específicos. Sem ensaio funcional, posição inventada ou inferência de ausência universal.
 
 Próximo — XXXIII-JH, ref-5056, Nota de Solidão, 10º nível.
+
+### E1-02 • XXXIII-JH • 29/12/2026
+
+05 PDF 61–63 (impressas 57–59), ref-5056, Nota de Solidão. Sobrenatural do 10º nível, 23 graduações em Atuação: criaturas planares até 18 m testam Vontade, CD 10 + graduações em Atuação, com bônus defensivo igual a seus DV. Falha envia imediatamente ao plano natal; efeito instantâneo, sem manutenção, reativável em rodadas posteriores com novos usos de música; sem refrão ou exigência de audição expressos. NC IX: classe e Enlevo (movimentação livre) previamente cadastrados; concessão adicional e descrição não demonstradas nominalmente, rotas estáticas examinadas não demonstraram aplicação específica. Sem ensaio funcional ou ausência universal. Restrições gerais de avanço da classe são distintas desta habilidade e devem ser conferidas na conciliação, sem duplicar diagnóstico anterior.
+
+Próximo — XXXIII-JI, ref-5056, conciliação documental de 17 entradas e verificação de saldo antes de seguir para a próxima classe.
