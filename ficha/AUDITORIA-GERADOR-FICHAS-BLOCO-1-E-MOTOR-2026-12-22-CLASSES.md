@@ -3628,3 +3628,9 @@ Próximo — XXXIII-LE, ref-5524, Furtividade sagrada (1.1 e 7.1).
 **ref-5524 — Furtividade sagrada, segunda parcela 1.1 e 7.1.** Livro Completo do Aventureiro PDF 28 (impressa 24), Tabela 2–2 e descrição. Sob: sacrificar uma magia divina preparada ou vaga diária espontânea; bônus sagrado +4 aos testes de Esconder-se e Furtividade, passa a +8 no 7º nível, sem somar patamares. Duração em minutos igual ao modificador de Carisma (se houver) mais o nível da magia sacrificada; ação rápida, sem ataque de oportunidade. Não modifica graduações, atributos ou CA; não fundir com Detectar o mal, Defesa ou Golpe sagrado, nem homônimo de outra classe. Catálogo nominal composto 1.1 e 7.1 presente; descrição NC IX, aplicação específica não demonstrada nas rotas estáticas. Coordenador validou fonte, catálogo, autorização viva e continuidade, corrigindo leitura de contrato inicial da minuta. Sem teste funcional, implementação, homologação ou inferência universal.
 
 Próximo — XXXIII-LF, ref-5524, Revelar subterfúgio (2.1/5.1/8.1).
+
+### E1-02 • XXXIII-LF • 29/12/2026
+
+**ref-5524 — Revelar subterfúgio, posições 2.1/5.1/8.1.** Livro Completo do Aventureiro PDF 28 (impressa 24), Tabela 2–2 e descrição. Ext: bônus de competência nos testes de Procurar e Sentir Motivação de +2 no 2º nível, +4 no 5º e +6 no 8º; é um mesmo benefício ascendente, não somar patamares, não altera graduações ou atributos, nem impõe duração/cargas. Finalidade de detectar mentiras e pistas falsas não equivale à detecção automática, não dispensa os testes pertinentes, nem concede outro poder. As três posições estão nominalmente conformes; descrição NC IX, aplicação específica não demonstrada pelas rotas estáticas conferidas. Estado vivo e autorização confirmados; CAS e continuidade validados pelo coordenador. Nenhum teste funcional, implementação, homologação ou inferência universal.
+
+Próximo — XXXIII-LG, ref-5524, Defesa sagrada (4.1).
