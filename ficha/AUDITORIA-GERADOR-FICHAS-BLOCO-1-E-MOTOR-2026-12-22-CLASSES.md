@@ -4528,3 +4528,9 @@ Próximo — XXXIII-QY: ref-5658, triagem nominal do Mestre das Feras.
 **ref-5658 — Triagem documental.** Aventureiro, PDF 69–71, tabela 2–17 na página 71 (impressa 67). Onze componentes, dez posições, seis famílias: sete completos nominais, três parciais e um omitido. Nível 1 tem dois componentes; empatia com a natureza omitida. Níveis 4/7/10 mantêm rótulos genéricos sem indicação de adicionais e respectivos modificadores −3/−6/−9; grafia do nível 9 divergente sem perda de identidade. Conhecimento (natureza) não discriminado; ausência de proficiência adicional compatível. Correção da primeira minuta comprovada no mesmo chat. Efeitos funcionais não demonstrados.
 
 Próximo — XXXIII-QZ: requisitos e estrutura numérica, depois saldo específico.
+
+### E1-02 • XXXIII-QZ • 29/12/2026
+
+**ref-5658 — Requisitos e estrutura.** Aventureiro PDF 69–71: um talento e duas exigências de graduação (8+4) indicados em única confirmação textual, sem representação individual estruturada. Onze famílias de perícia; especialização natureza não discriminada. D10, dez níveis, BBA bom, Fortitude e Reflexos fortes, 4 + modificador de Inteligência compatíveis. Classificações gerais podem parametrizar progressão numérica; não presumir ausência do cálculo pelo fato de a tabela não estar duplicada. Sem concessão adicional de proficiência, campo vazio compatível. Diagnóstico documental, não funcional.
+
+Próximo — XXXIII-RA: saldo específico de componentes, incluindo recorrências e omissão.
