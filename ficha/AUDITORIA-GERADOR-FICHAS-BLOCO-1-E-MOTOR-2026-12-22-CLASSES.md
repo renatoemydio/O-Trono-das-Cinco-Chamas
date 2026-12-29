@@ -4696,3 +4696,9 @@ Próximo — XXXIII-SA: saldo funcional documental.
 **ref-5696 — Senhor dos Animais: saldo documental de efeitos.** Aventureiro PDF 84–88. Quatorze concessões nominais em dez famílias; escolha persistente de um dentre oito grupos não representada pelo catálogo nominal. Totens N2/6/10: parâmetros condicionais de perícia, talento com exceção e atributo permanente; aspecto N3/6/9: frequência 1/2/3 consta, condições, duração e progressão não expressas. Oito famílias independentes exigem parâmetros de alvo, alcance, bônus, frequência, duração, nível de conjurador e acumulação; regras condicionais e exceções não estruturadas no recorte consultado. Cobertura nominal completa, paramétrica insuficiente; execução não demonstrada, sem teste ou implementação.
 
 Próximo — XXXIII-SB: conciliação da classe.
+
+### E1-02 • XXXIII-SB • 29/12/2026
+
+**ref-5696 — Senhor dos Animais: conciliação.** RY/RZ/SA convergem: 14 concessões nominais em dez posições, dez famílias, dois grupos recorrentes e oito independentes. Cinco tendências textuais; dez graduações mínimas, oito alternativas condicionais não individualizadas; treze famílias de perícias, uma especialização generalizada, nenhuma proficiência adicional; parâmetros básicos compatíveis. Escolha persistente, três totens, frequências nominais 1/2/3 e oito efeitos independentes sem contratos paramétricos individualizados no catálogo. Cobertura nominal satisfatória, descrição insuficiente e execução não demonstrada; não inferir inexistência global. Recorte encerrado documentalmente.
+
+Próximo — XXXIII-SC: triagem ref-5709.
