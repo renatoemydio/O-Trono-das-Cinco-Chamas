@@ -4474,3 +4474,9 @@ Próximo — XXXIII-QP: Infusão Arcana, dados ficcionais.
 **ref-5638 — Infusão Arcana (Sob), dados ficcionais.** Aventureiro PDF64–65/impressas60–61, nível7: consumo de magia preparada ou disponível, escolha de um registro elegível e energia fogo/frio/eletricidade; magnitude fixa +1d6, duração em rodadas igual ao nível da magia consumida. Ação rápida, sem ataque de oportunidade; não acumula múltiplas ativações no mesmo registro, expira por tempo ou evento de arremesso previsto no sistema. Não atribuir efeito maior pelo nível consumido; zero/ordem de eventos não arbitrados. Catálogo nome completo, sem parametrização demonstrada. Só dados de RPG, sem técnicas ou aplicação real; nenhum teste ou alteração.
 
 Próximo — XXXIII-QQ: Arremesso Arcano, dados ficcionais.
+
+### E1-02 • XXXIII-QQ • 29/12/2026
+
+**ref-5638 — Arremesso Arcano (Ext), dados ficcionais.** Aventureiro PDF65/impressa61, tabela PDF64: nível8. Estados abstratos de associação de magia de toque a registro individual, resolução válida com descarga, e conservação condicionada conforme fonte. Exceção específica à descarga automática do nível5, sem estender a duração nem criar reserva ou carga duplicada; não afasta dissipação própria de Infusão Arcana. Frequência diária, custo adicional e ação autônoma não expressos. Nome completo no catálogo, sem prova de parametrização. Sem detalhes físicos, técnicas ou aplicações reais; sem teste ou alteração de ficha/motor.
+
+Próximo — XXXIII-QR: Rajada de Adagas Místicas, dados ficcionais.
