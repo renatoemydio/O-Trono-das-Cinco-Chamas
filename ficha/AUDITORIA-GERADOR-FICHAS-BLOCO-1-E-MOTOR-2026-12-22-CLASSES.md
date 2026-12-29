@@ -4642,3 +4642,9 @@ Próximo — XXXIII-RR: requisitos e parâmetros estruturais exclusivamente ficc
 **ref-5683 — Requisitos e estrutura.** Nove condições: uma exigência BBA +4 estruturada independentemente da progressão BBA bom; cinco condições textuais (tendência, dois talentos, graduações 8 e 4); três omitidas (graduações 8 e 4 em outras categorias e condição especial fictícia de bem próprio avaliado em 10.000 PO). Total 24 graduações. Dezoito famílias correspondentes; especialidade de Profissão não discriminada. D8/dez níveis/Reflexos forte/6 + Inteligência e BBA bom compatíveis. Quatro categorias positivas abstratas de proficiência ausentes, ausência de escudo distinta de concessão. Primeira resposta vazia complementada. Efeito funcional não demonstrado.
 
 Próximo — XXXIII-RS: saldo nominal de características e alternativas exclusivamente ficcionais.
+
+### E1-02 • XXXIII-RS • 29/12/2026
+
+**ref-5683 — Saldo nominal.** 17 componentes/alternativas em dez posições; dez íntegros, dois truncados (N1/N5), cinco omitidos (N3/N4/N7/N9/N10). Três posições completas (2/6/8) e sete parciais; entradas agrupadas em N1/N5. Quatro posições com alternativas excludentes (3/5/7/9), sem tratar alternativas como concessões simultâneas. Treze famílias nominais após deduplicar a série recorrente N2/6/10 e duas séries N3/7. Contagem de opções da tabela não representa aquisição simultânea; classificação abstrata de dados ficcionais, sem efeito demonstrado ou descrição de métodos.
+
+Próximo — XXXIII-RT: conciliação dos três recibos B03-238–240.
