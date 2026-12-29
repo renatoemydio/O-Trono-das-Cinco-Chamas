@@ -4246,3 +4246,9 @@ Próximo — XXXIII-PD, progressão da manifestação anterior, mesma referênci
 **ref-5615 — Poderes Conhecidos/progressão de manifestação anterior:** Aventureiro PDF52/impressa48, tabela 2–11: +1 avanço nos níveis 1,3,4,6,7,9,10, nenhum em 2,5,8. Cada avanço afeta pontos diários, poderes conhecidos e nível de manifestador da classe psíquica anterior selecionada; se havia mais de uma, a fonte prevê escolha ao alcançar novo nível, não imputar avanço simultâneo a várias classes ou travar necessariamente a escolha inicial. Exclui outros benefícios da classe antecedente. Sete concessões omitidas na entrada; rota de conjuração não equivale a manifestação. Manual psíquico remissivo não localizado, fórmulas e limites específicos não reconstruídos; nenhuma prova funcional, teste ou publicação.
 
 Próximo — XXXIII-PE, Ler Pensamentos, mesma referência.
+
+### E1-02 • XXXIII-PE • 29/12/2026
+
+**ref-5615 — Ler Pensamentos (1.1):** Aventureiro PDF52/impressa48; Psi, nível 1, inclui o poder no repertório se ainda desconhecido e concede uma manifestação de custo reduzido por dia; redutor = nível de classe, mínimo 1 ponto, limite de efeito pelo nível de manifestador. Dois componentes da mesma característica, distintos do avanço de manifestação anterior. Catálogo nome/nível presentes; regra específica não encontrada na descrição comum ou de classe examinada. Não reconstruir custo-base, alcance ou parâmetros do Expanded Psionics Handbook não localizado; ausência específica não prova inexistência universal de rotas. Somente fantasia, sem aplicação real, teste funcional ou publicação.
+
+Próximo — XXXIII-PF, Nublar a Mente, mesma referência.
