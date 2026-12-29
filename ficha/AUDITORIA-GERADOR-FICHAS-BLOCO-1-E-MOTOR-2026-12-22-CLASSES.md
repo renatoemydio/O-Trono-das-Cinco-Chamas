@@ -4618,3 +4618,9 @@ Próximo — XXXIII-RN: requisitos, estrutura e três características independe
 **ref-5679 — Requisitos e características.** Seis requisitos textuais, incluindo três graduações (25), sem estruturação individual. Treze famílias de perícia; distinções de especialidade pertinentes não estruturadas. Parâmetros básicos compatíveis; três grupos abstratos de proficiência da fonte não preenchidos no cadastro. Três características N1/3/5 identificadas nominalmente: conhecimento agrega nível e Inteligência com acumulação condicional; competência distingue beneficiário e uso de recurso de bardo; vigor tem categorias de efeito diferentes conforme beneficiário, condições e estado temporal. Preservar dependências sem reduzir a bônus genérico. Efeito funcional não demonstrado; conjuração excluída desta etapa.
 
 Próximo — XXXIII-RO: três avanços de conjuração.
+
+### E1-02 • XXXIII-RO • 29/12/2026
+
+**ref-5679 — Conjuração.** Três avanços da classe anterior nos níveis 2/3/4, sem avanço ordinário em 1/5; tradição não discriminada e seleção de classe anterior elegível quando múltipla. Há regra alternativa específica para quem não tinha classe conjuradora antes do ingresso: capacidade de clérigo ficcional no nível de Ollam menos um, distinta da coluna ordinária; não suprimir essa alternativa. Registro não contém configuração de conjuração; rota estática dependente de configuração não fornece opções a este registro. Nenhum efeito funcional, teste ou homologação demonstrado; não extrapolar a outras rotas.
+
+Próximo — XXXIII-RP: conciliação dos três recibos B03-234–236.
