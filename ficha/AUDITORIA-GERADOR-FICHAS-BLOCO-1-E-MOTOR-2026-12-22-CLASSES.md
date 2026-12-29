@@ -3784,3 +3784,9 @@ Próximo — XXXIII-ME, ref-5549, Perseguidor das Planícies, parcela 1.1.
 **ref-5549 — Perseguidor das Planícies, parcela 1.1.** Aventureiro PDF 34 (impressa 30), primeira descrição homônima e Tabela 2–4. Ext desde o 1º: a montaria usa as graduações do cavaleiro em Esconder-se e Furtividade em lugar das próprias, mantendo tamanho, Destreza, penalidade de armadura e demais modificadores da criatura. Substituição de graduações, não do bônus total, não soma ambos nem transfere atributos/talentos/bonificações pessoais ou outras perícias. Sem limite diário ou duração própria expressos; preservar o contexto de condução furtiva da montaria. Cabeçalho repetido da concessão de velocidade não altera esta identidade. Parcela nominal presente em 1.1; descrição NC IX, aplicação específica não demonstrada. Fonte, catálogo, autorização e continuidade conferidos, sem teste, implementação, homologação ou inferência universal.
 
 Próximo — XXXIII-MF, ref-5549, Rapidez das Planícies, 2.1.
+
+### E1-02 • XXXIII-MF • 29/12/2026
+
+**ref-5549 — Rapidez das Planícies, 2.1.** Aventureiro PDF 34 (impressa 30), Tabela 2–4, descrição de velocidade e exemplo de Joran/Ji’ikala. Ext desde o 2º nível: +3 m ao deslocamento básico da montaria enquanto o cavaleiro estiver montado, abrangendo os modos existentes, inclusive voo, escalada e natação quando disponíveis. Não concede modos novos, não aumenta o deslocamento pessoal, não multiplica por nível nem mantém efeito quando desmontado. Exemplo 10,5→13,5 m confirma delta fixo. A prosa repete o cabeçalho Perseguidor das Planícies; conservar a divergência editorial e identificar Rapidez pela tabela, conteúdo e exemplo, sem fundir mecanismos. Nome cadastrado em 2.1; descrição NC IX e automação específica não demonstradas. Fonte, catálogo, autorização e continuidade validados, sem teste, alteração funcional, homologação ou inferência universal.
+
+Próximo — XXXIII-MG, ref-5549, Ofensiva das Planícies, 3.1.
