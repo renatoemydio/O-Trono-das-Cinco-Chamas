@@ -3634,3 +3634,9 @@ Próximo — XXXIII-LF, ref-5524, Revelar subterfúgio (2.1/5.1/8.1).
 **ref-5524 — Revelar subterfúgio, posições 2.1/5.1/8.1.** Livro Completo do Aventureiro PDF 28 (impressa 24), Tabela 2–2 e descrição. Ext: bônus de competência nos testes de Procurar e Sentir Motivação de +2 no 2º nível, +4 no 5º e +6 no 8º; é um mesmo benefício ascendente, não somar patamares, não altera graduações ou atributos, nem impõe duração/cargas. Finalidade de detectar mentiras e pistas falsas não equivale à detecção automática, não dispensa os testes pertinentes, nem concede outro poder. As três posições estão nominalmente conformes; descrição NC IX, aplicação específica não demonstrada pelas rotas estáticas conferidas. Estado vivo e autorização confirmados; CAS e continuidade validados pelo coordenador. Nenhum teste funcional, implementação, homologação ou inferência universal.
 
 Próximo — XXXIII-LG, ref-5524, Defesa sagrada (4.1).
+
+### E1-02 • XXXIII-LG • 29/12/2026
+
+**ref-5524 — Defesa sagrada, posição 4.1.** Livro Completo do Aventureiro PDF 28 (impressa 24), Tabela 2–2 e descrição. Sob a partir do 4º nível: sacrificar magia divina preparada ou vaga diária espontânea; bônus sagrado de +4 à CA por rodadas iguais ao nível da magia sacrificada; ação rápida, sem ataque de oportunidade. Não há escalonamento de bônus pela classe, nem importação de duração, efeito ou progressão de Furtividade/Golpe sagrado. A posição nominal está presente; descrição NC IX, aplicação específica de consumo, bônus tipado, duração e ação não demonstrada nas rotas estáticas. Fonte, catálogo, autorização viva e continuidade verificados pelo coordenador. Sem teste, implementação, homologação ou inferência universal.
+
+Próximo — XXXIII-LH, ref-5524, Golpe sagrado (10.1).
