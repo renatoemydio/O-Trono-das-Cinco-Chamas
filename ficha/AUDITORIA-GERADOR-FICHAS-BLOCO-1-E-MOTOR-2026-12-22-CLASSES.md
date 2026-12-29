@@ -4348,3 +4348,9 @@ Próximo — XXXIII-PU: Evasão Aprimorada.
 **ref-5618 — Ladrão Acrobata — Evasão Aprimorada (Ext).** Aventureiro PDF 55, impressa 51, 5º nível: em efeitos de RPG com resistência Reflexos normalmente para metade do dano, sucesso evita todo o dano e falha reduz à metade. Remissão à classe Monge (Livro do Jogador); a restrição específica do monge indefeso não é presumida universal sem delimitar a remissão. Evasão é requisito de ingresso distinto, não concessão nova. Catálogo nível 5 contém apenas Jogada Defensiva 2/dia: omissão nominal identificada, sem inferir ausência universal de processamento, sem teste funcional ou alteração de ficha/motor.
 
 Próximo — XXXIII-PV: conciliação do Ladrão Acrobata.
+
+### E1-02 • XXXIII-PV • 29/12/2026
+
+**ref-5618 — Ladrão Acrobata — conciliação.** Aventureiro PDF53–56/impressas49–52; 11 recibos B03-180–190 relidos e blobs conferidos. 12 concessões/5 posições/9 mecanismos: 5 completas nominais (Acrobacia Acelerada 1, Combate Ágil 2/4, Investida Acrobática 3, Jogada Defensiva 5), 1 parcial (Maestria 4) e 6 omitidas (Levantar-se e Postura Firme 1, Queda Lenta 2/4, Amortecer Impacto 3, Evasão Aprimorada 5); cinco posições parciais. Requisitos: 24 graduações em três perícias sob confirmação, Evasão omitida; 14 perícias cadastradas, d6/BBA médio/Ref forte/6+Int compatíveis; proficiência em armas simples omitida. Correção da leitura visual do Combate Ágil preservada; divergência Amortecer/Jogada é um mecanismo com 1/2 usos por dia, sem duplicidade; inversão nominal da minuta do revisor corrigida no mesmo chat. Diagnóstico documental, não homologação mecânica.
+
+Próximo — XXXIII-PW, ref-5624: Lirista Fochlucano.
