@@ -4306,3 +4306,9 @@ Próximo — XXXIII-PN, Levantar-se, mesma referência; diagnóstico documental.
 **ref-5618 — Levantar-se (1.2):** Aventureiro PDF54/impressa50 e tabela PDF55; Ext nível1. Regra abstrata de ação livre sem ataque de oportunidade, condicionada cumulativamente a armadura nenhuma/leve e carga leve ou menor. Não transferir exigências para Acrobacia Acelerada ou Postura Firme; economia de ação, condição e efeito distintos. Catálogo nível1 contém apenas Acrobacia Acelerada; omissão nominal objetiva. Nome de habilidade semelhante não demonstra execução; nenhum teste, procedimento físico real ou publicação.
 
 Próximo — XXXIII-PO, Postura Firme, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-PO • 29/12/2026
+
+**ref-5618 — Postura Firme (1.3):** Aventureiro PDF54/impressa50, tabela PDF55; Ext nível1. Regra de jogo: estado não surpreendido nas situações de Equilíbrio/Escalar indicadas e bônus do nível de classe (não nível total) nos testes de manutenção daquelas atividades sob evento de dano. Não é bônus geral de CA/perícia, sucesso automático ou imunidade universal. Análoga do Infiltrador Noturno é referência comparativa, não transfere nível de aquisição/condições. Catálogo nível1 omite a concessão. Sem demonstração de efeito específico nem técnica física real, teste ou publicação.
+
+Próximo — XXXIII-PP, Combate Ágil, mesma referência; diagnóstico documental.
