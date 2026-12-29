@@ -4240,3 +4240,9 @@ Próximo — XXXIII-PC, requisitos, progressão básica, perícias e proficiênc
 **ref-5615 — requisitos, progressão básica, perícias e proficiências:** Aventureiro PDF51–53/impressas47–49, tabela 2–11. Requisitos: BBA +3 e nível de manifestador 3/capacidade de Camuflagem Amorfa ausentes da entrada; Esconder-se 5/Furtividade 5/Prestidigitação 3 em confirmação textual, não verificação estruturada comprovada. Fonte 18 perícias, catálogo 16; omissões Auto-Hipnose, Identificar Psiquismo; Conhecimento requer psiquismo, não genérico. DV d6, BBA médio, Ref/Von fortes e 4+Int coerentes; nenhuma proficiência adicional com armas/armaduras, campo vazio compatível. Remissão ao Expanded Psionics Handbook registrada; manual não localizado entre fontes autorizadas nesta verificação, não reconstruir suas definições. Dados de classe suficientes para este diagnóstico, sem teste ou publicação.
 
 Próximo — XXXIII-PD, progressão da manifestação anterior, mesma referência.
+
+### E1-02 • XXXIII-PD • 29/12/2026
+
+**ref-5615 — Poderes Conhecidos/progressão de manifestação anterior:** Aventureiro PDF52/impressa48, tabela 2–11: +1 avanço nos níveis 1,3,4,6,7,9,10, nenhum em 2,5,8. Cada avanço afeta pontos diários, poderes conhecidos e nível de manifestador da classe psíquica anterior selecionada; se havia mais de uma, a fonte prevê escolha ao alcançar novo nível, não imputar avanço simultâneo a várias classes ou travar necessariamente a escolha inicial. Exclui outros benefícios da classe antecedente. Sete concessões omitidas na entrada; rota de conjuração não equivale a manifestação. Manual psíquico remissivo não localizado, fórmulas e limites específicos não reconstruídos; nenhuma prova funcional, teste ou publicação.
+
+Próximo — XXXIII-PE, Ler Pensamentos, mesma referência.
