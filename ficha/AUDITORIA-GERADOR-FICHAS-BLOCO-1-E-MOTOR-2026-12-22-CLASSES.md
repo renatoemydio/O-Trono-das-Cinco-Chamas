@@ -3226,3 +3226,9 @@ Próximo — XXXIII-IP, ref-5043, Mudança Fácil 4.1.
 05 PDF 58–59 (impressas 54–55), ref-5043, 4.1. Nome e aquisição no 4º nível conferem. A capacidade extraordinária permite usufruir Magia Silenciosa e Magia Sem Gestos mesmo sem os talentos, na transmutação usada para assumir forma predileta: não eleva o círculo nem altera a duração da conjuração ou requer preparo especial. Não concede os talentos permanentemente; não confundir com Mudança Estendida (XXXIII-IL). NC IX de descrição: a rota genérica de aplicação manual não explicita essas condições. A leitura complementar do coordenador verificou que as opções metamágicas examinadas dependem de talentos ativos com requisitos verificados ou exceção, sem demonstrar esta concessão condicional no 4º nível. Sem ensaio de execução ou afirmação de ausência universal.
 
 Próximo — XXXIII-IQ, ref-5043, Metamorfo 5.1.
+
+### E1-02 • XXXIII-IQ • 28/12/2026
+
+05 PDF 58–59 (impressas 54–55), ref-5043, 5.1. Nome e aquisição no 5º nível conferem. A capacidade extraordinária concede o subtipo metamorfo e torna permanente a duração de Alterar-se, conservando as demais regras dessa magia. A forma pode persistir até retorno voluntário ao estado normal ou dissipação; esta capacidade não concede nova transformação gratuita, nem permanência às outras magias de transmutação. O texto não condiciona esta permanência à forma predileta. NC IX de descrição: a rota genérica de aplicação manual não explicita subtipo, magia, duração ou limites. A leitura estática não demonstrou automatização específica de subtipo, duração ou reversão; sem ensaio de execução ou conclusão de ausência universal.
+
+Próximo — XXXIII-IR, ref-5043, Mudança Reflexiva 7.1.
