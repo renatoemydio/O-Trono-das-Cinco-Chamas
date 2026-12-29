@@ -4600,3 +4600,9 @@ Próximo — XXXIII-RK: avanço de conjuração divina, exclusivamente dados fic
 **ref-5673 — Progressão de conjuração divina.** Tabela 2–19: nove avanços abstratos N2–10, N1 sem avanço; escolha da classe anterior elegível em cada progressão quando múltiplas opções. Registro não contém configuração de conjuração, e os nomes da coluna Especial não a substituem. Na rota estática conferida, escolha depende de configuração e níveis declarados; sem eles este registro não fornece opções. Trata-se de lacuna localizada, não ausência universal nem resultado de teste funcional. Sem alteração.
 
 Próximo — XXXIII-RL: conciliação dos recibos B03-229–232.
+
+### E1-02 • XXXIII-RL • 29/12/2026
+
+**ref-5673 — Conciliação documental.** Quatro recibos B03-229–232 relidos: 22 componentes em dez posições/oito grupos; dez correspondências nominais, 12 omissões (três especiais, nove de conjuração divina), dez posições parciais. Oito graduações, dois talentos (um omitido), duas condições especiais omitidas, 18 famílias com Conhecimento específico não discriminado; parâmetros básicos compatíveis. Sem configuração de conjuração neste registro, opção não disponibilizada na rota estática examinada. Sem dupla contagem, descrição de procedimentos, efeito funcional demonstrado ou homologação.
+
+Próximo — XXXIII-RM: ref-5679, Ollam, triagem documental.
