@@ -3412,3 +3412,9 @@ Próximo — XXXIII-JU, ref-5076, Foco em energia +1 (5.1) e +2 (10º nível, se
 05 PDF 68 (impressa 64), ref-5076, Foco em energia +1 (5.1) e +2 (10º nível sem posição nominal demonstrada). Extraordinária: eleva CD de resistência de qualquer magia com descritor apropriado à especialização em +1 no 5º nível e +2 total no 10º. Tipo de bônus não qualificado; acumula expressamente com Foco em Magia e o talento chamado Foco em Magia Aprimorado na fonte, não duplicar patamares. Distinto de teste contra RM (Energia Penetrante). Posição 5.1 presente, +2 não demonstrado nominalmente e não equivale à Perfeição elemental 10.1. NC IX de descrição; rotas estáticas examinadas não demonstraram seleção do descritor, evolução de CD ou acumulação específica. Coordenador conferiu denominação da fonte e estado vivo; sem ensaio funcional ou inferência de ausência universal.
 
 Próximo — XXXIII-JV, ref-5076, Imunidade a sono 2.1.
+
+### E1-02 • XXXIII-JV • 29/12/2026
+
+05 PDF 67–68 (impressas 63–64), ref-5076, Imunidade a sono 2.1. Extraordinária do 2º nível, imunidade contra efeitos de sono, não restrita nominalmente à magia Sono. Não estender a encantamentos/compulsões diversos, nem confundir com imunidade racial a sono mágico ou com dispensa de dormir da Perfeição elemental no 10º nível. Posição nominal conforme; NC IX de descrição, orientação genérica não explicita abrangência e origem da imunidade. Rotas estáticas examinadas não demonstraram tratamento específico. Sem ensaio funcional ou inferência de ausência universal.
+
+Próximo — XXXIII-JW, ref-5076, Visão no Escuro 6.1.
