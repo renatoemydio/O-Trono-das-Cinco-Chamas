@@ -4684,3 +4684,9 @@ Próximo — XXXIII-RY: triagem ref-5696, Senhor dos Animais.
 **ref-5696 — Senhor dos Animais: triagem nominal.** Aventureiro PDF 84–88, tabela 2–23. Quatorze componentes nas dez posições; dez famílias (dois grupos recorrentes em três posições cada e oito independentes). Catálogo contém os dez registros de nível e os 14 componentes, com agrupamentos N1/N2/N6; dez posições completas nominalmente, sem omissão ou truncamento identificado na tabela. Correspondência nominal não prova aplicação de efeitos ou progressões. Requisitos, proficiências e descrição funcional ficam nos cortes subsequentes.
 
 Próximo — XXXIII-RZ: requisitos e parâmetros estruturais.
+
+### E1-02 • XXXIII-RZ • 29/12/2026
+
+**ref-5696 — Senhor dos Animais: ingresso e estrutura.** Aventureiro PDF 84–88: cinco tendências em confirmação textual, duas exigências gerais de perícia (4+2) e uma opção entre oito pares condicionais (4 graduações e um talento), mínimo de dez graduações por opção. Catálogo não explicita exigências de perícia ou pares condicionais; não tratar alternativas como simultâneas. Treze famílias, uma especialização de Conhecimento não individualizada. d10, dez níveis, BBA bom, Fortitude/Reflexos fortes e 4+Int compatíveis; proficiências adicionais não concedidas, cadastro vazio compatível. Diagnóstico documental; sem teste ou implementação.
+
+Próximo — XXXIII-SA: saldo funcional documental.
