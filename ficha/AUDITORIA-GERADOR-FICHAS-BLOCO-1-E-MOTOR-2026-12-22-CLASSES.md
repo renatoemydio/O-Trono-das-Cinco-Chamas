@@ -4480,3 +4480,9 @@ Próximo — XXXIII-QQ: Arremesso Arcano, dados ficcionais.
 **ref-5638 — Arremesso Arcano (Ext), dados ficcionais.** Aventureiro PDF65/impressa61, tabela PDF64: nível8. Estados abstratos de associação de magia de toque a registro individual, resolução válida com descarga, e conservação condicionada conforme fonte. Exceção específica à descarga automática do nível5, sem estender a duração nem criar reserva ou carga duplicada; não afasta dissipação própria de Infusão Arcana. Frequência diária, custo adicional e ação autônoma não expressos. Nome completo no catálogo, sem prova de parametrização. Sem detalhes físicos, técnicas ou aplicações reais; sem teste ou alteração de ficha/motor.
 
 Próximo — XXXIII-QR: Rajada de Adagas Místicas, dados ficcionais.
+
+### E1-02 • XXXIII-QR • 29/12/2026
+
+**ref-5638 — Rajada de Adagas Místicas (Ext), dados ficcionais.** Aventureiro PDF65/impressa61, tabela PDF64: nível10, usos/dia iguais ao modificador de Destreza (mínimo1). Aceleração de uma magia integrada à categoria de ação de rodada completa especificada, sem aumentar nível efetivo; preservar requisitos de ação/elegibilidade, restrição a categoria de objeto ficcional e exceção para jogada própria da magia. Nenhum limite explícito de círculo, não importar automaticamente outras regras de metamagia nem inferir ação rápida ou imunidade a consequências de jogo. Nome completo no catálogo, sem prova funcional. Parâmetros abstratos, sem sequência ou técnica de ataque real; nenhuma alteração.
+
+Próximo — XXXIII-QS: conjuração.
