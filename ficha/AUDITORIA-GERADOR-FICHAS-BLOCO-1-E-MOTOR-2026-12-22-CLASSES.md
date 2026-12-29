@@ -3208,3 +3208,9 @@ Próximo — XXXIII-IM, Sentidos, maestria e qualidades.
 05 PDF 59 (impressa 55), ref-5043, 2.1. Nome e aquisição no 2º nível conferem. Ao assumir forma predileta, a capacidade sobrenatural transfere os sentidos extraordinários correspondentes àquela forma, como visão no escuro ou na penumbra, faro, sentido cego, percepção às cegas e sentido sísmico. NC IX de descrição: a rota retorna orientação genérica de aplicação manual, sem explicitar a condição e os sentidos. O registro da aquisição não demonstra que as rotas de projeção e efeitos examinadas transfiram esses sentidos automaticamente. Leitura estática, sem ensaio de execução; não afirmar ausência universal.
 
 Próximo — XXXIII-IN, ref-5043 Maestria do combate 3.1/6.1/9.1. Manifestar qualidades 8.1 permanece pendente.
+
+### E1-02 • XXXIII-IN • 28/12/2026
+
+05 PDF 58–59 (impressas 54–55), ref-5043, 3.1/6.1/9.1. Nome, níveis e progressão +2/+4/+6 conformes nominalmente. A capacidade extraordinária concede bônus de competência em todas as jogadas de ataque enquanto o personagem assume forma predileta; os patamares substituem o anterior, não se somam. NC IX de descrição: orientação genérica de aplicação manual não explicita tipo, condição e alcance do bônus. A mera aquisição não demonstra aplicação automática nas rotas de projeção e cálculo de ataque examinadas. Leitura estática, sem ensaio de execução ou conclusão de ausência universal; não estender a dano, CA ou forma não predileta.
+
+Próximo — XXXIII-IO, ref-5043, Manifestar qualidades 8.1.
