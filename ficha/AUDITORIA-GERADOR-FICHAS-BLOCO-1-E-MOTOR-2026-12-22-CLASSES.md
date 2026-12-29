@@ -3484,3 +3484,9 @@ Próximo — XXXIII-KG, ref-5088, Especialização em energia 1.1.
 **ref-5088 — Especialização em energia 1.1.** Arcano, PDF 69–70 (impressas 65–66), Tabela 2–21 e descrição. No 1º nível, +2 de competência nas jogadas de ataque de magias do descritor [energia] (força mágica), +1 por dado de dano ou +1 ao dano total quando não expresso em dados. Tipo da habilidade e do bônus de dano não explicitados; não inferir nem ampliar o descritor a outras energias ou conceder ataque a magia sem jogada de ataque. Exemplos confirmam a incidência por dado; adaptação a tipos elementais é opcional, não automática. Posição nominal presente; NC IX de descrição; rotas estáticas não demonstram aplicação específica de ataque/dano do mecanismo. Minuta Instant conferida com a fonte e catálogo pelo coordenador, sem teste, implementação, homologação ou inferência universal.
 
 Próximo — XXXIII-KH, ref-5088, Armadura energética 2.1.
+
+### E1-02 • XXXIII-KH • 29/12/2026
+
+**ref-5088 — Armadura energética 2.1.** Arcano, PDF 70 (impressa 66). Extraordinária a partir do 2º nível: quando o próprio sábio conjura magia de força ([energia]) que concede bônus de armadura ou escudo à CA, ele aumenta esse benefício normal em +2 (exemplo: armadura arcana +4 torna-se +6). Não é bônus geral/autônomo de CA ou competência, não se aplica automaticamente a deflexão/esquiva/armadura natural nem magia de terceiro. Sem alcance próprio expresso, acompanha o efeito qualificável; não presumir novo alvo ou regra de acumulação. Posição nominal presente, descrição NC IX; rotas examinadas não demonstram condição de conjuração, tipo de bônus ou aumento específico. A minuta não verificou CAS vivo independentemente; coordenador conferiu reserva e anexação e a fonte. Nenhum teste, implementação, homologação ou inferência de ausência universal.
+
+Próximo — XXXIII-KI, ref-5088, Energia persistente 3.1.
