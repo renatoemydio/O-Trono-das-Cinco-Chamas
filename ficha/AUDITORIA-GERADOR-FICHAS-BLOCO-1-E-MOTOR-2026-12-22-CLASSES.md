@@ -3274,3 +3274,9 @@ Próximo — XXXIII-IX, ref-5056, Hino da Morte da Magia 6.1.
 05 PDF 61–63 (impressas 57–59), ref-5056, 6.1. Nome e aquisição no 6º nível conformes; uso exige 19 graduações de Atuação. Canção sobrenatural de ação mental: criatura que ouve e tenta conjurar confronta Concentração com Atuação do peregrino, podendo conjurar normalmente se vencer. Sem distância numérica específica ou exclusão automática de aliados. Refrão, confirmado após correção da minuta: dissipação em área centrada no peregrino, com opção de excluir a si e seus aliados, mantendo o centro; teste de conjurador com soma dos níveis de bardo e peregrino. Segue o custo adicional e condição de concentração do refrão, ação imediata sem ataque de oportunidade, preservada a canção. NC IX de descrição para ambos; orientação genérica manual não especifica interferência ou dissipação. Rotas examinadas em leitura estática não demonstraram aplicação automática específica, sem ensaio de execução ou conclusão de ausência global.
 
 Próximo — XXXIII-IY, ref-5056, Ária de Toda Parte 8.1.
+
+### E1-02 • XXXIII-IY • 28/12/2026
+
+05 PDF 61 e 63 (impressas 57 e 59), ref-5056, 8.1. Nome e aquisição no 8º nível conformes nominalmente; uso exige 21 graduações de Atuação. Habilidade similar à magia (não sobrenatural), gasta um uso de música de bardo ou de peregrino para deslocamento instantâneo próprio, com alcance de 7,5 m + 1,5 m por nível, nos termos de Porta Dimensional, mas não leva outras criaturas. A entrada completa não contém refrão próprio. NC IX de descrição: orientação genérica/manual não explicita tipo, requisito, recurso, alcance ou restrição. A leitura complementar das rotas estáticas pelo coordenador não demonstrou automatização específica de transporte/consumo/restrições; sem ensaio nem ausência universal. Autorização e estado vivo verificados pelo coordenador, não inferidos do contrato estático.
+
+Próximo — XXXIII-IZ, ref-5056, Réquiem da Morte da Canção 9.1.
