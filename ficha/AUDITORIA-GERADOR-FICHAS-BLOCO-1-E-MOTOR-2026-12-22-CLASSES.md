@@ -4420,3 +4420,9 @@ Próximo — XXXIII-QG: Criação Rápida.
 **ref-5629 — Maestro — Criação Rápida (Ext).** Aventureiro PDF60–61/impressas56–57, nível1: reduz à metade o tempo abstrato de criação de itens mágicos, referência de um dia por 2.000 PO do preço-base, mínimo um dia. Não altera custo, XP ou pré-requisitos; não arbitrar arredondamento ou acumulação não expressa. Catálogo registra o nome completo, composto com Talento Adicional (concessão independente). Presença nominal não demonstra cálculo temporal; sem teste funcional, aplicação à ficha ou instruções de fabricação real.
 
 Próximo — XXXIII-QH: Identificação.
+
+### E1-02 • XXXIII-QH • 29/12/2026
+
+**ref-5629 — Maestro — Identificação (SM).** Aventureiro PDF61/impressa57, tabela PDF60, nível3: após manipulação de item mágico por um minuto, sucesso no teste Identificar Magia (CD 10 + NC do item), vedados escolher 10, repetir e, portanto, escolher 20. Nos demais aspectos remete à magia Identificação; não pressupor novos custos, aquisição da magia ou resultados automáticos. Catálogo tem nome completo na posição 3, sem parâmetros que demonstrem duração, teste, restrições ou remissão. Diagnóstico documental, sem prova funcional, sem alteração de ficha/motor.
+
+Próximo — XXXIII-QI: Conjuração.
