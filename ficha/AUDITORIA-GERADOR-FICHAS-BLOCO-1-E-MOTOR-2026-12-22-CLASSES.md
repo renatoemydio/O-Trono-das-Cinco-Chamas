@@ -3424,3 +3424,9 @@ Próximo — XXXIII-JW, ref-5076, Visão no Escuro 6.1.
 05 PDF 68 (impressa 64), ref-5076, Visão no Escuro 6.1. Extraordinária adquirida no 6º nível, permite visão no escuro até 18 m. A entrada não estipula soma ou ampliação de alcance preexistente; não confundir com visão na penumbra. Posição nominal conforme; NC IX de descrição, orientação genérica não explicita alcance ou natureza. Registro de outra classe com nome homônimo não prova efeito do Sábio Elemental. Rotas estáticas examinadas não demonstraram aplicação específica. Sem ensaio funcional ou inferência de ausência universal.
 
 Próximo — XXXIII-JX, ref-5076, Imunidade a paralisia e venenos 9.1.
+
+### E1-02 • XXXIII-JX • 29/12/2026
+
+05 PDF 68 (impressa 64), ref-5076, Imunidade a paralisia e venenos 9.1. Extraordinária do 9º nível, confere imunidades às duas categorias de efeito, não bônus de resistência. Não extrapolar para contenção física, atordoamento, doenças ou outros efeitos não classificados como paralisia/veneno. Aquisição autônoma anterior à Perfeição elemental no 10º nível; transformação posterior não é sua condição. Nome/posição conformes; NC IX de descrição, regras genéricas não explicam as imunidades específicas. Rotas estáticas examinadas não demonstraram aplicação correspondente. Sem ensaio funcional ou inferência de ausência universal.
+
+Próximo — XXXIII-JY, ref-5076, Perfeição elemental 10.1.
