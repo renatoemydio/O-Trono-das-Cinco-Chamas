@@ -3574,3 +3574,9 @@ Próximo — XXXIII-KV, ref-5094, Magia sanguinária 6.1.
 **ref-5094 — Magia sanguinária 6.1.** Arcano PDF 73 (impressa 69). Sobrenatural a partir do 6º: custo fictício de 3 PV próprio, ação livre integrada à conjuração; RD não cobre o custo e Conjuração duradoura isenta o teste de Concentração por esse custo específico (KO). Acrescenta 1d6 de dano por alvo afetado de magia que causa perda de PV, não por projétil ou instância de dano; não se aplica a dano de atributo ou efeitos sem perda de PV. Constructos, elementais, limos, plantas, mortos-vivos e criaturas sem sangue/substância similar são imunes ao efeito adicional, não necessariamente à magia original. Coordenador confirmou posição nominal pelo catálogo e completou ressalva da minuta de autorização/rotas; NC IX de descrição, aplicação específica não demonstrada. Regra exclusivamente ficcional; sem ensaio funcional, implementação ou homologação.
 
 Próximo — XXXIII-KW, ref-5094, Mais espesso que água 7.1.
+
+### E1-02 • XXXIII-KW • 29/12/2026
+
+**ref-5094 — Mais espesso que água 7.1.** Arcano PDF 73 (impressa 69); Livro do Mestre 3.5, Redução de Dano. Sobrenatural do 7º nível: RD 1/contusão; a contusão supera a RD, e os ataques físicos abrangidos de outros tipos têm 1 ponto de dano ignorado por ataque. Apesar da redação genérica sobre ferimentos, a concessão expressa é RD, não redução universal: magias, SM e dano energético ignoram RD; separar parcela física e energética. Fontes de RD não se somam, aplica-se a melhor pertinente. Os custos fictícios KN/KV são expressamente isentos de RD; KO modifica somente cálculo de Concentração. Posição nominal presente, descrição NC IX e aplicação mecânica específica não demonstrada nas rotas estáticas; sem ensaio funcional, implementação, homologação ou inferência universal. Minuta Instant conferida com a fonte geral e autorização viva.
+
+Próximo — XXXIII-KX, ref-5094, Despertar o sangue 8.1.
