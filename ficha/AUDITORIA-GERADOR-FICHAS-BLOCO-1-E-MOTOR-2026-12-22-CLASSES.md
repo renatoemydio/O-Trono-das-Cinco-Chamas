@@ -4468,3 +4468,9 @@ Próximo — XXXIII-QO: progressão de dados de Ataque Furtivo.
 **ref-5638 — Ataque Furtivo (Ext), progressão de dados de RPG.** Aventureiro PDF64/impressa60, tabela 2–15: níveis3/6/9 correspondem a +1/+2/+3d6 respectivamente; os patamares intraclasse substituem os precedentes, enquanto a fonte admite acumulação matemática com outra classe e remete à característica do Ladino. Requisito de ingresso +1d6 distinto, não quarto patamar, não duplicar. Catálogo tem três rótulos e valores completos, sem prova de cálculo ou aplicação. Não descrever condições táticas, ações físicas ou uso real; diagnóstico documental sem teste/alteração.
 
 Próximo — XXXIII-QP: Infusão Arcana, dados ficcionais.
+
+### E1-02 • XXXIII-QP • 29/12/2026
+
+**ref-5638 — Infusão Arcana (Sob), dados ficcionais.** Aventureiro PDF64–65/impressas60–61, nível7: consumo de magia preparada ou disponível, escolha de um registro elegível e energia fogo/frio/eletricidade; magnitude fixa +1d6, duração em rodadas igual ao nível da magia consumida. Ação rápida, sem ataque de oportunidade; não acumula múltiplas ativações no mesmo registro, expira por tempo ou evento de arremesso previsto no sistema. Não atribuir efeito maior pelo nível consumido; zero/ordem de eventos não arbitrados. Catálogo nome completo, sem parametrização demonstrada. Só dados de RPG, sem técnicas ou aplicação real; nenhum teste ou alteração.
+
+Próximo — XXXIII-QQ: Arremesso Arcano, dados ficcionais.
