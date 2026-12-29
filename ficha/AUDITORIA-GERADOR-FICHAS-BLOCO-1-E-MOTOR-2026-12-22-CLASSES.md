@@ -3376,3 +3376,9 @@ Próximo — XXXIII-JO, ref-5070, Manter raio 7.1.
 05 PDF 65–66 (impressas 61–62), ref-5070, Manter raio 7.1. Extraordinária do 7º nível: permite conjurar magia com efeito de raio como magia de toque (alcance toque, alvo criatura tocada em lugar do efeito de raio). Descarrega por ataque de toque ou ataque normal, ou mantém carga pelas regras ordinárias de magias de toque. Integração expressa com Punho arcano: conjurar raio convertido durante ataque total desarmado; custo de tentativa de atordoamento pertence a Punho arcano, não é adicional de Manter raio. Posição nominal conforme; NC IX de descrição, orientação genérica não explicita conversão, descarga, manutenção nem combinação. Rotas estáticas examinadas não demonstraram aplicação específica. Sem teste funcional ou ausência universal; coordenador conferiu fonte e estado vivo.
 
 Próximo — XXXIII-JP, ref-5070, Alma de diamante 9.1.
+
+### E1-02 • XXXIII-JP • 29/12/2026
+
+05 PDF 65–66 (impressas 61–62), ref-5070, Alma de diamante 9.1. Extraordinária do 9º nível: Resistência à Magia (RM) = 10 + níveis de monge + níveis de Punho Iluminado. Não confundir com a capacidade homônima de monge (10 + nível de monge, aquisição no 13º nível) nem somar duas RMs ou duplicar o 10. Posição nominal conforme; NC IX de descrição, regra específica da classe de prestígio não demonstrada; descrição de monge não prova aplicação própria. Rotas estáticas examinadas não demonstraram cálculo específico. Sem teste funcional ou afirmação de ausência universal. Nota multiclasse da fonte é distinta desta capacidade e deve ser conferida contra diagnóstico estrutural anterior no saldo, sem repetir prova válida.
+
+Próximo — XXXIII-JQ, ref-5070, conciliação documental das oito entradas; verificar saldo estrutural antes de próxima classe.
