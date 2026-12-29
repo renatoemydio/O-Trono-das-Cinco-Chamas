@@ -4258,3 +4258,9 @@ Próximo — XXXIII-PF, Nublar a Mente, mesma referência.
 **ref-5615 — Nublar a Mente (3.1):** Aventureiro PDF52/impressa48; Psi, nível 3, inclui o poder no repertório se desconhecido e admite uma manifestação por dia com custo reduzido em pontos de poder pelo nível de classe, mínimo 1, efeito limitado pelo nível de manifestador. Dois componentes da mesma concessão, sem confundir com avanço de manifestação anterior ou forma em massa do nível 9. Nome/nível presentes, sem suporte específico demonstrado para os componentes. Não reconstruir poder-base, custo-base ou alcance do manual remissivo não localizado; nenhuma manipulação real, teste funcional ou publicação.
 
 Próximo — XXXIII-PG, Ataque Furtivo, mesma referência.
+
+### E1-02 • XXXIII-PG • 29/12/2026
+
+**ref-5615 — Ataque Furtivo (2.1/5.1/8.1):** Aventureiro PDF52/impressa48, tabela 2–11 e descrição coerentes; Ext, +1d6/+2d6/+3d6 nos níveis 2/5/8, três concessões nominais completas no catálogo. Fonte prevê cumulação de dados de outras origens (inclusive Ladino), sem somar indiscriminadamente patamares substitutivos da mesma progressão. Há descrição comum e projeção por nível; não comprovam cálculo contextual desta classe. Remissão ao Ladino preservada, não importar níveis nem técnicas reais. Nenhum teste funcional ou publicação.
+
+Próximo — XXXIII-PH, Nublar a Mente em Massa, mesma referência.
