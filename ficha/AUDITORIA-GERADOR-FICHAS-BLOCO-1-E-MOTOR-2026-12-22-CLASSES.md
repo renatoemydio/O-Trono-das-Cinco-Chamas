@@ -4486,3 +4486,9 @@ Próximo — XXXIII-QR: Rajada de Adagas Místicas, dados ficcionais.
 **ref-5638 — Rajada de Adagas Místicas (Ext), dados ficcionais.** Aventureiro PDF65/impressa61, tabela PDF64: nível10, usos/dia iguais ao modificador de Destreza (mínimo1). Aceleração de uma magia integrada à categoria de ação de rodada completa especificada, sem aumentar nível efetivo; preservar requisitos de ação/elegibilidade, restrição a categoria de objeto ficcional e exceção para jogada própria da magia. Nenhum limite explícito de círculo, não importar automaticamente outras regras de metamagia nem inferir ação rápida ou imunidade a consequências de jogo. Nome completo no catálogo, sem prova funcional. Parâmetros abstratos, sem sequência ou técnica de ataque real; nenhuma alteração.
 
 Próximo — XXXIII-QS: conjuração.
+
+### E1-02 • XXXIII-QS • 29/12/2026
+
+**ref-5638 — Conjuração.** Aventureiro PDF64/impressa60, tabela 2–15: nenhuma progressão no nível1, +1 avanço de conjuração em cada nível 2–10 (nove posições). Magias diárias/conhecidas quando aplicável, selecionar antecedente elegível caso múltipla, sem demais benefícios e não mero NC. Tabela explicita arcana; descrição fala de classe conjuradora anterior, diferença preservada sem arbitrar. Catálogo omite nove concessões e configuração de conjuração; a rota genérica de escolhas de progressão depende dessa configuração e fica sem opções nesse registro, verificada estaticamente, não ausência universal. Sem teste, homologação ou alteração de ficha/motor.
+
+Próximo — XXXIII-QT: conciliação da classe.
