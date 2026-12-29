@@ -4444,3 +4444,9 @@ Próximo — XXXIII-QK, ref-5638: Mago das Adagas Místicas.
 **ref-5638 — Mago das Adagas Místicas — triagem de dados ficcionais.** Aventureiro PDF63–66/impressas59–62, tabela 2–15 PDF64: 18 componentes/10 posições/8 mecanismos; 9 características nominalmente completas, 9 progressões de conjuração 2–10 omitidas. Posição1 completa nominal, 4 omitida, outras oito parciais. Tendência, dois talentos e Concentração8 sob confirmação; NC arcano5 e requisito de Ataque Furtivo +1d6 omitidos. 18 famílias, Conhecimento (arcano) não especificado no cadastro, d6/10/BBA médio/Ref+Von fortes/6+Int, nenhuma nova proficiência compatíveis. Separar as sete características nomeadas e progressão, sem converter em descrições de ações reais, sem inferir efeito funcional, sem alterar ficha/motor.
 
 Próximo — XXXIII-QL: requisitos e estrutura.
+
+### E1-02 • XXXIII-QL • 29/12/2026
+
+**ref-5638 — requisitos e estrutura.** Aventureiro PDF63–64/impressas59–60: tendência exceto Mau, dois talentos ficcionais e Concentração8 constam em confirmação genérica, sem prova de verificação. Requisitos especiais NC arcano5 e Ataque Furtivo +1d6 omitidos e distintos dos níveis de classe/concessão posterior. 18 famílias de perícias, Conhecimento (arcano) não discriminado; d6/10/BBA médio/Ref+Von fortes/6+Int e ausência de novas proficiências compatíveis. Dados cadastrais abstratos do RPG, sem interpretar talentos como procedimentos reais; sem teste, homologação ou alterações.
+
+Próximo — XXXIII-QM: duas características de conjuração nomeadas.
