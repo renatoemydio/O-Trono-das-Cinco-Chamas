@@ -4672,3 +4672,9 @@ Próximo — XXXIII-RW: saldo nominal e progressão numérica abstrata.
 **ref-5693 — saldo ficcional.** Tabela 2–22, PDF 82–84: nove componentes em dez posições, cinco famílias, cinco posições nominalmente completas e quatro parciais, nenhuma omissão nominal; N9 sem concessão. Grupo recorrente N2/4/6/8/10: magnitudes abstratas +1/+1/+2/+2/+3 e +0/+1/+1/+2/+2 na fonte; as quatro parcialidades dizem respeito à segunda dimensão numérica. N1/3/5/7 independentes. A correspondência de rótulos não demonstra efeito ou progressão aplicada. Nenhum teste ou implementação.
 
 Próximo — XXXIII-RX: conciliação documental dos três recortes.
+
+### E1-02 • XXXIII-RX • 29/12/2026
+
+**ref-5693 — conciliação documental.** Recortes RU–RW convergem: nove componentes em dez posições e cinco famílias, cinco posições completas, quatro parciais, N9 sem concessão. Especificação dos truncamentos: as magnitudes numéricas estão presentes; o qualificador da segunda dimensão não está integral. BBA +5 estruturado, 24 graduações, alternativa especial omitida, 11 famílias e duas especializações não individualizadas, catálogo de proficiências vazio. Distinção entre lacuna cadastral e efetiva aplicação; sem evidência funcional ou teste de execução. Encerrado somente o recorte desta classe.
+
+Próximo — XXXIII-RY: triagem ref-5696, Senhor dos Animais.
