@@ -3214,3 +3214,9 @@ Próximo — XXXIII-IN, ref-5043 Maestria do combate 3.1/6.1/9.1. Manifestar qua
 05 PDF 58–59 (impressas 54–55), ref-5043, 3.1/6.1/9.1. Nome, níveis e progressão +2/+4/+6 conformes nominalmente. A capacidade extraordinária concede bônus de competência em todas as jogadas de ataque enquanto o personagem assume forma predileta; os patamares substituem o anterior, não se somam. NC IX de descrição: orientação genérica de aplicação manual não explicita tipo, condição e alcance do bônus. A mera aquisição não demonstra aplicação automática nas rotas de projeção e cálculo de ataque examinadas. Leitura estática, sem ensaio de execução ou conclusão de ausência universal; não estender a dano, CA ou forma não predileta.
 
 Próximo — XXXIII-IO, ref-5043, Manifestar qualidades 8.1.
+
+### E1-02 • XXXIII-IO • 28/12/2026
+
+05 PDF 58 e 60 (impressas 54 e 56), ref-5043, 8.1. Nome e aquisição no 8º nível conferem. A capacidade extraordinária concede as qualidades extraordinárias da forma predileta assumida, incluindo, conforme a forma, regeneração ou resistência à magia. Não estender a efeitos sobrenaturais ou similares. Possível sobreposição com os sentidos extraordinários já tratados em XXXIII-IM, sem inventar exclusão ou duplicar concessão. NC IX de descrição: orientação genérica de aplicação manual não especifica alcance e condição. A leitura estática não demonstrou uma rota específica de transferência automática dessas qualidades; sem teste de execução ou conclusão de ausência universal.
+
+Próximo — XXXIII-IP, ref-5043, Mudança Fácil 4.1.
