@@ -4510,3 +4510,9 @@ Próximo — XXXIII-QV: requisitos e estrutura numérica; depois saldo nominal e
 **ref-5647 — Requisitos e estrutura.** Aventureiro, PDF 66–68. Seis graduações (8, 4, 8, 4, 4, 4; total 32) e um talento; no cadastro resta uma confirmação textual com talento nominal, sem graduações estruturadas. As 27 famílias são compatíveis, mas quatro especializações de Conhecimento não discriminadas. D6, sete níveis, BBA médio, Reflexos forte e 8 + modificador de Inteligência compatíveis. Quatro categorias abstratas de proficiência da fonte não representadas no campo vazio. Diagnóstico nominal exclusivamente de RPG; aplicação funcional e demais rotas não demonstradas.
 
 Próximo — XXXIII-QW: saldo nominal das características fictícias por posição.
+
+### E1-02 • XXXIII-QW • 29/12/2026
+
+**ref-5647 — Saldo nominal.** Tabela 2–16 (PDF 68, impressa 64) confrontada: 12 componentes e nove grupos em sete posições; sete registros presentes, cinco omitidos. Omissões por posição: 1, 1, 1, 1, 0, 0, 1. Um grupo tem três recorrências nominais (1, 4, 7); outro tem dois patamares numéricos ficcionais (3, 6), dos quais um cadastrado. As demais posições foram diferenciadas por contagem, sem descrever métodos. Presença nominal não comprova implementação, aplicação ou efeito funcional.
+
+Próximo — XXXIII-QX: conciliação documental dos recibos B03-216–218.
