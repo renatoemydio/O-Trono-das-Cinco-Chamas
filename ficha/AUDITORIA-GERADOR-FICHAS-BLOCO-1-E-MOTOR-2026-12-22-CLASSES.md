@@ -3496,3 +3496,9 @@ Próximo — XXXIII-KI, ref-5088, Energia persistente 3.1.
 **ref-5088 — Energia persistente 3.1.** Arcano, PDF 70 (impressa 66), remissão Estender Magia, Livro do Jogador 3.5 PDF 85 (impressa 77). Extraordinária a partir do 3º nível: dobra a duração elegível de magias de força ([energia]) conjuradas pelo sábio. Não altera duração de concentração, instantânea ou permanente; não aumenta nível/espaço da magia ou tempo de execução, diferentemente do custo ordinário da metamagia. A CD para anular/dissipar essas magias aumenta em +4, não a CD de resistência do alvo. A restrição de duração não autoriza suprimir esse segundo efeito sem regra pertinente. Não confundir com talento Magia Persistente (24 horas), nem ampliar aos demais tipos energéticos. Posição nominal presente; descrição NC IX, aplicação específica de duração e dissipação não demonstrada. Minuta Instant confrontada com ambas as fontes, sem ensaio funcional, implementação, homologação ou inferência de ausência universal.
 
 Próximo — XXXIII-KJ, ref-5088, Restringir energia 4.1.
+
+### E1-02 • XXXIII-KJ • 29/12/2026
+
+**ref-5088 — Restringir energia 4.1.** Arcano, PDF 70 (impressa 66). Extraordinária a partir do 4º nível: o sábio reduz o dano que recebe de magia ou efeito de força ([energia]) pelo próprio nível na classe (4 ou 5, não nível total/conjurador). Em magia que produz múltiplos ataques, como mísseis mágicos, subtrai uma única vez do dano total da magia, não de cada projétil. Redução de dano próprio, não resistência elemental, imunidade ou proteção de terceiros; não altera efeitos não danosos. Posição nominal presente, descrição NC IX; rotas estáticas não demonstram agregação por efeito, alvo próprio, descritor ou redução pelo nível de classe. Minuta Instant verificada com a fonte, cadastro e estado vivo pelo coordenador; sem ensaio funcional, implementação, homologação ou inferência universal.
+
+Próximo — XXXIII-KK, ref-5088, Desatar energia 5.1.
