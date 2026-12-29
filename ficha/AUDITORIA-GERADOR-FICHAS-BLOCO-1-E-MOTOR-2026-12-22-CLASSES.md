@@ -4492,3 +4492,9 @@ Próximo — XXXIII-QS: conjuração.
 **ref-5638 — Conjuração.** Aventureiro PDF64/impressa60, tabela 2–15: nenhuma progressão no nível1, +1 avanço de conjuração em cada nível 2–10 (nove posições). Magias diárias/conhecidas quando aplicável, selecionar antecedente elegível caso múltipla, sem demais benefícios e não mero NC. Tabela explicita arcana; descrição fala de classe conjuradora anterior, diferença preservada sem arbitrar. Catálogo omite nove concessões e configuração de conjuração; a rota genérica de escolhas de progressão depende dessa configuração e fica sem opções nesse registro, verificada estaticamente, não ausência universal. Sem teste, homologação ou alteração de ficha/motor.
 
 Próximo — XXXIII-QT: conciliação da classe.
+
+### E1-02 • XXXIII-QT • 29/12/2026
+
+**ref-5638 — Conciliação documental.** Nove recibos B03-206–214 conferidos; 18 componentes em 10 posições e 8 mecanismos: 9 completas nominais, 9 omitidas. Posição 1 completa, 4 omitida, oito parciais. Requisitos: 8 graduações, dois especiais omitidos; 18 famílias de perícia com especialização arcana não discriminada. Parâmetros básicos compatíveis. Os nove avanços 2–10 e sua configuração de conjuração estão ausentes nesse registro; a rota estática de escolhas não produz opções sem configuração. Efeito funcional não demonstrado; sem extrapolação universal, alteração ou homologação.
+
+Próximo — XXXIII-QU: ref-5647, triagem documental.
