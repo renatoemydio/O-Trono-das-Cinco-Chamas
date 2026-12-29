@@ -4174,3 +4174,9 @@ Próximo — XXXIII-OR, Convicção Absoluta, mesma referência; diagnóstico do
 **ref-5606 — Convicção Absoluta (1.1):** Aventureiro PDF49/impressa45; regra Ext: deixar de ser Leal e Bom impede aquisição de novos níveis da classe, sem retirar capacidades adquiridas. Não equivale a apagar níveis ou reutilizar requisitos iniciais indiscriminadamente. Catálogo contém nome/nível 1, não explicita natureza, bloqueio ou preservação. Concessão nominal completa; conteúdo normativo não representado nessa entrada. A existência de rotas genéricas de progressão não comprova aplicação específica; sem teste funcional ou arbitragem.
 
 Próximo — XXXIII-OS, Devassar as Sombras, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-OS • 29/12/2026
+
+**ref-5606 — Devassar as Sombras (1.2):** Aventureiro PDF49/impressa45; Sob, usa uma disponibilidade diária de expulsar mortos-vivos; iluminação mágica centrada no personagem, raio 6 m + 1,5 m/nível de classe, duração 10 min/nível, sem iluminação relevante fora da área. Ação de ativação não expressa, não imputar uma por inferência. Concessão ausente no catálogo nível 1. Vinculação com Luz Ardente nível 9 (PDF50) pressupõe Devassar ativo e recurso separado, sem antecipar demais efeitos. Nenhum manipulador específico comprovado; ausência na entrada não permite inferência universal sobre motor; sem teste funcional ou publicação.
+
+Próximo — XXXIII-OT, Furtividade Sagrada, mesma referência; diagnóstico documental.
