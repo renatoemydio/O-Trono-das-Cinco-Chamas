@@ -4318,3 +4318,9 @@ Próximo — XXXIII-PP, Combate Ágil, mesma referência; diagnóstico documenta
 **ref-5618 — Combate Ágil (2.1/4.1):** Aventureiro PDF54/impressa50 e tabela PDF55; Ext, esquiva CA +1/+2 (normal/defensiva ou defesa total) no nível2, +2/+3 no nível4 substitui o patamar anterior. Componente distinto neutraliza penalidades de CA/jogadas de ataque nos estados de postura indicados. A releitura visual das duas colunas confirma que a continuação e a condição cumulativa armadura nenhuma/leve e carga leve ou menor pertencem à habilidade Combate Ágil, não a Postura Firme. A frase de condição refere a habilidade, não restringir por inferência somente à neutralização. Duas concessões nominais, a segunda em rótulo composto com Maestria, mecanismo separado. Minuta Instant retificada no mesmo run; nenhum efeito contextual testado ou publicação.
 
 Próximo — XXXIII-PQ, Queda Lenta, mesma referência.
+
+### E1-02 • XXXIII-PQ • 29/12/2026
+
+**ref-5618 — Queda Lenta (2.2/4.3):** Aventureiro PDF54/impressa50, tabela PDF55; Ext, redução de distância efetiva no RPG 6 m no nível2 e 9 m no nível4 (substituição intra-classe). Remissão ao Monge Livro do Jogador p.43–44, condição normativa de jogo preservada sem técnica física; cumulação da redução proveniente de outra classe expressamente prevista. Não importar patamares do Monge nem somar 6+9 do mesmo percurso. Catálogo omite as duas concessões; análoga não comprova processamento específico. Sem aplicação física real, teste funcional ou publicação.
+
+Próximo — XXXIII-PR, Investida Acrobática, mesma referência; diagnóstico documental.
