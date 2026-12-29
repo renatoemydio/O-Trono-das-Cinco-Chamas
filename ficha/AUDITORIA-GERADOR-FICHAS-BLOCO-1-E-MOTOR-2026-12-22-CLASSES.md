@@ -4264,3 +4264,9 @@ Próximo — XXXIII-PG, Ataque Furtivo, mesma referência.
 **ref-5615 — Ataque Furtivo (2.1/5.1/8.1):** Aventureiro PDF52/impressa48, tabela 2–11 e descrição coerentes; Ext, +1d6/+2d6/+3d6 nos níveis 2/5/8, três concessões nominais completas no catálogo. Fonte prevê cumulação de dados de outras origens (inclusive Ladino), sem somar indiscriminadamente patamares substitutivos da mesma progressão. Há descrição comum e projeção por nível; não comprovam cálculo contextual desta classe. Remissão ao Ladino preservada, não importar níveis nem técnicas reais. Nenhum teste funcional ou publicação.
 
 Próximo — XXXIII-PH, Nublar a Mente em Massa, mesma referência.
+
+### E1-02 • XXXIII-PH • 29/12/2026
+
+**ref-5615 — Nublar a Mente em Massa (9.1):** Aventureiro PDF52/impressa48; Psi, nível 9, inclusão condicional da variante em massa no repertório e uma manifestação diária de custo reduzido. Fonte indica redutor pelo nível de classe, mínimo 1 ponto e limite de manifestador; na frase do custo usa por escrito a denominação singular, não substituir silenciosamente nem equiparar custos das duas versões. Nome/nível da variante presentes no catálogo, sem suporte específico demonstrado para aquisição e desconto. Manual remissivo não localizado, poder-base e alcance não reconstruídos. Sem manipulação real, teste funcional ou publicação.
+
+Próximo — XXXIII-PI, Estocada Mental, mesma referência.
