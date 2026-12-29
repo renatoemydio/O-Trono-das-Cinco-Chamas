@@ -4366,3 +4366,9 @@ Próximo — XXXIII-PX: requisitos e progressão do Lirista Fochlucano.
 **ref-5624 — Lirista Fochlucano — requisitos e progressão.** Aventureiro PDF56/impressa52 e tabela PDF59/impressa55: quatro tendências NB/N/CN/NM e conjuração arcana e divina de 1º nível constam apenas em confirmação no catálogo. Omitidos seis requisitos de graduações (Atuação instrumentos de corda 13, Conhecimento natureza, Decifrar Escrita, Diplomacia, Obter Informação e Prestidigitação 7 cada, total48), Druídico e dois requisitos especiais (Conhecimento de Bardo e Evasão). 24 famílias de perícias nominais, especializações conservadas; 10 níveis/d6/BBA bom/Ref+Von fortes/6+Int e nenhuma proficiência adicional compatíveis. Distinguir característica adquirida de requisito de ingresso; conjuração dupla em cartão próprio, sem inferir funcionamento.
 
 Próximo — XXXIII-PY: Conhecimento de Bardo.
+
+### E1-02 • XXXIII-PY • 29/12/2026
+
+**ref-5624 — Lirista Fochlucano — Conhecimento de Bardo (Ext).** Aventureiro PDF57/impressa53, tabela PDF59: característica no nível1; incremento do teste por nível de Lirista somado a nível de Bardo e mod Int, com remissão à regra do Bardo. Não é nova concessão independente do requisito de ingresso, não duplica bônus nem assegura informação. Catálogo nível1 nome completo, sem parâmetros que comprovem a fórmula. Verificação documental suficiente; rotas mecânicas não comprovadas pelo levantamento estático, sem inferir inexistência universal, sem testar ou modificar motor/ficha.
+
+Próximo — XXXIII-PZ: Música de Bardo.
