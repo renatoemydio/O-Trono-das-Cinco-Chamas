@@ -3778,3 +3778,9 @@ Próximo — XXXIII-MD, ref-5549, Bônus em Cavalgar, parcela 1.1.
 **ref-5549 — Bônus em Cavalgar, parcela 1.1.** Aventureiro PDF 33–34 (impressas 29–30); regra geral de bônus de competência. Ext desde o 1º nível, bônus de competência igual ao nível de Cavaleiro das Planícies nos testes de Cavalgar; o mesmo bônus em Adestrar Animais somente ao lidar com seu companheiro animal ou sua montaria especial. A restrição gramatical aos animais qualifica o segundo teste, não o primeiro. Não somar bônus de competência da mesma natureza, nem transformar em graduações, bônus de atributo, deslocamento ou outro efeito. Parcela nominal presente em 1.1, independente da progressão de montaria e de Perseguidor. Descrição NC IX, execução específica não demonstrada; fonte, catálogo, autorização e continuidade validados. Sem teste, alteração funcional, homologação ou inferência universal.
 
 Próximo — XXXIII-ME, ref-5549, Perseguidor das Planícies, parcela 1.1.
+
+### E1-02 • XXXIII-ME • 29/12/2026
+
+**ref-5549 — Perseguidor das Planícies, parcela 1.1.** Aventureiro PDF 34 (impressa 30), primeira descrição homônima e Tabela 2–4. Ext desde o 1º: a montaria usa as graduações do cavaleiro em Esconder-se e Furtividade em lugar das próprias, mantendo tamanho, Destreza, penalidade de armadura e demais modificadores da criatura. Substituição de graduações, não do bônus total, não soma ambos nem transfere atributos/talentos/bonificações pessoais ou outras perícias. Sem limite diário ou duração própria expressos; preservar o contexto de condução furtiva da montaria. Cabeçalho repetido da concessão de velocidade não altera esta identidade. Parcela nominal presente em 1.1; descrição NC IX, aplicação específica não demonstrada. Fonte, catálogo, autorização e continuidade conferidos, sem teste, implementação, homologação ou inferência universal.
+
+Próximo — XXXIII-MF, ref-5549, Rapidez das Planícies, 2.1.
