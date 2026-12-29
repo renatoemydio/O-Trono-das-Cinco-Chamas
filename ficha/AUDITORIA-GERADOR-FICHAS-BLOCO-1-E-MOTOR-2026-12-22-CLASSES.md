@@ -3700,3 +3700,9 @@ Próximo — XXXIII-LQ, ref-5530, Dedicação do caçador (4.1).
 **ref-5530 — Dedicação do caçador, primeira parcela 4.1.** Aventureiro PDF 31 (impressa 27), Tabela 2–3 e descrição. Ext desde o 4º nível: acrescentar bônus positivo de Constituição, se houver, à resistência de Vontade contra ataques especiais ou magias da meta formal. Não substitui Sabedoria, não aplica penalidade de Constituição, não generaliza a toda resistência, adversário ou categoria de efeito; não é imunidade nem RM. Presente nominalmente na posição 4.1, separada de Meta (quantidade incompleta) e Veloz como o vento (omitida). Coordenador confirmou a formulação de bônus, fonte, catálogo, autorização viva e continuidade. Descrição NC IX e efeito específico não demonstrados nas rotas estáticas; sem teste, implementação, homologação ou inferência universal.
 
 Próximo — XXXIII-LR, ref-5530, Veloz como o vento, parcela omitida 4.1.
+
+### E1-02 • XXXIII-LR • 29/12/2026
+
+**ref-5530 — Veloz como o vento, parcela omitida 4.1.** Aventureiro PDF 31 (impressa 27), Tabela 2–3. Ext desde o 4º nível: nos testes de Esconder-se e Furtividade, retirar penalidade de −5 por deslocamento até o seu máximo normal; corrida sofre −10 em vez de −20; ataque ou investida conservam −20. Não concede deslocamento adicional, não remove outras penalidades nem afeta outras perícias; descrição não exige meta formal. Não fundir Perseguição tenaz e demais parcelas do nível 4. Catálogo omite Veloz como o vento, confirma Dedicação e Meta sem quantidade (ressalva LK preservada). Coordenador verificou autorização viva que minuta não recuperou integralmente, fonte, catálogo e continuidade. Descrição e efeito específico não demonstrados; sem teste, implementação, homologação ou inferência universal.
+
+Próximo — XXXIII-LS, ref-5530, Ataque incapacitante (5.1).
