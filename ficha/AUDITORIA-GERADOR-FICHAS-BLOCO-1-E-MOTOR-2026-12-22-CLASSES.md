@@ -4192,3 +4192,9 @@ Próximo — XXXIII-OU, Destruir, mesma referência; diagnóstico documental.
 **ref-5606 — Destruir (2.2/6.1/10.1):** Aventureiro PDF49/impressa45, tabela 2–10; Sob, frequência 1/2/3 por dia nos níveis 2/6/10, modificadores de jogo dependentes de Carisma e nível da classe. Não equivale à regra de elegibilidade de Destruir o Mal do paladino. Omitida a concessão nível 2; presentes nominalmente as de 6/10. Vínculo de estado ficcional necessário aos efeitos de Pureza Impiedosa e Fervor do Justo. Nome análogo de outra classe não comprova identidade mecânica; cadastro não representa ação, uso, elegibilidade ou modificadores específicos. Nenhuma aplicação real, teste funcional ou publicação.
 
 Próximo — XXXIII-OV, Separar Aprimorado, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-OV • 29/12/2026
+
+**ref-5606 — Separar Aprimorado (3.1):** Aventureiro PDF49/impressa45 concede talento adicional; regra geral do Livro do Jogador exige For 13 e Ataque Poderoso; fonte de classe não declara dispensa. Catálogo features[3] nominal presente, acervo srd:talento:improved-sunder e requisitos attribute/feat conferidos diretamente. A rota FIXED_FEATS/automatic_feats em habilidades_classe.py inclui outras classes/estilos, não concessão específica do Inquisidor; classTalentGrants projeta dessa rota. Progressao.py possui registro classGrant para talentos bônus e exceção explícita monge, sem prova de concessão deste talento. Complemento do coordenador resolveu 404 do trabalhador; vínculo automático e deduplicação não testados, não inferir ausência universal ou dispensa. Nenhuma técnica real de armas, teste funcional ou publicação.
+
+Próximo — XXXIII-OW, Ataque Furtivo, mesma referência; diagnóstico documental.
