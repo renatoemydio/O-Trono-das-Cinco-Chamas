@@ -4204,3 +4204,9 @@ Próximo — XXXIII-OW, Ataque Furtivo, mesma referência; diagnóstico document
 **ref-5606 — Ataque Furtivo (4.1/7.2/10.2):** Aventureiro PDF49/impressa45, tabela 2–10 prevê +1d6/+2d6/+3d6 nos níveis 4/7/10; corpo explicita apenas +1d6 a partir de 4. Conservar discrepância, sem arbitragem. Uma concessão presente no catálogo (4), duas omitidas (7/10). Fonte Ext remete ao Ladino e qualifica a cumulação de outras origens com menção aos níveis de Ladino; não deduzir soma indiscriminada ou aquisição automática de outra classe. Descrição comum/rótulo e rota genérica de habilidades não provam progressão desta classe nem cálculo de efeito. Sem teste funcional, técnica real ou publicação.
 
 Próximo — XXXIII-OX, Pureza Impiedosa, mesma referência; diagnóstico documental.
+
+### E1-02 • XXXIII-OX • 29/12/2026
+
+**ref-5606 — Pureza Impiedosa (5.1):** Aventureiro PDF49–50/impressas45–46; natureza não explicitada, nível 5, efeito de jogo condicionado a evento ficcional na entidade anteriormente designada por Destruir. Bônus sagrado +1 em Fortitude e Reflexos por 24 horas, benefício máximo uma vez por dia; não exige identidade entre personagem que designou e agente do evento. Nome presente em features[5], sem representação específica do estado, gatilho, bônus, duração ou frequência naquela entrada. Não inferir natureza, reação ou disponibilidade de todas as rotas. Nenhuma aplicação real, teste funcional ou publicação.
+
+Próximo — XXXIII-OY, Fervor do Justo, mesma referência; diagnóstico documental.
