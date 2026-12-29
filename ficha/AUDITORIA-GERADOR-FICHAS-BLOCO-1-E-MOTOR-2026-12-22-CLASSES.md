@@ -4378,3 +4378,9 @@ Próximo — XXXIII-PZ: Música de Bardo.
 **ref-5624 — Lirista Fochlucano — Música de Bardo.** Aventureiro PDF57/impressa53, tabela PDF59: no nível1, somar níveis de Bardo e Lirista para usos diários, habilidades musicais disponíveis e potência/efeitos, com requisitos de Atuação preservados. Não cria reserva diária independente nem concede indiscriminadamente outros benefícios. Catálogo nível1 contém somente Conhecimento de Bardo: omissão nominal da Música. Exemplo de NPC meramente ilustrativo, sem transportar benefícios; não há prova de rotas ou efeito funcional. Somente regra abstrata de RPG, sem alteração de ficha/motor/publicação.
 
 Próximo — XXXIII-QA: Desacorrentar.
+
+### E1-02 • XXXIII-QA • 29/12/2026
+
+**ref-5624 — Lirista Fochlucano — Desacorrentar.** Aventureiro PDF57/impressa53, tabela PDF59, nível1, sem categoria Ext/Sob/SM explicitada no título. Dois aspectos da mesma concessão: exceção druídica restrita a armadura metálica leve, preservando conjuração e capacidades sobrenaturais/similares a magia, sem nova proficiência ou extensão a outros materiais/categorias; ausência de penalidade de XP multiclasse, sem concessão de XP ou alteração de progressão individual. Catálogo omite o nome; busca estática não confirmou os dois efeitos, sem inferir ausência universal ou homologação. Somente parâmetros de RPG, sem modificação de ficha/motor.
+
+Próximo — XXXIII-QB: conjuração dupla.
