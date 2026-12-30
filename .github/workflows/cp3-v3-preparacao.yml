@@ -1,0 +1,64 @@
+name: CP3 V3 - preparacao protegida e homologacao
+on:
+  push:
+    branches: ['kg/cp3-v3-protocolo']
+    paths:
+      - 'ferramentas/cp3_v3/**'
+      - 'ferramentas/executor-workflow-cp3-v3.py'
+      - 'ferramentas/testes/test_cp3_v3.py'
+      - '.github/workflows/cp3-v3-preparacao.yml'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [homologacao, operacional]
+        default: homologacao
+      request_path:
+        type: string
+        required: false
+      expected_head:
+        type: string
+        required: false
+permissions:
+  contents: read
+jobs:
+  homologacao:
+    if: github.event_name == 'push' || inputs.mode == 'homologacao'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: V2 regression and V3 synthetic complete chain
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+          PYTHONUTF8: '1'
+        run: python3 -m unittest discover -s ferramentas/testes -p 'test_cp3_*.py' -v
+  preparar:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'operacional' && github.ref == 'refs/heads/main' && github.actor == 'renatoemydio'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: cp3-preparacao
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    env:
+      CP3_REQUEST: ${{ inputs.request_path }}
+      CP3_HEAD: ${{ inputs.expected_head }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - run: python3 ferramentas/executor-workflow-cp3-v3.py prepare
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pacote-cp3-v3
+          path: ${{ runner.temp }}/cp3-v3/
+          if-no-files-found: error
+      - run: python3 ferramentas/executor-workflow-cp3-v3.py publish
