@@ -13,7 +13,7 @@ from cp3.controle import location
 from cp3.indice import validate_index
 from operar_registro import semantic_request
 from .provas import (VERSION, OWNER, COORDINATOR, Proofs, plan_path, review_path, technical_path,
-                     validate_plan, validate_review, verify_material, digest, sha, read_act, session_allowed, scope_rows)
+                     validate_plan, validate_review, verify_material, digest, sha, read_act, session_allowed, scope_rows, validate_adoption)
 
 WORKFLOW = ".github/workflows/cp3-v3-preparacao.yml"
 
@@ -52,6 +52,7 @@ def validate_prepared(root, artifact, *, base, candidate, request_path, review_r
     plan=read_act(root,base,plan_path(req["session"]))
     index=validate_index(req,root=root)
     validate_plan(plan,req,count=index["count"],synthetic=synthetic)
+    if not synthetic: require(plan["planner_sha256"]==validate_adoption(root,base)["planner_sha256"],"Planejador nao homologado")
     payload=json.loads((artifact/"pedido-transacional.json").read_bytes())
     require(payload.get("expected_commit")==base and payload.get("cause")==req["cause"] and
             payload.get("campaign_id")==CAMPAIGN and payload.get("authorization")==req["authorization"]["reference"] and
@@ -104,6 +105,7 @@ def validate_final_approval(root, request, final_reference, *, revision="HEAD", 
     require(final_reference==f"historico/{session}/cp3/aceites/aceite-final-v3.json","Referencia final divergente")
     plan=read_act(root,head,plan_path(session));control=git_bytes(root,"show",head+":"+location(session));state=json.loads(control)
     rows=scope_rows(plan,plan["source_count"])
+    if not synthetic: require(plan["planner_sha256"]==validate_adoption(root,head)["planner_sha256"],"Planejador nao homologado")
     require(state["session"]==session and len(state["lots"])==len(rows),"Plano nao concluido")
     require(git("rev-parse","HEAD",root=root)==head,"HEAD do aceite final divergente")
     verifier=Proofs(root,actor=OWNER,event="workflow_dispatch",synthetic=synthetic)

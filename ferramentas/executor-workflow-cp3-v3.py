@@ -8,7 +8,7 @@ from pathlib import Path
 from cp3.contratos import ROOT
 from cp3.validacao import require, git, REPOSITORY
 from cp3.orquestrador import prepare
-from cp3_v3.provas import Proofs, OWNER, VERSION, session_allowed, sha, plan_path
+from cp3_v3.provas import Proofs, OWNER, VERSION, session_allowed, sha, plan_path, validate_adoption
 from cp3_v3.consolidacao import validate_prepared, verify_review_ref, verify_workflow
 
 def shell(*args):
@@ -27,12 +27,7 @@ def runtime():
             os.environ.get("GITHUB_ACTOR")==OWNER and os.environ.get("GITHUB_EVENT_NAME")=="workflow_dispatch",
             "Acionamento oficial nao autorizado")
     head=os.environ["CP3_HEAD"];require(sha(head,40) and head==os.environ["GITHUB_SHA"]==git("rev-parse","HEAD",root=ROOT)==remote(),"Revisao remota divergiu; conciliar")
-    adoption=ROOT/"configuracao/operacional/cp3-v3-adocao.json"
-    require(adoption.is_file(),"Executor candidato, nao adotado")
-    a=json.loads(adoption.read_bytes())
-    require(a.get("version")==VERSION and a.get("status")=="HOMOLOGADO" and a.get("approved_by")==OWNER and
-            sha(a.get("model_approval_evidence_sha256")) and a.get("session_minimum")==10 and
-            a.get("v2_unchanged") is True and a.get("final_player_approval_required") is True,"Adocao ou escopo invalido")
+    validate_adoption(ROOT,head)
     return head
 
 def prepare_main():

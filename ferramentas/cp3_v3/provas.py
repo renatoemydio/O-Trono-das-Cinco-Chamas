@@ -102,6 +102,22 @@ def validate_plan(plan, request, *, count, synthetic=False):
             "V3 nao consolida efeito mecanico; use candidato e gate posterior")
     return rows
 
+ADOPTION="configuracao/operacional/cp3-v3-adocao.json"
+EXECUTOR_FILES=("ferramentas/cp3_v3/__init__.py","ferramentas/cp3_v3/provas.py","ferramentas/cp3_v3/consolidacao.py",
+                "ferramentas/executor-workflow-cp3-v3.py",".github/workflows/cp3-v3-preparacao.yml",".github/workflows/cp3-v3-consolidacao.yml")
+def validate_adoption(root,revision):
+    row=read_act(root,revision,ADOPTION)
+    require(row.get("kind")=="cp3-v3-model-adoption" and row.get("version")==VERSION and row.get("status")=="HOMOLOGADO" and
+            row.get("approved_by")==OWNER and row.get("session_minimum")==10 and
+            row.get("v2_unchanged") is True and row.get("final_player_approval_required") is True and
+            sha(row.get("model_approval_evidence_sha256")) and sha(row.get("planner_sha256")) and
+            sha(row.get("planner_commit"),40),"Adocao ou escopo invalido")
+    files=row.get("executor_files_sha256")
+    require(isinstance(files,dict) and set(files)==set(EXECUTOR_FILES),"Manifesto de executor invalido")
+    for path,expected in files.items():
+        require(sha(expected) and digest(git_bytes(root,"show",revision+":"+path))==expected,"Executor alterado apos homologacao")
+    return row
+
 def cp2_act(root, request, revision):
     c=request["cp2"]; path=c["approval_reference"]
     require(re.fullmatch("historico/"+request["session"]+r"/cp3/aceites/[A-Za-z0-9_-]+\.json",path) is not None, "Referencia CP2 invalida")
@@ -190,6 +206,7 @@ class Proofs:
         row=immutable(self.root,request["expected_commit"],head,plan_path(request["session"]))
         count=index["count"] if index is not None and "count" in index else row["source_count"]
         rows=validate_plan(row,request,count=count,synthetic=self.synthetic)
+        if not self.synthetic: require(row["planner_sha256"]==validate_adoption(self.root,head)["planner_sha256"],"Planejador nao homologado")
         return row["review_positions"][str(request["lot"]["number"])] if scope_only else rows
     def authorize(self,request,head):
         require(self.actor==OWNER and self.event=="workflow_dispatch","Acionamento oficial do proprietario obrigatorio")
@@ -208,4 +225,5 @@ class Proofs:
         require(isinstance(expected_request_path,str) and re.fullmatch("historico/"+request["session"]+r"/pedidos-cp3/[A-Za-z0-9_-]+\.json",expected_request_path), "Caminho do pedido anterior invalido")
         req=json.loads(git_bytes(self.root,"show",row["recorded_commit"]+"^:"+expected_request_path))
         plan=read_act(self.root,current,plan_path(request["session"]))
+        if not self.synthetic: require(plan["planner_sha256"]==validate_adoption(self.root,current)["planner_sha256"],"Planejador nao homologado")
         return validate_technical(row,request,lot,root=self.root,revision=current,plan=plan,technical_request=req)

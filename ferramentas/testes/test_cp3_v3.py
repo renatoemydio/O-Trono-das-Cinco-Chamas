@@ -10,7 +10,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from cp3.validacao import CAMPAIGN, REPOSITORY
 from cp3.orquestrador import prepare
 from cp3_v3.provas import (VERSION, OWNER, COORDINATOR, Proofs, canonical, digest, plan_path, technical_path,
-                           validate_plan, validate_review, review_keys)
+                           validate_plan, validate_review, review_keys, validate_adoption, ADOPTION, EXECUTOR_FILES)
 from cp3_v3.consolidacao import validate_prepared, validate_final_approval, verify_review_ref, verify_workflow, WORKFLOW
 from operar_registro import semantic_request
 import test_registro_ids as fixtures
@@ -77,6 +77,19 @@ class V3GateTests(unittest.TestCase):
                 validate_review({**r,field:value},q,candidate="d"*40,base="c"*40,payload_sha="e"*64,plan_sha=p["plan_sha256"])
         for group in [{**r["groups"][0],"model":"Thinking"},{**r["groups"][0],"keys":["P:2"]},{**r["groups"][0],"keys":["P:1","P:1"]}]:
             with self.assertRaises(ValueError): validate_review({**r,"groups":[group]},q,candidate="d"*40,base="c"*40,payload_sha="e"*64,plan_sha=p["plan_sha256"])
+    def test_adoption_manifest_fails_closed(self):
+        f=fixtures.RegistryTests();f.setUp()
+        try:
+            f.start_history()
+            data={name:("fixture:"+name).encode() for name in EXECUTOR_FILES}
+            row=dict(kind="cp3-v3-model-adoption",version=VERSION,status="HOMOLOGADO",approved_by=OWNER,session_minimum=10,
+                     v2_unchanged=True,final_player_approval_required=True,model_approval_evidence_sha256="a"*64,
+                     planner_sha256="b"*64,planner_commit="c"*40,executor_files_sha256={p:digest(b) for p,b in data.items()})
+            fixtures.apply(f.root,{**data,ADOPTION:ri.dumps(row)});f.commit("synthetic adoption")
+            self.assertEqual(validate_adoption(f.root,"HEAD")["planner_sha256"],"b"*64)
+            fixtures.apply(f.root,{EXECUTOR_FILES[0]:b"changed"});f.commit("tampered executor")
+            with self.assertRaises(ValueError): validate_adoption(f.root,"HEAD")
+        finally:f.tearDown()
     def test_workflow_exact(self):
         run=run_make(12,"c"*40)
         self.assertTrue(verify_workflow(run,run_id=12,attempt=1,base="c"*40))
