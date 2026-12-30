@@ -1,0 +1,51 @@
+name: CP3 V3 - consolidacao tecnica
+on:
+  workflow_dispatch:
+    inputs:
+      request_path:
+        type: string
+        required: true
+      expected_head:
+        type: string
+        required: true
+      preparation_run:
+        type: string
+        required: true
+      preparation_attempt:
+        type: string
+        required: true
+      candidate:
+        type: string
+        required: true
+      review_commit:
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  consolidar:
+    if: github.ref == 'refs/heads/main' && github.actor == 'renatoemydio'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: cp3-preparacao
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      actions: read
+    env:
+      CP3_REQUEST: ${{ inputs.request_path }}
+      CP3_HEAD: ${{ inputs.expected_head }}
+      CP3_PREPARATION_RUN: ${{ inputs.preparation_run }}
+      CP3_PREPARATION_ATTEMPT: ${{ inputs.preparation_attempt }}
+      CP3_CANDIDATE: ${{ inputs.candidate }}
+      CP3_REVIEW_COMMIT: ${{ inputs.review_commit }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - run: python3 ferramentas/executor-workflow-cp3-v3.py consolidate

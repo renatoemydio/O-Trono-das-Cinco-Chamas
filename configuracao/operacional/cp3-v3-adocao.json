@@ -1,0 +1,36 @@
+{
+  "kind": "cp3-v3-model-adoption",
+  "version": "E05-CP3-V3",
+  "status": "HOMOLOGADO",
+  "approved_by": "renatoemydio",
+  "session_minimum": 10,
+  "v2_unchanged": true,
+  "final_player_approval_required": true,
+  "model_approval_evidence_sha256": "de66fbf217b98ab80f722ade1662c6352e67ae6e2fe67adcf60b6d1bba9a80cb",
+  "planner_commit": "fad72dd42083be0d06040d9e009670fbf9312192",
+  "planner_sha256": "155bcfb0e6a06910f11666a606ecaa52ac1555b3d6cdc529d789724cab9d0ffb",
+  "executor_candidate_commit": "40a94745da2256c9da286687cf5fd099046107bb",
+  "executor_files_sha256": {
+    "ferramentas/cp3_v3/__init__.py": "6563ec66b62e843b5b088480dead95347918c0a1c3ce062b7985f01da8fe0120",
+    "ferramentas/cp3_v3/provas.py": "8dd795768fd950c494f79a2ad624d57f2b6a8dab0fe8e6f38c9fde606281e9f1",
+    "ferramentas/cp3_v3/consolidacao.py": "1b45222511ab39bb54881eda1ec4165a9d8ce442075822ca8dd02fcfce90661f",
+    "ferramentas/executor-workflow-cp3-v3.py": "016d41d54ebb9bbf566b0ceaf7ee6faf206103ae8b4a257d7f139ba845d78ded",
+    ".github/workflows/cp3-v3-preparacao.yml": "432da84526073957302a1d4047cf0f5599980d8cdaf7779f1cd2e0f4de4463b1",
+    ".github/workflows/cp3-v3-consolidacao.yml": "d8a8f98f437ba055e527b9da32eb63f62921b28a63bc778d6b8aab3c58016816",
+    ".github/workflows/cp3-v3-aceite-final.yml": "5312c6cd44eaca41ac151acf5235cae62a6283eceb30b3910b80527aeea23b61"
+  },
+  "homologation": {
+    "ci_run": 52851662107,
+    "python_tests": 14,
+    "node_tests": 62,
+    "synthetic_chain_lots": 5,
+    "actual_instant_extractors": 2,
+    "actual_instant_reviewers": 1,
+    "synthetic_semantic_positions": 20,
+    "passed_positions": 20,
+    "mechanical_format_repairs": 20,
+    "real_session_migrated": false,
+    "production_effects_tested": false,
+    "first_real_execution_supervised": true
+  }
+}
