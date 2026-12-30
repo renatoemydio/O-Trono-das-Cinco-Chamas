@@ -1,0 +1,29 @@
+name: CP3 V3 - verificar aceite final
+on:
+  workflow_dispatch:
+    inputs:
+      request_path:
+        type: string
+        required: true
+      expected_head:
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && github.actor == 'renatoemydio'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CP3_REQUEST: ${{ inputs.request_path }}
+      CP3_HEAD: ${{ inputs.expected_head }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 ferramentas/executor-workflow-cp3-v3.py final-gate

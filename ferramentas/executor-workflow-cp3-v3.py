@@ -9,7 +9,7 @@ from cp3.contratos import ROOT
 from cp3.validacao import require, git, REPOSITORY
 from cp3.orquestrador import prepare
 from cp3_v3.provas import Proofs, OWNER, VERSION, session_allowed, sha, plan_path, validate_adoption
-from cp3_v3.consolidacao import validate_prepared, verify_review_ref, verify_workflow
+from cp3_v3.consolidacao import validate_prepared, verify_review_ref, verify_workflow, validate_final_approval
 
 def shell(*args):
     subprocess.check_call(args,cwd=ROOT)
@@ -97,7 +97,21 @@ def consolidate_main():
     require(remote()==seal,"Retorno incerto; conciliar pelo recibo, jamais repetir")
     print(json.dumps(dict(status="technical_verified",base=base,candidate=candidate,final=seal,receipt=technical["receipt_reference"],effects=False,player_final_approval=False)))
 
+def final_gate():
+    head=runtime()
+    import re
+    path=os.environ["CP3_REQUEST"]
+    require(re.fullmatch(r"historico/SES-[0-9]{6}/pedidos-cp3/[A-Za-z0-9_-]+\.json",path),"Pedido final invalido")
+    req=json.loads((ROOT/path).read_bytes());session=req["session"];session_allowed(session)
+    state=json.loads((ROOT/f"historico/{session}/cp3/controle-lotes.json").read_bytes())
+    ref=state["lots"][-1]["approval_reference"]
+    row=json.loads((ROOT/ref).read_bytes())
+    require(row["request_path"]==path and row["lot"]==req["lot"]["number"],"Pedido nao corresponde ao ultimo lote")
+    result=validate_final_approval(ROOT,req,f"historico/{session}/cp3/aceites/aceite-final-v3.json",revision=head)
+    require(result is True and remote()==head,"Gate final nao comprovado")
+    print(json.dumps(dict(status="final_player_approval_verified",session=session,head=head,effects=False,cp4_permitted=True)))
+
 if __name__=="__main__":
     command=sys.argv[1] if len(sys.argv)==2 else ""
-    require(command in ("prepare","publish","consolidate"),"Comando desconhecido")
-    {"prepare":prepare_main,"publish":publish_prepared,"consolidate":consolidate_main}[command]()
+    require(command in ("prepare","publish","consolidate","final-gate"),"Comando desconhecido")
+    {"prepare":prepare_main,"publish":publish_prepared,"consolidate":consolidate_main,"final-gate":final_gate}[command]()

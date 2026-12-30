@@ -104,7 +104,7 @@ def validate_plan(plan, request, *, count, synthetic=False):
 
 ADOPTION="configuracao/operacional/cp3-v3-adocao.json"
 EXECUTOR_FILES=("ferramentas/cp3_v3/__init__.py","ferramentas/cp3_v3/provas.py","ferramentas/cp3_v3/consolidacao.py",
-                "ferramentas/executor-workflow-cp3-v3.py",".github/workflows/cp3-v3-preparacao.yml",".github/workflows/cp3-v3-consolidacao.yml")
+                "ferramentas/executor-workflow-cp3-v3.py",".github/workflows/cp3-v3-preparacao.yml",".github/workflows/cp3-v3-consolidacao.yml",".github/workflows/cp3-v3-aceite-final.yml")
 def validate_adoption(root,revision):
     row=read_act(root,revision,ADOPTION)
     require(row.get("kind")=="cp3-v3-model-adoption" and row.get("version")==VERSION and row.get("status")=="HOMOLOGADO" and

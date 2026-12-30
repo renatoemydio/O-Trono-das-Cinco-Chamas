@@ -3,6 +3,7 @@ import copy
 import hashlib
 import json
 import shutil
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -169,9 +170,11 @@ class V3Integrated(unittest.TestCase):
                 self.assertEqual(len(technical["verification"]["emitted_codes"]),1 if n==1 else 0)
                 fixtures.apply(root,changes);f.commit("synthetic technical seal")
                 seal=f.request["expected_commit"];f.git("branch","-f","main",seal);f.git("checkout","main")
+                with self.assertRaises(ValueError): validate_prepared(root,out,base=base,candidate=cand,request_path=path,review_raw=rraw,workflow_run=run_make(n,base),run_id=n,attempt=1,synthetic=True)
                 if n<5:
                     with self.assertRaises(ValueError): validate_final_approval(root,req,f"historico/{SESSION}/cp3/aceites/aceite-final-v3.json",synthetic=True)
             finalref=f"historico/{SESSION}/cp3/aceites/aceite-final-v3.json"
+            with self.assertRaises((ValueError,subprocess.CalledProcessError)): validate_final_approval(root,req,finalref,synthetic=True)
             control=(root/f"historico/{SESSION}/cp3/controle-lotes.json").read_bytes()
             final=dict(kind="cp3-final-approval",version=VERSION,session=SESSION,campaign_id=CAMPAIGN,approved_by=OWNER,
                        plan_sha256=plan["plan_sha256"],control_sha256=digest(control),decision_evidence_sha256="9"*64,effects_authorized=False)
