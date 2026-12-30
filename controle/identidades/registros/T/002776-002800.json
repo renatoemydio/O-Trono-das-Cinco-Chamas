@@ -1,0 +1,719 @@
+{
+  "schema_version": "2.0",
+  "kind": "rpg.identity_shard",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "database_id": "rpg:identidades:1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "prefix": "T",
+  "start": 2776,
+  "end": 2800,
+  "records": [
+    {
+      "ordinal": 3410,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L548-L551",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L548-L551",
+        "Origem": "SES-000009 / cp1-01 / posição 29 / Jogador",
+        "Prova": "CP1 aprovado; linhas 548 a 551; SHA-256 c253dbc8a35bdaebcdd56dc3f424b15e977881e73eef502eac39f5286a21fb26",
+        "Código": "T-002776",
+        "Número": "2776"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002776.md",
+        "path": "controle/identidades/T-002776.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 29,
+        "role": "jogador",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 548,
+        "line_end": 551,
+        "byte_start": 28900,
+        "byte_end_exclusive": 29068,
+        "message_sha256": "c253dbc8a35bdaebcdd56dc3f424b15e977881e73eef502eac39f5286a21fb26",
+        "export_timestamp": "28/12/2026, 19:10:00",
+        "original_byte_start": 28900,
+        "original_byte_end_exclusive": 29068,
+        "original_message_sha256": "c253dbc8a35bdaebcdd56dc3f424b15e977881e73eef502eac39f5286a21fb26"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L548-L551",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L548-L551",
+            "Origem": "SES-000009 / cp1-01 / posição 29 / Jogador",
+            "Prova": "CP1 aprovado; linhas 548 a 551; SHA-256 c253dbc8a35bdaebcdd56dc3f424b15e977881e73eef502eac39f5286a21fb26",
+            "Código": "T-002776",
+            "Número": "2776"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3411,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L553-L564",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L553-L564",
+        "Origem": "SES-000009 / cp1-01 / posição 30 / Mestre",
+        "Prova": "CP1 aprovado; linhas 553 a 564; SHA-256 5de68ee290905924cfe356f55ee30e17328683e8e0718c63839da6d8cdf50cff",
+        "Código": "T-002777",
+        "Número": "2777"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002777.md",
+        "path": "controle/identidades/T-002777.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 30,
+        "role": "mestre",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 553,
+        "line_end": 564,
+        "byte_start": 29068,
+        "byte_end_exclusive": 29680,
+        "message_sha256": "5de68ee290905924cfe356f55ee30e17328683e8e0718c63839da6d8cdf50cff",
+        "export_timestamp": "28/12/2026, 19:10:06 · gpt-6-2-thinking-wm",
+        "original_byte_start": 29068,
+        "original_byte_end_exclusive": 29680,
+        "original_message_sha256": "5de68ee290905924cfe356f55ee30e17328683e8e0718c63839da6d8cdf50cff"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L553-L564",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L553-L564",
+            "Origem": "SES-000009 / cp1-01 / posição 30 / Mestre",
+            "Prova": "CP1 aprovado; linhas 553 a 564; SHA-256 5de68ee290905924cfe356f55ee30e17328683e8e0718c63839da6d8cdf50cff",
+            "Código": "T-002777",
+            "Número": "2777"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3412,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L566-L569",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L566-L569",
+        "Origem": "SES-000009 / cp1-01 / posição 31 / Jogador",
+        "Prova": "CP1 aprovado; linhas 566 a 569; SHA-256 0f708896e41f461aaf10580837e1c852fe26aa5816f682c37c7ddf5bf99b6a8b",
+        "Código": "T-002778",
+        "Número": "2778"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002778.md",
+        "path": "controle/identidades/T-002778.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 31,
+        "role": "jogador",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 566,
+        "line_end": 569,
+        "byte_start": 29680,
+        "byte_end_exclusive": 29726,
+        "message_sha256": "0f708896e41f461aaf10580837e1c852fe26aa5816f682c37c7ddf5bf99b6a8b",
+        "export_timestamp": "28/12/2026, 22:01:55",
+        "original_byte_start": 29680,
+        "original_byte_end_exclusive": 29726,
+        "original_message_sha256": "0f708896e41f461aaf10580837e1c852fe26aa5816f682c37c7ddf5bf99b6a8b"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L566-L569",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L566-L569",
+            "Origem": "SES-000009 / cp1-01 / posição 31 / Jogador",
+            "Prova": "CP1 aprovado; linhas 566 a 569; SHA-256 0f708896e41f461aaf10580837e1c852fe26aa5816f682c37c7ddf5bf99b6a8b",
+            "Código": "T-002778",
+            "Número": "2778"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3413,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L571-L594",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L571-L594",
+        "Origem": "SES-000009 / cp1-01 / posição 32 / Mestre",
+        "Prova": "CP1 aprovado; linhas 571 a 594; SHA-256 d756529aec345ced3718eaf37920a18eeb1e5c5ed5e3332880c4efa006fa68b7",
+        "Código": "T-002779",
+        "Número": "2779"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002779.md",
+        "path": "controle/identidades/T-002779.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 32,
+        "role": "mestre",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 571,
+        "line_end": 594,
+        "byte_start": 29726,
+        "byte_end_exclusive": 30962,
+        "message_sha256": "d756529aec345ced3718eaf37920a18eeb1e5c5ed5e3332880c4efa006fa68b7",
+        "export_timestamp": "28/12/2026, 22:02:02 · gpt-6-2-thinking-wm",
+        "original_byte_start": 29726,
+        "original_byte_end_exclusive": 30962,
+        "original_message_sha256": "d756529aec345ced3718eaf37920a18eeb1e5c5ed5e3332880c4efa006fa68b7"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L571-L594",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L571-L594",
+            "Origem": "SES-000009 / cp1-01 / posição 32 / Mestre",
+            "Prova": "CP1 aprovado; linhas 571 a 594; SHA-256 d756529aec345ced3718eaf37920a18eeb1e5c5ed5e3332880c4efa006fa68b7",
+            "Código": "T-002779",
+            "Número": "2779"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3414,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L596-L599",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L596-L599",
+        "Origem": "SES-000009 / cp1-01 / posição 33 / Jogador",
+        "Prova": "CP1 aprovado; linhas 596 a 599; SHA-256 4190cbbac961630f56700b0683c04c4d77887e31bd4fd29a76085bac1f3aac66",
+        "Código": "T-002780",
+        "Número": "2780"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002780.md",
+        "path": "controle/identidades/T-002780.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 33,
+        "role": "jogador",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 596,
+        "line_end": 599,
+        "byte_start": 30962,
+        "byte_end_exclusive": 31127,
+        "message_sha256": "4190cbbac961630f56700b0683c04c4d77887e31bd4fd29a76085bac1f3aac66",
+        "export_timestamp": "28/12/2026, 22:33:37",
+        "original_byte_start": 30962,
+        "original_byte_end_exclusive": 31127,
+        "original_message_sha256": "4190cbbac961630f56700b0683c04c4d77887e31bd4fd29a76085bac1f3aac66"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L596-L599",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L596-L599",
+            "Origem": "SES-000009 / cp1-01 / posição 33 / Jogador",
+            "Prova": "CP1 aprovado; linhas 596 a 599; SHA-256 4190cbbac961630f56700b0683c04c4d77887e31bd4fd29a76085bac1f3aac66",
+            "Código": "T-002780",
+            "Número": "2780"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3415,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L601-L626",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L601-L626",
+        "Origem": "SES-000009 / cp1-01 / posição 34 / Mestre",
+        "Prova": "CP1 aprovado; linhas 601 a 626; SHA-256 72176df0279c9e12ad8618246fd102127201b95ad880db5db9ef5689ce8ea5b9",
+        "Código": "T-002781",
+        "Número": "2781"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002781.md",
+        "path": "controle/identidades/T-002781.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 34,
+        "role": "mestre",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 601,
+        "line_end": 626,
+        "byte_start": 31127,
+        "byte_end_exclusive": 32035,
+        "message_sha256": "72176df0279c9e12ad8618246fd102127201b95ad880db5db9ef5689ce8ea5b9",
+        "export_timestamp": "28/12/2026, 22:34:09 · gpt-6-2-thinking-wm",
+        "original_byte_start": 31127,
+        "original_byte_end_exclusive": 32035,
+        "original_message_sha256": "72176df0279c9e12ad8618246fd102127201b95ad880db5db9ef5689ce8ea5b9"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L601-L626",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L601-L626",
+            "Origem": "SES-000009 / cp1-01 / posição 34 / Mestre",
+            "Prova": "CP1 aprovado; linhas 601 a 626; SHA-256 72176df0279c9e12ad8618246fd102127201b95ad880db5db9ef5689ce8ea5b9",
+            "Código": "T-002781",
+            "Número": "2781"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3416,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L628-L636",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L628-L636",
+        "Origem": "SES-000009 / cp1-01 / posição 35 / Jogador",
+        "Prova": "CP1 aprovado; linhas 628 a 636; SHA-256 61209c2fea30e56aa0ebd0e7b70037f049a7c14a099d560bfbf9e0f8e86b6018",
+        "Código": "T-002782",
+        "Número": "2782"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002782.md",
+        "path": "controle/identidades/T-002782.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 35,
+        "role": "jogador",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 628,
+        "line_end": 636,
+        "byte_start": 32035,
+        "byte_end_exclusive": 32528,
+        "message_sha256": "61209c2fea30e56aa0ebd0e7b70037f049a7c14a099d560bfbf9e0f8e86b6018",
+        "export_timestamp": "28/12/2026, 22:40:03",
+        "original_byte_start": 32035,
+        "original_byte_end_exclusive": 32528,
+        "original_message_sha256": "61209c2fea30e56aa0ebd0e7b70037f049a7c14a099d560bfbf9e0f8e86b6018"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L628-L636",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L628-L636",
+            "Origem": "SES-000009 / cp1-01 / posição 35 / Jogador",
+            "Prova": "CP1 aprovado; linhas 628 a 636; SHA-256 61209c2fea30e56aa0ebd0e7b70037f049a7c14a099d560bfbf9e0f8e86b6018",
+            "Código": "T-002782",
+            "Número": "2782"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3417,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L638-L683",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L638-L683",
+        "Origem": "SES-000009 / cp1-01 / posição 36 / Mestre",
+        "Prova": "CP1 aprovado; linhas 638 a 683; SHA-256 20591fb15b85b48d09e951083367fe0240ed23ef15e860ec5a3a072c43faf5f8",
+        "Código": "T-002783",
+        "Número": "2783"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002783.md",
+        "path": "controle/identidades/T-002783.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 36,
+        "role": "mestre",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 638,
+        "line_end": 683,
+        "byte_start": 32528,
+        "byte_end_exclusive": 36174,
+        "message_sha256": "20591fb15b85b48d09e951083367fe0240ed23ef15e860ec5a3a072c43faf5f8",
+        "export_timestamp": "28/12/2026, 22:40:35 · gpt-6-2-thinking-wm",
+        "original_byte_start": 32528,
+        "original_byte_end_exclusive": 36174,
+        "original_message_sha256": "20591fb15b85b48d09e951083367fe0240ed23ef15e860ec5a3a072c43faf5f8"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L638-L683",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L638-L683",
+            "Origem": "SES-000009 / cp1-01 / posição 36 / Mestre",
+            "Prova": "CP1 aprovado; linhas 638 a 683; SHA-256 20591fb15b85b48d09e951083367fe0240ed23ef15e860ec5a3a072c43faf5f8",
+            "Código": "T-002783",
+            "Número": "2783"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3418,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L685-L692",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L685-L692",
+        "Origem": "SES-000009 / cp1-01 / posição 37 / Jogador",
+        "Prova": "CP1 aprovado; linhas 685 a 692; SHA-256 aee6758290a90e9f98436d8da2eedae6781ca48f54e1bb7694b450986157c655",
+        "Código": "T-002784",
+        "Número": "2784"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002784.md",
+        "path": "controle/identidades/T-002784.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 37,
+        "role": "jogador",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 685,
+        "line_end": 692,
+        "byte_start": 36174,
+        "byte_end_exclusive": 36916,
+        "message_sha256": "aee6758290a90e9f98436d8da2eedae6781ca48f54e1bb7694b450986157c655",
+        "export_timestamp": "28/12/2026, 22:48:08",
+        "original_byte_start": 36174,
+        "original_byte_end_exclusive": 36916,
+        "original_message_sha256": "aee6758290a90e9f98436d8da2eedae6781ca48f54e1bb7694b450986157c655"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L685-L692",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L685-L692",
+            "Origem": "SES-000009 / cp1-01 / posição 37 / Jogador",
+            "Prova": "CP1 aprovado; linhas 685 a 692; SHA-256 aee6758290a90e9f98436d8da2eedae6781ca48f54e1bb7694b450986157c655",
+            "Código": "T-002784",
+            "Número": "2784"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3419,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L694-L779",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L694-L779",
+        "Origem": "SES-000009 / cp1-01 / posição 38 / Mestre",
+        "Prova": "CP1 aprovado; linhas 694 a 779; SHA-256 9d70e5dacab0ed57e8966fde27be0a44171e8588334028a0d48684d152553b1c",
+        "Código": "T-002785",
+        "Número": "2785"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002785.md",
+        "path": "controle/identidades/T-002785.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 38,
+        "role": "mestre",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 694,
+        "line_end": 779,
+        "byte_start": 36916,
+        "byte_end_exclusive": 42281,
+        "message_sha256": "9d70e5dacab0ed57e8966fde27be0a44171e8588334028a0d48684d152553b1c",
+        "export_timestamp": "28/12/2026, 22:48:37 · gpt-6-2-thinking-wm",
+        "original_byte_start": 36916,
+        "original_byte_end_exclusive": 42281,
+        "original_message_sha256": "9d70e5dacab0ed57e8966fde27be0a44171e8588334028a0d48684d152553b1c"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L694-L779",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L694-L779",
+            "Origem": "SES-000009 / cp1-01 / posição 38 / Mestre",
+            "Prova": "CP1 aprovado; linhas 694 a 779; SHA-256 9d70e5dacab0ed57e8966fde27be0a44171e8588334028a0d48684d152553b1c",
+            "Código": "T-002785",
+            "Número": "2785"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3420,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L781-L790",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L781-L790",
+        "Origem": "SES-000009 / cp1-01 / posição 39 / Jogador",
+        "Prova": "CP1 aprovado; linhas 781 a 790; SHA-256 9b026a8f7ce155fe3a2b0fc549c468052f34b9a04ae202c2ecd5bd949e6ab779",
+        "Código": "T-002786",
+        "Número": "2786"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002786.md",
+        "path": "controle/identidades/T-002786.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 39,
+        "role": "jogador",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 781,
+        "line_end": 790,
+        "byte_start": 42281,
+        "byte_end_exclusive": 42788,
+        "message_sha256": "9b026a8f7ce155fe3a2b0fc549c468052f34b9a04ae202c2ecd5bd949e6ab779",
+        "export_timestamp": "28/12/2026, 23:00:08",
+        "original_byte_start": 42281,
+        "original_byte_end_exclusive": 42788,
+        "original_message_sha256": "9b026a8f7ce155fe3a2b0fc549c468052f34b9a04ae202c2ecd5bd949e6ab779"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L781-L790",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L781-L790",
+            "Origem": "SES-000009 / cp1-01 / posição 39 / Jogador",
+            "Prova": "CP1 aprovado; linhas 781 a 790; SHA-256 9b026a8f7ce155fe3a2b0fc549c468052f34b9a04ae202c2ecd5bd949e6ab779",
+            "Código": "T-002786",
+            "Número": "2786"
+          }
+        }
+      ]
+    },
+    {
+      "ordinal": 3421,
+      "raw_values": null,
+      "properties": {
+        "Classe": "Mensagem",
+        "Estado": "Confirmado",
+        "Proprietário": "Histórico",
+        "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L792-L861",
+        "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L792-L861",
+        "Origem": "SES-000009 / cp1-01 / posição 40 / Mestre",
+        "Prova": "CP1 aprovado; linhas 792 a 861; SHA-256 1e436f3eb4abbce50827a6ca04ace97bbb83763ee471ec03a85cc5ba1507c186",
+        "Código": "T-002787",
+        "Número": "2787"
+      },
+      "property_values": {},
+      "record_page": {
+        "source_key": "git:controle/identidades/T-002787.md",
+        "path": "controle/identidades/T-002787.md"
+      },
+      "association": {
+        "session": "SES-000009",
+        "import_id": "cp1-01",
+        "position": 40,
+        "role": "mestre",
+        "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+        "line_start": 792,
+        "line_end": 861,
+        "byte_start": 42788,
+        "byte_end_exclusive": 46703,
+        "message_sha256": "1e436f3eb4abbce50827a6ca04ace97bbb83763ee471ec03a85cc5ba1507c186",
+        "export_timestamp": "28/12/2026, 23:00:38 · gpt-6-2-thinking-wm",
+        "original_byte_start": 42788,
+        "original_byte_end_exclusive": 46703,
+        "original_message_sha256": "1e436f3eb4abbce50827a6ca04ace97bbb83763ee471ec03a85cc5ba1507c186"
+      },
+      "source_property_representations_differ": false,
+      "resolved_references": [],
+      "source_origin": "github",
+      "operational_history": [
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000001-000040",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "933f7697bc2da5bc2479d754b79ebd148b00c535",
+          "before": null,
+          "after": {
+            "Classe": "Mensagem",
+            "Estado": "Confirmado",
+            "Proprietário": "Histórico",
+            "ID físico": "historico/SES-000009/transcricoes/cp1-01/original.md#L792-L861",
+            "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/431c0d62ca617723db3446704c4fe3d7d46271c9/historico/SES-000009/transcricoes/cp1-01/original.md#L792-L861",
+            "Origem": "SES-000009 / cp1-01 / posição 40 / Mestre",
+            "Prova": "CP1 aprovado; linhas 792 a 861; SHA-256 1e436f3eb4abbce50827a6ca04ace97bbb83763ee471ec03a85cc5ba1507c186",
+            "Código": "T-002787",
+            "Número": "2787"
+          }
+        }
+      ]
+    }
+  ]
+}
