@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "session": "SES-000009",
+  "lots": [
+    {
+      "number": 1,
+      "kind": "analysis",
+      "state": "pending_approval",
+      "dependencies": [],
+      "document": "historico/SES-000009/cp3/LOTE-01.md",
+      "receipt_reference": "controle/operacoes/recibos/6923b1471b16c25d80187128082eca9af1c2d4ae468f2442088e6bd9bb094da4.json",
+      "approval_reference": null,
+      "covered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "context": [
+        25,
+        26
+      ],
+      "occurrence_keys": [
+        "s9-b01-a01",
+        "s9-b01-a02",
+        "s9-b01-a03",
+        "s9-b01-a04",
+        "s9-b01-a05",
+        "s9-b01-a06",
+        "s9-b01-a07",
+        "s9-b01-a08",
+        "s9-b01-a09",
+        "s9-b01-a10",
+        "s9-b01-a11",
+        "s9-b01-a12",
+        "s9-b01-a13",
+        "s9-b01-a14",
+        "s9-b01-h01",
+        "s9-b01-p01",
+        "s9-b01-p02",
+        "s9-b01-r05"
+      ],
+      "effect_keys": [],
+      "candidates": [
+        {
+          "key": "s9-b01-ef01",
+          "status": "open",
+          "description": "Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora.",
+          "evidence": [
+            "T-002755",
+            "T-002756",
+            "T-002757"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b01-ef02",
+          "status": "open",
+          "description": "Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.",
+          "evidence": [
+            "T-002757",
+            "T-002758",
+            "T-002759",
+            "T-002760",
+            "T-002761"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b01-ef03",
+          "status": "open",
+          "description": "Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial.",
+          "evidence": [
+            "T-002755",
+            "T-002756",
+            "T-002759",
+            "T-002761",
+            "T-002766"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b01-inv01",
+          "status": "open",
+          "description": "Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes.",
+          "evidence": [
+            "T-002767",
+            "T-002769",
+            "T-002771"
+          ],
+          "resolution": null
+        }
+      ]
+    }
+  ]
+}
