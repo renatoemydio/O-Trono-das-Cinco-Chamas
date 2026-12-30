@@ -4714,3 +4714,10 @@ Próximo — XXXIII-SD: requisitos e parâmetros ficcionais.
 **ref-5709 — requisitos e parâmetros ficcionais.** Aventureiro PDF 88–90: conferida visualmente a impressão do numeral 15 no requisito de BBA (sem emenda silenciosa); três exigências de cinco graduações (15 ao todo) e dois talentos, correção da contagem provisória 5+5. Catálogo conserva confirmação textual, não estrutura BBA 15; 14 famílias de perícias, Conhecimento local não individualizado; d8, cinco níveis, BBA bom, Fortitude forte e 4+Int compatíveis. Nenhuma proficiência adicional concedida; cadastro vazio compatível. Somente diagnóstico de RPG; sem equivalência funcional ou ensaio.
 
 Próximo — reconciliação por cobertura, preservando XXXIII-SE como pendência de saldo nominal abstrato.
+
+
+### E1-02 • XXXIII-SE — Reconciliação do ponteiro de continuidade • 29/12/2026
+
+O saldo nominal de `ref-5709` anunciado no §XXXIII-SD foi individualizado na prova [COV-003](https://github.com/renatoemydio/Kanban-Gepeto/blob/main/boards/trono/KG-TR-FICHA25-001/evidencias/COV-003.json), blob `3af67c05ae949b5274facf070d420181b7d8256b`, fundamentada em B03-250/251, e relido no [COV-074](https://github.com/renatoemydio/Kanban-Gepeto/blob/main/boards/trono/KG-TR-FICHA25-001/evidencias/COV-074.json), blob `fc2f3df6082f75f6752ad502ba423b8713ecdbdf`: oito componentes da fonte, seis cadastrados; cinco chaves indexadas; N1/N2/N4 completos nominalmente, N3/N5 parciais. `COV-5709-P3-C2` e `COV-5709-P5-C2` já integram a matriz residual e não são duas novas chaves ou defeitos funcionais demonstrados. O controle ordinal e o requisito numérico de ingresso permanecem distintos; não repetir o recorte nem inferir efeito funcional.
+
+**Retomada:** ver §53 do [documento central](AUDITORIA-GERADOR-FICHAS-BLOCO-1-E-MOTOR-2026-12-22.md). E1-02 concluído no diagnóstico delimitado; próxima E1-03 após confirmação do estado vivo, nenhuma correção mecânica, gravação de ficha ou publicação funcional por este registro.
