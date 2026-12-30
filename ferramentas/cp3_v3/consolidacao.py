@@ -13,7 +13,7 @@ from cp3.controle import location
 from cp3.indice import validate_index
 from operar_registro import semantic_request
 from .provas import (VERSION, OWNER, COORDINATOR, Proofs, plan_path, review_path, technical_path,
-                     validate_plan, validate_review, verify_material, digest, sha, read_act, session_allowed)
+                     validate_plan, validate_review, verify_material, digest, sha, read_act, session_allowed, scope_rows)
 
 WORKFLOW = ".github/workflows/cp3-v3-preparacao.yml"
 
