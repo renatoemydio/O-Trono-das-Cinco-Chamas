@@ -963,11 +963,11 @@
       "ordinal": 13,
       "properties": {
         "Classe": "Mensagens",
-        "Conferência": "SES-000009/encerramento/cp2/posicoes-000081-000120; emissão documental conjunta, sem efeitos mecânicos.",
+        "Conferência": "SES-000009/encerramento/cp2/posicoes-000121-000143; emissão documental conjunta, sem efeitos mecânicos.",
         "Prefixo": "T",
-        "Próximo disponível": "2868",
+        "Próximo disponível": "2891",
         "Situação": "Livre",
-        "Último emitido": "2867"
+        "Último emitido": "2890"
       },
       "raw_values": null,
       "property_values": {},
@@ -1876,6 +1876,28 @@
             "Próximo disponível": "2868",
             "Situação": "Livre",
             "Último emitido": "2867"
+          }
+        },
+        {
+          "cause": "SES-000009/encerramento/cp2/posicoes-000121-000143",
+          "author": "Mestre",
+          "authorization": "Renato: aprovação CP1 e autorização CP2 em 30/12/2026 14h47 BRT; autorização explícita da publicação protegida em 15h04 BRT. AUTH-SES9-PUBLICACAO-PROTEGIDA-20261230-1504.",
+          "expected_commit": "59c6abf0d21f57325a97ddb81f41f324624fd209",
+          "before": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000009/encerramento/cp2/posicoes-000081-000120; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "2868",
+            "Situação": "Livre",
+            "Último emitido": "2867"
+          },
+          "after": {
+            "Classe": "Mensagens",
+            "Conferência": "SES-000009/encerramento/cp2/posicoes-000121-000143; emissão documental conjunta, sem efeitos mecânicos.",
+            "Prefixo": "T",
+            "Próximo disponível": "2891",
+            "Situação": "Livre",
+            "Último emitido": "2890"
           }
         }
       ]
