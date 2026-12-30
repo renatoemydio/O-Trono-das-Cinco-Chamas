@@ -1,0 +1,528 @@
+{
+  "schema_version": "1.0",
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000009",
+  "cause": "SES-000009-CP3-LOTE-02",
+  "author": "Mestre",
+  "authorization": {
+    "reference": "historico/SES-000009/cp3/aceites/lote-02-autorizacao.json",
+    "approved_by": "renatoemydio"
+  },
+  "expected_commit": "8a9eea5a8583e4bce726907cdf368beb3bf8612b",
+  "cp2": {
+    "approved_commit": "2617607151f2c06b970fe02178e63c5ec2248358",
+    "approval_reference": "historico/SES-000009/cp3/aceites/cp2.json",
+    "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+    "source_sha256": "b145fc70cc5ea5d93100b49762e829c7a35ea7d7a9394cf64c7132aa72079386",
+    "index_path": "historico/SES-000009/transcricoes/cp1-01/indice-cp2.json",
+    "index_sha256": "7f9cb67e354fe388fc5e386f3b57234b0774e1154f21765025283fdbeae1193f"
+  },
+  "lot": {
+    "number": 2,
+    "kind": "analysis",
+    "start": 25,
+    "end": 46,
+    "previous_approval": "historico/SES-000009/cp3/aceites/lote-01-aceite.json"
+  },
+  "coverage": [
+    {
+      "position": 25,
+      "t": "T-002772",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 26,
+      "t": "T-002773",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 27,
+      "t": "T-002774",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 28,
+      "t": "T-002775",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 29,
+      "t": "T-002776",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 30,
+      "t": "T-002777",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 31,
+      "t": "T-002778",
+      "disposition": "no_occurrence",
+      "reason": "Manifestação extrajogo, sem ocorrência ou candidato."
+    },
+    {
+      "position": 32,
+      "t": "T-002779",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 33,
+      "t": "T-002780",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 34,
+      "t": "T-002781",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 35,
+      "t": "T-002782",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 36,
+      "t": "T-002783",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 37,
+      "t": "T-002784",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 38,
+      "t": "T-002785",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 39,
+      "t": "T-002786",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 40,
+      "t": "T-002787",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 41,
+      "t": "T-002788",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 42,
+      "t": "T-002789",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 43,
+      "t": "T-002790",
+      "disposition": "candidate",
+      "reason": "Prova operacional visual; não é ocorrência ficcional."
+    },
+    {
+      "position": 44,
+      "t": "T-002791",
+      "disposition": "candidate",
+      "reason": "Prova operacional visual; não é ocorrência ficcional."
+    },
+    {
+      "position": 45,
+      "t": "T-002792",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    },
+    {
+      "position": 46,
+      "t": "T-002793",
+      "disposition": "occurrence",
+      "reason": "Ocorrência documental conciliada L04; T individual preservado."
+    }
+  ],
+  "occurrences": [
+    {
+      "key": "s9-b02-a01",
+      "title": "Sondagem comercial e transição",
+      "category": "intencao",
+      "epistemic_state": "declaração do jogador e continuidade narrada",
+      "agent": "Aelar",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Aelar determina esgotar a sondagem comercial e propõe seguir à taverna; visita à propriedade já combinada, sem novo negócio comprovado.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002772",
+        "T-002773"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a02",
+      "title": "Entrada na taverna",
+      "category": "fato",
+      "epistemic_state": "narrado pelo Mestre",
+      "agent": "Grupo",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Grupo passa à taverna; sondagem anterior não produziu nova identificação comercial conclusiva.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002773"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a03",
+      "title": "Diligência de informação",
+      "category": "fato",
+      "epistemic_state": "rolagem e resultado explícitos",
+      "agent": "Aelar",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Obter Informação: dado 20, modificador +7, total 27; CDs 10, 15 e 20 superadas. Duas horas desde o início das conversas na taverna, não duração da sondagem anterior.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002773",
+        "T-002774",
+        "T-002775"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a04",
+      "title": "Relatos de frete e circulação",
+      "category": "relato",
+      "epistemic_state": "relatos e percepções registrados; conteúdo não corroborado",
+      "agent": "Interlocutores da taverna",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Aelar ouve negociações de frete e relatos de práticas comerciais e depósitos; preço e identidades não plenamente comprovados, sem confirmação de receptação.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002775"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a05",
+      "title": "Escoltas",
+      "category": "relato",
+      "epistemic_state": "informações atribuídas aos interlocutores",
+      "agent": "Thorek e carroceiro",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Aelar consulta o grupo sobre escoltas; Par de Galhadas Pretas referido em Elturel e carroceiro recomenda procurar homens com cavalos no largo cedo. Nenhuma contratação.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002776",
+        "T-002777",
+        "T-002779"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a06",
+      "title": "Busca por Leosin",
+      "category": "relato",
+      "epistemic_state": "conhecimento anterior e diálogo corrente, sem nova indicação de localização",
+      "agent": "Aelar e interlocutores",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Nome de Leosin recuperado de conhecimento anterior; carroceiro não o reconhece e é informado da procura. Localização atual indeterminada.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002780",
+        "T-002781",
+        "T-002782"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a07",
+      "title": "Reunião de investigação",
+      "category": "fato",
+      "epistemic_state": "reunião narrada; hipóteses preservadas como tais",
+      "agent": "Grupo",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Aelar busca privacidade para avaliar pistas com o grupo; análise de circulação de mercadorias e testemunhas sem conclusão comprovada.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002782",
+        "T-002783"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a08",
+      "title": "Direção investigativa",
+      "category": "decisao",
+      "epistemic_state": "decisão declarada",
+      "agent": "Aelar",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Aelar prioriza seguir rastros e procedimentos de investigação da propriedade, sem confirmar refúgio dos saqueadores; providencia pouso para a noite.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002783",
+        "T-002784"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a09",
+      "title": "Hospedagem",
+      "category": "compromisso",
+      "epistemic_state": "obrigação registrada; nenhum débito mecânico",
+      "agent": "Grupo e taverneiro",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Dois quartos disponibilizados por 5 PP por pessoa, 2 PO no total para quatro; grifos excluídos. Conta ainda não paga ao fim do turno.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002784",
+        "T-002785"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a10",
+      "title": "Grifos no forte",
+      "category": "relato",
+      "epistemic_state": "relato de Tae",
+      "agent": "Tae",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Tae relata que os quatro grifos permanecerão no forte sob guarda e pediu aviso caso necessário, sem despesa adicional comprovada.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002785"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a11",
+      "title": "Quitação ficcional",
+      "category": "fato",
+      "epistemic_state": "execução narrativa comprovada; somente candidato mecânico",
+      "agent": "Aelar e taverneiro",
+      "time": "26 Nightal, 1372 CV; horário exato indeterminado",
+      "location": "Ninho Verde",
+      "description": "Aelar decide quitar a hospedagem; entrega duas moedas de ouro, taverneiro dá a conta por quitada. Mesmo pagamento da obrigação anterior, sem efeito aplicado.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002786",
+        "T-002787"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a12",
+      "title": "Acordo e repouso",
+      "category": "fato",
+      "epistemic_state": "narrado, duração exata indeterminada",
+      "agent": "Grupo",
+      "time": "26 a 27 Nightal, 1372 CV",
+      "location": "Ninho Verde",
+      "description": "Combinação coletiva para encontro ao amanhecer, repouso e transição para 27 Nightal de 1372 CV.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002786",
+        "T-002787"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a13",
+      "title": "Preparativos e ida ao forte",
+      "category": "fato",
+      "epistemic_state": "narrado, sem cobrança adicional comprovada",
+      "agent": "Grupo",
+      "time": "27 Nightal, 1372 CV; início da manhã",
+      "location": "Ninho Verde",
+      "description": "Preparativos matinais, convívio, desjejum de papa de aveia, pão e queijo, deslocamento dos quatro até o forte; Aureon junto às montarias.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002788",
+        "T-002789"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a14",
+      "title": "Orientação de Escobert",
+      "category": "relato",
+      "epistemic_state": "relato e avaliação de risco atribuídos",
+      "agent": "Escobert",
+      "time": "27 Nightal, 1372 CV; início da manhã",
+      "location": "Pátio do forte",
+      "description": "Escobert mostra desenho, indica propriedade vinculada ao último aviso de saque conhecido pelo forte e oferece acompanhamento ou orientação; risco de expor ligação com forte é prospectivo.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002789"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a15",
+      "title": "Escolha de deslocamento",
+      "category": "decisao",
+      "epistemic_state": "decisão e deslocamento à muralha narrado",
+      "agent": "Aelar",
+      "time": "27 Nightal, 1372 CV; início da manhã",
+      "location": "Forte",
+      "description": "Aelar decide que apenas os quatro seguirão e consulta sobre outra estalagem; acompanha Escobert para obter orientação, sem reserva nova.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002792",
+        "T-002793"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a16",
+      "title": "Recomendação e roteiro",
+      "category": "relato",
+      "epistemic_state": "relatos e estimativa atribuídos",
+      "agent": "Escobert",
+      "time": "27 Nightal, 1372 CV; início da manhã",
+      "location": "Muralha oeste do forte",
+      "description": "Escobert recomenda a Espiga de Ouro, quartos dos fundos e trajeto pelo moinho, bifurcação e cercas; identifica telhados e entrada atrás da lomba, estima meia hora e alerta sobre pouso dos grifos. Orientações, não chegada ao local.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002793"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    },
+    {
+      "key": "s9-b02-a17",
+      "title": "Observação da muralha",
+      "category": "percepcao",
+      "epistemic_state": "percepção explicitamente narrada",
+      "agent": "Aelar",
+      "time": "27 Nightal, 1372 CV; início da manhã",
+      "location": "Muralha oeste do forte",
+      "description": "Aelar observa moinho, carroça de lona que passa à bifurcação e desaparece atrás da elevação; dois telhados parcialmente visíveis, restante oculto. Nenhuma inspeção no local.",
+      "cause": "SES-000009-CP3-LOTE-02",
+      "evidence": [
+        "T-002793"
+      ],
+      "destination": "Histórico",
+      "effect_key": null
+    }
+  ],
+  "candidates": [
+    {
+      "key": "s9-b01-ef01",
+      "status": "open",
+      "description": "Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.",
+      "evidence": [
+        "T-002755",
+        "T-002756",
+        "T-002757",
+        "T-002785"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s9-b01-ef02",
+      "status": "open",
+      "description": "Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.",
+      "evidence": [
+        "T-002757",
+        "T-002758",
+        "T-002759",
+        "T-002760",
+        "T-002761"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s9-b01-ef03",
+      "status": "open",
+      "description": "Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.",
+      "evidence": [
+        "T-002755",
+        "T-002756",
+        "T-002759",
+        "T-002761",
+        "T-002766",
+        "T-002785"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s9-b01-inv01",
+      "status": "open",
+      "description": "Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção.",
+      "evidence": [
+        "T-002767",
+        "T-002769",
+        "T-002771",
+        "T-002775",
+        "T-002779",
+        "T-002783",
+        "T-002789",
+        "T-002793"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s9-b02-ef01",
+      "status": "open",
+      "description": "Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.",
+      "evidence": [
+        "T-002785",
+        "T-002786",
+        "T-002787"
+      ],
+      "resolution": null
+    },
+    {
+      "key": "s9-b02-vis01",
+      "status": "open",
+      "description": "Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos.",
+      "evidence": [
+        "T-002790",
+        "T-002791",
+        "T-002793"
+      ],
+      "resolution": null
+    }
+  ]
+}
