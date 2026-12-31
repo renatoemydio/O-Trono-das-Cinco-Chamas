@@ -446,3 +446,10 @@ Na manhã de 27 Nightal, Escobert orientou os quatro na muralha oeste para a pro
 Berena e seu irmão Deren tiveram contato com o grupo na propriedade, compartilharam relatos e mostraram vestígios; o Deren local demonstrou posteriormente a Thorek a passagem da cerca (I-000593–601). Eles não viram os autores do saque. Não lhes atribuir conhecimento do confronto posterior nem fundir Deren com outros referentes do elenco. O ruivo na ravina é interlocutor local identificado por descrição e seu relato de contratação, não mandante demonstrado; manter os demais por papel local, sem novo ID (I-000624–626). O grupo observou diligências em momentos diversos e recebeu comunicações; os companheiros chegaram à ravina após a rendição (I-000627–635), não conhecem por inferência todo o reconhecimento de Aelar.
 
 Não há comunicação comprovada do resultado a Nighthill, Khelben, Leosin ou aos demais agentes ausentes. Nenhum vínculo, ficha de agente, geografia ou estado autônomo alterado. Os resultados locais estão em [P02](../aventuras/primarias/P02.md), sem reproduzir a narração aqui.
+
+
+## CP11 · continuidade situada até 27 de Nightal de 1372 CV
+
+O [registro de continuidade de P02](../aventuras/primarias/P02.md#cp11--revisão-temporal-da-sessão-09--27-de-nightal-de-1372-cv) é o proprietário da decisão autônoma limitada de Escobert. Não atribuí-la ao conhecimento do grupo ou de agentes ausentes; não há transmissão de instrução, relatório, aviso ou resultado demonstrada por esse ato.
+
+A incumbência de Marda permanece ativa: procurar parentes dos dois mortos preservando separadas as anotações e os sinais de carga já cotejados com Oren. O exame do intervalo não individualiza os mortos, não encontra fonte nova corroborada, não prova visita ou entrevista específica e não resolve reconhecimento familiar, sepultura, transferência ou culpa. Rahm conserva o alcance anterior de seus apontamentos, sem ciência inferida do combate ou da finalidade da carga. A busca independente continua sem inventar diligência, notícia ou ausência universal de parentes.
