@@ -413,6 +413,173 @@
           "resolution": null
         }
       ]
+    },
+    {
+      "number": 4,
+      "kind": "analysis",
+      "state": "pending_approval",
+      "dependencies": [
+        1,
+        2,
+        3
+      ],
+      "document": "historico/SES-000009/cp3/LOTE-04.md",
+      "receipt_reference": "controle/operacoes/recibos/12dc8a3e68beebd49ac778725ba23a8dee40a776dbc1ad23ee4ef5bd3860c693.json",
+      "approval_reference": null,
+      "covered": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "context": [],
+      "occurrence_keys": [
+        "s9-b04-a01",
+        "s9-b04-a02",
+        "s9-b04-a03",
+        "s9-b04-a04",
+        "s9-b04-a05",
+        "s9-b04-a06",
+        "s9-b04-a07",
+        "s9-b04-a08",
+        "s9-b04-a09"
+      ],
+      "effect_keys": [],
+      "candidates": [
+        {
+          "key": "s9-b01-ef01",
+          "status": "open",
+          "description": "Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.",
+          "evidence": [
+            "T-002755",
+            "T-002756",
+            "T-002757",
+            "T-002785"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b01-ef02",
+          "status": "open",
+          "description": "Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.",
+          "evidence": [
+            "T-002757",
+            "T-002758",
+            "T-002759",
+            "T-002760",
+            "T-002761"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b01-ef03",
+          "status": "open",
+          "description": "Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.",
+          "evidence": [
+            "T-002755",
+            "T-002756",
+            "T-002759",
+            "T-002761",
+            "T-002766",
+            "T-002785"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b01-inv01",
+          "status": "open",
+          "description": "Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção. Propriedade inspecionada; depoimentos Berena/Deren, trilha a pé de ao menos quatro rumo SE documentados. Autoria, origem exata da carga, destino e eventual cúmplice indeterminados. Última marca confirmada após bifurcação, Aelar no alto avista riacho. Rastro confirmado até lajes e dentro da ravina; quatro caminharam, indicativos de transferência de volume junto à rampa. No acampamento quatro homens e oito kobolds, mas não é possível identificar donos das quatro botas. Relato de recolher queda dos carros e pagamento após conferência no acampamento, saco metal sonoro e taça amassada relatada; origem da carga, autoria, destino e identidade contratante não provados. Ruivo liderança sobre carga observada, liderança geral apenas hipótese.",
+          "evidence": [
+            "T-002767",
+            "T-002769",
+            "T-002771",
+            "T-002775",
+            "T-002779",
+            "T-002783",
+            "T-002789",
+            "T-002793",
+            "T-002811",
+            "T-002813",
+            "T-002815",
+            "T-002817",
+            "T-002823",
+            "T-002825",
+            "T-002829",
+            "T-002831",
+            "T-002833",
+            "T-002835",
+            "T-002837",
+            "T-002839",
+            "T-002841",
+            "T-002853",
+            "T-002855",
+            "T-002857"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b02-ef01",
+          "status": "open",
+          "description": "Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.",
+          "evidence": [
+            "T-002785",
+            "T-002786",
+            "T-002787"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b02-vis01",
+          "status": "open",
+          "description": "Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos. Preservar quatro ilustrações anteriores; novas plantas/croqui reportados sem validação de persistência ou Atlas. Referenciados Percurso-v02, mapa situacional PNG/PDF Ravina-v01 e duas imagens, segunda reportada final com quatro humanos/oito kobolds. Não confirmados persistência, conteúdo em pixels ou Atlas; não implicam tempo ficcional adicional.",
+          "evidence": [
+            "T-002790",
+            "T-002791",
+            "T-002793",
+            "T-002815",
+            "T-002833",
+            "T-002814",
+            "T-002832",
+            "T-002838",
+            "T-002839",
+            "T-002842",
+            "T-002843",
+            "T-002844",
+            "T-002845"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b04-ef01",
+          "status": "open",
+          "description": "Narrativa T-002847 identifica Gema da Visão (jogador chamou Gema da Verdade em T-002846) e registra exatamente uma rodada de uso na inspeção; não duplicar nem aplicar baixa de ficha. Reconciliação mecânica requer confronto de ficha/uso eventual na etapa própria.",
+          "evidence": [
+            "T-002846",
+            "T-002847"
+          ],
+          "resolution": null
+        }
+      ]
     }
   ]
 }
