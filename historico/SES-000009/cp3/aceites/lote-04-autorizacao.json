@@ -1,0 +1,67 @@
+{
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000009",
+  "kind": "cp3-lot-authorization",
+  "approved_by": "renatoemydio",
+  "lot": {
+    "number": 4,
+    "kind": "analysis",
+    "start": 87,
+    "end": 110,
+    "previous_approval": "historico/SES-000009/cp3/aceites/lote-03-aceite.json"
+  },
+  "cause": "SES-000009-CP3-LOTE-04",
+  "cp2": {
+    "approved_commit": "2617607151f2c06b970fe02178e63c5ec2248358",
+    "approval_reference": "historico/SES-000009/cp3/aceites/cp2.json",
+    "source_path": "historico/SES-000009/transcricoes/cp1-01/original.md",
+    "source_sha256": "b145fc70cc5ea5d93100b49762e829c7a35ea7d7a9394cf64c7132aa72079386",
+    "index_path": "historico/SES-000009/transcricoes/cp1-01/indice-cp2.json",
+    "index_sha256": "7f9cb67e354fe388fc5e386f3b57234b0774e1154f21765025283fdbeae1193f"
+  },
+  "plan": [
+    [
+      "analysis",
+      1,
+      24
+    ],
+    [
+      "analysis",
+      25,
+      46
+    ],
+    [
+      "analysis",
+      47,
+      86
+    ],
+    [
+      "analysis",
+      87,
+      110
+    ],
+    [
+      "analysis",
+      111,
+      143
+    ],
+    [
+      "causal_reconciliation",
+      null,
+      null
+    ],
+    [
+      "identity_audit",
+      null,
+      null
+    ],
+    [
+      "consolidation",
+      null,
+      null
+    ]
+  ],
+  "review_positions": [],
+  "origin": "Autorizaçao de Renato em 30/12/2026 às 17h50 BRT para preparação técnica dos cinco macrolotes; lote 04 restrito à análise 87–110, sem consolidação, CP4, aplicação de efeitos ou avanço temporal. Aceite lote 03 registrado separadamente. Registro documental pelo coordenador, não assinatura Git do jogador.",
+  "authority_ref": "AUTH-SES9-CP3-PREPARACAO-5-20261230-1750"
+}
