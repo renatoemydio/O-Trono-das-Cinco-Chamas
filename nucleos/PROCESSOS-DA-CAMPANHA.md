@@ -400,3 +400,17 @@ A reserva de Elsbeth não é tesouraria do templo. A guarda local de Marda não 
 **Estado do processo no corte:** canal de contato com a autoridade local aberto; autorização para conversas discretas concedida; diligências e meios de alerta ainda pendentes. A1 não foi acionada, A2 não foi acessada e A3 não foi localizada. Não houve ordem de ataque, concentração, retirada, captura, evacuação ou mudança de guarda comprovada. Preservar a iniciativa autônoma de Mondath, Leosin, Nighthill e Escobert; não atualizar seus movimentos ou relógios sem CP11 autorizado e fonte causal.
 
 A sequência futura declarada por Aelar para teletransportar-se a Iversham, negociar bens e retornar não ocorreu no corte. Não criar processo de venda, transporte, comunicação ou gasto por essa intenção. Não reiniciar ou associar os processos anteriores de S11/Boareskyr a esta frente sem prova própria. Não inferir que a chegada da companhia sincronize a crise, convoque antagonistas ou altere o estado de outros agentes.
+
+
+## Sessão 09 · A1–A3 / Ninho Verde · avanço jogado da investigação
+
+[CP6 — consequências comprovadas](../historico/SES-000009/cp6/CP6-01-MATRIZ-CONSEQUENCIAS.md) · [P02](../aventuras/primarias/P02.md) · [conhecimento situado](../atlas/ELENCOS-E-IMPLANTACOES.md).
+
+| Processo | Delta jogado e condição remanescente |
+|---|---|
+| A1–A3 · investigação local | O canal com autoridade de SES8 possibilitou diligência comercial, orientação de Escobert e visita à propriedade. Inspeção/rastreamento levaram a uma ravina onde um grupo local foi neutralizado; quatro homens e um kobold consciente estão rendidos, três kobolds inconscientes estáveis e quatro mortos. Resultado primário em P02 (I-000562–635). Não estabelecer por isso ataque geral A1, localização editorial A2 ou A3, captura definitiva, posse dos bens, ligação dos rastros aos quatro homens ou conclusão da investigação. |
+| Informações, responsáveis e destino | Relatos de frete, depósitos e contratação; situação material da carga e feridos observada. Origem/destino, mandante e vínculo com os saques não provados. Interrogação, custódia, curas adicionais, transporte e comunicação do resultado dependem de atos futuros. |
+| Nighthill/Escobert e avisos | Orientação à propriedade efetivamente dada por Escobert: cumprimento parcial do compromisso de SES8. Nenhuma prova de rede instalada, guarda instruída, aviso enviado ao governador ou novo relatório recebido. |
+| Leosin · investigação independente | Continuou não localizado pelo grupo; nenhuma mensagem/encontro confirmado. Preservar sua iniciativa anterior sem colocá-lo na ravina ou na vila. |
+
+Nenhum processo autônomo, força, prazo ou relógio foi avançado. Manter os marcos anteriormente arbitrados de A1–A3/Mondath/Leosin; não disparar ataque, retirada, evacuação, recrutamento ou mudança de guarda pela ação do grupo. CP11 permanece futuro e depende de CP10 efetivo e autorização própria, sem repetir consequências jogadas.

@@ -435,3 +435,14 @@ O grupo saiu da audiência ao pátio com Escobert. Nenhuma entrevista comercial,
 ## CP11 · continuidade local após 23 Nightal de 1372 CV
 
 Marda manteve a procura pelos parentes dos dois mortos e a conservação separada dos apontamentos. A conferência anterior com Oren identificou a coluna de sinais de carga, não a identidade dos corpos. Até o corte de 26 Nightal não surgiu identificação nominal corroborada, reconhecimento familiar, sepultura definitiva, transmissão à cidade ou decisão de culpa. A busca permanece ativa; a ausência de identificação neste corte não demonstra inexistência de parentes. Rahm conserva os dois apontamentos separados e não recebeu notícia do fim do contratante; seu conhecimento do carregamento não equivale a ter visto a luta ou o transporte mágico. Nenhum endereço do Solar, destino dos corpos ou conhecimento do combate é inferido.
+
+
+## Sessão 09 · Ninho Verde · conhecimento situado e orientação
+
+[Consequências CP6](../historico/SES-000009/cp6/CP6-01-MATRIZ-CONSEQUENCIAS.md).
+
+Na manhã de 27 Nightal, Escobert orientou os quatro na muralha oeste para a propriedade do último aviso de saque: moinho, bifurcação e lomba; advertiu sobre a visibilidade dos grifos (I-000582–585, T-002788–793). Cumpriu a indicação do caminho prometida na sessão anterior, não se demonstra a emissão de instruções à guarda, rede de avisos ou mensagem. Não recebeu por isso o resultado da investigação e do confronto.
+
+Berena e seu irmão Deren tiveram contato com o grupo na propriedade, compartilharam relatos e mostraram vestígios; o Deren local demonstrou posteriormente a Thorek a passagem da cerca (I-000593–601). Eles não viram os autores do saque. Não lhes atribuir conhecimento do confronto posterior nem fundir Deren com outros referentes do elenco. O ruivo na ravina é interlocutor local identificado por descrição e seu relato de contratação, não mandante demonstrado; manter os demais por papel local, sem novo ID (I-000624–626). O grupo observou diligências em momentos diversos e recebeu comunicações; os companheiros chegaram à ravina após a rendição (I-000627–635), não conhecem por inferência todo o reconhecimento de Aelar.
+
+Não há comunicação comprovada do resultado a Nighthill, Khelben, Leosin ou aos demais agentes ausentes. Nenhum vínculo, ficha de agente, geografia ou estado autônomo alterado. Os resultados locais estão em [P02](../aventuras/primarias/P02.md), sem reproduzir a narração aqui.
