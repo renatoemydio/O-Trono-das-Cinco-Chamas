@@ -1,0 +1,563 @@
+{
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000009",
+  "kind": "cp3-lot-approval",
+  "approved_by": "renatoemydio",
+  "lot": 5,
+  "receipt_reference": "controle/operacoes/recibos/5b25f9ea9e104b27d7a8858b2b2227968940c026cc3f8c050f1964697cb0d3fe.json",
+  "recorded_commit": "7babf3fd6d522f15c94e0ae2fcc2f9930047a0e1",
+  "origin": "Aceite expresso de Renato em 30/12/2026 22h56 BRT das 23 ocorrencias documentais, 33 posicoes e onze pendencias; somente consolidacao documental, sem efeitos.",
+  "transaction_payload": {
+    "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+    "cause": "SES-000009-CP3-LOTE-05",
+    "author": "Mestre",
+    "authorization": "historico/SES-000009/cp3/aceites/lote-05-autorizacao.json",
+    "expected_commit": "bdfdd97a78c8a6d8bf10608c3077ddf0afa065af",
+    "actions": [
+      {
+        "kind": "identity-create",
+        "prefix": "I",
+        "expected_next": 613,
+        "expected_queue_sha256": "7c435c47bbfc98c8ee83669ed982b7da59ecbeb12036cba82e85fce01ac0bdaf",
+        "queue_page_expected_sha256": "5cc4dbe0fb9d3cdf3b0e113cde25c38ddff2b308f12921b8323a374297e413e1",
+        "records": [
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-dd53dfe665da1fc0d149eddc7431975073ad711cf70cb4600886389ec1fcb0eb",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-dd53dfe665da1fc0d149eddc7431975073ad711cf70cb4600886389ec1fcb0eb",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002858, T-002859"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a01",
+              "category": "decisao",
+              "effect_key": null,
+              "evidence": [
+                "T-002858",
+                "T-002859"
+              ]
+            },
+            "page_content": "# Intencao de duas salvas e arbitragem\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-dd53dfe665da1fc0d149eddc7431975073ad711cf70cb4600886389ec1fcb0eb)\n\n**Categoria:** decisao\n\n**Estado epistêmico:** decisao/arbitragem narrada, proposta distinguida de execucao\n\n**Mensagens de origem:** [T-002858](T-002858.md), [T-002859](T-002859.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-3808aa07a984e88bba3dddf6dde9b06e571da257dddb748ed4265f634f101a8a",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-3808aa07a984e88bba3dddf6dde9b06e571da257dddb748ed4265f634f101a8a",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002861"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a02",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002861"
+              ]
+            },
+            "page_content": "# Primeira salva de misseis, surpresa\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-3808aa07a984e88bba3dddf6dde9b06e571da257dddb748ed4265f634f101a8a)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002861](T-002861.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-5d37df44b4e1ddc2b0bc914cf37d2f61c1865af0addb7cbb66dff262937e894c",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-5d37df44b4e1ddc2b0bc914cf37d2f61c1865af0addb7cbb66dff262937e894c",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002861, T-002862, T-002863, T-002865"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a03",
+              "category": "decisao",
+              "effect_key": null,
+              "evidence": [
+                "T-002861",
+                "T-002862",
+                "T-002863",
+                "T-002865"
+              ]
+            },
+            "page_content": "# Definicao corrigida dos alvos da segunda salva\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-5d37df44b4e1ddc2b0bc914cf37d2f61c1865af0addb7cbb66dff262937e894c)\n\n**Categoria:** decisao\n\n**Estado epistêmico:** decisao/arbitragem narrada, proposta distinguida de execucao\n\n**Mensagens de origem:** [T-002861](T-002861.md), [T-002862](T-002862.md), [T-002863](T-002863.md), [T-002865](T-002865.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-021d6b6703cbf4915d1951bd267826c97d8f59aaa1da6581d4c437a2d3878e49",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-021d6b6703cbf4915d1951bd267826c97d8f59aaa1da6581d4c437a2d3878e49",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002866"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a04",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002866"
+              ]
+            },
+            "page_content": "# Segunda salva apenas nos kobolds\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-021d6b6703cbf4915d1951bd267826c97d8f59aaa1da6581d4c437a2d3878e49)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002866](T-002866.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-39ec0c45443bb9b022d32c387e81a8a6f398c993d84bfe3ce71061bd1cec658f",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-39ec0c45443bb9b022d32c387e81a8a6f398c993d84bfe3ce71061bd1cec658f",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002868"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a05",
+              "category": "percepcao",
+              "effect_key": null,
+              "evidence": [
+                "T-002868"
+              ]
+            },
+            "page_content": "# Situacao do quarto humano esclarecida\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-39ec0c45443bb9b022d32c387e81a8a6f398c993d84bfe3ce71061bd1cec658f)\n\n**Categoria:** percepcao\n\n**Estado epistêmico:** observacao narrativa com limite de fonte\n\n**Mensagens de origem:** [T-002868](T-002868.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-bd14d4c7b274000a9f37bb4ca9897d5f522bd76352a5c008661d1fba398187e1",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-bd14d4c7b274000a9f37bb4ca9897d5f522bd76352a5c008661d1fba398187e1",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002869, T-002870, T-002871"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a06",
+              "category": "decisao",
+              "effect_key": null,
+              "evidence": [
+                "T-002869",
+                "T-002870",
+                "T-002871"
+              ]
+            },
+            "page_content": "# Terceira salva declarada e dados\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-bd14d4c7b274000a9f37bb4ca9897d5f522bd76352a5c008661d1fba398187e1)\n\n**Categoria:** decisao\n\n**Estado epistêmico:** decisao/arbitragem narrada, proposta distinguida de execucao\n\n**Mensagens de origem:** [T-002869](T-002869.md), [T-002870](T-002870.md), [T-002871](T-002871.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-5d84888807c202e7d4fdc1487267708530969273f8cfc6278856d723e549c04e",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-5d84888807c202e7d4fdc1487267708530969273f8cfc6278856d723e549c04e",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002872"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a07",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002872"
+              ]
+            },
+            "page_content": "# Terceira salva e estado dos atingidos\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-5d84888807c202e7d4fdc1487267708530969273f8cfc6278856d723e549c04e)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002872](T-002872.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-0e3a7ab903131762b5bcbb82ff5db2c811a2af423957a5f2d4365b84c05417ad",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-0e3a7ab903131762b5bcbb82ff5db2c811a2af423957a5f2d4365b84c05417ad",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002872"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a08",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002872"
+              ]
+            },
+            "page_content": "# Rendicao efetivada e nove caidos\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-0e3a7ab903131762b5bcbb82ff5db2c811a2af423957a5f2d4365b84c05417ad)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002872](T-002872.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-f988cfd740ea1be93316dab0afec0c3d015ee4364f5ea669070add528d76e4c9",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-f988cfd740ea1be93316dab0afec0c3d015ee4364f5ea669070add528d76e4c9",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002873, T-002874, T-002875"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a09",
+              "category": "decisao",
+              "effect_key": null,
+              "evidence": [
+                "T-002873",
+                "T-002874",
+                "T-002875"
+              ]
+            },
+            "page_content": "# Troca de cajados e prova de ativacao\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-f988cfd740ea1be93316dab0afec0c3d015ee4364f5ea669070add528d76e4c9)\n\n**Categoria:** decisao\n\n**Estado epistêmico:** decisao/arbitragem narrada, proposta distinguida de execucao\n\n**Mensagens de origem:** [T-002873](T-002873.md), [T-002874](T-002874.md), [T-002875](T-002875.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-53948fe03619697e1c73bfe02e67cf6699a61bd696bee68c6e0da85fe49f47ec",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-53948fe03619697e1c73bfe02e67cf6699a61bd696bee68c6e0da85fe49f47ec",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002876"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a10",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002876"
+              ]
+            },
+            "page_content": "# Cura efetiva do homem de cabelos negros e rendicao\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-53948fe03619697e1c73bfe02e67cf6699a61bd696bee68c6e0da85fe49f47ec)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002876](T-002876.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-f1b2caf1365485bdb24bf4ac54b06c7033e0a0b1213d7d680f25e126f858ddc1",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-f1b2caf1365485bdb24bf4ac54b06c7033e0a0b1213d7d680f25e126f858ddc1",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002876"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a11",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002876"
+              ]
+            },
+            "page_content": "# Terceira rodada e divergencia de caidos\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-f1b2caf1365485bdb24bf4ac54b06c7033e0a0b1213d7d680f25e126f858ddc1)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002876](T-002876.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-68bdf778fe9afb5a98bc43acb617fa5eac2ae92eaa13fe8c579acd6cb07db419",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-68bdf778fe9afb5a98bc43acb617fa5eac2ae92eaa13fe8c579acd6cb07db419",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002877, T-002878"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a12",
+              "category": "percepcao",
+              "effect_key": null,
+              "evidence": [
+                "T-002877",
+                "T-002878"
+              ]
+            },
+            "page_content": "# Inspecao breve e identificacao do responsável\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-68bdf778fe9afb5a98bc43acb617fa5eac2ae92eaa13fe8c579acd6cb07db419)\n\n**Categoria:** percepcao\n\n**Estado epistêmico:** observacao narrativa com limite de fonte\n\n**Mensagens de origem:** [T-002877](T-002877.md), [T-002878](T-002878.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-d44b654d210d103c95af59a1938aafdf4f61d43fc2c80aebcb785a0842dc779e",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-d44b654d210d103c95af59a1938aafdf4f61d43fc2c80aebcb785a0842dc779e",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002878"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a13",
+              "category": "relato",
+              "effect_key": null,
+              "evidence": [
+                "T-002878"
+              ]
+            },
+            "page_content": "# Responsabilidade alegada pela carga e pedido de socorro\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-d44b654d210d103c95af59a1938aafdf4f61d43fc2c80aebcb785a0842dc779e)\n\n**Categoria:** relato\n\n**Estado epistêmico:** relato/testemunho atribuido; autoria nao comprovada\n\n**Mensagens de origem:** [T-002878](T-002878.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-f60392e22601f8b920a765ff7a06fc3892b88f9b75079959783c4972491ef3da",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-f60392e22601f8b920a765ff7a06fc3892b88f9b75079959783c4972491ef3da",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002879, T-002880"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a14",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002879",
+                "T-002880"
+              ]
+            },
+            "page_content": "# Primeira tentativa de estancar sangria\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-f60392e22601f8b920a765ff7a06fc3892b88f9b75079959783c4972491ef3da)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002879](T-002879.md), [T-002880](T-002880.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-b5ccd0f6ccd284e6d337b4601220aad282ab85e8bbd1a99be518e1c25351402a",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-b5ccd0f6ccd284e6d337b4601220aad282ab85e8bbd1a99be518e1c25351402a",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002879, T-002880"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a15",
+              "category": "compromisso",
+              "effect_key": null,
+              "evidence": [
+                "T-002879",
+                "T-002880"
+              ]
+            },
+            "page_content": "# Chamado e orientacao para reforco aereo\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-b5ccd0f6ccd284e6d337b4601220aad282ab85e8bbd1a99be518e1c25351402a)\n\n**Categoria:** compromisso\n\n**Estado epistêmico:** comunicacao e compromisso declarados\n\n**Mensagens de origem:** [T-002879](T-002879.md), [T-002880](T-002880.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-81df8fba9a3ee1dd51035c1c012ad8d72b87bab5465370b9cea7da6b1c22089b",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-81df8fba9a3ee1dd51035c1c012ad8d72b87bab5465370b9cea7da6b1c22089b",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002881, T-002882"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a16",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002881",
+                "T-002882"
+              ]
+            },
+            "page_content": "# Cura do segundo humano por Varinha Eterna\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-81df8fba9a3ee1dd51035c1c012ad8d72b87bab5465370b9cea7da6b1c22089b)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002881](T-002881.md), [T-002882](T-002882.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-69a83e956a48f43b3587150132c743611ccc4bf64eb49cf3504c139d4bdfc108",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-69a83e956a48f43b3587150132c743611ccc4bf64eb49cf3504c139d4bdfc108",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002882"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a17",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002882"
+              ]
+            },
+            "page_content": "# Estado dos kobolds antes da espera\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-69a83e956a48f43b3587150132c743611ccc4bf64eb49cf3504c139d4bdfc108)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002882](T-002882.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-8102a17339c838f47e20b3112d1f12b53c97510be389dd56f8dc3a78d68ac2bf",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-8102a17339c838f47e20b3112d1f12b53c97510be389dd56f8dc3a78d68ac2bf",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002883, T-002884"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a18",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002883",
+                "T-002884"
+              ]
+            },
+            "page_content": "# Ordem de retorno ao paredao e espera\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-8102a17339c838f47e20b3112d1f12b53c97510be389dd56f8dc3a78d68ac2bf)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002883](T-002883.md), [T-002884](T-002884.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-f0305243ee1612f6c9408c197de0abbf8796178268e248a0ae0beb72a359d344",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-f0305243ee1612f6c9408c197de0abbf8796178268e248a0ae0beb72a359d344",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002884"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a19",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002884"
+              ]
+            },
+            "page_content": "# Chegada dos reforcos e posicoes de seguranca\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-f0305243ee1612f6c9408c197de0abbf8796178268e248a0ae0beb72a359d344)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002884](T-002884.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-20d761e71e1904945a647c8e379e93ec73a441986f8425d6f33f35d924f08798",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-20d761e71e1904945a647c8e379e93ec73a441986f8425d6f33f35d924f08798",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002884"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a20",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002884"
+              ]
+            },
+            "page_content": "# Balanco final da espera\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-20d761e71e1904945a647c8e379e93ec73a441986f8425d6f33f35d924f08798)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002884](T-002884.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-1cf9b01b88dabf91baea5c1632910aaa44f681c542cf85b2e74bcff3b4af8871",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-1cf9b01b88dabf91baea5c1632910aaa44f681c542cf85b2e74bcff3b4af8871",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002885, T-002886"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a21",
+              "category": "relato",
+              "effect_key": null,
+              "evidence": [
+                "T-002885",
+                "T-002886"
+              ]
+            },
+            "page_content": "# Pergunta sobre cura e testemunho de ajuda\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-1cf9b01b88dabf91baea5c1632910aaa44f681c542cf85b2e74bcff3b4af8871)\n\n**Categoria:** relato\n\n**Estado epistêmico:** relato/testemunho atribuido; autoria nao comprovada\n\n**Mensagens de origem:** [T-002885](T-002885.md), [T-002886](T-002886.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-4eb44284e141e7246ef5ae00c9ef7dd9f7661b206261c189fa2ac420008408b6",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-4eb44284e141e7246ef5ae00c9ef7dd9f7661b206261c189fa2ac420008408b6",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002887, T-002889"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a22",
+              "category": "intencao",
+              "effect_key": null,
+              "evidence": [
+                "T-002887",
+                "T-002889"
+              ]
+            },
+            "page_content": "# Pedidos de socorro aos companheiros\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-4eb44284e141e7246ef5ae00c9ef7dd9f7661b206261c189fa2ac420008408b6)\n\n**Categoria:** intencao\n\n**Estado epistêmico:** pedido/intencao, nao execucao\n\n**Mensagens de origem:** [T-002887](T-002887.md), [T-002889](T-002889.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-05.md#oc-1133d86f92f16b783e3aea5152a2745d2406bc70fc49c33ed1f24a380cf04336",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-05.md#oc-1133d86f92f16b783e3aea5152a2745d2406bc70fc49c33ed1f24a380cf04336",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002890"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 5,
+              "occurrence_key": "s9-b05-a23",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002890"
+              ]
+            },
+            "page_content": "# Estabilizacao confirmada, ajuste de vigia e oferta condicionada\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-05.md#oc-1133d86f92f16b783e3aea5152a2745d2406bc70fc49c33ed1f24a380cf04336)\n\n**Categoria:** fato\n\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n\n**Mensagens de origem:** [T-002890](T-002890.md)\n"
+          }
+        ]
+      },
+      {
+        "kind": "document",
+        "path": "historico/SES-000009/cp3/LOTE-05.md",
+        "expected_sha256": null,
+        "content": "# CP3 — SES-000009 — Lote 05\n\nDocumento de análise; não constitui lançamento mecânico nem aceite.\n\n**Causa:** SES-000009-CP3-LOTE-05\n**Autoria:** Mestre\n**Autorização:** historico/SES-000009/cp3/aceites/lote-05-autorizacao.json\n**Revisão CP2:** 2617607151f2c06b970fe02178e63c5ec2248358\n\n<a id=\"oc-dd53dfe665da1fc0d149eddc7431975073ad711cf70cb4600886389ec1fcb0eb\"></a>\n## Intencao de duas salvas e arbitragem\n\n**Chave:** s9-b05-a01\n**Categoria:** decisao\n**Estado epistêmico:** decisao/arbitragem narrada, proposta distinguida de execucao\n**Agente:** Aelar e Mestre\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar invisivel declara duas salvas de cajado na surpresa, supondo segunda acao livre. Mestre condiciona segunda a 2 das 3 cargas do Cinturao de Batalha para uma acao padrao adicional; quatro humanos e oito kobolds reunidos e sem perceber Aelar. Cajado exige acao padrao, Acelerar Magia/bastao so aceleram magias proprias; primeira salva proposta a cinco kobolds (tres do saco, dois retornados), invisibilidade termina ao disparar, sem turno adversario entre salvas. Solicita confirmacao, iniciativa +11 e 5d4 separados +1 sem ataque/resistencia; nada debitado ainda.\n\n**Provas:** [T-002858](../../../controle/identidades/T-002858.md), [T-002859](../../../controle/identidades/T-002859.md)\n\n<a id=\"oc-3808aa07a984e88bba3dddf6dde9b06e571da257dddb748ed4265f634f101a8a\"></a>\n## Primeira salva de misseis, surpresa\n\n**Chave:** s9-b05-a02\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Aelar\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nDois prints de dados referidos sem leitura de pixels. Mestre usa iniciativa 32 (20+12, nao +11 antes solicitado; divergencia preservada), so Aelar age na surpresa. Aelar visivel junto paredao com cinco impactos simultaneos: tres junto saco danos 4,2,5 com um a 0 PV, um a 2 e outro inconsciente; dois retornados danos 5,4, um inconsciente e outro 0. Dois caem, seis permanecem de pe (dois a 0 com acao limitada, um ferido, tres ilesos); saco parcialmente cai, ruivo ainda segura a outra ponta, nenhum humano alcanca armas. Cajado reporta 11/12 usos, cinturao ainda 3/3; nenhum efeito externo aplicado.\n\n**Provas:** [T-002861](../../../controle/identidades/T-002861.md)\n\n<a id=\"oc-5d37df44b4e1ddc2b0bc914cf37d2f61c1865af0addb7cbb66dff262937e894c\"></a>\n## Definicao corrigida dos alvos da segunda salva\n\n**Chave:** s9-b05-a03\n**Categoria:** decisao\n**Estado epistêmico:** decisao/arbitragem narrada, proposta distinguida de execucao\n**Agente:** Aelar e Mestre\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nMestre inicialmente propoe tres ilesos, ferido segurando saco e retorno cambaleante. Jogador declara cinco, um por kobold em pe e dois para humano nao ruivo, enunciado excede cinco. Aelar declara ordem de rendicao, fala estarem cercados e sem armas em maos (nao prova cerco literal nem ausencia absoluta de armas). Mestre declara unico uso do cinturao que consome duas cargas, mas pede confirmar interpretacao tres ilesos e dois ao homem cabelo negro, cinco dados +1; esta hipotese foi substituida. Um print referido, sem pixels. Jogador corrige inequívocamente cinco alvos apenas kobolds: o de 2 PV, o retornado de 0, e tres ilesos nessa ordem.\n\n**Provas:** [T-002861](../../../controle/identidades/T-002861.md), [T-002862](../../../controle/identidades/T-002862.md), [T-002863](../../../controle/identidades/T-002863.md), [T-002865](../../../controle/identidades/T-002865.md)\n\n<a id=\"oc-021d6b6703cbf4915d1951bd267826c97d8f59aaa1da6581d4c437a2d3878e49\"></a>\n## Segunda salva apenas nos kobolds\n\n**Chave:** s9-b05-a04\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Aelar\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nMestre confirma nenhum humano alvejado. Cinco danos 4,4,3,5,5 e PV restantes -2,-4,1,-1,-1 na ordem corrigida. Ultimo sustentando saco desaba e carga bate no chao aos pes do ruivo, som metal; dois dos tres perto do fogo caem e um fica em pe, maos no peito. Aelar profere ordem de rendicao; ruivo solta saco, ergue maos e pede espera; homem cabelo negro olha pedra com armas, homem sovela permanece sentado, ainda nao se ajoelharam. Fim surpresa: seis kobolds inconscientes/morrendo, dois de pe 0 e 1 PV, quatro humanos ilesos sem armas nas maos. Aelar visivel a ~9m, cajado 10/12 e cinturao 1/3. Primeira rodada normal iniciativa32, Aelar primeiro. Nenhum novo debito.\n\n**Provas:** [T-002866](../../../controle/identidades/T-002866.md)\n\n<a id=\"oc-39ec0c45443bb9b022d32c387e81a8a6f398c993d84bfe3ce71061bd1cec658f\"></a>\n## Situacao do quarto humano esclarecida\n\n**Chave:** s9-b05-a05\n**Categoria:** percepcao\n**Estado epistêmico:** observacao narrativa com limite de fonte\n**Agente:** Jogador e Mestre\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nJogador pergunta pelo quarto homem omitido. Mestre esclarece: o que comia sentado na pedra continua junto a fogueira, carne na mao, ileso, desarmado e sem se ajoelhar. Iniciativa permanece Aelar.\n\n**Provas:** [T-002868](../../../controle/identidades/T-002868.md)\n\n<a id=\"oc-bd14d4c7b274000a9f37bb4ca9897d5f522bd76352a5c008661d1fba398187e1\"></a>\n## Terceira salva declarada e dados\n\n**Chave:** s9-b05-a06\n**Categoria:** decisao\n**Estado epistêmico:** decisao/arbitragem narrada, proposta distinguida de execucao\n**Agente:** Aelar e Mestre\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar declara cinco misseis: um kobold e dois em cada homem cabelo negro e pedra, reitera rendicao. Mestre exige definir o kobold de 1 PV ou o de 0 PV, 5d4+1 na ordem. Dados fornecidos 1,2,4,4,4; jogador chama alvo primeiro ileso, agora 1 PV conforme 119, Mestre explicita em 125 o kobold com maos no peito, sem reinterpretar rolagem ou criar nova escolha.\n\n**Provas:** [T-002869](../../../controle/identidades/T-002869.md), [T-002870](../../../controle/identidades/T-002870.md), [T-002871](../../../controle/identidades/T-002871.md)\n\n<a id=\"oc-5d84888807c202e7d4fdc1487267708530969273f8cfc6278856d723e549c04e\"></a>\n## Terceira salva e estado dos atingidos\n\n**Chave:** s9-b05-a07\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Aelar\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nCinco impactos simultaneos: kobold maos no peito cai de costas, homem cabelo negro cai sobre panela e a vira nas brasas, homem pedra tomba com rosto cascalho. Dano 2 -&gt; -1 PV no kobold, 3+5=8 -&gt; -3 PV cabelo negro, 5+5=10 -&gt; -5 PV homem da pedra, todos morrendo; Mestre declara perfil comum de 5 PV para esses dois humanos, nao generalizar. Cajado reporta 9/12 usos e cinturao permanece 1/3. Nenhuma aplicacao mecanica de ficha nesta etapa.\n\n**Provas:** [T-002872](../../../controle/identidades/T-002872.md)\n\n<a id=\"oc-0e3a7ab903131762b5bcbb82ff5db2c811a2af423957a5f2d4365b84c05417ad\"></a>\n## Rendicao efetivada e nove caidos\n\n**Chave:** s9-b05-a08\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Aelar e rendidos\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar profere ordem; ruivo grita rendicao e manda companheiro largar o que segura. Sovela cai, homem larga bota e segue ruivo com um pe descalco; ambos ajoelhados frente rocha, maos espalmadas. Ultimo kobold arrasta-se e ajoelha ao lado do ruivo, cabeca voltada Aelar. Ruivo pede acudir homem cabelo negro e afirma ser irmao. Tres conscientes rendidos; armas na pedra do outro lado, nove caidos nao voltaram a mover-se por conta propria (sete kobolds e dois humanos por balanco, nao certificacao de mortalidade). Segunda rodada, iniciativa32, Aelar primeiro, feridos em risco de morte.\n\n**Provas:** [T-002872](../../../controle/identidades/T-002872.md)\n\n<a id=\"oc-f988cfd740ea1be93316dab0afec0c3d015ee4364f5ea669070add528d76e4c9\"></a>\n## Troca de cajados e prova de ativacao\n\n**Chave:** s9-b05-a09\n**Categoria:** decisao\n**Estado epistêmico:** decisao/arbitragem narrada, proposta distinguida de execucao\n**Agente:** Aelar e Mestre\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar declara guardar Cajado da Forca Arcana e tomar Cajado de Cura, aproximar e conjurar no homem cabelo negro, ordena ruivo ficar e rendicao do curado condicionada a recuperacao. Mestre anuncia 24 cargas, consulta regra por perda nivel ranger. Guarda cajado na luva, empunha cajado de freixo, toca ferido ainda respirando; ruivo permanece. UMD d20+8 CD20 (12+): Mestre relata primeiro nivel guerreiro, Curar Ferimentos Graves ausente das listas atuais e soma Carisma+6, graduacao+1, Pedra da Boa Sorte+1, sem validar ficha/regra independentemente. Sucesso dispensa rolagem de cura, minimo11 basta -3 a 5; saldo 24 ate teste. Dado declarado16.\n\n**Provas:** [T-002873](../../../controle/identidades/T-002873.md), [T-002874](../../../controle/identidades/T-002874.md), [T-002875](../../../controle/identidades/T-002875.md)\n\n<a id=\"oc-53948fe03619697e1c73bfe02e67cf6699a61bd696bee68c6e0da85fe49f47ec\"></a>\n## Cura efetiva do homem de cabelos negros e rendicao\n\n**Chave:** s9-b05-a10\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Aelar, ruivo e cabelo negro\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nUMD 16+8=24 CD20 sucesso; homem recupera 5 PV, Cajado de Cura reporta 23 cargas. Runas acendem; homem respira, ergue-se e fica imovel vendo Aelar. Ordem render ajoelhado de frente parede e costas Aelar; ruivo chama-o irmao e manda obedecer. Homem levanta maos, reconhece companheiro ferido, hesita e se ajoelha junto ao irmao, pergunta se o que comia respira. Cura humana nao equivale a cura dos kobolds ou lancamento na ficha.\n\n**Provas:** [T-002876](../../../controle/identidades/T-002876.md)\n\n<a id=\"oc-f1b2caf1365485bdb24bf4ac54b06c7033e0a0b1213d7d680f25e126f858ddc1\"></a>\n## Terceira rodada e divergencia de caidos\n\n**Chave:** s9-b05-a11\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Aelar e Mestre\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nHomem junto a pedra respira com pausas, -7 PV perdendo sangue. Mestre afirma seis kobolds caidos vivos, nenhum estavel: diverge de sete kobolds deduzidos dos nove caidos em 125, sem correcao inventada. Terceira rodada Aelar primeiro, tres homens e um kobold ajoelhados diante parede direita, Aelar junto a panela com Cajado de Cura.\n\n**Provas:** [T-002876](../../../controle/identidades/T-002876.md)\n\n<a id=\"oc-68bdf778fe9afb5a98bc43acb617fa5eac2ae92eaa13fe8c579acd6cb07db419\"></a>\n## Inspecao breve e identificacao do responsável\n\n**Chave:** s9-b05-a12\n**Categoria:** percepcao\n**Estado epistêmico:** observacao narrativa com limite de fonte\n**Agente:** Aelar\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar declara guardar cajado de cura, varrer ravina, perguntar responsavel; guarda efetivada, armas junto pedra esquerda e ninguem em nenhuma curva, taca prata amassada sobressai boca do saco, sem coleta.\n\n**Provas:** [T-002877](../../../controle/identidades/T-002877.md), [T-002878](../../../controle/identidades/T-002878.md)\n\n<a id=\"oc-d44b654d210d103c95af59a1938aafdf4f61d43fc2c80aebcb785a0842dc779e\"></a>\n## Responsabilidade alegada pela carga e pedido de socorro\n\n**Chave:** s9-b05-a13\n**Categoria:** relato\n**Estado epistêmico:** relato/testemunho atribuido; autoria nao comprovada\n**Agente:** Ruivo, homem da sovela e Aelar\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar pergunta; homem sovela aponta ruivo, que suspira e diz ter contratado tres homens e recebido oito kobolds enviados para auxiliar carga. Origem de ordem/contratante externo e autoria do saque nao comprovadas. Ruivo olha parcialmente para companheiro caido e pede permissao para estancar sangria, afirma saber faze-lo; atendimento ainda nao executado nesta posicao.\n\n**Provas:** [T-002878](../../../controle/identidades/T-002878.md)\n\n<a id=\"oc-f60392e22601f8b920a765ff7a06fc3892b88f9b75079959783c4972491ef3da\"></a>\n## Primeira tentativa de estancar sangria\n\n**Chave:** s9-b05-a14\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Aelar e ruivo\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar autoriza e vigia duas curvas; ruivo levanta, tira camisa pela cabeca, corre ao ferido, dobra tecido varias vezes e comprime ferimento com peso sobre ambas maos. Homem sovela e cabelo negro ficam ajoelhados, kobold acompanha o ruivo, armas intocadas. Sangue atravessa tecido, ruivo pede pano e ajuda irmao ajoelhado, sem permissao confirmada. Primeiro Cura 14 contra CD15 falha; homem -8 PV, risco condicional de morte em duas rodadas antes dos grifos. Inicio quarta rodada Aelar primeiro.\n\n**Provas:** [T-002879](../../../controle/identidades/T-002879.md), [T-002880](../../../controle/identidades/T-002880.md)\n\n<a id=\"oc-b5ccd0f6ccd284e6d337b4601220aad282ab85e8bbd1a99be518e1c25351402a\"></a>\n## Chamado e orientacao para reforco aereo\n\n**Chave:** s9-b05-a15\n**Categoria:** compromisso\n**Estado epistêmico:** comunicacao e compromisso declarados\n**Agente:** Aelar e Thorek\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar declara chamar companheiros com grifos por pedra e indica localizacao aproximada, diz ter rendido saqueadores (fala, nao prova autoria). Mensagem efetiva pelo codigo conhecido: seguir riacho desde grota, buscar fumaca entre paredoes. Thorek confirma, diz levar Aureon, assobio se nao enxergarem. Fumaca sobe rente rocha e dispersa antes da borda, exigindo passagem proxima; chegada ainda nao consumada.\n\n**Provas:** [T-002879](../../../controle/identidades/T-002879.md), [T-002880](../../../controle/identidades/T-002880.md)\n\n<a id=\"oc-81df8fba9a3ee1dd51035c1c012ad8d72b87bab5465370b9cea7da6b1c22089b\"></a>\n## Cura do segundo humano por Varinha Eterna\n\n**Chave:** s9-b05-a16\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Aelar e ruivo\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar declara conjurar sobre caido; saca espada e aproxima. Ao ver lamina, ruivo inclina-se sobre companheiro mantendo pressao, sem atribuir motivacao. Aelar pronuncia comando da varinha no punho e toca com mao livre. Ferido abre olhos, geme, tenta sentar; ferida fechada quando pano levantado. Pede tirar joelho da barriga; ruivo recua, agradece e pergunta retorno ao paredao. Inicio quinta rodada Aelar primeiro, homem consciente com pelo menos 4 de 5 PV, exato indeterminado. Mestre diz dispensado UMD pois Varinha Eterna aceita comando de qualquer conjurador arcano, arbitragem nao homologada geral. Saldo narrado 9/10 ate amanhecer, nao aplicar debito.\n\n**Provas:** [T-002881](../../../controle/identidades/T-002881.md), [T-002882](../../../controle/identidades/T-002882.md)\n\n<a id=\"oc-69a83e956a48f43b3587150132c743611ccc4bf64eb49cf3504c139d4bdfc108\"></a>\n## Estado dos kobolds antes da espera\n\n**Chave:** s9-b05-a17\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Mestre e Aelar\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nUnico consciente permanece ajoelhado; sete caidos, dois estabilizaram-se SOZINHOS e cinco perdem sangue, nao atribuir estabilizacao a terceiros nem harmonizar a divergencia de seis em 129. Ainda nao se ouve assobio.\n\n**Provas:** [T-002882](../../../controle/identidades/T-002882.md)\n\n<a id=\"oc-8102a17339c838f47e20b3112d1f12b53c97510be389dd56f8dc3a78d68ac2bf\"></a>\n## Ordem de retorno ao paredao e espera\n\n**Chave:** s9-b05-a18\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Aelar e rendidos\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar manda todos ajoelharem no paredao e aguarda reforco. Ruivo ajuda companheiro a levantar, ambos ficam frente rocha, kobold espreme entre homem sovela e parede, passagem livre. Ruivo ergue cabeca duas vezes ao ouvir caidos, quase fala; gemidos cessam, Aelar distingue respiracao em tres, sem inferir estado integral antes de Tae.\n\n**Provas:** [T-002883](../../../controle/identidades/T-002883.md), [T-002884](../../../controle/identidades/T-002884.md)\n\n<a id=\"oc-f0305243ee1612f6c9408c197de0abbf8796178268e248a0ae0beb72a359d344\"></a>\n## Chegada dos reforcos e posicoes de seguranca\n\n**Chave:** s9-b05-a19\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Thorek, Aureon, Thilvara e Tae\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAlguns minutos apos espera, assobio acima, sombra de grifo sobre fogueira, segunda passagem Thorek avista Aelar e o anuncia. Aureon pousa primeiro no cascalho entre Aelar e curva de entrada, Thorek pousa atras com propria montaria, Thilvara e Tae desembarcam alem curva e chegam a pe. Homem cabelo negro pergunta irmao por onde vieram; este diz pelo alto. Thorek aproxima com machado, ve cinco prisioneiros e armas, compromete-se vigiar. Tae apalpa pescoco kobold ferrugem, Thilvara vigia continuacao da ravina na outra curva.\n\n**Provas:** [T-002884](../../../controle/identidades/T-002884.md)\n\n<a id=\"oc-20d761e71e1904945a647c8e379e93ec73a441986f8425d6f33f35d924f08798\"></a>\n## Balanco final da espera\n\n**Chave:** s9-b05-a20\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Tae, Thorek e Mestre\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nTae relata tres ainda respirando e quatro mortos. Mestre confirma quatro humanos e unico kobold consciente rendidos, tres inconscientes estabilizaram-se DURANTE espera, sem cura atribuida a Aelar/Tae; cura por varinha foi do humano, nao dos kobolds. Thorek guarda prisioneiros, Tae junto feridos; companheiros nao tocaram armas nem saco de estopa. Divergencia anterior permanece documentada.\n\n**Provas:** [T-002884](../../../controle/identidades/T-002884.md)\n\n<a id=\"oc-1cf9b01b88dabf91baea5c1632910aaa44f681c542cf85b2e74bcff3b4af8871\"></a>\n## Pergunta sobre cura e testemunho de ajuda\n\n**Chave:** s9-b05-a21\n**Categoria:** relato\n**Estado epistêmico:** relato/testemunho atribuido; autoria nao comprovada\n**Agente:** Aelar, ruivo, cabelo negro e kobold\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar pergunta se deve recuperar kobolds ou deixa-los morrer. Ruivo diz que ontem os deixaria morrer por brigas de carga, olha camisa ensanguentada; relata roda de carro sobre pe do irmao e kobold de chifre quebrado sob eixo para levantar carro. Cabelo negro corrobora por aceno e fala, sem prova externa sobre carga. Ruivo pede cura dos vivos e pergunta se quatro mortos podem retornar; kobold consciente fala pela primeira vez desde rendicao em Comum, pergunta se pode fazer isso. Nenhum ato de ressurreicao/cura de kobolds consumado.\n\n**Provas:** [T-002885](../../../controle/identidades/T-002885.md), [T-002886](../../../controle/identidades/T-002886.md)\n\n<a id=\"oc-4eb44284e141e7246ef5ae00c9ef7dd9f7661b206261c189fa2ac420008408b6\"></a>\n## Pedidos de socorro aos companheiros\n\n**Chave:** s9-b05-a22\n**Categoria:** intencao\n**Estado epistêmico:** pedido/intencao, nao execucao\n**Agente:** Aelar\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar pergunta a Tae se pode recuperar vidas e estancar sangria; resposta 141 consiste apenas em metadados de GitHub/tempo, SEM resposta material, nao inferir. Jogador repete pergunta sobre os que ainda podem sobreviver e olha tambem para Thilvara. Nenhuma cura executada nessa passagem.\n\n**Provas:** [T-002887](../../../controle/identidades/T-002887.md), [T-002889](../../../controle/identidades/T-002889.md)\n\n<a id=\"oc-1133d86f92f16b783e3aea5152a2745d2406bc70fc49c33ed1f24a380cf04336\"></a>\n## Estabilizacao confirmada, ajuste de vigia e oferta condicionada\n\n**Chave:** s9-b05-a23\n**Categoria:** fato\n**Estado epistêmico:** ocorrencia narrada e arbitragem declarada, limites preservados\n**Agente:** Tae, Thilvara, Thorek e Aelar\n**Tempo:** Continuidade do dia narrativo do lote4; horario exato indeterminado; continuidade documentada do lote4 aceito\n**Local:** Ravina e acampamento junto a fogueira, rota ao sudeste da propriedade de Ninho Verde; posicao interna descrita por fonte\n**Causa:** SES-000009-CP3-LOTE-05\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nTae diz sangria dos tres ja estancada, cuidara feridas e aquecera; para acordarem agora precisa varinha. Thilvara pergunta se Thorek vigia curva, ele nao enxerga dali e rearranja prisioneiros junto rocha e recua ate enxergar; Thilvara pega cantil, ajoelha junto Tae e oferece ataduras e, se emprestada varinha, curar tres enquanto Tae trata consciente. Kobold pede primeiro o do chifre quebrado. Mestre afirma ambas podem ativar Varinha Eterna de Curar Ferimentos Graves e um uso por inconsciente basta, mas varinha continua no punho da espada Aelar com 9 usos. Nao houve emprestimo, novo consumo, cura dos tres nem ressurreicao.\n\n**Provas:** [T-002890](../../../controle/identidades/T-002890.md)\n\n## Candidatos\n\n- s9-b01-ef01 — open: Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.\n  Provas: T-002755, T-002756, T-002757, T-002785; resolução: Não estabelecido\n- s9-b01-ef02 — open: Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.\n  Provas: T-002757, T-002758, T-002759, T-002760, T-002761; resolução: Não estabelecido\n- s9-b01-ef03 — open: Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.\n  Provas: T-002755, T-002756, T-002759, T-002761, T-002766, T-002785; resolução: Não estabelecido\n- s9-b01-inv01 — open: Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção. Propriedade inspecionada; depoimentos Berena/Deren, trilha a pé de ao menos quatro rumo SE documentados. Autoria, origem exata da carga, destino e eventual cúmplice indeterminados. Última marca confirmada após bifurcação, Aelar no alto avista riacho. Rastro confirmado até lajes e dentro da ravina; quatro caminharam, indicativos de transferência de volume junto à rampa. No acampamento quatro homens e oito kobolds, mas não é possível identificar donos das quatro botas. Relato de recolher queda dos carros e pagamento após conferência no acampamento, saco metal sonoro e taça amassada relatada; origem da carga, autoria, destino e identidade contratante não provados. Ruivo liderança sobre carga observada, liderança geral apenas hipótese. Aelar encontrou grupo reunido e combateu, rendeu quatro humanos e um kobold consciente; quatro kobolds mortos e tres inconscientes estabilizados ao fim da espera. Ruivo alega contratar outros tres e receber oito kobolds para carga, corrobora ajuda de kobold ao irmao apos roda passar sobre pe; nao demonstra autoria do saque, provenance da carga, contratante externo, destino/receptadores ou cumplice da propriedade. Carga/saco, taca de prata e armas continuam sem mutacao de custodia demonstrada; sem interrogatorio final, sem prisao/entrega posterior presumida.\n  Provas: T-002767, T-002769, T-002771, T-002775, T-002779, T-002783, T-002789, T-002793, T-002811, T-002813, T-002815, T-002817, T-002823, T-002825, T-002829, T-002831, T-002833, T-002835, T-002837, T-002839, T-002841, T-002853, T-002855, T-002857, T-002866, T-002872, T-002876, T-002878, T-002880, T-002884, T-002886, T-002890; resolução: Não estabelecido\n- s9-b02-ef01 — open: Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.\n  Provas: T-002785, T-002786, T-002787; resolução: Não estabelecido\n- s9-b02-vis01 — open: Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos. Preservar quatro ilustrações anteriores; novas plantas/croqui reportados sem validação de persistência ou Atlas. Referenciados Percurso-v02, mapa situacional PNG/PDF Ravina-v01 e duas imagens, segunda reportada final com quatro humanos/oito kobolds. Não confirmados persistência, conteúdo em pixels ou Atlas; não implicam tempo ficcional adicional.\n  Provas: T-002790, T-002791, T-002793, T-002815, T-002833, T-002814, T-002832, T-002838, T-002839, T-002842, T-002843, T-002844, T-002845; resolução: Não estabelecido\n- s9-b04-ef01 — open: Narrativa T-002847 identifica Gema da Visão (jogador chamou Gema da Verdade em T-002846) e registra exatamente uma rodada de uso na inspeção; não duplicar nem aplicar baixa de ficha. Reconciliação mecânica requer confronto de ficha/uso eventual na etapa própria.\n  Provas: T-002846, T-002847; resolução: Não estabelecido\n- s9-b05-ef01 — open: Cajado da Forca Arcana: tres salvas de Misseis Magicos narradas; saldo reportado 12-&gt;11-&gt;10-&gt;9, apenas tres usos do repertorio, identidade/unidade da ficha e eventual consumo ja registrado a reconciliar; nao converter automaticamente em cargas globais ou novo debito.\n  Provas: T-002861, T-002866, T-002872; resolução: Não estabelecido\n- s9-b05-ef02 — open: Cinturao de Batalha: uma ativacao para segunda salva, consumo narrado duas cargas; 3/3 antes, 1/3 depois e na terceira salva. Nao repetir consumo por menções sucessivas; conciliar ficha.\n  Provas: T-002859, T-002861, T-002863, T-002866, T-002872; resolução: Não estabelecido\n- s9-b05-ef03 — open: Cajado de Cura: 24 antes, UMD sucesso e cura do cabelo negro aos 5PV, saldo 23. Uma utilizacao narrada; conciliar unidade e lancamento sem debito duplicado.\n  Provas: T-002874, T-002875, T-002876; resolução: Não estabelecido\n- s9-b05-ef04 — open: Varinha Eterna de Curar Ferimentos Graves alojada na espada: um uso narrado no humano, recupera consciencia e pelo menos 4/5 PV; saldo 9/10 ate amanhecer. Oferta posterior de emprestimo/curar tres inconscientes nao executada; saldo permanece 9, nao presumir tres usos ou ressurreicao. Conciliar sem alterar ficha.\n  Provas: T-002881, T-002882, T-002890; resolução: Não estabelecido\n\n## Cobertura declarada\n\n- 111 / T-002858 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 112 / T-002859 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 113 / T-002860 / no&#95;occurrence: Referencia ao print de dados, pixels nao inspecionados, resultado narrado em mensagem subsequente.\n- 114 / T-002861 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 115 / T-002862 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 116 / T-002863 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 117 / T-002864 / no&#95;occurrence: Referencia ao print de dados, pixels nao inspecionados, resultado narrado em mensagem subsequente.\n- 118 / T-002865 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 119 / T-002866 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 120 / T-002867 / no&#95;occurrence: Pergunta extrajogo; retificacao ficcional material no mestre 121.\n- 121 / T-002868 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 122 / T-002869 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 123 / T-002870 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 124 / T-002871 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 125 / T-002872 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 126 / T-002873 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 127 / T-002874 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 128 / T-002875 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 129 / T-002876 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 130 / T-002877 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 131 / T-002878 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 132 / T-002879 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 133 / T-002880 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 134 / T-002881 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 135 / T-002882 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 136 / T-002883 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 137 / T-002884 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 138 / T-002885 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 139 / T-002886 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 140 / T-002887 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 141 / T-002888 / no&#95;occurrence: Resposta apenas metadados, nenhum acontecimento novo.\n- 142 / T-002889 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n- 143 / T-002890 / occurrence: Acontecimento, relacao causal ou estado narrado conciliado; referencia T preservada.\n"
+      },
+      {
+        "kind": "document",
+        "path": "historico/SES-000009/cp3/controle-lotes.json",
+        "expected_sha256": "964c587da242613c7c9aed604710e4daff3982dbeec3bdab50caa18b4d36f82d",
+        "content": "{\n  \"version\": 1,\n  \"session\": \"SES-000009\",\n  \"lots\": [\n    {\n      \"number\": 1,\n      \"kind\": \"analysis\",\n      \"state\": \"approved\",\n      \"dependencies\": [],\n      \"document\": \"historico/SES-000009/cp3/LOTE-01.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/6923b1471b16c25d80187128082eca9af1c2d4ae468f2442088e6bd9bb094da4.json\",\n      \"approval_reference\": \"historico/SES-000009/cp3/aceites/lote-01-aceite.json\",\n      \"covered\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8,\n        9,\n        10,\n        11,\n        12,\n        13,\n        14,\n        15,\n        16,\n        17,\n        18,\n        19,\n        20,\n        21,\n        22,\n        23,\n        24\n      ],\n      \"context\": [\n        25,\n        26\n      ],\n      \"occurrence_keys\": [\n        \"s9-b01-a01\",\n        \"s9-b01-a02\",\n        \"s9-b01-a03\",\n        \"s9-b01-a04\",\n        \"s9-b01-a05\",\n        \"s9-b01-a06\",\n        \"s9-b01-a07\",\n        \"s9-b01-a08\",\n        \"s9-b01-a09\",\n        \"s9-b01-a10\",\n        \"s9-b01-a11\",\n        \"s9-b01-a12\",\n        \"s9-b01-a13\",\n        \"s9-b01-a14\",\n        \"s9-b01-h01\",\n        \"s9-b01-p01\",\n        \"s9-b01-p02\",\n        \"s9-b01-r05\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s9-b01-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002757\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef02\",\n          \"status\": \"open\",\n          \"description\": \"Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.\",\n          \"evidence\": [\n            \"T-002757\",\n            \"T-002758\",\n            \"T-002759\",\n            \"T-002760\",\n            \"T-002761\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef03\",\n          \"status\": \"open\",\n          \"description\": \"Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002759\",\n            \"T-002761\",\n            \"T-002766\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-inv01\",\n          \"status\": \"open\",\n          \"description\": \"Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes.\",\n          \"evidence\": [\n            \"T-002767\",\n            \"T-002769\",\n            \"T-002771\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    },\n    {\n      \"number\": 2,\n      \"kind\": \"analysis\",\n      \"state\": \"approved\",\n      \"dependencies\": [\n        1\n      ],\n      \"document\": \"historico/SES-000009/cp3/LOTE-02.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/12ed3588f07f2ee72d1f74f00047f5813c835ddf61614ce66e588b413c87f756.json\",\n      \"approval_reference\": \"historico/SES-000009/cp3/aceites/lote-02-aceite.json\",\n      \"covered\": [\n        25,\n        26,\n        27,\n        28,\n        29,\n        30,\n        31,\n        32,\n        33,\n        34,\n        35,\n        36,\n        37,\n        38,\n        39,\n        40,\n        41,\n        42,\n        43,\n        44,\n        45,\n        46\n      ],\n      \"context\": [],\n      \"occurrence_keys\": [\n        \"s9-b02-a01\",\n        \"s9-b02-a02\",\n        \"s9-b02-a03\",\n        \"s9-b02-a04\",\n        \"s9-b02-a05\",\n        \"s9-b02-a06\",\n        \"s9-b02-a07\",\n        \"s9-b02-a08\",\n        \"s9-b02-a09\",\n        \"s9-b02-a10\",\n        \"s9-b02-a11\",\n        \"s9-b02-a12\",\n        \"s9-b02-a13\",\n        \"s9-b02-a14\",\n        \"s9-b02-a15\",\n        \"s9-b02-a16\",\n        \"s9-b02-a17\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s9-b01-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002757\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef02\",\n          \"status\": \"open\",\n          \"description\": \"Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.\",\n          \"evidence\": [\n            \"T-002757\",\n            \"T-002758\",\n            \"T-002759\",\n            \"T-002760\",\n            \"T-002761\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef03\",\n          \"status\": \"open\",\n          \"description\": \"Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002759\",\n            \"T-002761\",\n            \"T-002766\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-inv01\",\n          \"status\": \"open\",\n          \"description\": \"Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção.\",\n          \"evidence\": [\n            \"T-002767\",\n            \"T-002769\",\n            \"T-002771\",\n            \"T-002775\",\n            \"T-002779\",\n            \"T-002783\",\n            \"T-002789\",\n            \"T-002793\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.\",\n          \"evidence\": [\n            \"T-002785\",\n            \"T-002786\",\n            \"T-002787\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-vis01\",\n          \"status\": \"open\",\n          \"description\": \"Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos.\",\n          \"evidence\": [\n            \"T-002790\",\n            \"T-002791\",\n            \"T-002793\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    },\n    {\n      \"number\": 3,\n      \"kind\": \"analysis\",\n      \"state\": \"approved\",\n      \"dependencies\": [\n        1,\n        2\n      ],\n      \"document\": \"historico/SES-000009/cp3/LOTE-03.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/34e98c2b96bde1f52759a039dc0cff3a00e003db6d9dfa87ab36590f567d8165.json\",\n      \"approval_reference\": \"historico/SES-000009/cp3/aceites/lote-03-aceite.json\",\n      \"covered\": [\n        47,\n        48,\n        49,\n        50,\n        51,\n        52,\n        53,\n        54,\n        55,\n        56,\n        57,\n        58,\n        59,\n        60,\n        61,\n        62,\n        63,\n        64,\n        65,\n        66,\n        67,\n        68,\n        69,\n        70,\n        71,\n        72,\n        73,\n        74,\n        75,\n        76,\n        77,\n        78,\n        79,\n        80,\n        81,\n        82,\n        83,\n        84,\n        85,\n        86\n      ],\n      \"context\": [],\n      \"occurrence_keys\": [\n        \"s9-b03-a01\",\n        \"s9-b03-a02\",\n        \"s9-b03-a03\",\n        \"s9-b03-a04\",\n        \"s9-b03-a05\",\n        \"s9-b03-a06\",\n        \"s9-b03-a07\",\n        \"s9-b03-a08\",\n        \"s9-b03-a09\",\n        \"s9-b03-a10\",\n        \"s9-b03-a11\",\n        \"s9-b03-a12\",\n        \"s9-b03-a13\",\n        \"s9-b03-a14\",\n        \"s9-b03-a15\",\n        \"s9-b03-a16\",\n        \"s9-b03-a17\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s9-b01-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002757\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef02\",\n          \"status\": \"open\",\n          \"description\": \"Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.\",\n          \"evidence\": [\n            \"T-002757\",\n            \"T-002758\",\n            \"T-002759\",\n            \"T-002760\",\n            \"T-002761\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef03\",\n          \"status\": \"open\",\n          \"description\": \"Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002759\",\n            \"T-002761\",\n            \"T-002766\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-inv01\",\n          \"status\": \"open\",\n          \"description\": \"Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção. Propriedade inspecionada; depoimentos Berena/Deren, trilha a pé de ao menos quatro rumo SE documentados. Autoria, origem exata da carga, destino e eventual cúmplice indeterminados. Última marca confirmada após bifurcação, Aelar no alto avista riacho.\",\n          \"evidence\": [\n            \"T-002767\",\n            \"T-002769\",\n            \"T-002771\",\n            \"T-002775\",\n            \"T-002779\",\n            \"T-002783\",\n            \"T-002789\",\n            \"T-002793\",\n            \"T-002811\",\n            \"T-002813\",\n            \"T-002815\",\n            \"T-002817\",\n            \"T-002823\",\n            \"T-002825\",\n            \"T-002829\",\n            \"T-002831\",\n            \"T-002833\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.\",\n          \"evidence\": [\n            \"T-002785\",\n            \"T-002786\",\n            \"T-002787\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-vis01\",\n          \"status\": \"open\",\n          \"description\": \"Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos. Preservar quatro ilustrações anteriores; novas plantas/croqui reportados sem validação de persistência ou Atlas.\",\n          \"evidence\": [\n            \"T-002790\",\n            \"T-002791\",\n            \"T-002793\",\n            \"T-002815\",\n            \"T-002833\",\n            \"T-002814\",\n            \"T-002832\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    },\n    {\n      \"number\": 4,\n      \"kind\": \"analysis\",\n      \"state\": \"approved\",\n      \"dependencies\": [\n        1,\n        2,\n        3\n      ],\n      \"document\": \"historico/SES-000009/cp3/LOTE-04.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/12dc8a3e68beebd49ac778725ba23a8dee40a776dbc1ad23ee4ef5bd3860c693.json\",\n      \"approval_reference\": \"historico/SES-000009/cp3/aceites/lote-04-aceite.json\",\n      \"covered\": [\n        87,\n        88,\n        89,\n        90,\n        91,\n        92,\n        93,\n        94,\n        95,\n        96,\n        97,\n        98,\n        99,\n        100,\n        101,\n        102,\n        103,\n        104,\n        105,\n        106,\n        107,\n        108,\n        109,\n        110\n      ],\n      \"context\": [],\n      \"occurrence_keys\": [\n        \"s9-b04-a01\",\n        \"s9-b04-a02\",\n        \"s9-b04-a03\",\n        \"s9-b04-a04\",\n        \"s9-b04-a05\",\n        \"s9-b04-a06\",\n        \"s9-b04-a07\",\n        \"s9-b04-a08\",\n        \"s9-b04-a09\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s9-b01-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002757\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef02\",\n          \"status\": \"open\",\n          \"description\": \"Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.\",\n          \"evidence\": [\n            \"T-002757\",\n            \"T-002758\",\n            \"T-002759\",\n            \"T-002760\",\n            \"T-002761\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef03\",\n          \"status\": \"open\",\n          \"description\": \"Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002759\",\n            \"T-002761\",\n            \"T-002766\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-inv01\",\n          \"status\": \"open\",\n          \"description\": \"Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção. Propriedade inspecionada; depoimentos Berena/Deren, trilha a pé de ao menos quatro rumo SE documentados. Autoria, origem exata da carga, destino e eventual cúmplice indeterminados. Última marca confirmada após bifurcação, Aelar no alto avista riacho. Rastro confirmado até lajes e dentro da ravina; quatro caminharam, indicativos de transferência de volume junto à rampa. No acampamento quatro homens e oito kobolds, mas não é possível identificar donos das quatro botas. Relato de recolher queda dos carros e pagamento após conferência no acampamento, saco metal sonoro e taça amassada relatada; origem da carga, autoria, destino e identidade contratante não provados. Ruivo liderança sobre carga observada, liderança geral apenas hipótese.\",\n          \"evidence\": [\n            \"T-002767\",\n            \"T-002769\",\n            \"T-002771\",\n            \"T-002775\",\n            \"T-002779\",\n            \"T-002783\",\n            \"T-002789\",\n            \"T-002793\",\n            \"T-002811\",\n            \"T-002813\",\n            \"T-002815\",\n            \"T-002817\",\n            \"T-002823\",\n            \"T-002825\",\n            \"T-002829\",\n            \"T-002831\",\n            \"T-002833\",\n            \"T-002835\",\n            \"T-002837\",\n            \"T-002839\",\n            \"T-002841\",\n            \"T-002853\",\n            \"T-002855\",\n            \"T-002857\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.\",\n          \"evidence\": [\n            \"T-002785\",\n            \"T-002786\",\n            \"T-002787\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-vis01\",\n          \"status\": \"open\",\n          \"description\": \"Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos. Preservar quatro ilustrações anteriores; novas plantas/croqui reportados sem validação de persistência ou Atlas. Referenciados Percurso-v02, mapa situacional PNG/PDF Ravina-v01 e duas imagens, segunda reportada final com quatro humanos/oito kobolds. Não confirmados persistência, conteúdo em pixels ou Atlas; não implicam tempo ficcional adicional.\",\n          \"evidence\": [\n            \"T-002790\",\n            \"T-002791\",\n            \"T-002793\",\n            \"T-002815\",\n            \"T-002833\",\n            \"T-002814\",\n            \"T-002832\",\n            \"T-002838\",\n            \"T-002839\",\n            \"T-002842\",\n            \"T-002843\",\n            \"T-002844\",\n            \"T-002845\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b04-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Narrativa T-002847 identifica Gema da Visão (jogador chamou Gema da Verdade em T-002846) e registra exatamente uma rodada de uso na inspeção; não duplicar nem aplicar baixa de ficha. Reconciliação mecânica requer confronto de ficha/uso eventual na etapa própria.\",\n          \"evidence\": [\n            \"T-002846\",\n            \"T-002847\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    },\n    {\n      \"number\": 5,\n      \"kind\": \"analysis\",\n      \"state\": \"pending_approval\",\n      \"dependencies\": [\n        1,\n        2,\n        3,\n        4\n      ],\n      \"document\": \"historico/SES-000009/cp3/LOTE-05.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/5b25f9ea9e104b27d7a8858b2b2227968940c026cc3f8c050f1964697cb0d3fe.json\",\n      \"approval_reference\": null,\n      \"covered\": [\n        111,\n        112,\n        113,\n        114,\n        115,\n        116,\n        117,\n        118,\n        119,\n        120,\n        121,\n        122,\n        123,\n        124,\n        125,\n        126,\n        127,\n        128,\n        129,\n        130,\n        131,\n        132,\n        133,\n        134,\n        135,\n        136,\n        137,\n        138,\n        139,\n        140,\n        141,\n        142,\n        143\n      ],\n      \"context\": [],\n      \"occurrence_keys\": [\n        \"s9-b05-a01\",\n        \"s9-b05-a02\",\n        \"s9-b05-a03\",\n        \"s9-b05-a04\",\n        \"s9-b05-a05\",\n        \"s9-b05-a06\",\n        \"s9-b05-a07\",\n        \"s9-b05-a08\",\n        \"s9-b05-a09\",\n        \"s9-b05-a10\",\n        \"s9-b05-a11\",\n        \"s9-b05-a12\",\n        \"s9-b05-a13\",\n        \"s9-b05-a14\",\n        \"s9-b05-a15\",\n        \"s9-b05-a16\",\n        \"s9-b05-a17\",\n        \"s9-b05-a18\",\n        \"s9-b05-a19\",\n        \"s9-b05-a20\",\n        \"s9-b05-a21\",\n        \"s9-b05-a22\",\n        \"s9-b05-a23\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s9-b01-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002757\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef02\",\n          \"status\": \"open\",\n          \"description\": \"Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.\",\n          \"evidence\": [\n            \"T-002757\",\n            \"T-002758\",\n            \"T-002759\",\n            \"T-002760\",\n            \"T-002761\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef03\",\n          \"status\": \"open\",\n          \"description\": \"Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002759\",\n            \"T-002761\",\n            \"T-002766\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-inv01\",\n          \"status\": \"open\",\n          \"description\": \"Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção. Propriedade inspecionada; depoimentos Berena/Deren, trilha a pé de ao menos quatro rumo SE documentados. Autoria, origem exata da carga, destino e eventual cúmplice indeterminados. Última marca confirmada após bifurcação, Aelar no alto avista riacho. Rastro confirmado até lajes e dentro da ravina; quatro caminharam, indicativos de transferência de volume junto à rampa. No acampamento quatro homens e oito kobolds, mas não é possível identificar donos das quatro botas. Relato de recolher queda dos carros e pagamento após conferência no acampamento, saco metal sonoro e taça amassada relatada; origem da carga, autoria, destino e identidade contratante não provados. Ruivo liderança sobre carga observada, liderança geral apenas hipótese. Aelar encontrou grupo reunido e combateu, rendeu quatro humanos e um kobold consciente; quatro kobolds mortos e tres inconscientes estabilizados ao fim da espera. Ruivo alega contratar outros tres e receber oito kobolds para carga, corrobora ajuda de kobold ao irmao apos roda passar sobre pe; nao demonstra autoria do saque, provenance da carga, contratante externo, destino/receptadores ou cumplice da propriedade. Carga/saco, taca de prata e armas continuam sem mutacao de custodia demonstrada; sem interrogatorio final, sem prisao/entrega posterior presumida.\",\n          \"evidence\": [\n            \"T-002767\",\n            \"T-002769\",\n            \"T-002771\",\n            \"T-002775\",\n            \"T-002779\",\n            \"T-002783\",\n            \"T-002789\",\n            \"T-002793\",\n            \"T-002811\",\n            \"T-002813\",\n            \"T-002815\",\n            \"T-002817\",\n            \"T-002823\",\n            \"T-002825\",\n            \"T-002829\",\n            \"T-002831\",\n            \"T-002833\",\n            \"T-002835\",\n            \"T-002837\",\n            \"T-002839\",\n            \"T-002841\",\n            \"T-002853\",\n            \"T-002855\",\n            \"T-002857\",\n            \"T-002866\",\n            \"T-002872\",\n            \"T-002876\",\n            \"T-002878\",\n            \"T-002880\",\n            \"T-002884\",\n            \"T-002886\",\n            \"T-002890\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.\",\n          \"evidence\": [\n            \"T-002785\",\n            \"T-002786\",\n            \"T-002787\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-vis01\",\n          \"status\": \"open\",\n          \"description\": \"Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos. Preservar quatro ilustrações anteriores; novas plantas/croqui reportados sem validação de persistência ou Atlas. Referenciados Percurso-v02, mapa situacional PNG/PDF Ravina-v01 e duas imagens, segunda reportada final com quatro humanos/oito kobolds. Não confirmados persistência, conteúdo em pixels ou Atlas; não implicam tempo ficcional adicional.\",\n          \"evidence\": [\n            \"T-002790\",\n            \"T-002791\",\n            \"T-002793\",\n            \"T-002815\",\n            \"T-002833\",\n            \"T-002814\",\n            \"T-002832\",\n            \"T-002838\",\n            \"T-002839\",\n            \"T-002842\",\n            \"T-002843\",\n            \"T-002844\",\n            \"T-002845\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b04-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Narrativa T-002847 identifica Gema da Visão (jogador chamou Gema da Verdade em T-002846) e registra exatamente uma rodada de uso na inspeção; não duplicar nem aplicar baixa de ficha. Reconciliação mecânica requer confronto de ficha/uso eventual na etapa própria.\",\n          \"evidence\": [\n            \"T-002846\",\n            \"T-002847\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b05-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Cajado da Forca Arcana: tres salvas de Misseis Magicos narradas; saldo reportado 12->11->10->9, apenas tres usos do repertorio, identidade/unidade da ficha e eventual consumo ja registrado a reconciliar; nao converter automaticamente em cargas globais ou novo debito.\",\n          \"evidence\": [\n            \"T-002861\",\n            \"T-002866\",\n            \"T-002872\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b05-ef02\",\n          \"status\": \"open\",\n          \"description\": \"Cinturao de Batalha: uma ativacao para segunda salva, consumo narrado duas cargas; 3/3 antes, 1/3 depois e na terceira salva. Nao repetir consumo por menções sucessivas; conciliar ficha.\",\n          \"evidence\": [\n            \"T-002859\",\n            \"T-002861\",\n            \"T-002863\",\n            \"T-002866\",\n            \"T-002872\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b05-ef03\",\n          \"status\": \"open\",\n          \"description\": \"Cajado de Cura: 24 antes, UMD sucesso e cura do cabelo negro aos 5PV, saldo 23. Uma utilizacao narrada; conciliar unidade e lancamento sem debito duplicado.\",\n          \"evidence\": [\n            \"T-002874\",\n            \"T-002875\",\n            \"T-002876\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b05-ef04\",\n          \"status\": \"open\",\n          \"description\": \"Varinha Eterna de Curar Ferimentos Graves alojada na espada: um uso narrado no humano, recupera consciencia e pelo menos 4/5 PV; saldo 9/10 ate amanhecer. Oferta posterior de emprestimo/curar tres inconscientes nao executada; saldo permanece 9, nao presumir tres usos ou ressurreicao. Conciliar sem alterar ficha.\",\n          \"evidence\": [\n            \"T-002881\",\n            \"T-002882\",\n            \"T-002890\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    }\n  ]\n}\n"
+      }
+    ]
+  },
+  "transaction_payload_pending": false,
+  "preparation_run": 52881700183
+}
