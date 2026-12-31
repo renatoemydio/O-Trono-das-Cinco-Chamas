@@ -1,0 +1,436 @@
+{
+  "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+  "session": "SES-000009",
+  "kind": "cp3-lot-approval",
+  "approved_by": "renatoemydio",
+  "lot": 3,
+  "receipt_reference": "controle/operacoes/recibos/34e98c2b96bde1f52759a039dc0cff3a00e003db6d9dfa87ab36590f567d8165.json",
+  "recorded_commit": "9ebbbf92c724e97fcca20bad8d952a50e274b2e1",
+  "origin": "Aceite expresso de Renato em 30/12/2026 22h26 BRT das 17 ocorrencias documentais, 40 posicoes e seis pendencias; somente consolidacao documental, sem efeitos.",
+  "transaction_payload": {
+    "campaign_id": "1f5b0631-cee3-42a1-aa4a-b7fb67453163",
+    "cause": "SES-000009-CP3-LOTE-03",
+    "author": "Mestre",
+    "authorization": "historico/SES-000009/cp3/aceites/lote-03-autorizacao.json",
+    "expected_commit": "f5b79da69bc218e9e397a1ef14e5915ecceedeb0",
+    "actions": [
+      {
+        "kind": "identity-create",
+        "prefix": "I",
+        "expected_next": 587,
+        "expected_queue_sha256": "a32b305a77fbfaba73979f4acc327a65c8ea14a65037a336fb815c11f43249bd",
+        "queue_page_expected_sha256": "99a3a6beda9768a0edd347a9539558c62821e5cab5626b53e9863142aa6ece1f",
+        "records": [
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-31e570b7b4907f8146ad699c12f673611df72d10f4d5ba6b415e82863f453a0c",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-31e570b7b4907f8146ad699c12f673611df72d10f4d5ba6b415e82863f453a0c",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002794, T-002795, T-002796"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a01",
+              "category": "decisao",
+              "effect_key": null,
+              "evidence": [
+                "T-002794",
+                "T-002795",
+                "T-002796"
+              ]
+            },
+            "page_content": "# Deliberação de deslocamento aéreo\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-31e570b7b4907f8146ad699c12f673611df72d10f4d5ba6b415e82863f453a0c)\n\n**Categoria:** decisao\n\n**Estado epistêmico:** decisão declarada, hipótese não confirmada\n\n**Mensagens de origem:** [T-002794](T-002794.md), [T-002795](T-002795.md), [T-002796](T-002796.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-cd47bb1974451526f7c32c7051cb785ace31915c13e22f7ce9456c48423b0097",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-cd47bb1974451526f7c32c7051cb785ace31915c13e22f7ce9456c48423b0097",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002797"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a02",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002797"
+              ]
+            },
+            "page_content": "# Chegada à propriedade por grifos\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-cd47bb1974451526f7c32c7051cb785ace31915c13e22f7ce9456c48423b0097)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002797](T-002797.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-838b5e5316590db8dfad954a0bbcb3697bc7730966805295a23d62fc6b076c61",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-838b5e5316590db8dfad954a0bbcb3697bc7730966805295a23d62fc6b076c61",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002798, T-002799"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a03",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002798",
+                "T-002799"
+              ]
+            },
+            "page_content": "# Entrada e invisibilidade\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-838b5e5316590db8dfad954a0bbcb3697bc7730966805295a23d62fc6b076c61)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002798](T-002798.md), [T-002799](T-002799.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-a23cbe918ddd9ebc78a02cb484d5613f6f72a794f9d9941d6f4a54237f82d851",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-a23cbe918ddd9ebc78a02cb484d5613f6f72a794f9d9941d6f4a54237f82d851",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002802, T-002803, T-002804, T-002805"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a04",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002802",
+                "T-002803",
+                "T-002804",
+                "T-002805"
+              ]
+            },
+            "page_content": "# Aproximação e observação furtiva\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-a23cbe918ddd9ebc78a02cb484d5613f6f72a794f9d9941d6f4a54237f82d851)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002802](T-002802.md), [T-002803](T-002803.md), [T-002804](T-002804.md), [T-002805](T-002805.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-e0a7fff953d38f6254eb6ce41e9fbd5660cede7543451888d4bfb5da97eba091",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-e0a7fff953d38f6254eb6ce41e9fbd5660cede7543451888d4bfb5da97eba091",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002807"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a05",
+              "category": "percepcao",
+              "effect_key": null,
+              "evidence": [
+                "T-002807"
+              ]
+            },
+            "page_content": "# Descrição física da mulher\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-e0a7fff953d38f6254eb6ce41e9fbd5660cede7543451888d4bfb5da97eba091)\n\n**Categoria:** percepcao\n\n**Estado epistêmico:** percepção narrada com limites explicitados\n\n**Mensagens de origem:** [T-002807](T-002807.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-0c6c2088c3caaf5b835017ecbcee55007ea3e2c23061d7e99052daf6d3f7e7ba",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-0c6c2088c3caaf5b835017ecbcee55007ea3e2c23061d7e99052daf6d3f7e7ba",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002808, T-002809"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a06",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002808",
+                "T-002809"
+              ]
+            },
+            "page_content": "# Fim da invisibilidade e contato\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-0c6c2088c3caaf5b835017ecbcee55007ea3e2c23061d7e99052daf6d3f7e7ba)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002808](T-002808.md), [T-002809](T-002809.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-7cecf458050974d9516bedbbbd4b2bef18c93a651dc33c708cfd4cc7861a7696",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-7cecf458050974d9516bedbbbd4b2bef18c93a651dc33c708cfd4cc7861a7696",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002810, T-002811"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a07",
+              "category": "relato",
+              "effect_key": null,
+              "evidence": [
+                "T-002810",
+                "T-002811"
+              ]
+            },
+            "page_content": "# Contato e depoimento inicial\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-7cecf458050974d9516bedbbbd4b2bef18c93a651dc33c708cfd4cc7861a7696)\n\n**Categoria:** relato\n\n**Estado epistêmico:** relato atribuído a interlocutor; sem corroborar conteúdo\n\n**Mensagens de origem:** [T-002810](T-002810.md), [T-002811](T-002811.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-eefe674fdcd7f7e6ae37d572dbb36d51594081cd05a34fe1f7638de1c00ae790",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-eefe674fdcd7f7e6ae37d572dbb36d51594081cd05a34fe1f7638de1c00ae790",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002812, T-002813"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a08",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002812",
+                "T-002813"
+              ]
+            },
+            "page_content": "# Reunião na propriedade\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-eefe674fdcd7f7e6ae37d572dbb36d51594081cd05a34fe1f7638de1c00ae790)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002812](T-002812.md), [T-002813](T-002813.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-557ff45b4de274d90e51b3bd1eb887f2f7700324dfbac75320ca9173bcf48fe9",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-557ff45b4de274d90e51b3bd1eb887f2f7700324dfbac75320ca9173bcf48fe9",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002813"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a09",
+              "category": "relato",
+              "effect_key": null,
+              "evidence": [
+                "T-002813"
+              ]
+            },
+            "page_content": "# Depoimentos de perda e transporte\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-557ff45b4de274d90e51b3bd1eb887f2f7700324dfbac75320ca9173bcf48fe9)\n\n**Categoria:** relato\n\n**Estado epistêmico:** relato atribuído a interlocutor; sem corroborar conteúdo\n\n**Mensagens de origem:** [T-002813](T-002813.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-ea7c98d8a22dbeedf5c4aba68131db406e7eaa2688a9c8eb348e29dfa9790fb7",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-ea7c98d8a22dbeedf5c4aba68131db406e7eaa2688a9c8eb348e29dfa9790fb7",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002814, T-002815"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a10",
+              "category": "percepcao",
+              "effect_key": null,
+              "evidence": [
+                "T-002814",
+                "T-002815"
+              ]
+            },
+            "page_content": "# Exame espacial e abertura de hipótese\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-ea7c98d8a22dbeedf5c4aba68131db406e7eaa2688a9c8eb348e29dfa9790fb7)\n\n**Categoria:** percepcao\n\n**Estado epistêmico:** percepção narrada com limites explicitados\n\n**Mensagens de origem:** [T-002814](T-002814.md), [T-002815](T-002815.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-6046e12a0040ba9e07029f01c93b5d7babf7c492a579882f6f7cb90000f2e9fa",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-6046e12a0040ba9e07029f01c93b5d7babf7c492a579882f6f7cb90000f2e9fa",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002815, T-002816, T-002817"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a11",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002815",
+                "T-002816",
+                "T-002817"
+              ]
+            },
+            "page_content": "# Inspeção do batente, corredor e cerca\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-6046e12a0040ba9e07029f01c93b5d7babf7c492a579882f6f7cb90000f2e9fa)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002815](T-002815.md), [T-002816](T-002816.md), [T-002817](T-002817.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-33e9bb6271265b4b3e134ad194c6f20296d7c61348be2868c668a0384786c5d2",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-33e9bb6271265b4b3e134ad194c6f20296d7c61348be2868c668a0384786c5d2",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002818, T-002819"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a12",
+              "category": "decisao",
+              "effect_key": null,
+              "evidence": [
+                "T-002818",
+                "T-002819"
+              ]
+            },
+            "page_content": "# Divisão da investigação\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-33e9bb6271265b4b3e134ad194c6f20296d7c61348be2868c668a0384786c5d2)\n\n**Categoria:** decisao\n\n**Estado epistêmico:** decisão declarada, hipótese não confirmada\n\n**Mensagens de origem:** [T-002818](T-002818.md), [T-002819](T-002819.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-160439e11ae1e4a71d0b89818dd52097a64f764bddad01eb71070b2fdab0c476",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-160439e11ae1e4a71d0b89818dd52097a64f764bddad01eb71070b2fdab0c476",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002820, T-002821, T-002822, T-002823"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a13",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002820",
+                "T-002821",
+                "T-002822",
+                "T-002823"
+              ]
+            },
+            "page_content": "# Rastreamento para oeste até a grota\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-160439e11ae1e4a71d0b89818dd52097a64f764bddad01eb71070b2fdab0c476)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002820](T-002820.md), [T-002821](T-002821.md), [T-002822](T-002822.md), [T-002823](T-002823.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-7c81c59da506fc76d6536cc3ffe4feb32be0baeef9f83c2ada9bdfc48aded425",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-7c81c59da506fc76d6536cc3ffe4feb32be0baeef9f83c2ada9bdfc48aded425",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002824, T-002825"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a14",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002824",
+                "T-002825"
+              ]
+            },
+            "page_content": "# Comunicação e perda temporária da trilha\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-7c81c59da506fc76d6536cc3ffe4feb32be0baeef9f83c2ada9bdfc48aded425)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002824](T-002824.md), [T-002825](T-002825.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-687ea80eb454928f5360d992bdc26c77bac0e57028de6f067c54bb2102d53777",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-687ea80eb454928f5360d992bdc26c77bac0e57028de6f067c54bb2102d53777",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002826, T-002827"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a15",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002826",
+                "T-002827"
+              ]
+            },
+            "page_content": "# Busca de uma hora e demonstração da cerca\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-687ea80eb454928f5360d992bdc26c77bac0e57028de6f067c54bb2102d53777)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002826](T-002826.md), [T-002827](T-002827.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-00953471f7bbc06b09651833af59c0cd81d9c58ed6e2abd29bfc960a5f6cac8e",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-00953471f7bbc06b09651833af59c0cd81d9c58ed6e2abd29bfc960a5f6cac8e",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002828, T-002829"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a16",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002828",
+                "T-002829"
+              ]
+            },
+            "page_content": "# Recuperação de trilha rumo sudeste\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-00953471f7bbc06b09651833af59c0cd81d9c58ed6e2abd29bfc960a5f6cac8e)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002828](T-002828.md), [T-002829](T-002829.md)\n"
+          },
+          {
+            "properties": {
+              "Classe": "Ocorrência",
+              "Estado": "Confirmado",
+              "Proprietário": "Histórico",
+              "ID físico": "historico/SES-000009/cp3/LOTE-03.md#oc-b0360ad92ff8c87c3d33eeec163da5f0c8b5dbb1f3b564f3f07f07d221efdeff",
+              "URL físico": "https://github.com/renatoemydio/O-Trono-das-Cinco-Chamas/blob/main/historico/SES-000009/cp3/LOTE-03.md#oc-b0360ad92ff8c87c3d33eeec163da5f0c8b5dbb1f3b564f3f07f07d221efdeff",
+              "Origem": "SES-000009 / CP3",
+              "Prova": "T-002830, T-002831"
+            },
+            "association": {
+              "session": "SES-000009",
+              "lot": 3,
+              "occurrence_key": "s9-b03-a17",
+              "category": "fato",
+              "effect_key": null,
+              "evidence": [
+                "T-002830",
+                "T-002831"
+              ]
+            },
+            "page_content": "# Confirmação do ramal e hipótese de cúmplice\n\n[Ocorrência no Histórico](../../historico/SES-000009/cp3/LOTE-03.md#oc-b0360ad92ff8c87c3d33eeec163da5f0c8b5dbb1f3b564f3f07f07d221efdeff)\n\n**Categoria:** fato\n\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n\n**Mensagens de origem:** [T-002830](T-002830.md), [T-002831](T-002831.md)\n"
+          }
+        ]
+      },
+      {
+        "kind": "document",
+        "path": "historico/SES-000009/cp3/LOTE-03.md",
+        "expected_sha256": null,
+        "content": "# CP3 — SES-000009 — Lote 03\n\nDocumento de análise; não constitui lançamento mecânico nem aceite.\n\n**Causa:** SES-000009-CP3-LOTE-03\n**Autoria:** Mestre\n**Autorização:** historico/SES-000009/cp3/aceites/lote-03-autorizacao.json\n**Revisão CP2:** 2617607151f2c06b970fe02178e63c5ec2248358\n\n<a id=\"oc-31e570b7b4907f8146ad699c12f673611df72d10f4d5ba6b415e82863f453a0c\"></a>\n## Deliberação de deslocamento aéreo\n\n**Chave:** s9-b03-a01\n**Categoria:** decisao\n**Estado epistêmico:** decisão declarada, hipótese não confirmada\n**Agente:** Aelar e grupo\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Forte e propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nDebatem risco hipotético de observação, propostas de pouso antes da propriedade e exame do acesso; Aelar escolhe partir de imediato por via aérea, subida/descida escalonadas em plano; não prova espionagem, segurança ou execução literal do plano.\n\n**Provas:** [T-002794](../../../controle/identidades/T-002794.md), [T-002795](../../../controle/identidades/T-002795.md), [T-002796](../../../controle/identidades/T-002796.md)\n\n<a id=\"oc-cd47bb1974451526f7c32c7051cb785ace31915c13e22f7ce9456c48423b0097\"></a>\n## Chegada à propriedade por grifos\n\n**Chave:** s9-b03-a02\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Grupo\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Forte e propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nQuatro grifos decolam do forte e ganham altura em círculos apertados; Aureon desce em espiral, demais pousam sucessivamente. Vista da entrada, sulcos, casa, celeiro, porteira parcialmente aberta e pancadas; manhã 27 Nightal 1372 CV.\n\n**Provas:** [T-002797](../../../controle/identidades/T-002797.md)\n\n<a id=\"oc-838b5e5316590db8dfad954a0bbcb3697bc7730966805295a23d62fc6b076c61\"></a>\n## Entrada e invisibilidade\n\n**Chave:** s9-b03-a03\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Aelar e companheiros\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Forte e propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar desmonta, ordena que restantes vigiem entrada e comunicação, Aureon com Thorek; aproxima-se da casa, atravessa porteira invisível pelo anel, uma manifestação única, não novo débito. Pancadas e brisa. Mestre pausa aproximação para verificar documentação.\n\n**Provas:** [T-002798](../../../controle/identidades/T-002798.md), [T-002799](../../../controle/identidades/T-002799.md)\n\n<a id=\"oc-a23cbe918ddd9ebc78a02cb484d5613f6f72a794f9d9941d6f4a54237f82d851\"></a>\n## Aproximação e observação furtiva\n\n**Chave:** s9-b03-a04\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Aelar\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nProssegue cauteloso; pancadas cessam; vê mulher ajustando peça de arca, posição aproximada nove metros. Furtividade solicitada +11 resistida, dado20 e total31; mulher sem sinal de ouvir, sem prova absoluta. Identifica tampa, arca aberta, sacos, penumbra e portas.\n\n**Provas:** [T-002802](../../../controle/identidades/T-002802.md), [T-002803](../../../controle/identidades/T-002803.md), [T-002804](../../../controle/identidades/T-002804.md), [T-002805](../../../controle/identidades/T-002805.md)\n\n<a id=\"oc-e0a7fff953d38f6254eb6ce41e9fbd5660cede7543451888d4bfb5da97eba091\"></a>\n## Descrição física da mulher\n\n**Chave:** s9-b03-a05\n**Categoria:** percepcao\n**Estado epistêmico:** percepção narrada com limites explicitados\n**Agente:** Mestre e jogador\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nMestre descreve mulher humana aproximadamente 40 anos, estatura mediana, ombros largos, antebraços fortes, camisa de linho, saia castanha, avental azul, rosto largo, sobrancelhas assimétricas e trança castanha grisalha. Idade aproximada; identificação nominal posterior.\n\n**Provas:** [T-002807](../../../controle/identidades/T-002807.md)\n\n<a id=\"oc-0c6c2088c3caaf5b835017ecbcee55007ea3e2c23061d7e99052daf6d3f7e7ba\"></a>\n## Fim da invisibilidade e contato\n\n**Chave:** s9-b03-a06\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Aelar e mulher\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar desfaz invisibilidade e cumprimenta; Mestre confirma único encerramento; mulher assustada só percebe após endireitar-se e pergunta pela barulheira.\n\n**Provas:** [T-002808](../../../controle/identidades/T-002808.md), [T-002809](../../../controle/identidades/T-002809.md)\n\n<a id=\"oc-7cecf458050974d9516bedbbbd4b2bef18c93a651dc33c708cfd4cc7861a7696\"></a>\n## Contato e depoimento inicial\n\n**Chave:** s9-b03-a07\n**Categoria:** relato\n**Estado epistêmico:** relato atribuído a interlocutor; sem corroborar conteúdo\n**Agente:** Aelar e Berena\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar declara investigar o saque; Berena apresenta-se e menciona irmão Deren no celeiro, relata tranca destruída por dentro, grão desaparecido, descoberta seis dias antes, reparo e ausência de observação por terem dormido. Não comprova álibi, data do saque nem autoria. Vê grifos e chama Deren.\n\n**Provas:** [T-002810](../../../controle/identidades/T-002810.md), [T-002811](../../../controle/identidades/T-002811.md)\n\n<a id=\"oc-eefe674fdcd7f7e6ae37d572dbb36d51594081cd05a34fe1f7638de1c00ae790\"></a>\n## Reunião na propriedade\n\n**Chave:** s9-b03-a08\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Grupo, Berena e Deren\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar tranquiliza e apresenta companheiros, chama grupo, Aureon permanece com outros três grifos salvo chamado; Deren aparece, Berena conduz grupo ao celeiro.\n\n**Provas:** [T-002812](../../../controle/identidades/T-002812.md), [T-002813](../../../controle/identidades/T-002813.md)\n\n<a id=\"oc-557ff45b4de274d90e51b3bd1eb887f2f7700324dfbac75320ca9173bcf48fe9\"></a>\n## Depoimentos de perda e transporte\n\n**Chave:** s9-b03-a09\n**Categoria:** relato\n**Estado epistêmico:** relato atribuído a interlocutor; sem corroborar conteúdo\n**Agente:** Berena e Deren\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nBerena relata casa não saqueada e cereal levado; Deren demonstra saco/afirma carregar individualmente; relata viagem com reserva do moinho depois do saque. Mostra reparo, lasca e interior; distinguir marcas pós-saque de marcas investigadas.\n\n**Provas:** [T-002813](../../../controle/identidades/T-002813.md)\n\n<a id=\"oc-ea7c98d8a22dbeedf5c4aba68131db406e7eaa2688a9c8eb348e29dfa9790fb7\"></a>\n## Exame espacial e abertura de hipótese\n\n**Chave:** s9-b03-a10\n**Categoria:** percepcao\n**Estado epistêmico:** percepção narrada com limites explicitados\n**Agente:** Aelar e grupo\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nJogador pede descrição/plantas; questiona retirada pela frente, divide tarefas. Plantas e escala aproximadas, casa/celeiro e corredor, porteira, carroça e lomba; sem segunda porta visível, não ausência absoluta. Deren explica que retirada a pé pelos fundos seria possível, sem prova.\n\n**Provas:** [T-002814](../../../controle/identidades/T-002814.md), [T-002815](../../../controle/identidades/T-002815.md)\n\n<a id=\"oc-6046e12a0040ba9e07029f01c93b5d7babf7c492a579882f6f7cb90000f2e9fa\"></a>\n## Inspeção do batente, corredor e cerca\n\n**Chave:** s9-b03-a11\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Grupo e proprietários\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nBerena mostra reparo; Procurar +12 CD12 dispensado dado, fibras antigas dobradas para dentro. Thilvara e Deren examinam painel removível, marcas pisoteadas; Rastrear 20+9=29, perda de continuidade, sulcos de rodas terminam no terreiro, painel abre/remonta 3 m, campo visual interrompido. Idade/identidade das marcas indeterminadas. Relatos de passadas de Deren e noite de Berena.\n\n**Provas:** [T-002815](../../../controle/identidades/T-002815.md), [T-002816](../../../controle/identidades/T-002816.md), [T-002817](../../../controle/identidades/T-002817.md)\n\n<a id=\"oc-33e9bb6271265b4b3e134ad194c6f20296d7c61348be2868c668a0384786c5d2\"></a>\n## Divisão da investigação\n\n**Chave:** s9-b03-a12\n**Categoria:** decisao\n**Estado epistêmico:** decisão declarada, hipótese não confirmada\n**Agente:** Aelar e grupo\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Propriedade rural a oeste de Ninho Verde\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nHipótese saqueadores pelos fundos; Aelar propõe seguir além da lomba, Thilvara apoia e pede comunicação, Deren mostra botas, Thorek examinará abertura externa, Tae examinará região de sacos. Ação de seguir ainda não executada em 72.\n\n**Provas:** [T-002818](../../../controle/identidades/T-002818.md), [T-002819](../../../controle/identidades/T-002819.md)\n\n<a id=\"oc-160439e11ae1e4a71d0b89818dd52097a64f764bddad01eb71070b2fdab0c476\"></a>\n## Rastreamento para oeste até a grota\n\n**Chave:** s9-b03-a13\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Aelar\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Caminho entre propriedade, grota e ramal sudeste\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nPassagem aberta e avanço além da cerca, carreiro estreito sem dois sulcos nas margens até lomba; curva em baixada, Sobrevivência 18+9=27, quatro pares de botas (ao menos), salto esquerdo falho, covas e grãos de cereal, quase 1,5 km campo sem casco/roda junto às marcas. Estrada de carroças na grota, última marca antes do sulco; rota da carga e autoria não confirmadas.\n\n**Provas:** [T-002820](../../../controle/identidades/T-002820.md), [T-002821](../../../controle/identidades/T-002821.md), [T-002822](../../../controle/identidades/T-002822.md), [T-002823](../../../controle/identidades/T-002823.md)\n\n<a id=\"oc-7c81c59da506fc76d6536cc3ffe4feb32be0baeef9f83c2ada9bdfc48aded425\"></a>\n## Comunicação e perda temporária da trilha\n\n**Chave:** s9-b03-a14\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Aelar e Thilvara\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Caminho entre propriedade, grota e ramal sudeste\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar informa rastro, sem perigo à vista; Thilvara permanece. Sobrevivência 15+9=24 contra CD25, roda sobre parte da marca, falha diferente a NO; rumo ou transbordo indeterminado. Uma hora necessária para nova tentativa.\n\n**Provas:** [T-002824](../../../controle/identidades/T-002824.md), [T-002825](../../../controle/identidades/T-002825.md)\n\n<a id=\"oc-687ea80eb454928f5360d992bdc26c77bac0e57028de6f067c54bb2102d53777\"></a>\n## Busca de uma hora e demonstração da cerca\n\n**Chave:** s9-b03-a15\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Aelar e Thorek\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Caminho entre propriedade, grota e ramal sudeste\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar permanece procurando, uma hora de busca real, examina margens desde sulcos. Thorek relata abrir por fora após demonstração de Deren, antes tateava mourão errado; demais continuaram na propriedade.\n\n**Provas:** [T-002826](../../../controle/identidades/T-002826.md), [T-002827](../../../controle/identidades/T-002827.md)\n\n<a id=\"oc-00953471f7bbc06b09651833af59c0cd81d9c58ed6e2abd29bfc960a5f6cac8e\"></a>\n## Recuperação de trilha rumo sudeste\n\n**Chave:** s9-b03-a16\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Aelar\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Caminho entre propriedade, grota e ramal sudeste\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nSobrevivência 17+9=26 CD25; salto falhado e seis passadas próximas, outras solas; quatro seguem a pé SE estrada; 1,5 km até bifurcação, leste lavouras, ramal SE pedregoso; casco posterior à bota, intervalo desconhecido.\n\n**Provas:** [T-002828](../../../controle/identidades/T-002828.md), [T-002829](../../../controle/identidades/T-002829.md)\n\n<a id=\"oc-b0360ad92ff8c87c3d33eeec163da5f0c8b5dbb1f3b564f3f07f07d221efdeff\"></a>\n## Confirmação do ramal e hipótese de cúmplice\n\n**Chave:** s9-b03-a17\n**Categoria:** fato\n**Estado epistêmico:** evento ficcional narrado; hipóteses conservadas como tais\n**Agente:** Aelar e Thorek\n**Tempo:** 27 Nightal, 1372 CV; manhã, horário exato indeterminado\n**Local:** Caminho entre propriedade, grota e ramal sudeste\n**Causa:** SES-000009-CP3-LOTE-03\n**Encaminhamento:** Histórico\n**Chave de efeito:** Não estabelecido\n\nAelar pede esclarecimento de terreno; transmite hipótese de antigo trabalhador, Thorek promete investigar, sem resultado. Sobrevivência 20+9=29 CD25; uma sola conhecida passou pelo caminho das lavouras em sentido inverso antes do grupo, quatro seguem ramal SE a pé, não prova origem nas lavouras. Alto da encosta, riacho avistado, curva oculta e chegada do grupo à água não confirmadas.\n\n**Provas:** [T-002830](../../../controle/identidades/T-002830.md), [T-002831](../../../controle/identidades/T-002831.md)\n\n## Candidatos\n\n- s9-b01-ef01 — open: Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.\n  Provas: T-002755, T-002756, T-002757, T-002785; resolução: Não estabelecido\n- s9-b01-ef02 — open: Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.\n  Provas: T-002757, T-002758, T-002759, T-002760, T-002761; resolução: Não estabelecido\n- s9-b01-ef03 — open: Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.\n  Provas: T-002755, T-002756, T-002759, T-002761, T-002766, T-002785; resolução: Não estabelecido\n- s9-b01-inv01 — open: Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção. Propriedade inspecionada; depoimentos Berena/Deren, trilha a pé de ao menos quatro rumo SE documentados. Autoria, origem exata da carga, destino e eventual cúmplice indeterminados. Última marca confirmada após bifurcação, Aelar no alto avista riacho.\n  Provas: T-002767, T-002769, T-002771, T-002775, T-002779, T-002783, T-002789, T-002793, T-002811, T-002813, T-002815, T-002817, T-002823, T-002825, T-002829, T-002831, T-002833; resolução: Não estabelecido\n- s9-b02-ef01 — open: Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.\n  Provas: T-002785, T-002786, T-002787; resolução: Não estabelecido\n- s9-b02-vis01 — open: Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos. Preservar quatro ilustrações anteriores; novas plantas/croqui reportados sem validação de persistência ou Atlas.\n  Provas: T-002790, T-002791, T-002793, T-002815, T-002833, T-002814, T-002832; resolução: Não estabelecido\n\n## Cobertura declarada\n\n- 47 / T-002794 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 48 / T-002795 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 49 / T-002796 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 50 / T-002797 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 51 / T-002798 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 52 / T-002799 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 53 / T-002800 / no&#95;occurrence: Solicitação/retomada extrajogo sem nova ocorrência ou candidato.\n- 54 / T-002801 / no&#95;occurrence: Solicitação/retomada extrajogo sem nova ocorrência ou candidato.\n- 55 / T-002802 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 56 / T-002803 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 57 / T-002804 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 58 / T-002805 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 59 / T-002806 / no&#95;occurrence: Solicitação/retomada extrajogo sem nova ocorrência ou candidato.\n- 60 / T-002807 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 61 / T-002808 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 62 / T-002809 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 63 / T-002810 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 64 / T-002811 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 65 / T-002812 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 66 / T-002813 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 67 / T-002814 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 68 / T-002815 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 69 / T-002816 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 70 / T-002817 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 71 / T-002818 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 72 / T-002819 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 73 / T-002820 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 74 / T-002821 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 75 / T-002822 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 76 / T-002823 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 77 / T-002824 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 78 / T-002825 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 79 / T-002826 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 80 / T-002827 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 81 / T-002828 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 82 / T-002829 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 83 / T-002830 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 84 / T-002831 / occurrence: Ocorrência documental conciliada e referência T preservada.\n- 85 / T-002832 / candidate: Material visual/documental reportado, sem avanço ficcional.\n- 86 / T-002833 / candidate: Material visual/documental reportado, sem avanço ficcional.\n"
+      },
+      {
+        "kind": "document",
+        "path": "historico/SES-000009/cp3/controle-lotes.json",
+        "expected_sha256": "80d7bad35be2f3650d761c7c4d3f666944386c7a22cc13eac16b7b0c27143c95",
+        "content": "{\n  \"version\": 1,\n  \"session\": \"SES-000009\",\n  \"lots\": [\n    {\n      \"number\": 1,\n      \"kind\": \"analysis\",\n      \"state\": \"approved\",\n      \"dependencies\": [],\n      \"document\": \"historico/SES-000009/cp3/LOTE-01.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/6923b1471b16c25d80187128082eca9af1c2d4ae468f2442088e6bd9bb094da4.json\",\n      \"approval_reference\": \"historico/SES-000009/cp3/aceites/lote-01-aceite.json\",\n      \"covered\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6,\n        7,\n        8,\n        9,\n        10,\n        11,\n        12,\n        13,\n        14,\n        15,\n        16,\n        17,\n        18,\n        19,\n        20,\n        21,\n        22,\n        23,\n        24\n      ],\n      \"context\": [\n        25,\n        26\n      ],\n      \"occurrence_keys\": [\n        \"s9-b01-a01\",\n        \"s9-b01-a02\",\n        \"s9-b01-a03\",\n        \"s9-b01-a04\",\n        \"s9-b01-a05\",\n        \"s9-b01-a06\",\n        \"s9-b01-a07\",\n        \"s9-b01-a08\",\n        \"s9-b01-a09\",\n        \"s9-b01-a10\",\n        \"s9-b01-a11\",\n        \"s9-b01-a12\",\n        \"s9-b01-a13\",\n        \"s9-b01-a14\",\n        \"s9-b01-h01\",\n        \"s9-b01-p01\",\n        \"s9-b01-p02\",\n        \"s9-b01-r05\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s9-b01-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002757\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef02\",\n          \"status\": \"open\",\n          \"description\": \"Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.\",\n          \"evidence\": [\n            \"T-002757\",\n            \"T-002758\",\n            \"T-002759\",\n            \"T-002760\",\n            \"T-002761\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef03\",\n          \"status\": \"open\",\n          \"description\": \"Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002759\",\n            \"T-002761\",\n            \"T-002766\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-inv01\",\n          \"status\": \"open\",\n          \"description\": \"Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes.\",\n          \"evidence\": [\n            \"T-002767\",\n            \"T-002769\",\n            \"T-002771\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    },\n    {\n      \"number\": 2,\n      \"kind\": \"analysis\",\n      \"state\": \"approved\",\n      \"dependencies\": [\n        1\n      ],\n      \"document\": \"historico/SES-000009/cp3/LOTE-02.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/12ed3588f07f2ee72d1f74f00047f5813c835ddf61614ce66e588b413c87f756.json\",\n      \"approval_reference\": \"historico/SES-000009/cp3/aceites/lote-02-aceite.json\",\n      \"covered\": [\n        25,\n        26,\n        27,\n        28,\n        29,\n        30,\n        31,\n        32,\n        33,\n        34,\n        35,\n        36,\n        37,\n        38,\n        39,\n        40,\n        41,\n        42,\n        43,\n        44,\n        45,\n        46\n      ],\n      \"context\": [],\n      \"occurrence_keys\": [\n        \"s9-b02-a01\",\n        \"s9-b02-a02\",\n        \"s9-b02-a03\",\n        \"s9-b02-a04\",\n        \"s9-b02-a05\",\n        \"s9-b02-a06\",\n        \"s9-b02-a07\",\n        \"s9-b02-a08\",\n        \"s9-b02-a09\",\n        \"s9-b02-a10\",\n        \"s9-b02-a11\",\n        \"s9-b02-a12\",\n        \"s9-b02-a13\",\n        \"s9-b02-a14\",\n        \"s9-b02-a15\",\n        \"s9-b02-a16\",\n        \"s9-b02-a17\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s9-b01-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002757\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef02\",\n          \"status\": \"open\",\n          \"description\": \"Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.\",\n          \"evidence\": [\n            \"T-002757\",\n            \"T-002758\",\n            \"T-002759\",\n            \"T-002760\",\n            \"T-002761\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef03\",\n          \"status\": \"open\",\n          \"description\": \"Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002759\",\n            \"T-002761\",\n            \"T-002766\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-inv01\",\n          \"status\": \"open\",\n          \"description\": \"Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção.\",\n          \"evidence\": [\n            \"T-002767\",\n            \"T-002769\",\n            \"T-002771\",\n            \"T-002775\",\n            \"T-002779\",\n            \"T-002783\",\n            \"T-002789\",\n            \"T-002793\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.\",\n          \"evidence\": [\n            \"T-002785\",\n            \"T-002786\",\n            \"T-002787\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-vis01\",\n          \"status\": \"open\",\n          \"description\": \"Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos.\",\n          \"evidence\": [\n            \"T-002790\",\n            \"T-002791\",\n            \"T-002793\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    },\n    {\n      \"number\": 3,\n      \"kind\": \"analysis\",\n      \"state\": \"pending_approval\",\n      \"dependencies\": [\n        1,\n        2\n      ],\n      \"document\": \"historico/SES-000009/cp3/LOTE-03.md\",\n      \"receipt_reference\": \"controle/operacoes/recibos/34e98c2b96bde1f52759a039dc0cff3a00e003db6d9dfa87ab36590f567d8165.json\",\n      \"approval_reference\": null,\n      \"covered\": [\n        47,\n        48,\n        49,\n        50,\n        51,\n        52,\n        53,\n        54,\n        55,\n        56,\n        57,\n        58,\n        59,\n        60,\n        61,\n        62,\n        63,\n        64,\n        65,\n        66,\n        67,\n        68,\n        69,\n        70,\n        71,\n        72,\n        73,\n        74,\n        75,\n        76,\n        77,\n        78,\n        79,\n        80,\n        81,\n        82,\n        83,\n        84,\n        85,\n        86\n      ],\n      \"context\": [],\n      \"occurrence_keys\": [\n        \"s9-b03-a01\",\n        \"s9-b03-a02\",\n        \"s9-b03-a03\",\n        \"s9-b03-a04\",\n        \"s9-b03-a05\",\n        \"s9-b03-a06\",\n        \"s9-b03-a07\",\n        \"s9-b03-a08\",\n        \"s9-b03-a09\",\n        \"s9-b03-a10\",\n        \"s9-b03-a11\",\n        \"s9-b03-a12\",\n        \"s9-b03-a13\",\n        \"s9-b03-a14\",\n        \"s9-b03-a15\",\n        \"s9-b03-a16\",\n        \"s9-b03-a17\"\n      ],\n      \"effect_keys\": [],\n      \"candidates\": [\n        {\n          \"key\": \"s9-b01-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002757\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef02\",\n          \"status\": \"open\",\n          \"description\": \"Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.\",\n          \"evidence\": [\n            \"T-002757\",\n            \"T-002758\",\n            \"T-002759\",\n            \"T-002760\",\n            \"T-002761\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-ef03\",\n          \"status\": \"open\",\n          \"description\": \"Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.\",\n          \"evidence\": [\n            \"T-002755\",\n            \"T-002756\",\n            \"T-002759\",\n            \"T-002761\",\n            \"T-002766\",\n            \"T-002785\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b01-inv01\",\n          \"status\": \"open\",\n          \"description\": \"Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção. Propriedade inspecionada; depoimentos Berena/Deren, trilha a pé de ao menos quatro rumo SE documentados. Autoria, origem exata da carga, destino e eventual cúmplice indeterminados. Última marca confirmada após bifurcação, Aelar no alto avista riacho.\",\n          \"evidence\": [\n            \"T-002767\",\n            \"T-002769\",\n            \"T-002771\",\n            \"T-002775\",\n            \"T-002779\",\n            \"T-002783\",\n            \"T-002789\",\n            \"T-002793\",\n            \"T-002811\",\n            \"T-002813\",\n            \"T-002815\",\n            \"T-002817\",\n            \"T-002823\",\n            \"T-002825\",\n            \"T-002829\",\n            \"T-002831\",\n            \"T-002833\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-ef01\",\n          \"status\": \"open\",\n          \"description\": \"Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.\",\n          \"evidence\": [\n            \"T-002785\",\n            \"T-002786\",\n            \"T-002787\"\n          ],\n          \"resolution\": null\n        },\n        {\n          \"key\": \"s9-b02-vis01\",\n          \"status\": \"open\",\n          \"description\": \"Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos. Preservar quatro ilustrações anteriores; novas plantas/croqui reportados sem validação de persistência ou Atlas.\",\n          \"evidence\": [\n            \"T-002790\",\n            \"T-002791\",\n            \"T-002793\",\n            \"T-002815\",\n            \"T-002833\",\n            \"T-002814\",\n            \"T-002832\"\n          ],\n          \"resolution\": null\n        }\n      ]\n    }\n  ]\n}\n"
+      }
+    ]
+  },
+  "transaction_payload_pending": false,
+  "preparation_run": 52877535391
+}
