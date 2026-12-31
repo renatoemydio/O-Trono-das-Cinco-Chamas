@@ -580,6 +580,251 @@
           "resolution": null
         }
       ]
+    },
+    {
+      "number": 5,
+      "kind": "analysis",
+      "state": "pending_approval",
+      "dependencies": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "document": "historico/SES-000009/cp3/LOTE-05.md",
+      "receipt_reference": "controle/operacoes/recibos/5b25f9ea9e104b27d7a8858b2b2227968940c026cc3f8c050f1964697cb0d3fe.json",
+      "approval_reference": null,
+      "covered": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "context": [],
+      "occurrence_keys": [
+        "s9-b05-a01",
+        "s9-b05-a02",
+        "s9-b05-a03",
+        "s9-b05-a04",
+        "s9-b05-a05",
+        "s9-b05-a06",
+        "s9-b05-a07",
+        "s9-b05-a08",
+        "s9-b05-a09",
+        "s9-b05-a10",
+        "s9-b05-a11",
+        "s9-b05-a12",
+        "s9-b05-a13",
+        "s9-b05-a14",
+        "s9-b05-a15",
+        "s9-b05-a16",
+        "s9-b05-a17",
+        "s9-b05-a18",
+        "s9-b05-a19",
+        "s9-b05-a20",
+        "s9-b05-a21",
+        "s9-b05-a22",
+        "s9-b05-a23"
+      ],
+      "effect_keys": [],
+      "candidates": [
+        {
+          "key": "s9-b01-ef01",
+          "status": "open",
+          "description": "Transferência de propriedade confirmada na ficção: manto de resistência +1, poção ver invisível, três poções curar ferimentos moderados, pergaminho névoa ácida; seis unidades, localização física inalterada. Reconciliação de inventários pendente, sem aplicar agora. T-002785 confirma que o manto ainda tem marca de venda conflitante com reserva a Tae; sem reconciliação aplicada.",
+          "evidence": [
+            "T-002755",
+            "T-002756",
+            "T-002757",
+            "T-002785"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b01-ef02",
+          "status": "open",
+          "description": "Duas utilizações das Botas do Teletransporte resolvidas no jogo; restante declarado um. Reconciliação mecânica com a ficha pendente, sem novo débito.",
+          "evidence": [
+            "T-002757",
+            "T-002758",
+            "T-002759",
+            "T-002760",
+            "T-002761"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b01-ef03",
+          "status": "open",
+          "description": "Comércio: referência de mercado 400 PO e revenda 200 PO incluindo cavalo, manto excluído. Sem comprovação de preço efetivo, liquidação, gastos de guarda, receita líquida, saldo ou baixa patrimonial. T-002785 mantém 200 PO como referência bruta, preço efetivo e taxa de Tarred não confirmados.",
+          "evidence": [
+            "T-002755",
+            "T-002756",
+            "T-002759",
+            "T-002761",
+            "T-002766",
+            "T-002785"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b01-inv01",
+          "status": "open",
+          "description": "Identidade dos saqueadores, destino das mercadorias, testemunhas e possíveis receptadores permanecem indeterminados; inspeção da propriedade e duração precisa da diligência pendentes. Relatos adicionais não encerram a investigação; orientação do forte ainda não comprova chegada ou inspeção. Propriedade inspecionada; depoimentos Berena/Deren, trilha a pé de ao menos quatro rumo SE documentados. Autoria, origem exata da carga, destino e eventual cúmplice indeterminados. Última marca confirmada após bifurcação, Aelar no alto avista riacho. Rastro confirmado até lajes e dentro da ravina; quatro caminharam, indicativos de transferência de volume junto à rampa. No acampamento quatro homens e oito kobolds, mas não é possível identificar donos das quatro botas. Relato de recolher queda dos carros e pagamento após conferência no acampamento, saco metal sonoro e taça amassada relatada; origem da carga, autoria, destino e identidade contratante não provados. Ruivo liderança sobre carga observada, liderança geral apenas hipótese. Aelar encontrou grupo reunido e combateu, rendeu quatro humanos e um kobold consciente; quatro kobolds mortos e tres inconscientes estabilizados ao fim da espera. Ruivo alega contratar outros tres e receber oito kobolds para carga, corrobora ajuda de kobold ao irmao apos roda passar sobre pe; nao demonstra autoria do saque, provenance da carga, contratante externo, destino/receptadores ou cumplice da propriedade. Carga/saco, taca de prata e armas continuam sem mutacao de custodia demonstrada; sem interrogatorio final, sem prisao/entrega posterior presumida.",
+          "evidence": [
+            "T-002767",
+            "T-002769",
+            "T-002771",
+            "T-002775",
+            "T-002779",
+            "T-002783",
+            "T-002789",
+            "T-002793",
+            "T-002811",
+            "T-002813",
+            "T-002815",
+            "T-002817",
+            "T-002823",
+            "T-002825",
+            "T-002829",
+            "T-002831",
+            "T-002833",
+            "T-002835",
+            "T-002837",
+            "T-002839",
+            "T-002841",
+            "T-002853",
+            "T-002855",
+            "T-002857",
+            "T-002866",
+            "T-002872",
+            "T-002876",
+            "T-002878",
+            "T-002880",
+            "T-002884",
+            "T-002886",
+            "T-002890"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b02-ef01",
+          "status": "open",
+          "description": "Uma única obrigação de hospedagem de 2 PO, paga na ficção e reportada como pendente de lançamento na ficha revisao 325. Não aplicar nem duplicar; confronto mecânico posterior.",
+          "evidence": [
+            "T-002785",
+            "T-002786",
+            "T-002787"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b02-vis01",
+          "status": "open",
+          "description": "Solicitação e planejamento de quatro imagens, produção e armazenamento reportados, quatro referências e quatro links na transcrição. Persistência/propriedades não verificadas e Atlas reportado pendente; estudo visual não substitui retratos canônicos. Preservar quatro ilustrações anteriores; novas plantas/croqui reportados sem validação de persistência ou Atlas. Referenciados Percurso-v02, mapa situacional PNG/PDF Ravina-v01 e duas imagens, segunda reportada final com quatro humanos/oito kobolds. Não confirmados persistência, conteúdo em pixels ou Atlas; não implicam tempo ficcional adicional.",
+          "evidence": [
+            "T-002790",
+            "T-002791",
+            "T-002793",
+            "T-002815",
+            "T-002833",
+            "T-002814",
+            "T-002832",
+            "T-002838",
+            "T-002839",
+            "T-002842",
+            "T-002843",
+            "T-002844",
+            "T-002845"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b04-ef01",
+          "status": "open",
+          "description": "Narrativa T-002847 identifica Gema da Visão (jogador chamou Gema da Verdade em T-002846) e registra exatamente uma rodada de uso na inspeção; não duplicar nem aplicar baixa de ficha. Reconciliação mecânica requer confronto de ficha/uso eventual na etapa própria.",
+          "evidence": [
+            "T-002846",
+            "T-002847"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b05-ef01",
+          "status": "open",
+          "description": "Cajado da Forca Arcana: tres salvas de Misseis Magicos narradas; saldo reportado 12->11->10->9, apenas tres usos do repertorio, identidade/unidade da ficha e eventual consumo ja registrado a reconciliar; nao converter automaticamente em cargas globais ou novo debito.",
+          "evidence": [
+            "T-002861",
+            "T-002866",
+            "T-002872"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b05-ef02",
+          "status": "open",
+          "description": "Cinturao de Batalha: uma ativacao para segunda salva, consumo narrado duas cargas; 3/3 antes, 1/3 depois e na terceira salva. Nao repetir consumo por menções sucessivas; conciliar ficha.",
+          "evidence": [
+            "T-002859",
+            "T-002861",
+            "T-002863",
+            "T-002866",
+            "T-002872"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b05-ef03",
+          "status": "open",
+          "description": "Cajado de Cura: 24 antes, UMD sucesso e cura do cabelo negro aos 5PV, saldo 23. Uma utilizacao narrada; conciliar unidade e lancamento sem debito duplicado.",
+          "evidence": [
+            "T-002874",
+            "T-002875",
+            "T-002876"
+          ],
+          "resolution": null
+        },
+        {
+          "key": "s9-b05-ef04",
+          "status": "open",
+          "description": "Varinha Eterna de Curar Ferimentos Graves alojada na espada: um uso narrado no humano, recupera consciencia e pelo menos 4/5 PV; saldo 9/10 ate amanhecer. Oferta posterior de emprestimo/curar tres inconscientes nao executada; saldo permanece 9, nao presumir tres usos ou ressurreicao. Conciliar sem alterar ficha.",
+          "evidence": [
+            "T-002881",
+            "T-002882",
+            "T-002890"
+          ],
+          "resolution": null
+        }
+      ]
     }
   ]
 }
