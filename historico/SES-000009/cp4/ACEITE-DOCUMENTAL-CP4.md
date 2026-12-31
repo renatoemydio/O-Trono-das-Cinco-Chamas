@@ -1,0 +1,3 @@
+# Aceite documental CP4 — SES-000009
+
+Renato aprovou expressamente em 30/12/2026, 23h38 BRT, a conferência documental CP4 e autorizou CP5 documental (apuração de XP, sem aplicação). Documento exato [CP4.06 consolidação](CP4-06-CONSOLIDACAO.md), SHA-256 77cdb6dbb542e8c30e265076fcd4b9c8ee59c11ee516d7c42479e801427bb1e3; CP3 e5e948ed2cc6e18fbb03ec5913c1e298e940bf37. Parecer independente favorável com ressalvas técnicas expressas. Preservar quatro estados de conciliação. Nenhuma autorização para alterar ficha, aplicar XP, liquidar venda, transferir itens, modificar relógio ou avançar mundo. Os snapshots brutos e respectivas referências privadas permanecem privados. Registro documental pelo coordenador, não assinatura Git do jogador.
