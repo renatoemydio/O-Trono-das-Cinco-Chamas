@@ -547,6 +547,19 @@ Manteve a base original (elfa, mulher adulta, Médio, deslocamento 9 m), familia
 
 Grimório: 0º magias de mago de nível zero da fonte-base; 1º escudo arcano, enfeitiçar pessoa, mísseis mágicos, proteção contra o mal, recuo acelerado, salto, sono, queda suave; 2º detectar pensamentos, invisibilidade, invocar monstro II, levitação, nublar, ver o invisível, visão no escuro, reflexos, resistir a energia; 3º dissipar magia, voo, clarividência/clariaudiência, proteção contra energia, velocidade. Pergaminho de recuo acelerado, poção de curar ferimentos leves NC1, adaga e outros bens da base permanecem sujeitos a conferência de ocorrência; não inventar familiar, componentes caros ou saldo. Tae enviou notícias ao pai por mensageiro cujo destino é Iversham, sem presumir recepção ou garantir visita concluída; aceita quarto no Solar enquanto estiver com o grupo, sem compromisso de permanência. 
 
+#### Inventário de Tae — transferência documental dos bens reservados (Sessão 9)
+
+Operação SES9-FICHA-TAE-TRANSFERENCIA-20261231; propriedade de Tae Lorenorth, guardados no depósito da residência de Aelar em Águas Profundas (mesma localização), não equipados/consumidos. Não implica transporte, venda, receita, alteração de caixa ou substituição do Manto da Resistência +3 em uso. Identificadores de origem preservados para a conciliação com a ficha de Aelar; cada linha constitui o lote único desta causa, não repetir. Fonte: [CP4.06](../../historico/SES-000009/cp4/CP4-06-CONSOLIDACAO.md), [CP11.D](../../historico/SES-000009/cp11/CP11-D-CONCILIACAO-FINAL.md) e autorização expressa do proprietário.
+
+| Item (ID de origem) | Quantidade | Peso unitário | Valor unitário |
+| --- | ---: | ---: | ---: |
+| Manto de Resistência +1 (item-44ac5561705df6900120) | 1 | 1 kg | 1000 PO |
+| Poção de Ver o Invisível (item-00eb59ac5adfe87fee1c) | 1 | 0,05 kg | 300 PO |
+| Poção de Curar Ferimentos Moderados (item-bd5c5f541931d9fbd99f) | 3 | 0,05 kg | 300 PO |
+| Pergaminho de Névoa Ácida (item-0a0bb459ec15e438ff85) | 1 | 0,01 kg | 1650 PO |
+
+Total: 6 unidades, 4 registros; 1,21 kg e 3.850 PO de valor inventarial, não liquidação.
+
 **Regra e provas.** Fontes LdJ3.5, LdM3.5, MM3.5 e bloco de progressão após SES-000006. Valores de itens pelo Livro do Mestre; preços e disponibilidade comercial adjudicados no jogo. Quinzena autorizada pelo jogador, compras dos NPCs a cargo deles; sem baixa na ficha de Aelar ou duplicação de cadastro eletrônico. Sem novos XP, sem alteração permanente por treino de voo. Estatísticas correspondem a equipamento especificado em uso, sem magias temporárias. Sessão segue aberta.
 
 ## Sessão 07 · Companhia em viagem · registro narrativo, sem estatísticas
